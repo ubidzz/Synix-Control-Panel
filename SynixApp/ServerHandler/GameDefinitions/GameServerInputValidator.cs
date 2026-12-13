@@ -86,12 +86,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 
 			string password = passwords.ServerPassword ?? string.Empty;
-			if (password.Length < definition.MinimumServerPasswordLength)
+			// Blackwake allows an open server but ignores passwords shorter than four characters.
+			int minimumLength = definition.DefinitionId == "blackwake" && password.Length > 0
+				? 4 : definition.MinimumServerPasswordLength;
+			if (password.Length < minimumLength)
 			{
 				error = LocalizationManager.Get(
 					"GameInput.Password.MinimumLength",
 					definition.Game,
-					definition.MinimumServerPasswordLength);
+					minimumLength);
 				return false;
 			}
 

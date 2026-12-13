@@ -6034,6 +6034,7 @@ Lokolla sebaka goba o kgethe lefelo le lengwe la go boloka, ke moka o leke gape.
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Go tsena ga Steam go ile gwa phumolwa, gwa ganwa goba ga se gwa ka gwa kgonthišwa gore go hlomilwe gabotse.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Ingwadiše go Steam ka akhaonte yeo e nago le {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Phoso ya Steam: AppID ga se ya hwetšwa, ga go na ngwalollo goba SteamCMD e begile gore go na le phošo.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ema pele o fetola difaele tšeo di nyakago go thoma lefsa. O se ke wa tšeela le
 Ge e ba BATHABADI ba sa kgone go tsenela
 Hlahloba kgatišo, dipapadi/di-loader versions, di-mods tše di nyakegago le port/protocol ya kgonthe ya kgatišo yeo e kgethilwego. Bakeng sa go tšwa ka pela, hlahloba lelokelelo la dipapadi bakeng sa go hwetša diphošo tša tumelelano, nako ya go šoma, kgopotšo goba go ithekga.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Diriša matseno a game.mods GUID ka gare ga seva ya JSON. Go dira diteko tša lefelong la -addons/-addonsDir ke mokgwa o fapanego wa go amogela, e sego go hloma Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
 
 1. Thoma ka mo go feletšego go thoma ga yona ya mathomo, o e emiše, ke moka o rulaganye di-setting tša gago tša seva!
 
-2. Fetoša 'serverConfig_Core.txt' go fetoša dikgetho tša sehlopha, mekgwa ya go bapala le di-ID tša molaodi.
+2. Fetoša 'serverconfig_default.txt' go fetoša dikgetho tša sehlopha, mekgwa ya go bapala le di-ID tša molaodi.
 
 3. Ditokumente tša Semmušo: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix e be e sa kgone go hwetša sehlogo seo se nago le "{0}".
@@ -11910,13 +11911,13 @@ Leka polelwana e kopana goba o nyakišiše polelwana yeo e tswalanago le yona go
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Sehlogo</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Thomiša Dikgetho le Ditlhalošo tša ka Ntle</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ga go nyakege</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
 
-1. Thoma go diriša sererwa gatee gore e tšweletše 'Settings.xml,' ke moka o e emiše.
+1. Kenya nako ya go šoma ya 64-bit .NET 6 bakeng sa CryoFall, thomiša seva gatee, ke moka o e emiše.
 
-2. Šomiša tokomane ya XML go fetolela melawana ya sebapadi sa papadi le mehola ya tšhireletšo.
+2. Šomiša 'Data\SettingsServer.xml' go rulaganya mookamedi le bašomiši ba gagwe.
 
-3. Ditokomane tša Semmušo: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Ditokomane tša Semmušo: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Maemo a gona bjale ao a begilwego ke enjene ya Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
 
@@ -12133,11 +12134,11 @@ DIAGNOSTICS LE DITLHAKANYO
 Ditlhahlo di bala melaetša ya morago bjale ya log le ya pego ya go wa bakeng sa mathata a tlwaelegilego a Java, kgopotšo, go ithekga, boema-kepe, lefase le nako ya go sepela. Go se be le sebopego seo se lemogilwego ga go kgonthišetše gore modiredi o phetše gabotse. Tiragatšo e bulwa go hlokomela methopo; Ditekanyo tša CPU le RAM ga di tšee legato la go beakanya dipapadi.
 
 Mananeo a bula dikelo tša go thoma lefsa le go hlokomela tša Synix tšeo di lego gona. Kgetha matšatši ao o a nyakago, nako, boitshwaro bja go leta bja sebapadi, dikgetho tša go boloka le go mpshafatša, ke moka o hlahlobe le go di boloka. Lefelo la mošomo ga le tšweletše lenaneo la bobedi goba go fetoša lenaneo la gago ka go ikgetha.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
 
-1. Šomiša seva gatee gore e tšweletše 'ServerConfig.json,' ke moka o e emiše.
+1. Hlahloba diporoto tša TCP le UDP ka 'SFS2X\config\server.xml'.
 
-2. Tlatša faele ya JSON go hlalosa melao ya meloko le mehuta ya dihlakahlaka.
+2. Synix e thoma go diriša sererwa sa Java ka 'SFS2X\oor-server.bat'.
 
 3. Ditokomane tša Semmušo: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Dira gore teko le ge e le efe ya inthanete e be ka go lebanya le lefelo la kgont
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>E nyaka methalotheto ya Metamod:Source le SourceMod yeo e sepelelanago le phetolelo ye ya seva. Di-plugin tša .smx tšeo di kgobokeditšwego di šoma ka synergy/addons/source mod/plugins; diphetolelo tšeo di sepelelanago le tšona, gamedata le ditokollo di boloka difolete tša tšona tše di ngwadilwego.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Motšweletši o ngwalolla thekgo ya mod ya go bapala ka batho ba bantši le molaodi wa mod. Mods ya Build 41 le Mods ya Build 42 ga di a fetofetoga; Di-mod identifiers, dependencies, load order le dedicated-server setup di swanetše go swana le build yeo e hlomilwego. Hlahloba ditemošo tšeo di sa laolegego gomme o thekge lefase pele ga ge diphetogo di ka direga.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>TŠHWETŠO YA KGOTŠIŠO:
 
 1. Thoma ka mo go feletšego go thoma ga yona ya mathomo, o e emiše, ke moka o rulaganye di-setting tša gago tša seva!
 
-2. Fetoša "Game.ini" go hloma melawana ya lekala le go šireletša taolo ya phihlelelo.
+2. Hlahloba 'DedicatedServerConfig.cfg' gomme o fetole phasewete ya gago ya go se be le mogala pele o ka amogela.
 
 3. Ditokumente tša Semmušo: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Dipakete tša mod server</value></data>
@@ -14401,4 +14402,92 @@ Dumelela feela ge e ba leina le e le la gago.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Go kopanywa ga phihlelelo ya kgole ga go fetišetšwe. Ge e ba o diriša phihlelelo ya kgole, kopanya khomphutha e mpsha le akhaonte ya gago go manager.synix.info ka morago ga go bušetša Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Tšhomišo ya mods ya server ga se ya kgonthišwa bakeng sa phetolelo ye. Hlahloba ditaelo tša mongwadi wa mod 's dedicated server pele o kgetha foldara.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Diphuthelo tša mod bakeng sa Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Bea difaele tša .pak tšeo di sepelelanago le tšona ka go lebanya ka fensetereng ya mods ya moamohedi yo a ineetšego. Diriša maina a difaele ao a sa tlwaelegago gomme o boloke sererwa le dibapadi di na le diphetolelo tše di dumelelanago.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Go hloma dikagare tše di sepelelanago tša Metamod le CounterStrikeSharp ka tlase ga game/csgo/addons. Latela ditaelo tša mongwadi wa plugin bakeng sa go ithekga le go thoma lefsa ga seva.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Dipakete tša go Fetoša Servers</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Kgetha pukwana ya motswadi ya difolete tša diphuthelwana tšeo di nago le --mods-dir gomme o fetiše di-ID tša manifesto ya diphuthelwaneng go --enable-mods. Hlahloba go dumelelana ga polokelo pele ga ge o ka kgona go dira pakete.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Seswantšho sa Steam se thoma AceSquaredDedicated.exe ka go lebanya. Hlahloba di-setting tša seva pele o ka abelana kgokagano.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Go thomišwa ga mathomo go bopa Server Config.ini. Tlogela go fetoša di-relay le go fihlelela di-setting moo. Hlahloba khomphutha bakeng sa khoutu ya gago ya go tsena.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Hlahloba StartServer.bat yeo o e neilego le di-setting tša gago tša mogala pele o ka thoma. Lenaneo la go thomiša le tlišitše dikabelo tša tirelo ya kgatišo ya inthanete.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Assetto Corsa EVO. Diriša sererwa sa go thoma seo se tlišitšwego go kgetha ditsela, dikoloi, di-network settings le melawana ya seboka. Thoma le go emiša diboka ka gare ga thuthupi.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Hlahloba AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Beakanya phasewete, bokgoni le di-ID tša molaodi Steam pele o ka amogela.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Bala tsebišo yeo e akaretšwago ka gare ga difaele tša serere pele o thoma. Hlahloba di-setting tša sererwa gomme o boloke lefelo pele o ka laletša batshameki.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Diriša di-setting tša servers tše di ineetšego go laola phihlelelo le dikgokaganyo. Hlahloba khomphutha ya gagwe bakeng sa dintlha tša kgokagano.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Hlahloba Birthright\Saved\Config\WindowsServer\Game.ini bakeng sa leina la sererwa le tlhaloso. Sererwa se laola dipeakanyo tša sona tša kgokagano.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ka morago ga go thoma la mathomo, emiša seva. Beakanya balaodi le di-setting tša lefase ka BRICK_2\Saved\BrickServer.json. Hlahloba SERVER_SETTINGS.txt ka foldareng e swanago.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Tšweletša seka sa go amogela batho bao ba ineetšego go server akhaonteng ya gago ya Brickadia. E boloke e le sephiri gomme o diriše leswao le lengwe le le lengwe la mothopo.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopi ya ServerSettingsExample.ini go ya go CURE2\Saved\Config\WindowsServer\ServerSettings.ini ge e ba e se gona. Hlahloba go dikologa ga mebapa, bots le ditokollo tše di ikadilego moo.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profaele ye e na le servers ya setšhaba ya CS2. Dumelela sebaka sa go taonelouta App 730 ka botlalo gomme o hlome Steam Game Server Login Token e fapanego bakeng sa mohlala wo. Boloka pontšho e le sephiri.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Tsenya nako ya go šoma ya 64-bit .NET 6 yeo e nyakegago go CryoFall. Lokiša Data\SettingsServer.xml ka morago ga go thomišwa ga yona la mathomo.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Fodiša Node.js gomme o hlahlobe start.bat yeo e tlišitšwego pele ga ge e thongwa. E sepela npm install e latelwa ke npm start gomme e tlogela fensetere ya taolo e bulegile ge e etšwa. Hlama settings.json pele o amogela.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Hlahloba phetolo ya seva yeo e kgethetšwego pele o ka laletša batshameki. Kgokagano yeo e sa fetogego e diriša UDP 7777 le 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Hlahloba ID ya moamohedi, tikologo le di-setting tšeo di bolokilwego pele o ka amogela. Fetoša ID ya sedirišwa ge e ba o amogela mehlala e mentši.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Hlahloba Start Dedicated Server.bat yeo e tlišitšwego gomme o rulaganye maemo a yona a thomelo pele o ka e diriša. O se ke wa tsenya boitsebišo bja tirelo ya inthanete ka gare ga dipolelo tša go thoma tša Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Hlahloba duckoleon_content\config\ConfigTemplate.txt gomme o rulaganye sererwa o diriša mohlala wo o neilwego. Papadi e laola di-setting tša yona tša kgokagano.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix e diriša lefase la Synix ka ServerData. Hlahloba ServerData\appsettings.json le maemo a lefase ka ServerData\Worlds\Synix pele o bula serera go batshameki.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Hlahloba ditshepedišo tša sererwa le boemo bja go agišwa bja API bjo bo hlalositšwego go README.md. Boemo bja mafelelo bo diriša port ya 3000 ka go sa šetšwe gore boemo ke bofe.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix e thoma GrappleServer yeo e kgontšhitšwego ka go kgontšha go dira dikgatišo. Diriša di-setting tša yona tša go fihlelela le go dira dikgokagano.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Go beakanywa ga Steam go thoma ka Dropzone go Wetlands. Diriša ditokomane tšeo di tlišitšwego tša servers go hlahloba mokgwa wa go bapala, palo ya di-bot le maemo a go bapelana.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Hlahloba ServerConfig.ini pele o thoma. Synix e thomiša ServerMap yeo e ikgethetšego yona ka thulaganyo yeo e tlišitšwego.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Diriša Configs\server.example.ini bjalo ka referense ya papadi, Steam le diporoto tša dipotšišo. Šomiša di-setting tša gago tša seva pele ga ge o amogela.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Go thomišwa ga mathomo go bopa server.yaml. Tlogela go šoma ga sererwa pele o ka hloma faele. Diriša server.example.yaml bjalo ka referense gomme o hlahlobe dithibelo tša phihlelelo le dipeakanyo tša marangrang.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Gang Beasts. Hlahloba leina, boema-kepe, phasewete le ponelopele ya setšhaba ka gare ga sephuthelwana sa seva pele ga ge o ka amogela.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profaele ye e thomiša seva ya GoldSrc ka mod ya zamnhlmp. Hlahloba maemo a mod le mebapa yeo e hlomilwego pele o ka amogela.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Industrial Legion. Synix e thoma Warfare4Server ka kgetho ya log Steam. Diriša di-setting tša server tše di abetšwego go rulaganya phihlelelo le go dira dikgokagano.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Thoma gatee, emiša sedirišwa, ke moka o fetole InfiniteRails_Data\config.txt. whitelist.txt yeo e se nago selo e dumelela motho yo mongwe le yo mongwe go ba gona.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Se se thoma ka mmapa wa EpicCity. Hlahloba boema-kepe bja go theeletša, mohola wa sebapadi le leina la seva pele o ka abelana le seva ya gago.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Hlama server-config.json ka go diriša molaodi wa sererwa sa pakete goba sererwa s --init-config kgetho. Hlahloba phetolo pele o thoma. O se ke wa tsenya ditsebišo tša tirelo ya taodišosengwalo ka gare ga ditšhupetšo tša go thoma.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Latela tlhahlo ya go hloma ka tlase ga Setup Instructions gomme o hlahlobe JsonData\ServerInfo.json pele o ka amogela. Hlahloba dinyakwa tša .NET bakeng sa go aga Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Hlahloba KoA\Saved\Config\WindowsServer\GameExample.ini. Beela leina la seboka, boloka leina le diphasewete tša sephiri go Game.ini pele o amogela.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Legends of Aria Eternal. Lokiša sekhwama sa gago ka gare ga sererwa sa go tsebiša. Diriša thuthupi go thoma le go emiša sekhwama.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopiša server.rp-example.cfg goba server.drift-example.cfg go ya go server.cfg gomme o e fetole pele o thoma. Sererwa se diriša Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Go beelwa pele ga DeathMatch go dirišwa DM-Mars le taodišosengwalo ya go rulaganya DedicatedServer2. Hlahloba diporoto tša Steam le tša papadi pele o thoma.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profaele ye e nyaka mokgwa wa go dirišana. Latela README_SERVER.txt bakeng sa DirectPlay le AllSrv ya go ngwadišwa ga nako e tee ka mokgwa wa go kgokagana. Tlogela tirelo le ge e le efe ya Allegiance Windows pele. Synix ga e hlomele goba go laola tirelo.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Se se thoma go bea 4v4 Hunt ka pele go Mansion. Hlahloba melao ya tikologo le ya papadi go ya ka start_server.bat yeo e neilwego ge o fetoša dikgetho tša go thomiša.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Sererwa se se se nago hlogo se diriša boema-kepe bjo bo tšwago go Dedicated Server.bat yeo e neilwego ka go se swane. Hlahloba di-setting tša seva pele o ka amogela.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix e diriša Windows yeo e dirišwago ke barulaganyi ba yona ba go theeletša. Hlahloba tšweletšo ya seva gomme o phethe go hlongwa ga backend go nyakegago pele o amogela.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Operation Valor. Lokiša sererwa go ya ka dipeakanyo tša sona tšeo di neilwego. Hlahloba mokgwa wa go bapala o kgethilego le di-setting tša kgokagano pele o dumelela batshameki go ikgokaganya.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Hlahloba SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Bona Outerstellar_ServerOverrides_Help.txt bakeng sa ditshepedišo tšeo di thekgwago.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Over The Top: WWI. Hlahloba ServerInfo.ini le ServerConfiguration.ini ka gare ga difaele tša sererwa. Lokiša ditshepedišo tša kgokaganyo le go tsena moo pele o thoma.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Past Fate. Hlahloba di-setting tša server le phetolo ya netweke pele o ka amogela. Taelo ya go thomiša ya Windows e tšwa sedirišweng sa Steam sa barutwana.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix e thomiša sebopego sa Windows seo se bitšwago StartServer.bat. Hlahloba RemSurvival\Saved\Config\WindowsServer ka morago ga go kitima ga mathomo.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Lokišetša Renown_Combat\Saved\Config\WindowsServer\Engine.ini ka go diriša dikgokaganyo tša morekiši wa sererwa sa EpicOnlineServices pele. Boloka ditekanyetšo tšeo di le sephiring. Hlahloba sešupanako se se fapanego le diporoto tša RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Tsenya nako ya go šoma ya x64 .NET 8. Ka config.json, bea AutoStartWorldName lefaseng leo le lego gona goba rulaganya AutoCreateAndLoadWorld. E-ba le backup pele lefase le fetoga.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix e thoma go šoma ka mogala wa go se be le hlogo. Hlahloba maemo a papadi pele o ka abelana aterese ya yona.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Diriša seboledi sa go thomiša seo se tlišitšwego go rulaganya seboka le go thoma seva. Tlogela lenaneo ka gare ga sethunya pele o le tswalela.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Šomiša server.cfg pele o thoma. Hlahloba Readme-Server.txt bakeng sa mellwane ya servers le difaele ka tlase ga ServerConfig bakeng sa di-setting tša papadi.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Bala SERVER_HOSTING_AGREEMENT.txt pele o amogela baeng. Sešireletši se se ineetšego se diriša ID ya Steam ya papadi ya motheo ge e thoma.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix e thoma dedicated_server.exe ka go lebanya. Hlahloba di-setting tša sedirišwa sa khomphutha le tša papadi pele ga ge o ka abelana dintlha tša kgokagano.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Sererwa se thoma ka mokgwa wa setšhaba. Hlahloba difaele tša game_server_config JSON ka Bin.Release.Dedicated bakeng sa seboka seo o ikemišeditšego go se diriša.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Hlahloba sebopego sa seva gomme o boloke lefelo ka morago ga go thomiša la mathomo. Dira bekapo ya ka ntle ya data yeo e bolokilwego ka thoko ge e le gore e ka ntle ga pukwana ya go hloma.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Hlahloba serverconfig.txt yeo e akaretšwago pele o amogela. Hlahloba papadi, go fetišetšwa ga difaele le diporoto tša dipotšišo tša Steam tšeo di lego faeleng yeo.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Go thoma pele go bopa Configs\WorldConfig.ini. Leta gore go thomišwa go fele, emiša seva, ke moka o fetole faele yeo pele o e amogela.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Starbound. Thoma gatee, emiša, ke moka o boele o hlahlobe storage\starbound_server.config. Beela dithibelo tša phihlelelo le diakhaonte tša sebapadi moo pele o ka abelana le seva.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste e bopa lefase leo le sa tsebjego mathomong. Diriša kgokaganyo ya kgokagano le setifikeiti seo se tsentšwego go tšwa go sedirišwa sa sedirišwa. Bašomiši ba lefelong leo ba ka bona phasewete ya kgokagano ge e ba o e akaretša dikgethong tša go thoma.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Go ile gwa tlišwa dikgopelo tša launch.bat bakeng sa mokgwa wa go bapala le wa go bapala. Tlatša dikgopelo tše ka bobedi ka lefasetereng la seva. Thiba fensetere yeo ka morago ga ge modiredi a tšwile.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Hlahloba options.ini ka Community-Server-Build. Sererwa se se neilwego se theeletša ka go TCP port 58778. Abelana ka ditaba tša kgokagano feela le batshameki bao o ka ba botago.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Hlahloba maemo a lefase a settings.json pele o thoma. Synix e boloka maemo a lefase ao a hlomilwego ge o fetoša leina la seva, phasewete, boema-kepe goba mohola wa sebapadi.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Lokišetša lefelo leo ka go diriša didirišwa tša sererwa tšeo di tlišitšwego. Hlahloba ditekanyetšo tša phihlelelo le dinyakwa tša inthanete pele o ka abelana lefelo.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Thoma gatee, ke moka o tlogele. Latela SNM2020\Content\Docs\Dedicated-Server-README.txt go lokiša Saved\Config\WindowsServer\Game.ini. Beela mong Steam ID gomme o diriše leina leo le dumeletšwego la seva.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Kgetha sekgoba sa go boloka le mmapa go dedicated_server_config.json pele o amogela. Hlahloba maemo a go boloka le a polanete ka dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Hlahloba di-setting tša sererwa le tsela ka morago ga ge o thomile. Seswantšho sa Steam se thomiša sererwa sa Windows ka tlase ga TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Pono e sa bonagalego ke LAN. Hlahloba server.cfg ka morago ga go thoma ga yona gomme o bee phasewete pele o dumelela dibapadi tša Inthanete.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Lenaneo la go thomiša la Windows le nyaka PowerShell. Hlahloba README.en.md le go rulaganya tikologo pele ga ge o amogela. Molaokakanywa wa example.env ke wa referense feela.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix e thoma go diriša Steam server le dikgetho tša log. Hlahloba pego ya mogala wa mogala bakeng sa dintlha tša kgokagano ya gago.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix e thoma mod TTT yeo e kopantšwego mokgwa wa khomphutha. Hlahloba ttt\server.cfg le go dikologa ga mmapa pele ga ge o amogela.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Hlahloba README_server.txt pele o amogela. Boema-kepe bja dipotšišo = Kgoro ya go bapala + 1. Tlogela bobedi bja tšona di lokologile bakeng sa tiragalo e nngwe le e nngwe.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ingwadiše go Steam ka akhaonte yeo e nago le Ultimate Poker. Beya tafole ya gago le di-setting tša phihlelelo go UP Server. Netefatša dintlha tša kgokagano ka fensetereng ya yona pele o ka laletša batshameki.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Boloka tsela e swanago ya go boloka le ponagalo magareng ga go thoma lefsa. Hlahloba dinyakwa tša README tšeo di tlišitšwego bakeng sa Steam tšeo di ka abelanwago lefsa. Sephethephethe sa dipapadi se diriša Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Hlahloba lenaneo la go bala le go hloma dipapadi ka morago ga go thoma ga lenaneo. Lokišetša phihlelelo ka gare ga difaele tša sebapadi sa papadi.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profaele ye e diriša Windows Vengeance Reboot yeo e dirišwago go tšwa sedirišweng sa go diriša sererwa. Hlahloba ditshepedišo tša seva pele ga ge o amogela.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Šomiša playlist.txt gomme o hlahlobe manual.txt pele ga ge o amogela. Go bea ka go se nene Steam go dira gore di-bot di kgone go thoma go šoma.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Hlahloba difaele tša serverprefs tšeo di hlomilwego gomme o kgethe lefase leo le lego ka gare ga khomphutha. Diriša dikgethollo tše di swanago tša server bakeng sa go thoma ka morago.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Diriša WildOmissionServerConfigurator.exe yeo e neilwego go hloma seva yeo e ineetšego pele ga ge e thoma go šoma ka Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Diriša fensetere ya moamohedi yo a ineetšego go kgetha le go rulaganya lefase. Netefatša di-networking settings tša lefase leo le kgethilego pele o di abelana.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Hlahloba di-setting le dikgetho tša phihlelelo tšeo di neilwego ke Zector7Server pele o ka abelana ka dintlha tša gago tša kgokagano.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ye ke kgatišo ya GoldSrc. Hlahloba zp\server.cfg pele o thoma go šoma gomme o diriše dimmapa tšeo di hlomilwego ka tlase ga zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Hlahloba ZSGO\Content\DedicatedServer\ServerConfig.json. Diriša mehola e fapanego bakeng sa papadi le diporoto tša dipotšišo tša Steam.</value></data>
 </root>

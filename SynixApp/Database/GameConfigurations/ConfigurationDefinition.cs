@@ -86,18 +86,21 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			string key,
 			Func<ConfigurationContext, string> value,
 			string? path = null,
-			ConfigurationServerField serverField = ConfigurationServerField.None)
+			ConfigurationServerField serverField = ConfigurationServerField.None,
+			string? unsetValue = null)
 		{
 			Key = key;
 			Value = value;
 			Path = path;
 			ServerField = serverField;
+			UnsetValue = unsetValue;
 		}
 
 		public string Key { get; }
 		public string? Path { get; }
 		public Func<ConfigurationContext, string> Value { get; }
 		public ConfigurationServerField ServerField { get; }
+		public string? UnsetValue { get; }
 	}
 
 	internal readonly record struct ConfigurationApplyResult(
@@ -134,6 +137,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 		public virtual bool SupportsFullReset => false;
 		public virtual bool PreservesInstalledTemplate => false;
 		public virtual bool RequiresNetworkAddresses => false;
+		// Some games need a small set of settings before they can generate the rest.
+		internal virtual bool CanSeedGeneratedConfiguration => false;
 		public virtual ManagedConfigurationInput SupportedInputs =>
 			ManagedConfigurationInput.None;
 		public virtual string RelativePath => string.Empty;
@@ -146,7 +151,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 				!Path.GetFullPath(path).Equals(ResolveFullPath(server), StringComparison.OrdinalIgnoreCase))
 				return [];
 			return Bindings.Where(binding => binding.ServerField != ConfigurationServerField.None)
-				.Select(binding => new ConfigurationServerBinding(binding.Key, binding.ServerField, binding.Path)).ToArray();
+				.Select(binding => new ConfigurationServerBinding(binding.Key, binding.ServerField, binding.Path,
+					UnsetValue: binding.UnsetValue)).ToArray();
 		}
 
 		internal virtual List<ConfigLine> ReadServerValues(string text) => ConfigHandler.LoadConfigText(text, Format);

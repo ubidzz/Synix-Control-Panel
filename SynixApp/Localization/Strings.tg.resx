@@ -6034,6 +6034,7 @@ Normal: ≤{2} • {4}</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Пайвастшавии Steam лағв карда шуд, рад карда шуд ё насби тасдиқшуда тасдиқ карда нашуд.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Бо суратҳисоби соҳиби {0} ба Steam ворид шавед.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Хатои Steam: AppID ёфт нашуд, ягон обуна нест ё SteamCMD хатогиро гузориш дод.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ин танзимотро пеш аз таҳрир ё оғози он ва
 Агар бозигарон ҳамроҳ шуда натавонанд
 Нашри санҷидашуда, версияҳои бозӣ / боркунак, модҳои зарурӣ ва порт / протоколи воқеии нашрияи интихобшуда. Барои баромадани барвақт, дар сабти бозиҳо хатогиҳои мувофиқа, вақти корӣ, хотира ё вобастагӣро санҷед.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Дар сервери JSON воридшавии GUID-и game.mods истифода баред. Озмоиши маҳаллии -addons / -addonsDir режими хостинги алоҳида аст, на насби ID Workshop Steam.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
 
 1. Серверро барои оғози аввал пурра оғоз кунед, онро хомӯш кунед ва сипас танзимоти сервери худро танзим кунед!
 
-2. "serverConfig_Core.txt"-ро барои танзими имконоти полк, режими бозӣ ва шиносномаҳои идоракунӣ тағйир диҳед.
+2. "serverconfig_default.txt"-ро барои танзими имконоти полк, режими бозӣ ва шиносномаҳои идоракунӣ тағйир диҳед.
 
 3. Ҳуҷҷати расмӣ: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix мавзӯи "{0}" -ро ёфта натавонист.
@@ -11910,13 +11911,13 @@ Synix ин танзимотро пеш аз таҳрир ё оғози он ва
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Мақола</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Интихобҳо ва скриптҳои берунаро оғоз кунед</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Талабот нест</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
 
-1. Хизматрасонро як маротиба барои баровардани "Settings.xml" оғоз кунед, пас онро хомӯш кунед.
+1. 64-bit .NET 6-ро барои CryoFall насб кунед, серверро як маротиба оғоз кунед ва сипас онро хомӯш кунед.
 
-2. Ҳуҷҷати XML-ро барои танзими қоидаҳои сервери бозӣ ва арзишҳои муҳофизат таҳрир кунед.
+2. Барои танзими сервер ва операторҳои он "Data\SettingsServer.xml" -ро тағир диҳед.
 
-3. Ҳуҷҷати расмӣ: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Ҳуҷҷати расмӣ: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Ҳолати ҷорӣ, ки аз ҷониби муҳаррики Synix гузориш дода шудааст</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
 
@@ -12133,11 +12134,11 @@ Synix тасдиқ мекунад, ки нуқтаи охири маҳаллӣ �
 Диагностикаи охирин сабт ва хабари садамаро барои мушкилоти маъмулии Java, хотира, вобастагӣ, порт, ҷаҳон ва вақти тик мехонад. Ҳеҷ намуди ошкоршуда далели солим будани сервер нест. Истиқлолият монитори захираро кушода; Андозаҳои CPU ва RAM барои профилсозии бозиҳо иваз карда намешаванд.
 
 Нақшаҳо танзимоти мавҷудаи барқароркунӣ ва нигоҳдории Synix-ро кушодаанд. Рӯзҳои дилхоҳ, вақт, рафтори интизории бозингар, нусхабардорӣ ва навсозии имконотро интихоб кунед, сипас санҷед ва захира кунед. Фазои корӣ ҷадвали дуввумро эҷод намекунад ё ҷадвали шуморо ба таври худкор тағйир намедиҳад.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
 
-1. Серверро як маротиба иҷро кунед, то "ServerConfig.json" -ро эҷод кунед ва пас онро хомӯш кунед.
+1. Портҳои TCP ва UDP-ро дар "SFS2X\config\server.xml" санҷед.
 
-2. Файли JSON-ро барои муайян кардани қоидаҳои клан ва намудҳои ҷазираҳо навсозӣ кунед.
+2. Synix сервери Java-ро тавассути "SFS2X\oor-server.bat" оғоз мекунад.
 
 3. Ҳуҷҷати расмӣ: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Барои ин версияи сервер сохтани Metamod:Source ва SourceMod мувофиқро талаб мекунад. Plugins .smx ҷамъоварӣ ба синергия / иловаҳо / сарчашма / плагинҳо рафтан; тарҷумаҳо, маълумоти бозиҳо ва тавсеаҳои ҳамроҳшуда папкаҳои ҳуҷҷатнамудаи худро нигоҳ медоранд.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader модҳои сервери</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Таҳиягар дастгирии модҳои бисёрҷониба ва менеҷери модҳоро ҳуҷҷат мекунад. Build 41 ва Mods Build 42 ивазшаванда нестанд; мушаххасоти мод, вобастагиҳо, тартиби боркунӣ ва танзими сервери махсус бояд бо сохтаи насбшуда мувофиқат кунанд. Пеш аз тағйирот ҳушдорҳои ноустуворро баррасӣ кунед ва ҷаҳонро дастгирӣ кунед.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Талабот ба муқаррароти танқидӣ:
 
 1. Серверро барои оғози аввал пурра оғоз кунед, онро хомӯш кунед ва сипас танзимоти сервери худро танзим кунед!
 
-2. "Game.ini" -ро барои муқаррар кардани қоидаҳои соҳа ва назорати дастрасии бехатар тағйир диҳед.
+2. "DedicatedServerConfig.cfg"-ро баррасӣ кунед ва пеш аз хостинг пароли пешгирифтаро иваз кунед.
 
 3. Ҳуҷҷати расмӣ: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Пакетҳои модули сервер</value></data>
@@ -14401,4 +14402,92 @@ Synix- ро кушоед ё ба ҳадди аққал нигоҳ доред. П
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Пайвастшавии дастрасии дурдаст интиқол намедиҳад. Агар шумо дастрасии дурдастро истифода баред, пас аз барқарор кардани Synix компютери навро бо ҳисоби худ дар manager.synix.info ҷуброн кунед.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Дастгирии модҳои сервер барои ин версия тасдиқ нашудааст. Пеш аз интихоби папка дастурҳои мод муаллифи сервери махсусро санҷед.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Пакетҳои мод барои Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Файлҳои мувофиқи .pak-ро бевосита ба папкаи mods-и сервери махсус гузоред. Номҳои файлҳои беназирро истифода баред ва сервер ва плеерҳоро дар версияҳои мутобиқ нигоҳ доред.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Дар зери game/csgo/addons сохтаҳои мувофиқ Metamod ва CounterStrikeSharp насб кунед. Барои вобастагиҳо ва барқарор кардани сервер ба дастурҳои муаллифи плагин пайравӣ кунед.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Пакетҳои тағирёбии сервер</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Дастрасии асосии папкаҳои бастаро бо номи --mods-dir интихоб кунед ва шиносномаҳои папкаро ба --enable-mods гузаронед. Пеш аз фаъол намудани баста, мутобиқати захираро санҷед.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Асбоби Steam бевосита AceSquaredDedicated.exe-ро оғоз мекунад. Пеш аз мубодилаи пайвастшавӣ танзимоти худи серверро баррасӣ кунед.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Аввалин партоб Server Config.ini-ро эҷод мекунад. Серверро барои иваз кардани релей ва муқаррароти дастрасӣ ба он ҷо боздоред. Коди пайвастшавии худро аз консола санҷед.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Пеш аз оғоз кардани StartServer.bat ва танзимоти сервери худро санҷед. Оғозкунанда танзимоти хизматрасонии онлайн-и нашриро бор мекунад.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Бо суратҳисоби соҳиби Assetto Corsa EVO ба Steam ворид шавед. Барои интихоб кардани роҳҳо, мошинҳо, танзимоти шабака ва қоидаҳои сессия аз сервери пешниҳодшуда истифода баред. Озмоишҳои оғоз ва қатъӣ дар ланшери.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Баррасии AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Пеш аз ҷойгиркунӣ парол, идоракунии идоракуни Steam-ро танзим кунед.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Пеш аз оғози фаъолият, эъломияи масъулиятро, ки дар файлҳои сервер дохил шудааст, хонед. Пеш аз даъват кардани бозигарон танзимоти серверро баррасӣ кунед ва ҷойгиршавиро захира кунед.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Барои назорати дастрасӣ ва шабакаҳо аз танзимоти сервери махсус истифода баред. Барои маълумоти пайвастшавӣ консолашро санҷед.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Барои ном ва тавсифи сервер Birthright\Saved\Config\WindowsServer\Game.ini-ро санҷед. Сервер танзимоти шабакаи худро идора мекунад.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Пас аз оғози аввал, серверро қатъ кунед. Танзими маъмурон ва танзимоти ҷаҳонро дар BRICK_2\Saved\BrickServer.json танзим кунед. SERVER_SETTINGS.txt-ро дар ҳамон папка баррасӣ кунед.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Дар суратҳисоби Brickadia хостинги сервери махсус эҷод кунед. Онро махфӣ нигоҳ доред ва барои ҳар як ҳолат алоҳида истифода баред.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Нусхаи ServerSettingsExample.ini то CURE2\Saved\Config\WindowsServer\ServerSettings.ini агар он аллакай мавҷуд набошад. Ротасияи харита, ботҳо ва навсозиҳои худкорро дар он ҷо баррасӣ кунед.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Дар ин профил сервери ҷамъиятии CS2 ҷойгир аст. Барои зеркашии пурраи App 730 фазо иҷозат диҳед ва барои ин ҳолат Steam Game Server Login Token-и алоҳида эҷод кунед. Нишондиҳандаро махфӣ нигоҳ доред.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Вақти идоракунии 64-bit .NET 6-ро, ки CryoFall талаб мекунад, насб кунед. Data\SettingsServer.xml-ро пас аз оғози аввалин парвоз танзим кунед.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js-ро насб кунед ва пеш аз парвоз start.bat-ро санҷед. Он npm install-ро пайравӣ мекунад npm start ва ҳангоми баромадан равзанаи фармонро кушода мемонад. Пеш аз ҷойгиркунӣ settings.json-ро танзим кунед.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Пеш аз даъват кардани бозигарон конфигуратсияи сервери махсусро санҷед. Пайвастшавии пешакӣ UDP 7777 ва 7778 истифода мебарад.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Пеш аз ҷойгиркунӣ ID сервер, минтақа ва танзимоти захирашударо санҷед. Агар шумо бисёр ҳолатҳоро ҷойгир кунед, шиносномаи серверро иваз кунед.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Пеш аз истифодаи Start Dedicated Server.bat пешниҳодшударо баррасӣ кунед ва танзимоти оғози онро танзим кунед. Ба далелҳои оғози Synix маълумотҳои хизматрасонии онлайнро дохил накунед.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt-ро санҷед ва серверро бо истифода аз намунаи пешниҳодшуда конфигурат кунед. Ин бозӣ танзимоти шабакаи худро идора мекунад.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ҷаҳони Synix-ро дар ServerData истифода мебарад. Пеш аз кушодани сервер ба бозигарон ServerData\appsettings.json ва танзимоти ҷаҳонро дар ServerData\Worlds\Synix баррасӣ кунед.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Баррасии танзимоти сервер ва ҳолати дохилшуда API дар README.md тавсифшуда. Нуқтаи ниҳоии ҳолати бо истифода аз порти 3000 пешбинишуда.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix GrappleServer-ро бо фаъолияти сабт оғоз мекунад. Барои дастрасӣ ва шабака истифода баред.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam пешакӣ Dropzone дар Wetlands оғоз мекунад. Барои баррасии режими бозӣ, шумораи ботҳо ва танзимоти мувофиқа аз ҳуҷҷатҳои сервери пешниҳодшуда истифода баред.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Пеш аз оғоз ServerConfig.ini-ро санҷед. Synix ServerMap-ро бо конфигуратсияи пешниҳодшуда оғоз мекунад.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ҳамчун истинод барои бозӣ, Steam ва портҳои савол истифода баред. Пеш аз ҷойгиркунӣ танзимоти сервери худро таҳрир кунед.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Аввалин партоб server.yaml-ро эҷод мекунад. Пеш аз таҳрири файл серверро қатъ кунед. server.example.yaml-ро ҳамчун истинод истифода баред ва маҳдудиятҳои дастрасӣ ва танзимоти шабакаро баррасӣ кунед.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Бо суратҳисоби соҳиби Gang Beasts ба Steam ворид шавед. Пеш аз ҷойгиркунӣ номи, порт, парол ва намоиши ҷамъиятиро дар папкаи сервери пешниҳодшуда санҷед.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ин профил сервери GoldSrc-ро бо моди zamnhlmp оғоз мекунад. Пеш аз ҷойгиркунӣ танзимоти мод ва харитаҳои насбшударо санҷед.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Бо суратҳисоби соҳиби Industrial Legion ба Steam ворид шавед. Synix Warfare4Server-ро бо имконоти Steam оғоз мекунад. Барои конфигуратсияи дастрасӣ ва шабакаҳо аз танзимоти сервери махсус истифода баред.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Як маротиба оғоз кунед, серверро қатъ кунед, сипас InfiniteRails_Data\config.txt-ро таҳрир кунед. whitelist.txt-и холӣ ба ҳама имкон медиҳад, ки ҳамроҳ шаванд.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ин харитаи EpicCity-ро оғоз мекунад. Пеш аз мубодилаи сервери худ, порти гӯш, маҳдудияти плеер ва номи серверро санҷед.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json-ро бо идоракунандаи сервери басташуда ё интихоби сервер s --init-config эҷод кунед. Пеш аз оғози кор конфигуратсияро баррасӣ кунед. Ба далелҳои оғозкунӣ маълумоти хизматрасонии каталогро дохил накунед.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Пеш аз ҷойгиркунӣ дастури насбиро дар зери Setup Instructions риоя кунед ва JsonData\ServerInfo.json-ро баррасӣ кунед. Талаботи .NET-ро барои сохтани Windows санҷед.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Баррасии KoA\Saved\Config\WindowsServer\GameExample.ini. Пеш аз хостинг номи иҷлосияро, ном ва паролҳои махфиро дар Game.ini ҷойгир кунед.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Бо суратҳисоби соҳиби Legends of Aria Eternal ба Steam ворид шавед. Қалъаи худро дар шурӯъкунандаи сервери махсус танзим кунед. Барои оғози ва қатъ кардани партов аз пулиёт истифода баред.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ё server.drift-example.cfg-ро ба server.cfg нусхабардорӣ кунед ва онро пеш аз оғоз тағир диҳед. Хизматрасон аз релеи Steam истифода мебарад.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Дар пешнавишти DeathMatch пешниҳодшуда DM-Mars ва дастури конфигуратсияи DedicatedServer2 истифода мешавад. Пеш аз оғози бозӣ, портҳои Steam ва бозиро санҷед.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ин профил режими интерактивӣ талаб мекунад. Дар ҳолати интерактивӣ ба README_SERVER.txt барои DirectPlay ва як маротиба ба AllSrv сабти ном пайравӣ кунед. Аввалан ягон хизматрасонии Allegiance Windows-ро қатъ кунед. Synix хидматро насб ё идора намекунад.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ин ба Mansion пешакӣ муқарраршуда 4v4 Hunt оғоз мекунад. Ҳангоми тағйир додани имконоти парвоз қоидаҳои минтақа ва бозӣ нисбат ба пешниҳод start_server.bat баррасӣ.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Сервери бе сар аз порти Dedicated Server.bat истифода мебарад. Пеш аз ҷойгиркунӣ танзимоти серверро санҷед.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix дар зеркашии алфа сервери иҷрошавандаи Windows -ро истифода мебарад. Пеш аз хостинги сервер баромади серверро баррасӣ кунед ва ҳама гуна танзими ниёзиро пурра кунед.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Бо суратҳисоби соҳиби Operation Valor ба Steam ворид шавед. Серверро тавассути танзимоти пешниҳодшуда танзим кунед. Пеш аз иҷозат додани пайвастшавӣ ба бозингарон, режими бозии интихобшуда ва танзимоти шабакаро санҷед.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Баррасии SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Барои танзимоти дастгиришуда, Outerstellar_ServerOverrides_Help.txt-ро бинед.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Бо суратҳисоби соҳиби Over The Top: WWI ба Steam ворид шавед. ServerInfo.ini ва ServerConfiguration.ini-ро дар файлҳои сервер баррасӣ кунед. Пеш аз оғози фаъолият танзимоти шабакаро танзим кунед ва ба он дастрасӣ пайдо кунед.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Бо суратҳисоби соҳиби Past Fate ба Steam ворид шавед. Пеш аз хостинг танзимоти сервери махсус ва конфигуратсияи шабакаро санҷед. Фармони Windows аз воситаи сервери Steam меояд.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix бинарӣ Windows номидашударо дар StartServer.bat оғоз мекунад. Пас аз раванди аввал RemSurvival\Saved\Config\WindowsServer-ро баррасӣ кунед.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Аввал Renown_Combat\Saved\Config\WindowsServer\Engine.ini-ро бо танзимоти сервери махсус EpicOnlineServices тартиб диҳед. Ин арзишҳоро махфӣ нигоҳ доред. Бозорҳои алоҳида ва RCON-ро санҷед.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Вақти фаъолияти x64 .NET 8-ро насб кунед. Дар config.json, AutoStartWorldName-ро ба ҷаҳони мавҷуда танзим кунед ё AutoCreateAndLoadWorld-ро танзим кунед. Пеш аз иваз кардани ҷаҳониён дастгирӣ нигоҳ доред.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix сервери бе сариро оғоз мекунад. Пеш аз мубодилаи суроғаи он танзимоти бозиро баррасӣ кунед.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Барои конфигуратсияи иҷлосия ва оғози сервер аз шурӯъкунандаи сервер истифода баред. Пеш аз бастани он ҷаласаро дар пуштибонӣ қатъ кунед.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Пеш аз оғози таҳрир server.cfg. Readme-Server.txt-ро барои маҳдудиятҳои сервер ва файлҳои зери ServerConfig-ро барои танзимоти бозӣ санҷед.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Пеш аз баргузории барнома SERVER_HOSTING_AGREEMENT.txt-ро хонед. Хизматрасонии махсус ҳангоми оғози бозӣ аз шиносномаи асосии Steam истифода мебарад.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix бевосита dedicated_server.exe-ро оғоз мекунад. Пеш аз мубодилаи маълумоти пайвастшавӣ танзимоти консолаи сервер ва бозиро санҷед.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Сервер дар режими ҷомеа оғоз меёбад. Файлҳои game_server_config JSON-ро дар Bin.Release.Dedicated барои иҷлосияе, ки ба нақша гирифтаед, баррасӣ кунед.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Таҳсилоти серверро баррасӣ кунед ва пас аз оғози аввал ҷойгиршавии худро захира кунед. Агар маълумот берун аз каталоги насбшуда бошад, маълумоти берунӣро алоҳида захира кунед.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Пеш аз баргузор кардани барнома serverconfig.txt-ро дида бароед. Бозичаро санҷед, файлро интиқол диҳед ва дар он файл порти пурсиши Steam ҷойгир кунед.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Аввалин оғоз Configs\WorldConfig.ini-ро ташкил медиҳад. Интизор кунед, ки ишоракунӣ анҷом ёбад, серверро қатъ кунед ва пас пеш аз хостинги файл онро таҳрир кунед.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Бо суратҳисоби соҳиби Starbound ба Steam ворид шавед. Як бор оғоз кунед, қатъ кунед, пас storage\starbound_server.config-ро баррасӣ кунед. Пеш аз мубодилаи сервер маҳдудиятҳои дастрасӣ ва ҳисобҳои бозигаронро дар он ҷойгир кунед.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste дар оғози аввал ҷаҳони пешбинишударо эҷод мекунад. Пайваст кардани пайвастшавӣ бо шаҳодатномаи баста аз консолаи серверро истифода баред. Истифодабарандагони маҳаллӣ метавонанд пароли пайвастшавӣро бинанд, агар онро дар опсияҳои оғози кор дохил кунед.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat барои режими сервер ва режими бозӣ пешниҳод карда шуд. Ҳарду фармоишро дар тирезаи сервер пур кунед. Пас аз баромадани сервер, тирезаро пӯшед.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Баррасии options.ini дар Community-Server-Build. Сервери таъминшуда дар порти TCP 58778 гӯш мекунад. Тафсилоти алоқаро танҳо бо бозингарони боэътимод мубодила кунед.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Пеш аз оғози кор ба танзими ҷаҳони settings.json назар гиред. Synix ҳангоми иваз кардани номи сервер, парол, порт ё маҳдудияти плеер танзимоти ҷаҳони насбшударо нигоҳ медорад.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Бо истифода аз асбобҳои сервери пешниҳодшуда минтақаро танзим кунед. Пеш аз мубодилаи минтақа танзимоти дастрасӣ ва талаботи шабакаро баррасӣ кунед.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Як бор оғоз кунед, баъд бас кунед. Барои тайёр кардани Saved\Config\WindowsServer\Game.ini ба SNM2020\Content\Docs\Dedicated-Server-README.txt пайравӣ кунед. Истиноди соҳиби Steam-ро танзим кунед ва номи сервери иҷозатдиҳандаро истифода баред.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Пеш аз ҷойгиркунӣ ҷойгоҳи захира ва харитаро дар dedicated_server_config.json интихоб кунед. Танзимоти нусхабардорӣ ва сайёраро дар dedicated_server_attributes.txt баррасӣ кунед.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Пас аз оғози аввал танзимоти сервер ва хатсайрро баррасӣ кунед. Асбоби Steam сервери Windows-ро зери TheBus\Binaries\Win64 оғоз мекунад.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Таърифи пешбинишуда LAN аст. server.cfg-ро пас аз оғози аввалин баррасӣ кунед ва пеш аз иҷозат додани плеерҳои интернетӣ парол муқаррар кунед.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Барои партобкунандаи Windows PowerShell лозим аст. README.en.md-ро баррасӣ кунед ва пеш аз ҷойгиркунӣ муҳити муҳитро танзим кунед. Файли example.env танҳо барои истинод аст.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix сервери махсусро бо сервери Steam ва имконоти сабт оғоз мекунад. Рӯйхати серверро барои маълумоти пайвастшавӣ санҷед.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix моди TTT-ро дар ҳолати консол оғоз мекунад. Пеш аз ҷойгиркунӣ ttt\server.cfg ва гардиши харитаро баррасӣ кунед.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Пеш аз баргузор намудани барнома README_server.txt-ро баррасӣ кунед. Порти пурсидашуда = Порти бозӣ + 1. Ҳардуро барои ҳар як ҳолат озод гузоред.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Бо суратҳисоби соҳиби Ultimate Poker ба Steam ворид шавед. Танзимоти ҷадвал ва дастрасии худро дар UP Server танзим кунед. Пеш аз даъват кардани бозигарон маълумоти пайвастшавиро дар равзанаи он тасдиқ кунед.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Дар байни барқароркунӣ ҳамон роҳи наҷот ва сенарияро нигоҳ доред. Баррасии талаботи README барои Steam тақсимшавандаи пешниҳодшуда. Бозиҳои бозиҳо бо пайвастшавии Steam истифода мешаванд.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Пас аз оғози аввал сабти сервер ва танзимоти бозиро санҷед. Дастрасӣро дар файлҳои сервери бозӣ танзим кунед.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Дар ин профил Windows Vengeance Reboot иҷрошаванда аз воситаи сервери махсус истифода бурда мешавад. Пеш аз ҷойгиркунӣ танзимоти серверро санҷед.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Пеш аз ҷойгиркунӣ playlist.txt-ро таҳрир кунед ва manual.txt-ро баррасӣ кунед. Пешнавишти пешакӣ Steam ба ботҳо имкон медиҳад.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Файлҳои serverprefs-и насбшударо дида бароед ва ҷаҳонро дар консолаи сервер интихоб кунед. Барои оғози минбаъда аз ҳамон афзалиятҳои сервер истифода баред.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Пеш аз оғози он дар Synix сервери махсусро барои танзими WildOmissionServerConfigurator.exe истифода баред.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Барои интихоб ва танзими ҷаҳон аз тирезаи сервери махсус истифода баред. Пеш аз он ки онро мубодила кунед, танзимоти шабакаро барои ҷаҳони интихобшуда тасдиқ кунед.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Пеш аз мубодилаи маълумоти пайвастшавӣ, танзимотҳо ва имконоти дастрасӣ, ки Zector7Server пешниҳод мекунад,ро баррасӣ кунед.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ин нусхаи GoldSrc аст. Пеш аз оғози кор zp\server.cfg-ро санҷед ва харитаҳои дар зери zp\maps насбшударо истифода баред.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Баррасии ZSGO\Content\DedicatedServer\ServerConfig.json. Барои бозӣ ва портҳои пурсиши Steam арзишҳои гуногунро истифода баред.</value></data>
 </root>

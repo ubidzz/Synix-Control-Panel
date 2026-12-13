@@ -6034,6 +6034,7 @@ Synix വീണ്ടും തുറക്കുന്നില്ലെങ്�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam ലോഗിൻ റദ്ദാക്കുകയോ നിരസിക്കുകയോ ചെയ്തു, അല്ലെങ്കിൽ സ്ഥിരീകരിച്ച ഇൻസ്റ്റാളേഷൻ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam പിശക്ഃ ആപ്പ് ഐഡി കണ്ടെത്തിയില്ല, സബ്സ്ക്രിപ്ഷൻ ഇല്ല, അല്ലെങ്കിൽ SteamCMD ഒരു പരാജയം റിപ്പോർട്ട് ചെയ്തു.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix എൻട്രി എഡിറ്റുചെയ്യുന്നതി�
 കളിക്കാർക്ക് ചേരാൻ കഴിയുന്നില്ലെങ്കിൽ
 പതിപ്പ്, ഗെയിം/ലോഡർ പതിപ്പുകൾ, ആവശ്യമായ മോഡുകൾ, തിരഞ്ഞെടുത്ത പതിപ്പിന്റെ യഥാർത്ഥ പോർട്ട്/പ്രോട്ടോക്കോൾ എന്നിവ പരിശോധിക്കുക. നേരത്തെ പുറത്തുകടക്കാൻ, ഗെയിം ലോഗ് പരിശോധിച്ച് അനുയോജ്യത, റൺ ടൈം, മെമ്മറി, അല്ലെങ്കിൽ ആശ്രിതത്വം എന്നിവയിലെ പിശകുകൾ കണ്ടെത്തുക.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON സെർവറിൽ game.mods GUID എൻട്രികൾ ഉപയോഗിക്കുക. പ്രാദേശിക -addons/-addonsDir പരിശോധന ഒരു പ്രത്യേക ഹോസ്റ്റിംഗ് മോഡാണ്, Steam വർക്ക്ഷോപ്പ് ഐഡി ഇൻസ്റ്റാളേഷൻ അല്ല.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
 
 1. സെർവർ പൂർണമായും ആരംഭിക്കുക, അത് അടയ്ക്കുക, തുടർന്ന് നിങ്ങളുടെ സെർവർ ക്രമീകരണങ്ങൾ ക്രമീകരിക്കുക!
 
-2. റെജിമെന്റിന്റെ ഓപ്ഷനുകൾ, ഗെയിം മോഡുകൾ, അഡ്മിനിസ്ട്രേറ്റർ ഐഡി എന്നിവ ക്രമീകരിക്കുന്നതിന് 'serverConfig_Core.txt' മാറ്റുക.
+2. റെജിമെന്റിന്റെ ഓപ്ഷനുകൾ, ഗെയിം മോഡുകൾ, അഡ്മിനിസ്ട്രേറ്റർ ഐഡി എന്നിവ ക്രമീകരിക്കുന്നതിന് 'serverconfig_default.txt' മാറ്റുക.
 
 3. ഔദ്യോഗിക രേഖകൾഃ https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ന് "{0}" അടങ്ങിയ ഒരു വിഷയം കണ്ടെത്താനായില്ല.
@@ -11910,13 +11911,13 @@ Synix എൻട്രി എഡിറ്റുചെയ്യുന്നതി�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ലേഖനം</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ഓപ്ഷനുകളും ബാഹ്യ സ്ക്രിപ്റ്റുകളും സമാരംഭിക്കുക</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>ആവശ്യമില്ല</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
 
-1. 'Settings.xml' ഔട്ട്പുട്ട് ചെയ്യുന്നതിന് ഒരിക്കൽ സെർവർ ആരംഭിക്കുക, തുടർന്ന് അത് അടയ്ക്കുക.
+1. CryoFall-ന് വേണ്ടി 64-bit .NET 6 റൺ ടൈം ഇൻസ്റ്റാൾ ചെയ്യുക, ഒരിക്കൽ സെർവർ ആരംഭിക്കുക, പിന്നെ അത് ഓഫ് ചെയ്യുക.
 
-2. ഗെയിം സെർവർ നിയമങ്ങളും സംരക്ഷണ മൂല്യങ്ങളും ഇഷ്ടാനുസൃതമാക്കുന്നതിന് XML പ്രമാണം എഡിറ്റുചെയ്യുക.
+2. സെർവറും അതിന്റെ ഓപ്പറേറ്റർമാരും ക്രമീകരിക്കാനായി 'Data\SettingsServer.xml' എഡിറ്റുചെയ്യുക.
 
-3. ഔദ്യോഗിക രേഖകൾഃ https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ഔദ്യോഗിക രേഖകൾഃ https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix മോട്ടോർ റിപ്പോർട്ട് ചെയ്ത നിലവിലെ അവസ്ഥ</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
 
@@ -12133,11 +12134,11 @@ Modrinth ഡൌൺലോഡുകൾ ഹാഷ് ചെക്ക് ചെയ�
 Java, മെമ്മറി, ആശ്രിതത്വം, പോർട്ട്, ലോകം, ടൈക്ക് ടൈം പ്രശ്നങ്ങൾ എന്നിവയെ കുറിച്ചുള്ള സമീപകാല ലോഗ്, ക്രാഷ് റിപ്പോർട്ടുകൾ ഡയഗ്നോസ്റ്റിക്സ് വായിക്കുന്നു. സെർവർ ആരോഗ്യമുള്ളതാണെന്ന് തെളിയിക്കാന് പറ്റാത്ത ഒരു മാതൃകയുമില്ല. പ്രകടനം റിസോഴ്സ് മോണിറ്റർ തുറക്കുന്നു; CPU, RAM അളവുകൾ ഗെയിം ടിക്ക് പ്രൊഫൈലിംഗിന് പകരമല്ല.
 
 ഷെഡ്യൂളുകൾ Synix ന്റെ നിലവിലുള്ള പുനരാരംഭനവും പരിപാലന ക്രമീകരണങ്ങളും തുറക്കുന്നു. ആവശ്യമുള്ള ദിവസം, സമയം, കളിക്കാരന്റെ കാത്തിരിപ്പ് പെരുമാറ്റം, ബാക്കപ്പ്, അപ്ഡേറ്റ് ഓപ്ഷനുകൾ എന്നിവ തിരഞ്ഞെടുക്കുക, തുടർന്ന് അവലോകനം ചെയ്ത് സംരക്ഷിക്കുക. വർക്ക് സ്പേസ് രണ്ടാമത്തെ ഷെഡ്യൂളർ സൃഷ്ടിക്കുകയോ നിങ്ങളുടെ ഷെഡ്യൂൾ സ്വപ്രേരിതമായി മാറ്റുകയോ ചെയ്യുന്നില്ല.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
 
-1. സെർവർ ഒരു പ്രാവശ്യം പ്രവർത്തിപ്പിച്ച് 'ServerConfig.json' സൃഷ്ടിക്കുക, എന്നിട്ട് അത് ഓഫ് ചെയ്യുക.
+1. 'SFS2X\config\server.xml' ലെ TCP ഉം UDP ഉം പോർട്ടുകൾ പരിശോധിക്കുക.
 
-2. കുല നിയമങ്ങളും ദ്വീപ് തരങ്ങളും നിർവചിക്കാനായി JSON ഫയൽ അപ്ഡേറ്റ് ചെയ്യുക.
+2. Synix 'SFS2X\oor-server.bat' വഴി Java സെർവർ ആരംഭിക്കുന്നു.
 
 3. ഔദ്യോഗിക രേഖകൾഃ https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java ൽ, Synix സെലക്ടറുകളിൽ നിന്ന�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>ഈ സെർവർ പതിപ്പിനായി ഒരു അനുയോജ്യമായ Metamod:Source, SourceMod ബിൽഡ് ആവശ്യമാണ്. .smx പ്ലഗിന്നുകൾ സമന്വയം/അഡോണുകൾ/സോഴ്സ് മോഡ്/പ്ലഗിനുകളിലേക്ക് പോകുന്നു; അനുബന്ധ പരിഭാഷകൾ, ഗെയിം ഡാറ്റ, വിപുലീകരണങ്ങൾ എന്നിവയുടെ രേഖാമൂലമുള്ള ഫോൾഡറുകൾ സൂക്ഷിക്കുന്നു.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory മോഡ് ലോഡർ സെർവർ മോഡുകൾ</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>മൾട്ടിപ്ലെയർ മോഡ് പിന്തുണയും മോഡ് മാനേജറും ഡവലപ്പർ രേഖപ്പെടുത്തുന്നു. ബിൽഡ് 41, ബിൽഡ് 42 മോഡുകൾ പരസ്പരം മാറ്റാനാവില്ല; മോഡ് ഐഡന്റിഫയറുകളും ആശ്രിതത്വങ്ങളും ലോഡ് ഓർഡറും ഡെഡിക്കേറ്റഡ് സെർവർ സജ്ജീകരണവും ഇൻസ്റ്റാൾ ചെയ്ത ബിൽഡിന് യോജിച്ചിരിക്കണം. അസ്ഥിരമായ മുന്നറിയിപ്പുകൾ അവലോകനം ചെയ്ത് മാറ്റങ്ങൾ വരുത്തുന്നതിന് മുമ്പ് ലോകത്തെ പിന്തുണയ്ക്കുക.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>വിമർശനാത്മക സജ്ജീകരണം ആവശ്യമാണ്ഃ
 
 1. സെർവർ പൂർണമായും ആരംഭിക്കുക, അത് അടയ്ക്കുക, തുടർന്ന് നിങ്ങളുടെ സെർവർ ക്രമീകരണങ്ങൾ ക്രമീകരിക്കുക!
 
-2. 'Game.ini' പരിഷ്കരിക്കുക, അങ്ങനെ മേഖലാ നിയമങ്ങൾ സ്ഥാപിക്കുകയും ആക്സസ് നിയന്ത്രണങ്ങൾ സുരക്ഷിതമാക്കുകയും ചെയ്യാം.
+2. 'DedicatedServerConfig.cfg' പരിശോധിച്ച് ഹോസ്റ്റിംഗിന് മുമ്പ് സ്ഥിരസ്ഥിതി പാസ്വേഡ് മാറ്റുക.
 
 3. ഔദ്യോഗിക രേഖകൾഃ https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>സെർവർ മോഡ് പാക്കേജുകൾ</value></data>
@@ -14401,4 +14402,92 @@ Synix തുറന്നോ ചെറുതാക്കുകയോ ചെയ്
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>വിദൂര ആക്സസ് ജോടിയാക്കൽ കൈമാറ്റം ചെയ്യുന്നില്ല. വിദൂര ആക്സസ് ഉപയോഗിക്കുകയാണെങ്കിൽ, Synix പുനഃസ്ഥാപിച്ച ശേഷം manager.synix.info എന്ന താളിലെ നിങ്ങളുടെ അക്കൌണ്ടുമായി പുതിയ കമ്പ്യൂട്ടർ ജോടിയാക്കുക.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>സെർവർ മോഡുകളുടെ പിന്തുണ ഈ പതിപ്പിൽ സ്ഥിരീകരിച്ചിട്ടില്ല. ഒരു ഫോൾഡർ തിരഞ്ഞെടുക്കുന്നതിനു മുമ്പ് മോഡ് രചയിതാവിന്റെ സമർപ്പിത സെർവർ നിർദ്ദേശങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound ലെ മോഡ് പാക്കേജുകൾ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>അനുയോജ്യമായ .pak ഫയലുകൾ സമർപ്പിത സെർവറിന്റെ mods ഫോൾഡറിലേക്ക് നേരിട്ട് ഇടുക. അദ്വിതീയ ഫയൽനാമങ്ങള് ഉപയോഗിക്കുക, സെര് വറും കളിക്കാരും അനുയോജ്യമായ പതിപ്പുകളില് സൂക്ഷിക്കുക.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod ഉം CounterStrikeSharp ഉം അനുയോജ്യമായ ബിൽഡുകൾ game/csgo/addons ൽ ഇൻസ്റ്റാൾ ചെയ്യുക. ആശ്രിതത്വങ്ങൾക്കും സെർവർ പുനരാരംഭിക്കുന്നതിനും പ്ലഗിൻ രചയിതാവിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുക.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>സെർവർ പരിഷ്കരണ പായ്ക്കുകൾ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir ഉപയോഗിച്ച് പാക്കേജ് ഫോള്‍ഡറുകളുടെ മാതൃ ഡയറക്ടറി തിരഞ്ഞെടുക്കുക, പാക്കേജ് മാനിഫെസ്റ്റ് ഐഡികള്‍ --enable-mods-ലേക്കു് കൈമാറുക. ഒരു പാക്കേജ് പ്രവർത്തനക്ഷമമാക്കുന്നതിന് മുമ്പ് സേവ് അനുയോജ്യത പരിശോധിക്കുക.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ഉപകരണം AceSquaredDedicated.exe നെ നേരിട്ട് ആരംഭിക്കുന്നു. ഒരു കണക്ഷൻ പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് സെര് ർ ്റെ സ്വന്തം ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>ആദ്യ വിക്ഷേപണം Server Config.ini സൃഷ്ടിക്കുന്നു. റിലേ മാറ്റുന്നതിനും അവിടെ ആക്സസ് ചെയ്യുന്നതിനും സെർവർ തടയുക. നിങ്ങളുടെ ചേരാനുള്ള കോഡ് കൺസോളിൽ പരിശോധിക്കുക.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>ആരംഭിക്കുന്നതിനുമുമ്പ് StartServer.bat ഉം നിങ്ങളുടെ സെർവർ ക്രമീകരണങ്ങളും പരിശോധിക്കുക. ലോഞ്ചര് പ്രസാധകന്റെ ഓൺലൈൻ സേവന ക്രമീകരണങ്ങൾ ലോഡ് ചെയ്യുന്നു.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. ട്രാക്കുകൾ, കാറുകൾ, നെറ്റ്വർക്ക് ക്രമീകരണങ്ങൾ, സെഷൻ നിയമങ്ങൾ എന്നിവ തിരഞ്ഞെടുക്കുന്നതിന് നൽകിയ സെർവർ ലോഞ്ചർ ഉപയോഗിക്കുക. ലോഞ്ചറിൽ സെഷനുകൾ ആരംഭിക്കുക, നിർത്തുക.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>അവലോകനം AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. ഹോസ്റ്റിംഗിന് മുമ്പ് പാസ്വേഡ്, ശേഷി, അഡ്മിനിസ്ട്രേറ്റർ Steam ഐഡി എന്നിവ ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ആരംഭിക്കുന്നതിന് മുമ്പ് സെർവർ ഫയലുകളില് അടങ്ങിയിരിക്കുന്ന ഡീസ്ചൈംബ്ലിംഗ് അറിയിപ്പ് വായിക്കുക. കളിക്കാരെ ക്ഷണിക്കുന്നതിന് മുമ്പ് സെര് ർ ക്രമീകരണങ്ങൾ പരിശോധിച്ച് ലൊക്കേഷൻ സംരക്ഷിക്കുക.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>പ്രവേശനവും നെറ്റ് വർക്കിംഗും നിയന്ത്രിക്കുന്നതിന് സമർപ്പിത സെർവറിന്റെ സ്വന്തം ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക. കണക്ഷന് വിശദാംശങ്ങള് ക്ക് വേണ്ടി അതിന്റെ കൺസോളില് പരിശോധിക്കുക.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>സെർവറിന്റെ പേരും വിവരണവും കാണാനായി Birthright\Saved\Config\WindowsServer\Game.ini പരിശോധിക്കുക. സെർവർ അതിന്റെ നെറ്റ്വർക്ക് ക്രമീകരണങ്ങൾ നിയന്ത്രിക്കുന്നു.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>ആദ്യ പ്രാരംഭത്തിനു ശേഷം സെർവർ നിർത്തുക. BRICK_2\Saved\BrickServer.json ൽ അഡ്മിനിസ്ട്രേറ്ററുകളും ലോക ക്രമീകരണങ്ങളും ക്രമീകരിക്കുക. അതേ ഫോൾഡറിൽ SERVER_SETTINGS.txt പരിശോധിക്കുക.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>നിങ്ങളുടെ Brickadia അക്കൌണ്ടിൽ ഒരു സമർപ്പിത സെർവർ ഹോസ്റ്റിംഗ് ടോക്കൺ സൃഷ്ടിക്കുക. അത് സ്വകാര്യമായി സൂക്ഷിക്കുക. ഓരോ സന്ദർഭത്തിലും ഒരു പ്രത്യേക ടോക്കൺ ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>അത് നിലവിലില്ലെങ്കിൽ ServerSettingsExample.ini മുതൽ CURE2\Saved\Config\WindowsServer\ServerSettings.ini വരെയുള്ള കോപ്പി. മാപ്പ് റൊട്ടേഷൻ, ബോട്ടുകൾ, ഓട്ടോമാറ്റിക് അപ്ഡേറ്റുകൾ എന്നിവ പരിശോധിക്കുക.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ഈ പ്രൊഫൈല് ഒരു പബ്ലിക് CS2 സെര് ർ ആണ്. പൂർണ്ണമായ App 730 ഡൌൺലോഡിന് ഇടം അനുവദിക്കുക, ഈ സന്ദർഭത്തിനായി ഒരു പ്രത്യേക Steam Game Server Login Token സൃഷ്ടിക്കുക. ടോക്കൺ സ്വകാര്യമായി സൂക്ഷിക്കുക.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall ൽ ആവശ്യമായ 64-bit .NET 6 റൺ ടൈം ഇൻസ്റ്റാൾ ചെയ്യുക. ആദ്യ വിക്ഷേപണത്തിനു ശേഷം Data\SettingsServer.xml ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ഇൻസ്റ്റാൾ ചെയ്ത് വിക്ഷേപണത്തിന് മുമ്പ് വിതരണം ചെയ്ത start.bat പരിശോധിക്കുക. അത് npm install ആണ് പിന്തുടരുന്നത് npm start ആണ് പിന്തുടരുന്നത് പുറത്ത് ഒരു കമാൻഡ് വിൻഡോ തുറന്നിരിക്കുന്നു. ഹോസ്റ്റിംഗിന് മുമ്പ് settings.json ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>കളിക്കാരെ ക്ഷണിക്കുന്നതിനു മുമ്പ് സമർപ്പിത സെർവർ കോൺഫിഗറേഷൻ പരിശോധിക്കുക. UDP 7777 ഉം 7778 ഉം ആണ് സ്ഥിരസ്ഥിതി കണക്ഷൻ ഉപയോഗിക്കുന്നത്.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ഹോസ്റ്റിംഗിന് മുമ്പ് സെർവർ ഐഡി, മേഖല, സംരക്ഷിച്ച ക്രമീകരണങ്ങൾ എന്നിവ പരിശോധിക്കുക. ഒന്നിലധികം സന്ദര് ഭങ്ങള് ഹോസ്റ്റുചെയ്യുകയാണെങ്കിൽ സെര് ർ ഐഡി മാറ്റുക.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>വിതരണം ചെയ്ത Start Dedicated Server.bat പരിശോധിക്കുകയും ഉപയോഗിക്കുന്നതിന് മുമ്പ് അതിന്റെ ലോഞ്ച് ക്രമീകരണങ്ങൾ ക്രമീകരിക്കുകയും ചെയ്യുക. Synix-ലെ സ്റ്റാർട്ടപ്പ് വാദങ്ങളിൽ ഓൺലൈൻ സർവീസ് ക്രെഡൻഷ്യലുകൾ ഇടരുത്.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt പരിശോധിച്ച് നൽകിയ ഉദാഹരണം ഉപയോഗിച്ച് സെർവർ ക്രമീകരിക്കുക. ഗെയിം സ്വന്തം നെറ്റ്വർക്ക് ക്രമീകരണങ്ങൾ നിയന്ത്രിക്കുന്നു.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>ServerData എന്ന ഫോൾഡറിലെ Synix എന്ന ലോകമാണ് Synix ഉപയോഗിക്കുന്നത്. സെർവർ കളിക്കാർക്ക് തുറക്കുന്നതിന് മുമ്പ് ServerData\appsettings.json-ലും ServerData\Worlds\Synix-ലെ ലോക ക്രമീകരണങ്ങളും അവലോകനം ചെയ്യുക.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md ൽ വിവരിച്ച സെർവർ ക്രമീകരണങ്ങളും ബിൽറ്റ്-ഇൻ സ്റ്റാറ്റസ് API ഉം അവലോകനം ചെയ്യുക. സ്റ്റാറ്റസ് എൻഡ് പോയിന്റ് 3000 പോർട്ട് ഉപയോഗിക്കുന്നു.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ലോജിംഗ് പ്രവർത്തനക്ഷമമാക്കിയതു കൊണ്ട് GrappleServer ആരംഭിക്കുന്നു. പ്രവേശനത്തിനും നെറ്റ് വർക്കിംഗിനും വേണ്ടി സെർവറിന്റെ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam പ്രീസെറ്റ് Dropzone ന് Wetlands ന് ആരംഭിക്കുന്നു. ഗെയിം മോഡ്, ബോട്ട് എണ്ണം, പൊരുത്ത ക്രമീകരണങ്ങൾ എന്നിവ അവലോകനം ചെയ്യുന്നതിന് നൽകിയ സെർവർ ഡോക്യുമെന്റേഷൻ ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>ആരംഭിക്കുന്നതിന് മുമ്പ് ServerConfig.ini പരിശോധിക്കുക. Synix വിതരണം ചെയ്ത കോൺഫിഗറേഷനുമായി ServerMap വിതരണം ചെയ്യുന്നു.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ഗെയിം, Steam, ക്വറി പോർട്ടുകൾ എന്നിവയുടെ റഫറൻസായി ഉപയോഗിക്കുക. ഹോസ്റ്റിംഗിന് മുമ്പ് നിങ്ങളുടെ സ്വന്തം സെർവർ ക്രമീകരണങ്ങൾ എഡിറ്റുചെയ്യുക.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>ആദ്യ വിക്ഷേപണം server.yaml സൃഷ്ടിക്കുന്നു. ഫയല് എഡിറ്റുചെയ്യുന്നതിനു മുമ്പ് സെര് ർവര് തടയുക. server.example.yaml ഉപയോഗിക്കുക ഒരു റഫറൻസായി ആക്സസ് നിയന്ത്രണങ്ങളും നെറ്റ്വർക്ക് ക്രമീകരണങ്ങളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. ഹോസ്റ്റിംഗിന് മുമ്പ് നൽകിയിരിക്കുന്ന സെർവർ പാക്കേജിലെ പേരും പോർട്ടും പാസ്വേഡും പൊതുവായ ദൃശ്യപരതയും പരിശോധിക്കുക.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ഈ പ്രൊഫൈല് zamnhlmp മോഡ് ഉപയോഗിച്ച് GoldSrc സെര് വര് ആരംഭിക്കുന്നു. ഹോസ്റ്റിംഗിന് മുമ്പ് മോഡ് ക്രമീകരണങ്ങളും ഇൻസ്റ്റാൾ ചെയ്ത മാപ്പുകളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. Synix Warfare4Server തുടങ്ങുന്നു Steam ലോഗ് ഓപ്ഷനുമായി. പ്രവേശനവും നെറ്റ് വർക്കിംഗും ക്രമീകരിക്കുന്നതിന് സമർപ്പിത സെർവർ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ഒരിക്കൽ ആരംഭിക്കുക, സെർവർ നിർത്തുക, പിന്നെ InfiniteRails_Data\config.txt എഡിറ്റുചെയ്യുക. ഒരു ശൂന്യമായ whitelist.txt എല്ലാവരെയും ചേരാൻ അനുവദിക്കുന്നു.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ഇത് EpicCity മാപ്പിന്റെ തുടക്കമാണ്. നിങ്ങളുടെ സെര് ർ പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് ശ്രവിക്കുക പോര് ട്ട്, പ്ലേയര് പരിധി, സെര് ര് ർ നാമം എന്നിവ പരിശോധിക്കുക.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>ബണ്ടിൽഡ് സെർവർ മാനേജർ അല്ലെങ്കിൽ സെർവർ സ് --init-config ഓപ്ഷനിലൂടെ server-config.json സൃഷ്ടിക്കുക. ആരംഭിക്കുന്നതിന് മുമ്പ് കോൺഫിഗറേഷൻ പരിശോധിക്കുക. ഡയറക്ടറി സർവീസ് ക്രെഡൻഷ്യലുകൾ സ്റ്റാർട്ട് അപ്പ് ആർഗ്യുമെന്റുകളിൽ ഇടരുത്.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions ലെ ഇൻസ്റ്റലേഷൻ ഗൈഡ് പിന്തുടരുക, ഹോസ്റ്റിംഗിന് മുമ്പ് JsonData\ServerInfo.json പരിശോധിക്കുക. Windows ബിൽഡിന് വേണ്ടിയുള്ള .NET ആവശ്യകതകൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>അവലോകനം KoA\Saved\Config\WindowsServer\GameExample.ini. സെഷന് റെ പേരും പേരും സ്വകാര്യ പാസ്വേഡുകളും Game.ini ൽ ഹോസ്റ്റിംഗിന് മുമ്പ് സജ്ജമാക്കുക.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. നിങ്ങളുടെ ഷാർഡ് സമർപ്പിത സെർവർ ലോഞ്ചറിൽ ക്രമീകരിക്കുക. ലോഞ്ചർ ഉപയോഗിച്ച് ഷാർഡ് ആരംഭിക്കുക, നിർത്തുക.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg അല്ലെങ്കിൽ server.drift-example.cfg server.cfg ലേക്ക് കോപ്പി ചെയ്ത് തുടങ്ങുന്നതിനു മുമ്പ് എഡിറ്റുചെയ്യുക. സെർവർ Steam റിലേ ഉപയോഗിക്കുന്നു. പോർട്ട് ഫോർവേഡ് ചെയ്യേണ്ട ആവശ്യമില്ല.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>നൽകിയ DeathMatch പ്രീസെറ്റ് DM-Mars ഉം DedicatedServer2 കോൺഫിഗറേഷൻ ഡയറക്ടറിയും ഉപയോഗിക്കുന്നു. തുടങ്ങുന്നതിനു മുമ്പ് Steam ഉം ഗെയിം പോർട്ടുകളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ഈ പ്രൊഫൈലിന് ഇന്റററാക്ടീവ് മോഡ് ആവശ്യമാണ്. ഇന്റററാക്ടീവ് മോഡിൽ DirectPlay, ഒറ്റത്തവണ AllSrv രജിസ്ട്രേഷൻ എന്നിവയ്ക്കായി README_SERVER.txt പിന്തുടരുക. ആദ്യം Allegiance Windows സേവനം നിർത്തുക. Synix ഈ സേവനം ഇൻസ്റ്റാൾ ചെയ്യുന്നില്ല, നിയന്ത്രിക്കുന്നില്ല.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ഇത് Mansion ൽ 4v4 Hunt പ്രീസെറ്റ് ആരംഭിക്കുന്നു. ലോഞ്ച് ഓപ്ഷനുകൾ മാറ്റുമ്പോള് വിതരണം ചെയ്ത start_server.bat നെതിരായ മേഖലയും ഗെയിം നിയമങ്ങളും അവലോകനം ചെയ്യുക.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>തലയില്ലാത്ത സെർവർ, ഡീഫോൾട്ട് ആയി നൽകിയിരിക്കുന്ന Dedicated Server.bat പോർട്ട് ഉപയോഗിക്കുന്നു. ഹോസ്റ്റിന് മുമ്പ് സെര് ർ ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ആൽഫ ഡൌൺലോഡിൽ Windows സെർവർ എക്സിക്യൂട്ടബിൾ ഉപയോഗിക്കുന്നു. സെര് ർ ഔട്ട്പുട്ട് അവലോകനം ചെയ്ത് ഹോസ്റ്റിംഗിന് മുമ്പ് ആവശ്യമായ ബാക്കെൻഡ് സജ്ജീകരണം പൂർത്തിയാക്കുക.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. സെർവർ നൽകിയ ക്രമീകരണങ്ങളിലൂടെ ക്രമീകരിക്കുക. കളിക്കാരെ കണക്റ്റുചെയ്യുന്നതിന് മുമ്പ് തിരഞ്ഞെടുത്ത ഗെയിം മോഡും നെറ്റ്വർക്ക് ക്രമീകരണങ്ങളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>അവലോകനം SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. പിന്തുണയ്ക്കുന്ന ക്രമീകരണങ്ങൾക്കായി Outerstellar_ServerOverrides_Help.txt കാണുക.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. സെർവർ ഫയലുകളിൽ ServerInfo.ini ഉം ServerConfiguration.ini ഉം പരിശോധിക്കുക. ആരംഭിക്കുന്നതിനുമുമ്പ് നെറ്റ്വർക്ക് ക്രമീകരണങ്ങൾ ക്രമീകരിക്കുകയും അവിടെ പ്രവേശിക്കുകയും ചെയ്യുക.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. ഹോസ്റ്റിംഗിന് മുമ്പ് സമർപ്പിത സെർവർ ക്രമീകരണങ്ങളും നെറ്റ്വർക്ക് കോൺഫിഗറേഷനും പരിശോധിക്കുക. Windows ലോഞ്ച് കമാൻഡ് Steam സെർവർ ടൂളില് നിന്നാണ് വന്നത്.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat ൽ പേരിട്ടിരിക്കുന്ന Windows ബൈനറി ലോഞ്ച് ചെയ്യുന്നു. ആദ്യ റണ്ണിനു ശേഷം RemSurvival\Saved\Config\WindowsServer പരിശോധിക്കുക.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>ആദ്യം Renown_Combat\Saved\Config\WindowsServer\Engine.ini തയ്യാറാക്കുക. പ്രസാധകന്റെ സമർപ്പിത സെർവർ EpicOnlineServices ക്രമീകരണങ്ങൾ ഉപയോഗിച്ച്. ആ മൂല്യങ്ങള് രഹസ്യമായി സൂക്ഷിക്കുക. വെവ്വേറെ ബീക്കണും RCON പോർട്ടും പരിശോധിക്കുക.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 റൺ ടൈം ഇൻസ്റ്റാൾ ചെയ്യുക. config.json ൽ AutoStartWorldName ഒരു നിലവിലുള്ള ലോകത്തിലേക്ക് സജ്ജമാക്കുക അല്ലെങ്കിൽ AutoCreateAndLoadWorld ക്രമീകരിക്കുക. ലോകം മാറുന്നതിനു മുമ്പ് ഒരു ബാക്കപ്പ് സൂക്ഷിക്കുക.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix തലയില്ലാത്ത സെർവർ ആരംഭിക്കുന്നു. അതിന്റെ വിലാസം പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് ഗെയിം ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>സെഷൻ ക്രമീകരിക്കാനും സെർവർ ആരംഭിക്കാനും നൽകിയ സെർവർ ലോഞ്ചർ ഉപയോഗിക്കുക. ലോഞ്ചറിലെ സെഷൻ അടയ്ക്കുന്നതിനു മുമ്പ് അത് നിർത്തുക.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ആരംഭിക്കുന്നതിന് മുമ്പ് server.cfg എഡിറ്റ് ചെയ്യുക. സെർവർ പരിധിക്ക് വേണ്ടി Readme-Server.txt പരിശോധിക്കുക, ഗെയിം ക്രമീകരണങ്ങൾക്കായി ServerConfig ലെ ഫയലുകൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ഹോസ്റ്റിംഗിന് മുമ്പ് SERVER_HOSTING_AGREEMENT.txt വായിക്കുക. ഡെഡിക്കേറ്റഡ് സെർവർ ആരംഭിക്കുമ്പോൾ അടിസ്ഥാന ഗെയിം Steam ഐഡി ഉപയോഗിക്കുന്നു.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ൽ നിന്ന് dedicated_server.exe നേരിട്ട് തുടങ്ങുന്നു. കണക്ഷൻ വിശദാംശങ്ങള് പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് സെര് ർ കൺസോളും ഗെയിം ക്രമീകരണങ്ങളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>സെർവർ കമ്മ്യൂണിറ്റി മോഡിൽ ആരംഭിക്കുന്നു. നിങ്ങൾ നടത്താൻ ഉദ്ദേശിക്കുന്ന സെഷന് വേണ്ടി Bin.Release.Dedicated ൽ game_server_config JSON ഫയലുകൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>സെര് ർ കോൺഫിഗറേഷന് അവലോകനം ചെയ്ത് ആദ്യ ലോഞ്ചിന് ശേഷം ലൊക്കേഷന് സേവ് ചെയ്യുക. ഇൻസ്റ്റലേഷൻ ഡയറക്ടറിക്ക് പുറത്തുള്ളവയാണെങ്കിൽ ബാഹ്യ സംരക്ഷണ ഡാറ്റ പ്രത്യേകം ബാക്കപ്പ് ചെയ്യുക.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>ഹോസ്റ്റിംഗിന് മുമ്പ് serverconfig.txt-ാം നമ്പര് പരിശോധിക്കുക. ആ ഫയലിലെ ഗെയിം, ഫയൽ കൈമാറ്റം, Steam അന്വേഷണ പോർട്ടുകൾ എന്നിവ പരിശോധിക്കുക.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>ആദ്യത്തെ ആരംഭം Configs\WorldConfig.ini സൃഷ്ടിക്കുന്നു. ആരംഭം പൂർത്തിയാകുന്നതുവരെ കാത്തിരിക്കുക, സെർവർ നിർത്തുക, തുടർന്ന് ആ ഫയൽ ഹോസ്റ്റുചെയ്യുന്നതിന് മുമ്പ് എഡിറ്റുചെയ്യുക.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. ഒരു പ്രാവശ്യം തുടങ്ങുക, അവസാനിപ്പിക്കുക, പിന്നെ storage\starbound_server.config പരിശോധിക്കുക. സെര് ർ പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് ആക്സസ് നിയന്ത്രണങ്ങളും കളിക്കാരുടെ അക്കൌണ്ടുകളും അവിടെ ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ആദ്യ സ്റ്റാർട്ടിൽ സ്ഥിരസ്ഥിതി ലോകത്തെ സൃഷ്ടിക്കുന്നു. സെര് ർ കൺസോളില് നിന്നും അറ്റാച്ചുചെയ്ത സർട്ടിഫിക്കറ്റുമായി ബന്ധിപ്പിച്ചിരിക്കുന്ന ലിങ്ക് ഉപയോഗിക്കുക. പ്രാദേശിക ഉപയോക്താക്കൾ കണക്ഷൻ പാസ്വേഡ് കാണും, അത് സ്റ്റാർട്ടപ്പ് ഓപ്ഷനുകളിൽ ഉൾപ്പെടുത്തുകയാണെങ്കിൽ.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>സെർവർ മോഡിനും ഗെയിം മോഡിനും വേണ്ടി launch.bat പ്രോംപ്റ്റുകൾ നൽകി. സെര് വർ വിൻഡോയില് രണ്ടും പൂര് ണ്ണമാക്കുക. സെര് വര് പുറപ്പെടുമ്പോൾ ആ വിൻഡോ അടയ്ക്കുക.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build ൽ options.ini അവലോകനം ചെയ്യുക. വിതരണം ചെയ്ത സെർവർ TCP പോർട്ട് 58778 ൽ കേൾക്കുന്നു. വിശ്വസനീയരായ കളിക്കാരുമായി മാത്രമേ ബന്ധം സംബന്ധിച്ച വിവരങ്ങൾ പങ്കുവെക്കുകയുള്ളൂ.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ആരംഭിക്കുന്നതിന് മുമ്പ് settings.json ലെ ലോക ക്രമീകരണങ്ങൾ പരിശോധിക്കുക. സെർവർ നാമം, പാസ്വേഡ്, പോർട്ട് അല്ലെങ്കിൽ പ്ലെയർ പരിധി മാറ്റുമ്പോൾ Synix ഇൻസ്റ്റാൾ ചെയ്ത ലോക ക്രമീകരണങ്ങൾ സൂക്ഷിക്കുന്നു.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>നൽകിയിരിക്കുന്ന സെർവർ ടൂളുകൾ ഉപയോഗിച്ച് സോൺ ക്രമീകരിക്കുക. സോൺ പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് ആക്സസ് ക്രമീകരണങ്ങളും നെറ്റ്വർക്ക് ആവശ്യകതകളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ഒരിക്കൽ തുടങ്ങുക, പിന്നെ നിർത്തുക. Saved\Config\WindowsServer\Game.ini തയ്യാറാക്കാന് SNM2020\Content\Docs\Dedicated-Server-README.txt അനുസരിക്കുക. ഉടമ Steam ഐഡി ക്രമീകരിക്കുക, അനുവദനീയമായ ഒരു സെർവർ നാമം ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ഹോസ്റ്റിംഗിന് മുമ്പ് dedicated_server_config.json ൽ ഒരു സേവ് സ്ലോട്ടും മാപ്പും തിരഞ്ഞെടുക്കുക. dedicated_server_attributes.txt ലെ ബാക്കപ്പ്, പ്ലാനറ്റ് ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>ആദ്യ സ്റ്റാർട്ടപ്പിന് ശേഷം സെർവർ ക്രമീകരണങ്ങളും റൂട്ടും പരിശോധിക്കുക. Steam ഉപകരണം TheBus\Binaries\Win64 ന് കീഴിലുള്ള Windows സെർവർ ആരംഭിക്കുന്നു.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>സ്ഥിരസ്ഥിതി ദൃശ്യപരത LAN. ആദ്യ ലോഞ്ചിനു ശേഷം server.cfg പരിശോധിക്കുക. ഇന്റർനെറ്റ് പ്ലേയറുകൾ അനുവദിക്കുന്നതിന് മുമ്പ് ഒരു പാസ്വേഡ് ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows ലോഞ്ചറിന് PowerShell ആവശ്യമാണ്. README.en.md പരിശോധിച്ച് ഹോസ്റ്റിംഗിന് മുമ്പ് പരിസ്ഥിതി ക്രമീകരിക്കുക. example.env ഫയൽ ഒരു റഫറൻസിനു മാത്രമുള്ളതാണ്.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Steam സെർവറും ലോഗ് ഓപ്ഷനുകളും ഉപയോഗിച്ച് Synix സമർപ്പിത സെർവർ ആരംഭിക്കുന്നു. നിങ്ങളുടെ കണക്ഷന് റെ വിശദാംശങ്ങള് സെര് ര് ർ ലോഗ് പരിശോധിക്കുക.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix കൺസോൾ മോഡിൽ TTT മോഡ് സമാരംഭിക്കുന്നു. ഹോസ്റ്റിംഗിന് മുമ്പ് ttt\server.cfg ഉം മാപ്പ് റൊട്ടേഷനും പരിശോധിക്കുക.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ഹോസ്റ്റിംഗിന് മുമ്പ് README_server.txt പരിശോധിക്കുക. അന്വേഷണ തുറമുഖം = ഗെയിം പോർട്ട് + 1. ഓരോ കേസിലും രണ്ടും സ്വതന്ത്രമായി വിടുക.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker ഉടമസ്ഥതയിലുള്ള ഒരു അക്കൌണ്ട് ഉപയോഗിച്ച് Steam ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. UP Server ൽ നിങ്ങളുടെ ടേബിളും ആക്സസ് ക്രമീകരണങ്ങളും ക്രമീകരിക്കുക. കളിക്കാരെ ക്ഷണിക്കുന്നതിനു മുമ്പ് അവരുടെ വിൻഡോയിലെ കണക്ഷൻ വിശദാംശങ്ങള് സ്ഥിരീകരിക്കുക.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>പുനരാരംഭിക്കുമ്പോള് സമാനമായ സേവ് പാതയും സ്ക്രിപ്റ്റും നിലനിർത്തുക. Steam പുന വിതരണം ചെയ്യാവുന്ന ആവശ്യകതകൾക്കുള്ള README നൽകിയ ആവശ്യകതകൾ അവലോകനം ചെയ്യുക. ഗെയിം ട്രാഫിക് Steam റിലേ ഉപയോഗിക്കുന്നു.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>ആദ്യ ലോഞ്ചിന് ശേഷം സെര് ർ ലോഗും ഗെയിം ക്രമീകരണങ്ങളും അവലോകനം ചെയ്യുക. ഗെയിമിന്റെ സെർവർ ഫയലുകളിൽ ആക്സസ് ക്രമീകരിക്കുക.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ഈ പ്രൊഫൈലിൽ Windows Vengeance Reboot എക്സിക്യൂട്ടബിൾ ഉപയോഗിക്കുന്നു. ഹോസ്റ്റിംഗിന് മുമ്പ് സെര് വർ ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt എഡിറ്റുചെയ്ത് ഹോസ്റ്റിംഗിന് മുമ്പ് manual.txt പരിശോധിക്കുക. Steam ലോഞ്ച് പ്രീസെറ്റ് ബോട്ടുകളെ പ്രാപ്തമാക്കുന്നു.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ഇൻസ്റ്റോൾ ചെയ്ത serverprefs ഫയലുകൾ പരിശോധിച്ച് സെര് ർ കൺസോളില് ലോകം തിരഞ്ഞെടുക്കുക. തുടര് ന്ന സ്റ്റാർട്ടുകള് ക്ക് സമാനമായ സെര് ർ വർ മുൻഗണനകൾ ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix ൽ ആരംഭിക്കുന്നതിന് മുമ്പ് സമർപ്പിത സെർവർ കോൺഫിഗർ ചെയ്യുന്നതിന് നൽകിയ WildOmissionServerConfigurator.exe ഉപയോഗിക്കുക.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ഒരു ലോകം തിരഞ്ഞെടുക്കാനും ക്രമീകരിക്കാനും സമർപ്പിത സെർവർ വിൻഡോ ഉപയോഗിക്കുക. പങ്കുവയ്ക്കുന്നതിനു മുമ്പ് തിരഞ്ഞെടുത്ത ലോകത്തിന്റെ നെറ്റ് വർക്കിങ് ക്രമീകരണങ്ങൾ സ്ഥിരീകരിക്കുക.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>നിങ്ങളുടെ കണക്ഷൻ വിശദാംശങ്ങള് പങ്കുവയ്ക്കുന്നതിന് മുമ്പ് Zector7Server നല് കിയ ക്രമീകരണങ്ങളും ആക്സസ് ഓപ്ഷനുകളും പരിശോധിക്കുക.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ഇത് GoldSrc പതിപ്പാണ്. zp\maps പ്രകാരം ഇൻസ്റ്റാൾ ചെയ്ത മാപ്പുകൾ ഉപയോഗിച്ച് zp\server.cfg പരിശോധിക്കുക.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>അവലോകനം ZSGO\Content\DedicatedServer\ServerConfig.json. ഗെയിമിനും Steam അന്വേഷണ പോർട്ടിനും വ്യത്യസ്ത മൂല്യങ്ങൾ ഉപയോഗിക്കുക.</value></data>
 </root>

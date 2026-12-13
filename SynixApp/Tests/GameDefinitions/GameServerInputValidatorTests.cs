@@ -84,6 +84,15 @@ public sealed class GameServerInputValidatorTests
 	}
 
 	[Fact]
+	public void BlackwakeAllowsOpenServersButDoesNotAcceptAnIgnoredShortPassword()
+	{
+		GameInfo game = GameDatabase.GetGame("Blackwake")!;
+		Assert.True(GameServerInputValidator.TryValidate(game, "Server", new("", "", ""), out _));
+		Assert.False(GameServerInputValidator.TryValidate(game, "Server", new("abc", "", ""), out _));
+		Assert.True(GameServerInputValidator.TryValidate(game, "Server", new("abcd", "", ""), out _));
+	}
+
+	[Fact]
 	public void ValheimRejectsPasswordContainedInServerName()
 	{
 		GameInfo definition = GameDatabase.GetGame("Valheim")!;

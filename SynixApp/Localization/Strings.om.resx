@@ -6034,6 +6034,7 @@ Bakka banaa baafadhu yookiin bakka kan biraa eegu filadhu, achii ammas yaali.</v
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam seenuun haqameera, fudhatama hin arganne, yookiin teessuma amansiifame mirkaneessuun hin danda'amne.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Akkaunti {0} qabuun gara Steam galuu dandeessa.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Dogongora Steam: AppID hin argamne, subscription hin jiru, ykn SteamCMD hanqina gabaase.</value>
   </data>
@@ -11896,11 +11897,11 @@ Faayiloota irra deebi'anii jalqabsiisuu barbaadan jijjiiruu dura dhaabi. Addunya
 Warra taphattoota ta'an yoo hin galle
 Maxxansa, tapha/maxxansa kan fe'u (loader), moodiiwwan barbaachisan, fi maxxansa filatameef buufata/protookoolii dhugaa sakatta'i. Dursanii ba'uuf, galmee taphaa irratti walii galtee, yeroo socho'uu, yaadannoo, ykn dogongora wal-dhabdee sakatta'i.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Seerawwan GUID game.mods server JSON keessa jiran fayyadami. Qorannoon naannoo -addons/-addonsDir haala keessummeessuu adda ta'een kan raawwatamu yoo ta'u, Steam Workshop ID'n kan ijaaramu miti.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
 
 1. Sirbicha jalqabbii isaatiif guutummaa guutuutti jalqabi, dhaabi, achiis sirreeffama sirbitootaa keetiif qophii godhi!
 
-2. 'serverConfig_Core.txt' jijjiiruun filannoowwan reejimantii, moodeeloota taphaa, fi ID bulchiinsaa sirreessuuf.
+2. 'serverconfig_default.txt' jijjiiruun filannoowwan reejimantii, moodeeloota taphaa, fi ID bulchiinsaa sirreessuuf.
 
 3. Ragaa Olaanaa: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix mata duree "{0}" qabu argachuu hin dandeenye.
@@ -11910,13 +11911,13 @@ Jecha gabaabaa yaali ykn jechoota walqabatan kanneen akka Satisfactory, token, M
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>MATAA</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Filannoofi Scripts Alaa Qabu</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Barbaachisaa Hin Ta'u</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
 
-1. 'Settings.xml' baasuudhaaf servericha al tokko jalqabsiisi, achiis cufi.
+1. Sa'aatii CryoFall'f 64-bit .NET 6 akka hojjetu godhi, sirba sana al tokko jalqabi, achiis cufu.
 
-2. Seerota servera tapha fi gatii eegumsa sirreessuuf waraqaa XML fooyyessuu.
+2. Server fi hojjattoota isaa sirreessuuf 'Data\SettingsServer.xml' sirreessuu.
 
-3. Ragaa Olaanaa: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Ragaa Olaanaa: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Haala yeroo ammaa mootorichi Synix gabaase</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
 
@@ -12133,11 +12134,11 @@ DHAGNAASTIKAA fi QOLAA
 Diyaagnostiiksiin rakkoowwan Java, yaadannoo, wal-dhabdee, buufata, addunyaa fi waqtaawaa-sa'aatii waliin walqabatan barreessaa fi gabaasa balaa dhiheenya dubbisa. Malli argame hin jiru jechuun serverichi fayya qabeessa ta'uu isaa kan mirkaneessu miti. Bu'a qabeenyi ilaaltummaa qabeenyaas ni banama; Qorannoowwan CPU fi RAM profayilii gaggabaaboo bosonaa bakka hin bu'an.
 
 Sagantaaleen Synix's reestart and maintenance settings banama. Guyyoota barbaadan, sa'aatii, amala taphattootaa eegaa jiran, koppiiwwan of-eeggannoo, fi filannoowwan ammayyeessuu filadhu, achii irra deebi'ii godhiitii oolchi. Naannoon hojii sagantaa lammaffaa hin uumu ykn sagantaa kee ofumaan hin jijjiiru.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
 
-1. 'ServerConfig.json' maddisiisuuf servericha si'a tokko shaakalu, achiis cufi.
+1. Boordii TCP fi UDP 'SFS2X\config\server.xml' irratti sakatta'i.
 
-2. Faayilii JSON seera kilaanii fi gosa odoolaa adda baasuuf haaromsi.
+2. Synix 'SFS2X\oor-server.bat' jedhamuun sirba Java walitti qabame ni jalqabsiisa.
 
 3. Ragaa Olaanaa: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Qormaata networkii kamiiyyuu port fi protocol tapha dhugaa irratti xiqqaa ta'e g
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Garaa garummaa Metamod:Source fi SourceMod kan barbaachiisa ta'e buufata servera kanaaf. Compiled .smx plugins go in synergy/addons/sourcemod/plugins; hiikkaawwan, odeeffannoowwan taphaa fi babal'inoonni walqabatan foordiiwwan isaanii kan waraqaa qaban ni qabaatu.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader'f sirreeffama serveraa</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Qindeessaan kun deeggarsa mod multiplayer fi maamiltoota mod ni barreessa. Build 41 and Build 42 mods are not interchangeable; mallattooleen mod, waaltaan, tartiiba fe'umsaa fi qophiin serverii adda ba'e kan ijaarame waliin walfakkaachuu qabu. Akeekkachiisa ijaarsa hin tasgabboofne irra deebi'anii ilaaluudhaan jijjiiramni dhufuusaa dura addunyaan akka eegamu godhaa.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>QOPHAASIIN DHAGGOOTAA:
 
 1. Sirbicha jalqabbii isaatiif guutummaa guutuutti jalqabi, dhaabi, achiis sirreeffama sirbitootaa keetiif qophii godhi!
 
-2. 'Game.ini' sirreessuun seerota sektarootaa fi to'annoo daandii eeggannaa mirkaneessuu.
+2. 'DedicatedServerConfig.cfg' irra deebi'iitii duraa sirni mallattoo akka jijjiiramu godhi.
 
 3. Ragaa Olaanaa: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Paakeejii Server mod</value></data>
@@ -14401,4 +14402,92 @@ Maqaa fayyadamaa keetii yoo ta'e qofa kana mirkaneessi.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Qixxeessii karaa fagoo hin geeddaramu. Yoo remote access fayyadamtan, Synix erga restore gootanii booda account keessan manager.synix.info waliin wal qixxaadhaa.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Deeggarsi sirba Mods versii kanaaf hin mirkaneeffamne. Qajeelfama filachuu kee dura qajeelfama servera murtaa'e mood author s ilaali.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paakeejii Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Faayiliiwwan .pak wal qabatan kallattii foordii mods servera adda ta'e kana keessa galfachuu. Maqaalee faayilaa adda addaa fayyadamaafi serveraa fi taphattootaa versiyoowwan wal qabatan irratti eeggadhaa.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Bu'aawwan Metamod fi CounterStrikeSharp kutaa game/csgo/addons jalatti wal qabatan ijaaruu. Qajeelfama abbaa pluginichaa hordofuun ofitti amanamuufi sirba deebisanii jalqabuuf.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Paakiiwwan sirreeffama server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Dabalataan hoggansa buufataalee pakkaa --mods-dir filadhuudhaan ID mallattoo pakkaa --enable-mods irratti dabarsuu. Walitti bu'iinsa kee dura sakatta'i.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Meeshaan Steam kallattii AceSquaredDedicated.exe jalqabu. Walqunnamtii qooduu kee dura sirreeffama server ofii ilaali.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Erga baatuun jalqabaa Server Config.ini ni uuma. Sirba kana sirreessuu fi sirreeffama itti fayyadamu jijjiiruuf sirba kana dhaabu. Koodii qooda fudhattuuf konsoolicha ilaali.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Jalqaba jalqabuuf dura StartServer.bat fi sirreeffama server kee ilaaluu. Raawwattuun kun sirreeffama tajaajila intarneetii maxxansachaa ni galcha.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Akkaunti Assetto Corsa EVO qabuun gara Steam galuu dandeessa. Daandii, konkolaataa, sirreeffama intarneetii fi seerawwan walga'ii filachuuf laansii serveraa kenname fayyadami. Qophiiwwan jalqabbii fi dhaabuun meeshaa waraanaa keessatti raawwatamu.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ilaalcha AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Seera sirriitti fayyadamuu, qaamni itti fayyadamuu fi ID'n hogganaa Steam dura akka kaa'amu gochuu.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Jalqaba jalqabuuf dura fayiloota serveraa wajjin walitti qabame kana dubbisi. Tajaajiltoota afeeruun dura sirreeffama tajaajilaa ilaaluu fi iddoo eeguu.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Adeemsa fi walqunnamtii sadarkaa to'achuuf sirreeffama server kan ofitti kennamu fayyadami. Odeeffannoo walqunnamtii argachuuf konsoolicha ilaali.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Maqaa fi ibsa tajaajilaa argachuuf Birthright\Saved\Config\WindowsServer\Game.ini ilaalaa. Seervariin sirreeffama intarneetii isaa ni to'ata.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Jalqaba erga jalqabdee booda, serverni ni dhaabata. Sirreeffama hoggantootaa fi sirreeffama addunyaa BRICK_2\Saved\BrickServer.json irratti sirreessaa. Walumaagalatti walumaagalatti SERVER_SETTINGS.txt ilaalaa.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Akkaataa Brickadia kee keessatti mallattoo keessummoota tajaajilaaf of murteessu uumuu. Kan dhuunfaa ta'e akka ta'u godhi, akkasumas yeroo hunda mallattoo adda addaa itti fayyadami.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Koppiin ServerSettingsExample.ini hanga CURE2\Saved\Config\WindowsServer\ServerSettings.ini yoo hin jirre. Kaartaa, bootaalee fi ammayyaalee ofittummaa irra deebi'anii ilaaluu.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Piroofiliin kun server CS2 ummataa kan qabuudha. Dabalataan App 730 guutuu galchuufi fakkeenya kanaaf Steam Game Server Login Token adda ta'e uumuu. Mallattoo kana dhuunfaatti eeggadhu.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Sa'aatii hojii 64-bit .NET 6 isa CryoFall irraa barbaadame akka argatu godhi. Jalqaba erga ba'anii booda Data\SettingsServer.xml sirreessaa.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js akka ijaaramu godhaa, akkasumas start.bat inni kenname akka eegamu godhaa. npm install'n itti aansuudhaan npm start'n itti fufuun yeroo ba'u daandiin ajaja baname ni banama. Hordoftuu dura settings.json sirreessaa.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Taphattoota afeeruu kee dura sirni tajaajilaa adda ta'e akka sirreeffamu hubadhu. Walitti bu'iinsa bu'uuraa UDP 7777 fi 7778 fayyadama.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Sirna server ID, naannoo fi sirreeffama otoo hin argamne dura ilaaluu. Mallattoowwan hedduu yoo keessummeessitan ID tajaajilaa jijjiiruu.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Start Dedicated Server.bat isa kenname ilaaluu fi sirni itti fayyadamaa jiru akka sirreeffamu gochuu. Ragaa tajaajila intarneetii argamaansii jalqabbii Synix keessatti hin galfatinaa.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt ilaaluu fi fakkeenya argame fayyadamuun server sirreessuu. Taphiin kun sirreeffama intarneetii isaa of danda'a.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix addunyaan Synix bara ServerData tti fayyadama. Sirna ServerData\appsettings.json fi Sirna Addunyaa ServerData\Worlds\Synix irratti sirnaan sirnicha taphattootaaf banuu dura ilaaluu.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Qajeelfama server fi haala ijaarame API README.md irratti ibsame irra deebi'i ilaalaa. Qajeelfamni dhumaa haalaan portii 3000 fayyadama.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix'n GrappleServer'n kan itti fayyadamu yeroo ta'u, saanduqa saanduqa itti fayyadamuun jalqabama. Sirna Server isaatti fayyadamuun walqunnamtii fi walqunnamtiin akka jiraatu gochuu dandeessa.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Preestarri Steam Dropzone irratti Wetlands irraa jalqabu. Qajeelfama tapha, lakkoofsa bottootaa fi sirreeffama walqabatee walqabatee ilaaluuf barreeffama tajaajilaa dhiyeesse fayyadami.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Jalqabuuf dura ServerConfig.ini ilaaluu. Synix qabiyyee adda addaa ServerMap'n haala kennamee wajjin kan jalqabamuudha.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Tajaajila, Steam fi queries ports irratti yaada kennuuf Configs\server.example.ini fayyadami. Hordoftuu dura sirni server kee sirreeffama.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Erga baatuun jalqabaa server.yaml ni uuma. Faayilicha sirreessuuf dura servernicha dhaabu. server.example.yaml akka mallattoo ta'ee fayyadamiitii daangaa galii fi sirreeffama intarneetii ilaaluu.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Akkaunti Gang Beasts qabuun gara Steam galuu dandeessa. Maqaa, poort, password fi mul'ina ummataa sirba tajaajilaa dhiyeesse keessatti dura argamuu dura ilaaluu.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Piroofayiliin kun servera GoldSrc walitti qabamee fi mod zamnhlmp waliin kan jalqabuudha. Hordoftuu dura sirreeffama mod fi kaartaa argame qoru.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Akkaunti Industrial Legion qabuun gara Steam galuu dandeessa. Synix filannoon Warfare4Server filannoon log Steam ni jalqabama. Fayyadamummaa fi walitti dhufeenya intarneetii sirreessuuf sirreeffama tajaajilaa adda addaa fayyadami.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Jalqaba jalqabi, hojjetaa dhaabsi, achiis InfiniteRails_Data\config.txt sirreessi. whitelist.txt inni duwwaa namni hundi akka hirmaatu ni heyyama.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Kun kaartaa EpicCity jalqabuudha. Sirba sirbaa kee qooduu kee dura hidhaa dhaggeeffachuu, daangaa taphattootaa fi maqaa tajaajilaa ilaali.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Sirba sirbaa walitti qabame ykn sirba s --init-config filataniin server-config.json uumu. Jalqabuusaa dura qabiyyee ilaaluu. Ragaa tajaajila galmeessaa argumentiiwwan jalqabarratti hin galfatinaa.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Qajeelfama ijaarsaa kutaa Setup Instructions hordofaa fi duraan dura JsonData\ServerInfo.json ilaalaa. Qajeelfama Windows ilaalchisee ulaagaalee .NET ilaali.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ilaalcha KoA\Saved\Config\WindowsServer\GameExample.ini. Maqaa walga'ii, maqaa fi mallattoo dhuunfaa Game.ini dura galmeessisuu dura kaa'i.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Akkaunti Legends of Aria Eternal qabuun gara Steam galuu dandeessa. Qophii kee sirni server itti fayyadamaa jiru keessatti sirreessi. Qilleensa kana jalqabsiisuufi dhaabuuf laachericha fayyadami.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ykn server.drift-example.cfg hanga server.cfg irraa kophee godhaa fi jalqabamuusaa dura sirreeffama godhi. Seervarichi relee Steam fayyadama.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Preet DeathMatch inni kenname, DM-Mars fi qabiyyee sirreeffama DedicatedServer2 fayyadama. Jalqabuuf dura, boordiiwwan Steam fi tapha irra deebi'aa ilaali.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Piroofil kun haala walqunnamtii qabuun barbaachisaadha. Sirna walqunnamtii walqunnamsiisaa keessatti README_SERVER.txt fi DirectPlay fi sa'aatii tokkoof AllSrv galmaan ga'uu hordofu. Jalqaba tajaajila Allegiance Windows dhaabadhaa. Synix tajaajila kana kan hin hirmaanne ykn kan hin hojjenne ta'a.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Kun 4v4 Hunt duraa Mansion irratti akka jalqabamu godha. Yeroo filannoon jalqabamu jijjiiramu, seera naannoofi tapha start_server.bat wajjin wal bira qabee ilaaluu.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Serverni mataa hin qabne poortti Dedicated Server.bat isa kennamee irraa akka fedhiitti fayyadama. Hordoftuu dura sirreeffama tajaajilaa ilaaluu.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix server Windows kan fayyadamu yoo ta'u, alfa download keessatti. Galma serveraa irra deebi'ee ilaaluu fi dura dhaabbata keessummeessuu dura qophii garabiraa barbaachisu hunda xumuruu.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Akkaunti Operation Valor qabuun gara Steam galuu dandeessa. Sirba kana sirreeffama isa kennamee wajjin wal bira qabsi. Tajaajiltoonni wal qunnamsiisuu isaanii dura haala tapha filatame fi sirreeffama intarneetii ilaaluu.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ilaalcha SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Qajeelfama deeggaramaa argachuuf Outerstellar_ServerOverrides_Help.txt ilaali.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Akkaunti Over The Top: WWI qabuun gara Steam galuu dandeessa. Faayilii server irratti ServerInfo.ini fi ServerConfiguration.ini ilaalaa. Qajeelfama intarneetii fi itti fayyadamaa jalqabuusaa dura.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Akkaunti Past Fate qabuun gara Steam galuu dandeessa. Hordofama dura sirreeffama tajaajilaa addaa fi sirreeffama intarneetii ilaaluu. Qajeelfamni galaana Windows meeshaa tajaajilaa Steam irraa dhufe.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix binarii Windows jedhamuu fi StartServer.bat jedhamuun kan bilche. Qorannoo RemSurvival\Saved\Config\WindowsServer erga dorgommii jalqabaa booda.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Jalqaba sirreeffama server EpicOnlineServices maxxansitootaa wajjin Renown_Combat\Saved\Config\WindowsServer\Engine.ini qopheessi. Qajeelfama kana dhuunfaatti eeggadhu. Dandeettii ibsaa adda ta'ee fi buufata RCON ilaali.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Sa'aatii x64 .NET 8'n akka hojjetu godhaa. Bara config.json tti, addunyaan jiru AutoStartWorldName akka ta'e ykn AutoCreateAndLoadWorld akka ta'u godhaa. Addunyaa jijjiiruuf dura kophaa qabaadhu.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix server mataa hin qabne kan jalqabuudha. Qajeelfama tapha kanaa wajjin walbira qabee dura ilaaluu dandeessa.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sa'iinicha sirreessuu fi serveraan akka jalqabamuuf seensaan sirreessituun sirreessituu sirreessaa jiru fayyadami. Erga cufamee dura sagantaa kana dhaabbatani.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Jalqabuuf dura server.cfg sirreessuu. Sirna taphaatiin daangaa Readme-Server.txt fi fayiloota ServerConfig jalatti jiran sirni taphaatiif ilaalaa.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Qophii SERVER_HOSTING_AGREEMENT.txt dura dubbisaa. Serverni fedhe yeroo jalqabamu ID tapha bu'uuraa Steam fayyadama.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix kallattii dedicated_server.exe irraa jalqabu. Odeeffannoo walqunnamtii qoqqooduu keessan dura sirreeffama konkolaataa fi tapha sirreeffamaa ilaaluu.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serverri haala hawaasaa keessatti jalqabama. Sagantaa itti adeemsiftuuf fayiloota game_server_config JSON Bin.Release.Dedicated irratti ilaali.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Sirna tajaajilaa irra deebi'ee ilaaluu fi erga jalqabamee booda iddoo eeguun barbaachisaadha. Odeeffannoowwan olitti caqasaman kan ala jiran yoo ta'an, odeeffannoo olitti caqaman adda baasanii eegaluu.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Wantoota keessummeessuu keessan dura serverconfig.txt irratti argamaniin mari'adhaa. Tapha, ergaa ergaa fi boordii gaaffilee Steam faayilicha keessa jiru ilaali.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Jalqaba jalqabamuun Configs\WorldConfig.ini ni uumama. Jalqaba galmaan gahuuf eegaluu, serverni akka dhaabatu gochuu, achiis fayilicha akka sirreessu dursa kennuuf.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Akkaunti Starbound qabuun gara Steam galuu dandeessa. Yeroo tokko jalqabu, dhaabadhu, achiis storage\starbound_server.config irra deebi'i. Sirba waliin qooduu dura daangaa ga'umsaa fi kontii taphattootaa sana irratti kaa'i.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yeroo jalqabaatiif addunyaa akka hin eegne godha. Seertii sirbaa konsoolii irraa argame wajjin walitti dhufeenya quunnamtii fayyadami. Fayyadamtoonni naannichaa walqunnamtii walqunnamsichaa yoo filatamootatti galte walqunnamtiin walqunnamtichaa mul'achuu danda'a.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Sirna server fi sirna taphaatiif sirni launch.bat ni kennama. Wantoota sirbaa keessa jiran lamaanuu guutuu. Serverri erga ba'ee booda daandii sana cufaa.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build keessatti options.ini ilaalaa. Seervarichi TCP port 58778 irratti dhaggeeffata. Odeeffannoo walqunnamtii namoota amantaa qaban qofa waliin qooda fudhadhu.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Jalqaba jalqabuu keenya dura, haala addunyaa bara settings.json keessa jiru ilaalaa. Synix yeroo maqaa servera, mallattoo, boordiin ykn daangaa taphattootaa jijjiirtu, sirreeffama addunyaan argame ni eeggata.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Meeshaaleen serveraa kennaman fayyadamtee dachaa sirreessuu. Iddoo kana qooduu keessan dura, galma ga'uu fi ulaagaalee intarneetii irra deebi'aa ilaaluu.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Yeroo tokko jalqabee booda dhaaba. Saved\Config\WindowsServer\Game.ini qopheessuuf SNM2020\Content\Docs\Dedicated-Server-README.txt hordofaa. ID abbaa qabeenyaa Steam galfachuufi maqaa serveraa heyyamame fayyadami.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Hordoftuu dura bakka eeguufi kaartaa dedicated_server_config.json irratti filadhu. Sirreeffama bu'uuraa fi pilaaneetii dedicated_server_attributes.txt irratti mari'adhaa.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Sirna server fi daandii erga jalqabdee booda irra deebi'i. Meeshaan Steam servera Windows kutaa TheBus\Binaries\Win64 jalatti akka banamu godha.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ilaalchisuun akka hin beekamneef, LAN dha. Jalqaba erga jalqabamee booda server.cfg ilaaluu fi saalaa galmaan gahuun dura intarneetiin taphattoota dandeessisu.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Raawwattuun Windows walitti qabame PowerShell barbaada. README.en.md ilaaluu fi naannoo keessummeessuu dura sirreessuu. Faayiliin example.env caqasa qofaadha.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix sirba Steam fi galmee galmee filattootaa fayyadamee sirba adda addaa jalqabu. Odeeffannoo walqunnamtii kee argachuuf galmee serverraa ilaali.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix konsoolii keessatti mod TTT walitti qabame ni jalqabsiisa. Hordoftuu dura ttt\server.cfg fi sirreeffama kaartaa ilaali.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Qophii README_server.txt dura ilaaluu. Dandeettiin gaafatamaa = Dorgommii tapha + 1. Wantoota lamaanuu yeroo hunda bilisa haa ta'u.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Akkaunti Ultimate Poker qabuun gara Steam galuu dandeessa. Meeshaa kee fi sirreeffama galii kee UP Server irratti sirreessi. Warra taphattoota afeeruun dura, odeeffannoo walqunnamtii fuula isaa irratti argamu mirkaneessaa.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Scenario'n keefi daandiin kee walumaagalatti akka itti fufu godhi. Wantoota README dhiyeessan Steam irra deddeebi'uu danda'an irratti mari'achuu. Daandiin tapha kanaa reelii Steam fayyadama.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Erga jalqabamuusaanii booda galmee tajaajilaa fi sirreeffama taphaatti deebi'i. Fayilii game server irratti argamuu akka danda'u sirreessuu.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Piroofil kun meeshaa hojjetaa tajaajilaaf kennamu irraa kan fayyadamu Windows Vengeance Reboot kan hojjatuudha. Sirna server dura ilaaluu.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Sirreeffama playlist.txt fi ilaaluu manual.txt dura. Qajeelfamni duraa Steam jalqabsiisuu botonni ni dandeessisa.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Faayilii serverprefs kan ijaarame ilaaluu fi sirba sirbaa keessatti addunyaa filadhu. Seera itti aanutti filannoowwan server walfakkaatan itti fayyadami.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Sirba Synix keessatti jalqabuuf dura sirba addaa sirreessuuf WildOmissionServerConfigurator.exe isa kenname fayyadami.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Addunyaa filachuu fi sirreessuuf daandicha serveraaf kennamu fayyadami. Jalqaba wal qooduu kee dura, addunyaan filatameef sirreeffama intarneetii mirkaneeffadhu.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Odeeffannoo walqunnamtii kee qooduu kee dura sirreeffamaalee fi filannoowwan walqunnamticha Zector7Server keessatti kennaman irra deebiin ilaali.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Kun maxxansa GoldSrc ti. Jalqabuuf dura zp\server.cfg ilaaluu fi kaartaa zp\maps jalatti kaa'ame fayyadamuu.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ilaalcha ZSGO\Content\DedicatedServer\ServerConfig.json. Tajaajila fi poortiiwwan gaaffilee Steam irratti gatii adda addaa fayyadami.</value></data>
 </root>

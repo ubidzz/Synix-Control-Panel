@@ -51,6 +51,12 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			public string Sha256 { get; init; } = string.Empty;
 		}
 
+		// Include the same reviewed supplemental files in snapshots and in the
+		// restore allowlist. They remain outside automatic repairs and full resets.
+		private static IEnumerable<string> SnapshotPaths(GameServer server, ConfigurationDefinition definition) =>
+			definition.ResolveConfigurationPaths(server).Concat(
+				GameConfigurationLibrary.EditorPaths(server).Select(file => file.Path));
+
 		internal static ConfigurationBackupSnapshot? CreateSnapshot(
 			GameServer server,
 			ConfigurationDefinition definition,
@@ -59,7 +65,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			ArgumentNullException.ThrowIfNull(server);
 			ArgumentNullException.ThrowIfNull(definition);
 			string installRoot = GetInstallRoot(server);
-			IReadOnlyList<string> files = definition.ResolveConfigurationPaths(server)
+			IReadOnlyList<string> files = SnapshotPaths(server, definition)
 				.Where(File.Exists)
 				.Distinct(StringComparer.OrdinalIgnoreCase)
 				.ToArray();
@@ -255,7 +261,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			HashSet<string> managedPaths;
 			try
 			{
-				managedPaths = definition.ResolveConfigurationPaths(server)
+				managedPaths = SnapshotPaths(server, definition)
 					.Select(path => GetSafeRelativePath(GetInstallRoot(server), path).Replace('\\', '/'))
 					.ToHashSet(StringComparer.OrdinalIgnoreCase);
 			}

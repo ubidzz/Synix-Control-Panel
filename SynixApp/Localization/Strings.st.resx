@@ -6034,6 +6034,7 @@ Lokolla sebaka kapa khetha sebaka se seng sa ho boloka, ebe o leka hape.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ho kena ha Steam ho ile ha hlakoloa, ha haneloa, kapa tlhomamiso e netefalitsoeng ha ea ka ea netefatsoa.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Ingolise ho Steam ka akhaonto e nang le {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Phoso ea Steam: AppID ha e fumanoe, ha ho peeletso, kapa SteamCMD e tlalehile ho hloleha.</value>
   </data>
@@ -11896,11 +11897,11 @@ Emisa pele u fetola lifaele tse hlokang ho qalisoa bocha. U se ke ua nkela lefat
 HAEBA BABALI BA SE KE BA KATELA
 Hlahloba khatiso, papali/loader version, e hlokehang mods, le kgetho ya khatiso sebele koung/protocol. Bakeng sa ho tsoa kapele, hlahloba lenane la papali bakeng sa tumellano, nako ea ho matha, mohopolo, kapa liphoso tsa ho itšetleha.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Sebelisa game.mods GUID ho seva JSON. Ho lekoa ha -addons/-addonsDir ea lehae ke mokhoa o arohaneng oa ho amohela, eseng ho kenya ID ea Workshop ea Steam.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
 
 1. Qala seva ka ho feletseng bakeng sa qalo ea eona ea pele, e koale, ebe u hlophisa litlhophiso tsa seva!
 
-2. Fetola 'serverConfig_Core.txt' ho fetola likhetho tsa regiment, mekhoa ea papali, le li-ID tsa admin.
+2. Fetola 'serverconfig_default.txt' ho fetola likhetho tsa regiment, mekhoa ea papali, le li-ID tsa admin.
 
 3. Litokomane tsa semmuso: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ha e fumane sehlooho se nang le "{0}".
@@ -11910,13 +11911,13 @@ Leka poleloana e khuts'oane kapa u batle lentsoe le amanang le eona joaloka Sati
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Sehlooho</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Likhetho tsa ho Qala le Litokomane tsa Kantle</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ha ho Hlokehe</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
 
-1. Qala seva hang ho hlahisa 'Settings.xml', ebe oa e koala.
+1. Kenya nako ea ho matha ea 64-bit .NET 6 bakeng sa CryoFall, qala seva hanngoe, ebe u e tima.
 
-2. Fetola tokomane ea XML ho fetola melao ea sebapali sa papali le litekanyetso tsa tšireletso.
+2. Fetola 'Data\SettingsServer.xml' ho hlophisa seva le basebelisi ba eona.
 
-3. Litokomane tsa semmuso: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Litokomane tsa semmuso: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Boemo ba hona joale bo tlalehiloeng ke enjene ea Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
 
@@ -12133,11 +12134,11 @@ LITLHAHISO TSA TŠEBELETSO LE LIHLOOHO
 Diagnostics e bala li-log tsa morao-rao le litlaleho tsa ho senyeha bakeng sa mathata a tloaelehileng a Java, memori, ho itšetleha, boema-kepe, lefats'e le nako ea nako. Ha ho na mohlala o fumanoeng ha se bopaki ba hore seva e sebetsa hantle. Tshebetso e bula sesebelisoa sa lisebelisoa; Litekanyo tsa CPU le RAM ha li nke sebaka sa tlhahlobo ea li-tick.
 
 Mananeo a bula litlhophiso tse teng tsa ho qala bocha le tlhokomelo ea Synix. Khetha matsatsi ao u a batlang, nako, boitšoaro ba ho leta ha sebapali, ho etsa backup le ho ntjhafatsa dikgetho, ebe o hlahloba le ho boloka. Sebaka sa mosebetsi ha se bōpe kemiso ea bobeli kapa ho fetola kemiso ea hao ka tsela e iketsang.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
 
-1. Matha seva hanngoe ho hlahisa 'ServerConfig.json', ebe oa e tima.
+1. Hlahloba likoung tsa TCP le UDP 'SFS2X\config\server.xml'.
 
-2. Ntlafatsa faele ea JSON ho hlalosa melao ea morabe le mefuta ea lihlekehleke.
+2. Synix e qala seva e kopantsoeng ea Java ka 'SFS2X\oor-server.bat'.
 
 3. Litokomane tsa semmuso: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Boloka tlhahlobo leha e le efe ea marang-rang e lekanyelitsoe ho koung ea sebele
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>E hloka Metamod e lumellanang: Mohloli le MohloliMod haha bakeng sa mofuta ona oa seva. Li-plugins tsa .smx tse hlophisitsoeng li ea ho synergy/addons/sourcemod/plugins; Liphetolelo tse tsamaeang le tsona, gamedata le li-extensions li boloka lifaele tsa tsona tse ngotsoeng.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Liphetoho tsa seva bakeng sa Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Moqapi oa litokomane o tšehetsa li-mod tse ngata le mookameli oa mod. Li-mods tsa Build 41 le Build 42 ha li fapanyetsane; li-identifiers tsa mod, tse itšetlehileng ka tsona, tatellano ea mojaro le tlhophiso ea seva e inehetseng e tlameha ho lumellana le kaho e kentsoeng. Hlahloba litemoso tsa ho haha tse sa tsitsang 'me u boloke lefatše pele ho e-ba le liphetoho.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>HO HLOKAHALA HO HLOKOMELANG:
 
 1. Qala seva ka ho feletseng bakeng sa qalo ea eona ea pele, e koale, ebe u hlophisa litlhophiso tsa seva!
 
-2. Fetola "Game.ini" ho theha melao ea lefapha le ho boloka taolo ea phihlello.
+2. Hlahloba 'DedicatedServerConfig.cfg' 'me u fetole phasewete ea kamehla pele u amohela.
 
 3. Litokomane tsa semmuso: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Liphutheloana tsa mod ea seva</value></data>
@@ -14401,4 +14402,92 @@ Amohela feela haeba ena e le lebitso la hao la mosebedisi.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ho kopanngoa ha li-remote access ha ho fetisoe. Haeba u sebelisa mokhoa oa ho fihlella ka thōko, kopanya khomphuta e ncha le akhaonto ea hao ho manager.synix.info ka mor'a ho tsosolosa Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ts'ehetso ea li-mods tsa seva ha ea ka ea netefatsoa bakeng sa mofuta ona. Hlahloba litaelo tsa moqapi oa mod tsa seva e inehetseng pele u khetha foldara.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Liphutheloana tsa mod bakeng sa Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Kenya lifaele tse lumellanang tsa .pak ka kotloloho fensetereng ea mods ea seva e inehetseng. Sebelisa mabitso a ikhethang a lifaele 'me u boloke seva le libapali li le liphetolelong tse lumellanang.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Kenya li-build tse lumellanang tsa Metamod le CounterStrikeSharp tlas'a game/csgo/addons. Latela litaelo tsa mongoli oa plugin bakeng sa ho itšetleha le ho qala bocha ha seva.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Lipakete tsa phetoho ea seva</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Khetha lenane la motsoali la li-folders tsa sephutheloana tse nang le --mods-dir 'me u fetise li-ID tsa manifesto ea sephutheloana ho --enable-mods. Hlahloba ho tsamaisana ha polokelo pele u kenya pakete.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Sesebelisoa sa Steam se qala AceSquaredDedicated.exe ka kotloloho. Hlahloba litlhophiso tsa seva pele u arolelana khokahano.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Qalo ea pele e etsa Server Config.ini. Thibetsa seva hore e fetole litlhophiso tsa ho fetisetsa le ho kena moo. Hlahloba konopo ho fumana khoutu ea hau ea ho kena.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Hlahloba litlhophiso tsa StartServer.bat tse fanoeng le tsa seva ea hao pele u qala. Lenaneo la ho qala le kenya litlhophiso tsa tšebeletso ea Inthanete ea mohatisi.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Assetto Corsa EVO. Sebelisa sesebelisoa sa ho qala se fanoeng ho khetha litsela, likoloi, maemo a marang-rang le melao ea seboka. Qala 'me u emise liboka ka har'a mochine o tsamaisang thepa.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Tlhahlobo ea AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Lokisa phasewete, bokhoni le boitsebiso ba motsamaisi Steam pele u amohela.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Bala polelo ea ho hana ho ikarabella e kenyelletsang lifaele tsa seva pele u qala. Hlahloba litlhophiso tsa seva 'me u boloke sebaka pele u mema libapali.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Sebelisa litlhophiso tsa seva e inehetseng ho laola ho kena le ho hokahanya. Hlahloba konopo ea eona bakeng sa lintlha tsa khokahano.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Hlahloba Birthright\Saved\Config\WindowsServer\Game.ini bakeng sa lebitso la seva le tlhaloso. Server e laola litlhophiso tsa eona tsa marang-rang.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ka mor'a ho qala ka lekhetlo la pele, emisa seva. Lokisa batsamaisi le maemo a lefatše ho BRICK_2\Saved\BrickServer.json. Hlahloba SERVER_SETTINGS.txt ka fensetereng e tšoanang.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Hlahisa letšoao le inehetseng la ho amohela seva akhaonteng ea hau ea Brickadia. E boloke e le lekunutu 'me u sebelise letšoao le arohaneng bakeng sa ketsahalo e 'ngoe le e 'ngoe.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopitsa ServerSettingsExample.ini ho ea ho CURE2\Saved\Config\WindowsServer\ServerSettings.ini haeba e se e ntse e le teng. Hlahloba ho potoloha ha 'mapa, bots le lisebelisoa tse iketsang moo.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profaele ena e na le seva ea sechaba ea CS2. Lumella sebaka bakeng sa download App 730 feletseng 'me u bōpe Steam Game Server Login Token e arohaneng bakeng sa ketsahalo ena. Boloka letšoao le lekunutu.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Kenya nako ea ho matha 64-bit .NET 6 e hlokahalang ke CryoFall. Lokisa Data\SettingsServer.xml ka mor'a ho qala ha eona.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Kenya Node.js 'me u hlahlobe start.bat e fanoeng pele e qala. E matha npm install e lateloa ke npm start 'me e siea fensetere ea litaelo e bulehile ha e tsoa. Lokisa settings.json pele u amohela.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Hlahloba sebōpeho sa seva se inehetseng pele u mema libapali. Khokahano ea kamehla e sebelisa UDP 7777 le 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Hlahloba ID ea seva, sebaka le litlhophiso tse bolokiloeng pele u amohela. Fetola ID ea seva haeba u amohela liketsahalo tse ngata.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Hlahloba Start Dedicated Server.bat e fanoeng 'me u hlophise litlhophiso tsa eona tsa ho qala pele u li sebelisa. U se ke ua beha litokomane tsa ts'ebeletso ea inthanete litabeng tsa ho qala tsa Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Hlahloba duckoleon_content\config\ConfigTemplate.txt 'me u hlophise seva u sebelisa mohlala o fanoeng. Papali ena e laola maemo a eona a marang-rang.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix e sebelisa lefatše la Synix ho ServerData. Hlahloba ServerData\appsettings.json le maemo a lefatše a ServerData\Worlds\Synix pele u bula seva ho libapali.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Hlahloba litlhophiso tsa seva le boemo bo kenyelelitsoeng API bo hlalositsoeng ho README.md. Ha e le hantle, boemo ba ntlha ea ho qetela bo sebelisa boema-kepe 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix e qala GrappleServer e ikemiselitseng ka ho etsa hore ho ngolisoe. Sebelisa litlhophiso tsa eona tsa seva bakeng sa ho kena le ho hokahanya.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam e qala ka Dropzone ho Wetlands. Sebelisa litokomane tse fanoeng tsa seva ho hlahloba mokhoa oa papali, palo ea li-bot le litlhophiso tsa papali.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Hlahloba ServerConfig.ini pele u qala. Synix e qala ServerMap e khethehileng e nang le sebopeho se fanoeng.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Sebelisa Configs\server.example.ini e le referense bakeng sa papali, Steam le dipatlisiso ports. Fetola litlhophiso tsa hau tsa seva pele u amohela.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Qalo ea pele e etsa server.yaml. Khaotsa ho sebelisa seva pele u hlophisa faele. Sebelisa server.example.yaml e le tšupiso 'me u hlahlobe lithibelo tsa ho kena le litlhophiso tsa marang-rang.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Gang Beasts. Hlahloba lebitso, boema-kepe, phasewete le ponahalo ea sechaba ka har'a sephutheloana sa seva se fanoeng pele u amohela.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profaele ena e qala seva e kopaneng ea GoldSrc ka mod ea zamnhlmp. Hlahloba litlhophiso tsa mod le limmapa tse kentsoeng pele u amohela.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Industrial Legion. Synix e qala Warfare4Server ka khetho ea log ea Steam. Sebelisa litlhophiso tsa seva tse inehetseng ho hlophisa ho kena le ho hokahanya.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Qala ka lekhetlo le le leng, emisa seva, ebe u hlophisa InfiniteRails_Data\config.txt. whitelist.txt e se nang letho e lumella bohle hore ba kopanele.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Mona ho qala 'mapa oa EpicCity. Hlahloba koung ea ho mamela, moeli oa sebapali le lebitso la seva pele u arolelana seva ea hau.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Etsa server-config.json ka mookameli oa seva ea kopaneng kapa khetho ea seva s --init-config. Hlahloba sebopeho pele u qala. U se ke ua beha boitsebiso ba tšebeletso ea li-directory litabeng tsa ho qala.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Latela tataiso ea ho kenya tlas'a Setup Instructions 'me u hlahlobe JsonData\ServerInfo.json pele u amohela. Hlahloba litlhokahalo tsa .NET bakeng sa mohaho oa Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Tlhahlobo ea KoA\Saved\Config\WindowsServer\GameExample.ini. Beha lebitso la seboka, boloka lebitso le phasewete ea poraefete ho Game.ini pele u amohela.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Legends of Aria Eternal. Lokisa sekhechana sa hao ka har'a seqhomisi sa seva se inehetseng. Sebelisa sethunya ho qala le ho emisa sekhechana.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopitsa server.rp-example.cfg kapa server.drift-example.cfg ho server.cfg 'me u e hlophise pele u qala. Seva se sebelisa Steam relay. Ha ho hlokahale hore ho fetisoe liporoto.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>The DeathMatch preset fana sebelisa DM-Mars le DedicatedServer2 sebōpeho-tsamaiso tataiso. Hlahloba li-port tsa Steam le papali pele u qala.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profaele ena e hloka mokhoa oa ho sebelisana. Latela README_SERVER.txt bakeng sa DirectPlay le ngoliso e le 'ngoe ea AllSrv ka mokhoa o kopanetsoeng. Qoba tšebeletso leha e le efe ea Allegiance Windows pele. Synix ha e kenye kapa e laole tšebeletso.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Sena se qala ho beha 4v4 Hunt esale pele ho Mansion. Hlahloba melao ea sebaka le papali khahlanong le start_server.bat e fanoeng ha u fetola mekhoa ea ho qala.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Seva se se nang hlooho se sebelisa boema-kepe bo tsoang ho Dedicated Server.bat e fanoeng ka ho sa feleng. Hlahloba litlhophiso tsa seva pele u amohela.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix e sebelisa Windows server e ka sebetsanang le eona ha e kopitsa alpha. Hlahloba tlhahiso ea seva 'me u phethe ho hlophisoa ha backend ho hlokahalang pele u amohela.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Operation Valor. Lokisa seva ka litlhophiso tsa eona tse fanoeng. Hlahloba mokhoa o khethiloeng oa papali le maemo a marang-rang pele u lumella libapali ho hokahana.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Tlhahlobo ea SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Sheba Outerstellar_ServerOverrides_Help.txt bakeng sa litlhophiso tse tšehetsoang.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Over The Top: WWI. Hlahloba ServerInfo.ini le ServerConfiguration.ini ka har'a lifaele tsa seva. Lokisa litlhophiso tsa marang-rang 'me u fihle ho tsona pele u qala.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Past Fate. Hlahloba litlhophiso tsa seva e inehetseng le tlhophiso ea marang-rang pele u amohela. Taelo ea ho qala Windows e tsoa sesebelisoa sa seva sa Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix e qala ho sebelisa Windows binary e bitsoang StartServer.bat. Hlahloba RemSurvival\Saved\Config\WindowsServer ka mor'a ho matha pele.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Lokisetsa Renown_Combat\Saved\Config\WindowsServer\Engine.ini ka ho qala ka ho sebelisa li-setting tsa EpicOnlineServices tsa mohatisi ea inehetseng. Boloka litekanyetso tseo li le lekunutu. Hlahloba li-beacon tse arohaneng le likou tsa RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Kenya nako ea ho matha ea x64 .NET 8. Ka config.json, beha AutoStartWorldName lefatšeng le teng kapa u hlophise AutoCreateAndLoadWorld. Boloka li-backups pele u fetola lefatše.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix e qala seva e se nang hlooho. Hlahloba maemo a papali pele u arolelana aterese ea eona.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sebelisa moqapi oa seva o fanoeng ho hlophisa seboka le ho qala seva. Khaotsa ho kena ka har'a lenakana pele u le koala.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Fetola server.cfg pele u qala. Hlahloba Readme-Server.txt bakeng sa meeli ea seva le lifaele tse tlas'a ServerConfig bakeng sa litlhophiso tsa papali.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Bala SERVER_HOSTING_AGREEMENT.txt pele u amohela. Seva se inehetseng se sebelisa boitsebiso ba papali ea motheo ea Steam ha e qala.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix e qala dedicated_server.exe ka kotloloho. Hlahloba litlhophiso tsa seva le papali pele u arolelana lintlha tsa khokahano.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Seva se qala ka mokhoa oa sechaba. Hlahloba lifaele tsa game_server_config JSON ka Bin.Release.Dedicated bakeng sa seboka seo u rerileng ho se tsamaisa.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Hlahloba sebōpeho sa seva 'me u boloke sebaka ka mor'a ho qala ha pele. Etsa backup ea data e bolokiloeng kantle ka thoko haeba e le kantle ho lethathamo la ho kenya.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Hlahloba serverconfig.txt e kenyellelitsoeng pele u amohela. Hlahloba papali, ho fetisoa ha lifaele le liporoto tsa lipotso tsa Steam ka faeleng eo.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Qalo ea pele e etsa Configs\WorldConfig.ini. Ema ho fihlela ts'ebetso ea ho qala e fela, emisa seva, ebe u hlophisa faele eo pele u e amohela.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Starbound. Qala ka lekhetlo le le leng, emisa, ebe u hlahloba storage\starbound_server.config. Beha lithibelo tsa ho kena le liakhaonto tsa libapali moo pele u arolelana seva.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste e etsa lefatše la kamehla qalong. Sebelisa khokahano ea khokahano e nang le setifikeiti se kentsoeng ho tswa ho console ea seva. Basebedisi ba moo ba ka bona phasewete ea khokahano haeba u e kenyelletsa likhethong tsa ho qala.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Ho ile ha fanoa ka likopo tsa launch.bat bakeng sa mokhoa oa seva le mokhoa oa papali. Tlatsa litaelo tsena ka bobeli fensetereng ea seva. Koala fensetere eo ka mor'a hore seva e tsoe.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Hlahloba options.ini ka Community-Server-Build. Seva se fanoeng se mamela ka TCP port 58778. Fana ka lintlha tsa khokahano feela le libapali tseo u li tšepang.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Hlahloba maemo a lefatše a settings.json pele u qala. Synix e boloka litlhophiso tsa lefats'e tse kentsoeng ha u fetola lebitso la seva, phasewete, boema-kepe kapa moeli oa sebapali.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Lokisa sebaka ka lisebelisoa tsa seva tse fanoeng. Hlahloba litlhophiso tsa ho kena le litlhoko tsa marang-rang pele u arolelana sebaka.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Qala hanngoe, ebe u emisa. Latela SNM2020\Content\Docs\Dedicated-Server-README.txt ho lokisetsa Saved\Config\WindowsServer\Game.ini. Beha ID ea mong'a Steam 'me u sebelise lebitso le lumelloang la seva.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Khetha sebaka sa ho boloka le 'mapa ho dedicated_server_config.json pele u amohela. Hlahloba li-backup le maemo a lipolanete a dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Hlahloba litlhophiso tsa seva le tsela ka mor'a hore u qale. Sesebelisoa sa Steam se qala seva sa Windows tlas'a TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ponahalo ea kamehla ke LAN. Hlahloba server.cfg ka mor'a ho qala ka lekhetlo la pele 'me u behe phasewete pele u lumella libapali tsa Inthanete.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Lenaneo la Windows le hloka PowerShell. Hlahloba README.en.md 'me u hlophise tikoloho pele u amohela. Faele ea example.env ke ea litšupiso feela.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix e qala seva e inehetseng ka khetho ea Steam ea seva le log. Hlahloba log ea seva bakeng sa lintlha tsa khokahano ea hau.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix e qala mod TTT e kopantsoeng ka mokhoa oa console. Hlahloba ttt\server.cfg le ho potoloha ha 'mapa pele u amohela.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Hlahloba README_server.txt pele u amohela. Boema-kepe ba lipotso = Sebaka sa papali + 1. Tlohela bobeli bo lokolohile bakeng sa ketsahalo ka 'ngoe.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ingolise ho Steam ka akhaonto e nang le Ultimate Poker. Lokisa litafole tsa hao le li-setting tsa ho kena UP Server. Netefatsa lintlha tsa khokahano fensetereng ea eona pele u mema libapali.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Boloka tsela e tšoanang ea ho boloka le boemo bo tšoanang pakeng tsa ho qala bocha. Hlahloba litlhokahalo tsa README tse fanoeng bakeng sa Steam tse ka ajoang bocha. Lipapali tsa sephethephethe li sebelisa Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Hlahloba log ea seva le maemo a papali ka mor'a ho qala ha eona. Lokisa ho kena ha lifaele tsa sebapali sa papali.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profaele ena e sebelisa Windows Vengeance Reboot e sebetsang ho tsoa sesebelisoa sa seva se inehetseng. Hlahloba litlhophiso tsa seva pele u amohela.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Fetola playlist.txt 'me u hlahlobe manual.txt pele u amohela. Ka ho sa feleng Steam e nolofalletsa bots ho qala.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Hlahloba lifaele tse hlomamisitsoeng tsa serverprefs 'me u khethe lefatše ho console ea seva. Sebelisa litlhophiso tse tšoanang tsa seva bakeng sa ho qala hamorao.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Sebelisa WildOmissionServerConfigurator.exe e fanoeng ho hlophisa seva e inehetseng pele e qala ho Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Sebelisa fensetere ea seva e inehetseng ho khetha le ho hlophisa lefatše. Netefatsa litlhophiso tsa marang-rang bakeng sa lefatše le khethiloeng pele u li arolelana.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Hlahloba litlhophiso le menyetla ea ho kena e fanoang ke Zector7Server pele u arolelana lintlha tsa khokahano ea hau.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ena ke khatiso ea GoldSrc. Hlahloba zp\server.cfg pele u qala 'me u sebelise limmapa tse kentsoeng tlas'a zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Tlhahlobo ea ZSGO\Content\DedicatedServer\ServerConfig.json. Sebelisa litekanyetso tse fapaneng bakeng sa papali le li-port tsa lipotso tsa Steam.</value></data>
 </root>

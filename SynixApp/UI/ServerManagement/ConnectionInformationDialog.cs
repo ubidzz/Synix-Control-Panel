@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Design;
+using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 
@@ -21,6 +22,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 		private readonly GameServer _server;
 		private readonly Label _lanValue;
 		private readonly Label _publicValue;
+		private readonly ModernSettingsButton? _lobbyCopy;
 		private string _lanAddress = string.Empty;
 		private string _publicAddress = string.Empty;
 
@@ -49,6 +51,21 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				Size = new Size(704, 40),
 				ForeColor = SettingsPalette.PrimaryText
 			});
+			if (GameDatabase.GetGame(_server.Game)?.DefinitionId == "cubic-odyssey")
+			{
+				ClientSize = new Size(760, 270);
+				_lanValue = _publicValue = AddConnectionCard(
+					LocalizationManager.Get("Text.A4DD72C4AC5BBC667FC3"), "Cubic Odyssey · Lobby Key", 78, out _lobbyCopy);
+				_lobbyCopy.Text = LocalizationManager.Get("Text.C6BB8A5950C5AD175A37");
+				_lobbyCopy.Click += (_, _) => CopyAddress(VisibleKey() ?? string.Empty);
+				var refresh = new System.Windows.Forms.Timer { Interval = 1000 };
+				refresh.Tick += (_, _) => RefreshKey();
+				Disposed += (_, _) => refresh.Dispose();
+				RefreshKey();
+				refresh.Start();
+				AddCloseButton();
+				return;
+			}
 			Controls.Add(new Label
 			{
 				Text = LocalizationManager.Get("Connection.Subtitle"),
@@ -73,6 +90,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				out ModernSettingsButton publicCopy);
 			lanCopy.Click += (_, _) => CopyAddress(_lanAddress);
 			publicCopy.Click += (_, _) => CopyAddress(_publicAddress);
+			if (_server.Port == 0)
+			{
+				lanCopy.Enabled = publicCopy.Enabled = false;
+				_lanValue.Text = _publicValue.Text = LocalizationManager.Get("Connection.Address.Unavailable");
+			}
 
 			Controls.Add(new Label
 			{
@@ -87,10 +109,26 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				ForeColor = SettingsPalette.SecondaryText
 			});
 
+			AddCloseButton();
+		}
+
+		private string? VisibleKey() => Properties.Settings.Default.PrivacyMode
+			? null : CubicOdysseySession.Current(_server)?.LobbyKey;
+
+		private void RefreshKey()
+		{
+			string? key = VisibleKey();
+			_lobbyCopy!.Enabled = key != null;
+			_lanValue.Text = key ?? LocalizationManager.Get(Properties.Settings.Default.PrivacyMode
+				? "Connection.Address.Hidden" : "Connection.Address.Unavailable");
+		}
+
+		private void AddCloseButton()
+		{
 			ModernSettingsButton close = new()
 			{
 				Text = LocalizationManager.Get("ModManager.Button.Close"),
-				Location = new Point(574, 446),
+				Location = new Point(574, ClientSize.Height - 74),
 				Size = new Size(158, 44),
 				DialogResult = DialogResult.OK,
 				UseAccentStyle = true
@@ -104,6 +142,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 		protected override async void OnShown(EventArgs eventArgs)
 		{
 			base.OnShown(eventArgs);
+			if (_lobbyCopy != null || _server.Port == 0)
+				return;
 			bool privacyMode = Properties.Settings.Default.PrivacyMode;
 			try
 			{
@@ -138,6 +178,9 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 
 		private string BuildStandardPortSummary()
 		{
+			if (_server.Port == 0)
+				return LocalizationManager.Get("Catalog.Details.Ports.AssignedDuringSetup");
+
 			List<string> ports =
 			[
 				LocalizationManager.Get("Connection.Port.Game", _server.Port)

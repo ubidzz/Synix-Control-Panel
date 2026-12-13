@@ -6034,6 +6034,7 @@ Synix ຈະບໍ່ລຶບ folder oxide ຫຼື plugins ຂອງທ່າ
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>ການເຂົ້າສູ່ລະບົບ Steam ໄດ້ຖືກຍົກເລີກ, ຖືກປະຕິເສດ, ຫຼືການຕິດຕັ້ງທີ່ຖືກຢັ້ງຢືນບໍ່ສາມາດກວດສອບໄດ້.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>ຄວາມຜິດພາດ Steam: AppID ບໍ່ພົບ, ບໍ່ມີການສະ ຫມັກ ໃຊ້, ຫຼື SteamCMD ລາຍງານຄວາມຜິດພາດ.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ອ່ານການຕັ້ງຄ່າເຫຼົ່ານີ້ຄ�
 ຖ້າຜູ້ຫຼິ້ນບໍ່ສາມາດເຂົ້າຮ່ວມ
 ກວດເບິ່ງສະບັບ, ລຸ້ນເກມ / ເຄື່ອງໂຫລດ, ໂມດທີ່ ຈໍາ ເປັນ, ແລະ port / ໂປໂຕໂກໂລຕົວຈິງຂອງສະບັບທີ່ເລືອກ. ເພື່ອອອກໄວ, ກວດເບິ່ງບັນທຶກເກມ ສໍາ ລັບຂໍ້ຕົກລົງ, ເວລາແລ່ນ, ຄວາມຊົງ ຈໍາ, ຫຼືຄວາມອີງໃສ່ຂໍ້ຜິດພາດ.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>ໃຊ້ game.mods GUID entry ໃນເຄື່ອງແມ່ຂ່າຍ JSON ການທົດສອບ -addons / -addonsDir ໃນທ້ອງຖິ່ນແມ່ນຮູບແບບການຈັດຕັ້ງທີ່ແຍກຕ່າງຫາກ, ບໍ່ແມ່ນການຕິດຕັ້ງ Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
 
 1. ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍໃຫ້ ຫມົດ ສໍາ ລັບການເລີ່ມຕົ້ນຄັ້ງ ທໍາ ອິດ, ປິດມັນ, ແລະຫຼັງຈາກນັ້ນຕັ້ງຄ່າການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍຂອງທ່ານ!
 
-2. ປ່ຽນ 'serverConfig_Core.txt' ເພື່ອປັບຕົວເລືອກກອງທັບ, ໂຫມດເກມແລະ ID ຜູ້ບໍລິຫານ.
+2. ປ່ຽນ 'serverconfig_default.txt' ເພື່ອປັບຕົວເລືອກກອງທັບ, ໂຫມດເກມແລະ ID ຜູ້ບໍລິຫານ.
 
 3. ເອກະສານທາງການ: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ບໍ່ສາມາດຊອກຫາຫົວຂໍ້ທີ່ມີ "{0}".
@@ -11910,13 +11911,13 @@ Synix ອ່ານການຕັ້ງຄ່າເຫຼົ່ານີ້ຄ�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTICLE</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ເປີດຕົວເລືອກແລະບົດຂຽນພາຍນອກ</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>ບໍ່ ຈໍາ ເປັນ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
 
-1. ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍຄັ້ງ ຫນຶ່ງ ເພື່ອອອກ 'Settings.xml', ຫຼັງຈາກນັ້ນປິດມັນ.
+1. ຕິດຕັ້ງ 64-bit .NET 6 runtime ສໍາ ລັບ CryoFall, ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍຄັ້ງດຽວ, ຫຼັງຈາກນັ້ນປິດມັນ.
 
-2. ແກ້ໄຂເອກະສານ XML ເພື່ອປັບແຕ່ງກົດລະບຽບຂອງເຄື່ອງແມ່ຂ່າຍເກມແລະຄ່າປ້ອງກັນ.
+2. ແກ້ໄຂ 'Data\SettingsServer.xml' ເພື່ອຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍແລະຜູ້ປະຕິບັດງານຂອງມັນ.
 
-3. ເອກະສານທາງການ: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ເອກະສານທາງການ: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>ສະພາບປະຈຸບັນທີ່ລາຍງານໂດຍເຄື່ອງຈັກ Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
 
@@ -12133,11 +12134,11 @@ Synix ຢືນຢັນວ່າຈຸດສຸດທ້າຍທ້ອງຖ�
 ການກວດພົບເຫັນການກວດສອບແລະລາຍງານອຸບັດຕິເຫດຫຼ້າສຸດ ສໍາ ລັບບັນຫາ Java ທົ່ວໄປ, ຄວາມຊົງ ຈໍາ, ການຂື້ນກັບ, ທ່າເຮືອ, ໂລກ, ແລະເວລາ tick. ບໍ່ມີຮູບແບບທີ່ກວດພົບ ແມ່ນບໍ່ເປັນຫຼັກຖານວ່າເຄື່ອງແມ່ຂ່າຍມີສຸຂະພາບແຂງແຮງ. ປະສິດທິພາບເປີດເຄື່ອງຕິດຕາມຊັບພະຍາກອນ; ການວັດແທກ CPU ແລະ RAM ບໍ່ເປັນການທົດແທນ ສໍາ ລັບການສ້າງໂປຣໄຟລ໌ tick ເກມ.
 
 Schedules ເປີດການຕັ້ງຄ່າ restart ແລະການຮັກສາທີ່ມີຢູ່ຂອງ Synix. ເລືອກມື້ທີ່ຕ້ອງການ, ເວລາ, ການປະຕິບັດການລໍຖ້າຜູ້ຫຼິ້ນ, ການ ສໍາ ຮອງຂໍ້ມູນ, ແລະການອັບເດດຕົວເລືອກ, ຫຼັງຈາກນັ້ນທົບທວນຄືນແລະເກັບຮັກສາ. ພື້ນທີ່ເຮັດວຽກບໍ່ສ້າງການວາງແຜນຄັ້ງທີສອງຫຼືປ່ຽນເວລາຂອງທ່ານໂດຍອັດຕະໂນມັດ.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
 
-1. ເປີດເຄື່ອງແມ່ຂ່າຍຄັ້ງ ຫນຶ່ງ ເພື່ອສ້າງ 'ServerConfig.json', ຫຼັງຈາກນັ້ນປິດມັນ.
+1. ກວດເບິ່ງດ່ານ TCP ແລະ UDP ໃນ 'SFS2X\config\server.xml'.
 
-2. ປັບປຸງເອກະສານ JSON ເພື່ອ ກໍາ ນົດກົດລະບຽບຂອງຊົນເຜົ່າແລະປະເພດເກາະ.
+2. Synix ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍ Java ໂດຍຜ່ານ 'SFS2X\oor-server.bat'.
 
 3. ເອກະສານທາງການ: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Port forwarding ບໍ່ເຮັດໃຫ້ມີຄວາມແຕກຕ່�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>ຮຽກຮ້ອງໃຫ້ Metamod:Source ແລະ SourceMod ສ້າງເຂົ້າກັນໄດ້ ສໍາ ລັບເວີຊັນເຄື່ອງແມ່ຂ່າຍນີ້. Plugins .smx ທີ່ຖືກຄອມພິວເຕີ້ເຂົ້າໄປໃນ synergy/addons/sourcemod/plugins; ການແປພາສາ, ຂໍ້ມູນເກມແລະການຂະຫຍາຍທີ່ຕິດຕາມຮັກສາເອກະສານຂອງພວກມັນ.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader ເຄື່ອງແມ່ຂ່າຍ mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ຜູ້ພັດທະນາໄດ້ບັນທຶກການສະ ຫນັບ ສະ ຫນູນ ໂມດ multiplayer ແລະຜູ້ຈັດການໂມດ. Build 41 ແລະ Mods Build 42 ບໍ່ສາມາດປ່ຽນກັນໄດ້; ຕົວ ກໍາ ນົດ mod, ການຂື້ນກັບ, ຄໍາ ສັ່ງການໂຫຼດແລະການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນຕ້ອງສອດຄ່ອງກັບການສ້າງທີ່ຕິດຕັ້ງ. ກວດເບິ່ງ ຄໍາ ເຕືອນທີ່ບໍ່ ຫມັ້ນ ຄົງແລະສະ ຫນັບ ສະ ຫນູນ ໂລກກ່ອນການປ່ຽນແປງ.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ການຕັ້ງຄ່າທີ່ ຈໍາ ເປັນ:
 
 1. ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍໃຫ້ ຫມົດ ສໍາ ລັບການເລີ່ມຕົ້ນຄັ້ງ ທໍາ ອິດ, ປິດມັນ, ແລະຫຼັງຈາກນັ້ນຕັ້ງຄ່າການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍຂອງທ່ານ!
 
-2. ປັບປຸງ "Game.ini" ເພື່ອສ້າງລະບຽບຂອງຂະແຫນງການແລະຄວບຄຸມການເຂົ້າເຖິງທີ່ປອດໄພ.
+2. ກວດເບິ່ງ 'DedicatedServerConfig.cfg' ແລະປ່ຽນລະຫັດຜ່ານທີ່ ກໍາ ນົດໄວ້ກ່ອນການຈັດແຈງ.
 
 3. ເອກະສານທາງການ: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Packages server mod</value></data>
@@ -14401,4 +14402,92 @@ Synix ນໍາ ໃຊ້ເວລາ ດໍາ ເນີນງານ Oxide ທ�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>ການຈັບຄູ່ການເຂົ້າເຖິງທາງໄກບໍ່ໄດ້ໂອນ. ຖ້າທ່ານໃຊ້ການເຂົ້າເຖິງທາງໄກ, ໃຫ້ຈັບຄູ່ຄອມພິວເຕີ ໃຫມ່ ກັບບັນຊີຂອງທ່ານທີ່ manager.synix.info ຫຼັງຈາກຟື້ນຟູ Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>ການສະ ຫນັບ ສະ ຫນູນ ສໍາ ລັບ mods ຂອງເຄື່ອງແມ່ຂ່າຍບໍ່ໄດ້ຖືກກວດສອບ ສໍາ ລັບລຸ້ນນີ້. ກວດເບິ່ງ ຄໍາ ແນະ ນໍາ ຂອງຜູ້ຂຽນຂອງເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນກ່ອນທີ່ຈະເລືອກເອົາໂຟນເດີ.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Packages Mod ສໍາລັບ Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ໃສ່ໄຟລ໌ .pak ທີ່ເຂົ້າກັນໄດ້ໂດຍກົງໃນໂຟນເດີ mods ຂອງເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນ. ໃຊ້ຊື່ເອກະສານທີ່ເປັນເອກະລັກແລະຮັກສາເຄື່ອງແມ່ຂ່າຍແລະເຄື່ອງຫຼີ້ນຢູ່ໃນລຸ້ນທີ່ເຂົ້າກັນໄດ້.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>ຕິດຕັ້ງ builds ທີ່ເຂົ້າກັນໄດ້ຂອງ Metamod ແລະ CounterStrikeSharp ພາຍໃຕ້ game/csgo/addons. ປະຕິບັດຕາມ ຄໍາ ແນະ ນໍາ ຂອງຜູ້ຂຽນ plugin ສໍາ ລັບການຂື້ນກັບແລະການເລີ່ມຕົ້ນ ໃຫມ່ ຂອງເຄື່ອງແມ່ຂ່າຍ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pack ການປ່ຽນແປງ Server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>ເລືອກບັນຊີລາຍຊື່ແມ່ຂອງໂຟນເດີຂອງຊຸດທີ່ມີ --mods-dir ແລະຜ່ານ ID manifest pack ເປັນ --enable-mods. ກວດເບິ່ງຄວາມເຂົ້າກັນໄດ້ຂອງ Save ກ່ອນທີ່ຈະເປີດການຫຸ້ມຫໍ່.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>ເຄື່ອງມື Steam ເລີ່ມ AceSquaredDedicated.exe ໂດຍກົງ. ກວດເບິ່ງການຕັ້ງຄ່າຂອງ server ກ່ອນທີ່ຈະແບ່ງປັນການເຊື່ອມຕໍ່.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>ການສົ່ງອອກຄັ້ງທໍາອິດສ້າງ Server Config.ini. ຢຸດໃຫ້ເຄື່ອງແມ່ຂ່າຍປ່ຽນການຕັ້ງຄ່າ relay ແລະເຂົ້າເຖິງບ່ອນນັ້ນ. ກວດເບິ່ງເຄື່ອງຫຼີ້ນ ສໍາ ລັບລະຫັດການເຂົ້າຮ່ວມຂອງທ່ານ.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າ StartServer.bat ທີ່ສະ ຫນອງ ແລະເຄື່ອງແມ່ຂ່າຍຂອງທ່ານກ່ອນເລີ່ມຕົ້ນ. ເຄື່ອງເປີດຕົວໂຫຼດການຕັ້ງຄ່າບໍລິການອອນໄລນ໌ຂອງຜູ້ພິມ.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Assetto Corsa EVO. ໃຊ້ເຄື່ອງເປີດໃຊ້ເຄື່ອງແມ່ຂ່າຍທີ່ສະ ຫນອງ ໃຫ້ເລືອກເສັ້ນທາງ, ລົດ, ການຕັ້ງຄ່າເຄືອຂ່າຍແລະກົດລະບຽບການກອງປະຊຸມ. ເລີ່ມຕົ້ນແລະຢຸດການປະຊຸມໃນ launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>ການທົບທວນຄືນ AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. ຕັ້ງຄ່າລະຫັດຜ່ານ, ຄວາມສາມາດແລະຜູ້ບໍລິຫານ Steam ID ກ່ອນທີ່ເຈົ້າພາບ.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ອ່ານການຍົກເວັ້ນຄວາມຮັບຜິດຊອບລວມກັບເອກະສານເຄື່ອງແມ່ຂ່າຍກ່ອນທີ່ຈະເລີ່ມຕົ້ນ. ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍແລະເກັບຮັກສາສະຖານທີ່ກ່ອນທີ່ຈະເຊື້ອເຊີນຜູ້ຫຼິ້ນ.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ໃຊ້ການຕັ້ງຄ່າຂອງ server ທີ່ອຸທິດຕົນເອງເພື່ອຄວບຄຸມການເຂົ້າເຖິງແລະເຄືອຂ່າຍ. ກວດເບິ່ງໂຊລຂອງມັນເພື່ອລາຍລະອຽດການເຊື່ອມຕໍ່.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>ກວດເບິ່ງ Birthright\Saved\Config\WindowsServer\Game.ini ສໍາລັບຊື່ແລະ ຄໍາ ອະທິບາຍຂອງເຄື່ອງແມ່ຂ່າຍ. ເຄື່ອງແມ່ຂ່າຍຄຸ້ມຄອງການຕັ້ງຄ່າເຄືອຂ່າຍຂອງຕົນ.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>ຫຼັງຈາກເລີ່ມຕົ້ນຄັ້ງ ທໍາ ອິດ, ຢຸດເຄື່ອງແມ່ຂ່າຍ. ຕັ້ງຄ່າຜູ້ບໍລິຫານແລະການຕັ້ງຄ່າໂລກໃນ BRICK_2\Saved\BrickServer.json. ເບິ່ງ SERVER_SETTINGS.txt ໃນໂຟນເດີດຽວກັນ.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>ສ້າງ token hosting server ທີ່ອຸທິດຕົນໃນບັນຊີ Brickadia ຂອງທ່ານ. ຮັກສາມັນເປັນສ່ວນຕົວແລະໃຊ້ token ທີ່ແຍກຕ່າງຫາກ ສໍາ ລັບແຕ່ລະກໍລະນີ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ສໍາ ເນົາ ServerSettingsExample.ini ຫາ CURE2\Saved\Config\WindowsServer\ServerSettings.ini ຖ້າມັນຍັງບໍ່ທັນມີ. ກວດເບິ່ງການ ຫມູນ ວຽນແຜນທີ່, bot ແລະການອັບເດດອັດຕະໂນມັດຢູ່ທີ່ນັ້ນ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ໂປຣໄຟລ໌ນີ້ເປັນເຈົ້າພາບຂອງເຄື່ອງແມ່ຂ່າຍ CS2 ສາທາລະນະ. ໃຫ້ພື້ນທີ່ ສໍາ ລັບການດາວໂຫລດ App 730 ທັງ ຫມົດ ແລະສ້າງ Steam Game Server Login Token ທີ່ແຍກຕ່າງຫາກ ສໍາ ລັບຕົວຢ່າງນີ້. ຮັກສາ token ເປັນສ່ວນຕົວ.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>ຕິດຕັ້ງເວລາແລ່ນ 64-bit .NET 6 ທີ່ CryoFall ຕ້ອງການ. ປັບຕັ້ງ Data\SettingsServer.xml ຫຼັງຈາກການຍິງຄັ້ງທໍາອິດ.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>ຕິດຕັ້ງ Node.js ແລະທົບທວນຄືນ start.bat ທີ່ສະຫນອງໄວ້ກ່ອນການເປີດຕົວ. ມັນແລ່ນ npm install ຕິດຕາມໂດຍ npm start ແລະປ່ອຍໃຫ້ປ່ອງຢ້ຽມ ຄໍາ ສັ່ງເປີດໃນເວລາອອກ. ຕັ້ງຄ່າ settings.json ກ່ອນທີ່ເຈົ້າພາບ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນກ່ອນທີ່ຈະເຊື້ອເຊີນຜູ້ຫຼິ້ນ. ການເຊື່ອມຕໍ່ແບບເລີ່ມຕົ້ນໃຊ້ UDP 7777 ແລະ 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ກວດເບິ່ງ ID ຂອງເຄື່ອງແມ່ຂ່າຍ, ເຂດແລະການຕັ້ງຄ່າທີ່ຖືກເກັບໄວ້ກ່ອນການໂຮດຕິ້ງ. ປ່ຽນ ID ເຄື່ອງແມ່ຂ່າຍຖ້າທ່ານເປັນເຈົ້າພາບຫຼາຍຕົວຢ່າງ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>ກວດເບິ່ງ Start Dedicated Server.bat ທີ່ສະ ຫນອງ ແລະຕັ້ງຄ່າການເປີດຕົວກ່ອນການ ນໍາ ໃຊ້. ຢ່າເອົາຂໍ້ມູນການບໍລິການອອນໄລນ໌ເຂົ້າໃນຂໍ້ຂັດແຍ່ງເລີ່ມຕົ້ນຂອງ Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>ກວດເບິ່ງ duckoleon_content\config\ConfigTemplate.txt ແລະຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍໂດຍໃຊ້ຕົວຢ່າງທີ່ສະ ຫນອງ. ເກມຄຸ້ມຄອງການຕັ້ງຄ່າເຄືອຂ່າຍຂອງຕົນເອງ.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ໃຊ້ໂລກ Synix ໃນ ServerData. ກວດເບິ່ງການຕັ້ງຄ່າ ServerData\appsettings.json ແລະໂລກໃນ ServerData\Worlds\Synix ກ່ອນທີ່ຈະເປີດເຄື່ອງແມ່ຂ່າຍໃຫ້ຜູ້ຫຼິ້ນ.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍແລະສະຖານະພາບ API ທີ່ຖືກສ້າງຂຶ້ນໃນຕົວຢ່າງທີ່ໄດ້ອະທິບາຍໄວ້ໃນ README.md. ຈຸດສຸດທ້າຍສະຖານະການໃຊ້ port 3000 ໂດຍ默认.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ເລີ່ມຕົ້ນ GrappleServer ທີ່ອຸທິດຕົນດ້ວຍການລົງທະບຽນເປີດໃຊ້. ໃຊ້ການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍຂອງມັນ ສໍາ ລັບການເຂົ້າເຖິງແລະເຄືອຂ່າຍ.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>ການຕັ້ງຄ່າ Steam ເລີ່ມຕົ້ນ Dropzone ໃນ Wetlands. ໃຊ້ເອກະສານເຄື່ອງແມ່ຂ່າຍທີ່ສະ ຫນອງ ໃຫ້ທົບທວນຮູບແບບເກມ, ຈໍາ ນວນ bot ແລະການຕັ້ງຄ່າການແຂ່ງຂັນ.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>ກວດເບິ່ງ ServerConfig.ini ກ່ອນເລີ່ມຕົ້ນ. Synix ເປີດຕົວ ServerMap ທີ່ອຸທິດຕົນດ້ວຍການຕັ້ງຄ່າທີ່ສະຫນອງ.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>ໃຊ້ Configs\server.example.ini ເປັນການອ້າງອີງສໍາລັບເກມ, Steam ແລະ port ການສອບຖາມ. ແກ້ໄຂການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍຂອງທ່ານເອງກ່ອນທີ່ໃຫ້ບໍລິການ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>ການສົ່ງອອກຄັ້ງທໍາອິດສ້າງ server.yaml. ຢຸດເຄື່ອງແມ່ຂ່າຍກ່ອນທີ່ຈະແກ້ໄຂເອກະສານ. ໃຊ້ server.example.yaml ເປັນການອ້າງອີງແລະທົບທວນຂໍ້ ຈໍາ ກັດການເຂົ້າເຖິງແລະການຕັ້ງຄ່າເຄືອຂ່າຍ.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Gang Beasts. ກວດເບິ່ງຊື່, port, ລະຫັດຜ່ານແລະຄວາມເຫັນຂອງສາທາລະນະໃນລວດລ້ອມເຄື່ອງແມ່ຂ່າຍທີ່ສະ ຫນອງ ກ່ອນການໂຮດ.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ໂປຣໄຟລ໌ນີ້ເລີ່ມຕົ້ນການຄວບຄຸມ GoldSrc server ກັບ zamnhlmp mod. ກວດເບິ່ງການຕັ້ງຄ່າ mods ແລະແຜນທີ່ທີ່ຕິດຕັ້ງກ່ອນການຈັດແຈງ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Industrial Legion. Synix ເລີ່ມຕົ້ນ Warfare4Server ດ້ວຍຕົວເລືອກ Steam log. ໃຊ້ການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນເພື່ອຕັ້ງຄ່າການເຂົ້າເຖິງແລະເຄືອຂ່າຍ.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ເລີ່ມຕົ້ນຄັ້ງດຽວ, ຢຸດເຄື່ອງແມ່ຂ່າຍ, ຫຼັງຈາກນັ້ນແກ້ໄຂ InfiniteRails_Data\config.txt. whitelist.txt ທີ່ບໍ່ມີຄົນສາມາດເຂົ້າຮ່ວມໄດ້.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ນີ້ເລີ່ມຕົ້ນແຜນທີ່ EpicCity. ກວດເບິ່ງດ່ານຟັງ, ຈໍາ ກັດຜູ້ຫຼີ້ນແລະຊື່ເຄື່ອງແມ່ຂ່າຍກ່ອນທີ່ຈະແບ່ງປັນເຄື່ອງແມ່ຂູ້ຂອງທ່ານ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>ສ້າງ server-config.json ດ້ວຍການຄວບຄຸມເຄື່ອງແມ່ຂ່າຍທີ່ຖືກລວມຫຼືການເລືອກຂອງເຄື່ອງແມ່ຂູ້ s --init-config. ກວດເບິ່ງການຕັ້ງຄ່າກ່ອນເລີ່ມຕົ້ນ. ຢ່າໃສ່ຂໍ້ມູນການບໍລິການບັນຊີລາຍຊື່ໃນຂໍ້ຂັດແຍ່ງເລີ່ມຕົ້ນ.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>ປະຕິບັດຕາມຄູ່ມືການຕິດຕັ້ງໃນ Setup Instructions ແລະທົບທວນຄືນ JsonData\ServerInfo.json ກ່ອນທີ່ຈະຮັບໃຊ້. ກວດສອບຄວາມຕ້ອງການ .NET ສໍາລັບການສ້າງ Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>ການທົບທວນຄືນ KoA\Saved\Config\WindowsServer\GameExample.ini. ຕັ້ງຊື່ກອງປະຊຸມ, ຮັກສາຊື່ແລະລະຫັດຜ່ານສ່ວນຕົວໃນ Game.ini ກ່ອນທີ່ເຈົ້າພາບ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Legends of Aria Eternal. ປັບແຕ່ງ shard ຂອງທ່ານໃນ server launcher ທີ່ອຸທິດຕົນ. ໃຊ້ເຄື່ອງຍິງເພື່ອເລີ່ມຕົ້ນແລະຢຸດແຜ່ນ.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>ສໍາ ເນົາ server.rp-example.cfg ຫຼື server.drift-example.cfg ກັບ server.cfg ແລະແກ້ໄຂກ່ອນທີ່ຈະເລີ່ມຕົ້ນ. ເຄື່ອງແມ່ຂ່າຍໃຊ້ສາຍສົ່ງ Steam ການສົ່ງດ່ານບໍ່ໄດ້ ຈໍາ ເປັນ.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>ການຕັ້ງຄ່າ DeathMatch ທີ່ສະຫນອງໃຊ້ DM-Mars ແລະບັນຊີລາຍຊື່ການຕັ້ງຄ່າ DedicatedServer2. ກວດເບິ່ງ Steam ແລະ port ເກມກ່ອນທີ່ຈະເລີ່ມຕົ້ນ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ໂປຣໄຟລ໌ນີ້ຕ້ອງການໂຫມດໂຕ້ຕອບ. ປະຕິບັດຕາມ README_SERVER.txt ສໍາ ລັບ DirectPlay ແລະການລົງທະບຽນ AllSrv ຄັ້ງດຽວໃນໂຫມດໂຕ້ຕອບ. ຢຸດການບໍລິການ Allegiance Windows ກ່ອນ. Synix ບໍ່ຕິດຕັ້ງຫລືຄຸ້ມຄອງບໍລິການ.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ນີ້ເລີ່ມຕົ້ນ 4v4 Hunt preset ໃນ Mansion. ການທົບທວນຄືນພື້ນທີ່ແລະກົດລະບຽບເກມກັບ start_server.bat ທີ່ສະ ຫນອງ ເມື່ອປ່ຽນຕົວເລືອກການເປີດຕົວ.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>ເຄື່ອງແມ່ຂ່າຍບໍ່ມີຫົວໃຊ້ port ຈາກ Dedicated Server.bat ທີ່ສະຫນອງໂດຍ default. ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍກ່ອນທີ່ເຈົ້າພາບ.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ໃຊ້ Windows server executable ໃນການໂຫລດ alpha. ກວດເບິ່ງຜົນຜະລິດຂອງເຄື່ອງແມ່ຂ່າຍແລະ ສໍາ ເລັດການຕັ້ງຄ່າ backend ທີ່ ຈໍາ ເປັນກ່ອນການໂຮດ.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Operation Valor. ການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍໂດຍຜ່ານການຕັ້ງຄ່າທີ່ສະຫນອງ. ກວດເບິ່ງຮູບແບບເກມທີ່ຄັດເລືອກແລະການຕັ້ງຄ່າເຄືອຂ່າຍກ່ອນທີ່ຈະອະນຸຍາດໃຫ້ຜູ້ຫຼິ້ນເຊື່ອມຕໍ່.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>ການທົບທວນຄືນ SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. ເບິ່ງ Outerstellar_ServerOverrides_Help.txt ສໍາລັບການຕັ້ງຄ່າທີ່ສະຫນັບສະຫນູນ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Over The Top: WWI. ກວດເບິ່ງ ServerInfo.ini ແລະ ServerConfiguration.ini ໃນເອກະສານເຄື່ອງແມ່ຂ່າຍ. ປັບຕັ້ງຄ່າເຄືອຂ່າຍແລະເຂົ້າເຖິງບ່ອນນັ້ນກ່ອນເລີ່ມຕົ້ນ.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Past Fate. ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນແລະການຕັ້ງຄ່າເຄືອຂ່າຍກ່ອນການໂຮດ. ຄໍາ ສັ່ງການເປີດຕົວ Windows ແມ່ນມາຈາກເຄື່ອງມື Steam server.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ເປີດຕົວ Windows binary ຊື່ໃນ StartServer.bat. ການທົບທວນ RemSurvival\Saved\Config\WindowsServer ຫຼັງຈາກການແລ່ນຄັ້ງທໍາອິດ.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>ກະກຽມ Renown_Combat\Saved\Config\WindowsServer\Engine.ini ໂດຍການຕັ້ງຄ່າຂອງຜູ້ເຜີຍແຜ່ server EpicOnlineServices ທີ່ອຸທິດຕົນກ່ອນ. ຮັກສາຄຸນຄ່າເຫລົ່ານີ້ເປັນສ່ວນຕົວ. ກວດເບິ່ງແສງໄຟແຍກຕ່າງຫາກ ແລະດ່ານ RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>ຕິດຕັ້ງ x64 .NET 8 runtime. ໃນ config.json ກໍານົດ AutoStartWorldName ໃຫ້ເປັນໂລກທີ່ມີຢູ່ແລ້ວ ຫຼືຕັ້ງຄ່າ AutoCreateAndLoadWorld. ຮັກສາ backup ກ່ອນທີ່ຈະປ່ຽນໂລກ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍບໍ່ມີຫົວ. ກວດເບິ່ງການຕັ້ງຄ່າເກມກ່ອນທີ່ຈະແບ່ງປັນທີ່ຢູ່ຂອງມັນ.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>ໃຊ້ເຄື່ອງເປີດຕົວເຄື່ອງແມ່ຂ່າຍທີ່ສະ ຫນອງ ໃຫ້ຕັ້ງຄ່າການປະຊຸມແລະເລີ່ມຕົ້ນເຄື່ອງແມ່ຂູ້. ຢຸດການໂຕ້ຕອບໃນ launcher ກ່ອນທີ່ຈະປິດມັນ.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ແກ້ໄຂ server.cfg ກ່ອນເລີ່ມຕົ້ນ. ກວດເບິ່ງ Readme-Server.txt ສໍາ ລັບຂໍ້ ຈໍາ ກັດຂອງເຄື່ອງແມ່ຂ່າຍແລະເອກະສານໃນ ServerConfig ສໍາ ລັບການຕັ້ງຄ່າເກມ.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ອ່ານ SERVER_HOSTING_AGREEMENT.txt ກ່ອນທີ່ເຈົ້າພາບ. ເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນໃຊ້ ID ເກມພື້ນຖານ Steam ເມື່ອມັນເລີ່ມຕົ້ນ.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ເລີ່ມຕົ້ນ dedicated_server.exe ໂດຍກົງ. ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງຫຼີ້ນແລະເກມກ່ອນທີ່ຈະແບ່ງປັນລາຍລະອຽດຂອງການເຊື່ອມຕໍ່.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>ເຄື່ອງແມ່ຂ່າຍເລີ່ມຕົ້ນໃນໂຫມດຊຸມຊົນ. ກວດເບິ່ງເອກະສານ game_server_config JSON ໃນ Bin.Release.Dedicated ສໍາ ລັບກອງປະຊຸມທີ່ທ່ານວາງແຜນທີ່ຈະ ດໍາ ເນີນ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍແລະເກັບສະຖານທີ່ຫຼັງຈາກການເປີດຕົວຄັ້ງ ທໍາ ອິດ. ສໍາ ຮອງຂໍ້ມູນການເກັບຮັກສາພາຍນອກແຍກຕ່າງຫາກຖ້າມັນຢູ່ນອກບັນຊີການຕິດຕັ້ງ.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>ກວດເບິ່ງ serverconfig.txt ທີ່ລວມເຂົ້າກ່ອນທີ່ຈະເປັນເຈົ້າພາບ. ກວດເບິ່ງເກມ, ການໂອນເອກະສານແລະ Steam port ຄໍາ ຖາມໃນເອກະສານນັ້ນ.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>ການເລີ່ມຕົ້ນຄັ້ງ ທໍາ ອິດສ້າງ Configs\WorldConfig.ini. ລໍຖ້າການເລີ່ມຕົ້ນໃຫ້ ສໍາ ເລັດ, ຢຸດເຄື່ອງແມ່ຂ່າຍ, ຫຼັງຈາກນັ້ນແກ້ໄຂເອກະສານນັ້ນກ່ອນທີ່ຈະເປັນເຈົ້າພາບ.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Starbound. ເລີ່ມຕົ້ນຄັ້ງດຽວ, ຢຸດ, ຫຼັງຈາກນັ້ນທົບທວນຄືນ storage\starbound_server.config. ຕັ້ງຂໍ້ ຈໍາ ກັດການເຂົ້າເຖິງແລະບັນຊີຜູ້ຫຼິ້ນກ່ອນທີ່ຈະແບ່ງປັນເຄື່ອງແມ່ຂ່າຍ.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ສ້າງໂລກແບບເລີ່ມຕົ້ນໃນຄັ້ງ ທໍາ ອິດ. ໃຊ້ການເຊື່ອມຕໍ່ເຊື່ອມຕໍ່ກັບໃບຢັ້ງຢືນທີ່ຕິດຕັ້ງຈາກເຄື່ອງຈັກເຄື່ອງແມ່ຂ່າຍ. ຜູ້ໃຊ້ທ້ອງຖິ່ນອາດຈະເຫັນລະຫັດຜ່ານການເຊື່ອມຕໍ່ຖ້າທ່ານລວມມັນໃນຕົວເລືອກເລີ່ມຕົ້ນ.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat ໄດ້ສະຫນອງຄໍາຮ້ອງຂໍສໍາລັບໂຫມດ Server ແລະໂຫມດເກມ. ສໍາ ເລັດທັງສອງ ຄໍາ ແນະ ນໍາ ໃນປ່ອງຢ້ຽມເຄື່ອງແມ່ຂ່າຍ. ປິດປ່ອງຢ້ຽມນັ້ນຫຼັງຈາກທີ່ເຄື່ອງແມ່ຂ່າຍອອກໄປ.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>ການທົບທວນ options.ini ໃນ Community-Server-Build. ເຄື່ອງແມ່ຂ່າຍທີ່ສະຫນອງຮັບຟັງໃນ TCP port 58778. ແບ່ງປັນລາຍລະອຽດການເຊື່ອມຕໍ່ກັບຜູ້ຫຼິ້ນທີ່ ຫນ້າ ເຊື່ອຖືເທົ່ານັ້ນ.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າຂອງໂລກໃນ settings.json ກ່ອນທີ່ຈະເລີ່ມຕົ້ນ. Synix ຮັກສາການຕັ້ງຄ່າໂລກທີ່ຕິດຕັ້ງເມື່ອທ່ານປ່ຽນຊື່ເຄື່ອງແມ່ຂ່າຍ, ລະຫັດຜ່ານ, port ຫຼື ຈໍາ ກັດເຄື່ອງຫຼີ້ນ.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ການຕັ້ງຄ່າເຂດໂດຍໃຊ້ເຄື່ອງມືເຄື່ອງແມ່ຂ່າຍທີ່ສະ ຫນອງ. ກວດເບິ່ງການຕັ້ງຄ່າການເຂົ້າເຖິງແລະຄວາມຕ້ອງການເຄືອຂ່າຍກ່ອນທີ່ຈະແບ່ງປັນເຂດ.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ເລີ່ມຕົ້ນຄັ້ງດຽວ, ຫຼັງຈາກນັ້ນຢຸດ. ປະຕິບັດຕາມ SNM2020\Content\Docs\Dedicated-Server-README.txt ເພື່ອກະກຽມ Saved\Config\WindowsServer\Game.ini. ຕັ້ງ ID ຂອງເຈົ້າຂອງ Steam ແລະໃຊ້ຊື່ເຄື່ອງແມ່ຂ່າຍທີ່ອະນຸຍາດ.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ເລືອກບ່ອນເກັບຂໍ້ມູນແລະແຜນທີ່ໃນ dedicated_server_config.json ກ່ອນທີ່ເຈົ້າພາບ. ກວດເບິ່ງການຕັ້ງຄ່າຮອງຮັບແລະດາວທຽມໃນ dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍແລະເສັ້ນທາງຫຼັງຈາກເລີ່ມຕົ້ນຄັ້ງ ທໍາ ອິດ. ເຄື່ອງມື Steam ເປີດຕົວເຄື່ອງແມ່ຂ່າຍ Windows ພາຍໃຕ້ TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ຄວາມເຫັນແບບເລີ່ມຕົ້ນແມ່ນ LAN. ກວດເບິ່ງ server.cfg ຫຼັງຈາກການເປີດຕົວຄັ້ງ ທໍາ ອິດແລະຕັ້ງລະຫັດຜ່ານກ່ອນທີ່ຈະອະນຸຍາດໃຫ້ເຄື່ອງຫຼີ້ນອິນເຕີເນັດ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>ເຄື່ອງຖີ້ມ Windows ຮອງຮັບຕ້ອງການ PowerShell. ກວດເບິ່ງ README.en.md ແລະຕັ້ງຄ່າສະພາບແວດລ້ອມກ່ອນການຈັດແຈງ. ໄຟລ໌ example.env ແມ່ນພຽງແຕ່ການອ້າງອີງເທົ່ານັ້ນ.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ເລີ່ມຕົ້ນເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນດ້ວຍເຄື່ອງແມ່ຂູ້ Steam ແລະຕົວເລືອກບັນທຶກ. ກວດເບິ່ງບັນທຶກຂອງເຄື່ອງແມ່ຂ່າຍ ສໍາ ລັບລາຍລະອຽດການເຊື່ອມຕໍ່ຂອງທ່ານ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ເລີ່ມຕົ້ນ Mod TTT ໃນໂຫມດຄອນໂຊລ. ກວດເບິ່ງ ttt\server.cfg ແລະການ ຫມູນ ວຽນແຜນທີ່ກ່ອນທີ່ເປັນເຈົ້າພາບ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ກວດເບິ່ງ README_server.txt ກ່ອນທີ່ເຈົ້າພາບ. ທ່າເຮືອສອບຖາມ = Port ເກມ + 1. ໃຫ້ທັງສອງຢ່າງເປັນອິດສະຫຼະ ສໍາ ລັບແຕ່ລະກໍລະນີ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>ເຂົ້າສູ່ລະບົບ Steam ດ້ວຍບັນຊີທີ່ເປັນເຈົ້າຂອງ Ultimate Poker. ຕັ້ງຄ່າຕາຕະລາງແລະການເຂົ້າເຖິງຂອງທ່ານໃນ UP Server. ຢືນຢັນລາຍລະອຽດການເຊື່ອມຕໍ່ໃນປ່ອງຢ້ຽມຂອງມັນກ່ອນທີ່ຈະເຊື້ອເຊີນຜູ້ຫຼິ້ນ.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>ຮັກສາເສັ້ນທາງເກັບຮັກສາແລະສະຖານະພາບດຽວກັນລະຫວ່າງການເລີ່ມຕົ້ນ ໃຫມ່. ກວດເບິ່ງຂໍ້ ກໍາ ນົດ README ທີ່ສະ ຫນອງ ໃຫ້ ສໍາ ລັບ Steam ການແບ່ງປັນ ໃຫມ່. ການຂົນສົ່ງເກມໃຊ້ Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>ກວດເບິ່ງບັນທຶກຂອງເຄື່ອງແມ່ຂ່າຍແລະການຕັ້ງຄ່າເກມຫຼັງຈາກການເປີດຕົວຄັ້ງ ທໍາ ອິດ. ການຕັ້ງຄ່າການເຂົ້າເຖິງໃນໄຟລ໌ເຄື່ອງແມ່ຂ່າຍເກມ.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ໂປຣໄຟລ໌ນີ້ໃຊ້ Windows Vengeance Reboot ທີ່ສາມາດປະຕິບັດໄດ້ຈາກເຄື່ອງມື server ທີ່ອຸທິດຕົນ. ກວດເບິ່ງການຕັ້ງຄ່າຂອງເຄື່ອງແມ່ຂ່າຍກ່ອນທີ່ໃຫ້ບໍລິການ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>ແກ້ໄຂ playlist.txt ແລະທົບທວນຄືນ manual.txt ກ່ອນທີ່ເຈົ້າພາບ. ການຕັ້ງຄ່າລ່ວງ ຫນ້າການເປີດຕົວ Steam ແມ່ນເປີດໃຊ້ງານ bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ກວດເບິ່ງໄຟລ໌ serverprefs ທີ່ຕິດຕັ້ງແລະເລືອກໂລກໃນເຄື່ອງຈັກເຄື່ອງແມ່ຂ່າຍ. ໃຊ້ຄວາມມັກຂອງເຄື່ອງແມ່ຂ່າຍດຽວກັນ ສໍາ ລັບການເລີ່ມຕົ້ນຕໍ່ໄປ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>ໃຊ້ WildOmissionServerConfigurator.exe ທີ່ສະຫນອງໃຫ້ເພື່ອຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍທີ່ອຸທິດຕົນກ່ອນທີ່ຈະເລີ່ມຕົ້ນມັນໃນ Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ໃຊ້ window server ທີ່ອຸທິດຕົນເພື່ອເລືອກແລະຕັ້ງຄ່າໂລກ. ຢືນຢັນການຕັ້ງຄ່າເຄືອຂ່າຍ ສໍາ ລັບໂລກທີ່ຖືກເລືອກກ່ອນທີ່ຈະແບ່ງປັນມັນ.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ກວດເບິ່ງການຕັ້ງຄ່າແລະທາງເລືອກເຂົ້າເຖິງທີ່ສະ ຫນອງ ໂດຍ Zector7Server ກ່ອນທີ່ຈະແບ່ງປັນລາຍລະອຽດການເຊື່ອມຕໍ່ຂອງທ່ານ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ນີ້ແມ່ນສະບັບ GoldSrc ກວດເບິ່ງ zp\server.cfg ກ່ອນເລີ່ມຕົ້ນແລະ ນໍາ ໃຊ້ແຜນທີ່ທີ່ຕິດຕັ້ງຢູ່ພາຍໃຕ້ zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ການທົບທວນຄືນ ZSGO\Content\DedicatedServer\ServerConfig.json. ໃຊ້ຄ່າທີ່ແຕກຕ່າງກັນ ສໍາ ລັບເກມແລະ Steam port ຄໍາ ຖາມ.</value></data>
 </root>

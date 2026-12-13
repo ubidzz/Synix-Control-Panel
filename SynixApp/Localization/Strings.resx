@@ -6034,6 +6034,7 @@ Free up space or choose another save location, then try again.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login was cancelled, rejected, or the authenticated installation could not be verified.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Sign in to Steam with an account that owns {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Error: AppID not found, no subscription, or SteamCMD reported a failure.</value>
   </data>
@@ -11891,11 +11892,11 @@ Stop before changing files that require a restart. Do not replace an existing wo
 IF PLAYERS CANNOT JOIN
 Check edition, game/loader versions, required mods, and the selected edition&apos;s actual port/protocol. For an early exit, inspect the game log for agreement, runtime, memory, or dependency errors.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Use game.mods GUID entries in the server JSON. Local -addons/-addonsDir testing is a separate hosting mode, not Steam Workshop ID installation.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Start the server completely for its initial startup, shut it down, and then configure your server settings!
 
-2. Modify &apos;serverConfig_Core.txt&apos; to adjust regiment options, game modes, and admin IDs.
+2. Modify 'serverconfig_default.txt' to adjust regiment options, game modes, and admin IDs.
 
 3. Official Documentation: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix could not find a topic containing &quot;{0}&quot;.
@@ -11905,13 +11906,13 @@ Try a shorter phrase or search for a related term such as Satisfactory, token, M
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTICLE</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Launch Options and External Scripts</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Not Required</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Initialize the server once to output &apos;Settings.xml&apos;, then shut it down.
+1. Install the 64-bit .NET 6 runtime for CryoFall, start the server once, then shut it down.
 
-2. Edit the XML document to customize game server rules and protection values.
+2. Edit 'Data\SettingsServer.xml' to configure the server and its operators.
 
-3. Official Documentation: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Official Documentation: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Current state reported by the Synix engine</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
@@ -12128,11 +12129,11 @@ DIAGNOSTICS AND SCHEDULES
 Diagnostics reads recent log and crash-report tails for common Java, memory, dependency, port, world, and tick-time problems. No detected pattern is not proof the server is healthy. Performance opens the resource monitor; CPU and RAM measurements are not a substitute for game tick profiling.
 
 Schedules opens Synix&apos;s existing restart and maintenance settings. Choose the desired days, time, player-wait behavior, backup, and update options, then review and save. The workspace does not create a second scheduler or change your schedule automatically.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Run the server once to generate &apos;ServerConfig.json&apos;, then shut it down.
+1. Check the TCP and UDP ports in 'SFS2X\config\server.xml'.
 
-2. Update the JSON file to define clan rules and island types.
+2. Synix starts the bundled Java server through 'SFS2X\oor-server.bat'.
 
 3. Official Documentation: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12850,11 +12851,11 @@ Keep any network test narrowly scoped to the game&apos;s real port and protocol.
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Requires a compatible Metamod:Source and SourceMod build for this server version. Compiled .smx plugins go in synergy/addons/sourcemod/plugins; accompanying translations, gamedata and extensions retain their documented folders.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader server mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>The developer documents multiplayer mod support and a mod manager. Build 41 and Build 42 mods are not interchangeable; mod identifiers, dependencies, load order and the dedicated-server setup must match the installed build. Review unstable-build warnings and back up the world before changes.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Start the server completely for its initial startup, shut it down, and then configure your server settings!
 
-2. Modify &apos;Game.ini&apos; to set up sector rules and secure access controls.
+2. Review 'DedicatedServerConfig.cfg' and change the default password before hosting.
 
 3. Official Documentation: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod packages</value></data>
@@ -14396,4 +14397,92 @@ Approve only if this is your username.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Remote access pairing does not transfer. If you use remote access, pair the new computer with your account at manager.synix.info after restoring Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound mod packages</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Put compatible .pak files directly in the dedicated server’s mods folder. Use unique filenames and keep the server and players on compatible versions.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp with Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Install compatible builds of Metamod and CounterStrikeSharp under game/csgo/addons. Follow the plugin author’s instructions for dependencies and server restarts.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server mod packs</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Select the parent directory of the pack folders with --mods-dir and pass pack manifest IDs to --enable-mods. Review save compatibility before enabling a pack.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>The Steam tool starts AceSquaredDedicated.exe directly. Review the server’s own settings before sharing a connection.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>The first launch creates Server Config.ini. Stop the server to change relay and access settings there. Check the console for your join code.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Review the supplied StartServer.bat and your server settings before starting. The launcher loads the publisher’s online service settings.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Sign in to Steam with an account that owns Assetto Corsa EVO. Use the supplied server launcher to select tracks, cars, network settings and session rules. Start and stop sessions in the launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Review AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configure the password, capacity and administrator Steam IDs before hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Read the disclaimer included with the server files before starting. Review the server settings and save location before inviting players.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Use the dedicated server’s own settings to control access and networking. Check its console for connection details.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Review Birthright\Saved\Config\WindowsServer\Game.ini for server name and description. The server manages its network settings.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>After the first start, stop the server and configure admins and world settings in BRICK_2\Saved\BrickServer.json. Review SERVER_SETTINGS.txt in the same folder.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generate a dedicated server hosting token in your Brickadia account. Keep it private and use a separate token for each instance.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Copy ServerSettingsExample.ini to CURE2\Saved\Config\WindowsServer\ServerSettings.ini if it does not already exist. Review map rotation, bots and automatic updates there.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>This profile hosts a public CS2 server. Allow space for the full App 730 download and create a separate Steam Game Server Login Token for this instance. Keep the token private.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Install the 64-bit .NET 6 runtime required by CryoFall. Configure Data\SettingsServer.xml after the first launch.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Install Node.js and review the supplied start.bat before launching. It runs npm install followed by npm start and leaves a command window open on exit. Configure settings.json before hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Check the dedicated server configuration before inviting players. The default connection uses UDP 7777 and 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Review the server ID, region and saved settings before hosting. Change the server ID if you host multiple instances.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Review the supplied Start Dedicated Server.bat and configure its launch settings before use. Keep online service credentials out of Synix launch arguments.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Review duckoleon_content\config\ConfigTemplate.txt and configure the server using the supplied example. The game manages its own network settings.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix uses the Synix world in ServerData. Review ServerData\appsettings.json and the world settings in ServerData\Worlds\Synix before opening the server to players.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Review the server settings and the built-in status API described in README.md. The status endpoint uses port 3000 by default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix starts the dedicated GrappleServer with logging enabled. Use its server settings for access and networking.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>The Steam preset starts Dropzone on Wetlands. Use the supplied server documentation to review the game mode, bot count and match settings.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Review ServerConfig.ini before starting. Synix launches the dedicated ServerMap with the supplied configuration.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Use Configs\server.example.ini as a reference for the game, Steam and query ports. Edit your own server settings before hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>The first launch creates server.yaml. Stop the server before editing it. Use server.example.yaml as a reference and review access restrictions and network settings.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Sign in to Steam with an account that owns Gang Beasts. Review the name, port, password and public visibility in the supplied server wrapper before hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>This profile starts the bundled GoldSrc server with the zamnhlmp mod. Check the mod settings and installed maps before hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Sign in to Steam with an account that owns Industrial Legion. Synix starts Warfare4Server with the Steam log option. Use the dedicated server settings to configure access and networking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Start once, stop the server, then edit InfiniteRails_Data\config.txt. An empty whitelist.txt allows everyone to join.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>This starts the EpicCity map. Review the listen port, player limit and server name before sharing your server.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Create server-config.json with the bundled server manager or the server’s --init-config option. Review the configuration before starting. Keep directory credentials out of launch arguments.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Follow the installation guide under Setup Instructions and review JsonData\ServerInfo.json before hosting. Check the .NET requirements for the Windows build.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Review KoA\Saved\Config\WindowsServer\GameExample.ini. Set the session name, save name and private passwords in Game.ini before hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Sign in to Steam with an account that owns Legends of Aria Eternal. Configure your shard in the dedicated server launcher. Use the launcher to start and stop the shard.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Copy server.rp-example.cfg or server.drift-example.cfg to server.cfg and edit it before starting. The server uses Steam relay and needs no port forwarding.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>The supplied DeathMatch preset uses DM-Mars and the DedicatedServer2 configuration directory. Review the Steam and game ports before starting.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>This profile requires interactive mode. Follow README_SERVER.txt for DirectPlay and one-time AllSrv registration in interactive mode. Stop any Allegiance Windows service first. Synix does not install or manage the service.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>This starts the 4v4 Hunt preset on Mansion. Review region and game rules against the supplied start_server.bat when changing the launch options.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>The headless server uses the port from the supplied Dedicated Server.bat by default. Review the server settings before hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix uses the Windows server executable in the alpha download. Review the server output and complete any required backend setup before hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Sign in to Steam with an account that owns Operation Valor. Configure the server through its supplied settings. Review the selected game mode and network settings before allowing players to connect.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Review SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. See Outerstellar_ServerOverrides_Help.txt for the supported settings.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Sign in to Steam with an account that owns Over The Top: WWI. Review ServerInfo.ini and ServerConfiguration.ini in the server files. Configure network settings and access there before starting.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Sign in to Steam with an account that owns Past Fate. Review the dedicated server settings and network configuration before hosting. The Windows launch command comes from the Steam server tool.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix launches the Windows binary named in StartServer.bat. Review RemSurvival\Saved\Config\WindowsServer after the first run.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Prepare Renown_Combat\Saved\Config\WindowsServer\Engine.ini with the publisher’s dedicated server EpicOnlineServices settings first. Keep those values private. Check the separate beacon and RCON ports.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Install the x64 .NET 8 runtime. In config.json, set AutoStartWorldName to an existing world or configure AutoCreateAndLoadWorld. Keep a backup before changing worlds.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix starts the headless server. Review the game settings before sharing its address.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Use the supplied server launcher to configure the session and start the server. Stop the session in the launcher before closing it.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg before starting. Review Readme-Server.txt for server limits and the files under ServerConfig for game settings.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Read SERVER_HOSTING_AGREEMENT.txt before hosting. The dedicated server uses the base game Steam ID when it starts.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix starts dedicated_server.exe directly. Review the server console and game settings before sharing connection details.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>The server starts in community mode. Review the game_server_config JSON files in Bin.Release.Dedicated for the session you plan to run.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Review the server configuration and save location after the first launch. Back up external save data separately if it is outside the installation directory.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Review the included serverconfig.txt before hosting. Check the game, file transfer and Steam query ports in that file.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>The first start creates Configs\WorldConfig.ini. Wait for initialization to finish, stop the server, then edit that file before hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Sign in to Steam with an account that owns Starbound. Start once, stop, then review storage\starbound_server.config. Set access restrictions and player accounts there before sharing the server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste creates a default world on first start. Use the certificate-pinned join link from the server console. A join password supplied through launch options can be visible to local users.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>The supplied launch.bat prompts for server mode and game mode. Complete both prompts in the server window. Close that window after the server exits.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Review options.ini in Community-Server-Build. The supplied server listens on TCP port 58778. Share connection details only with trusted players.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Review world settings in settings.json before starting. Synix keeps the installed world settings when you change the server name, password, port or player limit.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configure the zone using the supplied server tools. Review access settings and network requirements before sharing the zone.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Start once, then stop. Follow SNM2020\Content\Docs\Dedicated-Server-README.txt to prepare Saved\Config\WindowsServer\Game.ini. Set the owner Steam ID and use an allowed server name.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Choose a save slot and map in dedicated_server_config.json before hosting. Review the backup and planet settings in dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Review the server settings and route after the first start. The Steam tool launches the Windows server under TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>The default visibility is LAN. Review server.cfg after the first launch and set a password before allowing Internet players.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>The bundled Windows launcher requires PowerShell. Review README.en.md and configure the environment before hosting. The example.env file is a reference only.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix starts the dedicated server with the Steam server and log options. Review the server log for your connection details.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix starts the bundled TTT mod in console mode. Review ttt\server.cfg and the map rotation before hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Review README_server.txt before hosting. The query port is one above the game port. Leave both free for each instance.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Sign in to Steam with an account that owns Ultimate Poker. Configure your table and access settings in UP Server. Confirm the connection details in its window before inviting players.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Keep the same save path and scenario between restarts. Review the supplied README for Steam redistributable requirements. Game traffic uses Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Review the server log and game settings after the first launch. Configure access in the game’s server files.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>This profile uses the Windows Vengeance Reboot executable from the dedicated server tool. Review server settings before hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edit playlist.txt and review manual.txt before hosting. The default Steam launch preset enables bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Review the installed serverprefs files and choose the world in the server console. Use the same server preferences for subsequent starts.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Use the supplied WildOmissionServerConfigurator.exe to configure the dedicated server before starting it in Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Use the dedicated server window to select and configure a world. Confirm the networking settings for the selected world before sharing it.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Review the settings and access options provided by Zector7Server before sharing your connection details.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>This is the GoldSrc edition. Review zp\server.cfg before starting and use maps installed under zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Review ZSGO\Content\DedicatedServer\ServerConfig.json. Use different values for the game and Steam query ports.</value></data>
 </root>

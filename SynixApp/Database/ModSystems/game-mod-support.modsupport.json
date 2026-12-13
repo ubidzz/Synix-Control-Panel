@@ -2230,6 +2230,659 @@
         "https://github.com/alliedmodders/sourcemod/blob/master/gamedata/core.games/common.games.txt",
         "https://wiki.alliedmods.net/Managing_your_Sourcemod_installation"
       ]
+    },
+    {
+      "gameId": "stormforge",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "starwaste",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "brick-2-rags-2-riches",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "the-heros-legacy",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "saurora",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "bellwright",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "limp-mode",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "kaironia",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "everlast-undying-tale",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "duckoleon",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "scramble-knights-online",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "big-wok",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "infinite-rails",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "past-fate",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "assetto-corsa-evo",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "starbound",
+      "status": "Documented",
+      "reviewedOn": "2026-12-12",
+      "methods": [
+        "Starbound mod packages"
+      ],
+      "notes": "Put compatible .pak files directly in the dedicated server’s mods folder. Use unique filenames and keep the server and players on compatible versions.",
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=735510285",
+        "https://www.starbounder.org/Mods/Installation"
+      ]
+    },
+    {
+      "gameId": "over-the-top-wwi",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "legends-of-aria-eternal",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "industrial-legion",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "operation-valor",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "gang-beasts",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "ultimate-poker",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "counter-strike-2",
+      "status": "Documented",
+      "reviewedOn": "2026-12-12",
+      "methods": [
+        "CounterStrikeSharp with Metamod:Source"
+      ],
+      "notes": "Install compatible builds of Metamod and CounterStrikeSharp under game/csgo/addons. Follow the plugin author’s instructions for dependencies and server restarts.",
+      "sources": [
+        "https://docs.cssharp.dev/docs/guides/getting-started.html"
+      ]
+    },
+    {
+      "gameId": "brickadia",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "alchemy-factory",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "astro-colony",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "terratech-worlds",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "romestead",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "draconia",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "swords-n-magic-and-stuff",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "rem-survival",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "never-split-the-party",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "midnight-ghost-hunt",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "scp-reenter",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "turbo-sliders-unlimited",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "uptime-a-cloud-provider-sim",
+      "status": "Documented",
+      "reviewedOn": "2026-12-12",
+      "methods": [
+        "Server mod packs"
+      ],
+      "notes": "Select the parent directory of the pack folders with --mods-dir and pass pack manifest IDs to --enable-mods. Review save compatibility before enabling a pack.",
+      "sources": [
+        "https://github.com/rubyrack/uptime-tools"
+      ]
+    },
+    {
+      "gameId": "ttt-classic",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "zombie-panic",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "half-life-cross-product",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "ymir",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "animalia-survival",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "dragonhold",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "codename-cure-ii",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "birthright",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "deceive-inc",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "exfil",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "fight-or-flight",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "fpv-kamikaze-drone",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "fragsurf",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "galactic-prospectors",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "jetball",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "key-to-heaven",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "kingdom-of-atham-crown-of-the-champions",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "master-arena",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "outerstellar",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "scp-containment-breach-2",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "scp-containment-breach-multiplayer",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "shatterline",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "space-impossible",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "stockwave-online",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "ace-squared",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "deadswitch-3",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "fadeout-underground",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "microsoft-allegiance",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "new-citizen",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "renown",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "solace-crafting",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "sphere-shootout",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "stickforge",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "subspace-reticulum",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "the-bus",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "tidewrack",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "toaster-arena",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "vector-strike",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "vengeance",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "vox-machinae",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "voxel-turf",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "wild-omission",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "zector-7",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
+    },
+    {
+      "gameId": "zombie-survival-game-online",
+      "status": "NeedsVerification",
+      "reviewedOn": "2026-12-12",
+      "methods": [],
+      "notes": "Server mod installation is unverified for this build. Check the mod author’s dedicated server instructions before choosing a folder.",
+      "sources": []
     }
   ]
 }

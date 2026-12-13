@@ -6034,6 +6034,7 @@ Synix மீண்டும் திறக்கப்படாவிட்ட�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam உள்நுழைவு ரத்து செய்யப்பட்டது, நிராகரிக்கப்பட்டது அல்லது அங்கீகரிக்கப்பட்ட நிறுவல் சரிபார்க்கப்படவில்லை.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும்.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam தவறுஃ AppID காணப்படவில்லை, சந்தா இல்லை அல்லது SteamCMD ஒரு தோல்வியை தெரிவித்தது.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix இந்த அமைப்புகளை உள்ளீட்டைத
 வீரர்கள் சேர முடியாவிட்டால்
 பதிப்பு, விளையாட்டு / ஏற்றி பதிப்புகள், தேவையான மாட்கள் மற்றும் தேர்ந்தெடுக்கப்பட்ட பதிப்பின் உண்மையான போர்ட் / நெறிமுறை ஆகியவற்றை சரிபார்க்கவும். முன்கூட்டியே வெளியேறுவதற்கு, ஒப்புதல், இயக்க நேரம், நினைவகம் அல்லது சார்பு பிழைகள் உள்ளதா என்று விளையாட்டு பதிவேட்டில் சரிபார்க்கவும்.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON சேவையகத்தில் game.mods GUID உள்ளீடுகளைப் பயன்படுத்தவும். உள்ளூர் -addons / -addonsDir சோதனை என்பது ஒரு தனி ஹோஸ்டிங் பயன்முறையாகும், Steam பட்டறை ஐடி நிறுவல் அல்ல.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
 
 1. சேவையகத்தை முழுமையாக தொடங்கவும், அதை மூடவும், பின்னர் உங்கள் சேவையக அமைப்புகளை கட்டமைக்கவும்!
 
-2. "serverConfig_Core.txt" ஐ மாற்றியமைத்து, படைகளின் விருப்பங்கள், விளையாட்டு முறைகள் மற்றும் நிர்வாகி ஐடிகளை சரிசெய்யவும்.
+2. "serverconfig_default.txt" ஐ மாற்றியமைத்து, படைகளின் விருப்பங்கள், விளையாட்டு முறைகள் மற்றும் நிர்வாகி ஐடிகளை சரிசெய்யவும்.
 
 3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" என்ற தலைப்பைக் கண்டுபிடிக்க முடியவில்லை.
@@ -11910,13 +11911,13 @@ Synix இந்த அமைப்புகளை உள்ளீட்டைத
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>கட்டுரை</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>விருப்பங்கள் மற்றும் வெளிப்புற ஸ்கிரிப்ட்களைத் தொடங்கவும்</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>தேவையில்லை</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
 
-1. 'Settings.xml' ஐ வெளியிட சேவையகத்தை ஒரு முறை ஆரம்பிக்கவும், பின்னர் அதை மூடவும்.
+1. CryoFall க்கான 64-bit .NET 6 இயக்க நேரத்தை நிறுவவும், சேவையகத்தை ஒரு முறை தொடங்கவும், பின்னர் அதை அணைக்கவும்.
 
-2. விளையாட்டு சேவையக விதிகள் மற்றும் பாதுகாப்பு மதிப்புகளை தனிப்பயனாக்க XML ஆவணத்தை திருத்தவும்.
+2. சேவையகத்தையும் அதன் ஆபரேட்டர்களையும் கட்டமைக்க 'Data\SettingsServer.xml' ஐத் திருத்தவும்.
 
-3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix இயந்திரத்தால் தெரிவிக்கப்பட்ட தற்போதைய நிலை</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
 
@@ -12133,11 +12134,11 @@ Modrinth பதிவிறக்கங்கள் ஹாஷ் சரிபா
 நோயறிதல் Java, நினைவகம், சார்பு, துறைமுகம், உலகம் மற்றும் டைக்-டைம் சிக்கல்களுக்கான சமீபத்திய பதிவு மற்றும் விபத்து அறிக்கைகளை படிக்கிறது. எந்தவொரு கண்டறியப்பட்ட வடிவமும் சேவையகத்தின் ஆரோக்கியத்தை நிரூபிக்காது. செயல்திறன் வள கண்காணிப்பைத் திறக்கிறது; CPU மற்றும் RAM அளவீடுகள் விளையாட்டு தட்டுகளை சுயவிவரப்படுத்துவதற்கு மாற்றாக இல்லை.
 
 அட்டவணைகள் Synix இன் தற்போதைய மறுதொடக்கம் மற்றும் பராமரிப்பு அமைப்புகளைத் திறக்கிறது. விரும்பிய நாட்கள், நேரம், வீரர் காத்திருப்பு நடத்தை, காப்புப்பிரதி மற்றும் புதுப்பிப்பு விருப்பங்களைத் தேர்ந்தெடுத்து, பின்னர் மதிப்பாய்வு செய்து சேமிக்கவும். பணிவெளி இரண்டாவது அட்டவணையை உருவாக்காது அல்லது உங்கள் அட்டவணையை தானாகவே மாற்றாது.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
 
-1. சேவையகத்தை ஒரு முறை இயக்கி ServerConfig.json ஐ உருவாக்கவும், பின்னர் அதை அணைக்கவும்.
+1. 'SFS2X\config\server.xml' இல் உள்ள TCP மற்றும் UDP துறைமுகங்களை சரிபார்க்கவும்.
 
-2. கிளான் விதிகள் மற்றும் தீவு வகைகளை வரையறுக்க JSON கோப்பை புதுப்பிக்கவும்.
+2. Synix தொகுக்கப்பட்ட Java சேவையகத்தை 'SFS2X\oor-server.bat' மூலம் தொடங்குகிறது.
 
 3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java க்கு, Synix இன் தேர்வாளர்கள�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>இந்த சேவையக பதிப்பிற்கு இணக்கமான Metamod:Source மற்றும் SourceMod கட்டமைப்பைத் தேவைப்படுகிறது. தொகுக்கப்பட்ட .smx செருகுநிரல்கள் synergy/addons/sourcemod/plugins இல் செல்கின்றன; இணைந்த மொழிபெயர்ப்புகள், கேமடேட்டாக்கள் மற்றும் நீட்டிப்புகள் அவற்றின் ஆவணப்படுத்தப்பட்ட கோப்புறைகளை வைத்திருக்கின்றன.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader சேவையக மாட்கள்</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>டெவலப்பர் மல்டிபிளேயர் மாட் ஆதரவு மற்றும் ஒரு மாட் மேலாளர் ஆவணங்களை. Build 41 மற்றும் Build 42 மாட்கள் பரிமாறிக்கொள்ள முடியாதவை; மோட் அடையாளங்காட்டிகள், சார்புகள், சுமை வரிசை மற்றும் அர்ப்பணிக்கப்பட்ட சேவையக அமைப்பு நிறுவப்பட்ட பில்ட் உடன் பொருந்த வேண்டும். நிலையான எச்சரிக்கைகளை மறுபரிசீலனை செய்து, மாற்றங்களுக்கு முன்னர் உலகை ஆதரிக்கவும்.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>விமர்சன அமைப்பு தேவைஃ
 
 1. சேவையகத்தை முழுமையாக தொடங்கவும், அதை மூடவும், பின்னர் உங்கள் சேவையக அமைப்புகளை கட்டமைக்கவும்!
 
-2. "Game.ini" என்ற பெயரை மாற்றியமைத்து, துறை விதிமுறைகளை அமைக்கவும், அணுகல் கட்டுப்பாடுகளை பாதுகாக்கவும்.
+2. 'DedicatedServerConfig.cfg' ஐப் பார்க்கவும் மற்றும் ஹோஸ்டிங் செய்வதற்கு முன் இயல்புநிலை கடவுச்சொல்லை மாற்றவும்.
 
 3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>சேவையக மாடல் தொகுப்புகள்</value></data>
@@ -14401,4 +14402,92 @@ Synix திறந்த அல்லது சிறியதாக வைத�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>தொலைதூர அணுகல் இணைப்பு பரிமாற்றம் செய்யாது. நீங்கள் தொலைதூர அணுகலைப் பயன்படுத்தினால், Synix ஐ மீட்டெடுத்த பிறகு manager.synix.info என்ற உங்கள் கணக்குடன் புதிய கணினியை இணைக்கவும்.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>சேவையக மாட்களுக்கு ஆதரவு இந்த பதிப்பில் சரிபார்க்கப்படவில்லை. ஒரு கோப்புறையைத் தேர்ந்தெடுப்பதற்கு முன் மாட் ஆசிரியரின் அர்ப்பணிக்கப்பட்ட சேவையக வழிமுறைகளை சரிபார்க்கவும்.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound க்கான மாட் தொகுப்புகள்</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ஒத்த .pak கோப்புகளை நேரடியாக அர்ப்பணிக்கப்பட்ட சேவையகத்தின் mods கோப்புறையில் வைக்கவும். தனிப்பட்ட கோப்பு பெயர்களைப் பயன்படுத்தவும் மற்றும் சேவையகத்தையும் பிளேயர்களையும் இணக்கமான பதிப்புகளில் வைத்திருங்கள்.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>game/csgo/addons கீழ் Metamod மற்றும் CounterStrikeSharp இன் இணக்கமான பில்ட்களை நிறுவவும். சார்புகள் மற்றும் சேவையக மறுதொடக்கம் ஆகியவற்றிற்கான சொருகி ஆசிரியரின் வழிமுறைகளைப் பின்பற்றவும்.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>சேவையக மாற்றியமைப்பு தொகுப்புகள்</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir என்ற தொகுப்பு கோப்புறைகளின் பெற்றோர் அடைவைத் தேர்ந்தெடுத்து --enable-mods என்ற தொகுப்பு மேனிபஸ்ட் ஐடிகளை அனுப்பவும். ஒரு தொகுப்பை இயக்குவதற்கு முன் சேமிப்பு பொருந்தக்கூடிய தன்மையை சரிபார்க்கவும்.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam கருவி AceSquaredDedicated.exe நேரடியாக தொடங்குகிறது. இணைப்பைப் பகிர்வதற்கு முன் சேவையகத்தின் அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>முதல் ஏவுகணை Server Config.ini ஐ உருவாக்குகிறது. ரிலே மற்றும் அணுகல் அமைப்புகளை மாற்ற சேவையகத்தை நிறுத்து. உங்கள் இணைப்புக் குறியீட்டை கன்சோலில் சரிபார்க்கவும்.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>தொடங்குவதற்கு முன் வழங்கப்பட்ட StartServer.bat மற்றும் உங்கள் சேவையக அமைப்புகளை மறுபரிசீலனை செய்யவும். வெளியீட்டாளரின் ஆன்லைன் சேவை அமைப்புகளை ஏற்றி வைக்கிறது.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். வழங்கப்பட்ட சேவையக துவக்கியைப் பயன்படுத்தி பாதைகள், கார்கள், நெட்வொர்க் அமைப்புகள் மற்றும் அமர்வு விதிகள் ஆகியவற்றைத் தேர்ந்தெடுக்கவும். துவக்க மற்றும் நிறுத்த அமர்வுகள் ஏவுகணை.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>மீளாய்வு AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. ஹோஸ்டிங் செய்வதற்கு முன் கடவுச்சொல், திறன் மற்றும் நிர்வாகி Steam ஐடிகளை உள்ளமைக்கவும்.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>தொடங்குவதற்கு முன் சேவையக கோப்புகளுடன் சேர்க்கப்பட்ட பொறுப்பற்ற அறிவிப்பை வாசிக்கவும். வீரர்களை அழைப்பதற்கு முன் சேவையக அமைப்புகளை சரிபார்த்து இருப்பிடத்தை சேமிக்கவும்.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>அணுகல் மற்றும் நெட்வொர்க்கிங் கட்டுப்படுத்த அர்ப்பணிப்பு சேவையகத்தின் சொந்த அமைப்புகளைப் பயன்படுத்தவும். இணைப்பு விவரங்களுக்கு அவரது கன்சோல் பார்க்க.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>சேவையக பெயர் மற்றும் விவரக்குறிப்புக்காக Birthright\Saved\Config\WindowsServer\Game.ini ஐப் பார்க்கவும். சேவையகம் அதன் நெட்வொர்க் அமைப்புகளை நிர்வகிக்கிறது.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>முதல் துவக்கத்திற்குப் பிறகு, சேவையகத்தை நிறுத்துங்கள். BRICK_2\Saved\BrickServer.json இல் நிர்வாகிகள் மற்றும் உலக அமைப்புகளை உள்ளமைக்கவும். அதே கோப்புறையில் SERVER_SETTINGS.txt ஐ மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>உங்கள் Brickadia கணக்கில் ஒரு பிரத்யேக சேவையக ஹோஸ்டிங் டோக்கனை உருவாக்கவும். அதை தனியார் வைத்து ஒவ்வொரு நிகழ்வுக்கும் ஒரு தனி டோக்கனைப் பயன்படுத்தவும்.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini முதல் CURE2\Saved\Config\WindowsServer\ServerSettings.ini வரை உள்ள நகல், அது ஏற்கனவே இல்லையென்றால். வரைபட சுழற்சி, போட்ஸ் மற்றும் தானியங்கி மேம்படுத்தல்கள் அங்கு ஆய்வு.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>இந்த சுயவிவரத்தில் ஒரு பொது CS2 சேவையகம் உள்ளது. முழு App 730 பதிவிறக்கத்திற்கு இடத்தை அனுமதித்து இந்த நிகழ்வுக்கு தனி Steam Game Server Login Token ஐ உருவாக்கவும். டோக்கன் தனியார் வைத்து.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall இல் தேவைப்படும் 64-bit .NET 6 இயங்கும் நேரத்தை நிறுவவும். முதல் ஏற்றத்திற்குப் பிறகு Data\SettingsServer.xml ஐ அமைக்கவும்.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ஐ நிறுவவும் மற்றும் ஏற்றப்படுவதற்கு முன் வழங்கப்பட்ட start.bat ஐ சரிபார்க்கவும். இது npm install ஐத் தொடர்ந்து npm start ஐ இயக்குகிறது மற்றும் வெளியேறும்போது ஒரு கட்டளை சாளரத்தை திறந்து விடுகிறது. ஹோஸ்டிங் செய்வதற்கு முன் settings.json ஐ அமைக்கவும்.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>வீரர்களை அழைப்பதற்கு முன் அர்ப்பணிக்கப்பட்ட சேவையக கட்டமைப்பை சரிபார்க்கவும். இயல்புநிலை இணைப்பு UDP 7777 மற்றும் 7778 ஐப் பயன்படுத்துகிறது.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ஹோஸ்டிங் செய்வதற்கு முன் சேவையக ஐடி, பிராந்தியம் மற்றும் சேமிக்கப்பட்ட அமைப்புகளை சரிபார்க்கவும். நீங்கள் பல நிகழ்வுகளை ஹோஸ்ட் செய்தால் சேவையக ID ஐ மாற்றவும்.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>வழங்கப்பட்ட Start Dedicated Server.bat ஐப் பார்க்கவும், பயன்பாட்டிற்கு முன் அதன் துவக்க அமைப்புகளை உள்ளமைக்கவும். Synix இன் தொடக்க வாதங்களில் ஆன்லைன் சேவை சான்றிதழ்களை வைக்க வேண்டாம்.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt ஐ மறுபரிசீலனை செய்து வழங்கப்பட்ட உதாரணத்தைப் பயன்படுத்தி சேவையகத்தை கட்டமைக்கவும். விளையாட்டு அதன் சொந்த நெட்வொர்க் அமைப்புகளை நிர்வகிக்கிறது.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData இல் Synix உலகத்தைப் பயன்படுத்துகிறது. சேவையகத்தை வீரர்களுக்கு திறப்பதற்கு முன் ServerData\appsettings.json மற்றும் ServerData\Worlds\Synix இல் உள்ள உலக அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md இல் விவரிக்கப்பட்டுள்ள சேவையக அமைப்புகள் மற்றும் உள்ளமைக்கப்பட்ட நிலை API ஐ மறுபரிசீலனை செய்யவும். நிலை முடிவு புள்ளி இயல்பாக போர்ட் 3000 ஐப் பயன்படுத்துகிறது.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix உள்நுழைவு இயக்கப்பட்ட GrappleServer தொடங்குகிறது. அணுகல் மற்றும் நெட்வொர்க்கிங் ஆகியவற்றிற்காக அதன் சேவையக அமைப்புகளைப் பயன்படுத்தவும்.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam முன்னமைவு Dropzone இல் Wetlands இல் தொடங்குகிறது. வழங்கப்பட்ட சேவையக ஆவணங்களை விளையாட்டு முறை, போட் எண்ணிக்கை மற்றும் போட்டி அமைப்புகளை மறுபரிசீலனை செய்ய பயன்படுத்தவும்.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>தொடங்குவதற்கு முன் ServerConfig.ini ஐ ஆய்வு செய்யவும். Synix விநியோகிக்கப்பட்ட கட்டமைப்புடன் அர்ப்பணிக்கப்பட்ட ServerMap ஐ அறிமுகப்படுத்துகிறது.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>விளையாட்டு, Steam மற்றும் வினவல் துறைமுகங்கள் குறிப்பு Configs\server.example.ini பயன்படுத்தவும். ஹோஸ்டிங் முன் உங்கள் சொந்த சர்வர் அமைப்புகளை திருத்தவும்.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>முதல் ஏவுகணை server.yaml ஐ உருவாக்குகிறது. கோப்பைத் திருத்த முன் சேவையகத்தை நிறுத்துங்கள். server.example.yaml ஐ குறிப்பாகப் பயன்படுத்தி அணுகல் கட்டுப்பாடுகள் மற்றும் நெட்வொர்க் அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். ஹோஸ்டிங் செய்வதற்கு முன் வழங்கப்பட்ட சேவையக சுருக்கத்தில் பெயர், போர்ட், கடவுச்சொல் மற்றும் பொது தெரிவுநிலையை சரிபார்க்கவும்.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>இந்த சுயவிவரம் zamnhlmp மாட் உடன் தொகுக்கப்பட்ட GoldSrc சேவையகத்தைத் தொடங்குகிறது. ஹோஸ்டிங் செய்வதற்கு முன் மாட் அமைப்புகள் மற்றும் நிறுவப்பட்ட வரைபடங்களை சரிபார்க்கவும்.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். Synix Warfare4Server உடன் தொடங்குகிறது Steam பதிவு விருப்பத்துடன். அணுகல் மற்றும் நெட்வொர்க்கிங் உள்ளமைக்க அர்ப்பணிக்கப்பட்ட சேவையக அமைப்புகளைப் பயன்படுத்தவும்.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ஒரு முறை தொடங்கவும், சேவையகத்தை நிறுத்தவும், பின்னர் InfiniteRails_Data\config.txt ஐத் திருத்தவும். ஒரு வெற்று whitelist.txt அனைவருக்கும் சேர அனுமதிக்கிறது.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>இது EpicCity வரைபடத்தைத் தொடங்குகிறது. உங்கள் சேவையகத்தைப் பகிர்வதற்கு முன் கேளுங்கள் போர்ட், பிளேயர் வரம்பு மற்றும் சேவையகம் பெயரைப் பார்க்கவும்.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>தொகுக்கப்பட்ட சேவையக மேலாளர் அல்லது சேவையகம் s --init-config விருப்பத்துடன் server-config.json ஐ உருவாக்கவும். தொடங்குவதற்கு முன் அமைப்பை மறுபரிசீலனை செய்யவும். தொடக்க வாதங்களில் அடைவு சேவை சான்றிதழ்களை வைக்க வேண்டாம்.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions இல் உள்ள நிறுவல் வழிகாட்டியைப் பின்பற்றி, ஹோஸ்டிங் செய்வதற்கு முன் JsonData\ServerInfo.json ஐ மறுபரிசீலனை செய்யவும். Windows கட்டுமானத்திற்கான .NET தேவைகளை சரிபார்க்கவும்.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>மீளாய்வு KoA\Saved\Config\WindowsServer\GameExample.ini. ஹோஸ்டிங் முன் அமர்வு பெயர், பெயர் மற்றும் தனியார் கடவுச்சொற்களை Game.ini இல் சேமிக்கவும்.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். அர்ப்பணிக்கப்பட்ட சேவையகத் துவக்கத்தில் உங்கள் துண்டுகளை அமைக்கவும். துண்டு துவக்க மற்றும் நிறுத்த ஏவுகணை பயன்படுத்தவும்.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg அல்லது server.drift-example.cfg ஐ server.cfg க்கு நகலெடுத்து தொடங்குவதற்கு முன் திருத்தவும். சேவையகம் Steam ரிலேயைப் பயன்படுத்துகிறது. போர்ட் அனுப்புதல் தேவையில்லை.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>வழங்கப்பட்ட DeathMatch முன்னமைவு DM-Mars மற்றும் DedicatedServer2 உள்ளமைவு அடைவைப் பயன்படுத்துகிறது. தொடங்குவதற்கு முன் Steam மற்றும் விளையாட்டு துறைமுகங்களை சரிபார்க்கவும்.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>இந்த சுயவிவரத்திற்கு ஊடாடும் முறை தேவை. DirectPlay மற்றும் ஒரு முறை AllSrv பதிவு செய்வதற்கு README_SERVER.txt ஐ பின்பற்றவும். முதலில் எந்த Allegiance Windows சேவையையும் நிறுத்துங்கள். Synix இந்த சேவையை நிறுவவோ அல்லது நிர்வகிக்கவோ இல்லை.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>இது Mansion இல் 4v4 Hunt முன்னமைப்பைத் தொடங்குகிறது. ஏவுதல் விருப்பங்களை மாற்றியமைக்கும்போது வழங்கப்பட்ட start_server.bat-க்கு எதிராக பிராந்தியம் மற்றும் விளையாட்டு விதிமுறைகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>தலைமற்ற சேவையகம் வழங்கப்பட்ட Dedicated Server.bat போர்ட்டை இயல்பாக பயன்படுத்துகிறது. ஹோஸ்டிங் செய்வதற்கு முன்னர் சேவையக அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ஆல்பா பதிவிறக்கத்தில் Windows சேவையக செயல்படுத்தக்கூடிய பயன்படுத்துகிறது. சேவையக வெளியீட்டை மறுபரிசீலனை செய்து, ஹோஸ்டிங் செய்வதற்கு முன் தேவையான பின்நிலை அமைப்பை முடிக்கவும்.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். சேவையகத்தை அதன் வழங்கப்பட்ட அமைப்புகள் மூலம் கட்டமைக்கவும். வீரர்கள் இணைக்க அனுமதிக்க முன் தேர்ந்தெடுக்கப்பட்ட விளையாட்டு முறை மற்றும் நெட்வொர்க் அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>மீளாய்வு SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. ஆதரிக்கப்படும் அமைப்புகள் Outerstellar_ServerOverrides_Help.txt ஐப் பார்க்கவும்.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். சேவையக கோப்புகளில் ServerInfo.ini மற்றும் ServerConfiguration.ini ஐ மறுபரிசீலனை செய்யவும். தொடங்குவதற்கு முன் நெட்வொர்க் அமைப்புகளை அமைத்து அங்கு அணுகவும்.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். ஹோஸ்டிங் செய்வதற்கு முன் அர்ப்பணிக்கப்பட்ட சேவையக அமைப்புகள் மற்றும் நெட்வொர்க் கட்டமைப்பை மறுபரிசீலனை செய்யவும். Windows துவக்க கட்டளை Steam சேவையக கருவியிலிருந்து வருகிறது.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat இல் பெயரிடப்பட்ட Windows பைனரைத் தொடங்குகிறது. முதல் ஓட்டத்திற்குப் பிறகு RemSurvival\Saved\Config\WindowsServer ஐ மறுபரிசீலனை செய்யுங்கள்.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>முதலில் Renown_Combat\Saved\Config\WindowsServer\Engine.ini ஐ வெளியீட்டாளரின் EpicOnlineServices சேவையக அமைப்புகளுடன் தயார் செய்யவும். அந்த மதிப்புகளை தனியுரிமையாக வைத்திருங்கள். ஒற்றை விளக்கு மற்றும் RCON துறைமுகங்களை சரிபார்க்கவும்.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 இயங்கும் நேரம் நிறுவ. config.json இல், AutoStartWorldName ஐ ஏற்கனவே உள்ள உலகத்திற்கு அமைக்கவும் அல்லது AutoCreateAndLoadWorld ஐ கட்டமைக்கவும். உலகங்களை மாற்றுவதற்கு முன் ஒரு காப்பு வைத்திருங்கள்.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix தலைமற்ற சேவையகத்தைத் தொடங்குகிறது. அதன் முகவரியை பகிர்ந்து கொள்வதற்கு முன் விளையாட்டு அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>சேவையகத் தொடக்கியைப் பயன்படுத்தி அமர்வு கட்டமைக்கவும் சேவையகம் தொடங்கவும். அதை மூடுவதற்கு முன் ஏவுகணையில் அமர்வு நிறுத்தவும்.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>தொடங்குவதற்கு முன் server.cfg ஐத் திருத்தவும். சேவையக வரம்புகளுக்காக Readme-Server.txt மற்றும் விளையாட்டு அமைப்புகளுக்காக ServerConfig கீழ் உள்ள கோப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ஹோஸ்டிங் செய்வதற்கு முன் SERVER_HOSTING_AGREEMENT.txt ஐ வாசிக்கவும். அர்ப்பணிக்கப்பட்ட சேவையகம் தொடங்குவதற்கு Steam அடிப்படை விளையாட்டு ஐடி பயன்படுத்துகிறது.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix நேரடியாக dedicated_server.exe தொடங்குகிறது. இணைப்பு விவரங்களை பகிர்வதற்கு முன் சர்வர் கன்சோல் மற்றும் விளையாட்டு அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>சேவையகம் சமூக முறையில் தொடங்குகிறது. நீங்கள் இயக்க திட்டமிட்டுள்ள அமர்வுக்காக Bin.Release.Dedicated இல் உள்ள game_server_config JSON கோப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>சேவையக கட்டமைப்பை மறுபரிசீலனை செய்து முதல் துவக்கத்திற்குப் பிறகு இருப்பிடத்தை சேமிக்கவும். வெளிப்புற சேமிப்புத் தரவை நிறுவல் அடைப்புக்கு வெளியே இருந்தால் தனித்தனியாக காப்புப் பிரதி எடுக்கவும்.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>சேர்க்கப்பட்ட serverconfig.txt ஐ ஹோஸ்டிங் செய்வதற்கு முன் சரிபார்க்கவும். விளையாட்டு, கோப்பு பரிமாற்றம் மற்றும் அந்த கோப்பில் Steam வினவல் துறைமுகங்கள் சரிபார்க்கவும்.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>முதல் துவக்கம் Configs\WorldConfig.ini உருவாக்குகிறது. தொடக்கத்தை முடிக்க காத்திருங்கள், சேவையகத்தை நிறுத்தி, பின்னர் ஹோஸ்டிங் முன் அந்த கோப்பை திருத்தவும்.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். ஒரு முறை தொடங்குங்கள், நிறுத்துங்கள், பின்னர் storage\starbound_server.config ஐப் பார்க்கவும். சேவையகத்தைப் பகிர்வதற்கு முன் அணுகல் கட்டுப்பாடுகள் மற்றும் விளையாட்டாளர் கணக்குகளை அங்கே அமைக்கவும்.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste முதல் தொடக்கத்தில் இயல்புநிலை உலகத்தை உருவாக்குகிறது. சேவையக கன்சோலிலிருந்து இணைப்பு இணைப்பை இணைக்கப்பட்ட சான்றிதழுடன் பயன்படுத்தவும். உள்ளூர் பயனர்கள் இணைப்பு கடவுச்சொல்லை தொடக்க விருப்பங்களில் சேர்த்தால் பார்க்கலாம்.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>சேவையக முறை மற்றும் விளையாட்டு முறைக்கான launch.bat அழைப்புகள் வழங்கப்பட்டன. சேவையக விண்டோவில் உள்ள இரு கோரிக்கைகளையும் பூர்த்தி செய்யவும். சேவையகம் வெளியேறும் போது அந்த ஜன்னலை மூடு.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build இல் options.ini ஐ மறுபரிசீலனை செய்யவும். வழங்கப்பட்ட சேவையகம் TCP போர்ட் 58778 இல் செவிமடுக்கிறது. நம்பகமான வீரர்களுடன் மட்டுமே இணைப்பு விவரங்களை பகிர்ந்து கொள்ளுங்கள்.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>தொடங்குவதற்கு முன் settings.json உலக அமைப்புகளை மறுபரிசீலனை செய்யுங்கள். சேவையக பெயர், கடவுச்சொல், போர்ட் அல்லது பிளேயர் வரம்பை மாற்றும்போது Synix நிறுவப்பட்ட உலக அமைப்புகளை வைத்திருக்கும்.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>வழங்கப்பட்ட சேவையக கருவிகளைப் பயன்படுத்தி மண்டலத்தை கட்டமைக்கவும். மண்டலத்தை பகிர்வதற்கு முன் அணுகல் அமைப்புகளையும் நெட்வொர்க் தேவைகளையும் மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ஒரு முறை தொடங்குங்கள், பின்னர் நிறுத்துங்கள். Saved\Config\WindowsServer\Game.ini தயார் செய்ய SNM2020\Content\Docs\Dedicated-Server-README.txt ஐ பின்பற்றவும். உரிமையாளர் Steam ஐடி அமைக்க மற்றும் ஒரு அனுமதிக்கப்பட்ட சேவையக பெயர் பயன்படுத்த.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ஹோஸ்டிங் செய்வதற்கு முன் dedicated_server_config.json இல் ஒரு சேமிப்பு இடத்தையும் வரைபடத்தையும் தேர்ந்தெடுக்கவும். dedicated_server_attributes.txt இல் காப்பு மற்றும் கிரக அமைப்புகளை மறுபரிசீலனை செய்யுங்கள்.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>முதல் துவக்கத்திற்குப் பிறகு சேவையக அமைப்புகள் மற்றும் வழிமுறைகளை மறுபரிசீலனை செய்யவும். Steam கருவி TheBus\Binaries\Win64 கீழ் Windows சேவையகத்தைத் தொடங்குகிறது.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>இயல்புநிலை பார்வை LAN ஆகும். முதல் துவக்கத்திற்குப் பிறகு server.cfg ஐ மறுபரிசீலனை செய்து இணையப் பிளேயர்களை அனுமதிக்க முன் கடவுச்சொல்லை அமைக்கவும்.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows ஏவுகணைக்கு PowerShell தேவைப்படுகிறது. README.en.md ஐ மறுபரிசீலனை செய்து, ஹோஸ்டிங் செய்வதற்கு முன் சூழலை உள்ளமைக்கவும். example.env கோப்பு ஒரு குறிப்பு மட்டுமே.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix அர்ப்பணிக்கப்பட்ட சேவையகத்தை Steam சேவையகம் மற்றும் பதிவு விருப்பங்களுடன் தொடங்குகிறது. உங்கள் இணைப்பு விவரங்களுக்கு சேவையக பதிவைப் பார்க்கவும்.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix கன்சோல் பயன்முறையில் தொகுக்கப்பட்ட TTT மாட் தொடங்கும். ஹோஸ்டிங் முன் ttt\server.cfg மற்றும் வரைபடம் சுழற்சி ஆய்வு.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ஹோஸ்டிங் செய்வதற்கு முன் README_server.txt ஐ பரிசீலிக்கவும். வினவல் துறைமுகம் = விளையாட்டு துறைமுகம் + 1. ஒவ்வொரு நிகழ்வுக்கும் இருவரையும் விடுங்கள்.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker ஐ வைத்திருக்கும் ஒரு கணக்கில் Steam க்கு உள்நுழையவும். UP Server இல் உங்கள் அட்டவணை மற்றும் அணுகல் அமைப்புகளை உள்ளமைக்கவும். வீரர்களை அழைப்பதற்கு முன் அதன் ஜன்னலில் இணைப்பு விவரங்களை உறுதிப்படுத்தவும்.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>மறுதொடக்கம் இடையே அதே சேமிப்பு பாதை மற்றும் சூழ்நிலையை வைத்திருங்கள். Steam மறுபகிர்வு தேவைகளுக்கு வழங்கப்பட்ட README ஐ மறுபரிசீலனை செய்யவும். விளையாட்டு போக்குவரத்து Steam ரிலே பயன்படுத்துகிறது.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>முதல் துவக்கத்திற்குப் பிறகு சேவையக பதிவு மற்றும் விளையாட்டு அமைப்புகளை மறுபரிசீலனை செய்யவும். விளையாட்டின் சேவையக கோப்புகளில் அணுகலை உள்ளமைக்கவும்.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>இந்த சுயவிவரம் அர்ப்பணிக்கப்பட்ட சேவையக கருவியில் இருந்து Windows Vengeance Reboot செயல்படுத்தக்கூடிய பயன்படுத்தப்படுகிறது. ஹோஸ்டிங் செய்வதற்கு முன்னர் சேவையக அமைப்புகளை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt ஐத் திருத்தவும், ஹோஸ்டிங் செய்வதற்கு முன் manual.txt ஐப் பார்க்கவும். இயல்புநிலை Steam துவக்க முன்னமைவு போட்களை இயக்குகிறது.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>நிறுவப்பட்ட serverprefs கோப்புகளை மறுபரிசீலனை செய்து, சர்வர் கன்சோலில் உள்ள உலகைத் தேர்ந்தெடுக்கவும். அடுத்த தொடக்கங்களுக்கு அதே சர்வர் விருப்பங்களை பயன்படுத்தவும்.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix இல் தொடங்குவதற்கு முன் அர்ப்பணிக்கப்பட்ட சேவையகத்தை கட்டமைக்க வழங்கப்பட்ட WildOmissionServerConfigurator.exe ஐப் பயன்படுத்தவும்.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ஒரு உலகத்தைத் தேர்ந்தெடுத்து கட்டமைக்க அர்ப்பணிக்கப்பட்ட சர்வர் சாளரத்தைப் பயன்படுத்தவும். தேர்ந்தெடுக்கப்பட்ட உலகத்திற்கான நெட்வொர்க்கிங் அமைப்புகளை பகிர்வதற்கு முன் உறுதிப்படுத்தவும்.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>உங்கள் இணைப்பு விவரங்களை பகிர்ந்து கொள்வதற்கு முன் Zector7Server வழங்கிய அமைப்புகள் மற்றும் அணுகல் விருப்பங்களை மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>இது GoldSrc பதிப்பு. zp\maps இன் கீழ் நிறுவப்பட்ட வரைபடங்களைப் பயன்படுத்தி zp\server.cfg ஐ தொடங்குவதற்கு முன் மறுபரிசீலனை செய்யவும்.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>மீளாய்வு ZSGO\Content\DedicatedServer\ServerConfig.json. விளையாட்டு மற்றும் Steam வினவல் துறைமுகங்கள் வெவ்வேறு மதிப்புகள் பயன்படுத்தவும்.</value></data>
 </root>

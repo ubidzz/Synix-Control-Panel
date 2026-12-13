@@ -6034,6 +6034,7 @@ Atbrīvojiet vietu vai izvēlieties citu saglabāšanas vietu, pēc tam mēģini
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam pieteikšanās tika atcelta, noraidīta vai autentificēto instalāciju nevarēja pārbaudīt.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Pieteikties Steam ar kontu, kas ir {0} īpašnieks.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam kļūda: AppID nav atrasts, nav abonementa, vai SteamCMD ziņoja par kļūmi.</value>
   </data>
@@ -12334,15 +12335,13 @@ Pārbaudiet izdevumu, spēļu / ielādes versijas, nepieciešamos modus un atlas
   <data name="Content.1927986C553E58025303" xml:space="preserve">
     <value>Izmantojiet game.mods GUID ierakstus serverī JSON. Lokālā -addons/-addonsDir testēšana ir atsevišķs hostinga režīms, nevis Steam Workshop ID uzstādīšana.</value>
   </data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve">
-    <value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
 
 1. Palaidiet serveri pilnībā tā sākotnējai startēšanai, izslēdziet to un konfigurējiet servera iestatījumus!
 
-2. Mainīt 'serverConfig_Core.txt', lai pielāgotu pulka opcijas, spēļu režīmus un administratora ID.
+2. Mainīt 'serverconfig_default.txt', lai pielāgotu pulka opcijas, spēļu režīmus un administratora ID.
 
-3. Oficiālā dokumentācija: https://holdfastgame.com/</value>
-  </data>
+3. Oficiālā dokumentācija: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve">
     <value>Synix nevarēja atrast tēmu, kas satur "{0}".
 
@@ -12360,15 +12359,13 @@ Izmēģiniet īsāku frāzi vai meklējiet saistītu terminu, piemēram, Satisfa
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve">
     <value>Nav vajadzīgs</value>
   </data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve">
-    <value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
 
-1. Vienu reizi inicializējiet serveri, lai izvadītu 'Settings.xml', pēc tam izslēdziet serveri.
+1. Instāl 64-bit .NET 6 runtime par CryoFall, sāktu serveri vienu reizi, tad izslēgtu to.
 
-2. Rediģēt XML dokumentu, lai pielāgotu spēļu servera noteikumus un aizsardzības vērtības.
+2. Redakcija "Data\SettingsServer.xml", lai konfigurētu serveri un to operatori.
 
-3. Oficiālā dokumentācija: https://cryofall.wiki.gg/wiki/Dedicated_Server</value>
-  </data>
+3. Oficiālā dokumentācija: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve">
     <value>Pašreizējais stāvoklis, par ko ziņo Synix dzinējs</value>
   </data>
@@ -12695,15 +12692,13 @@ Diagnostika nolasa neseno žurnālu un avāriju ziņojumu astes kopējām Java, 
 
 Grafiki atver Synix esošos restarta un apkopes iestatījumus. Izvēlieties vēlamās dienas, laiku, spēlētāju gaidīšanas uzvedību, dublēšanas un atjaunināšanas opcijas, pēc tam pārskatiet un saglabājiet. Darbvietas nevar izveidot otru plānotāju vai mainīt savu grafiku automātiski.</value>
   </data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve">
-    <value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
 
-1. Palaidiet serveri vienu reizi, lai ģenerētu 'ServerConfig.json', pēc tam izslēdziet serveri.
+1. Pārbaudiet TCP un UDP lidos "SFS2X\config\server.xml".
 
-2. Atjauniniet JSON failu, lai definētu klana noteikumus un salu tipus.
+2. Synix startē Java serveru ar "SFS2X\oor-server.bat".
 
-3. Oficiālā dokumentācija: https://outreachgame.com/</value>
-  </data>
+3. Oficiālā dokumentācija: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve">
     <value>RCON</value>
   </data>
@@ -13641,15 +13636,13 @@ Saglabājiet jebkuru tīkla testu šauri attiecināt uz spēles reālo portu un 
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve">
     <value>Attīstītājs dokumentus multiplayer mod atbalstu un mod vadītājs. Veidot 41 un Build 42 mods nav savstarpēji aizvietojami; mod identifikatori, atkarības, slodzes secība un veltīta servera iestatīšanas jāatbilst instalēto būvēt. Pārskatiet nestabilus brīdinājumus un dublējiet pasauli pirms izmaiņām.</value>
   </data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve">
-    <value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>NEPIECIEŠAMAIS KRITISKAIS IEKĀRTA:
 
 1. Palaidiet serveri pilnībā tā sākotnējai startēšanai, izslēdziet to un konfigurējiet servera iestatījumus!
 
-2. Modificējiet 'Game.ini', lai izveidotu sektoru noteikumus un drošu piekļuves kontroli.
+2. Pārskatīt "DedicatedServerConfig.cfg" un mainīt iepriekšēju salas nomu pirms viesnīcas.
 
-3. Oficiālā dokumentācija: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value>
-  </data>
+3. Oficiālā dokumentācija: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve">
     <value>Servera mod paketes</value>
   </data>
@@ -16021,4 +16014,92 @@ Apstipriniet tikai tad, ja tas ir jūsu lietotājvārds.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Attālinātās piekļuves pārošana netiek pārsūtīta. Ja izmantojat attālināto piekļuvi, pēc Synix atjaunošanas savienojiet jauno datoru pārī ar savu kontu vietnē manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Šī versija nav pārbaudījusi serveru modus. Pirms izvēles mapes pārbaudiet modeļa autoriem piešķirto servera norādījumus.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod paketi Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Pievietojiet .pak failus tieši speciālās servera mods mapā. Izmantojiet unikālu datoru nosaukumu un saglabājiet serveri un spēlētāju saderīgu versiju.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Iekārtojiet Metamod un CounterStrikeSharp savienojamās konstrukcijas saskaņā ar game/csgo/addons. Pievienojumu autori norādījumi par atkarībām un servera atjaunu.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Servera modifikācijas paketi</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Izvēlējiet --mods-dir iepakojuma veidlapu galvenā adresāra numuru un nosūta iepakojuma manifestu identifikācijas numuru uz --enable-mods. Pārskatīt savlaicīgu savienojamību pirms iepakojuma aktivizēšanas.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam rīks startē AceSquaredDedicated.exe tieši. Pārskatīt servera īpatnības pirms dalīšanās ar savienojumu.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Pirmais izplūdes radīs Server Config.ini. Atstājiet serveri, lai mainītu relē un piekļūtu uz tās iestādi. Pārveriet konsolu, lai uzzinātu par pievienošanās kodu.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Pirms uzsākšanas pārskatīt sniegto StartServer.bat un jūsu servera iestatījumus. Izlaišanas ierīce uzlabojās izdevēja interneta pakalpojumu iestatījumus.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Assetto Corsa EVO īpašnieks. Izmantojiet piegādāto serveru startētāju, lai izvēlētos trases, automašīnas, tīkla iestatījumus un sesijas noteikumus. Sākot un beidzot sesijas izlaižotājā.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Pārskatīt AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Pirms hostinga konfigurējiet salas vārdus, kapacitāti un administratora Steam identifikatori.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Pirms uzsākšanas lasīt atbrīvojumu no atbildības, kas ietverta serveru failās. Pārskatīt servera iestatījumus un saglabāt vietu pirms uzaicināt spēlētājus.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Lai kontrolētu piekļuvi un tīklēšanu, izmantojiet vietējo serveru iestatījumus. Pārbaudiet konzoli, lai uzzinātu savienojumu detaļas.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Pārskatīt Birthright\Saved\Config\WindowsServer\Game.ini par servera nosaukumu un aprakstu. Servers pārvalda tīkla iestatījumus.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Pēc pirmā sākuma apturēt serveri. Konfigurēt administratoru un pasaules iestādi BRICK_2\Saved\BrickServer.json. Pārskatīt SERVER_SETTINGS.txt vienā un tajā pašā mapē.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Izveidojiet vietējo serveru hostinga tokenu savā Brickadia kontā. Lai tas būtu privāts, izmantojiet atsevišķu simbolu katrā gadījumā.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopja ServerSettingsExample.ini līdz CURE2\Saved\Config\WindowsServer\ServerSettings.ini, ja tā jau nav. Pārskatīt kartes rotaciju, botus un automātiskas atjaunināšanās.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Šī profils ir publiskais CS2 serveris. Lai iegūtu App 730 celšanas vietu, izveidojiet atsevišķu Steam Game Server Login Token šajā gadījumā. Atstājiet simbolu privātam.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Uzstājiet 64-bit .NET 6 darbības laiku, ko pieprasa CryoFall. Konfigurēt Data\SettingsServer.xml pēc pirmās izlidošanas.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instāl Node.js un pārskata piegādātu start.bat pirms izlidošanas. Tas darbojas npm install un pēc tam npm start un atstāj komandā atvērtu logu izlidošanas brīdī. Konfigūruj settings.json pirms hostinga.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Pārbaudiet īpašo servera konfigurāciju pirms aicināt spēlētājus. Saistībā ar izņēmumu izmanto UDP 7777 un 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Pārskatīt servera identifikatoru, reģionu un saglabātās iestatījumus pirms hostinga. Ja jūs hostējat vairākas instances, mainīt servera identifikatoru.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Pārskatīt piegādātā Start Dedicated Server.bat un konfigurēt tās startēšanas iestatījumus pirms lietošanas. Nelietot interneta pakalpojumu apliecību Synix sākuma argumentiem.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Pārskatīt duckoleon_content\config\ConfigTemplate.txt un konfigurēt serveri, izmantojot sniegto piemēru. Spēle pārvalda savas tīkla iestatījumus.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix izmanto Synix pasauli ServerData. Pārskatīt ServerData\appsettings.json un pasaules iestatījumus ServerData\Worlds\Synix pirms atvēršanas servera spēlētājiem.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Pārskatīt servera iestatījumus un README.md aprakstīto integrētu API statusu. Standarta beigspēks izmanto 3000 portu par izņēmumu.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix startē speciālo GrappleServer ar logēšanu. Izmanto serveru iestatījumus piekļuvei un tīklēšanai.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam priekšnosacījums sākas Dropzone uz Wetlands. Izmanto piegādāto serveru dokumentāciju, lai pārskata spēle režīmu, botu skaitu un atbilstības iestatījumus.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Pirms uzsākšanas pārskatīt ServerConfig.ini. Synix atceļ speciālu ServerMap ar piegādāto konfigurāciju.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>izmantojiet Configs\server.example.ini kā atsauci uz spēli, Steam un pieprasījumu portus. Pārveidojiet savas serveru iestatījumus pirms hostinga.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Pirmais izplūdes radīs server.yaml. Atstājiet serveri pirms datora redakcijas. Izmantojiet server.example.yaml kā atsauci un pārskatīt piekļuves ierobežojumus un tīkla iestatījumus.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Gang Beasts īpašnieks. Pārskatīt vārdu, portu, salasaru un publisko redzamību piegādātajā serveru iepakojumā pirms hostinga.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Šis profils startē GoldSrc serveru ar zamnhlmp mod. Pirms viesnīcas pārbaudīt mod iestatījumus un uzstādītas kartes.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Industrial Legion īpašnieks. Synix sākas Warfare4Server ar Steam logs izvēli. Lai konfigurētu piekļuvi un tīklēšanu, izmanto vietējo serveru iestatījumus.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Sākot vienu reizi, apturēt serveri, tad redakcionēt InfiniteRails_Data\config.txt. Tuva whitelist.txt ļauj visiem pievienoties.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Tas sākas EpicCity kartē. Pirms dalīšanās ar serveru pārskatieties klausīšanās portu, spēlētāja ierobežojumu un servera nosaukumu.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Izveidojiet server-config.json ar paketētu serveru pārvaldītāju vai server s --init-config izvēli. Pārskatīt konfigurāciju pirms sākuma. Startup argumentiem nedrīkst ievietot adresaru servisa apliecības.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Pievienojiet uz Setup Instructions norādīto uzstādīšanas rokasgrāmatu un pirms uzglabāšanas pārskatīt JsonData\ServerInfo.json. Pārbaudiet .NET prasības par Windows konstrukciju.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Pārskatīt KoA\Saved\Config\WindowsServer\GameExample.ini. Sēdināt sesijas nosaukumu, uzglabāt nosaukumu un privāto salas vārdus Game.ini pirms hostinga.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Legends of Aria Eternal īpašnieks. Konfigūrujiet savu skābu specializētā serveru startējā. Izmantojiet lokomotoru, lai sāktu un apturētu gabalus.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopējiet server.rp-example.cfg vai server.drift-example.cfg līdz server.cfg un redigējiet pirms sākuma. Servers izmanto Steam relēju.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Piepildītajā DeathMatch priekšnosacītā izmanto DM-Mars un DedicatedServer2 konfigurācijas direktoriju. Pirms sākšanas pārskati Steam un spēles portus.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Šis profils prasa interaktīvo režīmu. Pievienojiet README_SERVER.txt uz DirectPlay un vienreizēju AllSrv reģistrāciju interaktīvā režīmā. Vispirms aptur Allegiance Windows pakalpojumu. Synix neatbilst pakalpojumu uzstādīšanai vai pārvaldībai.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tas sāk 4v4 Hunt iestatīšanu Mansion. Pārskatīt reģionus un spēles noteikumus, salīdzinot ar piegādāto start_server.bat, ja mainās palaišanas iespējas.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Bez galva serveris izmanto portus no piegādāto Dedicated Server.bat standardā. Pārskatīt serveru iestatījumus pirms hostinga.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix izmanto Windows serveru izpildes ierīci alfa lejupielādē. Pārskatīt servera izlaidi un pabeigt visus nepieciešamos backend konfigurācijas pirms viesnīcas.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Operation Valor īpašnieks. Konfigurēt serveri ar to sniegto iestatījumu. Pārskatīt izvēlēto spēle režīmu un tīkla iestatījumus pirms lietotājiem atļaut savienoties.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Pārskatīt SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Ja vēlaties saņemt atbalsta iestatījumus, skatīt Outerstellar_ServerOverrides_Help.txt.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Over The Top: WWI īpašnieks. Pārskatīt ServerInfo.ini un ServerConfiguration.ini serveru failās. Konfigurēt tīkla iestatījumus un piekļūt tam pirms sākuma.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Past Fate īpašnieks. Pārskatīt īpašo serveru iestatījumus un tīkla konfigurāciju pirms viesnīcas. Windows startēšanas komandiera nāk no Steam serveru rīka.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix atceļ Windows bināro numuru, kas nosaukts StartServer.bat. Pārskatīt RemSurvival\Saved\Config\WindowsServer pēc pirmās izliekšanas.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Vispirms sagatavojiet Renown_Combat\Saved\Config\WindowsServer\Engine.ini ar izdevēja EpicOnlineServices serveru iestatījumiem. Atstājiet tos privātos. Pārbaudiet atsevišķu signālu un RCON portus.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instaluj x64 .NET 8 runtime. config.json. gadā AutoStartWorldName iestatīt jau esamā pasaulē vai konfigurēt AutoCreateAndLoadWorld. Pārsteidzoši, pirms mainīsies pasauli.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix startē bez galvas serveru. Pārskatīt spēles iestatījumus pirms dalīties ar savu adresi.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Izmanto piegādāto serveru startētāju, lai konfigurētu sesiju un sāktu serveru. Atstājiet sesiju, pirms to slēgsiet.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Redakcija server.cfg pirms sākuma. Pārskatīt Readme-Server.txt par servera ierobežojumiem un datoru ServerConfig apakšā par spēka iestatījumiem.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Pirms viesnīcas skaitīt SERVER_HOSTING_AGREEMENT.txt. Saīsināts serveris izmanto bāzes spēle Steam ID, kad tas sākas.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix sākas dedicated_server.exe tieši. Pārskatīt serveru konsolu un spēles iestatījumus pirms dalīšanās ar pieslēguma datiem.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Servers startē komunitātes režīmā. Pārskatīt game_server_config JSON failus Bin.Release.Dedicated sesijā, ko plānojat īstenot.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Pārskatīt servera konfigurāciju un saglabāt vietu pēc pirmās paleidzes. Ārējās saglabāšanas datu koppiedzīvojums atsevišķi, ja tas ir ārpus uzstādīšanas direktorija.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Pārskatīt iekļauto serverconfig.txt pirms uzņemšanas. Kontrolē spēli, datu pārvedumu un Steam pieprasījumu portus šajā failā.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Pirmais sākums veido Configs\WorldConfig.ini. Pagaidiet, kad sākums ir pabeigts, apturēt serveri, un tad redigēt failu pirms viesnīcas.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Starbound īpašnieks. Sākot vienu reizi, beidz, tad pārskata storage\starbound_server.config. Jautājiet piekļuves ierobežojumus un spēlētāju kontus pirms serveru dalīšanas.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste radīs savdabīgu pasauli pirmajā sākumā. Izmanto savienojuma savienojumu ar serveru konsolā ieslēgtu sertifikātu. Lokālie lietotāji var redzēt savienojuma salas vārdus, ja tos iekļauj startēšanas izvēlnē.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Piepildīta launch.bat uzvedība par serveru režīmu un spēles režīmu. Piepildīt obejus uzvedumus serveru akmens. Aizvalk šo akmeņu, kad serveris izkāp.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Pārskatīt options.ini Community-Server-Build. Piepildīts serveris klausās TCP portā 58778. Paskaidrojumi par savienojumu tikai ar uzticamajiem spēlētājiem.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Pārskatīt pasaules iestatījumus settings.json pirms sākuma. Synix saglabā uzstādītās pasaules iestatījumus, ja maināsi serveru nosaukumu, salas, portu vai spēlētāja ierobežojumu.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigurēt zonu, izmantojot piegādātus serveru rīkus. Pirms zonas dalīšanas pārskatīt piekļuves iestatījumus un tīkla prasības.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Sākot vienu reizi, tad beidz. Pievienojiet SNM2020\Content\Docs\Dedicated-Server-README.txt uz Saved\Config\WindowsServer\Game.ini. Jautājiet īpašnieka Steam identifikatoru un izmantojiet atļauto serveru nosaukumu.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pirms viesnīcas izvēli izvēlieties rezervju un karti dedicated_server_config.json. Pārskatīt rezervju un planētas iestatījumus dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Pārskatīt servera iestatījumus un maršrutu pēc pirmās sākšanas. Steam rīks sāk Windows serveri saskaņā ar TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Savāks redzamība ir LAN. Pārskatīt server.cfg pēc pirmās startēšanas un iestatīt salas vārdus pirms ļaujot lietot interneta spēlētājus.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows rakete prasa PowerShell. Pārskatīt README.en.md un konfigurēt apkārtējo vidi pirms hostinga. example.env fails ir tikai atsauce.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix startē veltītu serveri ar Steam serveri un žurnāla izvēli. Pārskatīt servera žurnālu par jūsu savienojumu datiem.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix startē TTT modus konzolā. Pārskatīt ttt\server.cfg un kartes rotaciju pirms viesnīcas.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Pārskatīt README_server.txt pirms hostinga. Vaicājumu ports = Spēles ports + 1. Lai abu būtu brīvi.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Pieteikties Steam ar kontu, kas ir Ultimate Poker īpašnieks. Konfigurēt tabulu un piekļuves iestatījumus UP Server. Pirms aicināt spēlētājus, apstipriniet savienojuma datus.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Atstājiet vienādi uzlabojumu ceļu un scenāriju starp atjaunojumiem. Pārskatīt sniegto README prasību par Steam pārdistribuējamo prasību. Spēles trafiki izmanto Steam relēju.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Pārskatīt serveru žurnālu un spēles iestatījumus pēc pirmās izdošanas. Konfigurēt piekļuvi spēles serveru failās.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Šis profils izmanto Windows Vengeance Reboot izpildes ierīci no īpaša serveru rīka. Pārskatīt serveru iestatījumus pirms hostinga.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Redakcija playlist.txt un pārskatīt manual.txt pirms hostinga. Saņēmējs Steam startēšanas priekšnosacījums nodrošina botus.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Pārskatīt uzstādītos serverprefs failus un izvēlēties pasauli serveru konsolā. Pēc tam izmantojiet to pašu serveru izvēli.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Izmantot sniegto WildOmissionServerConfigurator.exe, lai konfigurētu veltītu serveru pirms Synix startēšanas.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Izmantojiet vietējo serveru logu, lai izvēlētu un konfigurētu pasauli. Pirms dalīšanās apstipriniet izvēlētā pasaules tīkla iestatījumus.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Pārskatīt Zector7Server sniegto iestatījumus un piekļuves iespējas pirms dalīšanās ar jūsu savienojuma datiem.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Šī ir GoldSrc izpausme. Pirms uzsākšanas pārskatīt zp\server.cfg un izmantot saskaņā ar zp\maps uzstādītās kartes.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Pārskatīt ZSGO\Content\DedicatedServer\ServerConfig.json. izmanto dažādus vērtības spēle un Steam aizdomas portus.</value></data>
 </root>

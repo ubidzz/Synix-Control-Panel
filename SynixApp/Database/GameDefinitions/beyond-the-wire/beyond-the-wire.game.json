@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 3,
   "id": "beyond-the-wire",
   "catalogOrder": 122,
   "game": "Beyond the Wire",
   "aliases": [],
   "appId": "1064780",
   "requiresSteamLogin": false,
-  "executable": "BeyondTheWire\\Binaries\\Win64\\BeyondTheWireServer-Win64-Shipping.exe",
+  "executable": "WireGameServer.exe",
   "downloadUrl": "",
   "arguments": "Port={port} QueryPort={query} FIXEDMAXPLAYERS={MaxPlayers} -log -SteamAppId={steamAppID}",
   "rconSyntax": "",
@@ -21,7 +21,7 @@
   ],
   "gameModes": [],
   "configFileCreation": "SynixTemplate",
-  "relativeConfigPath": "BeyondTheWire\\ServerConfig\\Server.cfg",
+  "relativeConfigPath": "WireGame\\ServerConfig\\Server.cfg",
   "format": "StandardINI",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
@@ -39,7 +39,7 @@
   "postInstallActions": [
     {
       "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "BeyondTheWire\\Binaries\\Win64"
+      "targetDirectory": "WireGame\\Binaries\\Win64"
     }
   ]
 }

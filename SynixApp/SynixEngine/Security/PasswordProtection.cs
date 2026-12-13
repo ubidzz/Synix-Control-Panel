@@ -374,7 +374,7 @@ namespace Synix_Control_Panel.SynixEngine
 			List<GameServer> serverList = servers.ToList();
 			foreach (GameServer server in serverList)
 			{
-				ServerDataMigrator.Migrate(server);
+				ServerDataMigrator.Migrate(server, serverList);
 				MigrateLegacyServer(server);
 			}
 
@@ -408,7 +408,7 @@ namespace Synix_Control_Panel.SynixEngine
 			int migratedPasswordServerCount = 0;
 			foreach (GameServer server in servers)
 			{
-				if (ServerDataMigrator.Migrate(server))
+				if (ServerDataMigrator.Migrate(server, servers))
 					migratedServerCount++;
 				if (MigrateLegacyServer(server))
 					migratedPasswordServerCount++;

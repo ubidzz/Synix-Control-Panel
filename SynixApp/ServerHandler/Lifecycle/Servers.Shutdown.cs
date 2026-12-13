@@ -73,7 +73,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 
 				bool isMinecraft = GameCapabilityResolver.UsesMinecraftLifecycle(server);
 				bool apiStop = await Satisfactory.SatisfactoryIntegration.TryShutdownAsync(server);
-				bool signalSent = apiStop || (isMinecraft
+				bool signalSent = apiStop || CubicOdysseySession.Current(server)?.Send("quit") == true || (isMinecraft
 					? await TrySendMinecraftStopCommand(server, targetPid, logCallback!)
 					: targetPid > 0 && await TrySendConsoleShutdownSignal(targetPid, server));
 				TimeSpan gracefulTimeout = isMinecraft || apiStop
@@ -316,7 +316,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		private static void FinalizeStoppedState(GameServer server)
 		{
 			OwnedGameConsole.Invalidate(server);
-			MinecraftConsoleHub.NotifyStopped(server);
 			server.Status = StatusManager.GetStatus(ServerState.Stopped);
 			server.PID = null;
 			lock (_serverProcessRegistryLock)
@@ -325,10 +324,11 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 			server.LastProcessDiscoveryUtc = DateTime.MinValue;
 			server.HasAnnouncedOnline = false;
-			server.IsProbing = false;
+			server.StartupProbe = null;
 			server.LastProbeTime = null;
 			server.RunningProcess?.Dispose();
 			server.RunningProcess = null;
+			MinecraftConsoleHub.NotifyStopped(server);
 			Core.Instance.UpdateGridStatus();
 		}
 	}

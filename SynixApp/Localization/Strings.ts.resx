@@ -6034,6 +6034,7 @@ Humesa xivandla kumbe u hlawula ndhawu yin'wana yo hlayisela eka yona, kutani u 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ku nghena ka Steam ku herisiwile, ku ariwile, kumbe nhlayiso lowu tiyisisiweke a wu kotekanga ku tiyisisiwa.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Xihoxo xa Steam: AppID a yi kumeki, ku hava xikhokhelo, kumbe SteamCMD yi vike ku tsandzeka.</value>
   </data>
@@ -11896,11 +11897,11 @@ Yima u nga si cinca tifayili leti lavaka ku pfuriwa nakambe. Papalata ku siva mi
 Loko Vatlangi Va Nga Swi Koti Ku Hlanganyela
 Languta nkandziyiso, ntlangu/vuhlayisi bya nkandziyiso, ti-mods leti lavekaka, na xitichi/protocol ya nkandziyiso lowu hlawuriweke. Loko u lava ku hatla u huma, kambela layiburari ya ntlangu leswaku u vona loko ku nga ri na xihoxo xa ntwanano, nkarhi wo tlanga, kumbe ku titshega hi swin'wana.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Tirhisa game.mods GUID entries eka server JSON. Nkambelo wa -addons/-addonsDir wa le ndhawini ya ka n'wina i endlelo ro rhurhela ra le tlhelo, ku nga ri ku nghenisiwa ka Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
 
 1. Sungula seva hi ku helela eka masungulo ya yona yo sungula, yi pfale, kutani u lunghisa swisetelo swa seva ya wena!
 
-2. Cinca 'serverConfig_Core.txt' ku lulamisa nhlawulo wa vuthu, mintlangu ya ntlangu na ti-ID ta vulawuri.
+2. Cinca 'serverconfig_default.txt' ku lulamisa nhlawulo wa vuthu, mintlangu ya ntlangu na ti-ID ta vulawuri.
 
 3. Matsalwa ya ximfumo: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix a yi swi kotanga ku kuma nhlokomhaka leyi nga na "{0}".
@@ -11910,13 +11911,13 @@ Ringeta xiga xo koma kumbe u lava rito leri yelanaka na xona ro tanihi Satisfact
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>XIPHEMU</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Swihlawulekisi swa ku pfula ni matsalwa ya le handle</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>A Swi Laviwi</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
 
-1. Rhanga u sungula server hi ku humesa 'Settings.xml', kutani u yi tima.
+1. Fambisa 64-bit .NET 6 leswaku yi kota ku tirha eka CryoFall, sungula seva kan'we, kutani u yi tima.
 
-2. Hlela tsalwa ra XML ku cinca milawu ya servere ya ntlangu na mimpimo ya nsirhelelo.
+2. Hlela 'Data\SettingsServer.xml' leswaku u kota ku hlela seva ni vaendli va yona.
 
-3. Matsalwa ya ximfumo: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Matsalwa ya ximfumo: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Xiyimo xa sweswi lexi vikiweke hi njhini ya Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
 
@@ -12133,11 +12134,11 @@ KU KAMBISISIWA KA VUVABYI NI SWIHARHI SWA byona
 Diagnostics yi hlaya mahungu ya sweswinyana na swiviko swa ku wa ka Java, ku tsundzuka, ku titshega, ku nghena, misava, ni swiphiqo swa nkarhi wa tick. Ku pfumaleka ka mfungho lowu kumiweke a hi vumbhoni bya leswaku seva yi hanye kahle. Performance yi pfula xikomba switirhisiwa; Ku pima CPU na RAM a swi sivi ku pima ti-game tick.
 
 Swiyimiso swi pfula Synix's leyi nga kona ya ku sungula hi vuntshwa na nhlayiso. Hlawula masiku lawa u ma lavaka, nkarhi, ndlela leyi vatlangi va rindzaka ha yona, ku endla backup ni ku pfuxeta, kutani u kambisisa ni ku hlayisa. Ndhawu yo tirhela eka yona a yi endli xiyimiso xa vumbirhi kumbe ku cinca xiyimiso xa wena hi ku kongoma.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
 
-1. Tirhisa server kan'we ku endla 'ServerConfig.json', kutani u yi tima.
+1. Kambisisa swiyenge swa TCP na UDP eka 'SFS2X\config\server.xml'.
 
-2. Pfuxeta fayili ya JSON ku hlamusela milawu ya rixaka na tinxaka ta swihlala.
+2. Synix yi sungula ku tirhisa Java server hi ku tirhisa 'SFS2X\oor-server.bat'.
 
 3. Matsalwa ya ximfumo: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tshama u ri karhi u kambela tiprotocol ta xiviri ta ntlango lowu. Loko u lava mp
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Swi lava leswaku Metamod:Source na SourceMod yi fambisana eka vuhundzuluxeri lebyi bya server. Ti-plugins ta .smx leti hlengeletiweke ti ya eka synergy/addons/sourcemod/plugins; Vuhundzuluxeri lebyi fambisanaka na byona, vuxokoxoko bya mintlango ni ku ndlandlamuxiwa ka yona swi tshama eka tifayili ta swona.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Ku hundzuluxiwa ka seva ya Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Muendli wa tidokhumente u seketela ti-mod ta vatlangi vo tala ni mufambisi wa ti-mod. Ti-mods ta Build 41 na Build 42 a ti cincani; Swikombo swa ti-mod, ku titshega ka swona, nxaxamelo wa ntirhiso na ku vekiwa ka sevha yo hlawuleka swi fanele ku fambelana na ku aka loku simekiweke. Pfuxeta switsundzuxo swa ku aka leswi nga tiyangiki ivi u hlayisa misava yi nga si cinca.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>XIKONGOMELO LEXINENE:
 
 1. Sungula seva hi ku helela eka masungulo ya yona yo sungula, yi pfale, kutani u lunghisa swisetelo swa seva ya wena!
 
-2. Ku hundzuluxa "Game.ini" ku simeka milawu ya swiyenge na ku sirhelela vulawuri byo nghena.
+2. Kambisisa 'DedicatedServerConfig.cfg' kutani u cinca marito ya wena ya xihundla loko u nga si amukela rungula.
 
 3. Matsalwa ya ximfumo: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Maphakheji ya server mod</value></data>
@@ -14401,4 +14402,92 @@ Pfumela ntsena loko ku ri vito ra wena.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ku hlanganisiwa ka swilo swa le kule a ku hundzisi. Loko u tirhisa remote access, hlanganisa khompyutara leyintshwa na akhawunti ya wena eka manager.synix.info endzhaku ko pfuxeta Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ku seketeriwa ka switirhisiwa swa switirhisiwa leswi tirhisiwaka eka ti-server a ku tiyisisiwanga eka vuhundzuluxeri lebyi. Kambisisa swiletelo swa mutumbuluxi wa mod s leswi nyikeriweke swa seva u nga si hlawula fomo.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Maphakheji ya Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Nghena tifayili leti fambisanaka ta .pak hi ku kongoma eka fomoda ya mods ya seva leyi tinyiketeleke. Tirhisa mavito ya tifayili lama nga tolovelekangiki kutani u hlayisa seva ni vatlangi va ri eka vuhundzuluxeri lebyi fanaka.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Ku nghenisiwa ka ti-build ta Metamod na CounterStrikeSharp leti fambelanaka ehansi ka game/csgo/addons. Landzela swileriso swa mutsari wa plugin leswaku u ta kota ku vona loko ku ri ni ku titshega ni ku tlhela u sungula ku tirha hi xitirhisiwa.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Swiphemu swa switirhisiwa swa switirhisi</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Hlawula xibukwana xa nhloko xa tifolda leti nga ni --mods-dir kutani u hundzisela ti-ID ta manifesto ya xiphakelo eka --enable-mods. Kambisisa ku twanana ka switirhisiwa swa wena swa ku hlayisa loko u nga si swi pfula.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Xitirhisiwa xa Steam xi sungula AceSquaredDedicated.exe hi ku kongoma. Kambisisa ti-setting ta self-server loko u nga si avelana khompyuta.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ku humesiwa ko sungula ku endla Server Config.ini. Sivela muchayeri leswaku a cinca ti-relay ni ku nghena eka yona. Kambisisa khodi ya wena yo joyina eka khompyuta.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Kambisisa StartServer.bat leyi nyikeriweke ni ti-setting ta wena ta seva u nga si sungula. Xitirhisiwa lexi xi nghenisa ti-setting ta ntirho wa le ka Internet wa muhleri.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Assetto Corsa EVO. Tirhisa muchini wo sungula wa switirhisiwa lowu nyikeriweke leswaku u hlawula tilayini, timovha, tilayini ta network ni milawu ya nkarhi wa minhlangano. Ku sungula ni ku yimisa minhlangano eka xitichi xo sungula.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Tlhela u kambisisa AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Loko u nga si rhurha, endla leswaku ku va ni password, vuswikoti ni ti-ID ta mufambisi Steam.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Hlaya xihlambanyo lexi nga eka tifayili ta seva u nga si sungula. Kambisisa ti-setting ta seva kutani u hlayisa ndhawu u nga si rhamba vatlangi.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Tirhisa ti-setting ta self-dedicated server ku lawula ku nghena ni ku endla ti-network. Kambisisa switirhisiwa swa kona leswaku u kuma vuxokoxoko bya ku tihlanganisa na swona.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Kambisisa Birthright\Saved\Config\WindowsServer\Game.ini leswaku u kuma vito ra seva ni nhlamuselo ya yona. Seva yi lawula ti-network settings ta yona.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Endzhaku ka loko u sungule ro sungula, yimisa muchini wo hlayela eka wona. Hlela ti-admin ni ti-world settings eka BRICK_2\Saved\BrickServer.json. Kambisisa SERVER_SETTINGS.txt eka fomo leyi fanaka.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Tumbuluxa mfungho wa ku amukela ti-server eka akhawunti ya wena ya Brickadia. Yi veke yi ri ya xihundla naswona u tirhisa mfungho lowu hambaneke eka xiendlakalo xin'wana ni xin'wana.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Tsalwa ra ServerSettingsExample.ini ku ya eka CURE2\Saved\Config\WindowsServer\ServerSettings.ini loko ri nga ri kona. Kambisisa ku rhendzeleka ka mepe, bots ni ku pfuxetiwa ka yona hi ku kongoma.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Xiphephana lexi xi tamele muchini wa vukamberi wa CS2. Pfumelela ndhawu ya ku kopa App 730 leyi heleleke kutani u endla Steam Game Server Login Token leyi hambaneke eka xiendlakalo lexi. Hlayisa mfungho wu ri wa xihundla.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Fambisa nkarhi wa 64-bit .NET 6 lowu laviwaka hi CryoFall. Hlela Data\SettingsServer.xml endzhaku ka loko ku humesiwe xikepe xo sungula.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Fambisa Node.js kutani u kambela start.bat leyi nyikeriweke u nga si sungula ku famba. Yi famba hi npm install ivi yi landzeriwa hi npm start naswona yi siya fensetere ya swileriso yi pfulekile loko yi huma. Hlela settings.json loko u nga si amukela.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kambisisa ku hleleka ka seva leyi tinyiketeleke u nga si rhamba vatlangi. Xitirhisiwa lexi xi tirhisiwa eka UDP 7777 na 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Kambisisa ID ya seva, ndhawu ni ti-setting leti hlayisiweke u nga si amukela. Cinca ID ya seva loko u fambisa ti-instance to tala.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Kambisisa Start Dedicated Server.bat leyi nyikeriweke kutani u hlela leswaku yi sungula ku tirhisiwa. U nga nghenisi rungula ra vukorhokeri bya le ka Internet eka tinhlamuselo ta ku sungula ta Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Kambisisa duckoleon_content\config\ConfigTemplate.txt kutani u hlela muchini lowu hi ku tirhisa xikombiso lexi nyikeriweke. Ntlangu lowu wu kota ku lawula minhlengeleto ya wona ya le ka netweke.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix yi tirhisa misava ya Synix eka ServerData. Kambisisa ServerData\appsettings.json ni ti-setting ta misava eka ServerData\Worlds\Synix u nga si pfula seva eka vatlangi.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Kambisisa ti-setting ta seva ni xiyimo xa API lexi hlamuseriweke eka README.md. Endpoint ya xiyimo yi tirhisa xitichi xa 3000 hi ku ya hi xihoxo.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix yi sungula GrappleServer leyi vekiweke hi ku kongoma loko ku ri ni ku tsemeleriwa ka mirhi. Tirhisa ti-server ta yona leswaku u kota ku nghena ni ku endla ti-network.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Xiyenge xa Steam xi sungula eka Dropzone eka Wetlands. Tirhisa rungula leri nyikeriweke eka seva leswaku u vona ndlela leyi ntlangu wu nga ta tlangiwa ha yona, ku hlayiwa ka ti-bot ni ndlela leyi ti nga ta tlumbana ha yona.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Kambisisa ServerConfig.ini u nga si sungula. Synix yi sungula ku tirhisa ServerMap leyi vekiweke hi ku kongoma.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Tirhisa Configs\server.example.ini tanihi xitiyisekiso xa ntlangu, Steam ni swiyenge swa swivutiso. Hlela ti-server ta wena loko u nga si ti amukela.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ku humesiwa ko sungula ku endla server.yaml. Siva seva loko u nga si lulamisa fayili. Tirhisa server.example.yaml tanihi xitiyisekiso kutani u kambisisa swipimelo swa ku nghena ni ku veka ti-network.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Gang Beasts. Kambisisa vito, hlaluko, rito ra xihundla ni ku voniwa hi mani na mani eka xifunengeto xa seva lexi nyikeriweke u nga si amukela.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Xiphephana lexi xi sungula ku tirhisa GoldSrc server hi ku tirhisa zamnhlmp mod. Kambisisa swipimelo swa mod ni mimepe leyi vekiweke loko u nga si rhurhela.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Industrial Legion. Synix yi sungula Warfare4Server hi ku tirhisa Steam log. Tirhisa ti-setting ta ti-server to hlawuleka ku hlela ku nghena ni ku endla ti-networking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Sungula kan'we, yimisa muchini wo rindza, kutani u lulamisa InfiniteRails_Data\config.txt. whitelist.txt leyi nga riki na nchumu yi pfumelela un'wana ni un'wana leswaku a joyina.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Leswi swi sungula mepe wa EpicCity. Kambisisa xitichi xa ku yingisela, mpimanyeto wa mutlangi ni vito ra seva u nga si avelana na yona.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Tumbuluxa server-config.json hi ku tirhisa mufambisi wa seva leyi hlanganisiweke kumbe hi ku tirhisa xiyimiso xa --init-config xa server s. Tlhela u kambisisa ndlela leyi u faneleke u endla swilo ha yona loko u nga si sungula. U nga nghenisi maphepha ya nhlawulo ya vukorhokeri eka tinhlamuselo ta ku sungula.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Landzela nkongomiso wa ku veka ehansi ka Setup Instructions kutani u kambisisa JsonData\ServerInfo.json u nga si rhurha. Kambisisa swilaveko swa .NET swa ku akiwa ka Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Tlhela u kambisisa KoA\Saved\Config\WindowsServer\GameExample.ini. Veka vito ra xinkhubyana, hlayisa vito ni marito ya xihundla eka Game.ini loko u nga si amukela.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Legends of Aria Eternal. Hlela xikhokhelo xa wena eka muchini wo rhumela ti-server. Tirhisa xipelupelu leswaku u sungula ni ku yimisa xikhomo.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopela server.rp-example.cfg kumbe server.drift-example.cfg eka server.cfg kutani u yi lulamisa u nga si sungula. Seva yi tirhisa Steam relay. Ku rhumeriwa ka hlaluko a swi bohi.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Xiyenge xa DeathMatch lexi nyikeriweke xi tirhisa DM-Mars ni xibukwana xa DedicatedServer2 xa ku hlela. Kambisisa Steam ni swiyenge swa ntlango u nga si sungula.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Xiphepherhele lexi xi lava endlelo ro vulavurisana. Landzela README_SERVER.txt eka DirectPlay na AllSrv eka endlelo ro vulavurisana. Sungula hi ku yimisa xiyimiso xihi na xihi xa Allegiance Windows. Synix a yi yi veki kumbe ku yi fambisa.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Leswi swi sungula 4v4 Hunt leyi vekiweke ka ha ri emahlweni eka Mansion. Kambisisa milawu ya ndhawu ni ya ntlango eka start_server.bat leyi nyikeriweke loko ku cinciwa tindlela to sungula.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Xirhambo lexi nga riki na nhloko xi tirhisa xitichi lexi humaka eka Dedicated Server.bat lexi nyikeriweke hi ku ya hi xihoxo. Kambisisa ti-setting ta seva loko u nga si amukela.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix yi tirhisa Windows leyi tirhisiwaka eka alpha download. Kambisisa leswi tirhisiwaka hi ti-server kutani u endla hinkwaswo leswi lavekaka leswaku u kota ku swi endla loko u nga si amukela ti-host.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Operation Valor. Hlela ti-server hi ku tirhisa ti-setting leti ti nyikiweke tona. Kambisisa fambiselo ra ntlango leri hlawuriweke ni ku veka ti-network u nga si pfumelela vatlangi leswaku va tihlanganisa.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Tlhela u kambisisa SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Vona Outerstellar_ServerOverrides_Help.txt loko u lava ku vona ti-setting leti seketeriwaka.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Over The Top: WWI. Kambisisa ServerInfo.ini na ServerConfiguration.ini eka tifayili ta seva. Hlela ti-network settings u tlhela u nghena eka tona u nga si sungula.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Past Fate. Kambisisa ti-setting ta seva leyi tinyiketeleke ni ku hleleka ka network u nga si amukela. Xileriso xa Windows xa ku sungula xi huma eka xitirhisiwa xa Steam xa seva.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix yi sungula Windows binary leyi vitaniwaka StartServer.bat. Kambisisa RemSurvival\Saved\Config\WindowsServer endzhaku ka ku tsutsuma ko sungula.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Sungula hi ku lunghiselela Renown_Combat\Saved\Config\WindowsServer\Engine.ini hi ku tirhisa ti-setting ta EpicOnlineServices ta muchini wo kandziyisa. Tihlayisele swilo sweswo exihundleni. Kambisisa ti-beam leti hambaneke ni ti-port ta RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Hlayisa x64 .NET 8 Runtime. Hi config.json, veka AutoStartWorldName eka misava leyi nga kona kumbe u hlela AutoCreateAndLoadWorld. Tshama u ri ni vanhu lava nga ta ku pfuna loko u nga si cinca misava.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix yi sungula ku tirha hi xitirhisiwa lexi nga riki na nhloko. Kambisisa ti-setting ta ntlangu u nga si ti avela adirese ya kona.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Tirhisa xitichi xo sungula xa seva leswaku u kota ku hlela nongonoko kutani u sungula ku tirhisa xitichi. Tshika nongonoko lowu nga eka xitichi xa ku haxa u nga si wu pfala.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Hlela server.cfg u nga si sungula. Kambisisa Readme-Server.txt leswaku u kuma swipimelo swa ti-server ni tifayili leti nga ehansi ka ServerConfig leswaku u kuma ti-setting ta ntlangu.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Hlaya SERVER_HOSTING_AGREEMENT.txt u nga si amukela. Seva leyi tinyiketeleke yi tirhisa ntlango wa xisekelo wa Steam ID loko wu sungula.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix yi sungula dedicated_server.exe hi ku kongoma. Kambisisa swipimelo swa khompyuta ni swa ntlango u nga si avelana vuxokoxoko bya vuxaka.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Seva yi sungula ku tirha hi ku tirhisa endlelo ra vaaki. Kambisisa tifayili ta game_server_config JSON eka Bin.Release.Dedicated eka nongonoko lowu u lavaka ku wu fambisa.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Tlhela u kambisisa ndlela leyi seva yi tirhisiwaka ha yona kutani u hlayisa ndhawu endzhaku ko sungula ku tirha. Pfuna ku hlayisa rungula ra le handle hi ku kongoma loko ri nga ri kona eka xibukwana xa nhlayiso.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Kambisisa serverconfig.txt leyi katsekaka loko u nga si amukela. Kambisisa ntlangu, ku hundziseriwa ka tifayili ni swiyenge swa Steam swa swivutiso leswi nga eka fayili yoleyo.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ku sungula ko sungula ku endla Configs\WorldConfig.ini. Rindza leswaku ku sungula ku hela, yimisa seva, kutani u lulamisa fayele yoleyo u nga si yi amukela.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Starbound. Sungula kan'we, yima, kutani u kambisisa storage\starbound_server.config. Veka swipimelo swa ku nghena ni ti-akhawunti ta vatlangi kwalaho u nga si avelana na vona.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yi endla misava leyi nga riki na nchumu loko yi sungula. Tirhisa link ya ku hlanganisa ni xitifiketi lexi nga eka khompyuta. Vatirhisi va kwalaho va nga ha vona marito ya nhlawulo loko u ma nghenisa eka switirhisiwa swa ku sungula.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Xitirhisiwa xa launch.bat xi ndzi nyike swiletelo swa ndlela ya ku tirhisa ti-server ni ndlela ya ku tlanga. Hetisa swileriso leswi haswimbirhi eka fensetere ya seva. Pfala fasitere rero endzhaku ka loko se se ku herile.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Kambisisa options.ini eka Community-Server-Build. Seva leyi nyikeriweke yi yingisela eka xitichi xa TCP 58778. Avelana vuxokoxoko bya vuxaka ni vatlangi lava u va tshembaka ntsena.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Kambisisa swiyimo swa misava swa settings.json u nga si sungula. Synix yi hlayisa ti-setting ta misava leti nghenisiweke loko u cinca vito ra seva, rito ra xihundla, xitichi kumbe xihlawu-hlawu.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Hlela fambiselo leri hi ku tirhisa switirhisiwa leswi nyikiweke. Kambisisa swipimelo swa ku nghena ni swilaveko swa network u nga si avelana ndhawu.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Sungula kan'we, kutani u yima. Landzela SNM2020\Content\Docs\Dedicated-Server-README.txt leswaku u lunghiselela Saved\Config\WindowsServer\Game.ini. Veka nomboro ya n'wini Steam kutani u tirhisa vito leri pfumeleriweke ra seva.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Hlawula ndhawu yo hlayisa eka yona ni mepe eka dedicated_server_config.json loko u nga si rhurhela. Kambisisa ti-backup ni ti-planet eka dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Tlhela u kambisisa ti-setting ta seva ni ndlela endzhaku ka loko u sungule ro sungula. Xitirhisiwa xa Steam xi sungula ku tirhisa Windows ehansi ka TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ku voniwa loku nga riki na makumu i LAN. Kambisisa server.cfg endzhaku ka loko ku sunguriwile ro sungula kutani u veka marito ya wena ya xihundla loko u nga si pfumelela vatlangi va Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Xiphepherhele xa Windows lexi hlanganisiweke xi lava PowerShell. Kambisisa README.en.md kutani u hlela ndhawu leyi u nga ta tshama eka yona. Fomo ya example.env i ya swikombo ntsena.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix yi sungula ku tirhisa Steam server ni ti-log. Kambisisa tirhekhodo ta ti-server leswaku u kuma vuxokoxoko bya ku tihlanganisa ka wena.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix yi sungula TTT mod hi ndlela ya khonsole. Kambisisa ttt\server.cfg ni ku rhendzeleka ka mepe loko u nga si rhurhela.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Kambisisa README_server.txt u nga si amukela. Rivala ra xikombelo = Vuhlayiselo bya swiharhi + 1. U nga tshiki swilo leswi swimbirhi swi nga ri kona.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Nghena eka Steam hi ku tirhisa akhawunti leyi nga ni Ultimate Poker. Hlela tafula ra wena ni ti-setting ta ku nghena eka UP Server. Tiyisisa vuxokoxoko bya ku tihlanganisa eka fasitere ra kona u nga si rhamba vatlangi.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Tshama u ri karhi u hlayisa ndlela leyi u hlayisaka ha yona swin'we ni xiyimo xa kona exikarhi ka ku sungula nakambe. Kambisisa swilaveko swa README leswi nyikeriweke swa Steam leswi nga ta hangalasiwa hi vuntshwa. Xitirhisiwa lexi xa ntlango xi tirhisa Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Kambisisa tirhekhodo ta ti-server ni ti-setting ta ntlango endzhaku ka loko ku sunguriwile. Hlela ku nghena eka tifayili ta ti-server ta ntlango.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Xiphephana lexi xi tirhisa Windows Vengeance Reboot leyi nga tirhisiwaka eka xitirhisiwa xa ku tirhisa ti-server. Kambisisa swipimelo swa seva u nga si amukela.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Hlela playlist.txt u tlhela u kambisisa manual.txt u nga si amukela. Xitirhisiwa lexi nga simekiwangiki xa Steam xi kota ku tirhisa bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Kambisisa tifayili ta serverprefs leti nghenisiweke kutani u hlawula misava eka khonsolo ya seva. Tirhisa tiprogreme leti fanaka to sungula eka ti-server.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Tirhisa WildOmissionServerConfigurator.exe leyi nyikeriweke leswaku u kota ku hlela muchini lowu nga ni switirhisiwa leswi nga ni switirho swo karhi u nga si wu sungula eka Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Tirhisa fensetere ya server leyi tinyiketeleke ku hlawula ni ku hlela misava. Tiyiseka leswaku misava leyi u yi hlawuleke i ya njhani loko u nga si yi tirhisa.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Kambisisa swipimelo ni tindlela to nghena leti nyikeriweke hi Zector7Server u nga si avelana vuxokoxoko bya wena bya ku tihlanganisa.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Leyi i nkandziyiso wa GoldSrc. Kambisisa zp\server.cfg u nga si sungula naswona u tirhisa mimepe leyi vekiweke ehansi ka zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Tlhela u kambisisa ZSGO\Content\DedicatedServer\ServerConfig.json. Tirhisa mimpimo yo hambana-hambana eka ntlango ni le ka swiyenge swa swivutiso swa Steam.</value></data>
 </root>

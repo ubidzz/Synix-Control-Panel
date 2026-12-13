@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "assetto-corsa",
   "catalogOrder": 75,
   "game": "Assetto Corsa",
@@ -12,7 +12,7 @@
   "arguments": "",
   "rconSyntax": "",
   "port": 9600,
-  "queryPort": 9601,
+  "queryPort": 8081,
   "appPort": null,
   "worldSize": 0,
   "worldSeed": "12345",
@@ -22,19 +22,38 @@
     "spa"
   ],
   "gameModes": [],
-  "configFileCreation": "Unknown",
+  "configFileCreation": "GameGenerated",
   "relativeConfigPath": "cfg\\server_cfg.ini",
   "format": "StandardINI",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
   "optionalLaunchFiles": [],
   "launchFileSetupInstructions": "",
-  "needsConfigWarning": true,
-  "warningMessage": "This game requires configuration before it can boot properly.",
+  "needsConfigWarning": false,
+  "warningMessage": "",
   "iconUrl": "",
   "isQueryable": false,
   "probeProtocol": "Auto",
   "supportsManualConnectionTesting": true,
   "probePath": "",
-  "eosDeploymentId": ""
+  "eosDeploymentId": "",
+  "configuration": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "managedInputs": [
+      "ServerName",
+      "ServerPassword",
+      "AdminPassword",
+      "MaxPlayers",
+      "Port",
+      "QueryPort"
+    ],
+    "templates": [
+      {
+        "revision": 1,
+        "relativePath": "cfg\\server_cfg.ini",
+        "templateFile": "server_cfg.ini"
+      }
+    ]
+  }
 }

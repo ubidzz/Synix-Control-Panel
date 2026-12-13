@@ -6034,6 +6034,7 @@ Ffkeḍ-d amḍiq neɣ xdem amkan nniḍen ara d-tḥebseḍ, dɣa ɛreḍ tikke
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login yella yettwaḥbes, yettwakkes, neɣ ur yezmir ara ad d-yessuter uselkim yettwassnen.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Smelmel ɣer Steam s yiwen n uḥric i yesɛan {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Error: AppID ur d-yawi ara, ulac asmel, neɣ SteamCMD i d-yessaksen unṣib.</value>
   </data>
@@ -11896,11 +11897,11 @@ Taɣawsa n udlis ur d-tekkes ara tizmeddinin n ddunit i d-yettwaxedmen mi yebda 
 Ma ur zmiren ara imurar ad d-ddunt
 Isebtaren i sɛan azday ɣer "Isebtaren i sɛan azday ɣer " Akken ad d-teffɣeḍ zik, ẓer taggayt n urar ɣef tuccḍa, tallit n umennuɣ, tasmekta neɣ tiɣriwin n txeṣṣart.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Use game.mods GUID entries in the server JSON. Tameḍra n -addons/-addonsDir n tmurt d amkan n usebtar i yezga, mačči d asebter n Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
 
 1. Sseqdec aselkim-nni akken iwata akken ad d-yebdi tazwara, ḥebseḍ-t, dɣa ssebbaḍ iseddin n uselkim-ik!
 
-2. Ssebded 'serverConfig_Core.txt' akken ad d-yesseqdec tilelliwin n ugraw, tilelliyin n wurar, d isekkilen n uselkim.
+2. Ssebded 'serverconfig_default.txt' akken ad d-yesseqdec tilelliwin n ugraw, tilelliyin n wurar, d isekkilen n uselkim.
 
 3. Asebtar amasiḥan: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ur yessaweḍ ara ad d-yaf usaru yesɛan "{0}".
@@ -11910,13 +11911,13 @@ Isebtaren i sɛan azday ɣer "Isebtaren i sɛan azday ɣer " Akken ad d-teffɣe�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Aɣmis</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Ssebba n usebter d iskriten i d-yekkan</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ur yettwaḥwaǧ ara</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
 
-1. Ssebba-nni ad d-yessufeɣ "Settings.xml" yiwet n tikelt, dɣa ad t-tesseqqel.
+1. Sseqdec-d azday n 64-bit .NET 6 ɣef CryoFall, sbeddem aselkim tikkelt, dɣa ttsusmeḍ-t.
 
-2. Eddem asebter n XML akken ad tkettbem imḍebbren n uselkim n wurar d tiɣriwin n tɣellist.
+2. Eddem 'Data\SettingsServer.xml' akken ad d-tesseknes uselkim d imseqdacen-is.
 
-3. Asebtar amasiḥan: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Asebtar amasiḥan: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Tawsit n tallit i d-yefkan s umennuɣ Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
 
@@ -12133,11 +12134,11 @@ DISNASTICS D TAMURT
 Taɣawsiwin n uḍrisen n usebter n usebter d usebter n usebter i wuguren n Java i yeɛnan, tameddurt, txeṣṣart, umaḍal, d wuguren n tallit. Ulac aɣilif i d-yettban ur d asebter ara belli amseqdac yeḥla. Assexdamen yettɣelleb amḍan n uselmed; CPU and RAM tiɣriwin ur d-yeṭṭfen ara amḍiq i uselkim n tmeskin n uḍar.
 
 Isebtaren i sɛan azday ɣer "Synix" Select the desired days, time, player-waiting behavior, backup, and update options, then review and save. Amkan n uxeddim ur d-yettunefki ara amedyaz wis sin neɣ ad ibeddel amedyaz-ik s ttawil.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
 
-1. Sseqdec aselkim-nni tikkelt akken ad d-yessufu 'ServerConfig.json', dɣa ḥebseḍ-t.
+1. Ttxil-k ad teẓreḍ tiwwura TCP d UDP deg 'SFS2X\config\server.xml'.
 
-2. Ass-d amaruz JSON akken ad d-yesseknen imḍebbren n tmetti d yimdanen n tegzirt.
+2. Synix yebda aserwer n Java yettwaɣalen s 'SFS2X\oor-server.bat'.
 
 3. Asebtar amasiḥan: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tiddukla-nni n tlelli d tddukla-nni n umurar n urar d iberdan i yeffɣen. Asebta
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Yettwaḥwaǧ yiwen n uḍebsi n Metamod:Source d SourceMod i usentel-agi n useqdec. Plugins .smx i d-yettunefken ad ddun deg synergy/addons/sourcemod/plugins; Isebtaren i sɛan azday amaynut</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Imseqdec-nni yeṭṭef-d idlisen n uselmed multiplayer d amedyaz n uselmed. Build 41 and Build 42 mods are not interchangeable; Isebtaren i sɛan azday ɣer "Mod Identifiers, dependencies, load order and the dedicated-server setup" Rnu-d tiḥebsiwin ur nelli ara, rnu-t deg ddunit uqbel ad d-beddlen.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>TAMURT TAMURT TAMURT:
 
 1. Sseqdec aselkim-nni akken iwata akken ad d-yebdi tazwara, ḥebseḍ-t, dɣa ssebbaḍ iseddin n uselkim-ik!
 
-2. Asebtar amaynut "Game.ini" akken ad d-yettunefk uguren n usekkil d uḥric n uḍebsi.
+2. Rnu "DedicatedServerConfig.cfg" u beddle-d asarag n usebter uqbel ad d-tesseqdec.
 
 3. Asebtar amasiḥan: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod packages</value></data>
@@ -14401,4 +14402,92 @@ Ad t-tesɛuḍ kan ma d isem-ik n useqdac.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ma yella tesqedceḍ usebter n useqdec n useqdec, sseqqel aselkim-nni amaynut akked uḥric-inek deg manager.synix.info mi ara d-tesnulfuḍ Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ur yettwaḥeqqeq ara asuter i yimeddukal n uselkim i tefsut-a. Ẓer aselmed n uselmed n useqdec n uselkim uqbel ad d-tefreḍ amḍal.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Ikemmusen n yimudulen i Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Ssiweḍ ifaylen .pak i yemsefhamen srid ɣer tfaska mods n uselkim ameqqran. Sseqdec ismawen n idlisen i d-yeffɣen, ḥadret aserwer d imseqdacen deg yizerfan i yemsefhamen.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Sebded ileqman yemṣadan n Metamod akked CounterStrikeSharp deg game/csgo/addons. Ḍef-d tiɣriwin n umaru n usebter n tmeslayin i usebter d usebter i d-yessnulfan.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Isebtaren i sɛan azday</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Fren akaram amaraw n yikemmusen s --mods-dir, syen mudd isulay n yikemmusen i --enable-mods. Reviewer saving compatibility before enabling a pack.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Aẓar n Steam yebda AceSquaredDedicated.exe s tuffra. Rnu iseddin n uselkim n uselmed uqbel ad d-ternu tlelli.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Tazzla-nni tamezwarut tettwaxleq Server Config.ini. Ɛebbed amseqdac akken ad ibeddel isebtaren n tlellit d uḍebsi. Ẓer ɣef tmeslayt-nni n tmeslayt i uḍris-ik.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ẓer StartServer.bat-nni i d-yefkan d isebtaren n uselkim-inek uqbel ad tebduḍ. Asebtar-nni yettunefkar iseddin n uselmed n umessuɣil deg Internet.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Assetto Corsa EVO. Sseqdec-d amseqdec n uselkim i d-yefkan akken ad d-tefreḍ tiɣriwin, tkeṛṛust, tiɣriyin n tkebbanit d yiqeddcen n tmeslayt. Bdew-d ad teqqim temsirin deg tmeslayt.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Reviewing AstroColony\Saved\Config\WindowsServer\ServerSettings.ini Ssebba n usefru, tazmalt d ids n umedyaz Steam qbel ad d-tesseqdec.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Ɣṛeḍ-d asekkil n usekkil i d-yekkan deg idlisen n uselkim uqbel ad tebduḍ. Ẓer iseddin n uselkim n uselmed, ssellek amkan uqbel ad tessawel imeddukal.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Sseqdec iseddin n uselkim n uselmed i yiman-is akken ad tesseqdec uḍebsi d useqqamu. Ẓer taserdast-is ɣef tifsirin n tmeslayt.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Tameẓla Birthright\Saved\Config\WindowsServer\Game.ini ɣef yisem n uselkim d tsekla. Aselkim-nni yettḥaddam isebtaren n uḍar-is.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Deffir usenker amezwaru, seḥbes aqeddac. Swel inedbalen d yiɣewwaren n umaḍal deg BRICK_2\Saved\BrickServer.json. Rnu-d SERVER_SETTINGS.txt deg yiwen n tfaska.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Ad d-tessnulfuḍ unamek n uselkim n usebter i yefka deg usekcum-ik n Brickadia. Ḥadret-as d tidett, u ssexdem yiwen n uḍris ɣef yal yiwen.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Aḍris ServerSettingsExample.ini ɣer CURE2\Saved\Config\WindowsServer\ServerSettings.ini ma yella ur d-yeqqim ara yakan. Ass-a, ttεerḍeḍ ad d-teddun lkarta, tibṛatin d isebtaren i d-yedduklen.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Amaru-a yesɛa yiwen n uselkim CS2 ameqqran. Fkan amḍiq i usebter App 730 akk, u ssebbu-d Steam Game Server Login Token i d-yeffɣen i temsalt-a. Ɣur-k ad teḥbes tmeslayt-nni.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Ssebba n umezruy 64-bit .NET 6 i d-yettwaḥwaǧ CryoFall. Ssebbaḍ Data\SettingsServer.xml mi d-yeffeɣ amezwaru.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Sseqdec Node.js, rnu-d start.bat-nni i d-yefkan uqbel ad d-yessufɣen. Yettεedda npm install d npm start i d-iteddun, yeǧǧa-d ṭṭaq n uselmed yeffɣen deg teffeɣ. Ssebba settings.json uqbel ad d-tesseqdec.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ttxil-k ad tεawḍeḍ i uselkim n uselkim ameqqran uqbel ad tessawel imurar. Taqqunt n usemmiḍ tesqedceḍ UDP 7777 d 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Ɛerḍeḍ ID n uselkim, tagnit d isebtaren i d-yettunefken qbel ad tesɛuḍ. Beddleḍ asekkil n uselkim ma tesɛam aṭas n yisalen.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Reviewer the supplied Start Dedicated Server.bat and configure its launch settings before use. Ur ttekkiḍ ara isefka n uselmed n webrid deg isebtar n Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Ass n duckoleon_content\config\ConfigTemplate.txt d uselkim n uselkim s uselkim i d-yefkan. Agraw-nni yettḥaddam isebbaḍen-is n tdukli.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix yessexdem ddunit n Synix deg ServerData. Rnu ServerData\appsettings.json d imeddukal n umaḍal deg ServerData\Worlds\Synix qbel ad d-yeldi umseqdac i imurar.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Reqdec iseddin n uselkim d usekkil n usekkil API i d-yettmeslayen deg README.md. Taɣawsa n taggara n usemmiḍ tessexdem taɣawsa 3000 s umata.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix yebda GrappleServer i d-yettunefken s uselkim. Sseqdec iseddin n uselkim-is akken ad d-tkecmeḍ d useqqamu.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam i d-yesseknen, yebda Dropzone ɣef Wetlands. Sseqdec asebter n uselkim i d-yefkan akken ad d-tmuqel amkan n wurar, ad d-yeqqen imḍebbren n uḍar d usebter n umennuɣ.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Rnu ServerConfig.ini uqbel ad tebduḍ. Synix yessuffeɣ ServerMap i d-yettunefken s usemmiḍ i d-yewwin.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Sseqdec Configs\server.example.ini d aseɣwen i wurar, Steam d tmeslayin. Eddem iseddayen n uselkim-ik uqbel ad tesseqdec.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Tazzla-nni tamezwarut tettwaxleq server.yaml. Qebbel ad d-tesseggim uselkim uqbel ad t-tesseggi. Sseqdec server.example.yaml d aseɣwen, rnu-d tiḥebsiwin n uḍar d tmettiwin n tkebbanit.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Gang Beasts. Ass-a ad d-tessineḍ isem, taqqimt, asurif d tbanit n medden deg usebter n uselkim i d-yefkan uqbel ad d-tesseqdec.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Amaru-a yettbeddil aserwer GoldSrc s zamnhlmp mod. Ttxil-k ad d-tḥeqqeḍ tiɣawsiwin n mod d tkartiwin i d-yesseknen uqbel ad teṭṭfeḍ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Industrial Legion. Synix yebda Warfare4Server s usebter n Steam log. Sseqdec isebtaren n useqdec n uselkim i uselkim n uḍebsi d useqdec.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Bdew tikkelt, ḥebseḍ aserwer, dɣa redigeḍ InfiniteRails_Data\config.txt. whitelist.txt yečča i yal yiwen ad d-yeqqen.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>D aya i d-yebdan amaru n EpicCity. Ẓer tafyirt n teslift, taggara n umedyaz d isem n uselkim uqbel ad tkecmeḍ uselkim-ik.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Ssebded server-config.json s uselkim n useqdec n uselkim neɣ s useqdec --init-config Ɛqel amkan-nni uqbel ad tebduḍ. Ur ttekkiḍ ara tiɣriwin n uselmed n uselkim deg tmeslayin n uselkem.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Sseqdec aselmed n tsekla deg Setup Instructions u rnu JsonData\ServerInfo.json qbel ad d-tesseqdec. Ẓer ayen i d-yettwaḥwaǧen .NET i usnulfu n Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Reviewing KoA\Saved\Config\WindowsServer\GameExample.ini Ssefk-d isem n tmeslayt, sseɣreḍ isem d wawalen n uselmed deg Game.ini qbel ad d-tesseɣ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Legends of Aria Eternal. Ssebba-d taḥawsa-k deg unṣuf n uselkim ameɣnas. Sseqdec-d lmis ad tebduḍ d ad teqqleḍ taḥawsa.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kkopy server.rp-example.cfg neɣ server.drift-example.cfg ɣer server.cfg u tgeḍ-tt uqbel ad tebduḍ. Aqeddac-nni yettqeddim asmel n Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Taɣawsa n DeathMatch i d-yefkan tesqedceḍ DM-Mars d uselmed n tmeslayin DedicatedServer2. Ẓer Steam d isekkilen n wurar uqbel ad tebdu.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Amaru-ya i d-yeḥwaǧ anagraw ameddakel. Sseqdec README_SERVER.txt ɣef DirectPlay akked usaru n AllSrv yiwet n tikelt deg uselmed amennuɣ. Qqimen akk ayen yellan deg Allegiance Windows zik. Synix ur d-yessers ara neɣ ur d-yeḥkem ara axeddim-nni.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>D aya i d-yettbeddil 4v4 Hunt ɣef Mansion. Tmuqel tiɣriwin n temnaḍt d uḥricen n wurar ɣef start_server.bat i d-yefkan mi ara tbeddleḍ tiɣriyin n usebtar.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Aselkim ur nesɛi aqerruy yettqeddem taqqimt seg Dedicated Server.bat i d-yettunefk s umata. Muqel isebtaren n uselkim uqbel ad d-tesseqdec.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix iqeddem aserwer Windows deg usebtar n alpha. Rnu-d usebter n uselkim, sqedceḍ akk tiɣriwin n usebter i d-yeḥwaǧen uqbel ad tesɛuḍ.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Operation Valor. Ssebded aselkim n uselkim s uselkim-is i d-yettunefk. Ẓer amḍiq n wurar yettwaferren d tseddin n useqqamu uqbel ad d-yeǧǧ imurar ad d-sseknen.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Reviewing SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini Ttwaliḍ Outerstellar_ServerOverrides_Help.txt i yimeddukal i yettwaεǧeb.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Over The Top: WWI. Reẓer ServerInfo.ini d ServerConfiguration.ini deg idlisen n uselkim. Ssebbaḍ tiɣriwin n tkebbanit d uḍebber-nni uqbel ad tebduḍ.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Past Fate. Ẓer tiɣriwin n useqdec n uselkim d uselmed n useqqamu qbel ad tesɛeddi. Taɣawsa n usebter n Windows teffeɣ-d seg uḍar n uselkim n Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix yessuter Windows binary isem-is deg StartServer.bat. Review RemSurvival\Saved\Config\WindowsServer de la première course.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Sseggem Renown_Combat\Saved\Config\WindowsServer\Engine.ini s usebter n usebter EpicOnlineServices i d-yettunefkan d amezwaru. Ɣur-k iman-ik. Ttxil-d taɛraḍt taḥsiḍt d tiwwura n RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Sseqdec-d azgen n x64 .NET 8. Deg config.json, setti AutoStartWorldName ɣer umaḍal yellan neɣ ssebba AutoCreateAndLoadWorld. Ɣur-k ad d-ternuḍ taḍebsiḍt uqbel ad tbeddleḍ ddunit.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix yebda uselkim ur nesɛi aqerruy. Ẓer isebtaren n wurar uqbel ad d-teqqareḍ tamsalt-is.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sseqdec asmel n useqdec n uselkim i d-yettunefk akken ad tesseqdec tmeslayt-nni u ad tesnulfu uselkim. Qebbel ad t-tesseqdec tmeslayt-nni, ḥebseḍ tmeslayt deg tmeslayt.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edduk server.cfg uqbel ad tebdu. Tameẓla Readme-Server.txt i yizerfan n useqdec d idlisen di ServerConfig i usebter n wurar.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Ɣeṛ SERVER_HOSTING_AGREEMENT.txt uqbel ad d-tesseqdec. Adlis n uselkim yettunefken yessexdamen asekkil Steam ID mi ara d-yeḍru.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix yebda dedicated_server.exe kan. Ẓer asebter n uselmed n uselkim n uselkem d uḍar uqbel ad d-ternu timsal n tdukli.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Aqeddac yebda deg uselmed n tmetti. Ẓer idlisen n game_server_config JSON deg Bin.Release.Dedicated i temsirt i tebɣiḍ ad t-teddmeḍ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Rnu asebter n uselkim n uselmed, ssellek amkan-nni mi d-tessuffuḍ tikkelt tamezwarut. Ssebba n yed yed yed yedrimen i d-yettunefken s tefsut ma yella yeffeɣ-d seg uselmed n tsekla n tsekla.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Rnu-d serverconfig.txt i d-yellan uqbel ad d-tesseqdec. Ẓer adaru, ad d-yessufeḍ udlis, d imukan n temsalt Steam deg usefru-nni.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Tazwara tamezwarut ttuɣa Configs\WorldConfig.ini. Ḥerǧu ad yekfu tmeslayt-nni, ḥebseḍ aserwer-nni, dɣa tgeḍ fayel-nni uqbel ad t-id-tesseqdec.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Starbound. Bdan yiwet, ḥebsen, dɣa rnu storage\starbound_server.config. Sseggem-d tiḥebsiwin n uḍar d imawalen n imseqdacen-nni qbel ad d-ternu umseqdac.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yettnulfu yiwen n umaḍal amzun d amezwaru. Sseqdec aseɣwen n uḥric akked uselmed yettwaḥesben seg tmeslayt n uselkim. Imseqdacen n umḍiq yezmer ad walin asarag n tdukli ma t-id-terremt deg tmeslayin n usebter.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Isebtaren i sɛan azday n launch.bat i uselmed n uselmed d uselmed. Sqedcem snat n tmeslayin deg ṭṭaq n uselkim. Ssekneḍ ṭṭaq-nni mi ara d-yeffeɣ uselkim.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Reviewing options.ini deg Community-Server-Build. Adlis yettunefken yettḥessas ɣef TCP n tmeslayt 58778. Ssekneḍ isebtaren n tdukli d imseqdacen i tettkelleḍ kan.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Rnu-d tiɣriwin n ddunit deg settings.json qbel ad tebduḍ. Synix yettḥerrez iseddamen n umaḍal i d-yettunefken mi ara tbeddleḍ isem n uselkim, awal-is, taqqimt neɣ ugdud n umurar.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ssebba n tgunnit s uselkim n uselkim i d-yefkan. Rnu isebbaḍen n uḍebsi d tezmert n useqdec uqbel ad d-ternuḍ tazzla.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Bdi tikelt, dɣa ḥebseḍ. Sseqdec SNM2020\Content\Docs\Dedicated-Server-README.txt akken ad d-tessewweḍ Saved\Config\WindowsServer\Game.ini. Ssefk-d asekkil n umɛellem Steam u ssexdem isem n uselkim i yettunefk.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Select a save slot and map in dedicated_server_config.json before hosting. Ẓer tiɣriwin n uḍebsi d n uḍelli deg dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Smekti-d isebtaren n uselkim d usebter mi d-yessaweḍ tazwara. Asebter Steam yessuter aserwer Windows ddaw TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Taɣawla n usemmiḍ d LAN. Ass-a, rnu server.cfg mi d-yessuffuz tikkelt tamezwarut, ssebba-d asarag uqbel ad tesseḥḍeḍ imseqdacen n Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Aḍebsi n Windows yettwaḥwaǧ PowerShell. Ass-a, rnu README.en.md, rnu-d amḍiq uqbel ad d-tesseqdec. Amaru n example.env d aseɣwen kan.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix yebda uselkim ameqqran s uselkim n uselkim Steam d uselkim. Ẓer azday n uselkim n uselmed akken ad d-tafeḍ timsal n tdukli-inek.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix yettbeddil amḍebber TTT deg umkan n tmeslayt. Rnu ttt\server.cfg d tmuɣli n tkart uqbel ad d-tesseqdec.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Rnu README_server.txt uqbel ad d-tesseqdec. Taɣawsa n usebter = Game port + 1. Ff-asent-d sin deg yal yiwet n tegnit.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Smelmel ɣer Steam s yiwen n uḥric i yesɛan Ultimate Poker. Ssebbaḍ tabla-k d tiɣriwin n uḍebsi deg UP Server. Ẓer tifsirin n temsalt deg ṭṭaq-is uqbel ad tessawel imurar.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Ssarem-d abrid n usellek d usaru am akken gar isebtaren. Reviewer the supplied README for Steam redistributable requirements. Taɣawsa n wurar tesqedceḍ Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Ẓer taggayt n uselkim n uselmed d uguren n wurar mi d-yessufɣen amezwaru. Ssebba n uselmed deg idlisen n uselkim n wurar.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Adlis-a yessexdamen Windows Vengeance Reboot i d-yettunefken seg uselkim n uselkim yettwassnen. Rnu isebtaren n uselkim uqbel ad d-tesseqdec.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edit playlist.txt d reviu manual.txt uqbel ad d-yeqdec. Taṣebḥit n usebter n Steam tessexdem irobat.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Ẓer idlisen n serverprefs i d-yessersen, nefṛeḍ ddunit deg uselkim n uselkim. Sseqdec isefra n uselkim akken i d-yeḍran deg isebtaren.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Sseqdec WildOmissionServerConfigurator.exe akken ad tesseqdec aserwer yexeddmen uqbel ad t-id-yessnulfu deg Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Sseqdec ṭṭaq n useqdec i wakken ad d-tefreḍ d ad t-tesseqdec ddunit. Qbel ad t-id-ternuḍ, ssbel-d i tmetti n useqqamu n tmetti i umdan i d-yefren.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Ẓer tilelliyin d tilelliwin n uḍebsi i d-yefka Zector7Server qbel ad d-tefkeḍ imeyyuyen n tlelli-inek.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>D taɣraḍt n GoldSrc. Reviewer zp\server.cfg before start and use maps installed under zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Reviewing ZSGO\Content\DedicatedServer\ServerConfig.json Ssexdem-d isefra yemgaraden i wurar d Steam n tmeslayin.</value></data>
 </root>

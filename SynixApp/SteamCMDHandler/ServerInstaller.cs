@@ -23,6 +23,17 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 	public static class ServerInstaller
 	{
 		private static readonly HttpClient _httpClient = new HttpClient();
+		// Synix result for an explicit Steam license denial. SteamCMD also uses
+		// exit code 8 for unrelated problems, so the exit code alone isn't enough.
+		internal const int MissingSteamLicense = -2;
+		internal const int MissingSharedContent = -3;
+
+		// SteamCMD can report a complete server tool while its shared game depot is empty.
+		internal static string[] GetMissingSteamInstallFiles(GameServer server, GameInfo game)
+		{
+			string[] missing = game.RequiresSharedSteamContent ? Core.GetMissingLaunchFiles(server, game) : [];
+			return File.Exists(Path.Combine(server.InstallPath, game.ExeName)) ? missing : [game.ExeName, .. missing];
+		}
 
 		public static int Install(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
 		{
@@ -512,18 +523,30 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					consoleLogPath,
 					consoleLogStart);
 
-				string successMarker =
-					$"Success! App '{blueprint.AppID}' fully installed.";
-				if (newConsoleLog.Contains(
-						successMarker,
-						StringComparison.OrdinalIgnoreCase))
+				int? logResult = GetAuthenticatedInstallLogResult(newConsoleLog, blueprint.AppID);
+				if (logResult == MissingSteamLicense)
+					return MissingSteamLicense;
+
+				if (blueprint.RequiresSharedSteamContent &&
+					(logResult == 0 || (logResult == null && process.ExitCode == 0)))
+				{
+					string[] missing = GetMissingSteamInstallFiles(server, blueprint);
+					if (missing.Length > 0)
+					{
+						logCallback?.Invoke(LocalizationManager.Get("RequiredFiles.Activity.Missing",
+							string.Join(", ", missing), Core.GetLaunchFileInstructions(blueprint)));
+						return MissingSharedContent;
+					}
+				}
+
+				if (logResult == 0)
 				{
 					logCallback?.Invoke(
 						LocalizationManager.Get("Installer.Activity.AuthenticatedDownloadComplete", blueprint.Game));
 					return 0;
 				}
 
-				if (ContainsSteamFailure(newConsoleLog))
+				if (logResult == 98)
 				{
 					logCallback?.Invoke(
 						LocalizationManager.Get("Installer.Activity.AuthenticatedInstallFailed"));
@@ -597,6 +620,19 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				ApplicationLogService.WriteSuppressedException(suppressedException);
 				return string.Empty;
 			}
+		}
+
+		internal static int? GetAuthenticatedInstallLogResult(string output, string appId)
+		{
+			// Only use the current app's result. A shared SteamCMD log may also
+			// contain other tools or a previous attempt after log rotation.
+			int denied = output.LastIndexOf(
+				$"Failed to install app '{appId}' (No subscription)", StringComparison.OrdinalIgnoreCase);
+			int installed = output.LastIndexOf(
+				$"Success! App '{appId}' fully installed.", StringComparison.OrdinalIgnoreCase);
+			if (denied > installed) return MissingSteamLicense;
+			if (installed >= 0) return 0;
+			return ContainsSteamFailure(output) ? 98 : null;
 		}
 
 		private static bool ContainsSteamFailure(string output)
@@ -1337,11 +1373,14 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			queueLine(line);
 		}
 
-		public static string GetSteamError(int code)
+		public static string GetSteamError(int code, GameInfo? game = null)
 		{
 			return code switch
 			{
 				0 => LocalizationManager.Get("Installer.SteamError.Success"),
+				MissingSteamLicense when game != null => LocalizationManager.Get(
+					"Installer.SteamError.NoSubscription", game.Game, game.AppID),
+				MissingSharedContent when game != null => Core.GetLaunchFileInstructions(game),
 				96 => LocalizationManager.Get("Installer.SteamError.AuthorizationFailed"),
 				97 => LocalizationManager.Get("Installer.SteamError.AccountRequired"),
 				98 => LocalizationManager.Get("Installer.SteamError.LoginFailed"),

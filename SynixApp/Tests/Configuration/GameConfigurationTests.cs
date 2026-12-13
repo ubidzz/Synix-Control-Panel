@@ -14,6 +14,7 @@ using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
 using Synix_Control_Panel.SynixApp.ServerHandler;
+using Synix_Control_Panel.SynixApp.UI.ServerSetup;
 using Synix_Control_Panel.SynixEngine;
 using System.Text.Json;
 using System.Text.Json.Nodes;
@@ -158,8 +159,13 @@ public sealed class GameConfigurationTests : IDisposable
 	[InlineData("Angels Fall First")]
 	[InlineData("Wreckfest")]
 	[InlineData("ASTRONEER")]
+	[InlineData("Avorion")]
+	[InlineData("BRICK 2 - Rags 2 Riches")]
 	[InlineData("ASKA")]
 	[InlineData("Assetto Corsa Competizione")]
+	[InlineData("Stormforge")]
+	[InlineData("Romestead")]
+	[InlineData("TerraTech Worlds")]
 	[InlineData("Subsistence")]
 	[InlineData("Holdfast: Nations At War")]
 	[InlineData("Windrose")]
@@ -203,6 +209,18 @@ public sealed class GameConfigurationTests : IDisposable
 
 		Assert.False(changed);
 		Assert.False(File.Exists(configPath));
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		Assert.NotNull(definition);
+		Assert.Equal(ConfigFormat.XML, definition.Format);
+		string xmlPath = Path.Combine(server.InstallPath, @"SFS2X\config\server.xml");
+		Assert.Equal(xmlPath, definition.ResolveFullPath(server));
+		Directory.CreateDirectory(Path.GetDirectoryName(xmlPath)!);
+		const string xml = """<serverSettings><socketAddresses><socket port="27016" type="TCP"/><socket port="27016" type="UDP"/></socketAddresses></serverSettings>""";
+		File.WriteAllText(xmlPath, xml);
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded, result.Message);
+		Assert.False(result.Changed);
+		Assert.Equal(xml, File.ReadAllText(xmlPath));
 	}
 
 	[Fact]
@@ -274,6 +292,216 @@ public sealed class GameConfigurationTests : IDisposable
 
 		Assert.True(updated.Succeeded, updated.Message);
 		Assert.True(updated.Complete, updated.Message);
+	}
+
+	[Fact]
+	public void Cure2UsesTheShippedSettingsAndPreservesCustomConsoleVariables()
+	{
+		GameServer server = CreateServer("Codename CURE II");
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		Assert.NotNull(definition);
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Created && result.Complete, result.Message);
+		string path = Path.Combine(server.InstallPath, @"CURE2\Saved\Config\WindowsServer\ServerSettings.ini");
+		string settings = File.ReadAllText(path);
+		Assert.Contains("ServerName=Test Server", settings);
+		Assert.Contains("ExecCvars=mp.idlekicktime 180", settings);
+		Assert.Contains("ExecCvars=mp.autoupdate 1", settings);
+		File.WriteAllText(path, settings.Replace("mp.autoupdate 1", "mp.autoupdate 0"));
+		server.ServerName = "Renamed";
+		Assert.True(definition.Apply(CreateContext(server)).Changed);
+		Assert.Contains("ServerName=Renamed", File.ReadAllText(path));
+		Assert.Contains("ExecCvars=mp.autoupdate 0", File.ReadAllText(path));
+	}
+
+	[Fact]
+	public void Brick2WaitsForTheGeneratedWorldAndOnlyUpdatesLobbyFields()
+	{
+		GameServer server = CreateServer("BRICK 2 - Rags 2 Riches");
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		Assert.IsType<Brick2Configuration>(definition);
+		string path = Path.Combine(server.InstallPath, "BRICK_2", "Saved", "BrickServer.json");
+		Assert.False(definition.Apply(CreateContext(server)).Succeeded);
+		Assert.False(File.Exists(path));
+		Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+		File.WriteAllText(path, """{"name":"Test","maxPlayers":20,"password":"","admins":["test-id"],"world":{"name":"Keep","wolves":true}}""");
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Complete && result.Changed, result.Message);
+		var json = JsonNode.Parse(File.ReadAllText(path))!;
+		Assert.Equal("Test Server", json["name"]!.GetValue<string>());
+		Assert.Equal(10, json["maxPlayers"]!.GetValue<int>());
+		Assert.Equal("server-secret", json["password"]!.GetValue<string>());
+		Assert.Equal("test-id", json["admins"]![0]!.GetValue<string>());
+		Assert.Equal("Keep", json["world"]!["name"]!.GetValue<string>());
+		Assert.True(json["world"]!["wolves"]!.GetValue<bool>());
+		Assert.False(definition.Apply(CreateContext(server)).Changed);
+	}
+
+	[Fact]
+	public void BlackwakeSeedsServerDefaultsAndPreservesCustomRulesOnUpdate()
+	{
+		GameServer server = CreateServer("Blackwake");
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		Assert.IsType<BlackwakeConfiguration>(definition);
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Complete && result.Created, result.Message);
+		string path = Path.Combine(server.InstallPath, "Server.cfg");
+		string[] lines = File.ReadAllLines(path);
+		Assert.Equal(28, lines.Length);
+		Assert.Contains("serverName=Test Server", lines);
+		Assert.Contains("port=7777", lines);
+		Assert.Contains("sport=27015", lines);
+		Assert.Contains("password=server-secret", lines);
+		Assert.Contains("teamCount=6", lines);
+		File.WriteAllText(path, File.ReadAllText(path).Replace("teamCount=6", "teamCount=4"));
+		server.Port = 25002;
+		Assert.True(definition.Apply(CreateContext(server)).Changed);
+		Assert.Contains("teamCount=4", File.ReadAllLines(path));
+		Assert.Contains("port=25002", File.ReadAllLines(path));
+	}
+
+	[Fact]
+	public void AvorionSeedsTheGalaxyPasswordAndRecognizesTheStartupLog()
+	{
+		GameServer server = CreateServer("Avorion");
+		server.WorldName = "My Galaxy";
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		Assert.NotNull(definition);
+		Assert.True(GameFix.NeedsManagedConfiguration(server));
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Complete && result.Created, result.Message);
+		string galaxy = Path.Combine(server.InstallPath, "galaxies", server.WorldName);
+		Assert.Equal("[Administration]\r\npassword=server-secret\r\n",
+			File.ReadAllText(Path.Combine(galaxy, "server.ini")));
+		Assert.False(definition.Apply(CreateContext(server)).Changed);
+
+		server.StartTime = DateTime.Now;
+		string other = Directory.CreateDirectory(Path.Combine(server.InstallPath, "galaxies", "My_Galaxy")).FullName;
+		File.WriteAllText(Path.Combine(other, "serverlog other.txt"), "Server startup complete.");
+		string readyText = GameDatabase.GetGame(server.Game)!.LaunchBehavior.ReadyLogText;
+		Assert.False(GameLogDiscovery.ContainsCurrentStartupText(server, readyText));
+		File.WriteAllText(Path.Combine(galaxy, "serverlog 2026-12-12 17-20-03.txt"),
+			"2026-12-12 17-20-14| Server startup complete.");
+		Assert.True(GameLogDiscovery.ContainsCurrentStartupText(server, readyText));
+	}
+
+	[Fact]
+	public void AvorionPreservesOtherSettingsAndRejectsAnUnsafeGalaxyPath()
+	{
+		GameServer server = CreateServer("Avorion");
+		var definition = new AvorionConfiguration();
+		string path = definition.ResolveFullPath(server);
+		Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+		const string existing = "[Networking]\r\nrconPassword=separate\r\n[Administration]\r\npassword=old\r\n";
+		File.WriteAllText(path, existing);
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Complete, result.Message);
+		Assert.Equal(existing.Replace("password=old", "password=server-secret"), File.ReadAllText(path));
+		File.WriteAllText(path, "[Administration]\r\npassword=first\r\npassword=second\r\n");
+		Assert.False(definition.Apply(CreateContext(server)).Succeeded);
+		server.WorldName = @"..\outside";
+		Assert.False(definition.Apply(CreateContext(server)).Succeeded);
+		Assert.False(File.Exists(Path.Combine(server.InstallPath, "outside", "server.ini")));
+	}
+
+	[Fact]
+	public void AstroneerCanStartBeforeUnrealGeneratesItsFiles()
+	{
+		GameServer server = CreateServer("ASTRONEER");
+		server.Port = 8777;
+		var definition = new AstroneerConfiguration();
+		Assert.False(definition.ConfigurationFileExists(server));
+		Assert.True(GameFix.NeedsManagedConfiguration(server));
+		server.PreserveImportedConfiguration = true;
+		Assert.False(GameFix.NeedsManagedConfiguration(server));
+		server.PreserveImportedConfiguration = false;
+
+		ConfigurationContext context = CreateContext(server);
+		var result = definition.Apply(context);
+		Assert.True(result.Succeeded && result.Complete && result.Created, result.Message);
+		string settings = definition.ResolveFullPath(server);
+		string engine = Path.Combine(Path.GetDirectoryName(settings)!, "Engine.ini");
+		Assert.Equal("[/Script/Astro.AstroServerSettings]\r\nPublicIP=198.51.100.10\r\n", File.ReadAllText(settings));
+		Assert.Equal("[URL]\r\nPort=8777\r\n", File.ReadAllText(engine));
+		Assert.False(definition.Apply(context).Changed);
+		Assert.DoesNotContain(definition.Validate(context), item => item.State == ConfigurationValidationState.Failed);
+	}
+
+	[Theory]
+	[InlineData("", "[URL]\r\nPort=8777\r\n")]
+	[InlineData("[URL]\r\nMap=Game\r\n", "[URL]\r\nPort=8777\r\nMap=Game\r\n")]
+	[InlineData("[URL]\r\nPort=9010\r\n", "[URL]\r\nPort=8777\r\n")]
+	public void AstroneerRepairsUnrealNetworkSettingsWithoutReplacingGeneratedValues(string before, string after)
+	{
+		GameServer server = CreateServer("ASTRONEER");
+		server.Port = 8777;
+		server.ManagedConfigurationVersion = 1;
+		var definition = new AstroneerConfiguration();
+		string settings = definition.ResolveFullPath(server);
+		string folder = Directory.CreateDirectory(Path.GetDirectoryName(settings)!).FullName;
+		string engine = Path.Combine(folder, "Engine.ini");
+		const string original = "[/Script/Astro.AstroServerSettings]\r\nbLoadAutoSave=True\r\nPublicIP=\r\n" +
+			"ServerGuid=keep\r\nOwnerName=My Owner\r\nOwnerGuid=123\r\nServerPassword=keep-this\r\n";
+		const string paths = "[Core.System]\r\nPaths=../../../Engine/Content\r\nPaths=../../../Astro/Content\r\n\r\n";
+		File.WriteAllText(settings, original);
+		File.WriteAllText(engine, paths + before);
+		Assert.True(GameFix.NeedsManagedConfiguration(server));
+
+		ConfigurationContext context = CreateContext(server);
+		var result = definition.Apply(context);
+		Assert.True(result.Succeeded && result.Complete && result.Changed, result.Message);
+		Assert.Equal(original.Replace("PublicIP=", "PublicIP=198.51.100.10"), File.ReadAllText(settings));
+		Assert.Equal(paths + after, File.ReadAllText(engine));
+		Assert.Equal(original, File.ReadAllText(settings + ".synix.before-template-v2.bak"));
+		Assert.False(definition.Apply(context).Changed);
+		Assert.DoesNotContain(definition.Validate(context), item => item.State == ConfigurationValidationState.Failed);
+	}
+
+	[Fact]
+	public void AstroneerKeepsCustomAddressAndNeverWritesABlankAddressWhenOffline()
+	{
+		GameServer server = CreateServer("ASTRONEER");
+		var definition = new AstroneerConfiguration();
+		string settings = definition.ResolveFullPath(server);
+		ConfigurationContext offline = new(server, default, "test", "192.0.2.10", "");
+		Assert.False(definition.Apply(offline).Succeeded);
+		Assert.False(File.Exists(settings));
+		Directory.CreateDirectory(Path.GetDirectoryName(settings)!);
+		const string manual = "[/Script/Astro.AstroServerSettings]\nPublicIP=192.0.2.20\nOwnerName=Custom\n";
+		File.WriteAllText(settings, manual);
+		Assert.True(definition.Apply(offline).Complete);
+		Assert.False(definition.Apply(CreateContext(server)).Changed);
+		Assert.Equal(manual, File.ReadAllText(settings));
+	}
+
+	[Theory]
+	[InlineData("Stormforge", "port", "password", "maxPlayers")]
+	[InlineData("TerraTech Worlds", "Port", "Password", "SlotCount")]
+	[InlineData("Romestead", "Port", "Password", "MaxPlayers")]
+	public void ServerJsonUpdatesKeepWorldSettings(string game, string port, string password, string capacity)
+	{
+		Assert.True(GameFix.TryGetConfiguration(game, out var definition));
+		Assert.NotNull(definition);
+		GameServer server = CreateServer(game);
+		server.MaxPlayers = 4;
+		string path = definition.ResolveFullPath(server);
+		var config = new JsonObject
+		{
+			[port] = 8017, [capacity] = 8, [password] = null,
+			["worldSettings"] = new JsonObject { ["seed"] = "keep-me", ["resourceRate"] = 1.5 }
+		};
+		if (game == "Stormforge")
+			config["serverName"] = "Old name";
+		File.WriteAllText(path, config.ToJsonString());
+		var result = definition.Apply(CreateContext(server));
+		Assert.True(result.Succeeded && result.Complete, result.Message);
+		var updated = JsonNode.Parse(File.ReadAllText(path))!;
+		Assert.Equal(server.Port, updated[port]!.GetValue<int>());
+		Assert.Equal(server.MaxPlayers, updated[capacity]!.GetValue<int>());
+		Assert.Equal("server-secret", updated[password]!.GetValue<string>());
+		Assert.True(JsonNode.DeepEquals(config["worldSettings"], updated["worldSettings"]));
+		if (game == "Stormforge")
+			Assert.Equal(server.ServerName, updated["serverName"]!.GetValue<string>());
 	}
 
 	[Fact]
@@ -1762,6 +1990,178 @@ public sealed class GameConfigurationTests : IDisposable
 		}
 	}
 
+	[Fact]
+	public void CreativerseStartsItsOwnPrivateWorldAndPreservesExistingSettings()
+	{
+		GameServer server = CreateServer("Creativerse");
+		server.ServerName = "Test \"server\" 😃";
+		GameInfo game = GameDatabase.GetGame(server.Game)!;
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		var world = Assert.IsType<CreativerseConfiguration>(definition);
+		Assert.Equal(game.RelativeConfigPath, world.RelativePath);
+		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(server, game, "280790",
+			new SynixServerPasswords("", "", ""), out var arguments, out var error), error);
+		Assert.Equal(["-worldId=synix", "-worldRoot=worlddata/worlds", "-worldBackup=worlddata/backups", "-adminPopup=false"],
+			WindowsLaunchArguments.Parse(arguments).ToArray());
+		Assert.Equal("Server [READYFORLOGIN]", game.LaunchBehavior.ReadyLogText);
+
+		const string owner = "76561198000000001";
+		Assert.True(world.PrepareWorld(server, () => owner));
+		string path = world.ResolveFullPath(server);
+		var json = JsonNode.Parse(File.ReadAllText(path))!;
+		Assert.Equal("synix", json["WorldKey"]!.GetValue<string>());
+		Assert.Equal(server.ServerName, json["WorldName"]!.GetValue<string>());
+		Assert.Equal(owner, json["WorldOwnerSteamId"]!.GetValue<string>());
+		Assert.True(json["PrivateServer"]!.GetValue<bool>());
+		Assert.True(json["UsePlayerAccessFile"]!.GetValue<bool>());
+		Assert.Empty(json["Tags"]!.AsArray());
+		json["WorldOwnerSteamId"] = 76561198000000001L;
+		json["TemplateKey"] = "custom-map";
+		json["PrivateServer"] = false;
+		json["CustomOption"] = 123;
+		File.WriteAllText(path, json.ToJsonString());
+		server.Port = 27021;
+		server.ServerName = "Renamed";
+		Assert.True(world.PrepareWorld(server, () => throw new InvalidOperationException()));
+		ConfigurationApplyResult updated = world.Apply(CreateContext(server));
+		Assert.True(updated.Succeeded && updated.Complete, updated.Message);
+		json = JsonNode.Parse(File.ReadAllText(path))!;
+		Assert.Equal(27021, json["GamePort"]!.GetValue<int>());
+		Assert.Equal("Renamed", json["WorldName"]!.GetValue<string>());
+		Assert.Equal(owner, json["WorldOwnerSteamId"]!.ToString());
+		Assert.Equal("custom-map", json["TemplateKey"]!.ToString());
+		Assert.False(json["PrivateServer"]!.GetValue<bool>());
+		Assert.Equal(123, json["CustomOption"]!.GetValue<int>());
+		string root = Path.Combine(_testRoot, "capture");
+		var result = GeneratedConfigurationCollector.CollectServer(server, root);
+		Assert.Empty(result.Errors);
+		Assert.DoesNotContain(owner, File.ReadAllText(Path.Combine(root, "Creativerse", "config_world.json")));
+	}
+
+	[Fact]
+	public void CreativerseRequiresExplicitOwnershipAndNeverReplacesAnOrphanedSave()
+	{
+		GameServer server = CreateServer("Creativerse");
+		var world = new CreativerseConfiguration();
+		Assert.False(world.PrepareWorld(server, null));
+		Assert.False(world.PrepareWorld(server, () => null));
+		Assert.Throws<InvalidDataException>(() => world.PrepareWorld(server, () => "0"));
+		Assert.Throws<InvalidDataException>(() => world.PrepareWorld(server, () => "12345678901234567"));
+		string path = world.ResolveFullPath(server);
+		Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+		File.WriteAllText(Path.Combine(Path.GetDirectoryName(path)!, "mapinfo.json"), "{}");
+		Assert.Throws<InvalidDataException>(() => world.PrepareWorld(server, () => "76561198000000001"));
+		Assert.False(File.Exists(path));
+	}
+
+	[Fact]
+	public void CreativerseReservesThreeConsecutivePortsAndUpgradesOldServers() => WorkflowUiTest.Run(() =>
+	{
+		GameServer server = CreateServer("Creativerse");
+		server.DataSchemaVersion = ServerDataMigrator.CurrentVersion;
+		server.Port = 27021;
+		Assert.True(ServerDataMigrator.Migrate(server));
+		Assert.False(ServerDataMigrator.Migrate(server));
+		GameInfo game = GameDatabase.GetGame(server.Game)!;
+		Assert.Equal(new[] { 27021, 27022, 27023 }, Core.GetRequiredServerPorts(server, game).Select(port => port.Port));
+		Assert.Equal(26903, ExistingServerImport.FindAvailablePort(26900, [new GameServer { Port = 26902 }], 3));
+		using ServerSettingsNetworkPage page = new();
+		page.ConfigureForGame(game, false, true);
+		page.ApplyAvailability(true);
+		page.LoadServer(server, game);
+		Assert.Equal(27022, page.QueryPort);
+		Assert.Equal(27023, page.AppPort);
+		var port = Assert.IsType<SynixApp.Design.Controls.ModernSettingsNumericUpDown>(page.Controls.Find("numPort", true).Single());
+		port.Value = 6000;
+		Assert.Equal(6001, page.QueryPort);
+		Assert.Equal(6002, page.AppPort);
+		Assert.False(page.Controls.Find("numAppPort", true).Single().Enabled);
+		Assert.False(page.Controls.Find("numQueryPort", true).Single().Enabled);
+	});
+
+	[Fact]
+	public void CubicOdysseyUsesInstalledSampleAndPreservesExistingWorldAndCustomSettings()
+	{
+		GameServer server = CreateServer("Cubic Odyssey");
+		Assert.True(GameFix.TryGetConfiguration(server.Game, out var definition));
+		var config = Assert.IsType<CubicOdysseyConfiguration>(definition);
+		string path = Path.Combine(server.InstallPath, config.RelativePath);
+		Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+		const string sample = """
+			GameParams
+			{
+				m_server ServerParams
+				{
+					startingPort 0
+					endingPort 0
+					serverName "Cubic Odyssey Dedicated Server"
+					serverPassword ""
+					maxPlayers 48
+					galaxySeed 42
+					privateServer TRUE
+					enableLogging FALSE
+				}
+				m_difficulty DifficultySettings
+				{
+					damagePlayerScale 2
+				}
+			}
+			""";
+		File.WriteAllText(path + ".sample", sample);
+		ConfigurationContext context = CreateContext(server);
+		var result = config.Apply(context);
+		Assert.True(result.Succeeded && result.Created && result.Complete, result.Message);
+		string actual = File.ReadAllText(path);
+		Assert.Equal(sample, File.ReadAllText(path + ".sample"));
+		Assert.Contains("serverName \"Test Server\"", actual);
+		Assert.Contains("serverPassword \"server-secret\"", actual);
+		Assert.Contains("startingPort 7777", actual);
+		Assert.Contains("endingPort 7777", actual);
+		Assert.Contains("maxPlayers 10", actual);
+		Assert.Contains("enableLogging TRUE", actual);
+		string edited = actual.Replace("enableLogging TRUE", "enableLogging FALSE").Replace("galaxySeed 42", "galaxySeed 91");
+		File.WriteAllText(path, edited);
+		server.Port = 27001;
+		Assert.True(config.Apply(context).Complete);
+		Assert.Equal(edited.Replace("7777", "27001"), File.ReadAllText(path));
+
+		CubicOdysseyConfiguration.PrepareSaveSlot(server);
+		string world = Path.Combine(server.InstallPath, "save_server", "0", "0", "93_sv_state.sav");
+		File.WriteAllText(world, "preserve");
+		CubicOdysseyConfiguration.PrepareSaveSlot(server);
+		Assert.Equal("preserve", File.ReadAllText(world));
+	}
+
+	[Fact]
+	public void CubicOdysseyLaunchUsesOnePortAndNoSteamQueryProbe()
+	{
+		GameServer server = CreateServer("Cubic Odyssey");
+		server.GameMode = "creative";
+		server.DataSchemaVersion = ServerDataMigrator.CurrentVersion;
+		Assert.True(ServerDataMigrator.Migrate(server));
+		Assert.Equal(0, server.QueryPort);
+		Assert.Equal(7777, server.Port);
+		Assert.False(ServerDataMigrator.Migrate(server));
+		var game = GameDatabase.GetGame(server.Game)!;
+		Assert.Equal(0, game.QueryPort);
+		Assert.False(game.SupportsManualConnectionTesting);
+		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(server, game, game.AppID,
+			new SynixServerPasswords("", "", ""), out string arguments, out string error), error);
+		Assert.Equal("-MaxNumPlayers=10 -Port=7777 -MaxPort=7777 -Gamemode=creative", arguments);
+	}
+
+	[Theory]
+	[InlineData(" Lobby Key: DS-A12BC3 ", "DS-A12BC3")]
+	[InlineData("EOS IS NOT READY TO CREATE LOBBIES", null)]
+	[InlineData("# Interactive prompt is now active.", null)]
+	[InlineData("Lobby Key: DS-123", null)]
+	[InlineData("Player: Lobby Key: DS-123ABC", null)]
+	[InlineData("Lobby Key: DS-123ABC extra", null)]
+	public void CubicOdysseyRecognizesOnlyCompleteLobbyKeys(string line, string? key)
+	{
+		Assert.Equal(key, CubicOdysseySession.ParseLobbyKey(line));
+	}
+
 	private GameServer CreateServer(string game)
 	{
 		string installPath = Path.Combine(_testRoot, Guid.NewGuid().ToString("N"));
@@ -1925,12 +2325,9 @@ public sealed class GameConfigurationTests : IDisposable
 
 		if (gameName == "Holdfast: Nations At War")
 		{
-			string configDirectory = Path.Combine(
-				server.InstallPath,
-				@"Holdfast NaW_Data\StreamingAssets\Config");
-			Directory.CreateDirectory(configDirectory);
+			Directory.CreateDirectory(server.InstallPath);
 			File.WriteAllText(
-				Path.Combine(configDirectory, "serverConfig_Core.txt"),
+				Path.Combine(server.InstallPath, "serverconfig_default.txt"),
 				"server_name Generated\nserver_password none\nserver_admin_password none\nserver_port 20101\nsteam_query_port 27015\nmaximum_players 16\nserver_map_rotation FortSchwarz\n");
 			return;
 		}
@@ -2142,7 +2539,7 @@ public sealed class GameConfigurationTests : IDisposable
 
 		if (gameName == "Assetto Corsa Competizione")
 		{
-			string accDirectory = Path.Combine(server.InstallPath, "cfg");
+			string accDirectory = Path.Combine(server.InstallPath, "server", "cfg");
 			Directory.CreateDirectory(accDirectory);
 			File.WriteAllText(
 				Path.Combine(accDirectory, "settings.json"),
@@ -2169,10 +2566,10 @@ public sealed class GameConfigurationTests : IDisposable
 		Directory.CreateDirectory(directory);
 		File.WriteAllText(
 			Path.Combine(directory, "AstroServerSettings.ini"),
-			"PublicIP=0.0.0.0\nOwnerName=GeneratedOwner\nOwnerGuid=0\nDenyUnlistedPlayers=0\n");
+			"[/Script/Astro.AstroServerSettings]\nPublicIP=\nOwnerName=GeneratedOwner\nOwnerGuid=0\nDenyUnlistedPlayers=0\n");
 		File.WriteAllText(
 			Path.Combine(directory, "Engine.ini"),
-			"[URL]\nPort=8777\n");
+			"[Core.System]\nPaths=../../../Engine/Content\n");
 	}
 
 	private static string GetValue(string path, ConfigFormat format, string key)

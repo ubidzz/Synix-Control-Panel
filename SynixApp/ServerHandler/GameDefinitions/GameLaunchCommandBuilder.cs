@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixEngine;
 using System.Diagnostics;
 using System.Net;
@@ -22,11 +23,16 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 	internal enum GameLauncherKind
 	{
 		NativeExecutable,
-		WindowsCommandScript
+		WindowsCommandScript,
+		CryoFallServer
 	}
 
 	internal static class GameLaunchCommandBuilder
 	{
+		internal const string CryoFallEntryPoint = @"Binaries\Server\CryoFall_Server.dll";
+		internal static string DotNetHostPath => Path.Combine(
+			Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "dotnet", "dotnet.exe");
+
 		internal static string ResolveExecutablePath(GameServer server, GameInfo definition)
 		{
 			ArgumentNullException.ThrowIfNull(server);
@@ -35,6 +41,12 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				server.InstallPath,
 				MinecraftControlProfile.ResolveExecutableName(server, definition));
 		}
+
+		internal static string ResolveWorkingDirectory(
+			GameServer server, GameInfo definition, string executablePath) =>
+			definition.LaunchBehavior.UseInstallDirectory
+				? server.InstallPath
+				: Path.GetDirectoryName(executablePath) ?? server.InstallPath;
 
 		internal static string ResolveInvokedAppId(
 			GameServer server,
@@ -142,6 +154,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				return true;
 			}
 
+			// Steam distributes this specific server as a framework-dependent application.
+			// Do not allow arbitrary DLLs or look up the runtime in the game folder.
+			if (string.Equals(executablePath, CryoFallEntryPoint, StringComparison.OrdinalIgnoreCase) ||
+				executablePath?.EndsWith(@"\" + CryoFallEntryPoint, StringComparison.OrdinalIgnoreCase) == true)
+			{
+				launcherKind = GameLauncherKind.CryoFallServer;
+				return true;
+			}
+
 			launcherKind = default;
 			return false;
 		}
@@ -184,6 +205,11 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			errorMessage = string.Empty;
 			if (includeExtraArguments && !Core.TryValidateExtraArguments(server.ExtraArgs, out errorMessage))
 				return false;
+			if (definition.DefinitionId == "avorion" && !AvorionConfiguration.IsValidGalaxyName(server.WorldName))
+			{
+				errorMessage = AvorionConfiguration.InvalidGalaxyMessage;
+				return false;
+			}
 
 			bool isMinecraft = GameCapabilityResolver.UsesMinecraftLifecycle(server);
 			bool isBedrock = MinecraftControlProfile.IsBedrock(server);
@@ -194,6 +220,10 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			bool commandScript = TryGetLauncherKind(ResolveExecutablePath(server, definition), out GameLauncherKind kind) &&
 				kind == GameLauncherKind.WindowsCommandScript;
 			string template = isBedrock ? string.Empty : PreparePublicIpArgument(definition.RequiredArgs ?? string.Empty, publicIp);
+			// A development capture run can skip creating the game's password file.
+			if (definition.DefinitionId == "cubic-odyssey" && !GameFix.ManagedConfigurationsEnabled &&
+				!string.IsNullOrEmpty(passwords.ServerPassword))
+				template += " -Password=\"{pass}\"";
 			Dictionary<string, string> values = new(StringComparer.Ordinal)
 			{
 				["{app_port}"] = server.AppPort?.ToString() ?? "0",
@@ -462,10 +492,10 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 			else
 			{
-				startInfo = new ProcessStartInfo
-				{
-					FileName = executablePath
-				};
+				bool cryoFall = launcherKind == GameLauncherKind.CryoFallServer;
+				startInfo = new ProcessStartInfo { FileName = cryoFall ? DotNetHostPath : executablePath };
+				if (cryoFall)
+					startInfo.ArgumentList.Add(executablePath);
 				foreach (string argument in WindowsLaunchArguments.Parse(arguments ?? string.Empty))
 					startInfo.ArgumentList.Add(argument);
 			}

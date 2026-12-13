@@ -6034,6 +6034,7 @@ Fräi Plaz oder wielt eng aner Späicherplaz, da probéiert nach eng Kéier.</va
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam Login gouf annuléiert, refuséiert oder d'authentifizéiert Installatioun konnt net verifizéiert ginn.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Logéiert op Steam mat engem Kont deen {0} besëtzt.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Feeler: AppID net fonnt, kee Abonnement oder SteamCMD huet e Feeler gemellt.</value>
   </data>
@@ -11896,11 +11897,11 @@ Stop ier Dir Dateien ännert déi en Neustart brauchen. Ersetzt eng existent Wel
 Wann d'Spiller net matmaachen kënnen
 Kontrolléiert d'Editioun, d'Spill/Loader-Versiounen, déi néideg Mods, an den tatsächlechen Port/Protokoll vun der gewielter Editioun. Fir e fréien Ausgang, kontrolléiert de Spillprotokoll fir Accord, Runtime, Gedächtnis oder Ofhängegkeetsfehler.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Benotzt game.mods GUID-Eentrieder am Server JSON. Lokal -addons/-addonsDir Testen ass e separaten Hosting Modus, net Steam Workshop ID Installatioun.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Start de Server komplett fir säin éischten Start, schalt et aus a konfiguréiert dann Är Serverinstellungen!
 
-2. Modifizéiert "serverConfig_Core.txt" fir d'Regimentoptiounen, de Spillmodus an d'Admin-IDs ze passen.
+2. Modifizéiert "serverconfig_default.txt" fir d'Regimentoptiounen, de Spillmodus an d'Admin-IDs ze passen.
 
 3. Offiziell Dokumentatioun: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix konnt kee Sujet fannen deen "{0}" enthält.
@@ -11910,13 +11911,13 @@ Probéiert eng méi kuerz Phrase oder sicht no engem verwandten Begrëff wéi Sa
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKEL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Start Optiounen an externen Skript</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Net néideg</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Initialiséiert de Server eemol fir "Settings.xml" auszehuelen, da schalt et aus.
+1. Installéiert den 64-bit .NET 6 Runtime fir CryoFall, start den Server eemol, dann stall et aus.
 
-2. Redigéiert de XML Dokument fir d'Spillserver Regelen a Schutzwäert ze personaliséieren.
+2. Edit 'Data\SettingsServer.xml' fir de Server a seng Operateuren ze konfiguréieren.
 
-3. Offiziell Dokumentatioun: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Offiziell Dokumentatioun: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Aktuellen Zoustand vum Synix Motor gemellt</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
@@ -12133,11 +12134,11 @@ D'Diagnostik a Scheduler
 D'Diagnostik liest déi rezent Log- a Crash-Berichter fir allgemeng Java, Gedächtnis, Ofhängegkeet, Port, Welt an Tic-Time Probleemer. Keen entdeckt Muster ass kee Beweis datt de Server gesond ass. D'Leeschtung mécht de Ressourcenmonitor op; D'Messungen CPU an RAM ersetzen net d'Profiléierung vu Spillticks.
 
 Scheduler opent déi existent Restart- a Wartungsinstellunge vum Synix. Wielt déi gewënschte Deeg, Zäit, Spiller-Wochverhalen, Backup- an Update-Optiounen, da kuckt a spuert. Den Aarbechtsraum schafft net en zweete Scheduler oder ännert Äre Scheduler automatesch.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Gitt de Server eemol aus, fir "ServerConfig.json" ze generéieren, da schalt et aus.
+1. Kontrolléiert d'Porte TCP an UDP an "SFS2X\config\server.xml".
 
-2. Aktualiséiert d'JSON Datei fir Klanregelen a Inseltypen ze definéieren.
+2. Synix fänkt de gebündelte Java Server duerch "SFS2X\oor-server.bat" un.
 
 3. Offiziell Dokumentatioun: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Maacht all Netzwierktest op de richtege Port an Protokoll vum Spill. Verëffentl
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Erfuerdert eng kompatibel Metamod:Source an SourceMod Build fir dës Serverversioun. Kompiliéiert .smx Plugins ginn an Synergie/Addons/Sourcemod/Plugins; déi begleitend iwwersetzungen, gamedaten an extensiounen halen hir dokumentéiert folders.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader Server Mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Den Entwéckler dokumentéiert Multiplayer Mod Support an e Mod Manager. Build 41 an Build 42 Mods sinn net austauschbar; Mod-Identifikatioune, Ofhängegkeeten, Belaaschtungsaufrequenz an d'Dedicated-Server Setup musse mat dem installéierte Build passen. Iwwerpréift onbestänneg Gebai Warnungen an ënnerstëtzt d'Welt ier Ännerungen.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Start de Server komplett fir säin éischten Start, schalt et aus a konfiguréiert dann Är Serverinstellungen!
 
-2. Ännerung vun "Game.ini" fir d'Sektorregelen ze installéieren an Zougangskontrollen ze sécheren.
+2. Kuckt "DedicatedServerConfig.cfg" a ännert de Standardpasswuert virum Hosting.
 
 3. Offiziell Dokumentatioun: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server Mod Package</value></data>
@@ -14401,4 +14402,92 @@ Passt nëmmen, wann dat Äre Benotzernumm ass.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>D'Remote Access Pairing gëtt net iwwerdroen. Wann Dir Remote Zougang benotzt, koppel de neie Computer mat Ärem Kont op manager.synix.info nodeems Dir Synix restauréiert hutt.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ënnerstëtzung fir Servermoder gouf net fir dës Versioun verifizéiert. Kontrolléiert d'Instruktioune vum Mod-Auteur 's dedicated server virum Auswiel vun engem Ordner.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod Package fir Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Stellt kompatibel .pak Dateien direkt an de mods Ordner vum speziellen Server. Benotzt eenzegaarteg Dateinnamen a behalen de Server an d'Player op kompatibel Versiounen.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installéiert kompatibel Builds vun Metamod an CounterStrikeSharp ënner game/csgo/addons. Follegt den Instruktioune vum Plugin-Auteur fir Abhängegkeeten an Server Neustart.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server Modifikatiounspaketen</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Wielt den Haaptverzeichnis vun de Package Ordner mat --mods-dir a passéiert d'Paket Manifest IDs op --enable-mods. Iwwerpréift d'Kompatibilitéit vun de Reserven ier Dir e Package aktivéiert.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>D'Steam-Tool fänkt direkt op AceSquaredDedicated.exe. Iwwerpréift d'Einstellunge vum Server selwer ier Dir eng Verbindung deelt.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Den éischte Start schafft Server Config.ini. Stop den Server fir d'Release- an Zougangseinstellungen do ze änneren. Kontrolléiert d'Konsole fir Äre Verbindungscode.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Kuckt d'geliwwert StartServer.bat an Är Serverinstellunge virum Start. De Launcher lädt d'Astellunge vum Online Service vum Verlag op.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Assetto Corsa EVO besëtzt. Benotzt de geliwwene Serverlauncher fir Tracks, Autoen, Netzwierkinstellungen an Sessiounsregelen ze wielen. Start a stoppen Sessiounen am Launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Iwwerpréiwung AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfiguréiert d'Passwuert, d'Capacitéit an d'Administrator Steam IDs ier Dir Hosting benotzt.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Liest den Disclaimer, deen mat de Serverdateien enthalen ass, ier Dir ufänkt. Kuckt d'Serverinstellungen an späichert d'Lokatioun ier Dir Spiller invitéiert.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Benotzt d'Einstellunge vum speziellen Server fir den Zougang an d'Networking ze kontrolléieren. Kontrolléiert d'Konsole fir Detailer vun der Verbindung.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Iwwerpréiwen Birthright\Saved\Config\WindowsServer\Game.ini fir den Server Numm an d'Beschreiwung. De Server verwalt seng Netzwierkinstellungen.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Nodeems den éischte Start, stoppen de Server. Konfiguréiert Administratoren an Weltinstellungen an BRICK_2\Saved\BrickServer.json. Iwwerpréiwen SERVER_SETTINGS.txt an deem selwechte Ordner.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generéiert e dedicated Server Hosting Token an Ärem Brickadia Kont. Gitt et privat a benotzt eng separat Token fir all Instanz.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopie ServerSettingsExample.ini bis CURE2\Saved\Config\WindowsServer\ServerSettings.ini wann et net schonn existéiert. Iwwerpréift d'Mapprotatioun, Bots an automatesch Aktualiséierungen do.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Dëse Profil huet en ëffentlechen CS2 Server. Loosst Plaz fir de ganze App 730 Download an eng separat Steam Game Server Login Token fir dës Instanz ze kreéieren. Halt den Token privat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installéiert d'64-bit .NET 6 Laufzäit déi vun CryoFall erfuerdert gëtt. Konfiguréiert Data\SettingsServer.xml no dem éischte Start.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installéiert Node.js an iwwerpréift de geliwwert start.bat virum Start. Et féiert npm install gefollegt duerch npm start an hannerléisst e Kommandofenster op der Ausgang. Konfiguréiert settings.json virum Hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kontrolléiert d'Dedicated Server Konfiguratioun ier Dir Spiller invitéiert. De Standardverbindung benotzt UDP 7777 an 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Iwwerpréift d'Server-ID, d'Region an déi gespäichert Astellunge virum Hosting. Äntwert d'Server-ID wann Dir verschidde Instanzen host.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Iwwerpréift de geliwwert Start Dedicated Server.bat a konfiguréiert seng Startinstellunge virum Gebrauch. Gitt net d'Kreditméiglechkeeten vum Online-Service an d'Startup-Argumenter vun Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Iwwerpréiwen duckoleon_content\config\ConfigTemplate.txt a konfiguréieren de Server mat dem geliwwert Beispill. D'Spill verwalt seng eege Netzwierkinstellungen.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix benotzt d'Synix Welt an ServerData. Iwwerpréift ServerData\appsettings.json an d'Weltinstellungen an ServerData\Worlds\Synix ier Dir de Server fir Spiller opmaacht.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Iwwerpréift d'Serverinstellungen an den integréierte Status API wéi an README.md beschriwwen. De Status-Endpunkt benotzt de Port 3000 als Standard.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix fänkt den speziellen GrappleServer mat Logging aktivéiert un. Benotzt seng Serverinstellungen fir Zougang a Netzwierk.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Den Steam Präis setzt op Dropzone op Wetlands. Benotzt déi geliwwert Serverdokumentatioun fir de Spillmodus, Bot Count an Match-Astellungen ze iwwerpréiwen.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Iwwerpréift ServerConfig.ini ier Dir ufänkt. Synix lancéiert den speziellen ServerMap mat der geliwwert Konfiguratioun.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Benotzt Configs\server.example.ini als Referenz fir d'Spill, Steam an Query Ports. Äntwert Är eege Serverinstellunge virum Hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Den éischte Start schafft server.yaml. Stop den Server ier Dir d'Datei redigéiert. Benotzt server.example.yaml als Referenz an iwwerpréift Zougangsschränkungen a Netzwierkinstellungen.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Gang Beasts besëtzt. Iwwerpréift den Numm, de Port, de Passwuert an d'öffentlech Siichtbarkeet am geliwwert Server-Wrapper ier Dir d'Hosting benotzt.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Dëse Profil fänkt de gebündelte GoldSrc Server mat dem zamnhlmp Mod un. Kontrolléiert d'Mod-Astellungen an installéiert Kaarte virum Hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Industrial Legion besëtzt. Synix fänkt Warfare4Server mat der Steam Log Optioun un. Benotzt d'Dedicated Server-Astellungen fir den Zougang an d'Networking ze konfiguréieren.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Start eng Kéier, stoppen de Server, dann editéiert InfiniteRails_Data\config.txt. Eng leer whitelist.txt erlaabt jiddereen unzeschléissen.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Dëst fänkt un d'EpicCity Kaart. Kuckt den Hörport, de Spillerlimit an den Server Numm virum Deel vun Ärem Server.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Erstellt server-config.json mat dem gebündelten Server Manager oder dem Server s --init-config Optioun. Iwwerpréift d'Konfiguratioun ier Dir ufänkt. Gitt net d'Directory-Service-Kredienznammen an d'Start-Argumenter.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Gitt den Installatiounsguide ënner Setup Instructions an iwwerpréift JsonData\ServerInfo.json virum Hosting. Kontrolléiert d'.NET Ufuerderunge fir de Windows Build.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Iwwerpréiwung KoA\Saved\Config\WindowsServer\GameExample.ini. Setzt den Sessiounennumm, späichert den Numm an d'privat Passwörter an Game.ini virum Hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Legends of Aria Eternal besëtzt. Konfiguréiert Äre Shard am speziellen Server Launcher. Benotzt de Launcher fir d'Schicht ze starten an ze stoppen.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopéiert server.rp-example.cfg oder server.drift-example.cfg op server.cfg an editéiert et ier Dir ufänkt. De Server benotzt d'Steam Relais.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>De geliwwertene DeathMatch Präis setzt DM-Mars an de DedicatedServer2 Konfiguratiounsverzeichnis benotzt. Kuckt d'Steam an d'Spill Ports virum Start.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Dëst Profil erfuerdert den interaktiven Modus. Fannt README_SERVER.txt fir DirectPlay an eng eenzege AllSrv Registrierung am interaktiven Modus. Stop all Allegiance Windows Service als éischt. Synix installéiert oder verwalt de Service net.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dëst fänkt den 4v4 Hunt Präis op Mansion un. Iwwerpréift d'Region an d'Spillregele géint de geliwwert start_server.bat wann Dir d'Lanschtoptiounen ännert.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>De Headless Server benotzt de Port vum geliwwertene Dedicated Server.bat als Standard. Iwwerpréift d'Serverinstellungen virum Hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix benotzt den Windows Server ausféierbar am Alpha Download. Iwwerpréift d'Server-Ausgabe a fënnt all néideg Backend-Setup virum Hosting of.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Operation Valor besëtzt. Konfiguréiert de Server duerch seng geliwwert Astellungen. Kontrolléiert den ausgewielten Spillmodus an d'Netzwerkeinstellungen ier Dir de Spiller erlaabt ze verbannen.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Iwwerpréiwung SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Kuckt Outerstellar_ServerOverrides_Help.txt fir déi ënnerstëtzt Einstellungen.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Over The Top: WWI besëtzt. Iwwerpréift ServerInfo.ini an ServerConfiguration.ini an de Serverdateien. Konfiguréiert d'Netzwerkeinstellungen an gitt dorunner zou ier Dir ufänkt.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Past Fate besëtzt. Iwwerpréift d'Dedicated Server-Astellungen an d'Netzwierkkonfiguratioun virum Hosting. Den Windows Startbefehl kënnt aus dem Steam Server Tool.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lancéiert den Windows binären Numm am StartServer.bat. Iwwerpréiwen RemSurvival\Saved\Config\WindowsServer no der éischter Runn.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Virbereeden Renown_Combat\Saved\Config\WindowsServer\Engine.ini mat der Verëffentlechungsdedikéierter Server EpicOnlineServices-Astellungen als éischt. Halt dës Wäerter privat. Kontrolléiert de separaten Beacon an d'RCON Ports.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installéiert den x64 .NET 8 Laufzäit. Am config.json setzt AutoStartWorldName op eng existent Welt oder konfiguréiert AutoCreateAndLoadWorld. Halt eng Backup virum Verännerung vu Welten.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix start de Headless Server. Kuckt d'Spillinstellunge vir, ier Dir hir Adress deelt.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Benotzt de geliwwene Serverlauncher fir d'Sitzung ze konfiguréieren an de Server ze starten. Stop d'Sessioun am Launcher ier Dir et schléisst.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Redigéiert server.cfg ier Dir ufänkt. Iwwerpréiwen Readme-Server.txt fir Server Limits an d'Dateien ënner ServerConfig fir Spillerinstellungen.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Liest SERVER_HOSTING_AGREEMENT.txt virum Hosting. Den Dedicated Server benotzt d'Basisspill Steam ID wann et ufänkt.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix fänkt direkt op dedicated_server.exe. Kuckt d'Serverkonsol an d'Spillinstellunge virum Deel vun der Verbindung.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>De Server startet am Gemeinschaftsmodus. Kuckt d'Dateien game_server_config JSON an Bin.Release.Dedicated fir d'Sitzung déi Dir plangt ze lafen.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Iwwerpréift d'Serverkonfiguratioun an späichert de Standort no dem éischte Start. Backup externen Speicherdaten separat wann et net am Installatiounsverzeichnis ass.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Kuckt den serverconfig.txt virum Hosting. Kontrolléiert d'Spill, Datei-Transfer an d'Steam Query Ports an där Datei.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Den éischte Start schafft Configs\WorldConfig.ini. Waart op d'Initialiséierung ze fäerdeg, stoppen de Server, an dann redigéiert déi Datei ier Dir en Hosting hutt.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Starbound besëtzt. Fänkt eng Kéier un, halt, an dann iwwerpréift storage\starbound_server.config. Setzt Zougangsschränkungen an Spillerkonten do ier Dir de Server deelt.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste schafft eng Standardwelt um éischte Start. Benotzt de Verbindungslink mat dem festgestallt Zertifikat vun der Serverkonsole. Lokal Benotzer kënnen de Verbindungspasswuert gesinn, wann Dir et an d'Startoptiounen abegraff hutt.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>D'launch.bat Prompts fir de Servermodus an de Spillmodus. Fëllt déi zwou Ufuerderunge am Serverfenster aus. Schloss dat Fenster wann de Server eraus ass.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Iwwerpréiwen options.ini an Community-Server-Build. De geliwwert Server lauschtert op TCP Port 58778. Verbindungsdetailer nëmmen mat vertrauenswürdege Spiller ze deelen.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Kuckt d'Weltinstellunge vun settings.json virum Start. Synix hält d'installéiert Weltinstellungen wann Dir den Server Numm, Passwuert, Port oder Spiller Limit ännert.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfiguréiert d'Zone mat den geliwwert Server Tools. Iwwerpréift d'Accèsseinstellungen an d'Netzwierkfuerderunge virum Zonendeelung.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Fänkt eng Kéier un, dann halt. Fannt SNM2020\Content\Docs\Dedicated-Server-README.txt op fir Saved\Config\WindowsServer\Game.ini ze preparéieren. Setzt den Besëtzer Steam ID an benotzt e erlaabte Server Numm.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Wielt e Speicherplaz an eng Kaart an dedicated_server_config.json ier Dir hostéiert. Iwwerpréift d'Backup- an d'Planet-Astellungen am dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Iwwerpréift d'Serverinstellungen an d'Route no dem éischte Start. D'Steam-Tool lancéiert de Windows-Server ënner TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>D'Visibilitéit ass LAN. Iwwerpréift server.cfg no dem éischte Start an setzt e Passwuert ier Dir Internetspiller erlaabt.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Den Windows-Lanscher brauch PowerShell. Iwwerpréift README.en.md an konfiguréiert d'Ëmwelt virum Hosting. D'Datei example.env ass nëmmen eng Referenz.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix fänkt den dedizéierten Server mat dem Steam Server an de Log Optiounen un. Kuckt den Serverprotokoll fir Är Verbindungsdetailer.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix fänkt de gebündelte TTT Mod am Konsolmodus un. Iwwerpréift ttt\server.cfg an d'Mapp Rotatioun virum Hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Iwwerpréift README_server.txt virum Hosting. Froe Port = Spillhafen + 1. Loosst déi zwee fir all Fall fräi sinn.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Logéiert op Steam mat engem Kont deen Ultimate Poker besëtzt. Konfiguréiert Är Tabell an Zougangssetungen an UP Server. Konfirmt d'Verbindungsdetailer an hirem Fenster ier Dir Spiller invitéiert.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Maacht de selwechte Save-Path an de Szenario tëscht de Restarts. Iwwerpréiwen déi geliwwert README fir Steam Redistributiounsfuerderunge. D'Spillertraffic benotzt Steam Relais.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Iwwerpréift de Server Log an d'Spillinstellunge no dem éischte Start. Konfiguréiert den Zougang an de Serverdateien vum Spill.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Dëse Profil benotzt den Windows Vengeance Reboot aus der spezifescher Server Tool. Iwwerpréift d'Serverinstellunge virum Hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Redigéiert playlist.txt an iwwerpréift manual.txt virum Hosting. De Standard Steam Start-Vorinstellung aktivéiert Bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Iwwerpréift déi installéiert serverprefs Dateien an wielt d'Welt an der Serverkonsole. Benotzt déi selwecht Serverpräferenzen fir méi spéit Start.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Benotzt de geliwwert WildOmissionServerConfigurator.exe fir den dedizéierten Server ze konfiguréieren ier Dir en op Synix starten.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Benotzt d'Dedicated Server Fenster fir eng Welt ze wielen an ze konfiguréieren. Bestäteg d'Netzwerkeinstellungen fir déi gewielt Welt ier Dir se deelt.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Kuckt d'Astellungen an d'Accèsoptiounen vun der Zector7Server iwwer, ier Dir Är Verbindungsdetailer deelt.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Dëst ass d'GoldSrc Editioun. Iwwerpréiwen zp\server.cfg virum Start an d'Mappen benotzen déi ënner zp\maps installéiert sinn.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Iwwerpréiwung ZSGO\Content\DedicatedServer\ServerConfig.json. Benotzt verschidde Wäerter fir d'Spill an Steam Query Ports.</value></data>
 </root>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 4,
+  "definitionRevision": 5,
   "id": "enshrouded",
   "catalogOrder": 9,
   "game": "Enshrouded",
@@ -39,7 +39,7 @@
   "eosDeploymentId": "",
   "configuration": {
     "schemaVersion": 1,
-    "revision": 4,
+    "revision": 5,
     "managedInputs": [
       "ServerName",
       "ServerPassword",
@@ -49,7 +49,7 @@
     ],
     "templates": [
       {
-        "revision": 4,
+        "revision": 5,
         "relativePath": "enshrouded_server.json",
         "templateFile": "enshrouded_server.json"
       }

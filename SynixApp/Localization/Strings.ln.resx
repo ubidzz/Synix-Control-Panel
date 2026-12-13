@@ -6034,6 +6034,7 @@ Kobomba esika to poná esika mosusu mpo na kobomba yango, mpe meká lisusu.</val
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login ebungaki, eboyaki to endimamaki te.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Komá na telefone Steam na nzela ya compte oyo ezali na telefone {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam libunga: AppID ezwami te, abonema ezali te, to SteamCMD eyebisi ete ebungi.</value>
   </data>
@@ -11896,11 +11897,11 @@ Tyá liboso ya kobongola ba fichiers oyo esɛngaka kozongisa yango. Kobongola mo
 Soki babɛti bakoki kokɔta te
 Talelá libongoli, babúku ya masano/ya kobakisa, ba modus oyo esɛngami, mpe port/protocol ya libongoli oyo oponi. Mpo na kobima na ngonga ya liboso, talá na buku ya masano mpo na koyeba soki ezali na mabunga ya boyokani, ntango ya kosala, ya kobomba makambo to ya kotalela yango.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Salelá maloba ya game.mods GUID na JSON. Komeka -addons/-addonsDir ya mboka ezali lolenge moko ya koyamba bato, kasi te installation ya Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
 
 1. Kobá kosalela serveur mobimba mpo na kofungola yango, kangisá yango, mpe na nsima bongisá ba paramètres ya serveur na yo!
 
-2. Kobongola 'serverConfig_Core.txt' mpo na kobongisa baponi ya régiment, ba modes ya jeu mpe ba ID ya admin.
+2. Kobongola 'serverconfig_default.txt' mpo na kobongisa baponi ya régiment, ba modes ya jeu mpe ba ID ya admin.
 
 3. Mikanda ya Leta: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix akokaki te kozwa lisolo oyo ezali na "{0}".
@@ -11910,13 +11911,13 @@ Meká kosalela maloba ya mokuse to luká liloba oyo ezali na boyokani na yango l
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>MOKAPO</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Kobá kopona mpe kosalela ba script ya libándá</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Esengeli te</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
 
-1. Na nsima, longolá yango mpo na kobimisa "Settings.xml".
+1. Tyá ngonga ya 64-bit .NET 6 mpo na CryoFall, kangisá serveur mbala moko, mpe na nsima, kangisá yango.
 
-2. Salelá mokanda ya XML mpo na kobongisa mibeko ya server ya jeu mpe motuya ya libateli.
+2. Salelá 'Data\SettingsServer.xml' mpo na kobongisa serveur mpe basáli na yango.
 
-3. Mikanda ya Leta: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Mikanda ya Leta: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Motuka Synix eyebisi état ya sika</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
 
@@ -12133,11 +12134,11 @@ MAKAMBO YA KOZWISANA NA BATO
 Ba diagnostiques batángaka ba traces ya mikolo miuti koleka mpo na ba problèmes ya Java, ya mémoire, ya dépendance, ya port, ya monde, mpe ya tick-time. Soki moto amoni eloko moko te, yango emonisi te ete nkisi yango ezali malamu. Mosala ezali kofungola monite ya ba ressources; CPU mpe RAM ezali na esika te mpo na kokoma makomi ya masano.
 
 Ba calendriers efungolaka ba réglages ya kozongisama ya Synix. Poná mikolo oyo olingi, ngonga oyo olingi, ndenge ya kozela basani, ndenge ya kosala backups, mpe ndenge ya kosala misisa, na nsima talá yango mpe kobomba yango. Esika ya mosala esalaka te programɛ ya mibale to ebongolaka programɛ na yo te.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
 
-1. Kobá kosalela ordinatɛrɛ mbala moko mpo na kobimisa 'ServerConfig.json', mpe na nsima, kangá yango.
+1. Talá na ports TCP mpe UDP na "SFS2X\config\server.xml".
 
-2. Salelá lokasa ya JSON mpo na kolimbola mibeko ya libota mpe mitindo ya bisanga.
+2. Synix ebandi kosalela Java na nzela ya 'SFS2X\oor-server.bat'.
 
 3. Mikanda ya Leta: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Kobá kokata makambo nyonso oyo ezali kosalema na nzela ya Internet mpo na koyeb
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Esengeli kozala na Metamod:Source mpe SourceMod oyo ebongi mpo na version ya serveur oyo. Ba plugins .smx oyo babongisami ezali na synergie/addons/sourcemod/plugins; Ba traductions, ba gamedata mpe ba extensions oyo ezali na bango elongo ebatelaka ba dossier na yango.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader ba mod ya serveur</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Moto oyo azali kosala programɛ yango akomaka mikanda oyo elobeli ndenge ya kosalela babɔmbi mpo na bato ebele mpe ndenge ya kotambwisa babɔmbi mpo na bato mingi. 41 mpe 42 Mods ezali na esika te; Ba identifiants ya mod, ba dépendances, ordre ya charge mpe configuration ya serveur dédié esengeli koyokana na build oyo etyami. Talelá makebisi oyo ezali kobakisama te mpe lendisá mokili liboso ete makambo ebongwana.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ELOBELI TITRE YA EZIPELI:
 
 1. Kobá kosalela serveur mobimba mpo na kofungola yango, kangisá yango, mpe na nsima bongisá ba paramètres ya serveur na yo!
 
-2. Kobongola "Game.ini" mpo na kotya mibeko ya secteur mpe kobatela contrôle ya accès.
+2. Talá 'DedicatedServerConfig.cfg' mpe sobolá liloba ya nkótá liboso ya kofungola.
 
 3. Mikanda ya Leta: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Ba paquets ya ba mod ya serveur</value></data>
@@ -14401,4 +14402,92 @@ Ndimá yango kaka soki nkombo na yo ezali wana.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Kokangisa na nzela ya nzela ya mosika ekotinda moto te. Soki ozali kosalela nzela ya mosika, bongisá ordinatɛrɛ ya sika na compte na yo na manager.synix.info nsima ya kozongisa Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Lisungi mpo na ba mods ya serveur endimamaki te mpo na version oyo. Tótalela malako ya mod author s dedicated server liboso ya kopona dossier.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Maboke ya mod mpo na Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Tyá ba fichiers .pak oyo eyokani na yango na kati ya dossier mods ya serveur oyo etyami. Salelá bankombo ya ba fichiers oyo ekeseni na mosusu mpe kobomba ba serveur mpe ba joueurs na ba versions oyo eyokani.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Kotya ba modèles ya Metamod mpe CounterStrikeSharp oyo ekokani na oyo ya game/csgo/addons. Landá malako ya mokomi ya plugin mpo na dépendances mpe ba reboot ya serveur.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Ba paquets ya kobongola ba serveur</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Poná répertoire ya ba folders ya ba packs na --mods-dir mpe pesá ba ID ya manifeste ya packs na ba --enable-mods. Tótalela lisusu bokokani ya kobomba yango liboso ya kofungola yango.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Mosala ya Steam ebandaka mbala moko na AceSquaredDedicated.exe. Talelá ba paramètres ya serveur liboso ya kokabola boyokani.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Mosala ya liboso oyo ebimi ezali Server Config.ini. Tɛlɛmá mpo na kobongola ba paramètres ya relais mpe kokɔta kuna. Talelá na console code na yo ya kokɔta.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Tótalela lisusu StartServer.bat oyo opesi mpe ba paramètres ya serveur na yo liboso ya kobanda. Lisalisi ya kobimisa mikanda ezali kokɔtisa ba paramètres ya mosala ya kobimisa mikanda na Internet.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Assetto Corsa EVO. Salelá programɛ ya kosalela oyo bapesi mpo na kopona banzela, mituka, ba paramètres ya réseau mpe mibeko ya session. Kobanda mpe kosukisa makita na kati ya masini ya kobomba biloko.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Kozongela AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Bongisá liloba ya nkótá, makoki mpe ba ID ya admin Steam liboso ya kofungola.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Liboso ya kobanda, tángá mokanda ya koboya mokumba oyo ezali na bafiliale ya serveur. Tótalela ba paramètres ya serveur mpe kobomba esika liboso ya kobenga ba joueurs.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Salelá ba paramètres ya serveur dédié mpo na kotambwisa accès mpe réseautage. Talelá ndenge oyo azali kosalela yango mpo na koyeba makambo mosusu.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Tótalela Birthright\Saved\Config\WindowsServer\Game.ini mpo na koyeba nkombo mpe ndimbola ya serveur. Salelá yango mpo na kotambwisa baaparɛyi na yango.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Nsima ya kobanda mbala ya liboso, tiká kosalela serveur, tyá ba administrateurs mpe ba paramètres ya mokili na BRICK_2\Saved\BrickServer.json. Talá lisusu SERVER_SETTINGS.txt na kati ya dossier yango moko.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Salelá mokanda moko mpo na kobomba makambo na compte na yo ya Brickadia. Tyá yango na esika ya bato mosusu mpe salelá elembo moko mpo na likambo mokomoko.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopɛ ServerSettingsExample.ini tii CURE2\Saved\Config\WindowsServer\ServerSettings.ini soki ezali naino te. Tótalela ndenge oyo karte ezali kotambola, bot mpe makambo mosusu ya sika oyo esalemaka kuna.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profil oyo ezali na serveur ya bato nyonso CS2. Tiká esika mpo na kozwa App 730 mobimba mpe salá Steam Game Server Login Token moko mpo na ndakisa oyo. Kobomba yango te.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Kotya ngonga ya 64-bit .NET 6 oyo CryoFall esɛngi. Kobongisa Data\SettingsServer.xml nsima ya kobimisama ya liboso.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Tyá Node.js mpe talá lisusu start.bat oyo epesami liboso ya kobima na masuwa. Ebandaka npm install mpe na nsima npm start mpe efungolaka fenetre ya malako na ntango ya kobima. Bongisá settings.json liboso ya kofungola.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Talelá lolenge ya kosalela yango liboso ya kobengisa basani. Na nzela ya connexion ya par défaut, UDP 7777 mpe 7778 ezali kosalelama.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Tótalela ID ya serveur, région mpe ba paramètres oyo ebombami liboso ya ko accueillir. Kobongola ID ya serveur soki obongisi ba instance ebele.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Tótalela Start Dedicated Server.bat oyo epesami mpe bongisá ba paramètres ya kobimisama liboso ya kosalela yango. Kotya te ba identifiants ya service en ligne na ba argument ya Synix ya kobandisa mosala.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Tótalela duckoleon_content\config\ConfigTemplate.txt mpe tyá yango na ndenge ya malamu na ndakisa oyo epesami. Lisano yango ezali kotambwisa makambo na yango moko.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix esaleli mokili ya Synix na ServerData. Tótalela lisusu ServerData\appsettings.json mpe ba paramètres ya mokili na ServerData\Worlds\Synix liboso ya kofungola serveur na ba joueurs.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Talá ba paramètres ya serveur mpe état intégré API oyo ezali na README.md. Na esika ya nsuka ya makambo, port 3000 ezali kosalelama na ndenge ya liboso.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ebandi GrappleServer oyo ezali na likoki ya kokata makambo. Salelá ba paramètres ya serveur na ye mpo na kokɔta na yango mpe kosalela yango na nzela ya Internet.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam ebandaka na Dropzone na Wetlands. Salelá mikanda oyo batye mpo na kotala ndenge ya kobɛta, motángo ya bato oyo babɛtaka mpe ndenge ya kokokana na bango.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Talelá ServerConfig.ini liboso ya kobanda. Synix ebimisi ServerMap oyo etyami na ndenge oyo etyami.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Salelá Configs\server.example.ini lokola référence mpo na lisano, Steam mpe ba ports ya mituna. Bongisá ba paramètres ya serveur na yo liboso ya hébergement.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Mosala ya liboso oyo ebimi ezali server.yaml. Tɛlɛmá liboso ya kobongisa fichier. Salelá server.example.yaml lokola référence mpe talá bandelo ya kokɔta mpe ba paramètres ya réseau.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Gang Beasts. Tótalela nkombo, porte, liloba ya nkótá mpe bokono ya bato nyonso kati na nkótá ya serveur oyo epesami liboso ya kopesa yango.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profil oyo ebimisi moboko ya GoldSrc na mod zamnhlmp. Talelá ba paramètres ya mod mpe ba cartes oyo etyami liboso ya kofungola.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Industrial Legion. Synix ebandi Warfare4Server na nzela ya Steam log option. Salelá ba paramètres ya serveur mpo na kobongisa likoki ya kokɔta na site mpe kosala na nzela ya Internet.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Bandá mbala moko, tiká kosalela yango, mpe na nsima, bongisá InfiniteRails_Data\config.txt. Soki moto azali na whitelist.txt mpamba, moto nyonso akoki kokɔta.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Yango ebandi na karte ya EpicCity. Talelá porte ya koyoka, ndelo ya lisano mpe nkombo ya serveur liboso ya kokabola serveur na yo.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Kobongisa server-config.json na nzela ya manager ya serveur oyo esalemi na bundi to na nzela ya serveur s --init-config option. Tótalela lisusu ndenge ya kosala yango liboso ya kobanda. Kotia te ba identifiants ya service ya répertoire na ba arguments ya démarrage.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Landá litambwisi ya kotya na Setup Instructions mpe talá JsonData\ServerInfo.json liboso ya koyamba yango. Talelá masɛngami ya .NET mpo na kotonga Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Kozongela KoA\Saved\Config\WindowsServer\GameExample.ini. Poná nkombo ya session, kobomba nkombo mpe maloba ya nkótá na Game.ini liboso ya kofungola.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Legends of Aria Eternal. Bongisá eteni na yo na masini ya kobomba biloko ya kosalela. Salelá masini ya kobomba biloko mpo na kobanda mpe kopekisa mwa eteni yango.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopa server.rp-example.cfg to server.drift-example.cfg na server.cfg mpe bongisá yango liboso ya kobanda. Serveur ezali kosalela relay Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Na DeathMatch oyo bapesi, basalelaka DM-Mars mpe répertoire ya ba configurations DedicatedServer2. Tótalela baporte ya Steam mpe ya masano liboso ya kobanda.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profil yango esɛngaka kosala makambo na ndenge ya kosolola. Landá README_SERVER.txt mpo na DirectPlay mpe AllSrv na lolenge ya interactive. Liboso, tiká mosala nyonso ya Allegiance Windows. Synix etyaka te to etambwisaka mosala te.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Yango ekobanda na 4v4 Hunt na Mansion. Tótalela mibeko ya etúká mpe ya lisano na kotalela start_server.bat oyo epesami ntango ozali kobongola lolenge ya kobimisama.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Serveur oyo ezali na motó te esalelaka na ndenge ya libombami nzela ya Dedicated Server.bat oyo bapesi. Tótalela makambo ya kosalela liboso ya kofungola.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix esalelaka programɛ ya kosalela Windows oyo ezali kosalelama na programɛ ya kokoma alpha. Talelá ndenge oyo ba-server ebimi mpe longolá nyonso oyo esengeli liboso ya kosalela yango.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Operation Valor. Salelá ba paramètres oyo ezali na kati mpo na kobongisa serveur. Tótalela ndenge ya kobɛta mpe ba paramètres ya réseau oyo baponi liboso ya kopesa nzela na basani báyokana.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Kozongela SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Talá Outerstellar_ServerOverrides_Help.txt mpo na ba paramètres oyo endimami.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Over The Top: WWI. Talelá ServerInfo.ini mpe ServerConfiguration.ini na bafiliale ya ba serveur. Bongisá ba paramètres ya réseau mpe kende kuna liboso ya kobanda.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Past Fate. Tótalela lisusu ba paramètres ya serveur mpe ba configures ya réseau liboso ya hébergement. Etinda ya kobimisama ya Windows euti na esaleli ya Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ebimisi binary Windows oyo ebengami na StartServer.bat. Tótalela RemSurvival\Saved\Config\WindowsServer nsima ya kopota mbangu ya liboso.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Bongisá liboso Renown_Combat\Saved\Config\WindowsServer\Engine.ini na ba paramètres ya serveur EpicOnlineServices ya mobimisi. Kobomba makambo yango te. Talelá baporte ya lopango mpe ya RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Tyá ngonga ya x64 .NET 8. Na config.json, tyá AutoStartWorldName na mokili moko oyo ezali to tyá AutoCreateAndLoadWorld. Zalá na bibongiseli liboso ya kobongwana na mokili.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ezali kosala mosala ya kotɛlɛma na motó te. Talelá makambo ya lisano yango liboso ya kokabola adrɛsi na yango.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Salelá programɛ ya kosalela mpo na kobongisa session mpe kobanda server. Tyá programɛ na kati ya masini ya kobomba biloko liboso ya kokanga yango.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Kobongisela server.cfg liboso ya kobanda. Talelá Readme-Server.txt mpo na bandelo ya serveur mpe ba fichiers oyo ezali na nse ya ServerConfig mpo na ba paramètres ya jeu.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Tángá SERVER_HOSTING_AGREEMENT.txt liboso ya koyamba. Sɛtɛrware oyo etyami mpo na kosalela esaleli yango esalelaka motángo Steam ya lisano ya ebandeli.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ebandi dedicated_server.exe mbala moko. Tótalela lisusu ba paramètres ya console ya serveur mpe ya jeu liboso ya kokabola ba détails ya connection.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Salelɛrɛ yango ekobanda na mode communautaire. Talelá ba fichiers game_server_config JSON na Bin.Release.Dedicated mpo na session oyo olingi kosala.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Talelá ndenge ya kosalela yango mpe kobomba esika yango nsima ya kobimisama ya liboso. Kobomba makambo ya libándá soki ezali na libándá ya répertoire ya installation.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Tótalela makambo oyo ezali na lokasa serverconfig.txt liboso ya koyamba bato. Talelá lisano, transfert ya ba fichiers mpe ba ports ya mituna Steam oyo ezali na fichier yango.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Na ebandeli ya liboso, motángo Configs\WorldConfig.ini ebimi. Zalá na mposa ya kobanda mosala, kangá mosáli, mpe na nsima, bongisá efelo yango liboso ya kofungola.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Starbound. Bandá mbala moko, kangá, mpe na nsima, talá lisusu storage\starbound_server.config. Tyá mibeko mpo na kokɔta mpe ba comptes ya basani wana liboso ya kokabola serveur.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste esalaka ete mokili ezala na esika ya liboso. Salelá elembo oyo ezali na elembo ya mokanda ya kondimana oyo ezali na console. Basáli ya mboka bakoki komona motango ya boyokani soki otye yango kati na ba options ya démarrage.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Bazalaki kopesa ngai ba-prompts launch.bat mpo na mode serveur mpe mode jeu. Tondisá malako yango nyonso mibale na fenetre ya serveur. Tyá fenetre yango nsima ya kobima ya serveur.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Tótalela options.ini na Community-Server-Build. Mosungi oyo apesi ayokaka na porte TCP 58778. Yebisá kaka bato oyo otyelaka motema makambo oyo etali boyokani na yo na bango.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Tótalela makambo oyo ezali kosalema na mokili ya settings.json liboso tóbanda. Synix ebatelaka ba paramètres ya mokili oyo etongami ntango obongoli nkombo ya serveur, liloba ya nkóta, porte to ndelo ya lisano.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Salelá bisaleli oyo ezali na kati ya serveur mpo na kobongisa zone yango. Tótalela makambo oyo esengeli mpo na kokɔta mpe makambo oyo esɛngami na nzela ya Internet liboso ya kokabola zone yango.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Kobanda mbala moko, mpe na nsima kotika. Landá SNM2020\Content\Docs\Dedicated-Server-README.txt mpo na kobongisa Saved\Config\WindowsServer\Game.ini. Poná nkombo ya nkolo Steam mpe salelá nkombo ya mosáli.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Poná esika ya kobomba mpe karte na dedicated_server_config.json liboso ya kobomba yango. Talelá makambo ya kobomba mpe ya planɛti na dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Talelá makambo ya kosalela mpe nzela nsima ya ebandeli ya liboso. Lisalisi ya Steam ebimisi mosungi ya Windows na nse ya TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Komona yango ezali LAN. Talá server.cfg nsima ya kobima ya liboso mpe poná liloba ya nkótá liboso ya kopesa nzela na babɛti ya Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Mpo na kobenda mbangu Windows, esɛngaka PowerShell. Tótalela README.en.md mpe bongisá esika ya kofanda liboso ya koyamba yango. Fichier example.env ezali kaka mpo na kolobela yango.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ebandi kosalela serveur ya Steam mpe ba options ya log. Talelá lisolo ya batelefone mpo na koyeba makambo etali boyokani na yo.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ebimisi modele TTT oyo ezali na mode console. Tótalela lisusu ttt\server.cfg mpe ndenge oyo karte ezali kobongwana liboso ya koyamba bato.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Tótalela lisusu README_server.txt liboso ya kofungola. Porte ya mituna = Porte ya masano + 1. Tiká bango nyonso mibale bázala na bonsomi mpo na likambo mokomoko.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Komá na telefone Steam na nzela ya compte oyo ezali na telefone Ultimate Poker. Bongisá ba paramètres ya table mpe accès na yo na UP Server. Liboso ya kobengisa basani na yo, luká koyeba makambo nyonso oyo ezali na fenetre na yango.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Kobatela nzela ya kobomba mpe ndenge ya kokoma makambo oyo ekokani na oyo ya ebandeli. Tótalela lisusu makambo oyo README esɛngi mpo na Steam oyo ekoki kopesama lisusu. Mobembo ya masano ezali na nzela ya Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Talelá makambo oyo ezali na kati ya logi mpe makambo ya lisano nsima ya kobima ya liboso. Bongisá ndenge ya kokɔta na bafiliale ya server ya lisano.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profil oyo esaleli Windows Vengeance Reboot oyo ebimi na masini ya serveur. Tótalela ba paramètres ya serveur liboso ya hébergement.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Bongisá playlist.txt mpe talá manual.txt liboso ya koyamba yango. Na ndenge ya liboso oyo Steam etyá mpo na kobimisama, bot esalaka.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Talelá ba fichiers serverprefs oyo batye mpe poná mokili na console ya serveur. Salelá ba préférences ya serveur wana mpo na kobanda na nsima.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Salelá WildOmissionServerConfigurator.exe oyo opesi mpo na kobongisa serveur oyo epesami liboso ya kobanda yango na Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Salelá fenetre ya serveur mpo na kopona mpe kobongisa mokili. Liboso ya kokabola yango, tyelá bato ya mokili oyo oponi mibeko mpo na yango.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Tótalela ba paramètres mpe ba options ya accès oyo Zector7Server epesi liboso ya kokabola ba détails ya connexion na yo.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Oyo ezali libongoli ya GoldSrc. Talelá zp\server.cfg liboso ya kobanda mpe salelá bakarte oyo etyami na nse ya zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Kozongela ZSGO\Content\DedicatedServer\ServerConfig.json. Salelá makambo ndenge na ndenge mpo na lisano mpe mpo na ba ports ya mituna Steam.</value></data>
 </root>

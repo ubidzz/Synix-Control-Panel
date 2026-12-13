@@ -169,12 +169,14 @@ namespace Synix_Control_Panel.SynixEngine
 
 		private void CleanupStoppedState(GameServer server)
 		{
+			OwnedGameConsole.Invalidate(server);
 			server.Status = StatusManager.GetStatus(ServerState.Stopped);
 			server.PID = null;
 			server.ServerProcesses = [];
 			server.LastProcessDiscoveryUtc = DateTime.MinValue;
 			server.RunningProcess?.Dispose();
 			server.RunningProcess = null;
+			MinecraftConsoleHub.NotifyStopped(server);
 			UpdateGridStatus();
 		}
 

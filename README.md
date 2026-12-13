@@ -7,7 +7,7 @@
 ![Language](https://img.shields.io/badge/Language-C%23-blue.svg?style=for-the-badge&logo=c-sharp)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-lightgrey.svg?style=for-the-badge&logo=windows)
 ![Privilege](https://img.shields.io/badge/Admin-Not%20Required-blueviolet.svg?style=for-the-badge)
-[![Supported Profiles](https://img.shields.io/badge/Game%20Server%20Profiles-220-00c8ff.svg?style=for-the-badge)](docs/Game-List.md)
+[![Supported Profiles](https://img.shields.io/badge/Game%20Server%20Profiles-300-00c8ff.svg?style=for-the-badge)](docs/Game-List.md)
 [![CodeQL](https://img.shields.io/badge/Security-CodeQL-2088FF?style=for-the-badge&logo=github)](https://github.com/ubidzz/Synix-Control-Panel/security/code-scanning)
 [![License](https://img.shields.io/badge/License-Personal%20Use-red.svg?style=for-the-badge)](https://github.com/ubidzz/Synix-Control-Panel/blob/master/LICENSE.md)
 [![Donate with PayPal](https://img.shields.io/badge/PayPal-Donate-0079C1?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=FAHU6EH6BX9J8)
@@ -33,7 +33,7 @@ Running a dedicated server normally means finding the correct Steam App ID, inst
 | Without a Server Manager | With Synix |
 |---|---|
 | Install and configure SteamCMD manually | SteamCMD is checked and installed automatically |
-| Search for App IDs and startup arguments | Select from 220 built-in server profiles |
+| Search for App IDs and startup arguments | Select from 300 built-in server profiles |
 | Write and maintain batch files | Configure the server through normal forms and controls |
 | Watch Task Manager for crashes | Use built-in process and resource monitoring |
 | Remember updates, backups, and restarts | Enable automatic maintenance options per server |
@@ -164,9 +164,9 @@ Synix is intended to make common server-management jobs understandable without h
 - **Built-in help:** Learn about setup, ports, networking, backups, updates, watchdog behavior, and supported server options inside the application.
 - **No artificial instance limit:** Synix does not charge for or restrict the number of server entries you create.
 
-## 🎮 220 Built-In Server Profiles
+## 🎮 300 Built-In Server Profiles
 
-Synix includes **220 built-in dedicated game-server profiles**, with additional profiles and corrections added over time.
+Synix includes **300 built-in dedicated game-server profiles**, with additional profiles and corrections added over time.
 
 Popular profiles include:
 
@@ -195,7 +195,7 @@ Open **Synix Settings → General** to switch between light and dark mode. Choos
 
 ### Interface languages
 
-Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,591 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.
+Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,680 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.
 
 Choose a language in Synix Settings. History, backup status, recovery instructions, and the offline Help Center are included in every catalog. General settings cards adapt to wrapped translations, language selectors fit long names, and interface captions and help text support right-to-left reading. Game names, user-entered values, file paths, and technical log files are not translated. The expanded catalogs include machine-assisted translations. Complete catalogs can be added before native-speaker review, and community wording corrections are welcome; complete key coverage does not certify accuracy.
 

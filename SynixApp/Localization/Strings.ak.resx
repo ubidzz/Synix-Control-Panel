@@ -6034,6 +6034,7 @@ Yi baabi foforo a wode bɛbɔ wo ho ban, na bɔ mmɔden bio.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login no wɔagyae, wɔampene, anaa wɔantumi anhu faako a wɔde wɔn ho ato so no.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Kɔ Steam so na fa asεm bi a {0} yɛ wo dea no hyɛ wo nsa.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Mfomso: Wɔanhu AppID no, wɔannya nhyehyeɛ biara, anaa SteamCMD kaa sɛ ɔhaw bi aba.</value>
   </data>
@@ -11896,11 +11897,11 @@ Wobekum fayil a ɛbɛboa wo ma woayi no so. Womma woankɔ so anwummere bi a ɛw�
 Sɛ Players ntumi nyɛ adwuma
 Wusuasua edison, game/loader versions, required mods, ne selected edition's actual port/protocol. Sɛ wopɛ sɛ wufi a, hwɛ nea ɛto so abiɛsa no ho asɛm na wobehu sɛ ɛno yɛ adesua, runtime, memory, anaa dependency errors.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Fa game.mods GUID entries di dwuma wɔ server JSON mu. Local -addons/-addonsDir nnwinnadeɛ no yɛ baabi a wɔhyehyɛ hosting mode, na ɛnyɛ Steam Workshop ID dwumadie.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ASƐM A ƐDA SO:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ASƐM A ƐDA SO:
 
 1. Bɔ server no ho ban koraa ma ne mfitiaseɛ a edi kan no, gyae, na afei sɔ w'asɛdefoɔ ahosiesie!
 
-2. Sesa 'serverConfig_Core.txt' de siesie mmusuakuw no afã, game mode, ne admin ID.
+2. Sesa 'serverconfig_default.txt' de siesie mmusuakuw no afã, game mode, ne admin ID.
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix antumi anhu asɛmti bi a ɛwɔ "{0}" mu.
@@ -11910,13 +11911,13 @@ Sɔ asɛmfua tiawa anaa hwehwɛ nsɛmfua a ɛfa ho te sɛ Satisfactory, token, M
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ADESUA no</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Fa Nhwɛso Ahorow ne Nsɛm a Ɛwɔ Foforo no Di Dwuma</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ɛho nhia</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ASƐM A ƐDA SO:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ASƐM A ƐDA SO:
 
-1. Yi server no si hɔ prɛko pɛ na woayi 'Settings.xml' adi, na yi no fi hɔ.
+1. Fa CryoFall ho 64-bit .NET 6 runtime no si hɔ, bɔ server no so prɛko, na afei gyae.
 
-2. Twe krataa a ɛwɔ XML no so na fa wo botae hyɛ game server mmara ne ahobammɔ boɔ.
+2. Yi 'Data\SettingsServer.xml' siesie na ama woatumi asisi server ne ne dwumadifoɔ.
 
-3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Nkrataafa a wɔde di dwuma ɛnnɛ wɔ Synix motor no mu</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ASƐM A ƐDA SO:
 
@@ -12133,11 +12134,11 @@ Diagnostics ne Schedule
 Diagnostics kenkan atesɛm nkrataa ne nsɛm a asisi nnansa yi ara ho amanneɛbɔ de hwehwɛ ɔhaw ahorow a ɛtaa ba no bi te sɛ Java, nkae, apɔwmuden, port, wiase ne tick-time. Nsɛ sɛnea yɛhu no kyerɛ sɛ nkyerɛkyerɛfo no yɛ pa ara. Performance buee resource monitor no; CPU and RAM measurements do not replace the profiling of game ticks.
 
 Schedules buee Synix's reset na maintenance settings a ɛwɔ hɔ. Paw nna a wopɛ, bere, player-wait suban, backup, ne update akwan, afei hwɛ na kora so. Adwumayɛbea no ntumi nyɛ nhyehyeɛfoɔ a ɔtɔ so mmienu anaa ɛnsesa w'ahyehyɛdeɛ no mu.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ASƐM A ƐDA SO:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ASƐM A ƐDA SO:
 
-1. Fa server no di dwuma prɛko na ma 'ServerConfig.json' nyɛ adwuma, na yi no to fam.
+1. Hwehwɛ TCP ne UDP pon wɔ 'SFS2X\config\server.xml' mu.
 
-2. Fa JSON adansedi no di dwuma de kyerɛ abusuakuw mmara ne nsupɔ ahorow.
+2. Synix de Java adesaefo a wɔakyekyɛ no hyɛ aseɛ wɔ 'SFS2X\oor-server.bat' mu.
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Wobenya nea ɛto so abiɛsa a nea ɛto so abiɛsa a ɛto so abiɛsa na ɛto so a
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Yehia Metamod:Source ne SourceMod a ɛne nhyehyɛeɛ hyia ma saa adwumakuo yi. .smx plugins a wɔahyehyɛ no kɔ synergy/addons/source mod/plugins mu; Nkyerɛkyerɛmu, game data ne extension a ɛka ho no de wɔn documented folders di dwuma.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Server nsesaeɛ ma Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Developer no akyerɛ sɛ ɔboa multiplayer mod ne mod manager. Build 41 ne Build 42 mods ntumi nsesa; Ɛsɛ sɛ mod identifiers, dependencies, load order ne dedicated-server setup no ne deɛ wɔde asie no hyia. Susuw kɔkɔbɔ ahorow a ɛfa nneɛma a enni nnyinaso ho no ho na yɛ wiase no mu nsakrae ansa.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ASƐM A ƐDA SO:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ASƐM A ƐDA SO:
 
 1. Bɔ server no ho ban koraa ma ne mfitiaseɛ a edi kan no, gyae, na afei sɔ w'asɛdefoɔ ahosiesie!
 
-2. Sesa "Game.ini" de siesie agyinatuo mmara ne kwan a wɔde di dwuma no so.
+2. Hwehwɛ 'DedicatedServerConfig.cfg' mu na sesa faako a wode di dwuma no ansa na woakɔyɛ hosting.
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod nkrataa</value></data>
@@ -14401,4 +14402,92 @@ Sɛ ɛyɛ wo din a, gye sɛ wugye tom.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Remote access pairing no nni dwuma. Sɛ worefa akyirikyiri kwan so a, fa kɔmputa foforo no ka w'asɛmpa wɔ manager.synix.info mu bere a woasan de Synix asi hɔ no.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Wɔannya nhyehyԑeԑ a wɔde di dwuma ama server mods wɔ saa nkyerɛase yi mu. Hwɛ mod author s dedicated server akwankyerɛ ansa na woapaw folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod nkrataa a wɔde ma Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Fa .pak nkrataa a ɛne nhyehyeɛ no di dwuma tẽẽ wɔ mods nkrataa no mu. Fa nnwom din soronko di dwuma na hwɛ sɛ server ne player no wɔ nhyehyeɛ a edi mũ so.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Fa Metamod ne CounterStrikeSharp a ɛne no hyia no si hɔ wɔ game/csgo/addons ase. Di plug-in no kyerɛwfo akwankyerɛ akyi de hwehwɛ gyinabea ne server reset.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Sɛɛva mod ahorow a wɔaka abom</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Paw nkrataa a ɛwɔ nkrataa nkrataa no mu a ɛwɔ --mods-dir na fa nkrataa mmobɔwee ID no kɔ --enable-mods. Hwehwɛ saving no nhyehyԑeԑ ansa na woahyɛ nkatabo no.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Nnwinnade Steam no di AceSquaredDedicated.exe anim tẽẽ. Hwehwɛ nkuraho no ankasa nkatabea mu ansa na wode nkuraho adi dwuma.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Agyede a edi kan no ma Server Config.ini ba. Ma dwumadibea no ntena hɔ na ɔnsesa dwumadibea no dwumadibea. Hwehwɛ w'apɛde no mu kɔhwɛ sɛ wo ne wɔn bɛbom akɔyɛ adwuma.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Hwehwɛ StartServer.bat a wɔde ama wo ne wo diɛt dwumadibea no mu nsɛm mu ansa na woadi kan. Ɔdehyeɛ no di dwuma de kɔma ɔdawurubɔfo no wɔ intanɛt so dwumadibea nkatabea.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Assetto Corsa EVO yɛ wo dea no hyɛ wo nsa. Fa server launcher a wɔde ama no di dwuma de paw akwan, kar, network settings ne session rules. Ma w'ahyehyɛde no mfi ase na to ase wɔ ɔfasu no mu.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Nhwehwɛmu AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Fa wo nsa ka asetsena, tumi ne administrator ID Steam di dwuma ansa na woakɔyɛ hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Kenkan nkontaahyɛde a ɛwɔ server files no mu ansa na woadi kan. Hwehwɛ kɔmputa so dwumadibea no mu na hwɛ baabi a wowɔ ansa na woato nsa afrɛ agudifoɔ no.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Fa server a wɔde ama no ankasa nkatabea di dwuma de di dwuma de hwɛ kwan ne networking. Hwehwɛ nkitahodi ho nsɛm wɔ ne pon so.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Hwɛ Birthright\Saved\Config\WindowsServer\Game.ini ma wo nsa ka ɔsomfoɔ din ne ɛho nkyerɛkyerɛmu. Adwumayɛfoɔ no di dwuma wɔ n'ahɔhoɔ dwumadibea.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Bere a edi kan a wofii ase no, gya server no. Fa administrator ne wiase amammerɛ di dwuma wɔ BRICK_2\Saved\BrickServer.json mu. Hwɛ SERVER_SETTINGS.txt wɔ adaka koro no ara mu.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Yԑn sԑ yԑbԑyԑ sԑ yεde server hosting token bԑma wo Brickadia akontaa. Kɔ so yɛ no kokoam, na fa mfatoho biara yɛ adwuma.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kɔpi ServerSettingsExample.ini kɔsi CURE2\Saved\Config\WindowsServer\ServerSettings.ini sɛ ɛnni hɔ dedaw a. Hwehwɛ nkransem nsesae, bots ne automatic updates wɔ hɔ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Nhwɛsoɔ yi wɔ CS2 badwafoɔ a wɔwɔ ɔman mu. Ma baabi a wobɛtumi atwe App 730 no nyinaa na yɛ Steam Game Server Login Token soronko wɔ saa asɛm yi ho. Kɔ so mfa mfatoho no nsie.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Fa 64-bit .NET 6 runtime a CryoFall hwehwɛ no si hɔ. Fa Data\SettingsServer.xml di dwuma bere a edi kan a wofii ase no.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Fa Node.js si hɔ na hwɛ start.bat a wɔde ama no ansa na wɔde no rekɔ. Ɛfa npm install di dwuma na npm start di dwuma na ɛma ɔfã a ɛhwɛ kwan no yɛ bue wɔ kwan so. Hyehyɛ settings.json ansa na wode w'ahɔhoɔ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Hwɛ adansifoɔ a wɔde wɔn ho ahyɛ mu no nhyehyeɛ ansa na woato nsa afrɛ agudifoɔ no. Ɛwɔ hɔ sɛ wɔde UDP 7777 ne 7778 di dwuma.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Hwɛ nkuraho ID, ɔmantam ne agyinatude a wɔde asie ansa na wode asi hɔ. Sesa server ID sε wohwε nsɛm pii a.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Hwehwɛ Start Dedicated Server.bat a wɔde ama no mu yie na fa fa di dwuma ansa na wode adi dwuma. Mfa intanɛt so dwumadie ho nimdeɛ nnto Synix start argument mu.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Hwɛ duckoleon_content\config\ConfigTemplate.txt na fa nhwɛso a wɔde ama no di dwuma na fa fa toto ɛbere no ho. Agodie no tumi di dwuma wɔ n'ankasa dwumadibea mu.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix fa wiase Synix di dwuma wɔ ServerData mu. Hwehwɛ ServerData\appsettings.json ne wiase nhyehyɛe no mu wɔ ServerData\Worlds\Synix mu ansa na woabue ɔsomfoɔ no ama nnipakuo no.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Hwehwɛ nkontaahɔsoɔ dwumadie ne nhyehyeɛ a ɛwɔ API mu a wɔatwerɛ wɔ README.md mu no mu. Ɔman no awiei pon no de port 3000 di dwuma de gyinabea.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix no fi GrappleServer a wɔde di dwuma no ase. Fa n'adiema nkataho no di dwuma de nya kwan ne nkitaho.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam a wɔabɔ ho ban no fi Dropzone so Wetlands so. Fa server documentation a wɔde ama no di dwuma de hwɛ game mode, bot count ne match settings.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Hwehwɛ ServerConfig.ini mu ansa na worefi ase. Synix de ServerMap a wɔde ama no no hyɛ agyinatuo no mu.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Fa Configs\server.example.ini di dwuma sɛ agyinatuo wɔ game, Steam ne query ports mu. Siesie w'ankasa w'asɛdefoɔ ayarehɔ ansa na wode w'ahɔhoɔ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Agyede a edi kan no ma server.yaml ba. Ma dwumadibea no nnyina hɔ ansa na woasesa nsɛmfua no. Fa server.example.yaml di dwuma sɛ adansedi na hwɛ nkɔmmɔbɔ nsesae ne network asetena.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Gang Beasts yɛ wo dea no hyɛ wo nsa. Hwehwɛ din, pon, aserasɛm, ne ɔmanfo a wɔhunu no wɔ server wrapper a wɔde ama no mu ansa na wode ayɛ hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Saa profile yi de zamnhlmp mod no di dwuma wɔ GoldSrc adesae no mu. Hwɛ mod asetena ne map a wɔde asi hɔ ansa na wode asi hɔ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Industrial Legion yɛ wo dea no hyɛ wo nsa. Synix fi Warfare4Server fi Steam log option no mu. Fa adansedifoɔ a wɔde wɔn ho ahyɛ wɔn ho so no di dwuma de di dwuma wɔ nkɔmmɔbɔ ne networking mu.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Yԑde baako to gua, yԑto gua, na afei yԑtwerԑ InfiniteRails_Data\config.txt. whitelist.txt a enni hɔ no ma obiara kwan sɛ ɔde ne ho hyɛ mu.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Eyi na ɛma map EpicCity no fi ase. Hwehwɛ tie pon, player limit ne server din mu ansa na wode wo server no abɔ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Kɔ so de server-config.json di dwuma wɔ asisifoɔ adwadie anaa asisifoɔ s --init-config dwumadie no mu. Hwehwɛ configuration no mu ansa na worefi ase. Mfa nkrataa a wɔde di dwuma no nsie nkrataa no mu wɔ nkrataa ahorow a wɔde di kan no mu.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Di nhyehyeɛ akwankyerɛ no so wɔ Setup Instructions mu na hwɛ JsonData\ServerInfo.json ansa na woakɔyɛ host. Hwɛ .NET ahiade a ɛwɔ Windows no ho.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Nhwehwɛmu KoA\Saved\Config\WindowsServer\GameExample.ini. Fa dwumadi din, din ne nkratafa a wɔde di dwuma no sie Game.ini ansa na wode asi hɔ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Legends of Aria Eternal yɛ wo dea no hyɛ wo nsa. Yi wo shard no si hɔ wɔ adansifo a wɔde wɔn ho ahyɛ adwuma no mu. Fa bɔfo no hyɛ ase na ma ɔfã no nnyae.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Twe server.rp-example.cfg anaa server.drift-example.cfg kɔ server.cfg na yɛ no ansa na yɛrefi ase. Asisifoɔ no de Steam relay no di dwuma.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch pre-set a wɔde ama no fa DM-Mars ne DedicatedServer2 configuration directory no di dwuma. Hwehwɛ Steam ne game ports no mu ansa na worefi ase.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Nhwɛsoɔ yi hwehwɛ sɛ wobɛtumi adi dwuma wɔ ɔkwan bi so. Di README_SERVER.txt akyi na fa DirectPlay ne AllSrv di dwuma prɛko wɔ ɔkwan a ɛfa kasa ho. Di kan gyae Allegiance Windows dwumadi biara. Synix ntumi nsi dwuma anaa nni dwuma wɔ ɔsom adwuma no mu.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Eyi ma 4v4 Hunt di kan di dwuma wɔ Mansion so. Hwehwɛ nsase ne agokansie mmara a ɛfa start_server.bat a wɔde ama no ho mu bere a woreyɛ nsakrae wɔ agokansie no ho.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Adwumayɛni a onni ti no de pon a ɛwɔ Dedicated Server.bat a wɔde ama no di dwuma de gyinabea a wɔde di dwuma. Hwehwɛ kɔmputa so dwumadibea no so gyinabea ansa na woakɔyɛ hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix de Windows di dwuma wɔ alpha download no mu. Hwehwɛ kɔmputa so dwumadi no mu na di dwuma biara a ehia ansa na woatumi ayɛ hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Operation Valor yɛ wo dea no hyɛ wo nsa. Kɔ so de server no di dwuma wɔ ne dwumadibea a wɔde ama no mu. Hwehwɛ agodie a wɔapaw no ne network asetena mu ansa na w'ama agodifo no ho kwan.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Nhwehwɛmu SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Hwɛ Outerstellar_ServerOverrides_Help.txt de hwehwɛ nhyehyeɛ a wɔaboa ho.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Over The Top: WWI yɛ wo dea no hyɛ wo nsa. Hwehwɛ ServerInfo.ini ne ServerConfiguration.ini mu wɔ nkuraho nsɛmma nhoma no mu. Siesie w'ahɔhoɔ a wobɛtumi de akɔ hɔ ansa na woadi kan.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Past Fate yɛ wo dea no hyɛ wo nsa. Hwehwɛ kɔmputafoɔ a wɔde wɔn ho ahyɛ adwuma no ho nhyehyԑeԑ ne kɔmputa ho nhyehyeԑ no mu ansa na woakɔyɛ hosting. Windows hyɛmu adwuma no fi Steam adansifo nnwinnade no mu.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix de Windows binary a wɔde too din wɔ StartServer.bat no di dwuma. Hwɛ RemSurvival\Saved\Config\WindowsServer a edi kan no akyi.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Siesie Renown_Combat\Saved\Config\WindowsServer\Engine.ini wɔ ɔdawurubɔfo defa server EpicOnlineServices ayar no mu kan. Kɔ so nya saa suban no so. Hwehwɛ beacon ne RCON pon no mu.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Fa x64 .NET 8 twɛn bere no si hɔ. Wɔ config.json mu no, fa AutoStartWorldName kɔ wiase bi a ɛwɔ hɔ mu anaa fa AutoCreateAndLoadWorld di dwuma. Ma wɔnkɔhyɛ wo nsa ansa na wɔasakra wiase.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix no fi ase di dwuma wɔ adesoa a enni ti mu no so. Hwehwɛ agodie no ho nsɛm mu ansa na wode adi dwuma.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Fa server launcher a wɔde ama no di dwuma de twe dwumadi no na yɛ server no. Ma dwumadi no mfi ɔfã no mu ansa na woatumi asiesie no.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Siesie server.cfg ansa na worefi ase. Hwehwɛ Readme-Server.txt ma dwumadifoɔ hyeɛ ne nnwumakuo a ɛwɔ ServerConfig ma agodie ahosiesie.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Kenkan SERVER_HOSTING_AGREEMENT.txt ansa na wode w'ahɔhoɔ. Adwumayɛfoɔ a wɔde wɔn ho ahyɛ adwuma no de game ID Steam di dwuma bere a ɛrebɔ ɔtɔ.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix fi dedicated_server.exe ase tẽẽ. Hwehwɛ kɔmputafo nsafe ne agodie nhyehyeɛ no mu ansa na wode nkitahodi ho nsɛm abɔ ho dawuru.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Server no fi ase wɔ mpɔtam hɔ. Hwɛ game_server_config JSON nsɛmma nhoma a ɛwɔ Bin.Release.Dedicated no mu ma adesua a wopɛ sɛ woyɛ no.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Hwehwɛ kɔmputa ho nhyehyeɛ no mu na hwɛ baabi a w'atumi de adi dwuma no so. Kɔfa akyi kɔfa kɔfa data a ɛwɔ akyi no kɔfa kɔsi baabi, sɛ ɛnkɔfa nkɔfa no kɔfa no kɔ fa no kɔfa.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Hwehwɛ serverconfig.txt a ɛka ho no mu ansa na woatumi agye obi. Hwehwɛ agodie no mu, adansedi ne Steam asɛmmisa pon wɔ saa adansedi no mu.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ahyɛaseɛ a edi kan no de Configs\WorldConfig.ini ba. Twɛn ma wɔasiesie no ansa na ama awie, to ɛsiesie no, ansa na woasiesie faelo no ansa na woakɔyɛ hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Starbound yɛ wo dea no hyɛ wo nsa. Fi ase prɛko, gyae, na kɔhwɛ storage\starbound_server.config. Fa kwan a wɔfa so di dwuma ne agyinatuo a wɔfa di dwuma no si hɔ ansa na wode adi dwuma wɔ asesafo no mu.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yɛ wiase a wɔde gyina hɔ ma no bere a edi kan no. Fa nkontaahyɛde a ɛwɔ nkontaahɔbea no so no di dwuma. Sɛ wode kɔma dwumadibea no a, nkorɔfo a wɔwɔ hɔ no betumi ahu nkitahodi no nsaano nkyerɛwee.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat a wɔde maa no no maa no mmrɛsɛm a wɔde di dwuma wɔ server mode ne game mode mu. Fa nsɛm a ɛwɔ server window no mu mmienu nyinaa hyɛ mu. Sɛ ɔsomfo no fi hɔ a, to wo mfɛnsere no mu.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build mu options.ini ho nsεm. Adwumayɛni a wɔde ama no tie TCP pon 58778. Fa nkitahodi ho nsɛm ka kyerɛ nnipakuw a wugye wɔn di nkutoo.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Hwɛ wiase nhyehyɛe a ɛwɔ settings.json mu ansa na worefi ase. Synix di wiase a wɔde asiesie no so bere a wusiesie ɛsafo din, nsaano asɛm, pon anaa player limit no.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Fa server dwumadie a wɔde ama no so fa fa fa fa beae no si hɔ. Hwehwɛ nkɔmmɔbɔ ahosiesie ne network ahiadeɛ mu ansa na woahyɛ zone no mu.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Fi ase prɛko, na afei gyae. Di SNM2020\Content\Docs\Dedicated-Server-README.txt akyi na siesie Saved\Config\WindowsServer\Game.ini. Fa wo wura Steam ID no di dwuma na fa wo wura din di dwuma.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Paw baabi a wode sie ne map wɔ dedicated_server_config.json ansa na wode wo ho to hɔ. Hwehwɛ backup ne okyinnsoromma mu nsɛm tebea mu wɔ dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Kɔ so hwɛ ɛsiane sɛ wobedi kan afi aseɛ no, hwɛ ɛsiaseɛ ne ɛkwan a wɔfa so di dwuma. Steam dwumadie no de Windows server no hyɛ TheBus\Binaries\Win64 ase.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ɔhwɛ a wɔde gyina hɔ ma LAN. Hwɛ server.cfg akyi bere a edi kan a woayi no adi na fa asɛmpatrɛw to hɔ ansa na wode Intanɛt di dwuma.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows bɔfo a wɔakyekyere ho no hia PowerShell. Hwehwɛ README.en.md mu na fa w'atipɛn no si hɔ ansa na woakɔyɛ hosting. example.env nsɛmma nhoma no yɛ asɛmti kɛkɛ.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix de Steam adwumayɛni ne log nhyehyeɛ di dwuma. Hwehwɛ wo nkitahodi ho nsɛm wɔ server log no mu.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix no bɔ TTT mod a wɔakyekyere no wɔ console mode mu. Hwehwɛ ttt\server.cfg ne nsrahwɛ a map no di ansa na woakɔyɛ hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Hwɛ README_server.txt ansa na woakɔyɛ ahɔhoɔ. Asɛmmisa a emu yɛ den = Apomuden Nhyehyɛe + 1. Ma wɔn baanu nyinaa nyɛ hwee wɔ tebea biara mu.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Kɔ Steam so na fa asεm bi a Ultimate Poker yɛ wo dea no hyɛ wo nsa. Fa w'atabea ne w'akwantu a wobɛtumi afa so asiesie wɔ UP Server. Hu nkitahodi ho nsɛm a ɛwɔ ne mfɛnsere mu ansa na woato nsa afrɛ nnipakuw no.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Kɔ so hwɛ kwan ne nsɛm tebea koro no ara mu wɔ bere a wobesiesie no. Hyɛ README a wɔde ama no ho nsεmpε sε wobεsan de Steam aba. Agodie akwantu no yɛ Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Kɔ so hwɛ server log ne game setup no akyi bere a edi kan no. Fa kwan a wɔde di dwuma wɔ agyinatufoɔ a wɔwɔ agyinatuo no mu no di dwuma.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Saa profile yi fa Windows Vengeance Reboot executable firi adansifoɔ adansifoɔ dwumadie no so. Hwehwɛ kɔmputa so dwumadibea no so gyinabea ansa na woatumi de wo akɔ hɔ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Siesie playlist.txt na hwɛ manual.txt ansa na woasisi. Ɔman Steam a wɔde to dwa no ma bot yɛ adwuma.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Hwehwɛ serverprefs nkrataa a wɔde asi hɔ no mu na paw wiase a ɛwɔ server console no mu. Fa server nhyehyeɛ koro no ara di dwuma wɔ start a edi hɔ no mu.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Fa WildOmissionServerConfigurator.exe a wɔde ama no di dwuma de sɔ adansifoɔ a wɔde ama ho dwuma ansa na wode adi dwuma wɔ Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Fa adansedifoɔ a wɔde ama no mfɛnsere no di dwuma de paw wiase na fa toto ho. Hu wiase a woapaw no ho networking ayar ansa na wode ama.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Hwɛ nkontaahyɛde ne nkɔmmɔbɔ a Zector7Server de ma no so ansa na wode wo nkontaahɔdeɛ ho nsɛm abɔ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Eyi ne GoldSrc edii no. Hwɛ zp\server.cfg ansa na worefiri ase na fa map a wɔahyehyɛ wɔ zp\maps ase no di dwuma.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Nhwehwɛmu ZSGO\Content\DedicatedServer\ServerConfig.json. Fa nneɛma a ɛsono no di dwuma wɔ agodie no ne Steam mmisa pon no mu.</value></data>
 </root>

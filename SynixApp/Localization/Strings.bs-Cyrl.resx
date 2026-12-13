@@ -6034,6 +6034,7 @@ Synix- управљање лозинкама и Discord wебхоокс оста
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam пријава је отказана, одбачена или аутентична инсталација није могла бити провјерена.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Пријавите се на Steam с рачуном који посједује {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Грешка код цитирања: Неваљана ознака &lt;реф&gt;; није наведен текст за референце с именом Steam Грешка код цитирања: Неваљана ознака &lt;реф&gt;; није наведен текст за референце с именом SteamCMD</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix поново чита ове подешавања пре уређивањ�
 Ако се играчи не могу придружити
 Провјерите издање, верзије игре/укључника, потребне модификације и стварни порт/протокол изабраног издања. За рано излазак, прегледајте дневник игара за договоре, радно вријеме, меморију или зависности грешке.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Користите гаме.модс ГУИД улазе на серверу JSON. Локални -addons/-addonsDir тестирање је одвојени хостинг режим, а не инсталација Steam Wорксхоп ИД.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Потребан је критичан сет уп:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Потребан је критичан сет уп:
 
 1. Покрените сервер потпуно за почетни покрет, угасите га, а затим конфигурирајте поставке сервера!
 
-2. Модификујте "serverConfig_Core.txt" како би прилагодили опције регимента, режиме игре и идентификације администратора.
+2. Модификујте "serverconfig_default.txt" како би прилагодили опције регимента, режиме игре и идентификације администратора.
 
 3. Званична документација: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix није могао пронаћи тему која садржи "{0}".
@@ -11910,13 +11911,13 @@ Synix поново чита ове подешавања пре уређивањ�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Чланак</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Опције покретања и вањске скрипте</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Није обавезно</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Потребан је критичан сет уп:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Потребан је критичан сет уп:
 
-1. Иницијализирај сервер једном за излазак "Settings.xml", затим га искључи.
+1. Инсталирај 64-bit .NET 6 рунтиме за CryoFall, покрените сервер једном, а онда га угасите.
 
-2. Редигирати XML документ за прилагођавање правила и вриједности заштите игра сервер.
+2. Редигирај 'Data\SettingsServer.xml' да конфигуришете сервер и његове операторе.
 
-3. Званична документација: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Званична документација: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Тренутно стање које је пријавио мотор Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Потребан је критичан сет уп:
 
@@ -12133,11 +12134,11 @@ Modrinth преузимања су хасх-провјерене. Подржан
 Дијагностика чита недавне логове и извештаје о несрећама за уобичајене проблеме Java, меморију, зависност, порт, свет и тик-тиме. Ниједан откривени узорак није доказ да је сервер здрав. Привреда отвара монитор ресурса; Мјере CPU и RAM нису замјена за профилирање играчких тикова.
 
 Програм отвара постојеће поставке рестарта и одржавања Synix-а. Изаберите жељене дане, време, понашање чекања играча, резервне копије и опције ажурирања, а затим прегледати и сачувати. Радно мјесто не ствара други програмер или аутоматски мења свој програм.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Потребан је критичан сет уп:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Потребан је критичан сет уп:
 
-1. Покрените сервер једном да генерише ServerConfig.json, а онда га искључите.
+1. Провјерите бројеве TCP и UDP у "SFS2X\config\server.xml".
 
-2. Актуализирај датотеку JSON како би дефинисао правила кланова и типове острва.
+2. Synix покреће пакетирани Java сервер преко 'SFS2X\oor-server.bat'.
 
 3. Званична документација: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Потребна је компатибилна Метамод:Соурце и СоурцеМод буилд за ову верзију сервера. Компилирани .смx плугини иду у синергију/аддонс/соурцемод/плугинс; пратећи преводове, датотеке за игру и проширења задржавају своје документоване мапе.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Серверски модови за Satisfactory Мод Лоадер</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Програмер документира подршку мултиплаyер мод и мод менаџера. Модови 41 и 42 не могу се заменити; Мод идентификатори, зависности, редослијед оптерећења и конфигурација посвећеног сервера морају бити у складу са инсталираном буилд-ом. Прегледајте нестабилне упозорења и подржите свијет прије промјена.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Потребан је критичан сет уп:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Потребан је критичан сет уп:
 
 1. Покрените сервер потпуно за почетни покрет, угасите га, а затим конфигурирајте поставке сервера!
 
-2. Измијенити "Game.ini" како би се успоставили секторски правила и осигуране контроле приступа.
+2. Прегледајте "DedicatedServerConfig.cfg" и промените подразумевану лозинку пре хостинга.
 
 3. Званична документација: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Сервер мод пакети</value></data>
@@ -14401,4 +14402,92 @@ Synix поново примјењује подржани оксидни радн
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Додатни приступ се не преноси. Ако користите даљински приступ, спојите нови рачунар са својим налогом на адресу манагер.сyниx.инфо након обнове Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Подршка за сервер модс није потврђена за ову верзију. Провјерите упутства мод аутор с посвећеног сервера пре одабиране датотеке.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Мод пакети за Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Стави компатибилне датотеке .pak директно у мапи mods посвећеног сервера. Користите јединствене имена датотека и држите сервер и играче на компатибилним верзијама.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Инсталирајте компатибилне буилдове Metamod и CounterStrikeSharp под game/csgo/addons. Пратите упутства аутора плугин-а за зависности и рестартирање сервера.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Пакети за модификацију сервера</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Одабери матични директориј фасциклних фасцикла са --mods-dir и пребаци идентификационе ознаке фасцикла на --enable-mods. Прегледајте компатибилност саштете пре укључивања пакирања.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam алат покреће AceSquaredDedicated.exe директно. Прегледајте поставке сервера пре него што поделите везу.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Први лансирање ствара Server Config.ini. Заустави сервер да промени поставке релаја и приступа тамо. Провери на конзоли код придруживања.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Прегледајте испоручене StartServer.bat и поставке сервера пре почетка. Ланцер употреби поставке издавачког онлине сервиса.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Assetto Corsa EVO. Користите достављени сервер ланцер за одабир стаза, аутомобила, подешавања мреже и правила сесије. Почетак и заустављање сесија у лансеру.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Преглед AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Конфигурирајте лозинку, капацитет и администратор Steam ИД-ове пре хостинга.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Прочитајте изјаву о одбијању одговорности која је укључена у датотеке сервера пре почетка. Прегледајте поставке сервера и сачувате локацију пре позива играча.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Користите сопствене поставке посвећеног сервера за контролу приступа и умрежавања. Провери конзули за детаље везе.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Прегледајте Birthright\Saved\Config\WindowsServer\Game.ini за име и опис сервера. Сервер управља поставкама мреже.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Након првог покретања, зауставите сервер. Конфигурирајте администраторе и поставке света у BRICK_2\Saved\BrickServer.json. Прегледајте SERVER_SETTINGS.txt у истој мапи.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Генерирај дедицатед сервер хостинг токен у свом Brickadia рачун. Држи га приватно и користи одвојени токен за сваки случај.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Копирање ServerSettingsExample.ini до CURE2\Saved\Config\WindowsServer\ServerSettings.ini ако већ не постоји. Прегледајте ротацију мапе, ботове и аутоматске ажурирања тамо.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Овај профил је домаћин јавног сервера CS2. Оставите простор за пуну App 730 преузимање и креирајте одвојени Steam Game Server Login Token за овај пример. Држи симбол у приватности.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Инсталирајте 64-bit .NET 6 радно време које захтева CryoFall. Конфигурирајте Data\SettingsServer.xml након првог лансирања.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Инсталирај Node.js и прегледај испорученог start.bat пре лансирања. Вози npm install а затим npm start и остави отворено прозор заповједништва на излазу. Конфигурирај settings.json пре него што хостираш.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Провјерите конфигурацију заснованог сервера пре позива играча. У подразумеваној вези користи се UDP 7777 и 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Прегледајте ИД сервера, регију и сачуване поставке пре хостинга. Промјени идентификацију сервера ако хостирате више примерака.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Прегледајте испоручен Start Dedicated Server.bat и конфигурирајте његове поставке за лансирање пре употребе. Не стављајте информације о онлине услугама у аргументе за покретање Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Прегледајте duckoleon_content\config\ConfigTemplate.txt и конфигурирајте сервер користећи пружен пример. Игра управља сопственим мрежним подешавањима.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix користи свијет Synix у ServerData. Прегледајте ServerData\appsettings.json и поставке света у ServerData\Worlds\Synix пре отварања сервера играчима.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Претражите поставке сервера и уграђени статус API описани у README.md. Статус крајња тачка користи порт 3000 по дефаулту.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix покреће посебан GrappleServer са логгинг омогућен. Користите поставке сервера за приступ и умрежавање.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam предуспоставка почиње Dropzone на Wetlands. Користите достављену документацију сервера за преглед начина игре, броја ботова и подешавања утакмице.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Прегледајте ServerConfig.ini пре почетка. Synix покреће специјални ServerMap са испорученом конфигурацијом.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Користите Configs\server.example.ini као референт за игру, Steam и порте упита. Редигирајте поставке сервера пре хостинга.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Први лансирање ствара server.yaml. Заустави сервер пре уређивања датотеке. Користите server.example.yaml као референт и прегледајте ограничења приступа и поставке мреже.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Gang Beasts. Претражите име, порт, лозинку и јавну видљивост у достављеном серверовном омотачу пре хостинга.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Овај профил покреће пакетирани GoldSrc сервер са модом zamnhlmp. Провери поставке мод и инсталиране мапе пре хостинга.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Industrial Legion. Synix почиње Warfare4Server са Steam лог опцијом. Користите подешавања заснованог сервера за конфигурацију приступа и умрежавања.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Почни једном, заустави сервер, а онда уређи InfiniteRails_Data\config.txt. Празан whitelist.txt омогућава свима да се придруже.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ово почиње са картом EpicCity. Прегледајте порт слушања, лимит играча и име сервера пре него што поделите свој сервер.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Креирајте server-config.json са пакетом менаџер или сервер с --init-config опција. Прегледајте конфигурацију пре почетка. Не стављајте поверења за услуге директоријума у аргументе за покретање.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Пратите упутство за инсталацију под Setup Instructions и прегледајте JsonData\ServerInfo.json пре него што га прими. Провјери захтјеве .NET за изградњу Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Преглед KoA\Saved\Config\WindowsServer\GameExample.ini. Наставите име сесије, сачувати име и приватне лозинке у Game.ini пре хостинга.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Legends of Aria Eternal. Конфигурирај свој схард у заступљеном лансер серверу. Користите лансер да покренете и зауставите комад.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Копирај server.rp-example.cfg или server.drift-example.cfg на server.cfg и уређи га пре почетка. Сервер користи Steam реље.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>У испорученом пресету DeathMatch користи се директоријум конфигурације DM-Mars и DedicatedServer2. Прегледајте Steam и портове игре пре почетка.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Овај профил захтева интерактивни начин. Пратите README_SERVER.txt за DirectPlay и једнократну AllSrv регистрацију у интерактивном режиму. Заустави било коју Allegiance Windows услугу прво. Synix не инсталира или управља услугом.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ово покреће пресет 4v4 Hunt на Mansion. Прегледајте правила региона и игре у односу на испорученог start_server.bat када мењате опције лансирања.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Сервер без главе користи порт са испорученог Dedicated Server.bat подразумевано. Прегледајте поставке сервера пре хостинга.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix користи Windows сервер извршљив у алфа преузимању. Прегледајте излазак сервера и завршите све потребне поставке пре хостинга.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Operation Valor. Конфигурирајте сервер кроз његове поставке. Прегледајте одабрани начин игре и поставке мреже пре него што омогућите играчима да се повежу.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Преглед SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Погледајте Outerstellar_ServerOverrides_Help.txt за подржане поставке.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Over The Top: WWI. Прегледајте ServerInfo.ini и ServerConfiguration.ini у серверским датотекама. Конфигурирајте поставке мреже и приступите им пре почетка.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Past Fate. Прегледајте поставке заснованог сервера и конфигурацију мреже пре хостинга. Команда за лансирање Windows долази из алата Steam сервера.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix покреће бинарни Windows назван у StartServer.bat. Прегледајте RemSurvival\Saved\Config\WindowsServer након првог трка.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Прво припремите Renown_Combat\Saved\Config\WindowsServer\Engine.ini са поставкама издавача заснованог сервера EpicOnlineServices. Држи те вриједности у приватности. Провјерите одвојене свјетионице и RCON луке.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Инсталирај x64 .NET 8 рунтиме. У config.json, поставите AutoStartWorldName у постојећи свијет или конфигурирајте AutoCreateAndLoadWorld. Држи резерву пре него што мијењамо светове.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix покреће сервер без главе. Прегледајте поставке игре пре него што поделите адресу.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Користите достављеног покретача сервера за конфигурисање сесије и покретање сервера. Заустави сесију у лансеру пре него што је затвориш.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Редигирај server.cfg пре почетка. Прегледајте Readme-Server.txt за ограничења сервера и датотеке испод ServerConfig за поставке игре.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Прочитајте SERVER_HOSTING_AGREEMENT.txt пре него што хостирате. Посвећени сервер користи основну игру Steam ИД када почне.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix почиње dedicated_server.exe директно. Прегледајте поставке конзоле сервера и игре пре него што делите детаље везе.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Сервер се покреће у друштвеном режиму. Прегледајте датотеке game_server_config JSON у Bin.Release.Dedicated за сесију коју планирате да покренете.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Прегледајте конфигурацију сервера и сачувате локацију након првог лансирања. Списак података за списивање вањских података, ако је ван директоријума за инсталацију.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Прегледајте укљученог serverconfig.txt пре него што хостирате. Провјерите игру, пренос датотека и Steam порта упита у тој датотеки.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Први почетак ствара Configs\WorldConfig.ini. Чекај да се иницирација заврши, заустави сервер, а затим уређи датотеку пре хостинга.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Starbound. Почни једном, заустави се, онда прегледај storage\starbound_server.config. Поставите ограничења приступа и рачуне играча тамо пре дијељења сервера.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste креира подразумеван свијет на првом почетку. Користите везу за повезивање са уписаним сертификатом са конзоле сервера. Локални корисници могу видети лозинку везе ако је укључите у опције покретања.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Испоручена је launch.bat упита за сервер режим и начин игре. Испуни оба упутства у прозору сервера. Затвори тај прозор након што сервер изађе.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Преглед options.ini у Community-Server-Build. Добављени сервер слуша на TCP порт 58778. Делите детаље везе само са повереним играчима.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Прегледајте поставке света у settings.json пре почетка. Synix задржава инсталиране подешавања света када промените име сервера, лозинку, порт или лимит играча.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Конфигурирајте зону помоћу достављених алата за сервер. Претражите поставке приступа и захтеве за мрежу пре дијељења зоне.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Почни једном, а онда престани. Пратите SNM2020\Content\Docs\Dedicated-Server-README.txt за припрему Saved\Config\WindowsServer\Game.ini. Настави власник Steam ИД и користи дозвољено име сервера.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Изаберите саве слот и мапу у dedicated_server_config.json пре хостинга. Прегледајте резервне и планетске поставке у dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Прегледајте поставке сервера и рута након првог почетка. Steam алат покреће Windows сервер под TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Дефаулт видљивост је LAN. Прегледајте server.cfg након првог покретања и поставите лозинку пре него што дозволите интернет играче.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>За лансир Windows потребан је PowerShell. Прегледајте README.en.md и конфигурирајте окружење пре хостинга. Датотека example.env је само референца.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix покреће посвећеног сервера са Steam сервер и лог опције. Прегледајте дневник сервера за детаље везе.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix покреће пакет TTT мод у конзолном режиму. Прегледајте ttt\server.cfg и ротацију карте пре хостинга.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Прегледајте README_server.txt пре него што хостирате. Упитни порт = Гаме порт + 1. Остави обоје слободно за сваки случај.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Потпиши се на Steam са рачуном који посједује Ultimate Poker. Конфигурирајте поставке табеле и приступа у UP Server. Потврди детаље везе у његовом прозору пре позива играча.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Држите исти пут и сценарио између рестартова. Прегледавање испоручених захтјева README за Steam редистрибутивних захтјева. У саобраћају игара се користи Steam реље.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Прегледајте регистар сервера и поставке игре након првог лансирања. Конфигурирајте приступ у сервер датотеке игре.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Овај профил користи извршитељу Windows Vengeance Reboot из дедицатед сервер алата. Прегледајте поставке сервера пре хостинга.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Редигирај playlist.txt и прегледај manual.txt пре хостинга. Подразумеван наставак за покретање Steam омогућава ботове.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Прегледајте инсталиране датотеке serverprefs и изаберите свијет у конзоли сервера. Користите исте преференције сервера за следеће покретања.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Користите пруженог WildOmissionServerConfigurator.exe за конфигурацију заснованог сервера пре покретања у Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Користите дедицатед сервер прозор за одабир и конфигурацију света. Потврди поставке мреже за одабрани свијет пре него што га подијелиш.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Прегледајте поставке и могућности приступа које пружа Zector7Server пре него што поделите податке о повезивању.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ово је издање GoldSrc. Претходно прегледајте zp\server.cfg пре почетка рада и користите мапе инсталиране у оквиру zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Преглед ZSGO\Content\DedicatedServer\ServerConfig.json. Користите различите вриједности за игру и Steam упитке.</value></data>
 </root>

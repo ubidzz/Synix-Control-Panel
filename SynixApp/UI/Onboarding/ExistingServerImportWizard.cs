@@ -184,10 +184,14 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 			int defaultQueryPort = detection.MinecraftEdition == MinecraftControlProfile.BedrockEdition
 				? MinecraftControlProfile.BedrockDefaultIpv6Port
 				: detection.Game.QueryPort;
-			_gamePort.Value = ExistingServerImport.FindAvailablePort(
+			_gamePort.Minimum = defaultGamePort == 0 ? 0 : 1;
+			_queryPort.Minimum = defaultQueryPort == 0 ? 0 : 1;
+			_gamePort.Enabled = defaultGamePort != 0;
+			_queryPort.Enabled = defaultQueryPort != 0;
+			_gamePort.Value = defaultGamePort == 0 ? 0 : ExistingServerImport.FindAvailablePort(
 				defaultGamePort,
 				ServerRegistry.Servers);
-			_queryPort.Value = ExistingServerImport.FindAvailablePort(
+			_queryPort.Value = defaultQueryPort == 0 ? 0 : ExistingServerImport.FindAvailablePort(
 				defaultQueryPort,
 				ServerRegistry.Servers.Concat([new GameServer { Port = (int)_gamePort.Value }]));
 		}

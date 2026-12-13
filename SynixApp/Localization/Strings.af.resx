@@ -6034,6 +6034,7 @@ Maak spasie vry of kies 'n ander stoorplek en probeer weer.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Die Steam-aanmelding is gekanselleer, afgekeur of die gemagtigde installasie kon nie bevestig word nie.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Meld aan by Steam met die rekening wat {0} besit.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Fout: AppID nie gevind nie, geen inskrywing nie, of SteamCMD het 'n fout aangemeld.</value>
   </data>
@@ -11896,11 +11897,11 @@ Hou op voordat jy lêers verander wat herlaai moet word. Moenie 'n bestaande wê
 As Spelers Kan Nie Aansluit
 Kontroleer uitgawe, spel / laaier weergawes, vereiste mods, en die werklike poort / protokol van die geselekteerde uitgawe. Vir 'n vroeë uitgang, kyk na die spellogboek vir ooreenkoms, hardloop tyd, geheue of afhanklikheid foute.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Gebruik game.mods GUID-inskrywings in die bediener JSON. Plaaslike -addons/-addonsDir toetsing is 'n aparte gasheer af, nie Steam werkswinkel ID installasie.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kritiese Opstelling Benodig:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kritiese Opstelling Benodig:
 
 1. Begin die bediener heeltemal vir sy aanvanklike opstart, sluit dit af, en konfigureer dan jou bediener instellings!
 
-2. Verander "serverConfig_Core.txt" om regiment opsies, spelmodusse en admin ID's aan te pas.
+2. Verander "serverconfig_default.txt" om regiment opsies, spelmodusse en admin ID's aan te pas.
 
 3. Amptelike dokumentasie: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix kon nie ’n onderwerp vind wat "{0}" bevat nie.
@@ -11910,13 +11911,13 @@ Probeer ’n korter frase of soek ’n verwante term soos Satisfactory, teken, M
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Artikel</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Lanseer opsies en eksterne skripte</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nie benodig nie</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kritiese Opstelling Benodig:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kritiese Opstelling Benodig:
 
-1. Inisieer die bediener een keer om 'Settings.xml' uit te voer, dan sluit dit af.
+1. Installeer die 64-bit .NET 6 hardloop tyd vir CryoFall, begin die bediener een keer, dan sluit dit af.
 
-2. Bewerk die XML dokument om spel bediener reëls en beskerming waardes aan te pas.
+2. Bewerk 'Data\SettingsServer.xml' om die bediener en sy operateurs te konfigureer.
 
-3. Amptelike dokumentasie: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Amptelike dokumentasie: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Huidige toestand gerapporteer deur die Synix masjien</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kritiese Opstelling Benodig:
 
@@ -12133,11 +12134,11 @@ Diagnose en skedulering
 Diagnostiese lees onlangse log en crash-verslag staar vir algemene Java, geheue, afhanklikheid, poort, wêreld, en tik tyd probleme. Geen gedetecteerde patroon is nie bewys dat die bediener gesond is nie. Prestasie maak die hulpbronmonitor oop; Die metings van CPU en RAM vervang nie die profiling van speltikke nie.
 
 Tabelle maak die bestaande herlaai- en onderhoudsinstellings van Synix oop. Kies die gewenste dae, tyd, speler waggedrag, rugsteun en opdatering opsies, dan hersien en stoor. Die werkruimte skep nie 'n tweede skeduleerder of verander jou skedule outomaties nie.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kritiese Opstelling Benodig:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kritiese Opstelling Benodig:
 
-1. Begin die bediener een keer om te genereer "ServerConfig.json", dan sluit dit af.
+1. Kyk na die poorte TCP en UDP in "SFS2X\config\server.xml".
 
-2. Aktualiseer die JSON lêer om klan reëls en eiland tipes te definieer.
+2. Synix begin die gebundelde Java-bediener deur 'SFS2X\oor-server.bat'.
 
 3. Amptelike dokumentasie: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hou enige netwerk toets smal toeganklik aan die spel se werklike poort en protok
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Vereis 'n verenigbare Metamod:Source en SourceMod bou vir hierdie bediener weergawe. Gecompileerde .smx plugins gaan in sinergie / byvoegings / bronmod / plugins; vertalings, gamedata en uitbreidings behou hul gedokumenteerde dopgehou.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader bediener mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Die ontwikkelaar dokumenteer multiplayer mod ondersteuning en 'n mod bestuurder. Build 41 en Build 42 mod is nie verwisselbaar nie; mod identifiseerders, afhanklikhede, laai volgorde en die toegewyde-bediener opstel moet ooreenstem met die geïnstalleerde build. Hersien onstabiele waarskuwings en ondersteun die wêreld voor veranderinge.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kritiese Opstelling Benodig:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kritiese Opstelling Benodig:
 
 1. Begin die bediener heeltemal vir sy aanvanklike opstart, sluit dit af, en konfigureer dan jou bediener instellings!
 
-2. Verander "Game.ini" om sektorreëls op te stel en toegangsbeheer veilig te maak.
+2. Kyk na 'DedicatedServerConfig.cfg' en verander die verstek wagwoord voor hosting.
 
 3. Amptelike dokumentasie: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Bediener mod pakkette</value></data>
@@ -14401,4 +14402,92 @@ Goedkeur slegs as dit jou gebruikernaam is.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Afstand toegang koppeling nie oor te dra. As jy afstand toegang gebruik, koppel die nuwe rekenaar met jou rekening by manager.synix.info na die herstel van Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ondersteuning vir bediener mods is nie vir hierdie weergawe geverifieer nie. Gaan die mod skrywer se toegewyde bediener instruksies voordat jy 'n gids kies.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod pakkette vir Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Sit versoenbare .pak lêers direk in die mods gids van die toegewyde bediener. Gebruik unieke lêernaam en hou die bediener en spelers op versoenbare weergawes.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installeer versoenbare builds van Metamod en CounterStrikeSharp onder game/csgo/addons. Volg die plugin skrywer se instruksies vir afhanklikhede en bediener herlaai.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server aanpassing pakkette</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Kies die ouer gids van die pakkieslys met --mods-dir en pas die pakkieslik-ID's na --enable-mods. Hersien die verenigbaarheid van die besparing voordat 'n pakkie geaktiveer word.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Die Steam instrument begin AceSquaredDedicated.exe direk. Hersien die bediener se eie instellings voordat jy 'n verbinding deel.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Die eerste lancering skep Server Config.ini. Stop die bediener om die relais en toegang instellings daar te verander. Kyk na die konsole vir jou aansluiting kode.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Hersien die verskafde StartServer.bat en jou bedienerinstellings voordat jy begin. Die laaier laai die uitgewer se aanlyndiensinstellings op.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Assetto Corsa EVO besit. Gebruik die verskafde bediener launcher om spore, motors, netwerkinstellings en sessie reëls te kies. Begin en stop sessies in die laaier.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Hersiening AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigureer die wagwoord, kapasiteit en administrateur Steam ID's voor hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lees die ontkenning van aanspreeklikheid wat by die bedienerlêers ingesluit is voordat jy begin. Hersien die bedienerinstellings en stoor die ligging voordat jy spelers uitnooi.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Gebruik die toegewyde bediener se eie instellings om toegang en netwerkbeheer te beheer. Kyk na sy konsole vir verbindingsbesonderhede.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Hersien Birthright\Saved\Config\WindowsServer\Game.ini vir bediener naam en beskrywing. Die bediener bestuur sy netwerkinstellings.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Na die eerste aanvang, stop die bediener. Konfigureer administrateurs en wêreldinstellings in BRICK_2\Saved\BrickServer.json. Hersien SERVER_SETTINGS.txt in dieselfde gids.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Skep 'n toegewyde bediener hosting token in jou Brickadia rekening. Hou dit privaat en gebruik 'n aparte token vir elke geval.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopie ServerSettingsExample.ini tot CURE2\Saved\Config\WindowsServer\ServerSettings.ini indien dit nie reeds bestaan nie. Gaan kaart rotasie, bots en outomatiese updates daar.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Hierdie profiel huisves 'n openbare CS2 bediener. Gee ruimte vir die volledige App 730 aflaai en skep 'n aparte Steam Game Server Login Token vir hierdie geval. Hou die teken privaat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installeer die 64-bit .NET 6 hardloop tyd vereis deur CryoFall. Stel Data\SettingsServer.xml op na die eerste laai.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installeer Node.js en hersien die verskaf start.bat voor die bekendstelling. Dit loop npm install gevolg deur npm start en laat 'n bevel venster oop by die uitgang. Stel settings.json in voor hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kyk na die toegewyde bediener-konfigurasie voordat jy spelers uitnooi. Die verstekverbinding gebruik UDP 7777 en 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Hersien die bediener ID, streek en gestoor instellings voor hosting. Verander die bediener ID as jy verskeie instansies gasheer.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Hersien die verskaf Start Dedicated Server.bat en konfigureer sy bekendstelling instellings voor gebruik. Moenie aanlyndienskennisgewings in die opstartargumente van Synix plaas nie.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Hersien duckoleon_content\config\ConfigTemplate.txt en konfigureer die bediener met behulp van die verskaf voorbeeld. Die spel bestuur sy eie netwerk instellings.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix gebruik die Synix wêreld in ServerData. Hersien ServerData\appsettings.json en die wêreld instellings in ServerData\Worlds\Synix voordat die bediener oopgemaak word vir spelers.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Hersien die bedienerinstellings en die ingeboude status API beskryf in README.md. Die status eindpunt gebruik poort 3000 standaard.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix begin die toegewyde GrappleServer met logging geaktiveer. Gebruik sy bedienerinstellings vir toegang en netwerk.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Die Steam vooraf ingestel begin Dropzone op Wetlands. Gebruik die verskaf bediener dokumentasie om die spel af, bot telling en wedstryd instellings te hersien.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Hersien ServerConfig.ini voordat jy begin. Synix begin die toegewyde ServerMap met die verskaf konfigurasie.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Gebruik Configs\server.example.ini as 'n verwysing vir die spel, Steam en navraag poorte. Bewerk jou eie bediener instellings voor hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Die eerste lancering skep server.yaml. Stop die bediener voordat die lêer te wysig. Gebruik server.example.yaml as 'n verwysing en hersien toegangsbeperkings en netwerkinstellings.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Gang Beasts besit. Hersien die naam, poort, wagwoord en openbare sigbaarheid in die verskafde bediener wrapper voor hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Hierdie profiel begin die gebundelde GoldSrc bediener met die zamnhlmp mod. Kyk na die mod instellings en geïnstalleerde kaarte voor hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Industrial Legion besit. Synix begin Warfare4Server met die Steam log opsie. Gebruik die toegewyde bedienerinstellings om toegang en netwerk te konfigureer.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Begin een keer, stop die bediener, dan wysig InfiniteRails_Data\config.txt. 'n Leë whitelist.txt laat almal toe om by te woon.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Dit begin met die EpicCity-kaart. Kyk na die luisterpoort, speler limiet en bediener naam voordat jy jou bediener deel.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Skep server-config.json met die gebundelde bediener bestuurder of die bediener s --init-config opsie. Hersien die konfigurasie voordat jy begin. Moenie gidsdiens credentials in die opstart argumente.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Volg die installasiegids onder Setup Instructions en hersien JsonData\ServerInfo.json voordat jy die gasheer huisves. Kyk na die .NET vereistes vir die Windows bou.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Hersiening KoA\Saved\Config\WindowsServer\GameExample.ini. Stel die sessie naam, stoor naam en private wagwoorde in Game.ini voor hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Legends of Aria Eternal besit. Konfigureer jou shard in die toegewyde bediener launcher. Gebruik die vuurpyl om die stuk te begin en te stop.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopieer server.rp-example.cfg of server.drift-example.cfg na server.cfg en wysig dit voordat jy begin. Die bediener gebruik die Steam relais.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Die verskafde DeathMatch-voorinstelling gebruik DM-Mars en die DedicatedServer2-konfigurasie-gids. Kyk na die Steam en spel poorte voor die begin.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Hierdie profiel vereis interaktiewe modus. Volg README_SERVER.txt vir DirectPlay en eenmalige AllSrv registrasie in interaktiewe modus. Stop enige Allegiance Windows diens eerste. Synix installeer of bestuur nie.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dit begin die 4v4 Hunt vooraf ingestel op Mansion. Hersien die streek en spel reëls teen die verskaf start_server.bat wanneer die opsies van die bekendstelling verander.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Die koplose bediener gebruik die poort van die verskaf Dedicated Server.bat as verstek. Hersien die bedienerinstellings voor hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix gebruik die Windows bediener uitvoerbare in die alfa aflaai. Hersien die bediener uitset en voltooi enige vereiste backend opstel voor hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Operation Valor besit. Konfigureer die bediener deur sy verskaf instellings. Hersien die geselekteerde spelmodus en netwerkinstellings voordat jy die spelers toelaat om te verbind.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Hersiening SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Sien Outerstellar_ServerOverrides_Help.txt vir die ondersteunde instellings.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Over The Top: WWI besit. Gaan ServerInfo.ini en ServerConfiguration.ini in die bediener lêers. Stel die netwerkinstellings en toegang daar voor die begin.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Past Fate besit. Hersien die toegewyde bedienerinstellings en netwerkkonfigurasie voor hosting. Die Windows begin opdrag kom van die Steam bediener instrument.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix begin die Windows binêre genoem in StartServer.bat. Hersien RemSurvival\Saved\Config\WindowsServer na die eerste run.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Berei Renown_Combat\Saved\Config\WindowsServer\Engine.ini voor met die uitgewer se toegewyde bediener EpicOnlineServices instellings eerste. Hou daardie waardes privaat. Kyk na die afsonderlike baken en RCON poorte.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installeer die x64 .NET 8 hardloop tyd. In config.json stel AutoStartWorldName in 'n bestaande wêreld of stel AutoCreateAndLoadWorld in. Hou 'n rugsteun voordat die wêreld verander.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix begin die koplose bediener. Hersien die spelinstellings voordat jy sy adres deel.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Gebruik die verskafde bediener launcher om die sessie te konfigureer en die bediener te begin. Stop die sessie in die laaier voordat jy dit sluit.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Bewerk server.cfg voordat jy begin. Kyk Readme-Server.txt vir bedienerlimiete en die lêers onder ServerConfig vir spelinstellings.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lees SERVER_HOSTING_AGREEMENT.txt voor die hosting. Die toegewyde bediener gebruik die basis spel Steam ID wanneer dit begin.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix begin dedicated_server.exe direk. Kyk na die bedienerkonsole en spelinstellings voordat jy verbindingsbesonderhede deel.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Die bediener begin in gemeenskap af. Kyk na die game_server_config JSON-lêers in Bin.Release.Dedicated vir die sessie wat jy beplan om uit te voer.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Hersien die bediener konfigurasie en stoor ligging na die eerste bekendstelling. Maak 'n aparte rugsteun van eksterne stoor data as dit buite die installasie gids is.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Gaan die ingesluit serverconfig.txt voor hosting. Kyk na die spel, lêer oordrag en Steam navraag poorte in daardie lêer.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Die eerste begin skep Configs\WorldConfig.ini. Wag vir die inisieering te voltooi, stop die bediener, dan wysig dat lêer voor hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Starbound besit. Begin een keer, stop, dan hersien storage\starbound_server.config. Stel toegangsbeperkings en speler rekeninge daar voor die deel van die bediener.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste skep 'n verstek wêreld op die eerste begin. Gebruik die verbindingsskakel met die gekoppelde sertifikaat van die bedienerkonsole. Plaaslike gebruikers kan die verbindingswagwoord sien as jy dit in die opsies vir opstart insluit.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Die verskaf launch.bat oproepe vir bediener af en spel af. Voltooi beide oproepe in die bediener venster. Sluit die venster nadat die bediener vertrek het.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Hersiening options.ini in Community-Server-Build. Die verskafde bediener luister op TCP-poort 58778. Deel verbindingsgegewens net met betroubare spelers.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Hersien die wêreldinstellings in settings.json voordat jy begin. Synix hou die geïnstalleerde wêreld instellings wanneer jy die bediener naam, wagwoord, poort of speler limiet verander.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigureer die sone met behulp van die verskafde bediener gereedskap. Hersien toegangsinstellings en netwerkvereistes voordat die sone gedeel word.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Begin een keer, dan stop. Volg SNM2020\Content\Docs\Dedicated-Server-README.txt om Saved\Config\WindowsServer\Game.ini voor te berei. Stel die eienaar Steam ID en gebruik 'n toegelate bediener naam.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Kies 'n stoor slot en kaart in dedicated_server_config.json voor hosting. Hersien die rugsteun en planeet instellings in dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Hersien die bedienerinstellings en roete na die eerste begin. Die Steam-instrument begin die Windows-bediener onder TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Die verstek sigbaarheid is LAN. Hersien server.cfg na die eerste bekendstelling en stel 'n wagwoord in voordat jy internetspelers toelaat.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Die gebundelde Windows-skieter benodig PowerShell. Hersien README.en.md en konfigureer die omgewing voor hosting. Die example.env-lêer is net 'n verwysing.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix begin die toegewyde bediener met die Steam bediener en log opsies. Gaan die bediener log vir jou verbinding besonderhede.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix begin die gebundelde TTT mod in die konsole af. Hersien ttt\server.cfg en die kaart rotasie voor hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Hersien README_server.txt voordat jy aanbied. Navraag poort = Speletjie poort + 1. Laat albei vry vir elke geval.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Teken in op Steam met 'n rekening wat Ultimate Poker besit. Konfigureer jou tafel en toegang instellings in UP Server. Bevestig die verbindingsbesonderhede in sy venster voordat jy spelers uitnooi.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Hou dieselfde rugsteun pad en scenario tussen herlaai. Hersien die verskafde README vir Steam herverdeelbare vereistes. Spel verkeer gebruik Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Gaan die bediener log en spel instellings na die eerste bekendstelling. Konfigureer toegang in die spel s bediener lêers.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Hierdie profiel gebruik die Windows Vengeance Reboot uitvoerbare van die toegewyde bediener hulpmiddel. Hersien bedienerinstellings voor hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Bewerk playlist.txt en hersien manual.txt voor hosting. Die verstek Steam laai vooraf stel bots in staat stel.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Kyk na die geïnstalleerde serverprefs lêers en kies die wêreld in die bediener console. Gebruik dieselfde bediener voorkeure vir latere opstart.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Gebruik die verskaf WildOmissionServerConfigurator.exe om die toegewyde bediener te konfigureer voordat dit in Synix begin.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Gebruik die toegewyde bediener venster om 'n wêreld te kies en op te stel. Bevestig die netwerkinstellings vir die gekies wêreld voordat jy dit deel.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Hersien die instellings en toegang opsies wat deur Zector7Server verskaf word voordat jy jou verbindingsbesonderhede deel.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Dit is die GoldSrc-uitgawe. Hersien zp\server.cfg voordat jy begin en gebruik kaarte wat onder zp\maps geïnstalleer is.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Hersiening ZSGO\Content\DedicatedServer\ServerConfig.json. Gebruik verskillende waardes vir die spel en Steam navraag poorte.</value></data>
 </root>

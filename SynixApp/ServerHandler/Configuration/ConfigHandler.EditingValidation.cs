@@ -22,7 +22,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 {
 	public static partial class ConfigHandler
 	{
-		private static string BuildUpdatedText(
+		internal static string BuildUpdatedText(
 			string originalText,
 			IReadOnlyCollection<ConfigLine> data,
 			ConfigFormat format)

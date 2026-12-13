@@ -6034,6 +6034,7 @@ Zgjidhni hapësirë ose zgjidhni një vend tjetër të ruajtjes, pastaj provoni 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login është anuluar, refuzuar ose instalimi i vërtetuar nuk mund të verifikohet.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Shkruani në Steam me një llogari që ka {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam gabim: AppID nuk u gjet, asnjë abonim ose SteamCMD raportoi një dështim.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ndaloni para se të ndryshoni skedarët që kërkojnë rifillim. Mos zëvendëso
 Nëse lojtarët nuk mund të bashkohen
 Kontrolloni edicionin, versionet e loading game/loader, modet e nevojshme dhe portin/protokollimin aktual të edicionit të zgjedhur. Për një dalje të hershme, kontrolloni regjistrimin e lojës për gabime të marrëveshjes, kohës së drejtimit, kujtesës ose varësisë.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Përdorni game.mods hyrje GUID në server JSON. Testimi lokal -addons/-addonsDir është një mënyrë e veçantë e pritjes, jo instalimi Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kërkohet SETU kritike:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kërkohet SETU kritike:
 
 1. Filloni serverin plotësisht për fillimin e tij fillestar, mbyllni atë, dhe pastaj konfiguroni cilësimet e serverit tuaj!
 
-2. Modifikoni "serverConfig_Core.txt" për të rregulluar opsionet e regjimit, modet e lojës dhe ID-të administratorit.
+2. Modifikoni "serverconfig_default.txt" për të rregulluar opsionet e regjimit, modet e lojës dhe ID-të administratorit.
 
 3. Dokumentacioni zyrtar: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix nuk mund të gjejë një temë që përmban "{0}".
@@ -11910,13 +11911,13 @@ Provoni një frazë më të shkurtër ose kërkoni një term të lidhur si Satis
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKOLI</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Zbuloni opsionet dhe skriptet e jashtme</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nuk është e nevojshme</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kërkohet SETU kritike:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kërkohet SETU kritike:
 
-1. Initializoni serverin një herë për të nxjerrë 'Settings.xml', pastaj ta mbyllni atë.
+1. Instalo 64-bit .NET 6 runtime për CryoFall, filloni serverin një herë, pastaj mbyllni atë.
 
-2. Editoni dokumentin XML për të personalizuar rregullat e serverit të lojës dhe vlerat e mbrojtjes.
+2. Edit 'Data\SettingsServer.xml' për të konfiguruar serverin dhe operatorët e tij.
 
-3. Dokumentacioni zyrtar: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dokumentacioni zyrtar: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Shteti aktual i raportuar nga motori Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kërkohet SETU kritike:
 
@@ -12133,11 +12134,11 @@ Diagnoza dhe planifikimi
 Diagnostika lexon log e fundit dhe crash-report bishti për të përbashkët Java, kujtesë, varësi, portë, botë, dhe tick-time probleme. Asnjë model i zbuluar nuk është provë se serveri është i shëndetshëm. Performanca hap monitorin e burimeve; CPU dhe RAM Matjet nuk janë një zëvendësim për profilin e lojërave.
 
 Planifikimi hap rregullimet ekzistuese të rinisjes dhe mirëmbajtjes së Synix. Zgjidh ditët e dëshiruara, kohën, sjelljen e pritjes së lojtarit, backup dhe opsionet e rifreskimit, pastaj shiko dhe ruaj. Hapësira e punës nuk krijon një planifikues të dytë apo nuk ndryshon planifikimin tuaj automatikisht.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kërkohet SETU kritike:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kërkohet SETU kritike:
 
-1. Filloni serverin një herë për të gjeneruar 'ServerConfig.json', pastaj mbyllni atë.
+1. Kontrolloni portet TCP dhe UDP në 'SFS2X\config\server.xml'.
 
-2. Aktualoni skedarin JSON për të përcaktuar rregullat e klanit dhe llojet e ishujve.
+2. Synix fillon serverin Java të mbledhur përmes 'SFS2X\oor-server.bat'.
 
 3. Dokumentacioni zyrtar: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Mbani çdo test të rrjetit të kufizuar në portin dhe protokollin e vërtetë 
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kërkon një ndërtim të pajtueshëm Metamod:Source dhe SourceMod për këtë version server. Plugins .smx të kompiliuar shkojnë në synergy/addons/sourcemod/plugins; Përkthimet e shoqëruara, të dhënat e lojërave dhe zgjatjet mbajnë dosjet e tyre të dokumentuara.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Modifikime serveri për Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Zhvilluesi dokumenton mbështetjen e mod multiplayer dhe një menaxher mod. Modet e ndërtimit 41 dhe Build 42 nuk janë të ndërrueshme; identifikatorët mod, varësitë, rendin e ngarkesës dhe konfigurimi i serverit të dedikuar duhet të bashkohen me ndërtimin e instaluar. Shqyrto paralajmërimet e paqëndrueshme dhe mbështet botën para ndryshimeve.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kërkohet SETU kritike:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kërkohet SETU kritike:
 
 1. Filloni serverin plotësisht për fillimin e tij fillestar, mbyllni atë, dhe pastaj konfiguroni cilësimet e serverit tuaj!
 
-2. Ndryshimi i "Game.ini" për të vendosur rregullat e sektorit dhe kontrollet e sigurta të qasjes.
+2. Shikoni 'DedicatedServerConfig.cfg' dhe ndryshoni fjalëkalimin e paracaktuar para se të pritni.
 
 3. Dokumentacioni zyrtar: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Paketat mod server</value></data>
@@ -14401,4 +14402,92 @@ Mirato vetëm nëse kjo është emri juaj i përdoruesit.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Pajërimi i qasjes nga larg nuk transferohet. Nëse përdorni qasje të largët, lidhni kompjuterin e ri me llogarinë tuaj në manager.synix.info pas restaurimit të Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Mbështetja për modet e serverit nuk është verifikuar për këtë version. Kontrolloni udhëzimet e serverit të dedikuar të autorit të modit para se të zgjidhni një dosje.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paketat mod për Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Vendosni skedarët .pak të pajtueshëm drejtpërdrejt në dosjen mods të serverit të dedikuar. Përdorni emra unike të skedarëve dhe mbani serverin dhe lojtarët në versionet e pajtueshme.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installoni ndërtime të pajtueshme të Metamod dhe CounterStrikeSharp nën game/csgo/addons. Ndiqni udhëzimet e autorit të shfletuesit për varësi dhe rifillimin e serverit.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Paketat e modifikimit të serverit</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Zgjidhni adresarin prindër të dosjeve të paketës me --mods-dir dhe jepni ID-të të manifestit të paketës në --enable-mods. Kontrolloni përputhshmërinë e ruajtjes para se të aktivizoni paketimin.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Mjet Steam fillon AceSquaredDedicated.exe drejtpërdrejt. Shikoni cilësimet e serverit para se të ndani një lidhje.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Lansimi i parë krijon Server Config.ini. Ndaloni serverin për të ndryshuar rregullat e relajes dhe qasjes atje. Kontrollo konsolën për kodin tuaj të bashkimit.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Shikoni StartServer.bat të ofruar dhe cilësimet e serverit tuaj para se të filloni. Luncheri ngarkon cilësimet e shërbimit në internet të botuesit.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Assetto Corsa EVO. Përdorni lancerin e ofruar të serverit për të zgjedhur gjurmë, makina, cilësimet e rrjetit dhe rregullat e sesionit. Sesione të nisur dhe të ndaluar në lansim.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Shqyrtimi AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfiguroni fjalëkalimin, kapacitetin dhe ID-t e administratorit Steam para se të pritni.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lexoni deklaratën e përjashtimit të përgjegjësisë të përfshira me skedarët e serverit para se të filloni. Shikoni konfigurimet e serverit dhe ruajeni vendndodhjen para se të ftonit lojtarët.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Përdorni cilësimet e serverit të dedikuar për të kontrolluar qasjen dhe rrjetin. Kontrolloni konsolën për detaje të lidhjes.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Shikoni Birthright\Saved\Config\WindowsServer\Game.ini për emrin dhe përshkrimin e serverit. Serveri menaxhon cilësimet e rrjetit.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Pas fillimit të parë, ndaloni serverin. Konfiguroni administratorët dhe cilësimet e botës në BRICK_2\Saved\BrickServer.json. Shikoni SERVER_SETTINGS.txt në të njëjtën dosje.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Të gjeneroni një token të përkushtuar server hosting në llogarinë tuaj Brickadia. Mbajeni atë privat dhe përdorni një token të veçantë për secilën rast.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopje ServerSettingsExample.ini deri në CURE2\Saved\Config\WindowsServer\ServerSettings.ini nëse nuk ekziston tashmë. Shikoni rotacionin e hartave, bots dhe përditësimet automatike atje.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Ky profil ka një server publik CS2. Lejoni hapësirë për shkarkimin e plotë App 730 dhe krijoni një Steam Game Server Login Token të veçantë për këtë rast. Mbani tokenin privat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Instalojeni kohën e drejtimit 64-bit .NET 6 të kërkuar nga CryoFall. Konfiguroni Data\SettingsServer.xml pas nisjes së parë.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instalo Node.js dhe rishiko start.bat të ofruar para nisjes. Ajo drejton npm install ndjekur nga npm start dhe lë një dritare komandash të hapur në dalje. Konfiguroni settings.json para pritjes.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kontrolloni konfigurimin e serverit të dedikuar para se të ftonit lojtarët. Lidhja e domosdoshme përdor UDP 7777 dhe 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Shikoni ID-n e serverit, rajonin dhe cilësimet e ruajtura para se të pritni. Ndryshoni ID-n e serverit nëse pritni shumë raste.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Përcjellni Start Dedicated Server.bat të furnizuar dhe konfiguroni konfigurimet e saj të nisjes para përdorimit. Mos vendosni identifikimet e shërbimit në internet në argumentet e fillimit të Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Shikoni duckoleon_content\config\ConfigTemplate.txt dhe konfiguroni serverin duke përdorur shembullin e ofruar. Loja menaxhon rregullat e saj të rrjetit.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix përdor botën Synix në ServerData. Shikoni ServerData\appsettings.json dhe cilësimet e botës në ServerData\Worlds\Synix para se të hapni serverin për lojtarët.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Përcjellni konfigurimet e serverit dhe statusin e integruar API të përshkruar në README.md. Pjesa përfundimtare e statusit përdor portin 3000 si default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix fillon GrappleServer të dedikuar me logging aktivizuar. Përdorni cilësimet e serverit për qasje dhe rrjet.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam preset fillon Dropzone në Wetlands. Përdorni dokumentacionin e ofruar të serverit për të rishikuar mënyrën e lojës, numrin e botëve dhe cilësimet e ndeshjes.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Shikoni ServerConfig.ini para se të filloni. Synix lancon ServerMap të dedikuar me konfigurimin e ofruar.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Përdorni Configs\server.example.ini si referencë për lojën, Steam dhe portet e pyetjeve. Editojeni cilësimet tuaja të serverit para se të pritni.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Lansimi i parë krijon server.yaml. Ndaloni serverin para se të editojnë skedarën. Përdorni server.example.yaml si referencë dhe rishikojeni kufizimet e qasjes dhe cilësimet e rrjetit.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Gang Beasts. Shikoni emrin, portin, fjalëkalimin dhe dukshmërinë publike në paketën e ofruar të serverit para se të pritni.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ky profil fillon serverin GoldSrc me modin zamnhlmp. Kontrolloni cilësimet e mod dhe hartat e instaluar para se të pritni.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Industrial Legion. Synix fillon Warfare4Server me opsionin Steam log. Përdorni cilësimet e serverit të dedikuar për të konfiguruar qasjen dhe rrjetin.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Filloni një herë, ndaloni serverin, pastaj redaktoni InfiniteRails_Data\config.txt. Një whitelist.txt bosh lejon të gjithë të bashkohen.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Kjo fillon me hartë EpicCity. Shikoni portin e dëgjimit, limitin e lojtarit dhe emrin e serverit para se të ndani serverin tuaj.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Krijoni server-config.json me menaxherin e serverit të mbledhur ose opsionin server s --init-config. Përcjelloni konfigurimin para se të filloni. Mos vendosni identifikimet e shërbimit të katalogit në argumentet e fillimit.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Ndiqni udhëzuesin e instalimit nën Setup Instructions dhe rishikojeni JsonData\ServerInfo.json para se të pritni. Kontrolloni kërkesat .NET për ndërtimin Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Shqyrtimi KoA\Saved\Config\WindowsServer\GameExample.ini. Vendosni emrin e sesionit, mbani emrin dhe fjalëkalimet private në Game.ini para se të pritni.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Legends of Aria Eternal. Konfiguroni shard tuaj në server të dedikuar lancer. Përdorni lançatorin për të filluar dhe ndaluar copëtimin.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopjoni server.rp-example.cfg ose server.drift-example.cfg në server.cfg dhe redaktoni para se të filloni. Serveri përdor transmetimin Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch preset e ofruar përdor DM-Mars dhe katalogin e konfigurimit DedicatedServer2. Shikoni Steam dhe portet e lojës para se të filloni.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ky profil kërkon një mënyrë interaktive. Ndiqni README_SERVER.txt për regjistrimin DirectPlay dhe AllSrv një herë në mënyrën interaktive. Ndaloni çdo shërbim Allegiance Windows së pari. Synix nuk instalon ose menaxhon shërbimin.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Kjo fillon 4v4 Hunt preset në Mansion. Përcjellni rregullat e rajonit dhe lojës kundër start_server.bat të ofruar kur ndryshoni opsionet e nisjes.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Serveri pa kokë përdor portin nga Dedicated Server.bat i furnizuar si domosdoshmëri. Shikoni cilësimet e serverit para se të pritni.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix përdor serverin Windows në shkarkimin alfa. Shikoni prodhimin e serverit dhe përfundoni çdo konfigurim të nevojshëm të backend përpara se të pritni.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Operation Valor. Konfiguroni serverin përmes cilësimeve të ofruara. Përcjellni modin e zgjedhur të lojës dhe cilësimet e rrjetit para se të lejoheni lojtarët të lidheni.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Shqyrtimi SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Shih Outerstellar_ServerOverrides_Help.txt për cilësimet e mbështetura.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Over The Top: WWI. Shikoni ServerInfo.ini dhe ServerConfiguration.ini në skedarët e serverit. Konfiguroni konfigurimet e rrjetit dhe qasjeni atje para se të filloni.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Past Fate. Shikoni cilësimet e serverit të dedikuar dhe konfigurimin e rrjetit para se të pritni. Komanda e nisjes së Windows vjen nga mjeti i serverit Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lancon binarin Windows të emëruar në StartServer.bat. Revizoni RemSurvival\Saved\Config\WindowsServer pas vrapimit të parë.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Përgatiteni Renown_Combat\Saved\Config\WindowsServer\Engine.ini me vendimet e serverit të dedikuar EpicOnlineServices të publikuesit së pari. Mbani këto vlera private. Kontrolloni dritaret e veçanta dhe portet RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instalo x64 .NET 8 runtime. Në config.json, vendosni AutoStartWorldName në një botë ekzistuese ose konfiguroni AutoCreateAndLoadWorld. Mbani një rezervë para se të ndryshoni botë.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix fillon serverin pa kokë. Përcjellni rregullat e lojës para se të ndani adresën e saj.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Përdorni lancerin e ofruar të serverit për të konfiguruar sesionin dhe nisjen e serverit. Ndalo sesionin në lançador para se ta mbyllësh.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg para se të fillojë. Shikoni Readme-Server.txt për kufijtë e serverit dhe skedarët nën ServerConfig për cilësimet e lojës.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lexoni SERVER_HOSTING_AGREEMENT.txt para se të pritni. Serveri i dedikuar përdor ID-n e lojës Steam kur fillon.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix fillon dedicated_server.exe drejtpërdrejt. Përcjellni konfigurimet e konsolës së serverit dhe lojrave para se të ndani detajet e lidhjes.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serveri fillon në modin e komunitetit. Shikoni dosjet game_server_config JSON në Bin.Release.Dedicated për sesionin që planifikoni të drejtoheni.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Shqyrto konfigurimin e serverit dhe ruaji vendndodhjen pas nisjes së parë. Përmbajtja e të dhënave të ruajtjes së jashtme në mënyrë të veçantë nëse është jashtë direktoriut të instalimit.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Shikoni serverconfig.txt të përfshira para se të pritni. Kontrolloni lojën, transferimin e skedarëve dhe portet Steam të pyetjeve në atë skedar.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Fillimi i parë krijon Configs\WorldConfig.ini. Prisni që fillimi të përfundojë, ndaloni serverin, pastaj editojeni atë skedar para se të pritni.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Starbound. Filloni një herë, ndaloni, pastaj rishikoni storage\starbound_server.config. Vendosni kufizimet e qasjes dhe llogaritë e lojtarit atje para se të ndani serverin.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste krijon një botë të domosdoshme në fillim. Përdorni lidhjen e lidhjes me certifikatën e fiksuar nga konsolla e serverit. Përdoruesit lokalë mund të shohin fjalëkalimin e lidhjes nëse e përfshijnë atë në opsionet e fillimit.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat ofruar këshilla për server mode dhe lojë mode. Plotësoni të dyja kërkesat në dritaren e serverit. Mbylje dritaren pasi të dalë server.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Shqyrtimi options.ini në Community-Server-Build. Serveri i furnizuar dëgjon në portin TCP 58778. Shpërndajeni detajet e lidhjes vetëm me lojtarët e besuar.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Shikoni ambientet e botës në settings.json para se të filloni. Synix mban cilësimet e mundës së instaluar kur ndryshoni emrin e serverit, fjalëkalimin, portin ose limitin e lojtarit.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfiguroni zonën duke përdorur mjetet e ofruara të serverit. Përcjellni rregullat e qasjes dhe kërkesat e rrjetit para ndarjes së zonës.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Filloni një herë, pastaj ndaloni. Ndiqni SNM2020\Content\Docs\Dedicated-Server-README.txt për të përgatitur Saved\Config\WindowsServer\Game.ini. Vendosni identifikimin e pronarit Steam dhe përdorni një emër të lejuar të serverit.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Zgjidhni një vend rezervimi dhe hartë në dedicated_server_config.json para se të pritni. Shqyrto backup dhe planetet në dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Përsëritni cilësimet e serverit dhe rrugën pas fillimit të parë. Mjet Steam lancon serverin Windows nën TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Shikimi i domosdoshëm është LAN. Shikoni server.cfg pas nisjes së parë dhe vendosni një fjalëkalim para se të lejoheni lojtarët e internetit.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Lëvizës Windows i detyruar kërkon PowerShell. Shikoni README.en.md dhe konfiguroni mjedisin para se të pritni. Dosja example.env është vetëm për referencë.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix fillon serverin e dedikuar me Steam server dhe log opsione. Shikoni regjistrimin e serverit për detajet e lidhjes.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix fillon mod TTT në modin e konsolës. Shikoni ttt\server.cfg dhe rrotullimin e hartës para se të pritni.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Shikoni README_server.txt para se të pritni. Porti i pyetjes = Porti i lojërave + 1. Lëre të dyja të lirë për secilin rast.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Shkruani në Steam me një llogari që ka Ultimate Poker. Konfiguroni tabelën tuaj dhe cilësimet e qasjes në UP Server. Kontrollo detajet e lidhjes në dritarën e tij para se të fton lojtarët.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Mbajeni të njëjtën rrugë të ruajtjes dhe skenarin midis rifillimit. Përcjellni kërkesat e README të ofruara për Steam të shpërndara. Trafiku i lojërave përdor Steam relaj.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Shikoni regjistrimin e serverit dhe cilësimet e lojës pas nisjes së parë. Konfiguroni qasjen në skedarët e serverit të lojës.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ky profil përdor Windows Vengeance Reboot ekzekutues nga mjeti server i dedikuar. Shikoni cilësimet e serverit para se të pritni.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edit playlist.txt dhe rishikoje manual.txt para se të strehojë. Vendosja e paracaktuar e fillimit Steam mundëson bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Shikoni skedarët e instaluar serverprefs dhe zgjidhni botën në konsolën e serverit. Përdorni të njëjtat preferenca të serverit për fillimet e mëvonshme.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Përdorni WildOmissionServerConfigurator.exe të ofruar për të konfiguruar serverin e dedikuar para se ta nisni atë në Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Përdorni dritaren e serverit të dedikuar për të zgjedhur dhe konfiguruar një botë. Kontrollo setimet e rrjetit për botën e zgjedhur para se ta ndash.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Shikoni cilësimet dhe opsionet e qasjes të ofruara nga Zector7Server para se të ndani detajet e lidhjes suaj.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Kjo është edicioni GoldSrc. Përcjellni zp\server.cfg para nisjes dhe përdorni harta të instaluar nën zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Shqyrtimi ZSGO\Content\DedicatedServer\ServerConfig.json. Përdorni vlera të ndryshme për lojën dhe portet Steam pyetje.</value></data>
 </root>

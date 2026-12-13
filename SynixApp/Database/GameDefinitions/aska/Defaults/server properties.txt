@@ -1,0 +1,62 @@
+
+
+//save id is what comes after "savegame_" on a save file and can be
+//provided to make the server load that save, the save file will be
+//searched in the "server" folder next to the normal game save folders,
+//in this case the session display name, seed and other new session
+//customization will be ignored, moreover, when creating a new save the
+//save id will be filled in by the server once the session opens so to be able to
+//seamlessly load this save again after the first time
+save id =
+
+//display name is the name the session displays in the session list for new saves,
+//for old saves it will take the name from the save itself
+display name = {ServerName}
+
+//override for the host name that is displayed in the session list
+//if left blank it will use what would normally be used when hosting from this machine
+server name = {ServerName}
+
+//the seed of the new save
+seed =
+
+//the password this session will have
+password ={Password}
+
+//the port that clients will connect to for gameplay
+steam game port = {Port}
+
+//the port that will manage server browser related duties and info
+//pings from clients.
+steam query port = {QueryPort}
+
+//the token needed for an authentication without a Steam client
+//should come from https://steamcommunity.com/dev/managegameservers
+//for the Aska game app (id: 1898300)
+authentication token =
+
+//the region to open this session on
+//possible options: default, asia, japan, europe, south america, south korea
+//usa east, usa west, australia, canada east, hong kong, india, turkey,
+//united arab emirates, usa south central, south africa
+//leave default to ping the best region
+region = default
+
+//if set to true when the session is open, the world is also updating, even
+//without players, if set to false, the world loads when the first player joins
+//and the world unloads when the last player leaves
+keep server world alive = false
+
+//the style in which the server should save, possible options: every morning
+//disabled, every 5 minutes, every 10 minutes, every 15 minutes, every 20 minutes
+autosave style = every morning
+
+//set to normal for the standard way of playing or to custom to be able to
+//customize certain aspects of gameplay
+mode = normal
+//the  path to a customization preset made through the game client
+//these files originally appear in the "WorldCustomizationPresets" folder
+//next to the normal game save folders, this path can be absolute or relative to the
+//executable (or batch file) that you've opened the server through
+//don't use the Enter or the "=" characters in this path
+custom game preset path =

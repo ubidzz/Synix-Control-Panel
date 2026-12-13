@@ -6034,6 +6034,7 @@ Jëfleen alal walla tànn yeneen bérab ngir sàmm, ba noppi seetleen léegi.</v
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam ñaawtéef bi ñu dëddu, bañ ko nangu, walla ñaawtéef gi ñu bindul mënul a wóor.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Di dugg ci Steam ak ab kont bu am {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Fàll: AppID du gis, amul abonnement, walla SteamCMD yégle na benn wàllu.</value>
   </data>
@@ -11896,11 +11897,11 @@ Jëfleen bu ngeen di soppi fayl yu war a tàmbalee. Buleen sosu àddina si am ci
 SÃ© bu ñu mënul a jokkoo
 Jëfandikukat gi, version yi / loader yi, mod yi ñu waral, ak port/protocol gi ñu tànn. ngir génn bu yàgg, seetlu diiwaanug jokkoo bi ngir am ay wàll yu àndal, jamonoy jëfandikoo, fàttaliku, walla xarit.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Jëfandikoo game.mods GUID yi ci Server JSON. Jëfandikukat -addons/-addonsDir ci lokal mooy njël gu nekk, du Jëfandikukat Jëfandikukat Jëfandikukat Steam.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
 
 1. Jëfalu sunuy jëfandikukat bu tollu ngir mu tàmbalee, dëddu ko, ba noppi sàmm sa jëfandikukat bi!
 
-2. Jëfalu "serverConfig_Core.txt" ngir soppi jëfandikoy regiment bi, mod yi, ak ID admin yi.
+2. Jëfalu "serverconfig_default.txt" ngir soppi jëfandikoy regiment bi, mod yi, ak ID admin yi.
 
 3. Xët yi ci wàll gi: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix mënul a gis benn téme "{0}".
@@ -11910,13 +11911,13 @@ Jëfleen baat bu gàtt, walla seetlu baat bu ànd ak loolu ni Satisfactory, toke
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTICLE</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Jëfandikukat yi ak xët yi nekk ci njaay</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Jëfandikukat</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
 
-1. Jëfalu serwer bi benn yoon ngir génne 'Settings.xml', ba noppi dëddu ko.
+1. Jëfalu 64-bit .NET 6 ngir CryoFall, tàmbalee Server bi benn yoon, ba noppi tëj ko.
 
-2. Jëfandikukat XML yi, ngir soppi njàmbaar yi ak jëfandikukat yi.
+2. Jëfandikoo 'Data\SettingsServer.xml' ngir sàmm bi ak ay jëfandikukatam.
 
-3. Xët yi ci wàll gi: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Xët yi ci wàll gi: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Xët yi lëkkalook wii Synix motore bi</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
 
@@ -12133,11 +12134,11 @@ Diagnostics and schedules
 Diagnostics dafay jàng log yu mujj yi ak xibaar yi jëm ci jàmbaari Java, mémoire, dépendance, port, monde, ak tick-time. Ku gisul benn misaal du firndeel ne server bi wér na. Jëfekaay bi dafay ubbi sàmmukaay bi; Jëfandikoo yi ñuy wax CPU ak RAM duñu wuutal xët yi jëm ci xar-kanam.
 
 Jëfandikukat Schedules dafay ubbi settings yi am ci Synix yu ñuy wax restart and maintenance. Tànnal bés yi nga bëgg, waxtu wi nga bëgg, jëfandikukat bi di xaar, backup, ak options update, ba noppi seetlu te musal. Jëfandikukat bii du sàkk benn nataal bu ñaareel walla soppi sa téere bi ci boppam.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
 
-1. Jëfleen xaalis bi benn yoon ngir génne "ServerConfig.json", ba noppi dëddu ko.
+1. Xët yi ci wàll gi ci TCP ak UDP ci "SFS2X\config\server.xml".
 
-2. Jëfalu fayl bi ci JSON ngir defal yoon yi ci njiit yi ak type yi ci géej yi.
+2. Synix dafa tàmbalee serwer Java ci 'SFS2X\oor-server.bat'.
 
 3. Xët yi ci wàll gi: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tedd a tef ci network test ci game's real port and protocol. Faay faay diiwal ak
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Jëfandikukat yi war nañu a jëfandikoo Metamod:Source ak SourceMod. Plugins .smx yi ñu sàkk di dugg ci synergy/addons/source mod/plugins; Yëfandikukat yi àndal ak làkk yi, xët yi ñuy jëfandikoo ak àddukaay yi di sàmm seeni fayl yu nekk ci wàll gi.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Wàll bi dafay def ay téere yu bare yi ak am njàmbaar. Build 41 ak Build 42 mod yi, duñu dëppoo; Xët yi ci wàll gi: Mod identifiers, dependences, load order and dedicated-server setup must match the installed build. Jëfleen ay xeex yu amul njariñ, te dëddu àddina si, ba bañ a dellu.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Jëfandikukat wu ràññiku:
 
 1. Jëfalu sunuy jëfandikukat bu tollu ngir mu tàmbalee, dëddu ko, ba noppi sàmm sa jëfandikukat bi!
 
-2. Déggal "Game.ini" ngir sàkk yoon yi ci wàllu àdduna bi te séyéef àdduna yi.
+2. Jëfleen "DedicatedServerConfig.cfg" te di soppi njariñ gi ñuy sàkk ba noppi.
 
 3. Xët yi ci wàll gi: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod yi</value></data>
@@ -14401,4 +14402,92 @@ Jëfalu rekk su loolu mooy sa tur.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Jëfandikukaay bu nekk ci wàll gi, du jële. Bu nga jëfandikoo àddukaay bu sore, booleal xarit bii ak sa kont ci manager.synix.info gannaaw bi nga jële Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Xët yii ci suuf am nañ ab lëkkalekaay bu baax. Xët yi lëkkalook wii ci wàllukaay bi:</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paak yu mod yi ngir Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Daal fayl yi mat .pak ci pàppal bi ci mods ci serwer bi. Jëfandikoo ay tudde fayl yu yàgg, te sàmm sunu Server ak ay jokkat yi ci version yu mat.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Faay faay ci faay ci Metamod ak CounterStrikeSharp ci game/csgo/addons. Sàmmeen li bindug plugin bi wax ci mbirum dependences ak rebootukaay bi.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Xët yi ci wàll gi</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Sëriñ bi di jël bataaxal gi ci wàllukaay yi ci wàllukukaay bi ci --mods-dir te di joxe ay ID ci wàllukuwaay bi ci wàllukk bi ci --enable-mods. Jëfandikoo ko ngir jàppee coobareem bi ñu sàkk bi.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Jëfandikukat Steam dafa tàmbalee AceSquaredDedicated.exe. Jëfandikukat yi ñu sàkk ci sunuy jëfandikukat yu nekk ci sunuy jëfekaay yi, bi nga xeex.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ñi jëkk a tàmbalee di sàkk Server Config.ini. Jëfleen xaalis bi, ngir mu soppi relay, te mu dugg fa. Xamal sa code ci konsole bi.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Xamlu ci StartServer.bat bi ñu leen di jox ak setigukaay bi ci sunu jëfandikukat bi, bi nga bañ a tàmbalee. Jëfandikukat bi dafa fexe ay bataaxal yu liggéey gi ci Internet.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Assetto Corsa EVO. Jëfalu jëfandikoo serwer bu ñu leen di jox ngir tànn ay track, oto, setitukaay bi ak yoon yi ñuy jëfandikoo. Jëf-jëf-jef-jeff-jeff yi nekk ci njiit bi.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Jëfandikukat AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Jëfandikukatal ci parol, kapasite ak ID njiitu Steam bi nga xeex.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Xët yi ci wàll gi ci fayl yi ci serwer yi, nga jàng bu nga tàmbalee. Jëfleen àddukaay bi ci sunuy jëfandikukat ak sàmm ay wàllukaay bi, bi nga xamal ay jokkat yi.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Jëfalu jëfandikoo jëfekaay bi ci serwer bi ngir xët ak jëfandikoo xëtu. Xool ko ci konsole bi ngir gis lu jëm ci konek.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Jëfandikukat Birthright\Saved\Config\WindowsServer\Game.ini ngir jëfandikoo tur ak njariñ. Serveur bi dafa sàmm ay téereem.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Bi mu ngi tàmbalee, daallu sunuwar bi. Sëriñ yi ak àdduna yi ci BRICK_2\Saved\BrickServer.json. Jëfandikukat SERVER_SETTINGS.txt ci noonu.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Jëfleen ay tool yu ñu leen di jafe ci seen kont Brickadia. Sàmm ko ci biir nit ñi te jëfandikoo benn xët bu nekk ci nekk.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Coppite ServerSettingsExample.ini ba CURE2\Saved\Config\WindowsServer\ServerSettings.ini su nekkul. Jëfleen taxawal map yi, bot yi ak xët yi ñu gën a gën a am.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Xët yii dafa tollu ci serwer CS2 bi. Jëfleen benn lu bare ci App 730 ngir wàcc, te sàkk benn Steam Game Server Login Token bu nekk ci loolu. Bëggal ko ci seen bopp.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Sëriñ bi 64-bit .NET 6 dafa laaj CryoFall. Sëriñ Data\SettingsServer.xml bi ñu ngi ko tàmbalee.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Fëggal Node.js te seetlu start.bat bi ñu leen jox, bi ñu koy tàmbalee. Dañuy topp npm install ñu topp npm start te bàyyi na benn xët bu ubbi ci génn. Jëfël settings.json bi ñu koy tëj.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Xool njàmbaar bi ñu di sàmm ci kanam bi nga jël jokkat yi. Wàll bi dafa jëfandikoo UDP 7777 ak 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Jëfalu jëfandikukat bi, diiwaan ak setig yi ñu sàmm bi nga jël. Jëfalu jëfandikukat bi su nga tëral ay waxtu yu bare.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Xët yi ci wàll gi Start Dedicated Server.bat te sàkku ay setit yu ñu tàmbalee fi kanam jëfandikoo. Buleen teg ay njàmbaar yu jëfandikoo ci internet ci argument yi ñu di tàmbalee ci Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Jëfandikukat duckoleon_content\config\ConfigTemplate.txt te sàmm sunuy jëfandikoo misaal bi. Jàpp bi am na ay jëfekaay bi.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix jëfandikoo àddina si Synix ci ServerData. Xamal ServerData\appsettings.json ak àdduna yi ci àddina si ci ServerData\Worlds\Synix bi nga ubbi serwer bi ci jokkat yi.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Teddiiɗon teddiiɗon ci suddooy yi ak suddooy API yi ak README.md yi. Xët yi mu jëm ci taxawaay bi dafa jëfandikoo portaabu 3000 ci defal.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix dafa tàmbalee GrappleServer bi ñu koy jëfandikoo. Jëfalu ko ci jëfandikukat yi ngir wàcc ak jëfandikukat.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Xët wi ñu koy jëfandikoo ci Steam dafa tàmbalee ci Dropzone ci Wetlands. Jëfalu jëfekaay bi ñu leen di jox ngir seetlu yoon wi ñuy jokkoo, lim bot yi ak setit yi ñuy mat.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Jëfleen ServerConfig.ini bi nga xeex. Synix dafa tàmbalee ServerMap bi ñu ko jox.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Jëfleen Configs\server.example.ini bu nekk referans ngir xëtu gi, Steam ak ports yi ñuy laaj. Jëfalu sa yeneen bataaxal bu nekk ci sunuy sunuy jëfandikukat bi.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ñi jëkk a tàmbalee di sàkk server.yaml. Jëfleen sunuwar bi, bi nga xët fayl bi. Duu ci server.example.yaml ci lu baax, te tedd ci lu baax ak ci lu baax.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Gang Beasts. Jëfandikukat yi di jëkka jëkka, portaaj, parol, ak gis-le ci askan wi ci xëtu Server bi ñu leen di jox, bi ñu jëkka xët.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profiil bii di tàmbalee serwer GoldSrc bi ànd ak mod zamnhlmp. Xët yi ci mod yi ak xët yi ñu tëral bi nga gis, bi nga jël.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Industrial Legion. Synix dafa tàmbalee Warfare4Server ak l'option log Steam. Jëfalu jëfandikoo jëfekaay bi ci serwer bi ngir sàkku ab xët ak jëfekaay.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Jàmbulal benn yoon, taxaw sunu Server bi, ba noppi sàmm InfiniteRails_Data\config.txt. whitelist.txt bu amul benn ci ñoom moo jébbal ñépp a bokk.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Foofa tàmbalee mapub EpicCity. Jëfleen déglu mbëggeel bi, xeexukaay bi ak turukaay bi, bi nga xeex sunuyukaay bi.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Di sàkk server-config.json ak njàmbaanu serwer bu ñu bind walla serwer s --init-config Jëfleen njàmbaar bi, bi nga bañ a tàmbalee. Buleen dugal ay jëfandikukat yu jëfandikukat yi ci argument yi ñuy tàmbalee.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Soppiku sàmm bu jëm ci wàll gi ci Setup Instructions te seetlu JsonData\ServerInfo.json bi ñu koy joxe. Xoolleen li ñu waral ci .NET ci wàllug Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Jëfandikukat KoA\Saved\Config\WindowsServer\GameExample.ini. Sëriñ bi, sàmm tur yi ak ay motsiir yi ci Game.ini bi nga xeex.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Legends of Aria Eternal. Jëfalu sa xët ci xëfandikukat bi ñuy tàmbalee. Jëfalu la, ngir tàmbalee te bàyyi.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Copy server.rp-example.cfg walla server.drift-example.cfg ci server.cfg te sàmm ko bu ñu tàmbalee. Serveur bi di jëfandikoo relay Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Xët wi ñu jox DeathMatch di jëfandikoo DM-Mars ak wàll bi ñuy jëfandikoo ci DedicatedServer2. Xamluleen Steam ak xët yi ci game bi, bi ngeen di tàmbalee.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profiil bii dafa war a nekk ci jëfandikukat. Wàll README_SERVER.txt ci DirectPlay ak benn yoon ci AllSrv ci jëfandikukat. Jëf-leen lu ëpp ci Allegiance Windows. Synix du ko tëral walla di ko sàmm.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Foofa tàmbalee 4v4 Hunt ci Mansion. Jëfandikukat yi ñu ngi fexe ci réew mi ak ci jokkoo yi, di dëppook start_server.bat bi ñu koy fexe.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Serveur bi amul bopp dafa jëfandikoo portaaj bi jóge ci Dedicated Server.bat bi ñu koy jox. Jëfleen jëfekaay bi ci sunuy jëfandikukat bi, bi nga jël.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix di jëfandikoo serwer Windows ci wàllukaay bi. Jëfalu jëfandikukat bi te mujjal jëfandikukat yi ñu war a jëfandikoo.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Operation Valor. Jëfandikukatal sunuy jëfandikoo ci seen tëral. Jëfalu jëfekaay bi ñu tànn ak àllukaay bi ñu ràññee, bi nga bañ a jébbal ay jokkat a tàmbalee.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Jëfandikukat SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Xët yi ci Outerstellar_ServerOverrides_Help.txt ngir xët yi ñu topp.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Over The Top: WWI. Jëfandikukat ServerInfo.ini ak ServerConfiguration.ini ci fayl yi nekk ci serwer bi. Sëriñ bi dafa wax ne: "Sëriñ bi di ko jëfandikoo".</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Past Fate. Xët yi ci wàll bi: Jëfandikukat bu ñu génne ci Windows jóge ci tool Server Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix moo tàmbalee binary Windows bi ñu koy tudde ci StartServer.bat. Jëfandikukat RemSurvival\Saved\Config\WindowsServer ba noppi.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Déglu Renown_Combat\Saved\Config\WindowsServer\Engine.ini ak sàmm bu ñu yàggoo ci EpicOnlineServices di kóllëre. Bëggal seen xalaat ci mbir yooyu. Xoollu ci fànn bi ak ci portaaji RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Jëfleen x64 .NET 8. Ci config.json, set AutoStartWorldName ci àddina si am, walla set AutoCreateAndLoadWorld. Sëriñ bi dafa wax ne: "Xam-xamuleen, bu ngeen di yàq àddina".</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix dafa tàmbalee Server bu amul bopp. Jëfleen àddukaay bi, bu ngeen bañ a xamal ay bataaxal.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Jëfalu jëfandikukat bu ñu koy jox ngir sàkk bi te tàmbalee liggéey bi. Jëfleen ñaawtéef bi ci lancher bi, bu ngeen bañ a ko tëj.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Jëfleen server.cfg bi ñu tàmbalee. Jëfandikukat Readme-Server.txt ngir xeexukaay bi ak fayl yi ci wàllu ServerConfig ngir jëfekaay yi.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Xamal SERVER_HOSTING_AGREEMENT.txt bi nga jël. Serveur bi di jëfandikoo bataaxal bi Steam ID bi bi bi koy tàmbalee.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix dafa tàmbalee dedicated_server.exe. Xët yi ci wàll gi ci konsole bi ak bataaxal bi, bu nga bañ a séddoo xët yi ci kontee bi.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serveur bi dafa tàmbalee ci yoon wi. Xët yi ci wàll gi ci game_server_config JSON ci Bin.Release.Dedicated ngir ñaar gi nga bëgg a jëfe.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Jëfandikukatukaay bu serwer bi, ngir sàmm bérab bi gannaaw bu jëkk bi ñu tàmbalee. Sàmm-bi-ñàll yi ci wàll gi ci wàll bi ci wàll mi ci wàll yi.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Xamlu serverconfig.txt bi ñu ko boole ci kanam. Xool-leen ñeex bi, fayl gi, ak portaaji laaj yi ci Steam ci fayl bi.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Fekk bu jëkk bi moo sàkk Configs\WorldConfig.ini. Xaleen a tàmbalee, tegal sunuwar bi, ba noppi làqu fayl gi, ba noppi teg ko.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Starbound. Bindal benn yoon, taxaw, ba noppi seet storage\starbound_server.config. Sëriñ Sëriñ bi, di ko joxe.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste di sàkk àddina si nekk ci wàll bu jëkk. Jëfleen liñ gi ñu bind ci xët yi ci konsole bi. Ñi jëfandikukat lokal mën nañu gis parol gi ñu koy jëfandikoo su nga ko boole ci jëfandikukat yi ñuy tàmbalee.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Xët yi ci wàll gi ci launch.bat ngir jëfandikoo serwer bi ak jëfandikoo game bi. Jëfleen ñaari xët yi ci xëtu Server bi. Bindal xëtu bi bi bi ñu génn ci liggéey bi.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Jëfandikukat options.ini ci Community-Server-Build. Serveur bi ñu leen di jox di déglu ci TCP port 58778. Xët yi ci wàll gi, di ko séddoo ci jokkat yi ñu ko gëm rekk.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Xët yi ci wàll gi ci wàll bi ci settings.json bi, bi nga bañ a tàmbalee. Synix dafa sàmm les àdduna yi ñu tëral bi nga soppi turu Server bi, parol bi, portaabu bi mbaa xët gi.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Jëfalu zone bi jëfandikoo tool yi ñu jox. Jëfandikukat yi ngir jël ak soxla ci biir xëtu gi, bi nga bañ a séddoo xëtu bi.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Bindal benn yoon, ba noppi daal. Sopp SNM2020\Content\Docs\Dedicated-Server-README.txt ngir prepar Saved\Config\WindowsServer\Game.ini. Sëriñ bi Steam di jëfandikoo jëfandikukat bi.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Jëfleen njëkk sàmm ak map ci dedicated_server_config.json bi nga xeex. Xamleen taxawaay bi ak planët yi ci dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Jëfalu jëfekaay bi ak yoon wi ñu koy jëfandikoo gannaaw bu jëkk bi. Jëfandikukat Steam moo tàmbalee Server Windows ci wàllub TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Xët wi mooy LAN. Jëfleen server.cfg bi ñu jëkk a tàmbalee, te setal njël bu ñu bëgg a jébbal ay xët ci Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Jëfandikukat bu Windows soxla na PowerShell. Jëfleen README.en.md te sàkku mbëggeel bi, bi nga jël. Fëpp example.env mooy li ñuy wax rekk.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix di tàmbalee sunuwar gi ñu di jaamu ak sunuwar Steam ak lislaam yi. Jëfleen diiwaan bi ci sunu xarekat bi ngir gis seen bataaxal.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix dafa tàmbalee mod TTT bi ci konsole bi. Xamal ttt\server.cfg ak rotation yi map bi, bi nga xeex.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Xamal README_server.txt bi nga jël. Portaabu laaj bi = Xët yi ci wàll gi + 1. Buleen bàyyi ñaar-bëgg ñi ci nekk.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Di dugg ci Steam ak ab kont bu am Ultimate Poker. Jëfalu sa taxawaay ak àddukaay yi ci UP Server. Xamal njàngat yi ci fenetre bi, bi nga bañ a woo ay jokkat.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Sëriñ bi dafa wax ne: Jëfandikukat yi ñu jox README ci wàllug àddukaay bu Steam. Jëfandikukat yi di jëfandikoo Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Jëfleen bataaxalukaay bi ak àllukaay bi ci sunu jëfandikukat bi gannaaw bu jëkk bi. Sëriñ bi dafa am am am njàmbaar ci tool yi.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Xët yii di jëfandikoo Windows Vengeance Reboot jëfandikoo ci tool Server bi. Jëfalu jëfekaay bi ci sunuy jëfandikoo bi.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Jëfalu playlist.txt te seetlu manual.txt bi ñu koy joxe. Wàll bi ñu sàkk ci Steam moo koy jëfandikoo.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Jëfleen fayl yi ñu tëj serverprefs te tànn àddina si ci konsole bi. Jëfalu jëfandikoo yeneen jëfandikoo serwer bi ngir tàmbalee.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Jëfalu jëfandikoo WildOmissionServerConfigurator.exe bi ñu leen di jox ngir sàmm Server bi ñu ngi ko sàmm, ba noppi tàmbalee ko ci Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Jëfleen xëtu serwer bi ngir tànn ak tànn àddina si. Confirmeen ay jëfandikukat yu ñu tànn ngir àddina si, bi nga bañ a ko di séddoo.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Xët yi ci wàll gi ci wàll bi ci Zector7Server di leen tekki.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Wàll bii mooy GoldSrc. Jëfandikukat zp\server.cfg bi nga xeex ba fàww, te jëfandikoo xët yi ñu tëral ci wàllu zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Jëfandikukat ZSGO\Content\DedicatedServer\ServerConfig.json. Jëfleen ay fen yu wuute ci wàll gi ak ports yu laaj yi Steam.</value></data>
 </root>

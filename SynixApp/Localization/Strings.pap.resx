@@ -6034,6 +6034,7 @@ Liberá espasio òf skohe un otro lugá pa spar, anto purba atrobe.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login a wòrdu kanselá, rechasá òf e instalashon autentiká no por a ser verifiká.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Signa den Steam ku un konta ku ta dueño di {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Eror Steam: No a haña AppID, no tin un suseshon, òf SteamCMD a reportá un fayo.</value>
   </data>
@@ -11896,11 +11897,11 @@ Stop promé ku bo kambia un file ku ta rekerí un restart. No remplasá un mundu
 Si e hungadornan no por partisipá
 Verifiká edishon, vershon di wega/kargador, modonan nesesario i e port/protocol aktual di e edishon selektá. Pa un salida tempran, inspekshoná e log di wega pa erornan di akuerdo, runtime, memoria, òf dependensia.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Usa entrada di GUID di game.mods den e server JSON. E tèst lokal di -addons/-addonsDir ta un modalidat di akohida separá, no e instalashon di Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Kuminsá e server kompletamente pa su inisio inisial, sera'é, i despues konfigurar bo konfiguracionnan di server!
 
-2. Modifiká 'serverConfig_Core.txt' pa adaptá opshonnan di regimentonan, modonan di wega i ID di admin.
+2. Modifiká 'serverconfig_default.txt' pa adaptá opshonnan di regimentonan, modonan di wega i ID di admin.
 
 3. Documentacion Oficial: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix no por a haña un tópiko ku tin "{0}".
@@ -11910,13 +11911,13 @@ Purba un frase mas kòrtiku òf buska un término relashoná manera Satisfactory
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Artículo</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Opshonnan di lansamentu i skriptonan eksternal</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>No ta nesesario</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Inicia e server un biaha pa duna salida 'Settings.xml', despues para e.
+1. Instala e 64-bit .NET 6 runtime pa CryoFall, kuminsa e server un biaha, despues splika e.
 
-2. Edita e dokumento XML pa kustumá reglanan di e server di wega i balornan di protekshon.
+2. Edita 'Data\SettingsServer.xml' pa konfigura e server i su operadornan.
 
-3. Documentacion Oficial: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Documentacion Oficial: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Status aktual informá dor di e motor Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
@@ -12133,11 +12134,11 @@ Diagnóstiko I Orario
 Diagnostics ta lesa e último log i crash-report tails pa problemanan komun di Java, memoria, dependensia, port, mundu, i tick-time. No ta prueba ku e server ta bon. Performance ta habri e monitor di rekurso; E medidanan di CPU i RAM no ta un sustituto pa e profilá di garganta.
 
 Schedules ta habri Synix su instansianan eksistente di restart i mantenshon. Skohe e opshonnan di dia, orario, kondukta di warda di hungadó, back-up i update, despues revisá i spar. E área di trabou no ta krea un di dos planifikadó ni ta kambia bo orario outomátikamente.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
-1. Run e server un biaha pa generá 'ServerConfig.json', despues para e.
+1. Verifica e portonan TCP y UDP den 'SFS2X\config\server.xml'.
 
-2. Aktualisá e file JSON pa definí reglanan di clan i tipo di isla.
+2. Synix ta kuminsá e servisio Java ku 'SFS2X\oor-server.bat'.
 
 3. Documentacion Oficial: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tene tur tèst di red limitá na e port i protokol real di e wega. No publiká p
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Ta rekeri un Metamod:Source i SourceMod kompatibel pa e vershon di e server aki. Plugins .smx kompilá ta bai den sinergia/addons/sourcemod/plugins; e tradukshonnan, datonan di wega i ekstenshonnan ku ta akompañá ta keda den nan karchi dokumentá.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader Server Mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>E desaroyadó ta dokumentá sosten pa modnan multiplayer i un mod manager. E modonan Build 41 i Build 42 no ta interkambiabel; Identifikadornan di mod, dependensia, orden di karga i e konfigurashon di e servisio dediká mester ta kumpli ku e edifisio instalá. Revisá alerta di konstrukshon instabel i hasi un back-up di e mundu promé ku e kambia.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP REQUIRED:
 
 1. Kuminsá e server kompletamente pa su inisio inisial, sera'é, i despues konfigurar bo konfiguracionnan di server!
 
-2. Modifiká "Game.ini" pa establesé reglanan di sektor i siguridat di kontrol di akseso.
+2. Revisá 'DedicatedServerConfig.cfg' i kambia e pasombra default promé ku hosting.
 
 3. Documentacion Oficial: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Paketnan di mod di server</value></data>
@@ -14401,4 +14402,92 @@ Aprobá solamente si esaki ta bo nòmber di usuario.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>No tin transferensia di akseso remoto. Si bo ta usa akseso remoto, pará e kòmpiuter nobo ku bo kuenta na manager.synix.info despues di restorá Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>No a konfirmá e soportamentu di modnan di servisio pa e version aki. Verifica instruccionnan di e autor di mod di e servidor dedikado prome cu bo scoge un carpeta.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pakete di mod pa Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Pon e fayelnan compatible .pak directamente den e carpeta mods di e server dediká. Usá nòmbernan di archivo úniko i mantené e servisio i e hungadó riba versionnan kompatibel.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Instala versionnan compatible di Metamod y CounterStrikeSharp bou di game/csgo/addons. Sigui e instrukshonnan di e autor di e plugin pa dependensia i reiniciacion di e server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Paketnan di modifikashon di servisio</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Seleccioná e directorio di e folders di pakete ku --mods-dir i pasa e ID di manifesto di pakete na --enable-mods. Revisá konpatibilidat di e salbashon promé ku bo aktivá un pakete.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>E herramienta Steam ta kuminsá AceSquaredDedicated.exe directamente. Revisá e setupnan di e server promé ku bo comparti un konekshon.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>E promé lansamentu ta krea Server Config.ini. Pará e servisio pa kambia e instansianan di relaje i accedi na e lugá. Verifika e consola pa bo kòd di unishon.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Revisá e StartServer.bat suministrá i bo instashonnan di servisio promé ku bo kuminsá. E lansador ta karga e instansianan di servisio online di e publikadó.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Assetto Corsa EVO. Usá e lansador di servisio suministrá pa skohe tracks, karnan, instancia di red i reglanan di seshon. Inicio i para sesionnan den e lancha.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Revista AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigura e pasombra, kapasidat i e id di administrador Steam promé ku hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lesa e declaracion di descarga cu ta inclui den e archivonan di e server prome cu bo kuminsá. Revisá e instashonnan di servisio i salba e lugá promé ku bo invitá hungadó.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Usá e setupnan propio di e servidor dediká pa kontrolá akseso i networking. Check su consola pa detaye di conexion.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Revisá Birthright\Saved\Config\WindowsServer\Game.ini pa nòmber i deskripshon di servisio. E servisio ta administrá su instansianan di red.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Despues di e promé kuminsamentu, para e servisio. Konfigurá administradó i instansianan di mundu den BRICK_2\Saved\BrickServer.json. Revisá SERVER_SETTINGS.txt den e mesun folda.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generá un token di hosting di servidor dediká den bo konta Brickadia. Mantené esaki priva i usa un token separá pa kada instansia.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopia di ServerSettingsExample.ini pa CURE2\Saved\Config\WindowsServer\ServerSettings.ini si e no ta eksistí kaba. Revisá rotashon di mapa, botnan i aktuashonnan automátiko.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>E perfil aki ta hospeda un servidor públiko CS2. Laga espacio pa e download completo di App 730 y crea un Steam Game Server Login Token separado pa e instansia aki. Mantené e token priva.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Instala e tempo di operacion 64-bit .NET 6 cu CryoFall ta exigí. Konfigura Data\SettingsServer.xml despues di e promé lansamentu.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instala Node.js i revisa e start.bat suministrá promé ku e lansá. E ta kore npm install sigui pa npm start i ta laga un bentana di komando habri na salida. Konfigura settings.json promé ku bo hospeda.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Verifiká e konfigurashon di e servisio dediká promé ku bo invitá hungadó. E konekshon default ta usa UDP 7777 i 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Revise e ID di e server, e region i e instansianan salbá promé ku hosting. Kambia e ID di e servisio si bo ta hospeda diferente instansia.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Revise e Start Dedicated Server.bat suministrá i konfigura su instancia di lansamento promé ku bo usa. No pone credencialnan di servicio online den e argumentonan di inicio di Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Revisá duckoleon_content\config\ConfigTemplate.txt i konfigura e servisio usando e ehèmpel ku a suministrá. E wega ta manehá su mes instashonnan di red.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ta usa e mundo Synix den ServerData. Revisá ServerData\appsettings.json i e instashonnan di mundu na ServerData\Worlds\Synix promé ku bo habri e servisio pa hungadó.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Revisá e instansianan di e servisio i e status integrá API deskribí na README.md. E punto final di status ta uza e puerto 3000 pa default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ta kuminsá e GrappleServer dediká ku logging aktivá. Usá su instancia di servisio pa akseso i networking.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>E preset Steam ta kuminsá Dropzone riba Wetlands. Usá e dokumentashon di servisio ku a suministrá pa revisa e modo di wega, konta di bot i e ajustes di matanan.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Revisá ServerConfig.ini promé ku kuminsá. Synix ta lansa e ServerMap dediká ku e konfiguracion suministrá.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Usá Configs\server.example.ini komo referensia pa e wega, Steam i port di pregunta. Edita bo propio instashonnan di servisio promé ku hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>E promé lansamentu ta krea server.yaml. Pará e servidor promé ku bo edita e archivo. Usá server.example.yaml komo referensia i revisa restricshonnan di akseso i ajustes di red.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Gang Beasts. Revisá e nòmber, puerto, pasword i visibilidat públiko den e pakete di servisio suministrá promé ku hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>E perfil aki ta inicia e servisio di GoldSrc ku e mod di zamnhlmp. Verifiká e configuracion di mod i mapa instábel promé ku hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Industrial Legion. Synix ta kuminsá Warfare4Server ku e opshon di log Steam. Usá e configuracion di e servidor dediká pa konfigura akseso i networking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Kuminsa un biaha, para e server, despues edita InfiniteRails_Data\config.txt. Un whitelist.txt vací ta permiti tur hende uni.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Esaki ta kuminsá ku e mapa di EpicCity. Revisá e puerto di skucha, e limit di e hungadó i e nòmber di e servisio promé ku bo partisipá bo servisio.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Kreá server-config.json ku e administrador di servisio di pakete òf e opshon di servisio s --init-config. Revisá e konfiguracion promé ku bo kuminsá. No pone credencialnan di servisio di directorio den e argumentonan di start.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Sigui e guia di instalacion den Setup Instructions i revisa JsonData\ServerInfo.json promé ku e hospeda. Verifiká e rekisitonan di .NET pa e konstrukshon di Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Revista KoA\Saved\Config\WindowsServer\GameExample.ini. Pon e nòmber di seshon, salba nòmber i pasombra priva na Game.ini promé ku hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Legends of Aria Eternal. Konfigura bo shard den e lansador di server dediká. Usa e lancha pa kuminsá i para e fragmento.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopia server.rp-example.cfg òf server.drift-example.cfg pa server.cfg i edita esaki promé ku bo kuminsá. E server ta usa e relayo Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>E preset DeathMatch suministrá ta usa DM-Mars i e directorio di konfiguracion DedicatedServer2. Revisá e Steam i e portanan di wega promé ku nos kuminsá.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>E perfil aki ta rekeri un modo interaktivo. Sigui README_SERVER.txt pa DirectPlay y registracion uniko di AllSrv den modo interactivo. Stop tur servicio Allegiance Windows prome. Synix no ta instala of administra e servicio.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Esaki ta kuminsá e preset 4v4 Hunt riba Mansion. Revise e reglanan di region i wega kontra e start_server.bat suministrá ora bo kambia e opshonnan di lansamento.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>E servisio sin kap ta uza e porta di e Dedicated Server.bat suministrá pa default. Revisá e impostacionnan di e server promé ku hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ta usa e Windows server executable den e descarga alfa. Revisá e output di e servisio i kompleta tur konfiguracion di backend nesesario promé ku hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Operation Valor. Konfigurá e servisio pa medio di su instansianan suministrá. Revisá e modo di wega i e instashonnan di red skohé promé ku e hungadó por konektá.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Revista SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Wak Outerstellar_ServerOverrides_Help.txt pa loke ta e configuracionnan cu ta wordo admiti.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Over The Top: WWI. Revisá ServerInfo.ini i ServerConfiguration.ini den e archivo di e servidor. Konfigurá e instansianan di red i accedi na dje promé ku bo kuminsá.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Past Fate. Revisá e konfiguracion di e servisio dediká i e konfigurashon di e red promé ku bo hosting. E mando di lansacion di Windows ta bini for di e tool di Steam server.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ta lansa e binario Windows nombrá den StartServer.bat. Revise RemSurvival\Saved\Config\WindowsServer despues di e prome wega.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Prepara Renown_Combat\Saved\Config\WindowsServer\Engine.ini cu e configuracion di EpicOnlineServices di e publisher. Mantené e balornan ei priva. Check e beacon separado y RCON ports.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instala e x64 .NET 8 runtime. Den config.json, pone AutoStartWorldName na un mundu eksistente òf konfigura AutoCreateAndLoadWorld. Mantené un rekuperashon promé ku mundu kambia.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ta inicia e servidor sin cabes. Revisá e instashonnan di wega promé ku bo comparti su adres.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Usá e lansador di server pa konfigura e seshon i kuminsá e server. Stop e sesion den e lanchador prome cu e sera.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edita server.cfg promé ku bo kuminsá. Revisá Readme-Server.txt pa limitashon di servisio i e fayelnan bou ServerConfig pa instashonnan di wega.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lesa SERVER_HOSTING_AGREEMENT.txt promé ku bo hospeda. E server dediká ta usa e base di wega Steam ID ora e kuminsá.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ta kuminsá dedicated_server.exe directamente. Revise e configuracion di e consola di server y wega prome cu comparti e detaye di conexion.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>E servisio ta kuminsá den modo komunidat. Revise e archivo di game_server_config JSON den Bin.Release.Dedicated pa e sesion cu bo ta planea pa tuma luga.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Revise e konfiguracion di e server y salba e locacion despues di e prome lansacion. Rekuperá e datonan di salbashon eksterior separá si ta for di e directorio di instalashon.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Revisá e serverconfig.txt inkluí promé ku bo hospeda. Verifiká e wega, e transferensia di archivo i e port di Steam kuestion den e archivo ei.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>E prome start ta crea Configs\WorldConfig.ini. warda pa inicializacion termina, para e server, despues edita e archivo prome cu hospeda.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Starbound. kuminsá un biaha, para, despues revisa storage\starbound_server.config. Pon restriccionnan di acceso y cuenta di wega riba e sitio prome cu comparti e server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ta krea un mundu default riba promé kuminsamentu. Usá e konekshon di konekshon ku e sertifikado di e servisio di konsol. Usuario local por mira e password di konekshon si e ta skohe den e opshonnan di start.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>E launch.bat a suministra informashon pa e modo di servisio i e modo di wega. Kompleta e dos instrukshonnan den e bentana di servisio. Klui e bentana ei despues ku e server a sali.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Revisá options.ini na Community-Server-Build. E server suministrá ta skucha riba TCP porta 58778. Kompartí e detayenan di konekshon solamente ku hungadó di konfiansa.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Revisá e instansianan di mundu den settings.json promé ku nos kuminsá. Synix ta mantené e installashonnan di e mundu instá ora bo kambia e nòmber di e servisio, e pasword, e puerto òf e limitashon di e hungadó.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigura e zona usando e toolnan di server ku a suministrá. Revisá e configuracion di akseso i rekisitonan di red promé ku comparti e zona.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Kuminsa un bes, despues para. Sigui SNM2020\Content\Docs\Dedicated-Server-README.txt pa prepara Saved\Config\WindowsServer\Game.ini. Pon e propietario Steam ID i usa un nòmber di servisio permití.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Seleccioná un slot di salbacion i mapa den dedicated_server_config.json promé ku hosting. Revisá backup i planetanan den dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Revisá e instansianan di e servisio i e ruta despues di e promé kuminsamentu. E instrumento Steam ta lansa e server Windows bou di TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>E visibilidat di default ta LAN. Revisá server.cfg despues di e promé lansamentu i poné un pasombra promé ku bo permiti e hungadó di Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>E lanchador Windows cu ta bin cu un pakete mester di PowerShell. Revisá README.en.md i konfigura e ambiente promé ku hosting. E archivo example.env ta solamente un referensia.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ta kuminsá e servisio dediká ku e servisio Steam i opshonnan di registro. Revisá e registro di servisio pa bo detaye di konekshon.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ta inicia e mod TTT en modo di consola. Revisá ttt\server.cfg i e rotashon di mapa promé ku e hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Revise README_server.txt promé ku bo hospeda. Port di buskeda = Port di wega + 1. Laga tur dos liber pa cada instansia.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Signa den Steam ku un konta ku ta dueño di Ultimate Poker. Konfigurá bo tabla i e instansianan di akseso den UP Server. Konfirmá e detayenan di konekshon den su bentana promé ku bo invitá hungadó.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Mantené e mesun kaminda di salvamentu i e scénario entre reiniciashon. Revisá e rekisitonan di redistribushon di Steam pa README suministrá. Trafico di wega ta usa relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Revisá e log di e servisio i e instashonnan di wega despues di e promé lansamentu. Konfigurá akseso den e djogu di e servèrnan di djogu.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>E perfil aki ta uza e Windows Vengeance Reboot executable for di e tool di server dediká. Revisá e impostacionnan di e server promé ku hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edita playlist.txt i revisa manual.txt promé ku hosting. E pre-set di lansacion di Steam ta enabla botnan.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Revisá e ficheronan instalá serverprefs i skohe e mundu den e konsol di servisio. Usa e mesun preferencianan di e server pa e siguiente startnan.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Usá e WildOmissionServerConfigurator.exe suministrá pa konfigura e servisio dediká promé ku e kuminsá den Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Usá e finster di servisio dediká pa skohe i konfigura un mundu. Confirma e instancia di networking pa e mundo selecta prome cu comparti esaki.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Revisá e instancia i opshonnan di akseso ku Zector7Server ta duna promé ku bo comparti bo detayenan di konekshon.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Esaki ta e edicion GoldSrc. Revisá zp\server.cfg promé ku bo kuminsá i usa mapa instá bou di zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Revista ZSGO\Content\DedicatedServer\ServerConfig.json. Usá diferente balor pa e wega i Steam puerto di pregunta.</value></data>
 </root>

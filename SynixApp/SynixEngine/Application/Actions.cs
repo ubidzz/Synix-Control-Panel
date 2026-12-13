@@ -59,7 +59,6 @@ namespace Synix_Control_Panel.SynixEngine
 			else
 			{
 				RecordGameVerification(server.Game, GameVerificationKind.Stop);
-				await CollectGeneratedConfigurationAfterStop(server);
 				await SynchronizeFirstGeneratedConfiguration(server);
 				_ = SendDiscordNotification(
 					server,
@@ -77,6 +76,8 @@ namespace Synix_Control_Panel.SynixEngine
 		internal async Task SynchronizeFirstGeneratedConfiguration(GameServer server)
 		{
 			using var historyScope = ServerDiagnosticScope.Begin(server);
+			// Both an explicit stop and a first-run exit can produce fresh defaults.
+			await CollectGeneratedConfiguration(server);
 			ConfigurationApplyResult? optionalResult =
 				await GameFix.ApplyFirstGeneratedConfiguration(server);
 			if (!optionalResult.HasValue)
@@ -119,28 +120,24 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		private async Task CollectGeneratedConfigurationAfterStop(GameServer server)
+		private async Task CollectGeneratedConfiguration(GameServer server, bool beforeSetup = false)
 		{
 			if (!GeneratedConfigurationCollector.AutomaticCollectionEnabled)
 			{
 				return;
 			}
 
-			bool includeAllGeneratedFiles = !GameFix.ManagedConfigurationsEnabled;
-			if (!includeAllGeneratedFiles &&
-				GameFix.GetConfigFileCreationMode(server.Game) is
-					ConfigFileCreationMode.SynixTemplate or
-					ConfigFileCreationMode.LaunchArgumentsOnly)
-			{
-				return;
-			}
-
 			try
 			{
+				// Keep the shipped defaults when Synix has already supplied the managed files.
+				bool skipManaged = !beforeSetup && GameFix.ManagedConfigurationsEnabled &&
+					(GameFix.GetConfigFileCreationMode(server.Game) == ConfigFileCreationMode.SynixTemplate ||
+					 server.ManagedConfigurationVersion > 0);
 				GeneratedConfigurationCaptureResult result = await Task.Run(() =>
 					GeneratedConfigurationCollector.CollectServer(
 						server,
-						includeAllGeneratedFiles: includeAllGeneratedFiles));
+						includeAllGeneratedFiles: true,
+						skipManagedFiles: skipManaged));
 				if (result.CopiedFiles > 0)
 				{
 					LogLocalized(
@@ -168,7 +165,9 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		public void OpenConfigEditor(GameServer server)
+		public void OpenConfigEditor(GameServer server) => OpenConfigEditor(server, null, null);
+
+		internal void OpenConfigEditor(GameServer server, string? preferredFile, IWin32Window? owner)
 		{
 			if (server == null) return;
 
@@ -183,6 +182,21 @@ namespace Synix_Control_Panel.SynixEngine
 			{
 				PrepareConfigurationEditorFiles(server);
 				configurationFiles = ResolveConfigurationEditorFiles(server);
+				if (preferredFile != null)
+				{
+					var selected = configurationFiles.FirstOrDefault(file =>
+						Path.GetFileName(file.Path).Equals(preferredFile, StringComparison.OrdinalIgnoreCase) &&
+						File.Exists(file.Path));
+					if (selected == null)
+					{
+						LocalizedMessageBox.Show(owner ?? ApplicationUiService.DialogOwner,
+							LocalizationManager.Get("Configuration.Apply.StartOnceToGenerate", server.Game),
+							LocalizationManager.Get("Configuration.Editor.Title", preferredFile),
+							MessageBoxButtons.OK, MessageBoxIcon.Information);
+						return;
+					}
+					configurationFiles = configurationFiles.OrderByDescending(file => file == selected).ToArray();
+				}
 			}
 			catch (Exception exception)
 			{
@@ -202,7 +216,7 @@ namespace Synix_Control_Panel.SynixEngine
 				try
 				{
 					using ServerConfig editor = new(configurationFiles, server);
-					editor.ShowDialog(ApplicationUiService.DialogOwner);
+					editor.ShowDialog(owner ?? ApplicationUiService.DialogOwner);
 				}
 				catch (Exception exception)
 				{
@@ -269,6 +283,11 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 
 			AddSiblingConfigurationFiles(server, files);
+			foreach (var (path, format) in GameConfigurationLibrary.EditorPaths(server))
+			{
+				if (files.ContainsKey(path) || File.Exists(path))
+					files[path] = new ConfigurationEditorFile(path, format, AllowTextEditing: true);
+			}
 
 			return files.Values.ToArray();
 		}
@@ -342,7 +361,8 @@ namespace Synix_Control_Panel.SynixEngine
 
 		private static bool IsEditorFileExcluded(string fileName)
 		{
-			return fileName.StartsWith(".", StringComparison.Ordinal) ||
+			return GeneratedConfigurationCollector.IsMetadataOrHistory(fileName) ||
+				fileName.StartsWith(".", StringComparison.Ordinal) ||
 				fileName.Contains(".synix.", StringComparison.OrdinalIgnoreCase) ||
 				fileName.EndsWith(".template", StringComparison.OrdinalIgnoreCase) ||
 				fileName.EndsWith(".bak", StringComparison.OrdinalIgnoreCase) ||
@@ -367,7 +387,7 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		private static string ResolveConfigurationEditorPath(
+		internal static string ResolveConfigurationEditorPath(
 			GameServer server,
 			string relativePathTemplate)
 		{
@@ -628,7 +648,9 @@ namespace Synix_Control_Panel.SynixEngine
 				return false;
 			}
 
-			if (!EnsureSteamAccountName(server, gameData))
+			bool confirmAccount = ShouldConfirmSteamAccountForRetry(
+				server, gameData, interactive: !remoteRequest && !autoRestart && !IsBackgroundServiceMode);
+			if (!EnsureSteamAccountName(server, gameData, forcePrompt: confirmAccount))
 				return false;
 
 			ServerOperationKind operationKind = ServerUpdating
@@ -714,9 +736,10 @@ namespace Synix_Control_Panel.SynixEngine
 
 				if (exitCode != 0)
 				{
-					string errorDetail = ServerInstaller.GetSteamError(exitCode);
+					string errorDetail = ServerInstaller.GetSteamError(exitCode, gameData);
 					LogLocalized("ServerActions.Activity.SteamFailed", Color.Red, true, errorDetail);
-					LogLocalized("ServerActions.Activity.ExitCodeFailed", Color.Red, true, exitCode);
+					if (exitCode != ServerInstaller.MissingSteamLicense)
+						LogLocalized("ServerActions.Activity.ExitCodeFailed", Color.Red, true, exitCode);
 					_ = SendDiscordNotification(
 						server,
 						failedEvent,
@@ -864,7 +887,7 @@ namespace Synix_Control_Panel.SynixEngine
 
 						if (exitCode != 0)
 						{
-							string errorMsg = ServerInstaller.GetSteamError(exitCode);
+							string errorMsg = ServerInstaller.GetSteamError(exitCode, gameData);
 							LogLocalized("ServerActions.Activity.InstallFailed", Color.Red, true, errorMsg);
 							newServer.Status = "Failed";
 							_ = SendDiscordNotification(
@@ -876,6 +899,8 @@ namespace Synix_Control_Panel.SynixEngine
 							return;
 						}
 
+						// Capture files supplied by the download before applying Synix settings.
+						await CollectGeneratedConfiguration(newServer, beforeSetup: true);
 						bool fixApplied = await GameFix.PostInstall(newServer);
 						if (fixApplied)
 							LogLocalized("ServerActions.Activity.MissingFilesReapplied", Color.Green, false, newServer.Game);
@@ -912,7 +937,7 @@ namespace Synix_Control_Panel.SynixEngine
 						newServer.IsFirstBoot =
 							fixApplied ||
 							gameData.NeedsConfigWarning ||
-							gameData.RequiredLaunchFiles.Length > 0;
+							gameData.RequiresManualLaunchFiles;
 						if (await RefreshServerIconAsync(newServer))
 						{
 							Core.Instance.UpdateGridStatus();
@@ -948,6 +973,36 @@ namespace Synix_Control_Panel.SynixEngine
 					}
 				}
 			}
+		}
+
+		internal static bool ShouldConfirmSteamAccountForRetry(GameServer server, GameInfo game, bool interactive)
+		{
+			// A failed install may have saved an account without the game license.
+			// Allow it to be changed without prompting again for normal updates.
+			return interactive && game.RequiresSteamLogin &&
+				ServerInstaller.GetMissingSteamInstallFiles(server, game).Length > 0;
+		}
+
+		private bool EnsureCreativerseWorld(GameServer server, bool interactive)
+		{
+			if (!GameFix.TryGetConfiguration(server.Game, out var definition) ||
+				definition is not CreativerseConfiguration creativerse)
+				return true;
+
+			string? ChooseOwner()
+			{
+				string? owner = null;
+				ApplicationUiService.Invoke(() =>
+				{
+					owner = SteamAccountLoginDialog.ChooseCreativerseOwner(ApplicationUiService.DialogOwner, server.ServerName);
+				});
+				return owner;
+			}
+
+			if (creativerse.PrepareWorld(server, interactive && !IsBackgroundServiceMode ? ChooseOwner : null))
+				return true;
+			LogLocalized("ServerActions.Activity.FirstStartRequired", Color.Orange, true, server.ServerName);
+			return false;
 		}
 
 		private bool EnsureSteamAccountName(
@@ -1336,7 +1391,11 @@ namespace Synix_Control_Panel.SynixEngine
 					Color.LimeGreen,
 					false,
 					safetyReport.CompletionPercentage);
-				if (GameFix.NeedsManagedConfiguration(server))
+				// Keep the initial world seed eligible for first-run capture until
+				// Creativerse has populated the complete configuration.
+				bool needsConfiguration = GameFix.NeedsManagedConfiguration(server);
+				if (!EnsureCreativerseWorld(server, showInteractiveErrors)) return false;
+				if (needsConfiguration)
 				{
 					ConfigurationApplyResult configurationResult =
 						await GameFix.ApplyManagedConfiguration(server);
@@ -1532,11 +1591,11 @@ namespace Synix_Control_Panel.SynixEngine
 
 				string safeArgs = EscapeWindowsBatchCommandLine(args);
 
-				string binDir = Path.GetDirectoryName(fullExePath) ?? server.InstallPath;
-				string exeNameOnly = Path.GetFileName(fullExePath);
+				string binDir = GameLaunchCommandBuilder.ResolveWorkingDirectory(server, dbEntry, fullExePath);
+				string relativeExecutable = Path.GetRelativePath(binDir, fullExePath);
 				string safeIdentity = EscapeWindowsBatchCommandLine(cleanIdentity);
 				string safeBinDir = EscapeWindowsBatchQuotedValue(binDir);
-				string safeExeName = EscapeWindowsBatchQuotedValue(exeNameOnly);
+				string safeExeName = EscapeWindowsBatchQuotedValue(relativeExecutable);
 				string safeInvokedId = EscapeWindowsBatchQuotedValue(invokedId);
 
 				StringBuilder batchContent = new StringBuilder();
@@ -1558,7 +1617,10 @@ namespace Synix_Control_Panel.SynixEngine
 				batchContent.AppendLine($"set \"SteamGameId={safeInvokedId}\"");
 				batchContent.AppendLine();
 				batchContent.AppendLine($":: Execute the standalone server payload and instantly close this script window");
-				batchContent.AppendLine($"start \"\" \"{safeExeName}\" {safeArgs}");
+				string host = dbEntry.ExeName == GameLaunchCommandBuilder.CryoFallEntryPoint
+					? $"\"{EscapeWindowsBatchQuotedValue(GameLaunchCommandBuilder.DotNetHostPath)}\" "
+					: string.Empty;
+				batchContent.AppendLine($"start \"\" {host}\"{safeExeName}\" {safeArgs}");
 				batchContent.AppendLine("exit");
 
 				string safeFileName = $"Run_{cleanIdentity}_Server.bat";

@@ -6034,6 +6034,7 @@ Synix-געפירטע פּאַראָלס און Discord וועב-הוקס בלי�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam לאָגין איז געווען קאַנסאַלד, רידזשעקטיד, אָדער די אָטענטאַקייטאַד ינסטאַלירונג קען נישט זיין וועראַפייד.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam טעות: AppID נישט געפונען, קיין אַבאָנעמענט, אָדער SteamCMD געמאלדן אַ דורכפאַל.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix רילייז די סעטטינגס איידער עדיטינג די אַר
 אויב פּלייַערס קענען ניט פאַרבינדן
 טשעק אויסגאבע, שפּיל / לאָדער ווערסיעס, פארלאנגט מאָדס, און די אויסגעקליבן אויסגאבע ס פאַקטיש פּאָרט / פּראָטאָקאָל. פֿאַר אַ פרי אַרויסגאַנג, דורכקוקן די שפּיל לאָג פֿאַר העסקעם, לויפן צייַט, זכּרון, אָדער אָפענגיקייט ערראָרס.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>ניצן game.mods GUID אַרטיקלען אין די סערווער JSON. לאקאלע -addons/-addonsDir טעסטינג איז אַ באַזונדער האָסטינג מאָדע, נישט Steam וואַרשטאַט ID ינסטאַלירונג.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
 
 1. אָנהייבן די סערווער גאָר פֿאַר זייַן ערשט סטאַרטאַפּ, פאַרמאַכן עס אַוועק, און דעמאָלט קאַנפיגיער דיין סערווער סעטטינגס!
 
-2. מאָדיפיצירן "serverConfig_Core.txt" צו אַדזשאַסט רעגימענט אָפּציעס, שפּיל מאָדעס, און אַדמין IDs.
+2. מאָדיפיצירן "serverconfig_default.txt" צו אַדזשאַסט רעגימענט אָפּציעס, שפּיל מאָדעס, און אַדמין IDs.
 
 3. באַאַמטער דאַקיומענטיישאַן: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix קען נישט געפֿינען אַ טעמע וואָס כּולל "{0}".
@@ -11910,13 +11911,13 @@ Synix רילייז די סעטטינגס איידער עדיטינג די אַר
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>אַרטיקל</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>לאָנטש אָפּציעס און פונדרויסנדיק סקריפּס</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>ניט פארלאנגט</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
 
-1. ינישאַלייז די סערווער אַמאָל צו רעזולטאַט 'Settings.xml', דעמאָלט פאַרמאַכן עס אַראָפּ.
+1. ינסטאַלירן די 64-bit .NET 6 לויפן צייַט פֿאַר CryoFall, אָנהייבן די סערווער אַמאָל, דעמאָלט פאַרמאַכן עס אַוועק.
 
-2. רעדאַגירן די XML דאָקומענט צו קאַסטאַמייז שפּיל סערווער כּללים און שוץ וואַלועס.
+2. רעדאַגירן 'Data\SettingsServer.xml' צו קאַנפיגיערירן די סערווער און זייַן אָפּערייטערז.
 
-3. באַאַמטער דאַקיומענטיישאַן: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. באַאַמטער דאַקיומענטיישאַן: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>קראַנט שטאַט געמאלדן דורך די Synix מאָטאָר</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
 
@@ -12133,11 +12134,11 @@ Modrinth דאַונלאָודז זענען האַש-געקוקט. געשטיצט
 דיאַגנאָסטיקס לייענט לעצטע לאָג און קראַש-רעפּאָרט טיילז פֿאַר פּראָסט Java, זכּרון, אָפענגיקייט, פּאָרט, וועלט, און טיק-צייט פּראָבלעמס. קיין דעטעקטעד מוסטער איז נישט באַווייַזן די סערווער איז געזונט. פּערפאָרמאַנס עפנט די רעסורסע מאָניטאָר; CPU און RAM מעזשערמאַנץ זענען נישט אַ פאַרבייַט פֿאַר שפּיל טיקק פּראָפילינג.
 
 סקעדזשולעס עפֿנט Synix ס יגזיסטינג ריסטאַרט און וישאַלט סעטטינגס. קלייַבן די געוואלט טעג, צייַט, שפּילער-וואַרטן נאַטור, באַקאַפּ, און דערהייַנטיקן אָפּציעס, דעמאָלט רעצענזיע און ראַטעווען. דער ווערקפּלייס טוט נישט שאַפֿן אַ צווייטן סקעדזשולער אָדער טוישן דיין פּלאַן אויטאָמאַטיש.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
 
-1. לויפן די סערווער אַמאָל צו דזשענערייט 'ServerConfig.json', דעמאָלט פאַרמאַכן עס אַראָפּ.
+1. קאָנטראָלירן די TCP און UDP פּאָרץ אין 'SFS2X\config\server.xml'.
 
-2. דערהייַנטיקן די JSON טעקע צו דעפינירן קלאַן כּללים און אינזל טייפּס.
+2. Synix סטאַרץ די באַנדעד Java סערווער דורך 'SFS2X\oor-server.bat'.
 
 3. באַאַמטער דאַקיומענטיישאַן: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>פארלאנגט אַ קאַמפּאַטאַבאַל מעטאַמאָד: סאָורסע און סאָורסעמאָד בויען פֿאַר דעם סערווער ווערסיע. קאַמפּיילד .סמקס פּלוגינס גיין אין סינערדזשי / אַדדאָנס / סאָורסעמאָד / פּלוגינס; אַקאַמפּאַניינג איבערזעצונגען, גאַמעדאַטאַ און יקסטענשאַנז האַלטן זייער דאַקיומענטאַד פאָלדערס.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory מאָד לאָדער סערווער מאָדס</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>דער דעוועלאָפּער דאָקומענטן מולטיפּלייַער מאָד שטיצן און אַ מאָד פאַרוואַלטער. בויען 41 און בויען 42 מאָדס זענען נישט ינטערסטייקאַבאַל; מאָד ידענטיפייערז, דיפּענדאַנסיז, מאַסע סדר און די דעדאַקייטאַד-סערווער סעטאַפּ מוזן שטימען מיט די אינסטאַלירן בויען. איבערקוקן אַנסטייבאַל-בויען ווארענונגען און באַקאַפּ די וועלט איידער ענדערונגען.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>קריטיש סעטאַפּ פארלאנגט:
 
 1. אָנהייבן די סערווער גאָר פֿאַר זייַן ערשט סטאַרטאַפּ, פאַרמאַכן עס אַוועק, און דעמאָלט קאַנפיגיער דיין סערווער סעטטינגס!
 
-2. מאָדיפיצירן "Game.ini" צו שטעלן סעקטאָר כּללים און זיכער אַקסעס קאָנטראָלס.
+2. איבערקוקן 'DedicatedServerConfig.cfg' און טוישן די פעליקייַט פּאַראָל איידער האָסטינג.
 
 3. באַאַמטער דאַקיומענטיישאַן: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>סערווער מאָד פּאַקאַדזשאַז</value></data>
@@ -14401,4 +14402,92 @@ Synix ריאַפּלייז די געשטיצט אָקסידע לויפן ציי�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>רימאָוט אַקסעס פּאַרענינג טוט נישט אַריבערפירן. אויב איר נוצן ווייַט צוטריט, פּאַר די נייַ קאָמפּיוטער מיט דיין חשבון אין manager.synix.info נאָך ריסטאָרינג Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>שטיצן פֿאַר סערווער מאָדס איז נישט וועריד פֿאַר דעם ווערסיע. קאָנטראָלירן די מאָד מחבר ס דעדאַקייטאַד סערווער ינסטראַקשאַנז איידער איר קלייַבן אַ פאָלדער.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>מאָד פּאַקאַץ פֿאַר Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>שטעלן קאַמפּאַטאַבאַל .pak טעקעס גלייַך אין די mods פאָלדער פון די דעדאַקייטאַד סערווער. ניצן יינציק טעקע נעמען און האַלטן די סערווער און פּלייַערס אויף קאַמפּאַטאַבאַל ווערסיעס.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>ינסטאַלירן קאַמפּאַטאַבאַל בילדז פון Metamod און CounterStrikeSharp אונטער game/csgo/addons. נאָכפאָלגן די פּלוגין מחבר 'ס ינסטראַקשאַנז פֿאַר דעפּענדענסיעס און סערווער ריסטאַרטס.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>סערווער מאָדיפיקאַטיאָן פּאַקקס</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>אויסקלייַבן די עלטער דירעקטאָרי פון די פּאַקקאַגינג פאָלדערס מיט --mods-dir און פאָרן פּאַקקאַג מאַניסט IDs צו --enable-mods. איבערקוקן שפּאָרן קאַמפּאַטאַבילאַטי איידער געבן אַ פּאַקקאַגינג.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>די Steam געצייַג סטאַרץ AceSquaredDedicated.exe גלייַך. איבערקוקן די סערווער אייגענע סעטטינגס איידער טיילן אַ פֿאַרבינדונג.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>דער ערשטער לאָנטשינג שאַפֿן Server Config.ini. האַלטן די סערווער צו טוישן רעלע און צוטריט סעטטינגס דאָרט. קאָנטראָלירן די קאַנסאָול פֿאַר דיין פאַרבינדן קאָד.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>קאָנטראָלירן די צוגעשטעלט StartServer.bat און דיין סערווער סעטטינגס איידער סטאַרטינג. די לאָנטשער לאָודז די אַרויסגעבן ס אָנליין דינסט סעטטינגס.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Assetto Corsa EVO. ניצן די צוגעשטעלט סערווער לאָנטשער צו קלייַבן טראַקס, קאַרס, נעץ סעטטינגס און סעסיע כּללים. אָנהייב און האַלטן סעסיעס אין די לאָנטשער.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>איבערבליק AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. קאַנפיגיער די פּאַסווערד, קאַפּאַציטעט און אַדמיניסטראַטאָר Steam IDs איידער כאָסטינג.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>לייענען די ויסשפּילונג אַרייַנגערעכנט מיט די סערווער טעקעס איידער איר אָנהייבן. איבערקוקן די סערווער סעטטינגס און שפּאָרן אָרט איידער איר רופן פּלייַערס.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ניצן די דעדאַקייטאַד סערווער ס אייגענע סעטטינגס צו קאָנטראָלירן צוטריט און נעץ. קאָנטראָלירן זייַן קאַנסאָול פֿאַר פאַרבינדן דעטאַילס.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>קאָנטראָלירן Birthright\Saved\Config\WindowsServer\Game.ini פֿאַר סערווער נאָמען און באַשרייַבונג. דער סערווער פירן זייַן נעץ סעטטינגס.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>נאָך דער ערשטער אָנהייב, האַלטן די סערווער. קאַנפיגיער אַדמיניסטראַטאָרס און וועלט סעטטינגס אין BRICK_2\Saved\BrickServer.json. איבערבליק SERVER_SETTINGS.txt אין דער זעלביקער פאָלדער.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>דזשענערייט אַ דעדאַקייטאַד סערווער האָסטינג טאָקען אין דיין Brickadia חשבון. האַלטן עס פּריוואַט און נוצן אַ באַזונדער טאָקאָן פֿאַר יעדער ינספּענש.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>קאָפּיע ServerSettingsExample.ini צו CURE2\Saved\Config\WindowsServer\ServerSettings.ini אויב עס איז ניט שוין עקסיסטאַנט. דורכקוק מאַפּע ראָוטיישאַן, באָץ און אָטאַמאַטיק דערהייַנטיקונגען דאָרט.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>דעם פּראָפיל האָסט אַ ציבור CS2 סערווער. לאָזן פּלאַץ פֿאַר די גאַנץ App 730 אָפּלאָדירן און שאַפֿן אַ באַזונדער Steam Game Server Login Token פֿאַר דעם בייַשפּיל. האַלטן די טאָקאָן פּריוואַט.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>ינסטאַלירן די 64-bit .NET 6 לויפן צייַט פארלאנגט דורך CryoFall. קאַנפיגיער Data\SettingsServer.xml נאָך דער ערשטער לאָנטשינג.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>ינסטאַלירן Node.js און דורכקוק די צוגעשטעלט start.bat איידער לאָנטשינג. עס לויפט npm install נאכגעגאנגען דורך npm start און לאזט אַ באַפֿעל פֿענצטער עפענען ביי אַרויסגאַנג. קאַנפיגיער settings.json איידער כאָוסטינג.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>קאָנטראָלירן די דעדאַקייטאַד סערווער קאַנפיגיעריישאַן איידער איר רופן פּלייַערס. די פעליקייַט פֿאַרבינדונג ניצט UDP 7777 און 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>קאָנטראָלירן די סערווער ID, געגנט און געראטעוועט סעטטינגס איידער האָסטינג. טוישן די סערווער ID אויב איר האָסטינג קייפל ינספּענסאַז.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>איבערקוקן די צוגעשטעלט Start Dedicated Server.bat און קאַנפיגיער זייַן לאָנטש סעטטינגס איידער נוצן. טאָן ניט שטעלן אָנליין באַדינונג קרעדיטאַנאַלס אין די סטאַרטינג אַרגומענטן פון Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>איבערקוקן duckoleon_content\config\ConfigTemplate.txt און קאַנפיגיער די סערווער ניצן די צוגעשטעלט בייַשפּיל. די שפּיל מאַנידזשיז זייַן אייגן נעץ סעטטינגס.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ניצט די Synix וועלט אין ServerData. דורכקוק ServerData\appsettings.json און די וועלט סעטטינגס אין ServerData\Worlds\Synix איידער עפן די סערווער צו פּלייַערס.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>איבערקוקן די סערווער סעטטינגס און די געבויט-אין סטאַטוס API דיסקרייבד אין README.md. די סטאַטוס סוףפּונקט ניצט פּאָרט 3000 דורך פעליקייַט.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix סטאַרץ די דעדאַקייטאַד GrappleServer מיט לאָגינג ענייבאַלד. ניצן זייַן סערווער סעטטינגס פֿאַר אַקסעס און נעץ.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>די Steam פּרעסעט סטאַרץ Dropzone אויף Wetlands. ניצן די צוגעשטעלט סערווער דאָקומענטיישאַן צו איבערקוקן די שפּיל מאָדע, באָט ציילן און גלייַכן סעטטינגס.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>איבערבליק ServerConfig.ini איידער איר אָנהייבן. Synix לאָנטשט די דעדאַקייטאַד ServerMap מיט די צוגעשטעלט קאַנפיגיעריישאַן.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>ניצן Configs\server.example.ini ווי אַ רעפערענץ פֿאַר די שפּיל, Steam און אָנפֿרעג פּאָרץ. רעדאַגירן דיין אייגענע סערווער סעטטינגס איידער האָסטינג.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>דער ערשטער לאָנטשינג שאַפֿן server.yaml. האַלטן דעם סערווער איידער עדיטינג די טעקע. ניצן server.example.yaml ווי אַ רעפערענץ און איבערקוקן אַקסעס ריסטריקשאַנז און נעץ סעטטינגס.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Gang Beasts. קאָנטראָלירן די נאָמען, פּאָרט, פּאַראָל און עפנטלעך וויסיביליטי אין די צוגעשטעלט סערווער ענוואַפּער איידער האָסטינג.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>דעם פּראָפיל סטאַרץ די באַנדעד GoldSrc סערווער מיט די zamnhlmp מאָד. קאָנטראָלירן די מאָד סעטטינגס און אינסטאַלירן מאַפּס איידער האָסטינג.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Industrial Legion. Synix סטאַרץ Warfare4Server מיט די Steam לאָג אָפּציע. ניצן די דעדאַקייטאַד סערווער סעטטינגס צו קאַנפיגיער צוטריט און נעץ.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>אָנהייבן אַמאָל, האַלטן די סערווער, דעמאָלט רעדאַגירן InfiniteRails_Data\config.txt. אַ ליידיק whitelist.txt אַלאַוז אַלעמען צו פאַרבינדן.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>דאָס הייבט אָן די קאַרטל EpicCity. קאָנטראָלירן די הערן פּאָרט, שפּילער לימיט און סערווער נאָמען איידער טיילן דיין סערווער.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>שאַפֿן server-config.json מיט די באַנדאַלד סערווער פאַרוואַלטער אָדער די סערווער ס --init-config אָפּציע. איבערקוקן די קאַנפיגיעריישאַן איידער סטאַרטינג. טאָן ניט שטעלן קאַרטל דינסט קרעדיטאַנאַלס אין די אָנהייב אַרגומענטן.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>נאָכגיין די ינסטאַלירונג גייד אין Setup Instructions און קאָנטראָלירן JsonData\ServerInfo.json איידער כאָוסטינג. קאָנטראָלירן די .NET באדערפענישן פֿאַר די Windows בויען.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>איבערבליק KoA\Saved\Config\WindowsServer\GameExample.ini. שטעלן די סעסיע נאָמען, ראַטעווען נאָמען און פּריוואַט פּאַסווערדז אין Game.ini איידער האָסטינג.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Legends of Aria Eternal. קאַנפיגיער דיין שאַרד אין די דעדאַקייטאַד סערווער לאָנטשער. ניצן די לאָנטשער צו אָנהייבן און האַלטן די שאַרד.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>קאָפּיע server.rp-example.cfg אָדער server.drift-example.cfg צו server.cfg און רעדאַגירן עס איידער אָנהייב. דער סערווער ניצט דעם Steam רעלע.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>די צוגעשטעלט DeathMatch פּרעסעט ניצט DM-Mars און די DedicatedServer2 קאַנפיגיעריישאַן דירעקטאָרי. דורכקוק די Steam און שפּיל פּאָרץ איידער אָנהייבן.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>דעם פּראָפיל דאַרף ינטעראַקטיוו מאָדע. נאָכפאָלגן README_SERVER.txt פֿאַר DirectPlay און איין מאָל AllSrv רעגיסטראַציע אין ינטעראַקטיוו מאָדע. האַלטן קיין Allegiance Windows דינסט ערשטער. Synix ינסטאַלירן נישט אָדער פירן די דינסט.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>דאס הייבט אן די 4v4 Hunt פארגעלייגט אויף Mansion. רעוויזיע געגנט און שפּיל כּללים קעגן די צוגעשטעלט start_server.bat ווען טשאַנגינג די לאָנטש אָפּציעס.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>דער קאָפּלאַס סערווער ניצט די פּאָרט פון די צוגעשטעלט Dedicated Server.bat דורך פעליקייַט. קאָנטראָלירן די סערווער סעטטינגס איידער האָסטינג.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ניצט די Windows סערווער עקסעקוטאַבאַל אין די אַלפא אָפּלאָדירן. איבערקוקן די סערווער רעזולטאַט און פאַרענדיקן קיין פארלאנגט באַקאַנד סיטאַליישאַן איידער האָסטינג.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Operation Valor. קאַנפיגיער די סערווער דורך זייַן צוגעשטעלט סעטטינגס. איבערקוקן די אויסגעקליבן שפּיל מאָדע און נעץ סעטטינגס איידער אַלאַוינג פּלייַערס צו פאַרבינדן.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>איבערבליק SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. זען Outerstellar_ServerOverrides_Help.txt פֿאַר די געשטימט סעטטינגס.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Over The Top: WWI. איבערקוקן ServerInfo.ini און ServerConfiguration.ini אין די סערווער טעקעס. קאַנפיגיערירן נעץ סעטטינגס און אַקסעס דאָרט איידער סטאַרטינג.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Past Fate. איבערקוקן די דעדאַקייטאַד סערווער סעטטינגס און נעץ קאַנפיגיעריישאַן איידער האָסטינג. די Windows לאָנטש קאַמאַנד קומט פון די Steam סערווער געצייַג.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix לאָנטשט די Windows ביינערי געהייסן אין StartServer.bat. רעווירן RemSurvival\Saved\Config\WindowsServer נאָך דער ערשטער לויפן.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>צוגרייטן Renown_Combat\Saved\Config\WindowsServer\Engine.ini מיט די אַרויסגעבן ס דעדאַקייטאַד סערווער EpicOnlineServices סעטטינגס ערשטער. האַלטן יענע וואַלועס פּריוואַט. קאָנטראָלירן די באַזונדער פייקאַן און RCON פּאָרץ.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>ינסטאַלירן די x64 .NET 8 לויפן צייַט. אין config.json, שטעלן AutoStartWorldName צו אַ יגזיסטינג וועלט אָדער קאַנפיגיער AutoCreateAndLoadWorld. האַלטן אַ באַקאַפּ איידער טשאַנגינג ווערלדז.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix סטאַרץ די כעדלאַס סערווער. קאָנטראָלירן די שפּיל סעטטינגס איידער טיילן זייַן אַדרעס.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>ניצן די צוגעשטעלט סערווער לאָנטשער צו קאַנפיגיערירן די סעסיע און אָנהייבן די סערווער. האַלטן די סעסיע אין די לאָנטשער איידער איר פאַרמאַכן עס.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>רעדאַקט server.cfg איידער איר אָנהייבן. איבערקוקן Readme-Server.txt פֿאַר סערווער לימאַץ און די טעקעס אונטער ServerConfig פֿאַר שפּיל סעטטינגס.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>לייענען SERVER_HOSTING_AGREEMENT.txt איידער כאָוסטינג. דער דעדאַקייטאַד סערווער ניצט די באַזע שפּיל Steam ID ווען עס סטאַרץ.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix הייבט אָן dedicated_server.exe גלייך. איבערקוקן די סערווער קאַנסאָול און שפּיל סעטטינגס איידער טיילן קשר דעטאַילס.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>דער סערווער הייבט זיך אן אין קהילה-מאָד. איבערקוקן די game_server_config JSON טעקעס אין Bin.Release.Dedicated פֿאַר די סעסיע איר פּלאַן צו לויפן.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>איבערקוקן די סערווער קאַנפיגיעריישאַן און שפּאָרן אָרט נאָך דער ערשטער לאָנטשינג. באַקאַפּן פונדרויסנדיק שפּאָרן דאַטן סעפּעראַטלי אויב עס איז אַרויס די ינסטאַלירונג דירעקטאָרי.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>דורכקוק די אַרייַנגערעכנט serverconfig.txt איידער באַלעבאָס. קאָנטראָלירן די שפּיל, טעקע אַריבערפירן און Steam אָנפֿרעג פּאָרץ אין אַז טעקע.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>דער ערשטער אָנהייב קריייץ Configs\WorldConfig.ini. וואַרטן פֿאַר ינסיאַליישאַן צו פאַרענדיקן, האַלטן די סערווער, דעמאָלט רעדאַגירן אַז טעקע איידער האָסטינג.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Starbound. אָנהייב אַמאָל, האַלטן, דעמאָלט רעווירן storage\starbound_server.config. שטעלן אַקסעס ריסטריקשאַנז און שפּילער אַקאַונץ דאָרט איידער שערווינג די סערווער.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste קריייץ אַ פעליקייַט וועלט אויף ערשטער אָנהייב. ניצן די פֿאַרבינדונג לינק מיט די פּינעד באַזיצער פון די סערווער קאַנסאָול. לאָקאַל ניצערס קען זען די פאַרבינדן פּאַראָל אויב איר אַרייַנננעמען עס אין די אָנהייב אָפּציעס.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>די צוגעשטעלט launch.bat פּראַמפּץ פֿאַר סערווער מאָדע און שפּיל מאָדע. פאַרענדיקן ביידע פּראַמפּץ אין די סערווער פֿענצטער. פֿאַרמאַכט דאָס פֿענצטער נאָך די סערווער גייט אַרויס.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>רעוויזיע options.ini אין Community-Server-Build. דער צוגעשטעלט סערווער הערט אויף TCP פּאָרט 58778. טיילן קשר דעטאַילס בלויז מיט טראַסטיד פּלייַערס.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>איבערקוקן די וועלט סעטטינגס אין settings.json איידער איר אָנהייבן. Synix האלט די אינסטאַלירן וועלט סעטטינגס ווען איר טוישן די סערווער נאָמען, פּאַראָל, פּאָרט אָדער שפּילער לימיט.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>קאַנפיגיער די זאָנע ניצן די צוגעשטעלט סערווער מכשירים. איבערקוקן אַקסעס סעטטינגס און נעץ באדערפענישן איידער טיילן די זאָנע.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>אָנהייב אַמאָל, דעמאָלט האַלטן. נאָכפאָלגן SNM2020\Content\Docs\Dedicated-Server-README.txt צו צוגרייטן Saved\Config\WindowsServer\Game.ini. שטעלן די באַזיצער Steam ID און נוצן אַ ערלויבט סערווער נאָמען.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>קלייַבן אַ שפּאָרן שפּעלטל און מאַפּע אין dedicated_server_config.json איידער האָסטינג. איבערקוקן די באַקאַפּ און פּלאַנעט סעטטינגס אין dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>איבערקוקן די סערווער סעטטינגס און שורה נאָך דער ערשטער אָנהייב. די Steam געצייַג לאָנטשט די Windows סערווער אונטער TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>די פעליקייַט וויזאַביליטי איז LAN. איבערקוקן server.cfg נאָך דער ערשטער לאָנטשינג און שטעלן אַ פּאַראָל איידער אַלאַוינג אינטערנעט פּלייַערס.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>דער באַנדלעד Windows לאָנטשער דאַרף PowerShell. איבערקוקן README.en.md און קאַנפיגיערירן די סוויווע איידער האָסטינג. די example.env טעקע איז בלויז אַ רעפֿערענץ.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix סטאַרץ די דעדאַקייטאַד סערווער מיט די Steam סערווער און לאָג אָפּציעס. דורכקוק די סערווער לאָג פֿאַר דיין פאַרבינדן דעטאַילס.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix סטאַרץ די באַנדעד TTT מאָד אין קאַנסאָול מאָדע. דורכקוק ttt\server.cfg און די מאַפּע ראָוטיישאַן איידער כאָוסטינג.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>איבערקוקן README_server.txt איידער באַלעבאָס. אָנפֿרעג פּאָרט = שפּיל פּאָרט + 1. לאָזן ביידע פֿרייַ פֿאַר יעדער פאַל.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>זיך איינשרייבן אויף Steam מיט א חשבון וואס פארמאגט Ultimate Poker. קאַנפיגיער דיין טיש און צוטריט סעטטינגס אין UP Server. באַשטעטיקן די פֿאַרבינדונג דעטאַילס אין זייַן פֿענצטער איידער איר רופן פּלייַערס.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>האַלטן די זעלבע שפּאָרן פּאַט און סצענאַר צווישן ריסטאַרטס. איבערקוקן די צוגעשטעלט README פֿאַר Steam רידיסטריביוטאַבאַל רעקווירעמענץ. גאַמעס פאַרקער ניצט Steam ריליי.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>איבערקוקן די סערווער לאָג און שפּיל סעטטינגס נאָך דער ערשטער לאָנטשינג. קאַנפיגיער צוטריט אין די שפּיל ס סערווער טעקעס.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>דעם פּראָפיל ניצט די Windows Vengeance Reboot עקסעקוטאַבאַל פון די דעדאַקייטאַד סערווער געצייַג. קאָנטראָלירן סערווער סעטטינגס איידער האָסטינג.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>רעדאַגירן playlist.txt און קאָנטראָלירן manual.txt איידער האָסטינג. די פעליקייַט Steam לאָנטש פּרעסטעט ינייבאַלז באָץ.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>דורכקוק די אינסטאַלירן serverprefs טעקעס און קלייַבן די וועלט אין די סערווער קאַנסאָלע. ניצן די זעלבע סערווער פּרעפֿערענצן פֿאַר ווייַטער סטאַרץ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>ניצן די צוגעשטעלט WildOmissionServerConfigurator.exe צו קאַנפיגיערירן די דעדאַקייטאַד סערווער איידער סטאַרטינג עס אין Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ניצן די דעדאַקייטאַד סערווער פֿענצטער צו אויסקלייַבן און קאַנפיגיערירן אַ וועלט. באַשטעטיקן די נעץ סעטטינגס פֿאַר די אויסגעקליבן וועלט איידער טיילן עס.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>איבערקוקן די סעטטינגס און אַקסעס אָפּציעס צוגעשטעלט דורך Zector7Server איידער טיילן דיין קשר דעטאַילס.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>דאָס איז די GoldSrc אויסגאבע. איבערקוקן zp\server.cfg איידער סטאַרטינג און נוצן מאַפּס אינסטאַלירן אונטער zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>איבערבליק ZSGO\Content\DedicatedServer\ServerConfig.json. נוצן פאַרשידענע וואַלועס פֿאַר די שפּיל און Steam אָנפֿרעג פּאָרץ.</value></data>
 </root>

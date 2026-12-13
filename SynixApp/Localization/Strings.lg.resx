@@ -6034,6 +6034,7 @@ Funa ekifo ekirala oba olonde ekifo ekirala w'oyinza okukikuuma, oluvannyuma gez
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam okuyingira kwaggibwawo, kwagaanwa, oba enteekateeka ey'okuteeka obutuufu teyasobola kukakasibwa.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Yingira Steam ng'olina akaawunti eya {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Ekibi: AppID teyazuulibwa, tewali kuwandiisa, oba SteamCMD yategeezezza obutali butuukirivu.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ema nga tonnakyusa fayiro eziba zeetaaga okuddaabirizibwa. Teweerabiranga nsi er
 OMUTANSI bw'Atasobola Kubeerawo
 Weekenneenye eddiyo, emizannyo/embeera z'okuzimbamu, mods ze weetaaga, n'ekifo ekituufu eky'okuzimbamu/protocol y'eddiyo eryo. Bw'oba oyagala okufuluma mu kiseera ekitali kya wala, weetegereze mu katabo k'emizannyo obanga waliwo ensobi eziri mu kukkiriza, mu kiseera ky'okutambuliramu, mu ndowooza, oba mu ngeri gye weesigamye ku bintu.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Kozesa entambula za game.mods GUID mu server JSON. Okukebera kwa -addons/-addonsDir mu kitundu kyabwe ngeri y'okusangamu ey'enjawulo, so si kuzimba kwa Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
 
 1. Tandikawo olupapula lwonna olw'okutandika okusooka, lukomye, era oluvannyuma olina okuteekawo enteekateeka z'olupapula lwo!
 
-2. Yiga 'serverConfig_Core.txt' okukyusakyusa eby'okulonda by'eggye, engeri z'omuzannyo, n'ebiwandiiko by'omulabirizi.
+2. Yiga 'serverconfig_default.txt' okukyusakyusa eby'okulonda by'eggye, engeri z'omuzannyo, n'ebiwandiiko by'omulabirizi.
 
 3. Ekiwandiiko ky'Obuyinza: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix teyasobola kusanga nsonga erimu "{0}".
@@ -11910,13 +11911,13 @@ Gezaako ebigambo ebitonotono oba okunoonya ekigambo ekirina akakwate nga Satisfa
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>OMUTWE</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Yanguza Eby'Okusalawo n'Ebiragiro eby'Okuggya</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Tekyetaagisa</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
 
-1. Tandika okuweereza omulundi gumu okufulumya 'Settings.xml', oluvannyuma ogimuggyeko.
+1. Ssaawo 64-bit .NET 6 runtime ku CryoFall, otandike okuweereza omulundi gumu, oluvannyuma ogimuggyeko.
 
-2. Yiga ekiwandiiko kya XML okukyusa amateeka g'omupiira gw'omuzannyo n'ebisaanyizo by'obukuumi.
+2. Yiga 'Data\SettingsServer.xml' okuteekawo omuweereza n'abaweereza be.
 
-3. Ekiwandiiko Ekiragiddwa: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Ekiwandiiko Ekiragiddwa: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Enkola ya Synix eyogera ku mbeera ya kati</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
 
@@ -12133,11 +12134,11 @@ EBIKAMU N'EBIKAMU
 Okusoomoozebwa kusoma ebitundu eby'okuddaabiriza ebivuddeko n'ebivuddemu ebya Java, ebizibu by'okujjukira, okwesigama, ekifo, ensi, n'ebiseera eby'okukyuka. Tewali kifaananyi kyonna ekizuuliddwa si bukakafu obulaga nti omuweereza mulamu bulungi. Ebirungi by'obuvunaanyizibwa bisobola okuggulawo omulabirizi w'ebikozesebwa; CPU ne RAM ez'okulonda si ze zisinga okuteekawo akabonero k'omutindo gw'empaka.
 
 Essuula ziggula Synix eziriwo okuddaabiriza n'okuddaabiriza. Londa ennaku ze wandyagadde, essaawa, engeri omuzannyi gy'alindamu, bye wandyagadde okukola, n'engeri gye wandyagadde okukyusibwamu. Ekifo ky'emirimu tekikola nteekateeka ey'okubiri oba okukyusa enteekateeka yo mu butereevu.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
 
-1. Genda ku muddubuzi omulundi gumu okuleeta 'ServerConfig.json', oluvannyuma ogimuggyeko.
+1. Weekenneenye ebifo TCP ne UDP mu 'SFS2X\config\server.xml'.
 
-2. Fulumya fayiro ya JSON okussaawo amateeka g'ebika n'ebitundu by'ebizinga.
+2. Synix etandika omuddugavu Java ng'ayita mu 'SFS2X\oor-server.bat'.
 
 3. Ekiwandiiko Ekiragiddwa: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Weeyongere okukebera ku mikutu gy'empuliziganya ng'otunuulira ekibuga n'obukodyo
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kyetaagisa entegeka ya Metamod:Source ne SourceMod ezituukagana ku kivvulu kino. Plugins .smx ezikoleddwa zigenda mu synergy/addons/source mod/plugins; Enkyusa, gamedata n'ebiwandiiko ebikwatagana nabyo bibeera mu buwandiike bwabyo.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Omutunzi awandiika obuwagizi bwa mod ya multiplayer n'omulabirizi wa mod. Build 41 ne Build 42 mods tezigenda kusasulwa; Mod identifiers, dependencies, load order and the dedicated-server setup must match the installed build. Weekenneenye okulabula okw'amaanyi n'okukuuma ensi nga teyinnafuuka nkyukakyuka.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>EKY'OBUGANYA KIKULU KY'EKYetaagisa:
 
 1. Tandikawo olupapula lwonna olw'okutandika okusooka, lukomye, era oluvannyuma olina okuteekawo enteekateeka z'olupapula lwo!
 
-2. Okukyusa "Game.ini" okussaawo amateeka g'ekitundu n'okukuuma obuyinza obw'okuyingira.
+2. Weekenneenye 'DedicatedServerConfig.cfg' n'ekyusa ebigambo by'okuteeka mu nkola nga tonnaba kusembeza.
 
 3. Ekiwandiiko ky'Obuyinza: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Ebipakiti eby'okuteekawo ku bakozi</value></data>
@@ -14401,4 +14402,92 @@ Okukkiriza okuggyako nga lino lye linnya lyo.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Okugatta ku ekyo, okuteeka omukono ku bantu ab'enjawulo tekujja kusindikibwa. Bw'oba okozesa entambula ey'oku wala, gattika kompyuta empya ku akaawunti yo ku manager.synix.info oluvannyuma lw'okuddaabiriza Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Obuyambi bwa Mods z'abaweereza tebukakasiziddwa mu kivvuunula kino. Weeyongere okukebera ekiragiro kya mod author s dedicated server nga tonnasalawo folda.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Empapula z'ekika kya Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Ssa fayiro .pak ezituukagana butereevu mu katabo mods aka server ey'enjawulo. Kozesa amannya g'ebiwandiiko ag'enjawulo era n'okukuuma olupapula n'abazannyi ku biwandiiko ebituukagana.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Okuteeka mu game/csgo/addons ebifaananyi eby'enjawulo eby'ekika Metamod ne CounterStrikeSharp. Kolera ku bulagirizi bw'omuwandiisi w'e plugin ku bikwata ku kwesigama n'okuddamu okutandika kuweereza.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Ebipakiti eby'okukyusakyusa ku muddu</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Londa ekitabo ekirimu amatabi ag'omutindo --mods-dir n'okusaasaanya amatabi g'omutungo --enable-mods. Weetaaga okukebera okusinziira ku ngeri gye wabadde otambuzaamu.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ekyuma Steam kitandika AceSquaredDedicated.exe butereevu. Munoonyereze enteekateeka z'omuddugavu nga temunnaba kussaako nkolagana.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Okusookera ddala, Server Config.ini yeetebwa. Leka omuddugavu okukyusa enteekateeka y'okuteekawo n'okutuuka awo. Weekenneenye ekitebe ky'okuwummulako okulaba koodi yo ey'okuyingira.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Weekenneenye StartServer.bat eyateekebwawo n'obutonde bw'omuddugavu wo nga tonnaba kutandika. Omutambuzi atwala enteekateeka z'omufulumizi z'obuweereza ku Intaneeti.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Assetto Corsa EVO. Kozesa omutambuzi w'ensimbi eyateekebwawo okulonda ebidduka, emmotoka, enkola z'empuliziganya n'amateeka g'omukolo. Okutandika n'okuyimirizaawo ebitundu mu kiwato.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Okunoonyereza AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Ssaawo Password, Capacity ne Administrator ID Steam nga tonnaba kusembeza.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Soma ekiwandiiko ekirimu obuvunanyizibwa ekirina mu fayiro za server nga tonnatandika. Weekenneenye enkola y'okuweereza n'okuteekawo ekifo nga tonnaba kuyita bazannyi.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Kozesa enteekateeka z'omuddugaza ey'enjawulo okufuga okuyingira n'okuteeka omukutu ku mikutu. Weekenneenye ekifo ky'okuzannya n'abantu.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Weekenneenye Birthright\Saved\Config\WindowsServer\Game.ini olw'erinnya ly'omupiira n'okutegeeza. Sserva ekozesa entegeka z'empapula.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Oluvannyuma lw'okutandika okusooka, leka okuyimirizaawo omuweereza. Ssaawo abafuzi n'obutonde mu BRICK_2\Saved\BrickServer.json. Weekenneenye SERVER_SETTINGS.txt mu ffooda y'emu.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Funa akabonero ak'okuweereza akaweereza mu akaawunti yo eya Brickadia. Kwekkaanya n'okukozesa akabonero ka njawulo buli kiseera.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Koppi ServerSettingsExample.ini okutuuka CURE2\Saved\Config\WindowsServer\ServerSettings.ini bw'eba nga tekyaliwo. Weekenneenye okutambula kwa mmaapu, bots n'obwesasuzi obw'omunda eyo.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profiili eno erimu server CS2 ey'obwannannyini. Ssaawo ekifo eky'okuddaabiriza App 730 yonna era otandike Steam Game Server Login Token ey'enjawulo ku nsonga eno. Weekuumenga akabonero ako.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Ssaawo 64-bit .NET 6 runtime ekwetaagibwa CryoFall. Funa Data\SettingsServer.xml oluvannyuma lw'okulonda okusooka.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Ssa Node.js n'okwetegereza start.bat eyateekebwawo nga tannafulumizibwa. Ekiddako npm install n'ekiddako npm start n'ekivaamu ekitebe ky'ekiragiro kiggulwawo. Ssaawo settings.json nga tonnasula.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Weekenneenye enkola y'omuddugavu ey'enjawulo nga tonnayita batambi. Enkolagana ey'akabonero ekozesa UDP 7777 ne 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Munoonyereza ID ya server, ekitundu n'obutonde obwesigamiziddwa nga tonnasula. Ekyusa ID ya server bw'oba osembeza ebitundu ebingi.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Weekenneenye Start Dedicated Server.bat eyateekebwawo n'otegeka enkola y'okutangula nga tonnaba kugikozesa. Tosaanidde kuteeka obujulizi bw'obuweereza obw'oku Intaneeti mu nsonga z'okutandika Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Laba duckoleon_content\config\ConfigTemplate.txt n'otegeka omuddugavu ng'okozesa ekyokulabirako ekiweereddwa. Omuzannyo gufuga enteekateeka zaagwo.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ekozesa ensi ya Synix mu ServerData. Munoonye ServerData\appsettings.json n'ebifo eby'ensi mu ServerData\Worlds\Synix nga temunnaggula server eri abakinnyi.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Munoonyereze enkola y'okuweereza n'embeera ey'okubeera API eyogerwako mu README.md. Endpoint ya status ekozesa port 3000 ng'ekitegeeza.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix etandika GrappleServer ey'enjawulo ng'okukuba ebitabo kukkirizibwa. Kozesa enteekateeka z'omupiira we okuyingira n'okubeera mu kisaawe.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam preset etandika Dropzone ku Wetlands. Kozesa obuwandiike bw'omuddugavu obuweereddwa okwetegereza embeera y'omuzannyo, okubala bboot n'okuteekawo ebisaanyizo.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Weekenneenye ServerConfig.ini nga tonnatandika. Synix eyatandikawo ServerMap ey'enjawulo ng'eyongedde okuteekebwawo.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Kozesa Configs\server.example.ini ng'ekitabo ky'omuzannyo, Steam n'ebifo eby'okunoonyereza. Yiga enkola yo ey'okuweereza nga tonnaba kusembeza.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Okusookera ddala, server.yaml yeetebwa. Yimiriza omuddugavu nga tonnaba kukyusa fayiro. Kozesa server.example.yaml ng'ekintu eky'okutegeeza era weetegereze okukugira okuyingira n'obutonde bw'empaka.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Gang Beasts. Laba erinnya, ekifo, ekigambo ky'ekizingirizi n'obulabirizi bw'abantu bonna mu mpeke y'omuddugaza eyateekebwawo nga tonnaba kusembeza.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profiili eno etandika omuddugavu GoldSrc ng'akozesa zamnhlmp mod. Munoonyereze ebisaanyizo bya mod n'empapula eziteekeddwawo nga temunnaba kusula.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Industrial Legion. Synix etandika Warfare4Server ne Steam log option. Kozesa enkola y'okuweereza ey'okuweereza okusobola okuteekawo okuyingira n'okubeera mu kkubo ery'okuweereza.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Tandika omulundi gumu, ggyako omuddugaza, oluvannyuma olina okukyusa InfiniteRails_Data\config.txt. whitelist.txt etalina muntu yenna asobola okuyingira.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Kino kitandika n'akabonero EpicCity. Mwetegereze ekifo ky'okuwuliriza, ekkomo ly'omuzannyi n'erinnya ly'omuddugavu nga tonnasalawo kuweereza.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Yamba server-config.json ng'okozesa omulabirizi w'obubundi oba server s --init-config. Weekenneenye enteekateeka nga tonnatandika. Tosaanidde kuteeka obujulizi bw'obuweereza bw'ekitabo mu nsonga z'okutandika.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Goberera ekiragiro ky'okuteeka wansi wa Setup Instructions era weekenneenye JsonData\ServerInfo.json nga tonnatandika kusula. Weekenneenye ebisaanyizo .NET eby'okuzimba Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Okunoonyereza KoA\Saved\Config\WindowsServer\GameExample.ini. Ssaawo erinnya ly'okuwummula, baddemu erinnya n'ama password mu Game.ini nga tonnasembeza.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Legends of Aria Eternal. Weeteekemu ekitundu kyo mu server launcher ey'enjawulo. Kozesa omutwazi okutandika n'okuyimiriza ekikondo.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopya server.rp-example.cfg oba server.drift-example.cfg okudda ku server.cfg era ogitegeke nga tonnaba kutandika. Sserva ekozesa Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch preset erimu DM-Mars ne DedicatedServer2 configuration directory. Weekenneenye Steam n'ebibuga by'omuzannyo nga tonnaba kutandika.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profiili eno yeetaaga engeri ey'okuyingizaamu. Goberera README_SERVER.txt okuwandiisa DirectPlay n'okuwandiisa AllSrv omulundi gumu mu ngeri ey'okukwatagana. Ssaako essimu yonna Allegiance Windows okusooka. Synix teyeetaba oba okulabirira buweereza.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Kino kitandika okuteeka 4v4 Hunt ku Mansion. Yekenneenye amateeka g'ekitundu n'eg'omuzannyo ng'oggyeko start_server.bat eyaweebwa ng'okoze enkyukakyuka mu by'okulonda.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Omuweereza ataliko mutwe akozesa ekibuga okuva mu Dedicated Server.bat ekiweereddwa nga kyesigamye. Weekenneenye ebisaanyizo bya server nga tonnaba kusembeza.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ekozesa Windows server executable mu alpha download. Weekenneenye obuggya bw'omuddugavu n'okumaliriza okuteekawo kwonna okwetaagisa nga tonnaba kusembeza.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Operation Valor. Yamba omuweereza okuyitira mu mpisa ze. Yiga engeri y'omuzannyo n'obutebenkevu bw'empapula by'omuzannyi nga tonnaba kukkiriza batambi okwetaba.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Okunoonyereza SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Laba Outerstellar_ServerOverrides_Help.txt olw'obutonde obuwagirwa.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Over The Top: WWI. Laba ServerInfo.ini ne ServerConfiguration.ini mu fayiro za server. Ssaawo enkola y'okuteekawo omukutu n'okutuukako nga tonnaba kutandika.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Past Fate. Munoonyereza ku nteekateeka z'omuddugavu ey'enjawulo n'enteekateeka y'omutanda nga tonnasembeza. Ekiragiro kya Windows kiva mu nkola ya Steam server.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix eyatandikawo Windows binary eyitibwa StartServer.bat. Weekenneenye RemSurvival\Saved\Config\WindowsServer oluvannyuma lw'okutambula okusooka.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Ssaako Renown_Combat\Saved\Config\WindowsServer\Engine.ini ng'ogenda okusooka okuteekawo enkola ya EpicOnlineServices ey'omukubi w'ebitabo. Teeka ebintu ng'ebyo mu nkukutu. Weekenneenye ekitangaala eky'enjawulo n'ebifo RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Ssaawo x64 .NET 8 runtime. Mu config.json, set AutoStartWorldName ku nsi eriwo oba set AutoCreateAndLoadWorld. Weeyongere okubaako ky'okolawo ng'ensi tennakyuka.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix eyatandika omuddugavu ataalina mutwe. Weekenneenye enteekateeka z'omuzannyo nga tonnamubuulira ludda lwo.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Kozesa server launcher eyateekebwawo okussaawo session n'okutandika server. Tandika okuwummula nga tonnaggalawo.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Yiga server.cfg nga tonnaba kutandika. Weekenneenye Readme-Server.txt olw'ebifo eby'okuweereza n'ebi fayiro wansi wa ServerConfig olw'enteekateeka z'omuzannyo.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Soma SERVER_HOSTING_AGREEMENT.txt nga tonnaba kusembeza. Sserva ey'enjawulo ekozesa omuzannyo Steam ID nga gutandika.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix etandika dedicated_server.exe butereevu. Mwetegereze enteekateeka z'omupiira n'ez'omuzannyo nga tonnaba kussaako bikwata ku nkolagana.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Sserva etandika mu mbeera y'ekibiina. Weekenneenye fayiro game_server_config JSON mu Bin.Release.Dedicated olw'olukuŋŋaana lw'oba olina okutandika.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Yogerako ku nteekateeka y'obubbi bw'omubbi n'ofiisa ekifo oluvannyuma lw'okutandika. Bikwekweto eby'okuddaabiriza eby'ebweru byekuumanga ku bwawukana singa biri wabweru w'ekitabo ky'okuteekawo.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Weekenneenye serverconfig.txt nga tonnaba kusembeza. Weekenneenye omuzannyo, okuddaabiriza fayiro n'ebifo Steam eby'okusaba mu fayiro eyo.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Okutandika okw'olubereberye kuleeta Configs\WorldConfig.ini. Linda okutandika okukomekkerezebwa, ggyako okukomya omuddugaza, oluvannyuma olina okukyusa fayiro eyo nga tonnaba kusembeza.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Starbound. Tandika omulundi gumu, omale, oluvannyuma weeyongere okwetegereza storage\starbound_server.config. Ssaayo ekkomo ly'okuyingira n'amaakaunti g'omuzannyi awo nga tonnaba kussaamu sseriva.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ekola ensi ey'obutabanguko ku ntandikwa y'ekisooka. Kozesa akakwate ak'okugatta n'essatifiketi eyateekebwa okuva ku kasolya k'obubbi. Abakozesa ab'omu kitundu bayinza okulaba ebigambo eby'okuwummulako bw'obikwatako mu bikonde eby'okutandika.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat yabawa ebiragiro eby'okuweereza n'okuzannya. Yimalirako ebiwandiiko byombi mu ddirisa ly'omuddugavu. Ggalawo akasolya ako ng'omuddugavu avuddewo.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Okwekenneenya options.ini mu Community-Server-Build. Sserva eyateekebwawo ey'okuwuliriza ku TCP port 58778. Buulira abazannyi b'obwesige bokka.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Weekenneenye embeera y'ensi mu settings.json nga tonnaba kutandika. Synix ekwata ebisaanyizo by'ensi ebikaddewo bw'okyusa erinnya ly'omupiira, ekigambo ky'ekigambo ky'ekiddukiro, ekibuga oba ekkomo ly'omuzannyi.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Yambala ekifo ng'okozesa eby'okukozesa by'omuddugaza by'owadde. Yogerako ku nteekateeka z'okuyingira n'ebisaanyizo by'amasannyalaze nga tonnaba kussaawo kitundu.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Tandika omulundi gumu, oluvannyuma omale. Goberera SNM2020\Content\Docs\Dedicated-Server-README.txt okuteekateeka Saved\Config\WindowsServer\Game.ini. Ssaawo ID ya nnannyini Steam era kozesa erinnya ly'omupiira erikkirizibwa.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Salawo ekifo eky'okukuumira n'akafaananyi mu dedicated_server_config.json nga tonnaba kusembeza. Weekenneenye ebyuma eby'okuziyiza n'eby'okuteekawo ensi mu dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Munoonyereza ku nteekateeka za server n'olugendo oluvannyuma lw'okutandika okusooka. Ekyuma kya Steam kitandika okuweereza Windows wansi wa TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Obulabirizi obwesigamye LAN. Yogerako server.cfg oluvannyuma lw'okutandika okusooka n'oteekawo ekigambo ky'ekizingirwa nga tonnaba kukkiriza batambi ba Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Okutandika Windows kyetaagisa PowerShell. Weekenneenye README.en.md n'otegeka embeera y'obudde nga tonnaba kusembeza. Fayiro example.env y'ebigambo byokka.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix etandika server ey'enjawulo ne Steam server ne log options. Weekenneenye ekitabo ky'abaweereza okusobola okumanya ebisingawo ebikwata ku nkolagana yo.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix etandika mod TTT mu ngeri ya console. Weekenneenye ttt\server.cfg n'okukyuka kw'akafaananyi nga tonnaba kusembeza.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Weekenneenye README_server.txt nga tonnaba kusembeza. Ekibuga ky'okukebera = Ekibuga ky'okuzannya + 1. Leka bombi babeere ba ddembe.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Yingira Steam ng'olina akaawunti eya Ultimate Poker. Weeteekemu emmeeza yo n'ebintu by'osobola okusalawo mu UP Server. Weekenneenye ebitundu eby'okugatta mu ddirisa lyayo nga tonnaba kuyita batambi.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Kwata ekkubo erimu n'ebikemo bye bimu wakati w'okuddamu okutandika. Yekenneenye obwetaavu obuweereddwa README obw'okusaasaanya obuggya Steam. Emizannyo gy'entambula gyakozesa Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Weekenneenye enkola y'omupiira n'enteekateeka z'omuzannyo oluvannyuma lw'okutandika. Ssaawo okuyingira mu fayiro z'omupiira gw'omuzannyo.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profiili eno ekozesa Windows Vengeance Reboot ekikozesebwa okuva ku ky'okukozesa ekya server ey'enjawulo. Weekenneenye enteekateeka z'omuddugaza nga tonnaba kusembeza.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Yiga playlist.txt n'okwetegereza manual.txt nga tonnaba kusembeza. Okutandika Steam okusinziira ku mpisa, kusobozesa bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Laba fayiro za serverprefs eziteekeddwawo era olonde ensi mu kasolya k'abaweereza. Kozesa ebisaanyizo by'omuddugavu bye bimu ku ntandikwa endala.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Kozesa WildOmissionServerConfigurator.exe ey'okuteekawo okuteekawo omuddugaza omwetegefu nga tonnatandika ku Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Kozesa akasolya k'omupiira okwewaayo okulonda n'okuteekawo ensi. Mukubaganya ebirowoozo ku nteekateeka z'omukutu gw'okuweereza mu nsi yonna gwe walonda nga tonnamugabana.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Weebirize enteekateeka n'okusalawo okw'okutuuka ku Zector7Server nga tonnasobola kussaawo fayiro zo.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Kino kye kivvulu GoldSrc. Weekenneenye zp\server.cfg nga tonnaba kutandika era kozesa mmaapu eziteekeddwa wansi wa zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Okunoonyereza ZSGO\Content\DedicatedServer\ServerConfig.json. Kozesa ebisaanyizo eby'enjawulo ku mupiira n'ebifo eby'okunoonyereza Steam.</value></data>
 </root>

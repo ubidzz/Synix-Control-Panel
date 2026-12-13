@@ -6034,6 +6034,7 @@ Synix পৰিচালিত পাছৱৰ্ড আৰু Discord ৱেব
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam লগইন বাতিল কৰা হৈছে, প্ৰত্যাখ্যান কৰা হৈছে বা প্ৰমাণিত ইনষ্টলেচনটো পৰীক্ষা কৰিব নোৱাৰি।</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো {0} ৰ মালিক।</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam ত্রুটিঃ AppID পোৱা নাযায়, কোনো সাবস্ক্ৰিপশ্যন নাই, অথবা SteamCMD এ এটা বিফলতাৰ খবৰ দিছে।</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix এ এন্ট্ৰি সম্পাদনা বা আৰম্ভ 
 যদি খেলুৱৈসকলে যোগদান কৰিব নোৱাৰে
 পৰীক্ষা সংস্কৰণ, গেম/ল'ডাৰ সংস্কৰণ, প্ৰয়োজনীয় ম'ড আৰু নিৰ্বাচিত সংস্কৰণৰ প্ৰকৃত বন্দৰ/প্ৰট'কল। প্ৰাৰম্ভিক প্ৰস্থানৰ বাবে, চুক্তি, চালনা সময়, মেমৰি, বা নিৰ্ভৰযোগ্যতাৰ ভুলৰ বাবে খেলৰ লগ পৰীক্ষা কৰক।</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON চাৰ্ভাৰত game.mods GUID এন্ট্ৰী ব্যৱহাৰ কৰক। স্থানীয় -addons/-addonsDir পৰীক্ষা এটা পৃথক হোস্টিং মোড, Steam কৰ্মশালা আইডি স্থাপন নহয়।</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
 
 1. প্ৰাৰম্ভিক আৰম্ভণিৰ বাবে চাৰ্ভাৰটো সম্পূৰ্ণৰূপে আৰম্ভ কৰক, ইয়াক বন্ধ কৰক, আৰু তাৰ পিছত আপোনাৰ চাৰ্ভাৰ ছেটিংছ কনফিগাৰ কৰক!
 
-2. 'serverConfig_Core.txt' সংশোধন কৰি ৰেজিমেণ্ট বিকল্প, খেলৰ মোড আৰু প্ৰশাসকৰ আইডিসমূহ সামঞ্জস্য কৰক।
+2. 'serverconfig_default.txt' সংশোধন কৰি ৰেজিমেণ্ট বিকল্প, খেলৰ মোড আৰু প্ৰশাসকৰ আইডিসমূহ সামঞ্জস্য কৰক।
 
 3. অফিচিয়েল ডকুমেন্টেশ্যনঃ https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synixএ "{0}" ধাৰণ কৰা এটা বিষয় বিচাৰি নাপালে।
@@ -11910,13 +11911,13 @@ Synix এ এন্ট্ৰি সম্পাদনা বা আৰম্ভ 
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>প্ৰবন্ধ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>বিকল্প আৰু বাহ্যিক স্ক্ৰিপ্ট আৰম্ভ কৰক</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>প্ৰয়োজনীয় নহয়</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
 
-1. 'Settings.xml' আউটপুট কৰিবলৈ এবাৰ চাৰ্ভাৰ আৰম্ভ কৰক, তাৰ পিছত ইয়াক বন্ধ কৰক।
+1. 64-bit .NET 6 ৰানটাইম CryoFall ইনষ্টল কৰক, এবাৰ চাৰ্ভাৰ আৰম্ভ কৰক, তাৰ পিছত ইয়াক বন্ধ কৰক।
 
-2. গেম চাৰ্ভাৰৰ নিয়ম আৰু সুৰক্ষা মানবোৰ কাস্টমাইজ কৰিবলৈ XML ডকুমেন্ট সম্পাদনা কৰক।
+2. চাৰ্ভাৰ আৰু ইয়াৰ অপাৰেটৰসমূহ কনফিগাৰ কৰিবলৈ 'Data\SettingsServer.xml' সম্পাদনা কৰক।
 
-3. অফিচিয়েল ডকুমেণ্টেশ্যনঃ https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. অফিচিয়েল ডকুমেণ্টেশ্যনঃ https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix ইঞ্জিনৰ দ্বাৰা প্ৰতিবেদন কৰা বৰ্তমান অৱস্থা</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
 
@@ -12133,11 +12134,11 @@ Modrinth ডাউনলোডসমূহ হেশ-চেক কৰা হৈ�
 ৰোগ নিৰ্ণয়ৰ ক্ষেত্ৰত শেহতীয়াকৈ Java, মেমৰি, নিৰ্ভৰশীলতা, বন্দৰ, বিশ্ব আৰু টিক-টাইম সমস্যাসমূহৰ বাবে লগ আৰু ক্র্যাশ-ৰিপ'ৰ্ট লেটসমূহ পঢ়া যায়। কোনো চিনাক্ত নিদৰ্শনেই প্ৰমাণ নহয় যে ছাৰ্ভাৰটো সুস্থ। কাৰ্যক্ষমতা সম্পদৰ মনিটৰ খোলায়; CPU আৰু RAM মিটাৰবোৰ খেলৰ টিক প্ৰফাইলিংৰ সলনি নহয়।
 
 সময়সূচীবোৰে Synix ৰ বিদ্যমান পুনঃসূচনা আৰু ৰক্ষণাবেক্ষণ ছেটিংসমূহ মুকলি কৰে। ইচ্ছুক দিন, সময়, খেলুৱৈৰ অপেক্ষাৰ আচৰণ, ব্যাকআপ আৰু আপডেট বিকল্পসমূহ চয়ন কৰক, তাৰ পিছত পুনৰীক্ষণ কৰক আৰু সঞ্চয় কৰক। কৰ্মক্ষেত্ৰটোৱে দ্বিতীয় সময়সূচী সৃষ্টি নকৰে বা আপোনাৰ সময়সূচী স্বয়ংক্ৰিয়ভাৱে সলনি নকৰে।</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
 
-1. এবাৰ চাৰ্ভাৰটো চলাই 'ServerConfig.json' সৃষ্টি কৰক, তাৰ পিছত ইয়াক বন্ধ কৰক।
+1. 'SFS2X\config\server.xml'ত TCP আৰু UDP পোৰ্টসমূহ পৰীক্ষা কৰক।
 
-2. JSON ফাইলটো আপডেট কৰক যাতে ক্লান নিয়ম আৰু দ্বীপ প্ৰকাৰসমূহ সংজ্ঞায়িত কৰা হয়।
+2. Synix এ 'SFS2X\oor-server.bat'ৰ জৰিয়তে Java চাৰ্ভাৰটো আৰম্ভ কৰে।
 
 3. অফিচিয়েল ডকুমেণ্টেশ্যনঃ https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Javaৰ বাবে, Synixৰ চেলেক্টৰৰ পৰা �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>এই চাৰ্ভাৰ সংস্কৰণৰ বাবে এক সামঞ্জস্যপূর্ণ Metamod:Source আৰু SourceMod বিল্ডৰ প্ৰয়োজন। সংকলিত .smx প্লাগিনবোৰ Synergy/addons/sourcemod/pluginsত যায়; সংযোজিত অনুবাদ, গেমেডাটা আৰু এক্সটেনশ্যনে তেওঁলোকৰ নথিভুক্ত ফোল্ডাৰসমূহ সংৰক্ষণ কৰে।</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader চাৰ্ভাৰ মোড</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ডেভেলপাৰে মাল্টি প্লেয়াৰ ম'ডৰ সমৰ্থন আৰু ম'ড মেনেজাৰক নথিভুক্ত কৰে। বিল্ড 41 আৰু বিল্ড 42 ম'ডবোৰ বিনিময়যোগ্য নহয়; মড পৰিচয়কৰণ, নিৰ্ভৰতা, লোড অৰ্ডাৰ আৰু ডেডিকেটেড-চাৰ্ভাৰ ছেটআপটো ইনষ্টল কৰা বিল্ডৰ সৈতে মিলিব লাগিব। অস্থিৰ হ'ব পৰা সতৰ্কবাণীসমূহ পুনৰীক্ষণ কৰক আৰু পৰিৱৰ্তনৰ পূৰ্বে বিশ্বক সমৰ্থন কৰক।</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP ৰ প্ৰয়োজনঃ
 
 1. প্ৰাৰম্ভিক আৰম্ভণিৰ বাবে চাৰ্ভাৰটো সম্পূৰ্ণৰূপে আৰম্ভ কৰক, ইয়াক বন্ধ কৰক, আৰু তাৰ পিছত আপোনাৰ চাৰ্ভাৰ ছেটিংছ কনফিগাৰ কৰক!
 
-2. 'Game.ini' সংশোধন কৰা যাতে ক্ষেত্ৰীয় নিয়ম আৰু সুৰক্ষিত প্ৰৱেশাধিকাৰ নিয়ন্ত্ৰণৰ ব্যৱস্থা কৰা হয়।
+2. 'DedicatedServerConfig.cfg' পৰীক্ষা কৰক আৰু হোস্টিং কৰাৰ আগতে ডিফল্ট পাছৱৰ্ড সলনি কৰক।
 
 3. অফিচিয়েল ডকুমেন্টেশ্যনঃ https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>চাৰ্ভাৰ মড পেকেজসমূহ</value></data>
@@ -14401,4 +14402,92 @@ Synix খুলি ৰাখক বা অতি কমেও হ্ৰাস �
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>ৰিমোট এক্সেস পেৰিঙৰ কোনো স্থানান্তৰ নহয়। যদি আপুনি ৰিমোট এচেছ ব্যৱহাৰ কৰে, তেন্তে Synix পুনৰুদ্ধাৰৰ পিছত manager.synix.infoত আপোনাৰ একাউণ্টৰ সৈতে নতুন কম্পিউটাৰটো সংযোজিত কৰক।</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>এই সংস্কৰণৰ বাবে ছাৰ্ভাৰ মডসমূহৰ সমৰ্থন নিশ্চিত কৰা হোৱা নাই। ম'ডৰ লেখকৰ ডেডিকেটেড ছাৰ্ভাৰ নিৰ্দেশনাসমূহ পৰীক্ষা কৰক ফোল্ডাৰ নিৰ্বাচন কৰাৰ আগতে।</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound ৰ বাবে মোড পেকেজ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>সমন্বিত .pak ফাইলসমূহক প্ৰত্যক্ষভাৱে ডেডিকেটেড চাৰ্ভাৰৰ mods ফোল্ডাৰত লগোৱা। একক ফাইল নাম ব্যৱহাৰ কৰক আৰু চাৰ্ভাৰ আৰু প্লেয়াৰসমূহক সামঞ্জস্যপূর্ণ সংস্কৰণত ৰাখক।</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod আৰু CounterStrikeSharp ৰ সৈতে সামঞ্জস্যপূর্ণ বিল্ডসমূহ game/csgo/addons ৰ অধীনত স্থাপন কৰক। নিৰ্ভৰশীলতা আৰু চাৰ্ভাৰ পুনঃসূচনাসমূহৰ বাবে প্লাগইনৰ লেখক ৰ নিৰ্দেশনাবোৰ অনুসৰণ কৰক।</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>চাৰ্ভাৰ সংশোধন পেকেটসমূহ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir ৰ সৈতে পেকেট ফোল্ডাৰসমূহৰ মূল ডিৰেক্টৰী নিৰ্বাচন কৰক আৰু পেকেট ম্যানিষ্ট আইডিসমূহ --enable-mods ৰ বাবে পাছ কৰক। পেকেজিং সক্ষম কৰাৰ আগতে সংৰক্ষণৰ সামঞ্জস্যতা পৰীক্ষা কৰক।</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ৰ টুলটো AceSquaredDedicated.exe ৰ পৰা প্ৰত্যক্ষভাৱে আৰম্ভ হয়। সংযোগ ভাগ কৰাৰ আগতে চাৰ্ভাৰৰ নিজৰ ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>প্ৰথমটো উৎক্ষেপণে Server Config.ini সৃষ্টি কৰে। সেৱকটো ৰিলি সলনি কৰিবলৈ আৰু তাত প্ৰৱেশ কৰিবলৈ সেৱক বন্ধ কৰক। আপোনাৰ যোগদানৰ কোডৰ বাবে কনচ'লত পৰীক্ষা কৰক।</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>আৰম্ভ কৰাৰ আগতে যোগান ধৰা StartServer.bat আৰু আপোনাৰ চাৰ্ভাৰ ছেটিংছ পৰীক্ষা কৰক। লঞ্চাৰে প্ৰকাশকৰ অনলাইন সেৱাৰ ছেটিংছ লোড কৰে।</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Assetto Corsa EVO ৰ মালিক। যোগান ধৰা চাৰ্ভাৰ লঞ্চাৰ ব্যৱহাৰ কৰি ট্ৰেক, গাড়ী, নেটৱৰ্ক ছেটিংছ আৰু ছেছনৰ নিয়ম নিৰ্বাচন কৰক। লঞ্চাৰখনত আৰম্ভ আৰু বন্ধ সেচন।</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>পুনৰীক্ষণ AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. হোস্টিং কৰাৰ আগতে পাছৱৰ্ড, সক্ষমতা আৰু প্ৰশাসক Steam আইডি কনফিগাৰ কৰক।</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>আৰম্ভ কৰাৰ আগতে ছাৰ্ভাৰ ফাইলসমূহৰ সৈতে অন্তৰ্ভুক্ত ডিছকাউলাৰখন পঢ়ক। খেলুৱৈসকলক আমন্ত্ৰণ কৰাৰ আগতে চাৰ্ভাৰ ছেটিংছ পৰীক্ষা কৰক আৰু অৱস্থান সংৰক্ষণ কৰক।</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>অ্যাক্সেস আৰু নেটৱৰ্কিং নিয়ন্ত্ৰণ কৰিবলৈ ডেডিকেটেড চাৰ্ভাৰৰ নিজস্ব ছেটিং ব্যৱহাৰ কৰক। সংযোগৰ বিষয়ে জানিবলৈ তেওঁৰ কনচ'লটো পৰীক্ষা কৰক।</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>চাৰ্ভাৰ নাম আৰু বিৱৰণৰ বাবে Birthright\Saved\Config\WindowsServer\Game.ini পৰীক্ষা কৰক। চাৰ্ভাৰটোৱে ইয়াৰ নেটৱৰ্ক ছেটিংছ পৰিচালনা কৰে।</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>প্ৰথমটো আৰম্ভ কৰাৰ পিছত, চাৰ্ভাৰ বন্ধ কৰক। BRICK_2\Saved\BrickServer.json ত প্ৰশাসক আৰু বিশ্ব ছেটিংছ কনফিগাৰ কৰক। সমীক্ষা SERVER_SETTINGS.txt একেটা ফোল্ডাৰত।</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>আপোনাৰ Brickadia একাউণ্টত এটা ডেডিকেটেড ছাৰ্ভাৰ হোস্টিং টোকেন সৃষ্টি কৰক। ইয়াক ব্যক্তিগতভাৱে ৰাখক আৰু প্ৰতিটো প্ৰদৰ্শনৰ বাবে পৃথক টোকেন ব্যৱহাৰ কৰক।</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini ৰ পৰা CURE2\Saved\Config\WindowsServer\ServerSettings.ini ৰ প্ৰতিলিপি যদি ইতিমধ্যে অস্তিত্ব নাই। ইয়াত মানচিত্ৰৰ ঘুৰি থকা, বট আৰু স্বয়ংক্ৰিয় আপডেটসমূহ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>এই প্ৰফাইলত এটা ৰাজহুৱা CS2 চাৰ্ভাৰ থাকে। সম্পূৰ্ণ App 730 ডাউনলোডৰ বাবে স্থান প্ৰদান কৰক আৰু এই উদাহৰণটোৰ বাবে পৃথক Steam Game Server Login Token সৃষ্টি কৰক। টোকেনটো গোপন ৰাখক।</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall ৰ বাবে প্ৰয়োজনীয় 64-bit .NET 6 ৰানটাইম স্থাপন কৰক। প্ৰথম প্ৰক্ষেপণৰ পিছত কনফিগাৰ Data\SettingsServer.xml ।</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js স্থাপন কৰক আৰু প্ৰক্ষেপণৰ পূৰ্বে যোগান ধৰা start.bat পৰীক্ষা কৰক। ই npm install ৰ পিছত npm start ৰ পিছত চলায় আৰু প্ৰস্থানত এটা কমাণ্ড উইণ্ডো মুকলি কৰি দিয়ে। হোস্টিং কৰাৰ আগতে settings.json কনফিগাৰ কৰক।</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>খেলুৱৈসকলক আমন্ত্ৰণ কৰাৰ আগতে ডেডিকেটেড চাৰ্ভাৰ কনফিগাৰেশ্যন পৰীক্ষা কৰক। ডিফল্ট সংযোগে UDP 7777 আৰু 7778 ব্যৱহাৰ কৰে।</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>হোস্টিং কৰাৰ আগতে চাৰ্ভাৰ আইডি, অঞ্চল আৰু সঞ্চিত ছেটিংছ পৰীক্ষা কৰক। যদি আপুনি একাধিক প্ৰদৰ্শন হোষ্ট কৰে তেন্তে চাৰ্ভাৰ আইডি সলনি কৰক।</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>যোগান ধৰা Start Dedicated Server.bat পৰীক্ষা কৰক আৰু ব্যৱহাৰ কৰাৰ আগতে ইয়াৰ প্ৰক্ষেপণ ছেটিংসমূহ কনফিগাৰ কৰক। Synix ৰ ষ্টাৰ্টআপ যুক্তিত অনলাইন সেৱা প্ৰমাণপত্ৰ নথকা।</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt পৰীক্ষা কৰক আৰু যোগান ধৰা উদাহৰণ ব্যৱহাৰ কৰি চাৰ্ভাৰ কনফিগাৰ কৰক। এই খেলখনে নিজৰ নেটৱৰ্ক ছেটিংছ পৰিচালনা কৰে।</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix এ Synix জগতক ServerData ব্যৱহাৰ কৰে। খেলুৱৈসকলৰ বাবে চাৰ্ভাৰ খোলাৰ আগতে ServerData\appsettings.json আৰু ServerData\Worlds\Synix ৰ বিশ্ব ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md ত বর্ণিত চাৰ্ভাৰ ছেটিংছ আৰু অন্তৰ্নির্মিত স্থিতি API পৰীক্ষা কৰক। ষ্টেটাছ এণ্ডপইন্টে ডিফল্টত পোৰ্ট 3000 ব্যৱহাৰ কৰে।</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix য়ে GrappleServer ক লগিং সক্ষম কৰি আৰম্ভ কৰে। ব্যৱহাৰ কৰক ইয়াৰ চাৰ্ভাৰ ছেটিংছ প্ৰৱেশ আৰু নেটৱৰ্কিংৰ বাবে।</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam প্ৰিসেট Dropzone ৰ আৰম্ভণি Wetlands । যোগান ধৰা চাৰ্ভাৰ ডকুমেন্টেশ্যন ব্যৱহাৰ কৰি খেলৰ মোড, বট গণনা আৰু মেচ ছেটিংছ পুনৰীক্ষণ কৰক।</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>আৰম্ভ কৰাৰ আগতে ServerConfig.ini পৰীক্ষা কৰক। Synix যোগান ধৰা কনফিগাৰেশ্যনৰ সৈতে ডেডিকেটেড ServerMap মুকলি কৰে।</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>খেলৰ বাবে Configs\server.example.ini ৰেফাৰেন্স হিচাপে ব্যৱহাৰ কৰক, Steam আৰু অনুসন্ধান বন্দৰসমূহ। হোস্টিং কৰাৰ আগতে আপোনাৰ নিজৰ চাৰ্ভাৰ ছেটিং সম্পাদনা কৰক।</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>প্ৰথমটো উৎক্ষেপণে server.yaml সৃষ্টি কৰে। ফাইল সম্পাদনা কৰাৰ আগতে চাৰ্ভাৰ বন্ধ কৰক। server.example.yaml ৰেফাৰেন্স হিচাপে ব্যৱহাৰ কৰক আৰু প্ৰৱেশাধিকাৰ সীমাবদ্ধতা আৰু নেটৱৰ্ক ছেটিংছ পুনৰীক্ষণ কৰক।</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Gang Beasts ৰ মালিক। হোস্টিং কৰাৰ আগতে যোগান ধৰা চাৰ্ভাৰ আচ্ছাদনত নাম, পোৰ্ট, পাছৱৰ্ড আৰু ৰাজহুৱা দৃশ্যমানতা পৰীক্ষা কৰক।</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>এই প্ৰফাইলটোৱে zamnhlmp মডৰ সৈতে GoldSrc চাৰ্ভাৰটো আৰম্ভ কৰে। হোস্টিং কৰাৰ আগতে মড ছেটিং আৰু ইনষ্টল কৰা মানচিত্ৰ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Industrial Legion ৰ মালিক। Synix ৰ আৰম্ভণি Warfare4Server ৰ সৈতে Steam লগ বিকল্পৰ সৈতে আৰম্ভ হয়। অ্যাক্সেস আৰু নেটৱৰ্কিং কনফিগাৰ কৰিবলৈ ডেডিকেটেড চাৰ্ভাৰ ছেটিং ব্যৱহাৰ কৰক।</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>এবাৰ আৰম্ভ কৰক, চাৰ্ভাৰ বন্ধ কৰক, তাৰ পিছত সম্পাদনা কৰক InfiniteRails_Data\config.txt. এটা খালী whitelist.txt এ সকলোকে যোগদান কৰিবলৈ অনুমতি দিয়ে।</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ইয়াৰ দ্বাৰা EpicCity মানচিত্ৰ আৰম্ভ হয়। আপোনাৰ চাৰ্ভাৰ শ্বেয়াৰ কৰাৰ আগতে শ্ৰৱণ পোৰ্ট, প্লেয়াৰ সীমা আৰু চাৰ্ভাৰৰ নাম পৰীক্ষা কৰক।</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>বণ্ডেল্ড চাৰ্ভাৰ মেনেজাৰ বা চাৰ্ভাৰৰ s --init-config বিকল্পৰ সৈতে server-config.json সৃষ্টি কৰক। আৰম্ভ কৰাৰ আগতে কনফিগাৰেশ্যন পৰীক্ষা কৰক। ষ্টাৰ্টআপ যুক্তিসমূহত ডিৰেক্টৰী সেৱা প্ৰমাণপত্ৰ নথকা হওক।</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions ৰ অন্তৰ্গত ইনষ্টলেশ্যন গাইড আৰু হোস্টিং কৰাৰ আগতে ৰিভিউ JsonData\ServerInfo.json অনুসৰণ কৰক। .NET বিল্ডৰ বাবে Windows প্ৰয়োজনীয়তা পৰীক্ষা কৰক।</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>পুনৰীক্ষণ KoA\Saved\Config\WindowsServer\GameExample.ini. হোস্টিং কৰাৰ আগতে ছেছনৰ নাম, নাম আৰু ব্যক্তিগত পাছৱৰ্ড Game.ini সংৰক্ষণ কৰক।</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Legends of Aria Eternal ৰ মালিক। আপোনাৰ শ্বেয়াৰ্ডক ডেডিকেটেড ছাৰ্ভাৰ লঞ্চাৰত কনফিগাৰ কৰক। লঞ্চাৰ ব্যৱহাৰ কৰি টুকুৰাটো আৰম্ভ কৰক আৰু বন্ধ কৰক।</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg বা server.drift-example.cfg ৰ পৰা server.cfg ত কপি কৰক আৰু আৰম্ভ কৰাৰ আগতে সম্পাদনা কৰক। ছাৰ্ভাৰে Steam ৰিলে ব্যৱহাৰ কৰে। পোৰ্ট ফৰৱাৰ্ডিংৰ প্ৰয়োজন নাই।</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>যোগান ধৰা DeathMatch প্ৰিসেটত DM-Mars আৰু DedicatedServer2 কনফিগাৰেশ্যন ডিৰেক্টৰী ব্যৱহাৰ কৰা হয়। আৰম্ভ কৰাৰ আগতে Steam আৰু খেলৰ বন্দৰসমূহ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>এই প্ৰফাইলৰ বাবে ইণ্টাৰেক্টিভ মোডৰ প্ৰয়োজন। DirectPlay আৰু এককালীন AllSrv পঞ্জীয়নৰ বাবে README_SERVER.txt অনুসৰণ কৰক ইণ্টাৰেক্টিভ মোডত। প্ৰথমে Allegiance Windows সেৱা বন্ধ কৰক। Synix এ সেৱাটো স্থাপন বা পৰিচালনা নকৰে।</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ইয়াৰ দ্বাৰা 4v4 Hunt প্ৰিসেট Mansion ত আৰম্ভ হয়। প্ৰক্ষেপণ বিকল্পসমূহ সলনি কৰাৰ সময়ত যোগান ধৰা start_server.bat ৰ বিৰুদ্ধে অঞ্চল আৰু খেলৰ নিয়মসমূহ পুনৰীক্ষণ কৰক।</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>মূৰবিহীন চাৰ্ভাৰে ডিফল্টভাৱে যোগান ধৰা Dedicated Server.bat ৰ পৰা পোৰ্ট ব্যৱহাৰ কৰে। হোস্টিং কৰাৰ আগতে চাৰ্ভাৰ ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix এ আলফা ডাউনলোডত Windows চাৰ্ভাৰ এক্সিকিউটেবল ব্যৱহাৰ কৰে। চাৰ্ভাৰ আউটপুট পৰীক্ষা কৰক আৰু হোস্টিং কৰাৰ আগতে প্ৰয়োজনীয় ব্যাকএণ্ড ছেটআপ সম্পূৰ্ণ কৰক।</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Operation Valor ৰ মালিক। সেৱকটো ইয়াৰ যোগান ধৰা ছেটিংছসমূহৰ জৰিয়তে কনফিগাৰ কৰক। খেলুৱৈসকলক সংযোগ কৰিবলৈ অনুমতি দিয়াৰ আগতে নিৰ্বাচিত খেলৰ মোড আৰু নেটৱৰ্ক ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>পুনৰীক্ষণ SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. সমৰ্থিত ছেটিংসমূহৰ বাবে Outerstellar_ServerOverrides_Help.txt চাওক।</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Over The Top: WWI ৰ মালিক। ছাৰ্ভাৰ ফাইলসমূহত ServerInfo.ini আৰু ServerConfiguration.ini পৰীক্ষা কৰক। আৰম্ভ কৰাৰ আগতে নেটৱৰ্ক ছেটিংছ কনফিগাৰ কৰক আৰু তাত প্ৰৱেশ কৰক।</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Past Fate ৰ মালিক। হোস্টিং কৰাৰ আগতে ডেডিকেটেড চাৰ্ভাৰ ছেটিংছ আৰু নেটৱৰ্ক কনফিগাৰেশ্যন পৰীক্ষা কৰক। Windows লঞ্চ কমান্ড Steam চাৰ্ভাৰ টুলৰ পৰা আহিছে।</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix এ Windows বাইনারি নামকৰণ কৰে StartServer.bat । প্ৰথম ৰানৰ পিছত RemSurvival\Saved\Config\WindowsServer পৰীক্ষা কৰক।</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>প্ৰথমে প্ৰকাশকৰ ডেডিকেটেড ছাৰ্ভাৰ EpicOnlineServices ছেটিংছ Renown_Combat\Saved\Config\WindowsServer\Engine.ini প্ৰস্তুত কৰক। সেই মূল্যবোধবোৰ গোপনে ৰাখক। পৃথক মেইকন আৰু RCON পোৰ্টসমূহ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ৰানটাইম ইনস্টল কৰক। config.json ত, AutoStartWorldName এটা বিদ্যমান জগতলৈ সেট কৰক বা AutoCreateAndLoadWorld কনফিগাৰ কৰক। বিশ্ব পৰিৱৰ্তনৰ আগতে backup ৰাখক।</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix এ মূৰবিহীন চাৰ্ভাৰটো আৰম্ভ কৰে। ইয়াৰ ঠিকনা ভাগ কৰাৰ আগতে খেলৰ ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>সেচনটো কনফিগাৰ কৰিবলৈ আৰু চাৰ্ভাৰটো আৰম্ভ কৰিবলৈ যোগান ধৰা চাৰ্ভাৰৰ লঞ্চাৰ ব্যৱহাৰ কৰক। লঞ্চাৰখন বন্ধ কৰাৰ আগতে অধিবেশনটো বন্ধ কৰক।</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>আৰম্ভ কৰাৰ আগতে server.cfg সম্পাদনা কৰক। ছাৰ্ভাৰ সীমাবদ্ধতাৰ বাবে Readme-Server.txt পৰীক্ষা কৰক আৰু খেলৰ ছেটিংছৰ বাবে ServerConfig তলৰ ফাইলসমূহ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>হোস্টিং কৰাৰ আগতে SERVER_HOSTING_AGREEMENT.txt পঢ়ক। ডেডিকেটেড চাৰ্ভাৰে আৰম্ভ হোৱাৰ সময়ত বেছ গেম Steam ID ব্যৱহাৰ কৰে।</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ৰ আৰম্ভণি dedicated_server.exe ৰ পৰা। সংযোগ বিৱৰণ বিনিময় কৰাৰ আগতে চাৰ্ভাৰ কনচোল আৰু খেলৰ ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>ছাৰ্ভাৰটো কমিউনিটি মোডত আৰম্ভ হয়। আপুনি চলাব বিচৰা অধিৱেশনৰ বাবে game_server_config JSON ফাইলসমূহ Bin.Release.Dedicated ত পৰীক্ষা কৰক।</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>প্ৰথমটো প্ৰক্ষেপণৰ পিছত চাৰ্ভাৰ কনফিগাৰেশ্যন পুনৰীক্ষণ কৰক আৰু অৱস্থান সংৰক্ষণ কৰক। বাহ্যিক সংৰক্ষণ তথ্যসমূহ পৃথকে ব্যাকআপ কৰক যদি ই ইনস্টলেশ্যন ডিৰেক্টৰিৰ বাহিৰত থাকে।</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>হোস্টিং কৰাৰ আগতে অন্তৰ্ভুক্ত serverconfig.txt সমীক্ষা কৰক। সেই ফাইলত খেল, ফাইল স্থানান্তৰ আৰু Steam অনুসন্ধান বন্দৰ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>প্ৰথম আৰম্ভণি সৃষ্টি কৰে Configs\WorldConfig.ini. আৰম্ভণিৰ বাবে অপেক্ষা কৰক, চাৰ্ভাৰ বন্ধ কৰক, তাৰ পিছত হোস্টিং কৰাৰ আগতে ফাইলটো সম্পাদনা কৰক।</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Starbound ৰ মালিক। এবাৰ আৰম্ভ কৰা, বন্ধ কৰা, তাৰ পাছত storage\starbound_server.config পৰীক্ষা কৰা। চাৰ্ভাৰ ভাগ কৰাৰ আগতে তাত প্ৰৱেশাধিকাৰ সীমাবদ্ধতা আৰু প্লেয়াৰ একাউণ্ট স্থাপন কৰক।</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste এ প্ৰথম ষ্টাৰ্টত এটা ডিফল্ট বিশ্ব সৃষ্টি কৰে। চাৰ্ভাৰ কনচৌলৰ পৰা পিন কৰা প্ৰমাণপত্ৰৰ সৈতে সংযোগ লিঙ্ক ব্যৱহাৰ কৰক। স্থানীয় ব্যৱহাৰকাৰীসকলে সংযোগৰ পাছৱৰ্ডটো দেখা পাব পাৰে যদি আপুনি ইয়াক ষ্টাৰ্টআপ বিকল্পত অন্তৰ্ভুক্ত কৰে।</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>সেৱক মোড আৰু খেলৰ মোডৰ বাবে launch.bat প্ৰম্পট যোগান ধৰা হৈছিল। চাৰ্ভাৰ উইণ্ডোত দুয়োটা প্ৰম্পট সম্পূৰ্ণ কৰক। ছাৰ্ভাৰটো ওলাই যোৱাৰ পিছত সেই উইণ্ডোটো বন্ধ কৰক।</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build ত options.ini পৰীক্ষা কৰা। যোগান ধৰা চাৰ্ভাৰ TCP পোৰ্ট 58778 ত শুনা যায়। কেৱল বিশ্বাসযোগ্য খেলুৱৈসকলৰ সৈতে সংযোগৰ তথ্য ভাগ কৰা।</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>আৰম্ভ কৰাৰ আগতে settings.json ৰ বিশ্ব সেটিংসমূহ পুনৰীক্ষণ কৰক। Synix ত আপুনি চাৰ্ভাৰৰ নাম, পাছৱৰ্ড, পোৰ্ট বা প্লেয়াৰ সীমা সলনি কৰিলে স্থাপন কৰা বিশ্ব ছেটিংসমূহ সংৰক্ষণ কৰে।</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>যোগান ধৰা চাৰ্ভাৰ টুল ব্যৱহাৰ কৰি অঞ্চলটো কনফিগাৰ কৰক। জ'ন ভাগ কৰাৰ আগতে প্ৰৱেশাধিকাৰ ছেটিং আৰু নেটৱৰ্ক প্ৰয়োজনীয়তা পৰীক্ষা কৰক।</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>এবাৰ আৰম্ভ কৰক, তাৰ পাছত বন্ধ কৰক। Saved\Config\WindowsServer\Game.ini প্ৰস্তুত কৰিবলৈ SNM2020\Content\Docs\Dedicated-Server-README.txt অনুসৰণ কৰক। মালিক Steam আইডি ছেট কৰক আৰু অনুমতি দিয়া চাৰ্ভাৰৰ নাম ব্যৱহাৰ কৰক।</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>হোস্টিং কৰাৰ আগতে dedicated_server_config.json ত এটা সঞ্চয় স্থান আৰু মানচিত্ৰ নিৰ্বাচন কৰক। dedicated_server_attributes.txt ত ব্যাকআপ আৰু গ্ৰহসমূহৰ ছেটিংছ পুনৰীক্ষণ কৰক।</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>প্ৰথম আৰম্ভণিৰ পিছত চাৰ্ভাৰ ছেটিং আৰু ৰুট পৰীক্ষা কৰক। Steam টুলে TheBus\Binaries\Win64 ত Windows চাৰ্ভাৰ মুকলি কৰে।</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ডিফল্ট দৃশ্যমানতা হৈছে LAN. প্ৰথমটো লঞ্চৰ পিছত server.cfg পৰীক্ষা কৰক আৰু ইন্টাৰনেট প্লেয়াৰসমূহ অনুমতি দিয়াৰ আগতে এটা পাছৱৰ্ড ছেট কৰক।</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows লঞ্চাৰৰ বাবে PowerShell আৱশ্যক। README.en.md পৰীক্ষা কৰক আৰু হোস্টিং কৰাৰ আগতে পৰিৱেশটো কনফিগাৰ কৰক। example.env ফাইলটো কেৱল প্ৰসংগতহে।</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix এ ডেডিকেটেড চাৰ্ভাৰ Steam চাৰ্ভাৰৰ সৈতে আৰম্ভ কৰে আৰু লগ বিকল্পসমূহ দিয়ে। আপোনাৰ সংযোগৰ তথ্যৰ বাবে ছাৰ্ভাৰ লগটো পৰীক্ষা কৰক।</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix কনচ'ল মোডত বেণ্ডেলড TTT মড আৰম্ভ কৰে। হোস্টিং কৰাৰ আগতে ttt\server.cfg আৰু মানচিত্ৰৰ ঘূৰ্ণন পৰীক্ষা কৰক।</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>হোস্টিং কৰাৰ আগতে README_server.txt পৰীক্ষা কৰক। অনুসন্ধান বন্দৰ = খেল বন্দৰ + 1. দুয়োটা প্ৰক্ৰিয়াৰ বাবে দুয়োটাকে মুক্ত কৰি ৰাখা।</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Steam ৰ সৈতে এটা একাউণ্ট লগ ইন কৰক যিটো Ultimate Poker ৰ মালিক। UP Server ত আপোনাৰ টেবুল আৰু প্ৰৱেশাধিকাৰ ছেটিংছ কনফিগাৰ কৰক। খেলুৱৈসকলক নিমন্ত্ৰণ কৰাৰ আগতে ইয়াৰ উইণ্ডোত সংযোগৰ তথ্য নিশ্চিত কৰক।</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>পুনঃসূচনাসমূহৰ মাজত একে সংৰক্ষণ পথ আৰু দৃশ্যপট ৰাখক। Steam ৰ পুনৰ বিতৰণযোগ্য প্ৰয়োজনীয়তাৰ বাবে যোগান ধৰা README পৰীক্ষা কৰা। খেলৰ যান-বাহনৰ ব্যৱহাৰ Steam ৰিলে।</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>প্ৰথম প্ৰক্ষেপণৰ পিছত চাৰ্ভাৰ লগ আৰু খেলৰ ছেটিংছ পৰীক্ষা কৰক। খেলৰ চাৰ্ভাৰ ফাইলসমূহত প্ৰৱেশাধিকাৰ কনফিগাৰ কৰক।</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>এই প্ৰফাইলত ডেডিকেটেড চাৰ্ভাৰ টুলৰ পৰা Windows Vengeance Reboot এক্সিকিউটেবল ব্যৱহাৰ কৰা হয়। হোস্টিং কৰাৰ আগতে চাৰ্ভাৰ ছেটিংছ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt সম্পাদনা কৰক আৰু হোস্টিং কৰাৰ আগতে manual.txt পৰীক্ষা কৰক। ডিফল্ট Steam লঞ্চ প্ৰিসেটত বটসমূহ সক্ষম কৰা হয়।</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>স্থাপন কৰা serverprefs ফাইলসমূহ পৰীক্ষা কৰক আৰু চাৰ্ভাৰ কনচোলত বিশ্ব নিৰ্বাচন কৰক। পৰৱৰ্তী আৰম্ভণিৰ বাবে একেটা চাৰ্ভাৰ পছন্দ ব্যৱহাৰ কৰক।</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>যোগান ধৰা WildOmissionServerConfigurator.exe ব্যৱহাৰ কৰি Synix ত আৰম্ভ কৰাৰ আগতে ডেডিকেটেড চাৰ্ভাৰ কনফিগাৰ কৰক।</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>বিশ্ব নিৰ্বাচন আৰু কনফিগাৰ কৰিবলৈ ডেডিকেটেড চাৰ্ভাৰ উইণ্ডো ব্যৱহাৰ কৰক। ভাগ কৰাৰ আগতে নিৰ্বাচিত বিশ্বৰ নেটৱৰ্ক ছেটিংছ নিশ্চিত কৰক।</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>আপোনাৰ সংযোগ বিৱৰণ ভাগ কৰাৰ আগতে Zector7Server-এ প্ৰদান কৰা ছেটিংছ আৰু প্ৰৱেশাধিকাৰ বিকল্পসমূহ পৰীক্ষা কৰক।</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>এয়া GoldSrc সংস্কৰণ। zp\maps ৰ অধীনত স্থাপন কৰা মানচিত্ৰ ব্যৱহাৰ কৰি আৰম্ভ কৰাৰ আগতে zp\server.cfg পৰীক্ষা কৰক।</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>পুনৰীক্ষণ ZSGO\Content\DedicatedServer\ServerConfig.json. খেল আৰু Steam সোধ-পোষ্টৰ বাবে ভিন্ন মান ব্যৱহাৰ কৰক।</value></data>
 </root>

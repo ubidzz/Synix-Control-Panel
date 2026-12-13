@@ -301,7 +301,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 				"Holdfast: Nations At War",
 				"CRITICAL SETUP REQUIRED:\n\n" +
 				"1. Start the server completely for its initial startup, shut it down, and then configure your server settings!\n\n" +
-				"2. Modify 'serverConfig_Core.txt' to adjust regiment options, game modes, and admin IDs.\n\n" +
+				"2. Modify 'serverconfig_default.txt' to adjust regiment options, game modes, and admin IDs.\n\n" +
 				"3. Official Documentation: https://holdfastgame.com/"
 			},
 			{
@@ -391,9 +391,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 			{
 				"CryoFall",
 				"CRITICAL SETUP REQUIRED:\n\n" +
-				"1. Initialize the server once to output 'Settings.xml', then shut it down.\n\n" +
-				"2. Edit the XML document to customize game server rules and protection values.\n\n" +
-				"3. Official Documentation: https://cryofall.wiki.gg/wiki/Dedicated_Server"
+				"1. Install the 64-bit .NET 6 runtime for CryoFall, start the server once, then shut it down.\n\n" +
+				"2. Edit 'Data\\SettingsServer.xml' to configure the server and its operators.\n\n" +
+				"3. Official Documentation: https://wiki.atomictorch.com/CryoFall/Server/Setup"
 			},
 			{
 				"Primal Carnage: Extinction",
@@ -413,7 +413,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 				"Memories of Mars",
 				"CRITICAL SETUP REQUIRED:\n\n" +
 				"1. Start the server completely for its initial startup, shut it down, and then configure your server settings!\n\n" +
-				"2. Modify 'Game.ini' to set up sector rules and secure access controls.\n\n" +
+				"2. Review 'DedicatedServerConfig.cfg' and change the default password before hosting.\n\n" +
 				"3. Official Documentation: https://memoriesofmars.wiki.gg/wiki/Server_Hosting"
 			},
 			{
@@ -650,8 +650,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 			{
 				"Out of Reach",
 				"CRITICAL SETUP REQUIRED:\n\n" +
-				"1. Run the server once to generate 'ServerConfig.json', then shut it down.\n\n" +
-				"2. Update the JSON file to define clan rules and island types.\n\n" +
+				"1. Check the TCP and UDP ports in 'SFS2X\\config\\server.xml'.\n\n" +
+				"2. Synix starts the bundled Java server through 'SFS2X\\oor-server.bat'.\n\n" +
 				"3. Official Documentation: https://outreachgame.com/"
 			},
 			{
@@ -1051,7 +1051,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 			btnStart.Enabled = safetyReport.CanContinue;
 
 			GameInfo? game = GameDatabase.GetGame(server.Game);
-			if (game?.RequiredLaunchFiles.Length > 0)
+			if (game?.RequiresManualLaunchFiles == true)
 			{
 				lblWarningTitle.Text = LocalizationManager.GetContent("Additional files are required");
 				lblWarningSubtitle.Text = LocalizationManager.GetContent("Complete the required file setup before the dedicated server can start.");
@@ -1131,8 +1131,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 			builder.AppendLine(support.Summary);
 			builder.AppendLine();
 			builder.AppendLine(LocalizationManager.GetContent("CONNECTION INFORMATION"));
-			builder.AppendLine(LocalizationManager.FormatContent("Game port: {0}. {1}", server.Port, UserGuidance.GetPortSummary(server)));
-			builder.AppendLine(LocalizationManager.GetContent("After the server starts, use Server Options > Connection Information to copy the correct home-network or internet address."));
+			builder.AppendLine(UserGuidance.GetPortSummary(server));
+			if (server.Port > 0)
+				builder.AppendLine(LocalizationManager.GetContent("After the server starts, use Server Options > Connection Information to copy the correct home-network or internet address."));
 			builder.AppendLine();
 			builder.AppendLine(LocalizationManager.GetContent("GAME-SPECIFIC FIRST-START INFORMATION"));
 			builder.AppendLine(GetWarningText(server));
@@ -1142,7 +1143,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 		internal static string GetWarningText(GameServer server)
 		{
 			GameInfo? game = GameDatabase.GetGame(server.Game);
-			if (game?.RequiredLaunchFiles.Length > 0)
+			if (game?.RequiresManualLaunchFiles == true)
 			{
 				string requiredFiles = string.Join(", ", game.RequiredLaunchFiles);
 				return

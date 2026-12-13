@@ -6034,6 +6034,7 @@ A 'sgrios àite no tagh àite eile a shàbhaladh, an uairsin feuch a-rithist.</v
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Chaidh logadh Steam a chuir dheth, a dhiùltadh, no cha b 'urrainn an stàladh dearbhte a dhearbhadh.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Clàraich a-steach gu Steam le cunntas aig a bheil {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Mearachd Steam: Cha deach AppID a lorg, chan eil fo-sgrìobhadh, no thug SteamCMD aithris air fàillig.</value>
   </data>
@@ -11896,11 +11897,11 @@ stad mus atharraich thu faidhlichean a dh 'fheumas ath-thòiseachadh. Na cuir te
 Mura h-urrainn do chluicheadairean a dhol còmhla
 Dèan sgrùdadh air dreach, dreachan geama / luchdair, modan riatanach, agus port / pròtacal fìor an dreach a chaidh a thaghadh. Airson a dhol a-mach tràth, thoir sùil air log geama airson mearachdan aonta, ùine ruith, cuimhne, no brath.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Cleachd clàran GUID game.mods anns an fhrithealaiche JSON. Tha deuchainn ionadail -addons / -addonsDir na modh aoigheachd fa leth, chan e stàladh Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CHANNAIL CRIITICAL:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CHANNAIL CRIITICAL:
 
 1. Cuir air bhog an t-seirbheis gu tur airson a thòiseachadh tùsail, cuir dheth e, agus an uairsin rèiteachadh na shuidheachadh an t-seirbheis agad!
 
-2. Dèan atharrachadh air 'serverConfig_Core.txt' gus roghainnean a 'chòmhlan, modhan geama, agus ID luchd-riaghlaidh a rèiteachadh.
+2. Dèan atharrachadh air 'serverconfig_default.txt' gus roghainnean a 'chòmhlan, modhan geama, agus ID luchd-riaghlaidh a rèiteachadh.
 
 3. Dòcaireachd oifigeil: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Cha b' urrainn dha Synix cuspair a lorg anns a bheil "{0}".
@@ -11910,13 +11911,13 @@ Feuch abairt nas giorra no lorg airson teirm co-cheangailte leithid Satisfactory
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTICLE</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Cuir air bhog Roghaidhean agus Sgriobtan a-muigh</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Chan eil e riatanach</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CHANNAIL CRIITICAL:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CHANNAIL CRIITICAL:
 
-1. Cuir air bhog an t-seirbheis aon uair gus 'Settings.xml' a thoirt a-mach, an uairsin cuir dheth e.
+1. Install an 64-bit .NET 6 ruith-ùine airson CryoFall, a 'tòiseachadh an fhrithealaiche aon uair, an uairsin a dhùnadh e dheth.
 
-2. Dèan deasachadh air an sgrìobhainn XML gus riaghailtean agus luachan dìon luchd-frithealaidh geama a ghnàthachadh.
+2. Dèan deasachadh 'Data\SettingsServer.xml' gus an fhrithealaiche agus a luchd-obrachaidh a shuidheachadh.
 
-3. Clàr oifigeil: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Clàr oifigeil: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Stàite làithreach air a aithris leis an einnsean Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CHANNAIL CRIITICAL:
 
@@ -12133,11 +12134,11 @@ Sgrìobhainnean agus clàran
 Bidh breithneachaidh a 'leughadh ceann-latha agus aithisgean casg o chionn ghoirid airson duilgheadasan coitcheann Java, cuimhne, brath, puirt, saoghal, agus tick-time. Chan eil am pàtran a chaidh a lorg na dhearbhadh gu bheil an fhrithealaiche slàinte. Bidh coileanadh a ' fosgladh an neach-cumail sùil air an stòr; Chan eil tomhasan CPU agus RAM na àite airson pròifiling tick geama.
 
 Bidh clàran a 'fosgladh rèiteachadh ath-thòiseachadh agus cumail suas Synix. Tagh na làithean, an t-àm a tha thu ag iarraidh, giùlan feitheamh cluicheadair, cùl-taic, agus ùrachadh roghainnean, an uairsin ath-sgrùdadh agus sàbhaladh. Chan eil an àite obrach a 'cruthachadh dàrna clàr-làimhe no atharrachadh do chlàr gu fèin-ghluasadach.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CHANNAIL CRIITICAL:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CHANNAIL CRIITICAL:
 
-1. Cuir air adhart an fhrithealaiche aon uair gus 'ServerConfig.json' a ghineadh, agus cuir dheth e.
+1. Thoir sùil air na puirt TCP agus UDP ann an 'SFS2X\config\server.xml'.
 
-2. Dèan ùrachadh air faidhle JSON gus riaghailtean clàin agus seòrsaichean eilean a mhìneachadh.
+2. Bidh Synix a 'tòiseachadh an fhrithealaiche Java ceangailte tro 'SFS2X\oor-server.bat'.
 
 3. Clàr oifigeil: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Cùm deuchainn lìonra sam bith air a bhith a 'cuimseachadh goirid gu port agus 
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Tha feum air togail co-chòrdail Metamod:Source agus SourceMod airson an dreach fhrithealaiche seo. Bidh plugins .smx a chaidh a chruinneachadh a 'dol ann an synergy/addons/sourcemod/plugins; Bidh clàran, dàta geama agus leudachaidhean a tha còmhla riotha a 'cumail a-steach na faidhlichean sgrìobhainn aca.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Mod Loader Satisfactory Mod luchd-frithealaidh</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Tha an luchd-leasachaidh a 'documentachadh taic mod ioma-chluicheadair agus riaghlaiche mod. Chan eil modhan Build 41 agus Build 42 air an iomlaid; Feumaidh aithrichean mod, urraidhean, òrdugh luchdachadh agus an rèiteachadh serbhadair sònraichte a bhith co-ionann ris an togail stàlaichte. Dèan sgrùdadh air rabhadh togail neo-sheasmhach agus cùl-bhualadh air an t-saoghal mus atharraich iad.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CHANNAIL CRIITICAL:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CHANNAIL CRIITICAL:
 
 1. Cuir air bhog an t-seirbheis gu tur airson a thòiseachadh tùsail, cuir dheth e, agus an uairsin rèiteachadh na shuidheachadh an t-seirbheis agad!
 
-2. Dèan atharrachadh air "Game.ini" gus riaghailtean roinn a stèidheachadh agus smachd ruigsinneachd tèarainte.
+2. Thoir sùil air 'DedicatedServerConfig.cfg' agus atharraich am facal-faire bunaiteach mus tèid a chumail.
 
 3. Dòcaireachd oifigeil: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pasgan Mod Seirbheis</value></data>
@@ -14401,4 +14402,92 @@ Ceadaich a-mhàin ma tha seo na ainm-cleachdaidh agad.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Chan eil pairsadh ruigsinneachd iomallach a 'gluasad. Ma tha thu a 'cleachdadh ruigsinneachd iomallach, pair an coimpiutair ùr le do chunntas aig manager.synix.info às deidh dhut Synix ath-nuadhachadh.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Cha deach taic airson modan-seirbheis a dhearbhadh airson an dreach seo. Thoir sùil air stiùireadh an neach-sgrìobhaidh mod server sònraichte mus tagh thu clàr.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pacaidean Mod airson Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Cuir faidhlichean co-chòrdail .pak dìreach ann an fholdair mods den fhrithealaiche sònraichte. Cleachd ainmean faidhlichean sònraichte agus cùm an fhrithealaiche agus na cluicheadairean air dreachan co-chòrdail.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Cuir a-steach togail co-chòrdail de Metamod agus CounterStrikeSharp fo game/csgo/addons. Lean stiùireadh an ùghdar plugin airson brathan agus ath-thòiseachadh an fhrithealaiche.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pacaidean atharrachaidhean serbhadair</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Tagh a ' phrìomh chlàir nan clàran pacaid le --mods-dir agus cuir IDan manifist pacaid gu --enable-mods. Dèan sgrùdadh air co-chòrdalachd a ' sàbhaladh mus dèan thu comas pacaidh.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Bidh an inneal Steam a 'tòiseachadh AceSquaredDedicated.exe dìreach. Thoir sùil air an t-seirbheis na shuidheachaidhean fhèin mus roinn thu ceangal.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Tha a 'chiad luchdachadh a-mach a' cruthachadh Server Config.ini. Cuir stad air an fhrithealaiche gus rèile atharrachadh agus ruigsinneachd rèiteachadh ann. Thoir sùil air a 'chonsol airson do chòd aontachadh.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Dèan sgrùdadh air an StartServer.bat a chaidh a thoirt seachad agus air suidheachadh an fhrithealaiche agad mus tòisich thu. Bidh an luchd-tòiseachaidh a' luchdachadh a-steach rèiteachadh seirbheis air-loidhne an neach-tairgse.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Assetto Corsa EVO. Cleachd an luchd-tòiseachaidh seirbheis a chaidh a thoirt seachad gus slighean, càr, rèitean lìonra agus riaghailtean seiseanan a thaghadh. Tòisich agus stad seiseanan anns an launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ath-sgrùdadh AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Dèan cunbhalachd air an facal-faire, comas agus ID luchd-riaghlaidh Steam mus gabh aoigheachd.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Leugh an tagradh a tha a 'toirt a-steach le faidhlichean an fhrithealaiche mus tòisich thu. Dèan sgrùdadh air suidheachadh an t-seirbheis agus sàbhail àite mus tèid cluicheadairean a ghairm.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Cleachd suidheachadh an fhrithealaiche sònraichte fhèin gus ruigsinneachd agus lìonrachadh a riaghladh. Dèan sgrùdadh air a 'chonsol airson mion-fhiosrachadh ceangal.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Ath-sgrùdadh Birthright\Saved\Config\WindowsServer\Game.ini airson ainm agus tuairisgeul an fhrithealaiche. Bidh an fhrithealaiche a 'riaghladh na rèiteachadh lìonra aige.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Às deidh a 'chiad tòiseachadh, stad an fhrithealaiche. Co-rèitear luchd-riaghlaidh agus rèiteachadh saoghal ann an BRICK_2\Saved\BrickServer.json. Ath-sgrùdadh SERVER_SETTINGS.txt anns an aon fhilltear.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>A 'gineadh a-mach sònraichte Seirbheisiche aoigheachd token ann an Brickadia cunntas agad. Cùm e prìobhaideach agus cleachd comharra fa leth airson gach eisimpleir.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Copi ServerSettingsExample.ini gu CURE2\Saved\Config\WindowsServer\ServerSettings.ini ma tha e nach eil ann cheana. Dèan sgrùdadh air rotation mapa, bots agus ùrachaidhean fèin-ghluasadach an sin.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Tha am pròifil seo a 'toirt aoigheachd do fhrithealaiche poblach CS2. Leig àite airson an App 730 làn luchdachadh a-nuas agus cruthaich Steam Game Server Login Token fa leth airson an t-seòrsa seo. Cùm an comharra prìobhaideach.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Cuir a-steach an ùine ruith 64-bit .NET 6 a tha a dhìth air CryoFall. Cuir air dòigh Data\SettingsServer.xml às deidh a 'chiad thuras.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Install Node.js agus ath-sgrùdadh an start.bat a thoirt seachad mus cuir e a-steach. Tha e a 'ruith npm install agus npm start a' leantainn agus a 'fàgail uinneag smachd fosgailte aig a' falbh. Cuir air dòigh settings.json mus gabh an aoigheachd.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Dèan sgrùdadh air rèiteachadh an fhrithealaiche sònraichte mus tèid cluicheadairean a ghairm. Tha an ceangal bunaiteach a 'cleachdadh UDP 7777 agus 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Thoir sùil air ID an t-seirbheis, sgìre agus rèiteachadh a chaidh a shàbhaladh mus gabh aoigheachd. Atharraich ID an fhrithealaiche ma tha thu a 'toirt aoigheachd do iomadh eisimpleir.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Dèan sgrùdadh air an Start Dedicated Server.bat a chaidh a thoirt seachad agus rèiteachadh na shuidheachadh tòiseachaidh mus cleachd thu e. Na cuir teisteanasan seirbheis air-loidhne ann an argamaidean tòiseachaidh de Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Ath-sgrùdadh duckoleon_content\config\ConfigTemplate.txt agus rèiteachadh an fhrithealaiche a 'cleachdadh an eisimpleir a chaidh a thoirt seachad. Bidh an geama a 'riaghladh na rèiteachadh lìonra fhèin.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Bidh Synix a 'cleachdadh saoghal Synix ann an ServerData. Ath-sgrùdadh ServerData\appsettings.json agus an t-saoghail shuidheachadh ann an ServerData\Worlds\Synix mus fosgladh an fhrithealaiche do chluicheadairean.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Ath-sgrùdadh air suidheachadh an fhrithealaiche agus an stàit API a chaidh a mhìneachadh ann an README.md. Bidh an ìre crìochnachaidh a 'cleachdadh port 3000 mar as trice.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Bidh Synix a 'tòiseachadh an GrappleServer sònraichte le logging air a choileanadh. Cleachd na shuidheachadh an fhrithealaiche aige airson ruigsinneachd agus lìonrachadh.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Bidh an Steam ro-shuidheachadh a 'tòiseachadh Dropzone air Wetlands. Cleachd an sgrìobhainnean seirbheis a chaidh a thoirt seachad gus ath-sgrùdadh a dhèanamh air an modh geama, àireamh bot agus suidheachadh co-cheangailte.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Dèan sgrùdadh air ServerConfig.ini mus tòisich thu. Bidh Synix a 'cur air bhog an ServerMap sònraichte leis an rèiteachadh a chaidh a thoirt seachad.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Cleachd Configs\server.example.ini mar iomradh airson a 'gheama, Steam agus query ports. Deasaich do shuidheachaidhean fhrithealaiche fhèin mus gabh aoigheachd.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Tha a 'chiad luchdachadh a-mach a' cruthachadh server.yaml. Cuir stad air an fhrithealaiche mus dèan thu deasachadh air a 'phàiil. Cleachd server.example.yaml mar iomradh agus ath-sgrùdadh cuingealachaidhean ruigsinneachd agus rèiteachadh lìonra.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Gang Beasts. Dèan sgrùdadh air an t-ainm, an t-uisge, am facal-faire agus an follaiseachd poblach anns a' phasgan-seirbheis a chaidh a thoirt seachad mus tèid a chumail.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Tha am pròifil seo a 'tòiseachadh an luchd-frithealaidh GoldSrc ceangailte leis an mod zamnhlmp. Thoir sùil air na shuidheachaidhean mod agus na cairtean a chaidh a chuir a-steach mus tèid aoigheachd a dhèanamh.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Industrial Legion. Bidh Synix a 'tòiseachadh Warfare4Server leis an roghainn log Steam. Cleachd suidheachadh an fhrithealaiche sònraichte gus ruigsinneachd agus lìonrachadh a shuidheachadh.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Tòisich aon uair, stad an fhrithealaiche, an uairsin deasachadh InfiniteRails_Data\config.txt. Tha whitelist.txt falamh a 'toirt cothrom do h-uile duine a dhol còmhla.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Bidh seo a 'tòiseachadh air a' pheta EpicCity. Thoir sùil air an t-seòmar èisteachd, crìoch cluicheadair agus ainm an t-frithealaiche mus roinn thu an fhrithealaiche agad.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Cruthaich server-config.json leis an riaghlaiche bathar-frithealaidh buntaichte no an roghainn an luchd-frithealaiche s --init-config. Dèan sgrùdadh air an rèiteachadh mus tòisich thu. Na cuir teisteanasan seirbheis stiùiriche ann an argamaid tòiseachaidh.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Lean an stiùireadh stàlaidh fo Setup Instructions agus ath-sgrùdadh JsonData\ServerInfo.json mus tèid a chumail. Thoir sùil air na riatanasan .NET airson an togail Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ath-sgrùdadh KoA\Saved\Config\WindowsServer\GameExample.ini. Cuir an t-ainm seisean, sàbhail ainm agus facal-faire prìobhaideach ann an Game.ini mus gabh aoigheachd.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Legends of Aria Eternal. Dèan rèiteachadh air do shard anns an luchd-tòiseachaidh sèaraidh sònraichte. Cleachd a 'bhrantair gus tòiseachadh agus stad a chur air an sgrios.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Dèan lethbhreac server.rp-example.cfg no server.drift-example.cfg gu server.cfg agus deasaich e mus tòisich thu. Tha an fhrithealaiche a 'cleachdadh an Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Tha an ro-shuidheachadh DeathMatch a chaidh a thoirt seachad a 'cleachdadh DM-Mars agus a' chlàr-sgrìobhainnean DedicatedServer2. Dèan sgrùdadh air an Steam agus port geama mus tòisich thu.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Tha an pròifil seo a ' feumachdachadh modh eadar-ghnìomhach. Lean README_SERVER.txt airson DirectPlay agus clàradh aon-ùine AllSrv ann an modh eadar-ghnìomhach. Cuir stad air seirbheis Allegiance Windows air a 'chiad. Chan eil Synix a ' stàladh no a' riaghladh an t-seirbheis.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tha seo a 'tòiseachadh an 4v4 Hunt ro-shuidheachadh air Mansion. Dèan sgrùdadh air riaghailtean sgìre agus geama an aghaidh an start_server.bat a chaidh a lìbhrigeadh nuair a dh 'atharraich thu na roghainnean cur air bhog.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Bidh an t-seirbheis gun cheann a 'cleachdadh an port bhon Dedicated Server.bat a chaidh a lìbhrigeadh gu bunaiteach. Dèan sgrùdadh air shuidheachaidhean an t-seirbheis mus gabh aoigheachd.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Tha Synix a 'cleachdadh an luchd-frithealaidh Windows air a chuir an gnìomh ann an luchdachadh a-nuas alpha. Dèan sgrùdadh air toradh an fhrithealaiche agus crìochnaich a h-uile suidheachadh cùil a dh 'fheumar mus tèid a chumail.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Operation Valor. Dèan cunbhalachadh air an fhrithealaiche tro na socraidhean a chaidh a thoirt seachad. Dèan sgrùdadh air an modh geama agus suidheachadh an lìonra a chaidh a thaghadh mus leig thu le cluicheadairean ceangal a dhèanamh.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ath-sgrùdadh SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Faic Outerstellar_ServerOverrides_Help.txt airson na shuidheachadh a tha taic ri.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Over The Top: WWI. Dèan sgrùdadh air ServerInfo.ini agus ServerConfiguration.ini anns na faidhlichean fhrithealaiche. Dèan rèiteachadh air rèiteachadh lìonra agus ruigsinneachd ann mus tòisich thu.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Past Fate. Thoir sùil air na seòmar-frithealaiche sònraichte agus rèiteachadh lìonra mus gabh aoigheachd. Tha an Windows a 'cur air bhog òrdugh a' tighinn bho Steam inneal-seirbheis.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix a 'cur air bhog an Windows binary ainmeachadh ann an StartServer.bat. Ath-sgrùdadh RemSurvival\Saved\Config\WindowsServer às deidh a 'chiad ruith.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Dèan ullachadh Renown_Combat\Saved\Config\WindowsServer\Engine.ini leis an neach-tairgse s sònraichte serbhadair EpicOnlineServices rèiteachadh an toiseach. Cùm na luachanan sin prìobhaideach. Thoir sùil air an t-seòmar-ionnlaid eadar-dhealaichte agus puirt RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Install an x64 .NET 8 ruith-ùine. Ann an config.json, cuir AutoStartWorldName gu saoghal a tha ann no rèiteachadh AutoCreateAndLoadWorld. Cùm cùl-taic mus atharraich iad saoghal.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Bidh Synix a 'tòiseachadh an fhrithealaiche gun cheann. Thoir sùil air an suidheachadh geama mus roinn thu an seòladh aige.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Cleachd an luchd-tòiseachaidh sèaraidh a chaidh a thoirt seachad gus an seisean a shuidheachadh agus an t-seirbheis a thòiseachadh. Cuir stad air an seisean anns an luchd-fàs mus cuir thu dheth e.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Dèan deasachadh air server.cfg mus tòisich thu. Dèan sgrùdadh air Readme-Server.txt airson crìochan an t-seirbheis agus air na faidhlichean fo ServerConfig airson shuidheachadh geama.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Leugh SERVER_HOSTING_AGREEMENT.txt mus bi an aoigheachd. Bidh an t-seirbheis sònraichte a 'cleachdadh ID Steam a' gheama bunaiteach nuair a thòisicheas e.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Bidh Synix a 'tòiseachadh dedicated_server.exe gu dìreach. Dèan sgrùdadh air rèiteachadh an inneal-frithealaidh agus an geama mus roinn thu mion-fhiosrachadh ceangal.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Bidh an fhrithealaiche a 'tòiseachadh ann am modh coimhearsnachd. Dèan sgrùdadh air na faidhlichean game_server_config JSON ann an Bin.Release.Dedicated airson an seisean a tha thu an dùil a ruith.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Dèan sgrùdadh air rèiteachadh an fhrithealaiche agus sàbhail àite às deidh a 'chiad tòiseachadh. Dèan cùl-taic taobh a-muigh dàta sàbhalaidh air leth ma tha e taobh a-mach às a 'chlàr stàlaidh.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Thoir sùil air an serverconfig.txt a tha a 'toirt a-steach mus gabh thu. Thoir sùil air a 'gheama, gluasad faidhle agus puirt fiosrachaidh Steam anns an fhaidhle sin.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Tha a 'chiad tòiseachadh a' cruthachadh Configs\WorldConfig.ini. Feitheamh gus a 'tòiseachadh a chrìochnachadh, stad an fhrithealaiche, an uairsin deasachadh an faidhle mus aoigheachd.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Starbound. Tòisich aon uair, stad, an uairsin ath-sgrùdadh storage\starbound_server.config. Cuir cuingealachaidhean ruigsinneachd agus cunntasan cluicheadair an sin mus roinn thu an fhrithealaiche.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Tha Starwaste a 'cruthachadh saoghal bunaiteach aig a' chiad tòiseachadh. Cleachd an ceangal ceangal leis an teisteanas pinned bho console an fhrithealaiche. Faodaidh luchd-cleachdaidh ionadail am facal-faire ceangal fhaicinn ma tha thu ga thoirt a-steach anns na roghainnean tòiseachadh.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Bha an launch.bat a 'toirt a-steach fiosrachaidh airson modh an fhrithealaiche agus modh geama. Cuir crìoch air an dà fhuaim anns an uinneag-seirbheis. Sguir an uinneag sin às deidh don fhrithealaiche a dhol a-mach.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Ath-sgrùdadh options.ini ann an Community-Server-Build. Tha an t-seirbheis a chaidh a thoirt seachad a 'cluinntinn air port TCP 58778. A 'roinn mion-fhiosrachadh ceangal a-mhàin le cluicheadairean earbsa.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Thoir sùil air suidheachadh an t-saoghail ann an settings.json mus tòisich thu. Bidh Synix a 'cumail na rèiteachadh saoghal stàlaichte nuair a dh' atharraich thu ainm an fhrithealaiche, facal-faire, puirt no crìoch cluicheadair.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Dèan cunbhalachadh air an sgìre le bhith a 'cleachdadh na h-innealan-seirbheis a chaidh a thoirt seachad. Dèan sgrùdadh air rèiteachadh ruigsinneachd agus riatanasan lìonra mus roinn thu an sgìre.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Tòisich aon uair, an uairsin stad. Lean SNM2020\Content\Docs\Dedicated-Server-README.txt gus Saved\Config\WindowsServer\Game.ini ullachadh. Cuir ID Steam sealbhadair agus cleachd ainm-seirbheis ceadaichte.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Tagh àite sàbhalaidh agus mapa ann an dedicated_server_config.json mus gabh aoigheachd. Dèan sgrùdadh air an cùl-taic agus suidheachadh planid ann an dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Dèan sgrùdadh air suidheachadh an t-seirbheis agus slighe an dèidh a 'chiad tòiseachadh. Bidh inneal Steam a 'cur air bhog an fhrithealaiche Windows fo TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Is e LAN a 'bhualadh follaiseachd gu bunaiteach. Dèan sgrùdadh air server.cfg an dèidh a 'chiad chuir air bhog agus cuir facal-faire air dòigh mus leig thu le cluicheadairean eadar-lìn.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Tha an luchd-prìs Windows a 'toirt feum air PowerShell. Dèan sgrùdadh air README.en.md agus rèiteachadh an àrainneachd mus gabh a-steach. Tha am faidhle example.env na thachartas a-mhàin.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Bidh Synix a 'tòiseachadh an fhrithealaiche sònraichte leis an fhrithealidh Steam agus roghainnean clàr. Dèan sgrùdadh air clàr an fhrithealaiche airson na mion-fhiosrachadh co-cheangal agad.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Bidh Synix a 'tòiseachadh am mod TTT ceangailte ann am modh console. Dèan sgrùdadh air ttt\server.cfg agus air rotadh a 'phàirt mus tèid a chumail.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Dèan sgrùdadh air README_server.txt mus bi e a 'toirt aoigheachd. Port fiosrachaidh = Port geama + 1. Thoir an dà chuid saor airson gach cùis.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Clàraich a-steach gu Steam le cunntas aig a bheil Ultimate Poker. Dèan cunbhalachadh air do chlàr agus rèiteachadh ruigsinneachd ann an UP Server. Dèan dearbhadh air mion-fhiosrachadh an ceangal ann an uinneag aige mus cuir thu cuireadh do chluicheadairean.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Cùm an aon slighe sàbhalaidh agus clàr eadar ath-thòiseachadh. Dèan ath-sgrùdadh air na riatanasan a chaidh a thoirt seachad README airson Steam ath-roinneadh. Tha trafaic geama a 'cleachdadh Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Thoir sùil air clàr an fhrithealaiche agus suidheachadh a 'gheama às deidh a' chiad sgaoileadh. Dèan rèiteachadh air ruigsinneachd ann am faidhlichean-seirbheis a 'gheama.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Tha am pròifil seo a 'cleachdadh an Windows Vengeance Reboot a tha air a ruith bhon inneal seirbheis sònraichte. Dèan sgrùdadh air rèiteachadh an fhrithealaiche mus gabh aoigheachd.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Deasachadh playlist.txt agus ath-sgrùdadh manual.txt mus aoigheachd. Tha an ro-sheòrsa Steam a 'cur air bhog a' toirt comas do botan.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Dèan sgrùdadh air na faidhlichean serverprefs a chaidh a chuir a-steach agus tagh an t-saoghal anns a 'chonsol an fhrithealaiche. Cleachd an aon roghainnean an t-seirbheis airson tòisich nas fhaide.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Cleachd WildOmissionServerConfigurator.exe a thoirt seachad gus an fhrithealaiche sònraichte a shuidheachadh mus tòisich e ann an Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Cleachd uinneag an fhrithealaiche sònraichte gus saoghal a thaghadh agus a shuidheachadh. Dèan dearbhadh air na shuidheachadh lìonra airson an t-saoghal a chaidh a thaghadh mus roinn thu e.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Thoir sùil air na roghainnean agus na roghainnean ruigsinneachd a tha air an toirt seachad le Zector7Server mus roinn thu na mion-fhiosrachadh ceangal agad.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Is e seo an dreach GoldSrc. Dèan sgrùdadh air zp\server.cfg mus tòisich thu agus cleachd mapaichean a tha air an stàladh fo zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ath-sgrùdadh ZSGO\Content\DedicatedServer\ServerConfig.json. Cleachd luachan eadar-dhealaichte airson a 'gheama agus puirt fiosrachaidh Steam.</value></data>
 </root>

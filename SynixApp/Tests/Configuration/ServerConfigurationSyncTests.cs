@@ -2,6 +2,7 @@ using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.UI.Configuration;
+using Synix_Control_Panel.SynixApp.UI.GameDefinitions;
 using Synix_Control_Panel.SynixApp.UI.ServerSetup;
 using Synix_Control_Panel.SynixEngine;
 using Synix_Control_Panel.SynixEngine.Minecraft;
@@ -46,6 +47,189 @@ public sealed class ServerConfigurationSyncTests : IDisposable
 		ServerConfigurationSync.Save(_server, path, text, format, MinecraftContentTransactions.HashFile(path), persist ?? (() => true));
 
 	private const string ArkPath = "ShooterGame/Saved/Config/WindowsServer/GameUserSettings.ini";
+
+	[Theory]
+	[InlineData("Abiotic Factor", @"AbioticFactor\Saved\Config\WindowsServer", "GameUserSettings.ini")]
+	[InlineData("American Truck Simulator", @"", "server_config.sii")]
+	[InlineData("Angels Fall First", @"AFFGame\Config", "PCServer-AFFGame.ini")]
+	[InlineData("Arma Reforger", @"configs", "server.json")]
+	[InlineData("ASKA", @"", "server properties.txt")]
+	[InlineData("ASTRONEER", @"Astro\Saved\Config\WindowsServer", "AstroServerSettings.ini|Engine.ini|GameUserSettings.ini")]
+	[InlineData("Bellwright", @"Bellwright\Saved\Config\WindowsServer", "Engine.ini|modloadorder.json")]
+	[InlineData("Beyond the Wire", @"WireGame\Saved\Config\WindowsServer", "GameUserSettings.ini")]
+	[InlineData("Birthright", @"Birthright\Saved\Config\WindowsServer", "GameUserSettings.ini")]
+	[InlineData("BrainBread 2", @"brainbread2\cfg", "server_core.cfg|server_custom.cfg|server_game.cfg|server_workshop.cfg")]
+	[InlineData("BRICK 2 - Rags 2 Riches", @"BRICK_2\Saved", "BrickServer.json")]
+	[InlineData("BRICK 2 - Rags 2 Riches", @"BRICK_2\Saved\Config\WindowsServer", "GameUserSettings.ini")]
+	[InlineData("Chivalry: Deadliest Warrior", @"CDWGame\Config", "PCServer-CDWInput.ini|PCServer-CDWSystemSettings.ini|PCServer-CDWUI.ini")]
+	[InlineData("Chivalry: Medieval Warfare", @"UDKGame\Config", "PCServer-UDKInput.ini|PCServer-UDKSystemSettings.ini|PCServer-UDKUI.ini")]
+	[InlineData("Conan Exiles", @"ConanSandbox\Saved\Config\WindowsServer", "Input.ini")]
+	[InlineData("Contagion", @"contagion\cfg", "server_debug.cfg|server_gungame.cfg|server_reserve.cfg")]
+	[InlineData("Creativerse", @"worlddata\worlds\synix", "config_world.json")]
+	[InlineData("CryoFall", @"Data", "SettingsServer.xml")]
+	[InlineData("Cubic Odyssey", @"config", "server_config.txt")]
+	[InlineData("Dysterra", @"Dysterra\Saved\Config\WindowsServer", "Engine.ini|GameUserSettings.ini")]
+	[InlineData("Eco", @"Configs", "Difficulty.eco|Exhaustion.eco|Network.eco|Users.eco|WorldGenerator.eco")]
+	[InlineData("HumanitZ", @"HumanitZServer\Saved\Config\WindowsServer", "Engine.ini|GameUserSettings.ini")]
+	[InlineData("Palworld", @"Pal\Saved\Config\WindowsServer", "Engine.ini|GameUserSettings.ini|PalWorldSettings.ini")]
+	[InlineData("Rust", @"server\{Identity}\cfg", "server.cfg")]
+	[InlineData("Soulmask", @"WS\Saved\Config\WindowsServer", "Engine.ini|GameUserSettings.ini")]
+	[InlineData("Soulmask", @"WS\Saved\GameplaySettings", "GameXishu.json")]
+	public void CapturedFilesCanBeEditedAndReopenedInTheirServerFolder(string game, string folder, string names)
+	{
+		_server.Game = game;
+		folder = folder.Replace("{Identity}", Core.GetServerIdentity(_server));
+		var examples = GameConfigurationLibrary.GetFiles(game);
+		foreach (string name in names.Split('|'))
+		{
+			string path = FixturePath(Path.Combine(folder, name));
+			string original = examples[name].Replace("{ServerName}", "Original").Replace("{MaxPlayers}", "4")
+				.Replace("{Password}", "").Replace("{AdminPassword}", "").Replace("{RCONPassword}", "")
+				.Replace("{Port}", "44001").Replace("{QueryPort}", "44002").Replace("{RCONPort}", "44003")
+				.Replace("{WorldName}", "world").Replace("{IsPve}", "true").Replace("{PublicIP}", "203.0.113.8")
+				.Replace("{WorldSeed}", "12345").Replace("{WorldSize}", "4000");
+			WriteFixture(path, original);
+			var file = Assert.Single(Core.ResolveConfigurationEditorFiles(_server),
+				f => f.Path.Equals(path, StringComparison.OrdinalIgnoreCase));
+			Assert.True(file.AllowTextEditing, name);
+			Assert.True(Core.CanOpenConfigurationEditor(_server));
+			_ = ConfigHandler.LoadConfig(path, file.Format);
+			string edited = file.Format switch
+			{
+				ConfigFormat.JSON when name == "modloadorder.json" => original.Replace("[]", "[\"ExampleMod\"]"),
+				ConfigFormat.JSON => original.Insert(original.IndexOf('{') + 1, "\"ExampleSetting\":42,"),
+				ConfigFormat.XML => original.Replace("<fps>40</fps>", "<fps>42</fps>"),
+				ConfigFormat.SII => original.Replace("max_vehicles_total: 100", "max_vehicles_total: 42"),
+				ConfigFormat.Space => original + "\nexample_setting 42\n",
+				_ => original + "\n[Example]\nExampleSetting=42\n"
+			};
+			Assert.NotEqual(original, edited);
+			Save(path, edited, format: file.Format);
+			Assert.Equal(original, File.ReadAllText(path + ".synix.bak"));
+			Assert.Equal(edited, File.ReadAllText(path));
+			Assert.NotEmpty(ConfigHandler.LoadConfig(path, file.Format));
+			Assert.Equal(examples[name], GameConfigurationLibrary.GetFiles(game)[name]);
+		}
+	}
+
+	[Fact]
+	public void CatalogEditTargetsSelectedInstallationAndFile() => WorkflowUiTest.Run(() =>
+	{
+		_server.Game = "HumanitZ";
+		var second = new GameServer { Game = _server.Game, ServerName = "Second", InstallPath = Path.Combine(_root, "second") };
+		ServerRegistry.Servers.Add(second);
+		ServerRegistry.Servers.Add(new GameServer { Game = "Eco", ServerName = "Other", InstallPath = Path.Combine(_root, "other") });
+		GameServer? target = null;
+		string? file = null;
+		using var dialog = GameSupportDetailsDialog.CreateTemplatesDialog(GameDatabase.GetGame(_server.Game)!,
+			GameConfigurationLibrary.GetFiles(_server.Game), (server, selected, _) => (target, file) = (server, selected));
+		var servers = Assert.IsAssignableFrom<ComboBox>(dialog.Controls.Find("configurationServer", true).Single());
+		Assert.Equal(2, servers.Items.Count);
+		servers.SelectedIndex = 1;
+		var files = Assert.IsAssignableFrom<ComboBox>(dialog.Controls.Find("configurationTemplate", true).Single());
+		files.SelectedItem = "GameUserSettings.ini";
+		var edit = Assert.IsAssignableFrom<Button>(dialog.Controls.Find("editServerConfiguration", true).Single());
+		WorkflowUiTest.Invoke(edit, "OnClick", EventArgs.Empty);
+		Assert.Same(second, target);
+		Assert.Equal("GameUserSettings.ini", file);
+	});
+
+	[Theory]
+	[InlineData("Cubic Odyssey", @"config\server_config.txt", "startingPort 44001", "startingPort 0", ConfigFormat.Space)]
+	[InlineData("Eco", @"Configs\Network.eco", "{\"DefaultSlots\":4}", "{\"DefaultSlots\":-1}", ConfigFormat.JSON)]
+	public void GameGeneratedUnsetValuesDoNotOverrideServerSettings(string game, string relative,
+		string assigned, string unassigned, ConfigFormat format)
+	{
+		_server.Game = game;
+		string path = FixturePath(relative);
+		WriteFixture(path, unassigned);
+		Save(path, unassigned + "\n", format: format);
+		Assert.Equal(44001, _server.Port);
+		Assert.Equal(4, _server.MaxPlayers);
+		Save(path, assigned, format: format);
+		Assert.Throws<InvalidDataException>(() => Save(path, unassigned, format: format));
+		Assert.Equal(assigned, File.ReadAllText(path));
+	}
+
+	[Fact]
+	public void CommentOnlyFileAcceptsFirstSettingAndKeepsChangesAcrossEditorViews() => WorkflowUiTest.Run(() =>
+	{
+		_server.Game = "BrainBread 2";
+		string path = FixturePath(@"brainbread2\cfg\server_custom.cfg");
+		const string original = "// Local server settings\r\n";
+		WriteFixture(path, original, Encoding.Unicode);
+		var file = Assert.Single(Core.ResolveConfigurationEditorFiles(_server), f => f.Path == path);
+		using var editor = new ServerConfig([file], _server);
+		editor.PersistServerChanges = () => true;
+		WorkflowUiTest.Invoke(editor, "LoadConfiguration");
+		var text = Assert.IsType<RichTextBox>(editor.Controls.Find("txtRawPreview", true).Single());
+		Assert.False(text.ReadOnly);
+		Assert.False((bool)WorkflowUiTest.Invoke(editor, "HasUnsavedChanges")!);
+		text.AppendText("mp_timelimit 15\n");
+		Assert.True((bool)WorkflowUiTest.Invoke(editor, "HasUnsavedChanges")!);
+		WorkflowUiTest.Invoke(editor, "ShowStructuredView");
+		var grid = Assert.IsType<DataGridView>(editor.Controls.Find("dgvConfig", true).Single());
+		var row = Assert.Single(grid.Rows.Cast<DataGridViewRow>(), r => r.Tag is ConfigLine { Key: "mp_timelimit" });
+		row.Cells["colValue"].Value = "30";
+		WorkflowUiTest.Invoke(editor, "ShowRawPreview");
+		Assert.Contains("mp_timelimit 30", text.Text);
+		Assert.True((bool)WorkflowUiTest.Invoke(editor, "TrySaveCurrentConfiguration")!);
+		Assert.Equal(original + "mp_timelimit 30\r\n", File.ReadAllText(path));
+		Assert.True(File.ReadAllBytes(path).AsSpan().StartsWith(Encoding.Unicode.GetPreamble()));
+		Assert.Equal(original, File.ReadAllText(path + ".synix.bak"));
+	});
+
+	[Fact]
+	public void EmptyModListCanBeEditedAndResetWithoutWritingOrCopyingAnExample() => WorkflowUiTest.Run(() =>
+	{
+		_server.Game = "Bellwright";
+		string path = FixturePath(@"Bellwright\Saved\Config\WindowsServer\modloadorder.json");
+		const string original = "{\"modLoadOrder\":[]}";
+		WriteFixture(path, original);
+		var file = Assert.Single(Core.ResolveConfigurationEditorFiles(_server), f => f.Path == path);
+		using var editor = new ServerConfig([file], _server);
+		WorkflowUiTest.Invoke(editor, "LoadConfiguration");
+		var text = Assert.IsType<RichTextBox>(editor.Controls.Find("txtRawPreview", true).Single());
+		Assert.False(text.ReadOnly);
+		text.Text = "{\"modLoadOrder\":[\"ExampleMod\"]}";
+		Assert.True((bool)WorkflowUiTest.Invoke(editor, "HasUnsavedChanges")!);
+		WorkflowUiTest.Invoke(editor, "ResetChanges");
+		Assert.Equal(original, text.Text);
+		Assert.False((bool)WorkflowUiTest.Invoke(editor, "HasUnsavedChanges")!);
+		Assert.Equal(original, File.ReadAllText(path));
+	});
+
+	[Fact]
+	public void SupplementalFileUsesTheEditorSnapshotAndStaysOutOfAutomaticReset()
+	{
+		_server.Game = "HumanitZ";
+		string path = FixturePath(@"HumanitZServer\Saved\Config\WindowsServer\Engine.ini");
+		WriteFixture(path, "[Example]\r\nCount=7\r\n");
+		Assert.True(GameFix.TryGetConfiguration(_server.Game, out var definition));
+		Assert.DoesNotContain(path, definition!.ResolveConfigurationPaths(_server));
+		Assert.NotNull(GameFix.BackupManagedConfiguration(_server, "Test backup"));
+		Save(path, "[Example]\r\nCount=8\r\n");
+		var restore = GameFix.RestorePreviousManagedConfiguration(_server);
+		Assert.True(restore.Succeeded, restore.Message);
+		Assert.Equal("[Example]\r\nCount=7\r\n", File.ReadAllText(path));
+	}
+
+	[Fact]
+	public void CreativerseEditorKeepsBothDerivedPortsInSyncAndRejectsOverflow()
+	{
+		_server.Game = "Creativerse";
+		var world = new CreativerseConfiguration();
+		Assert.True(world.PrepareWorld(_server, () => "76561198000000001"));
+		string path = world.ResolveFullPath(_server);
+		string text = File.ReadAllText(path).Replace("44001", "30000");
+		Save(path, text, format: ConfigFormat.JSON);
+		Assert.Equal(30000, _server.Port);
+		Assert.Equal(30001, _server.QueryPort);
+		Assert.Equal(30002, _server.AppPort);
+		Assert.Throws<InvalidDataException>(() => Save(path, text.Replace("30000", "65534"), format: ConfigFormat.JSON));
+		Assert.Equal(text, File.ReadAllText(path));
+	}
+
 	private const string ArkConfig = """
 		; Keep this comment and these unrelated settings.
 		[ServerSettings]

@@ -13,10 +13,10 @@ public partial class GeneralSettingsPage
 		_responsiveCards = new TableLayoutPanel
 		{
 			Name = "generalSettingsCards", AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink,
-			Dock = DockStyle.Top, ColumnCount = 1, RowCount = 5, Margin = Padding.Empty
+			Dock = DockStyle.Top, ColumnCount = 1, RowCount = 6, Margin = Padding.Empty
 		};
 		_responsiveCards.ColumnStyles.Add(new(SizeType.Percent, 100));
-		ModernSettingsCard[] cards = [settingsCardDarkMode, _appearanceCard, settingsCard, settingsCardSteamDownloads, settingsCardLanguage];
+		ModernSettingsCard[] cards = [settingsCardDarkMode, _appearanceCard, _hologramCard, settingsCard, settingsCardSteamDownloads, settingsCardLanguage];
 		for (int index = 0; index < cards.Length; index++)
 		{
 			_responsiveCards.RowStyles.Add(new(SizeType.AutoSize));

@@ -22,6 +22,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			".Database.GameDefinitions.minecraft.Templates.server.properties";
 		private static readonly MinecraftBedrockConfiguration BedrockConfiguration = new();
 		private static readonly Lazy<string> JavaTemplate = new(LoadJavaTemplate);
+		internal static string BuiltInJavaTemplate => JavaTemplate.Value;
 		private static readonly ConfigurationBinding[] ManagedBindings =
 		[
 			new("motd", context => EscapeMotd(context.Server.MinecraftAdvertisedName ?? context.Server.ServerName)),

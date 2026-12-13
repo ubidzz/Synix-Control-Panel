@@ -6034,6 +6034,7 @@ O sielzi une altre posizion par salvâ, e po riprovâ.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Il login Steam al è stât cancelât, respindût, o l'installazion autenticade no si podeve verificâ.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Si iscrivi al Steam cuntun cont che al à il {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Erôr Steam: AppID nol è stât cjatât, nissun abonament, o SteamCMD al à riferît une mancjance.</value>
   </data>
@@ -11896,11 +11897,11 @@ Fermi prin di cambiâ i file che a coventin une ripartite. No sostituî un mont 
 Se i zuiadôrs no puedin partecipâ
 Verifiche la edizion, lis version dal zuiadôr/il caricadôr, i mods necessari e il port/protocol di veretât de edizion selezionade. Par une scjampade anticipade, controlâ il log dal zuiadôr par cjatâ erôrs di acuardi, timp di funzionament, memorie o dipendence.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Usâ lis entris GUID di game.mods intal servidôr JSON. Il test -addons/-addonsDir locâl al è une modalitât di hosting separade, no l'installazion Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRIZIONAL SETUP Required:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRIZIONAL SETUP Required:
 
 1. Fâ part dal servidôr par completâ il so iniziâl, fermelu e dopo configurâ lis impostazions dal servidôr!
 
-2. Modifiche "serverConfig_Core.txt" par adatâ lis opzions dal regjiment, lis modalitâts di partide e i ID dal aministradôr.
+2. Modifiche "serverconfig_default.txt" par adatâ lis opzions dal regjiment, lis modalitâts di partide e i ID dal aministradôr.
 
 3. Documentazion uficiâl: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix nol podeve cjatâ un argoment che al conten "{0}".
@@ -11910,13 +11911,13 @@ Provâ une frase plui curt o cirî un tiermin di riferiment come Satisfactory, t
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTICOLLÂ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Scomençâ lis opzions e i scripts esterni</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nol è necessari</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRIZIONAL SETUP Required:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRIZIONAL SETUP Required:
 
-1. Initializâ il servidôr une volte par mandâ fûr 'Settings.xml', po fermelu.
+1. Instâ il 64-bit .NET 6 runtime par CryoFall, scomençâ il servidôr une volte, e dopo scjaldâlu.
 
-2. Modifiche il document XML par personalizâ lis regulis dal servidôr di zûc e i valôrs di protezion.
+2. Modifiche 'Data\SettingsServer.xml' par configurâ il servidôr e i siei operatôrs.
 
-3. Documentazion uficiâl: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Documentazion uficiâl: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Stât curent comunicât dal motôr Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRIZIONAL SETUP Required:
 
@@ -12133,11 +12134,11 @@ DIAGNOSTICS E SQUADULI
 La diagnostiche e cjale lis recentis cronometris e i rapuarts di incressiment par problemis comuns Java, memorie, dipendence, puarte, mont e timp di tic. nissun model rilevât nol è la prova che il servidôr al sedi san. La prestazion e apre il monitor des risorsis; Lis misuris CPU e RAM no sostituissin la profilazion des ticjis di zûc.
 
 Schedules al vierç lis impostazions di riavoluzion e manutenzion esistentis di Synix. Selezionâ i dîs desiderâts, l'ore, il compuartament di atenzion dal zuiadôr, lis opzions di backup e atualizazion, po riviste e salve. Il spazi di lavôr nol cree un secont programadôr o al cambie automaticamentri il to program.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRIZIONAL SETUP Required:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRIZIONAL SETUP Required:
 
-1. Fâ cirî il servidôr une volte par gjenerâ "ServerConfig.json", po fermelu.
+1. Verifiche i puarts TCP e UDP in "SFS2X\config\server.xml".
 
-2. Mandi il file JSON par definî lis regulis di clans e i tipis di isulis.
+2. Synix al fâs partî il servidôr Java par "SFS2X\oor-server.bat".
 
 3. Documentazion uficiâl: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Mandi ogni test di ret cun scope stret al port e al protocol reâl dal zuiadôr.
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Al domande une costruzion compatibil di Metamod:Source e SourceMod par cheste version dal servidôr. I plugins .smx compilâts a van in sinergjie/addons/sourcemod/plugins; lis traduzions, i dâts di gjame e lis estensionis che a van daûr a conservin lis lôr cartelis documentadis.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader mod server</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Il svilupadôr al documenta il supuart di mod multiplayer e un manager di mod. Il mod di costruzion 41 e il mod di costruzion 42 no son intercambiabili; I identificadôrs mod, lis dipendencis, l'ordenament dal caric e la configurazion dal server dedicât a àn di corispondî ae costruzion instalade. Revizin i avîs instabii e garantissin il mont prime dai cambiaments.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRIZIONAL SETUP Required:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRIZIONAL SETUP Required:
 
 1. Fâ part dal servidôr par completâ il so iniziâl, fermelu e dopo configurâ lis impostazions dal servidôr!
 
-2. Modifiche la "Game.ini" par stabilî regulis di setôr e controls di acès sigurâts.
+2. Rivistignî 'DedicatedServerConfig.cfg' e cambiâ la password predefinide prime di ospitâ.
 
 3. Documentazion uficiâl: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pacjâts mod di servidôr</value></data>
@@ -14401,4 +14402,92 @@ Apreçâ dome se chest al è il tô non d'utent.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>L'acès a distance dal acès no si trasferìs. Se tu dopris l'acès remot, copâ il gnûf computer cun il to cont su manager.synix.info dopo vê restaurât Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Il supuart par modis dal servidôr nol è stât verificât par cheste version. Verifiche lis istruzions dal servidôr dedicât dal autôr dal mod prime di sielzi une cartelle.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pacjâts mod par Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Meti i file .pak compatibii diretamentri inte cartelle mods dal servidôr dedicât. Usâ nons di file uniche e tignî il servidôr e i zuiadôrs in version compatibilis.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Instâ edizions compatibilis dal Metamod e dal CounterStrikeSharp sot il game/csgo/addons. Seguî lis istruzions dal autôr dal plugin par dipendencis e ripartis dal servidôr.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pacs di modificazion dal servidôr</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Selezionâ il diretori gjenerâl des cartelis dai contignûts cun --mods-dir e passâ i identificadôrs dal manifeste dal contignût a --enable-mods. Revizin la compatibilitât di salvâ prin di ativâ un pac.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Il strument Steam al scomence AceSquaredDedicated.exe diretementri. Rivedi lis impostazions dal servidôr prin di condividi une conession.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Il prin lanç al cree il Server Config.ini. Fermi il servidôr par cambiâ lis impostazions di relais e di acès li. Verifiche la console par cjatâ il codiç di iscrizion.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Rivìn a controlâ il StartServer.bat furnît e lis impostazions dal servidôr prin di partî. Il lançadôr al cariche lis impostazions dal servizi online dal editôr.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Assetto Corsa EVO. Usâ il lançadôr dal servidôr furnît par selezionâ lis trasmis, lis caris, lis impostazions di ret e lis regulis di session. Sessons di scomençâ e di fermâ intal lançadôr.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Revizion AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configure la password, la capacitât e i ID dal aministradôr Steam prime di ospitâ.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Cjale il disclaimer includût ai file dal servidôr prime di partî. Rivìn a controlâ lis impostazions dal servidôr e salvâ la posizion prime di inviâ i zuiadôrs.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Usâ lis impostazions dal servidôr dedicât par controlâ l'acès e la networking. Verifiche la console par dî i detai de connession.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Revizion Birthright\Saved\Config\WindowsServer\Game.ini par il non e la descrizion dal servidôr. Il servidôr al gjestìs lis impostazions di ret.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Dopo il prin partî, fermâ il servidôr. Configurâ i aministradôrs e lis impostazions dal mont in BRICK_2\Saved\BrickServer.json. Rivedi al SERVER_SETTINGS.txt te stesse carteline.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Gjenarâ un token di hosting dedicât al servidôr intal to cont Brickadia. Mantenilu privât e dopre un token separât par ogni istance.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Copie dal ServerSettingsExample.ini al CURE2\Saved\Config\WindowsServer\ServerSettings.ini se nol esist za. Rivedi la rotazion des mapis, i bots e lis atualizazions automatichis li.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Chest profîl al ospite un servidôr public CS2. Cjapâ spazi pal download complet dal App 730 e creâ un Steam Game Server Login Token separât par cheste istance. Tieni il simbul privât.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Instâ il timp di funzionament 64-bit .NET 6 domandât dal CryoFall. Configurâ il Data\SettingsServer.xml dopo il prin lançament.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instâ il Node.js e rivuardâ il start.bat furnît prime dal sbassament. Al coregje npm install seguît di npm start e al lasse une finestre di comandament vierte ae uscite. Configurâ il settings.json prime di ospitâ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Verifiche la configurazion dal servidôr dedicât prin di inviâ i zuiadôrs. La conession predefinide e dopre UDP 7777 e 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Rivistignî l'ID dal servidôr, la regjon e lis impostazions salvadis prime di ospitâ. Cambiâ l'ID dal servidôr se tu ostignis plui instantis.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Revisâ il Start Dedicated Server.bat furnît e configurâ lis impostazions di lanç prime di doprâlu. No metiti lis credenziâls dal servizi online tai arguments di avvio dal Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Rivedi al duckoleon_content\config\ConfigTemplate.txt e configurâ il servidôr doprant l'esempli furnît. Il zuiadôr al gestìs lis sôs impostazions di ret.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix al dopre il mont Synix intal ServerData. Rivìn a ServerData\appsettings.json e a lis impostazions dal mont intal ServerData\Worlds\Synix prime di vierzi il servidôr ai zuiadôrs.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Rivistignî lis impostazions dal servidôr e il stât integrât API descrit in README.md. Il endpoint di stât al dopre la puarte 3000 par default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Il Synix al scomence il GrappleServer dedicât cun ativade la logadure. Usâ lis impostazions dal servidôr par l'acès e la networking.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Il preset Steam al scomençà Dropzone su Wetlands. Usâ la documentazion dal servidôr furnide par rivuardâ la modalitât di zuiâ, il numar dai bot e lis impostazions di corispondence.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Revizion ServerConfig.ini prin di partî. Synix al lance il ServerMap dedicât cun la configurazion furnide.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Usâ il Configs\server.example.ini come riferiment pal zuiadôr, il Steam e lis ports di consultazion. Modifiche lis tôs impostazions dal servidôr prime di ospitâ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Il prin lanç al cree il server.yaml. Fermi il servidôr prime di modificâ il file. Usâ il server.example.yaml come riferiment e rivistignî lis restrizions di acès e lis impostazions di ret.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Gang Beasts. Rivistignî il non, la puarte, la password e la visibilitât publiche intal server furnît prin di ospî.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Chest profîl al fâs partî il servidôr GoldSrc cu la mod zamnhlmp. Verifiche lis impostazions di mod e lis mapis instaladis prime di ospitâ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Industrial Legion. Synix al scomence Warfare4Server cun l'opzion log Steam. Usâ lis impostazions dal servidôr dedicât par configurâ l'acès e la networking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Començâ une volte, fermâ il servidôr, e dopo modificâ InfiniteRails_Data\config.txt. Un whitelist.txt vuart al permet a ducj di jentrâ.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Cheste e scomence la mape dal EpicCity. Rivisite la puarte di ascolti, il limit dal zuiadôr e il non dal servidôr prime di condividi il servidôr.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Creâ server-config.json cul gestôr dal servidôr metût adun o cul servidôr s opzion --init-config. Rivisite la configurazion prime di partî. No metiti lis credenzâls dal servizi di diretori tai arguments di avvio.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Seguî la indicazion di instalazion tal Setup Instructions e rivuardâ il JsonData\ServerInfo.json prin di meti in vore. Verifiche i requisiti dal .NET pe costruzion dal Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Revizion KoA\Saved\Config\WindowsServer\GameExample.ini. Sete il non de session, salvi il non e lis password privadis in Game.ini prime di ospitâ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Legends of Aria Eternal. Configurâ il to scarp intal lançadôr dal server dedicât. Usâ il lançadôr par scomençâ e fermâ il fûc.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Copie dal server.rp-example.cfg o dal server.drift-example.cfg al server.cfg e editâlu prin di partî. Il servidôr al dopre il relais Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Il preset DeathMatch furnît al dopre DM-Mars e il diretori di configurazion DedicatedServer2. Rivìn a controlâ il Steam e i puescj di zûc prime di partî.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Chest profîl al domande la modalità interative. Seguî README_SERVER.txt par DirectPlay e une volte AllSrv regjistrazion in mode interetîf. Par prin fermâ ogni servizi Allegiance Windows. Synix nol instala e nol gjestìs il servizi.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Cheste e scomençà la presetade 4v4 Hunt su Mansion. Rivedi lis regulis de regjon e dal zuiâ cuintri dal start_server.bat furnît cuant che si cambiin lis opzions di sbassament.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Il servidôr cence cjâf al dopre la puarte dal Dedicated Server.bat furnît par default. Rivisite lis impostazions dal servidôr prin di ospitâ.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix al dopre il servidôr esecutibîl Windows intal discjamadôr alfa. Rivistignî la produzion dal servidôr e completâ dutis lis impostazions di backend previodudis prime dal hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Operation Valor. Configurâ il servidôr midiant des impostazions furnidis. Rivìn a controlâ la configurazion dal gjornâl selezionât e de reti prime di permetî ai zuiadôrs di conetâsi.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Revizion SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Cjale Outerstellar_ServerOverrides_Help.txt par lis impostazions supuartadis.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Over The Top: WWI. Revizion ServerInfo.ini e ServerConfiguration.ini tai file dal servidôr. Configurâ lis impostazions de reti e jentrâ li prin di partî.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Past Fate. Rivistignî lis impostazions dal servidôr dedicât e la configurazion de reti prime di ospitâ. Il comant di lançament Windows al ven dal strument server Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix al lance il binari Windows clamât in StartServer.bat. Rivedi al RemSurvival\Saved\Config\WindowsServer dopo la prime glesie.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Pronte Renown_Combat\Saved\Config\WindowsServer\Engine.ini cun lis impostazions dal server dedicât EpicOnlineServices dal editor. Cjale chescj valôrs in privatât. Verifiche il bec separât e i puarts RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instale il timp di funzionament x64 .NET 8. In config.json, metiti AutoStartWorldName a un mont esistent o configurâ AutoCreateAndLoadWorld. Mandi une riservazion prime di cambiâ monts.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix al fâs partî il servidôr cence cjâf. Rivìn a controlâ lis impostazions dal zuiadôr prime di condividi la sô direzion.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Usâ il lançadôr dal servidôr furnît par configurâ la session e scomençâ il servidôr. Fermi la session tal lançadôr prime di sierâlu.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg prin di partî. Rivedi al Readme-Server.txt par i limits dal servidôr e ai file sot dal ServerConfig par lis impostazions dal zuiadôr.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Cjale il SERVER_HOSTING_AGREEMENT.txt prime di tignî sù. Il servidôr dedicât al dopre l'ID dal zuiadôr Steam cuant che al scomence.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix al scomence dedicated_server.exe in direte. Rivìn a controlâ lis impostazions de console dal servidôr e dal zuiadôr prime di condividî i detai de conession.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Il servidôr al partìs in mode comunitât. Rivìn ai files game_server_config JSON in Bin.Release.Dedicated pe session che tu planeis di fâ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Rivedi la configurazion dal servidôr e salvâ la posizion dopo il prin sbassament. Backup dai dâts di salvament esternis in mût separât se a son fûr dal diretori di instalazion.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Rivâ a viodi il serverconfig.txt includût prin di meti in vore. Verifiche il zuiadôr, il trasferiment di file e i puescj di consultazion Steam in chel file.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Il prin part al cree il Configs\WorldConfig.ini. Aspitâ che la inizializazion e finìs, fermâ il servidôr, e dopo modificâ chel file prime di ospitâ.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Starbound. Començâ une volte, fermâ, e dopo rivuardâ il storage\starbound_server.config. Impostâ lis restrizions di acès e i contis di zuiadôr li prin di condividi il servidôr.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste al cree un mont predefinît al prin inizi. Usâ il link di conet cun il certificât pinât de console dal servidôr. I utents locâi a puedin viodi la password di conession se tu la includis tes opzions di avvio.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Il launch.bat al à furnît des indicazions par la modalità server e la modalità game. Completi dutis dôs lis indicazions te finestre dal servidôr. Chiude chê finestre dopo che il servidôr al scjamparà.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Riviudiç dal options.ini intal Community-Server-Build. Il servidôr furnît al scolte su la puarte TCP 58778. Pardi i detai de connession dome cun zuiadôrs fidâts.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Rivisite lis impostazions dal mont intal settings.json prin di partî. Synix al conserve lis impostazions dal mont instalât cuant che tu cambiis il non dal servidôr, la password, la puarte o il limit dal zuiadôr.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configurâ la zone doprant i struments dal servidôr furnîts. Rivistignî lis impostazions di acès e lis richiestis di ret prime di condividi la zone.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Començâ une volte, e dopo fermâ. Seguî il SNM2020\Content\Docs\Dedicated-Server-README.txt par preparâ il Saved\Config\WindowsServer\Game.ini. Sete l'ID dal proprietari Steam e dopre un non di servidôr permetût.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>sielzi un spazi di salvament e une mape intal dedicated_server_config.json prime di ospitâ. Rivedi lis impostazions di riservazion e planets intal dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Rivistignî lis impostazions dal servidôr e la strade dopo il prin inizi. Il strument Steam al lance il servidôr Windows sot TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>La visibilitât predefinide e je LAN. Rivedi al server.cfg dopo il prin lanç e metiti une password prime di permetî i zuiadôrs di Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Il lançadôr Windows a richiede PowerShell. Rivedi a README.en.md e configurâ l'ambient prin di ospitâ. Il file example.env al è dome un riferiment.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix al scomence il servidôr dedicât cul servidôr Steam e lis opzions log. Revizin il log dal servidôr par i tiei detai di connession.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix al scomençà il mod TTT in mode console. Rivedi a ttt\server.cfg e a la rotazion de mape prin di ospitâ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Revizion README_server.txt prin di meti in vore. Puarte di domande = Puarte dai zuiadôrs + 1. Lassi ducj i doi libars par ogni câs.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Si iscrivi al Steam cuntun cont che al à il Ultimate Poker. Configurâ lis impostazions di tabele e di acès in UP Server. Confirmi i detai de connession te sô jentrade prime di inviâ i zuiadôrs.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Manten il stes percors di salvament e il stes scenari jenfri lis riprese. Rivedi ai README furnîts par lis richiestis di redistribuzion Steam. Il trafic dai zuiadôrs al dopre il relais Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Rivedi al log dal servidôr e a lis impostazions dal zuiadôr dopo il prin sbassament. Configurâ l'acès tai file server dal zuiadôr.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Chest profîl al dopre il Windows Vengeance Reboot esecutibîl dal strument server dedicât. Rivedi lis impostazions dal servidôr prin di ospitâ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Editâ playlist.txt e rivuardâ manual.txt prin di ospî. Il preset di lançament predefinît Steam al permet i bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Rivìn ai file serverprefs instalâts e sceglit il mont te console dal servidôr. Usâ lis stessis preferencis dal servidôr par lis iniziativis ultinis.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Usâ il WildOmissionServerConfigurator.exe furnît par configurâ il servidôr dedicât prin di partî in Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Usâ la finestre dal servidôr dedicât par selezionâ e configurâ un mont. Confirmi lis impostazions di ret pal mont sielzût prin di condividilu.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Rivisite lis impostazions e lis opzions di acès furnidis dal Zector7Server prime di condividi i dâts di connession.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Cheste e je la edizion GoldSrc. Rivedi al zp\server.cfg prime di partî e dopre lis mapis instaladis sot il zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Revizion ZSGO\Content\DedicatedServer\ServerConfig.json. Usâ valôrs diviersis pal zuiadôr e pai puescj di consultazion Steam.</value></data>
 </root>

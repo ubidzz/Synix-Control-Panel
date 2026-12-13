@@ -6034,6 +6034,7 @@ Waihohia he wāhi, tīpakohia tētahi atu wāhi whakaora, ka ngana anō.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ko te takiuru Steam i whakakorea, i whakakahoretia, kaore ranei i taea te tirotiro i te whakauru kua whakamanahia.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Whakauru ki te Steam me te pūkete e whai ana i te {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Hapa Steam: Kaore i kitea te AppID, kaore he ohaurunga, ko te SteamCMD ranei i kii he hapa.</value>
   </data>
@@ -11896,11 +11897,11 @@ Whakamutua i mua i te huri i ngā kōnae e hiahia ana ki te tīmata anō. Kaua e
 Mena kaore e taea e nga kaitakaro te whakauru
 Tirohia te putanga, nga putanga kēmu / kaikawe, nga whakahoutanga e hiahiatia ana, me te tauranga / raupapa o te putanga kua tohua. Mo te putanga wawe, tirohia te rārangipāpāho kēmu mo te whakaaetanga, te wā whakahaere, te mahara, he hapa whakawhirinaki ranei.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Whakamahia ngā tāuru game.mods GUID i roto i te tūmau JSON. Ko te whakamātautau -addons / -addonsDir ā-rohe he aratau manaaki motuhake, ehara i te whakauru Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
 
 1. Whakatuhia te tūmau katoa mo tona tīmatanga tuatahi, kati, a ka whirihora i to tautuhinga tūmau!
 
-2. Whakahoki 'serverConfig_Core.txt' ki te whakatika i ngā kōwhiringa ā-rōpū, ngā aratau kēmu, me ngā ID kaiwhakahaere.
+2. Whakahoki 'serverconfig_default.txt' ki te whakatika i ngā kōwhiringa ā-rōpū, ngā aratau kēmu, me ngā ID kaiwhakahaere.
 
 3. Tuhinga o mua: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Kāore i kitea e Synix he kaupapa kei roto "{0}".
@@ -11910,13 +11911,13 @@ Whakamātauria he kīanga poto ake, rapu rānei i tētahi kupu e pā ana pēnei 
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>tuhinga</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Whakarewahia nga Kōwhiringa me nga Tuhinga o waho</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Kaore e hiahiatia</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
 
-1. Whakatikahia te tūmau kotahi ki te whakaputa 'Settings.xml', ka kati.
+1. Tāuta te wā whakahaere 64-bit .NET 6 mō te CryoFall, tīmata te tūmau kotahi, ka kati.
 
-2. Whakatika i te tuhinga XML ki te whakarite i nga ture kaitākaro me nga uara tiaki.
+2. Whakatika 'Data\SettingsServer.xml' ki te whirihora i te tūmau me ona kaiwhakahaere.
 
-3. Tuhinga o mua: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Tuhinga o mua: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Te āhua o nāianei i whakaaturia e te pūkaha Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
 
@@ -12133,11 +12134,11 @@ KAUPAPAPA me nga mahere
 Ka pānuihia e te tātaritanga ngā rākau o ngā rākau me ngā pūrongo aitua mō te Java, te mahara, te whakawhirinaki, te tauranga, te ao, me ngā raruraru wā tick. Kaore he tauira e kitea ana e whakaatu ana kei te hauora te tūmau. Ka whakatuwherahia e te mahinga te aroturuki rauemi; Ko nga mehua CPU me RAM ehara i te whakakapi mo te whakatakotoranga o nga tohu kēmu.
 
 Ka whakatuwherahia e nga Raupapa nga tautuhinga whakahou me te tiaki o te Synix. Whiriwhiria nga ra e hiahiatia ana, te wa, te whanonga tatari o te kaitakaro, nga waahanga taapiri, me te whakahou, ka arotake ka penapena. Kāore te wāhi mahi e hanga i tētahi hōtaka tuarua, kāore rānei e huri aunoa i tō hōtaka.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
 
-1. Whakahaerehia te tūmau kotahi ki te whakaputa 'ServerConfig.json', ka kati.
+1. Tirohia ngā tauranga TCP me UDP i te 'SFS2X\config\server.xml'.
 
-2. Whakahoutia te kōnae JSON ki te tautuhi i nga ture o te iwi me nga momo motu.
+2. Synix tīmata te tūmau Java kohikohi i roto i 'SFS2X\oor-server.bat'.
 
 3. Tuhinga o mua: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Kia whāiti noa ngā whakamātautau whatunga ki te tauranga tūturu o te kēmu m
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>E hiahiatia ana he hanganga hototahi a Metamod:Source me SourceMod mo tenei putanga tūmau. E haere ana ngā kōpaki .smx ki te synergy/addons/sourcemod/plugins; kei te pupuri i ngā kōpaki tuhinga o ngā whakamāoritanga, ngā raraunga kēmu me ngā whakawhānui e haere tahi ana.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader tūmau mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Ko te kaiwhakawhanake tuhinga tautoko multiplayer mod me te kaiwhakahaere mod. Ko te hanga 41 me te hanga 42 mods e kore e taea te whakawhiti; Ko nga tohu mod, nga whakawhirinaki, te raupapa utaina me te whakatakotoranga tūmau motuhake me hototahi ki te hanga i whakauruhia. Arotake nga whakatupato kaore i te pumau me te tautoko i te ao i mua i nga huringa.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>E hiahiatia ana te whakatakotoranga whakahirahira:
 
 1. Whakatuhia te tūmau katoa mo tona tīmatanga tuatahi, kati, a ka whirihora i to tautuhinga tūmau!
 
-2. Te whakarerekē i te "Game.ini" hei whakarite i ngā ture ā-rohe me te haumaru i ngā mana urunga.
+2. Tirohia te 'DedicatedServerConfig.cfg' me te huri i te kupuhipa taunoa i mua i te manaaki.
 
 3. Tuhinga o mua: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Ko nga kohinga mod o te tūmau</value></data>
@@ -14401,4 +14402,92 @@ Whakaaetia anake mēnā ko tō ingoa kaiwhakamahi tēnei.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Kaore e whakawhitihia te hononga uru mamao. Mena kei te whakamahi koe i te urunga mamao, honoa te rorohiko hou ki to kaute i te kaiwhakahaere.synix.info i muri i te whakahoki mai o Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Kāore te tautoko mō ngā mod tūmau i whakapūmau mō tēnei putanga. Tirohia ngā tohutohu tūmau motuhake o te kaituhi o te mod i mua i te whiriwhiri i tētahi kōpaki.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Ko nga kohinga mod mo te Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Tuhia ngā kōnae .pak hototahi tika i roto i te kōpaki mods o te tūmau motuhake. Whakamahia ngā ingoa kōnae ahurei me te pupuri i te tūmau me ngā kaitākaro i runga i ngā putanga hototahi.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Whakauruhia nga hanga hototahi o te Metamod me te CounterStrikeSharp i raro i te game/csgo/addons. Me whai i ngā tohutohu o te kaituhi o te tāpiri mō ngā whakawhirinaki me te tīmata anō i te tūmau.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Ngā kōpaki whakatikatika tūmau</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Tīpakohia te aratohu matua o nga kōpaki kōpaki me te --mods-dir me te tuku ID manifesto kōpaki ki te --enable-mods. Tirohia te hototahi o te penapena i mua i te whakahohe i te kohinga.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ka tīmata te taputapu Steam AceSquaredDedicated.exe tika. Tirohia ngā tautuhinga tūmau ake i mua i te tohatoha hononga.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ko te tīmatanga tuatahi e hanga ana i te Server Config.ini. Whakamutua te tūmau ki te huri i ngā tautuhinga whakawhiti me te uru atu ki reira. Tirohia i te papapātuhi mo to waehere whakauru.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Tirohia ngā tautuhinga StartServer.bat kua tukuna me tō tūmau i mua i te tīmata. Ka utaina e te kaiwhakatū i ngā tautuhinga ratonga ipurangi o te kaiwhakaputa.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Assetto Corsa EVO. Whakamahia te kaiwhakawhanake tūmau i tukuna hei whiriwhiri i nga ara, nga waka, nga tautuhinga whatunga me nga ture huihuinga. Tīmata me te whakamutu i ngā huihuinga i roto i te kaituku.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Arotake AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Whakaritehia te kupuhipa, te kaha me nga ID kaiwhakahaere Steam i mua i te manaaki.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Pānuihia te whakakorenga i ngā kōnae tūmau i mua i te tīmata. Tirohia ngā tautuhinga tūmau me te whakaora wāhi i mua i te tono kaitākaro.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Whakamahia nga tautuhinga tūmau motuhake hei whakahaere i te uru me te whatunga. Tirohia tōna kōpaki mō ngā taipitopito hononga.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Tirohia Birthright\Saved\Config\WindowsServer\Game.ini mō te ingoa tūmau me te whakaahuatanga. Ka whakahaerehia e te tūmau ōna tautuhinga whatunga.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>I muri i te tīmatanga tuatahi, whakamutu i te tūmau. Whakaritehia nga kaiwhakahaere me nga tautuhinga ao i te BRICK_2\Saved\BrickServer.json. Tirohia te SERVER_SETTINGS.txt i roto i te kōpaki kotahi.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Whakatikahia he tohu manaaki tūmau motuhake ki tō pūkete Brickadia. Kia tūmataiti, me te whakamahi i tētahi tohu motuhake mō ia wā.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Tārua ServerSettingsExample.ini ki CURE2\Saved\Config\WindowsServer\ServerSettings.ini ki te kore e tae noa ki te reira. Tirohia te hurihanga mahere, nga bots me nga whakahoutanga aunoa i reira.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Kei tēnei pūkete he tūmau tūmatanui CS2. Whakaaetia te wāhi mō te download katoa App 730 me te hanga i te Steam Game Server Login Token motuhake mo tenei tauira. Kia tūmataiti te tohu.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Whakauruhia te wa whakahaere 64-bit .NET 6 e hiahiatia ana e CryoFall. Whakaritehia te Data\SettingsServer.xml i muri i te tīmatanga tuatahi.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Tāuta Node.js me te arotake i te start.bat whakaratohia i mua i te whakarewa. E rere ana te npm install ka whai mai i te npm start ka waiho he matapihi whakahau i te putanga. Whakaritehia te settings.json i mua i te manaaki.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Tirohia te whirihoranga tūmau whakatapua i mua i te tono kaitākaro. Ko te hononga taunoa e whakamahi ana UDP 7777 me 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Tirohia te ID tūmau, rohe, me ngā tautuhinga kua tiakina i mua i te manaaki. Hurihia te ID tūmau ki te manaaki koe i ngā take maha.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Tirohia te Start Dedicated Server.bat i tukuna me te whirihora i ona tautuhinga whakarewa i mua i te whakamahi. Kaua e hoatu nga tohu ratonga ipurangi ki nga tautohetohe tiimata o te Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Tirohia te duckoleon_content\config\ConfigTemplate.txt me te whirihora i te tūmau mā te whakamahi i te tauira i homai. Ka whakahaerehia e te kēmu ona ake tautuhinga whatunga.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Kei te whakamahi a Synix i te ao Synix i te ServerData. Tirohia te ServerData\appsettings.json me te tautuhinga ao i te ServerData\Worlds\Synix i mua i te whakatuwhera i te tūmau ki ngā kaitākaro.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Tirohia ngā tautuhinga tūmau me te āhua o te API i whakaahuatia i te README.md. Ka whakamahia e te pae mutunga o te tūnga te tauranga 3000 hei taunoa.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix tīmata te GrappleServer motuhake ki te logging āhei. Whakamahia ngā tautuhinga tūmau mō te uru me te whatunga.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Ka tīmata te whakatakotoranga Steam ki te Dropzone i runga i te Wetlands. Whakamahia te tuhinga tūmau whakaratohia ki te arotake i te aratau kēmu, te tatau bot me te tautuhinga ōrite.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Tirohia te ServerConfig.ini i mua i te tiimata. Ka whakarewahia e Synix te ServerMap motuhake me te whirihoranga i tukuna.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Whakamahia Configs\server.example.ini hei tohutoro mo te kēmu, Steam me nga tauranga uiui. Whakatikahia ō tautuhinga tūmau i mua i te manaaki.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ko te tīmatanga tuatahi e hanga ana i te server.yaml. Whakamutua te tūmau i mua i te whakatika i te kōnae. Whakamahia te server.example.yaml hei tohutoro me te arotake i nga herenga urunga me nga tautuhinga whatunga.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Gang Beasts. Tirohia te ingoa, te tauranga, te kupuhipa me te tirohanga a te iwi i te uhi tūmau i tukuna i mua i te manaaki.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ka tīmata tēnei pūkete i te tūmau GoldSrc i te zamnhlmp mod. Tirohia ngā tautuhinga mod me ngā mahere tāuta i mua i te manaaki.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Industrial Legion. Synix tīmata Warfare4Server ki te kōwhiringa log Steam. Whakamahia nga tautuhinga tūmau motuhake hei whirihora i te uru me te whatunga.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Tīmata kotahi, mutu te tūmau, ka whakatika InfiniteRails_Data\config.txt. Ka taea e te whitelist.txt te whakauru i te katoa.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ka tīmata tēnei ki te mahere EpicCity. Tirohia te tauranga whakarongo, te rohe kaitākaro me te ingoa tūmau i mua i te tohatoha i tō tūmau.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Waihangahia te server-config.json me te kaiwhakahaere tūmau kohinga, me te tūmau s --init-config kōwhiringa. Tirohia te whirihoranga i mua i te tīmata. Kaua e whakauru i nga tohu ratonga kōpaki ki nga kupu whakaoho.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Me whai i te aratohu tāuta i raro i te Setup Instructions me te arotake i te JsonData\ServerInfo.json i mua i te manaaki. Tirohia nga whakaritenga .NET mo te hanga Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Arotake KoA\Saved\Config\WindowsServer\GameExample.ini. Whakaritehia te ingoa hui, penapena ingoa me nga kupuhipa tūmataiti i te Game.ini i mua i te manaaki.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Legends of Aria Eternal. Whakaritehia tō kōpaki i roto i te kaituku tūmau motuhake. Whakamahia te whakarewa ki te tīmata me te whakamutu i te wahi.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Tārua server.rp-example.cfg ranei server.drift-example.cfg ki server.cfg me te whakatika i te reira i mua i te tīmata. E whakamahi ana te tūmau i te Steam relay. Kāore e hiahiatia te whakawhiti tauranga.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Ko te whakaturia mua DeathMatch e whakaratohia ana e whakamahi ana i te DM-Mars me te raupapa whirihoranga DedicatedServer2. Tirohia te Steam me ngā tauranga kēmu i mua i te tīmata.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>E hiahia ana tēnei pūkete ki te aratau whakawhitiwhiti. Haere README_SERVER.txt mō te DirectPlay me te rēhita kotahi AllSrv i roto i te aratau whakawhitiwhiti. Whakamutua te ratonga Allegiance Windows tuatahi. Kaore te Synix e whakauru, e whakahaere ranei i te ratonga.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ka tīmata tēnei i te whakatakotoranga mua 4v4 Hunt ki te Mansion. Arotake nga tikanga rohe me te kēmu ki te start_server.bat i tukuna i te wa e huri ana i nga kōwhiringa whakarewa.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Ka whakamahia e te tūmau kore upoko te tauranga mai i te Dedicated Server.bat e whakaratohia ana e te taunoa. Tirohia ngā tautuhinga tūmau i mua i te manaaki.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Kei te whakamahi a Synix i te kaiwhakarato Windows i roto i te tango alpha. Tirohia te putanga tūmau me te whakaoti i nga whakatakotoranga tua e hiahiatia ana i mua i te manaaki.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Operation Valor. Whakaritehia te tūmau mā ngā tautuhinga e whakaratohia ana. Tirohia te aratau keemu me nga tautuhinga whatunga kua tohua i mua i te tuku i nga kaitakaro kia hono.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Arotake SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Tirohia te Outerstellar_ServerOverrides_Help.txt mō ngā tautuhinga tautoko.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Over The Top: WWI. Tirohia te ServerInfo.ini me te ServerConfiguration.ini i roto i nga kōnae tūmau. Whakaritehia nga tautuhinga whatunga me te uru atu ki reira i mua i te tiimata.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Past Fate. Tirohia nga tautuhinga tūmau motuhake me te whirihoranga whatunga i mua i te manaaki. Ko te whakahau whakarewa Windows e puta mai ana i te taputapu tūmau Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Ka whakarewahia e te Synix te Windows binary i tapaina i roto i te StartServer.bat. Arotake RemSurvival\Saved\Config\WindowsServer i muri i te rere tuatahi.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Whakaritea Renown_Combat\Saved\Config\WindowsServer\Engine.ini me te kaiwhakaputa s tautuhinga tūmau EpicOnlineServices motuhake tuatahi. Kia tūmataiti ēnei uara. Tirohia te tohu tohu motuhake me nga tauranga RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Tāuta te wā whakahaere x64 .NET 8. I roto i te config.json, whakaturia te AutoStartWorldName ki te ao o mua, whirihora rānei te AutoCreateAndLoadWorld. Kia mau ki tētahi pūrua i mua i te huri i ngā ao.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Ka tīmata te Synix i te tūmau kore upoko. Tirohia ngā tautuhinga kēmu i mua i te tuku i tōna wāhitau.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Whakamahia te kaiwhakawhanake tūmau i tukuna hei whirihora i te hui me te tīmata i te tūmau. Whakamutua te huihuinga i roto i te kaituku i mua i te kati.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Whakatika server.cfg i mua i te tīmata. Tirohia te Readme-Server.txt mō ngā rohe tūmau me ngā kōnae i raro i te ServerConfig mō ngā tautuhinga kēmu.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Pānuihia te SERVER_HOSTING_AGREEMENT.txt i mua i te manaaki. Ka whakamahi te tūmau motuhake i te hōputu Steam ID taketake i te wā e tīmata ana.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix tīmata dedicated_server.exe tika. Tirohia ngā tautuhinga pūkaha me te kēmu i mua i te tohatoha i ngā taipitopito hononga.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Ka tīmata te tūmau i roto i te aratau hapori. Tirohia ngā kōnae game_server_config JSON i te Bin.Release.Dedicated mō te hui e whakamahere ana koe ki te whakahaere.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Tirohia te whirihoranga tūmau me te whakaora wāhi i muri i te whakarewa tuatahi. Tuhia ngā raraunga whakaora o waho ā-ringa mēnā kei waho o te rārangi tāutanga.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Tirohia te serverconfig.txt tae atu i mua i te manaaki. Tirohia te kēmu, te whakawhiti kōnae me ngā tauranga pātai Steam i roto i taua kōnae.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ko te tīmatanga tuatahi e hanga ana i te Configs\WorldConfig.ini. Kia tatari ki te whakaoti i te tīmatanga, whakamutu i te tūmau, ka whakatika i taua kōnae i mua i te manaaki.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Starbound. Tīmata kotahi, mutu, ka arotake storage\starbound_server.config. Whakaritehia nga herenga uru me nga kaute kaitakaro i reira i mua i te tohatoha i te tūmau.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Ka hanga e te Starwaste he ao taunoa i te timatanga tuatahi. Whakamahia te hono hono ki te tiwhikete i whakauruhia mai i te papapātuhi tūmau. Ka kite pea nga kaiwhakamahi o te rohe i te kupuhipa hononga mena ka whakauruhia e koe ki nga whiringa whakaoho.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Ko te launch.bat e whakaratohia ana i nga tono mo te aratau tūmau me te aratau kēmu. Whakamahia nga tono e rua i te matapihi tūmau. Whakamutua taua matapihi i muri i te putanga o te tūmau.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Arotake options.ini i roto i Community-Server-Build. Ko te tūmau i whakaratohia ka whakarongo ki te tauranga TCP 58778. Whakamahia ngā taipitopito hononga ki ngā kaitākaro whakawhirinaki anake.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Tirohia ngā tautuhinga ao i te settings.json i mua i te tīmatanga. Ka mau tonu te Synix i ngā tautuhinga ao tāuta ina hurihia e koe te ingoa tūmau, te kupuhipa, te tauranga, te rohe kaitākaro rānei.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Whakaritehia te rohe ma te whakamahi i nga taputapu tūmau i tukuna. Tirohia ngā tautuhinga urunga me ngā whakaritenga whatunga i mua i te tohatoha i te rohe.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Tīmata kotahi, ka mutu. Haere SNM2020\Content\Docs\Dedicated-Server-README.txt ki te whakarite Saved\Config\WindowsServer\Game.ini. Whakaturia te kaipupuri ID Steam me te whakamahi i te ingoa tūmau whakaaetia.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Whiriwhiria he waahi penapena me te mahere i te dedicated_server_config.json i mua i te manaaki. Tirohia ngā tautuhinga pūrua me te ao i te dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Tirohia ngā tautuhinga tūmau me te ara i muri i te tīmatanga tuatahi. Ka whakarewahia e te taputapu Steam te tūmau Windows i raro i te TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ko te tirohanga taunoa ko te LAN. Tirohia te server.cfg i muri i te whakarewatanga tuatahi, me te tautuhi i te kupuhipa i mua i te whakaaetanga o nga kaitākaro Ipurangi.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>E hiahiatia ana e te whakarewa Windows te PowerShell. Tirohia te README.en.md me te whirihora i te taiao i mua i te manaaki. Ko te kōnae example.env he tohutoro anake.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix tīmata te tūmau whakatapua ki te tūmau Steam me ngā kōwhiringa rārangipāpāho. Arotake i te rārangi tūmau mō ngā taipitopito hononga.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ka tīmata i te kōpaki TTT mod i roto i te aratau kōpaki. Tirohia te ttt\server.cfg me te huringa mahere i mua i te manaaki.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Tirohia te README_server.txt i mua i te manaaki. Tauranga uiui = Te tauranga taakaro + 1. Waihohia nga mea e rua mo ia take.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Whakauru ki te Steam me te pūkete e whai ana i te Ultimate Poker. Whakaritehia tō tepu me ngā tautuhinga urunga i te UP Server. Whakamahia nga taipitopito hononga i roto i tona matapihi i mua i te tono kaitākaro.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Kia rite tonu te ara whakaora me te pikitia i waenganui i te tīmata anō. Arotake nga whakaritenga README kua tukuna mo te Steam e taea ana te tohatoha. Ka whakamahi te waka kēmu i te Steam rerenga.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Arotake i ngā tautuhinga o te pūkete tūmau me te kēmu i muri i te tīmatanga tuatahi. Whakaritehia te urunga ki ngā kōnae tūmau o te kēmu.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ka whakamahia e tēnei pūkete te Windows Vengeance Reboot e taea te whakahaere i te taputapu tūmau motuhake. Tirohia ngā tautuhinga tūmau i mua i te manaaki.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Whakatikahia te playlist.txt me te arotake i te manual.txt i mua i te manaaki. Ko te whakatakotoranga whakatakotoranga o te whakarewatanga Steam ka whakahohe i nga bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Tirohia ngā kōnae serverprefs tāuta, ka tīpako i te ao i roto i te pūkaha tūmau. Whakamahia nga whiriwhiringa tūmau kotahi mō ngā tīmatanga e whai ake nei.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Whakamahia te whakaratohia WildOmissionServerConfigurator.exe ki te whirihora i te tūmau motuhake i mua i te tīmata i te reira i roto i Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Whakamahia te matapihi tūmau whakatapua ki te tīpako me te whirihora i te ao. Whakamahia nga tautuhinga whatunga mo te ao kua tohua i mua i te tohatoha.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Tirohia ngā tautuhinga me ngā kōwhiringa urunga e whakaratohia ana e Zector7Server i mua i te tohatoha i ō taipitopito hononga.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ko te putanga GoldSrc tēnei. Tirohia zp\server.cfg i mua i te tīmata, me te whakamahi i ngā mahere tāuta i raro i zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Arotake ZSGO\Content\DedicatedServer\ServerConfig.json. Whakamahia ngā uara rerekē mō te kēmu me ngā tauranga pātai Steam.</value></data>
 </root>

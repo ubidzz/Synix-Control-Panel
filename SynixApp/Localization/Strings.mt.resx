@@ -6034,6 +6034,7 @@ Iffranka spazju jew agħżel post ieħor biex tiffranka, imbagħad ipprova mill-
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Il-login Steam kien ikkanċelat, miċħud, jew l-installazzjoni awtentikata ma setgħetx tiġi vverifikata.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Ikklikkja fuq Steam b'kont li għandu {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Żball Steam: AppID ma nstabux, l-ebda abbonament, jew SteamCMD irrapporta falliment.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ikklikkja qabel ma tibdel fajls li jeħtieġu li jerġgħu jitħaddmu. M'għande
 Jekk il-plejers ma jistgħux jingħaqdu
 Iċċekkja l-edizzjoni, il-verżjonijiet tal-logħba/il-loader, il-modi meħtieġa, u l-port/protokolu attwali tal-edizzjoni magħżula. Biex titneħħa malajr, eżamina l- log tal- log tal- log għal żbalji ta ' ftehim, runtime, memorja, jew dipendenza.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Uża game.mods entries GUID fis-server JSON. It-test lokali -addons/-addonsDir huwa mod ta' hosting separat, mhux installazzjoni ta' Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
 
 1. Ibda s-server kompletament għall-bidu inizjali tiegħu, jagħlaq, u mbagħad jikkonfigura s-settings tas-server tiegħek!
 
-2. Modifika 'serverConfig_Core.txt' biex taġġusta l-għażliet tar-regiment, il-modi tal-logħba, u l-ID tal-amministratur.
+2. Modifika 'serverconfig_default.txt' biex taġġusta l-għażliet tar-regiment, il-modi tal-logħba, u l-ID tal-amministratur.
 
 3. Dokumentazzjoni uffiċjali: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ma setgħetx issib suġġett li fih "{0}".
@@ -11910,13 +11911,13 @@ Ipprova frażi qasira jew tfittex għal terminu relatat bħal Satisfactory, toke
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Artikolu</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Tniedi Opzjonijiet u Skripts Esterni</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Mhux meħtieġ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
 
-1. Inizjalizza s-server darba biex joħroġ 'Settings.xml', imbagħad inaħħalha.
+1. Installa l-ħin ta 'tħaddim 64-bit .NET 6 għal CryoFall, tibda s-server darba, imbagħad off.
 
-2. Edita d-dokument XML biex tippersonalizza r-regoli tas-server tal-logħba u l-valuri ta ' protezzjoni.
+2. Aġġusta 'Data\SettingsServer.xml' biex tikkonfigura s-server u l-operaturi tiegħu.
 
-3. Dokumentazzjoni uffiċjali: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dokumentazzjoni uffiċjali: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Stat attwali rrapportat mill-magna Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
 
@@ -12133,11 +12134,11 @@ DIAGNOSTICS U SQUEDULES
 Id-dijanjostiċi jaqraw reċenti log u rapport ta ' crash għal problemi komuni Java, memorja, dipendenza, port, dinja, u tick-time. L- ebda mudell iddetektat mhuwiex evidenza li s- server huwa b'saħħtu. Il-prestazzjoni tiftaħ il-monitor tar-riżorsi; Il-kejl CPU u RAM ma jissostitwixxux il-profiljar tat-tik tal-logħba.
 
 Schedules jiftaħ is-settings eżistenti ta ' Synix tal-istart u l-manutenzjoni. Agħżel id-dati mixtieqa, iż-żmien, l-imġiba ta 'l-attendenza tal-plejer, backup, u l-għażliet ta 'aġġornament, imbagħad irrevedi u salva. L-ispazju tax-xogħol ma joħloqx it-tieni scheduler jew jibdel l-iskeda tiegħek awtomatikament.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
 
-1. Iħaddem is-server darba biex jiġġenera 'ServerConfig.json', imbagħad off.
+1. Iċċekkja l-portijiet TCP u UDP f' 'SFS2X\config\server.xml'.
 
-2. Aġġorna l-fajl JSON biex tiddefinixxi regoli ta' klan u tipi ta' gżejjer.
+2. Synix jibda s-server Java magħquda permezz 'SFS2X\oor-server.bat'.
 
 3. Dokumentazzjoni uffiċjali: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Konnessjoni tal-kontroll mill-bogħod u konnessjoni tal-plejer tal-logħba huma 
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Teħtieġ build kompatibbli ta' Metamod:Source u SourceMod għal din il-verżjoni tas-server. Il-plugins .smx kompiljati jmorru fis-sinerġija/addons/mod ta' sorsi/plugins; it-traduzzjonijiet, id-dejta tal-logħob u l-estensjonijiet li jakkumpanjaw iżommu l-folders dokumentati tagħhom.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>L-iżviluppatur iddokumenta appoġġ multiplayer mod u maniġer mod. Mods ta' Build 41 u Mods ta' Build 42 mhumiex interkambjabbli; l-identifikaturi tal-mod, id-dipendenza, l-ordni tat-tagħbija u t-twaqqif tas-server dedikat għandhom jaqblu mal-bini installati. Irrevedi t- twissijiet instabbli u żomm lura d- dinja qabel ma jinbidlu.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>L-ISETTA KRITIKAL REKJEDITA:
 
 1. Ibda s-server kompletament għall-bidu inizjali tiegħu, jagħlaq, u mbagħad jikkonfigura s-settings tas-server tiegħek!
 
-2. Modifika "Game.ini" biex jiġu stabbiliti r-regoli tas-settur u l-kontrolli tal-aċċess siguri.
+2. Irrevedi 'DedicatedServerConfig.cfg' u tibdel il-password default qabel l-hosting.
 
 3. Dokumentazzjoni uffiċjali: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pakketti ta ' mod tas-server</value></data>
@@ -14401,4 +14402,92 @@ Approva biss jekk dan huwa l-isem tal-utent tiegħek.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Il- koppjar tal-aċċess mill-bogħod ma jittrasferixxix. Jekk tuża aċċess mill-bogħod, ikkoppja l-kompjuter il-ġdid mal-kont tiegħek fuq manager.synix.info wara li tirrestawra Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>L-appoġġ għal modji tas-server ma ġiex vverifikat għal din il-verżjoni. Iċċekkja l-istruzzjonijiet tas-server dedikat tal-awtur tal-mod qabel ma tagħżel folda.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pakketti mod għal Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Poġġi fajls kompatibbli .pak direttament fil-fajlera mods tas-server dedikat. Uża ismijiet tal-fajls uniċi u żomm is-server u l-plejers fuq verżjonijiet kompatibbli.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>L-installazzjoni ta' builds kompatibbli ta' Metamod u CounterStrikeSharp taħt game/csgo/addons. Issegwi l-istruzzjonijiet tal-awtur tal-plugin għal dipendenza u r-ristart tas-server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pakketti ta ' modifika tas-server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Agħżel id- direttur prinċipali tal- folders tal- pakketti b' --mods-dir u passa l- ID tal- manifest tal- pakkett għal --enable-mods. Irrevedi l- kompatibbiltà tal- isparir qabel ma tħalli l- pakkett attivat.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>L-għodda Steam tibda AceSquaredDedicated.exe direttament. Irrevedi l- settings tal- server stess qabel ma jaqsmu konnessjoni.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>L-ewwel titjir joħloq Server Config.ini. Ikollok is-server biex tibdel is-settings tar-relaġġ u aċċess hemm. Iċċekkja l- console għal kodiċi tiegħek join.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Irrevedi l- isettjar StartServer.bat ipprovdut u s- server tiegħek qabel tibda. Il-launcher jitla' l-impostazzjonijiet tas-servizz onlajn tal-pubblikatur.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Assetto Corsa EVO. Uża l-il-launcher tas-server ipprovdut biex tagħżel linji, karozzi, settings tan-netwerk u regoli tas-sessjoni. Ibda u tieqaf sessjonijiet fil-launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Reviżjoni AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Ikkonfigura l-password, il-kapaċità u l-IDs tal-amministratur Steam qabel l-hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Aqra d- disclaimer inkluż mal- fajls tas- server qabel tibda. Irrevedi l- impostazzjonijiet tas- server u żomm il- post qabel ma tistieden lill- plejers.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Uża l-impostazzjonijiet tas-server dedikat stess biex tikkontrolla l-aċċess u n-netwerking. Iċċekkja l-konsola tiegħu għal dettalji ta 'konnessjoni.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Irrevedi Birthright\Saved\Config\WindowsServer\Game.ini għall-isem u d-deskrizzjoni tas-server. Is-server jimmaniġġja s-settings tan-netwerk tiegħu.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Wara l-ewwel bidu, twaqqaf is-server. Ikkonfigura l-amministraturi u s-settings tad-dinja f'BRICK_2\Saved\BrickServer.json. Irrevedi SERVER_SETTINGS.txt fl- istess folda.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Ġenera token ta ' hosting server dedikat fil-kont Brickadia tiegħek. Żommha privata u uża token separat għal kull każ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopja ServerSettingsExample.ini sa CURE2\Saved\Config\WindowsServer\ServerSettings.ini jekk ma jkunx diġà jeżisti. Ara r-rotazzjoni tal-mappa, il-bot u l-aġġornamenti awtomatiċi hemm.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Dan il-profil jospita server pubbliku CS2. Aħseb spazju għall- download sħiħ App 730 u joħloq Steam Game Server Login Token separat għal din l- istanza. Żomm il- token privat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installa l-ħin ta' tmexxija 64-bit .NET 6 meħtieġ minn CryoFall. Ikkonfigura Data\SettingsServer.xml wara l-ewwel tnixxija.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installa Node.js u reviża l-start.bat ipprovdut qabel it-tnedija. Huwa jimxi npm install segwit minn npm start u jħalli t-tieqa tal-kmand miftuħa fil-ħruġ. Ikkonfigura settings.json qabel l- ospitanti.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Iċċekkja l-konfigurazzjoni tas-server dedikat qabel ma jistieden il-plejers. Il-konnessjoni awtomatika tuża UDP 7777 u 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Irrevedi l- ID tas- server, ir- reġjun u l- impostazzjonijiet maħżuna qabel l- ospit. Ibdel l- ID tas- server jekk inti ospitaw bosta istanza.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Irrevedi l- Start Dedicated Server.bat ipprovdut u konfigura l- impostazzjonijiet tat-tnedija tiegħu qabel l- użu. Ma tqiegħedx il-kredenzjali tas-servizz onlajn fl-argumenti tal-bidu ta' Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Irrevedi duckoleon_content\config\ConfigTemplate.txt u tkonfigura s-server bl-użu tal-eżempju ipprovdut. Il-logħba timmaniġġja s-settings tan-netwerk tagħha stess.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix juża d-dinja Synix f'ServerData. Irrevedi ServerData\appsettings.json u l- settings tad-dinja fi ServerData\Worlds\Synix qabel ma tiftaħ is-server għall-plejers.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Irrevedi l-impostazzjonijiet tas-server u l-istatus integrat API deskritt f'README.md. Il-punt finali tal-istat juża l-port 3000 bħala default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix jibda l- GrappleServer dedikat b' logging attivat. Uża s-settings tas-server tiegħu għall-aċċess u n-netwerk.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Il- preset Steam jibda Dropzone fuq Wetlands. Uża d-dokumentazzjoni tas-server ipprovduta biex tirrevedi l-modalità tal-logħba, il-għadd tal-bot u l-impostazzjonijiet tal-mewt.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Irrevedi ServerConfig.ini qabel tibda. Synix jitniedi l- ServerMap dedikat mal- konfigurazzjoni pprovduta.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Uża Configs\server.example.ini bħala referenza għall-logħba, Steam u port tal-mistoqsija. Edita l- settings tal- server tiegħek stess qabel l- ospitanti.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>L-ewwel titjir joħloq server.yaml. Ikollok is-server qabel ma teditja l-fajl. Uża server.example.yaml bħala referenza u reviża r-restrizzjonijiet ta' aċċess u l-impostazzjonijiet tan-netwerk.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Gang Beasts. Irrevedi l-isem, il-port, il-password u l-viżibbiltà pubblika fil-pakkett tas-server ipprovdut qabel l-hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Dan il-profil jibda s-server GoldSrc b'mod zamnhlmp. Iċċekkja l- impostazzjonijiet mod u l- mapep installati qabel l- ospitazzjoni.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Industrial Legion. Synix jibda Warfare4Server bl-għażla log Steam. Uża l- impostazzjonijiet tas- server dedikat biex tikkonfigura l- aċċess u n- netwerking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Ibda darba, twaqqaf is-server, imbagħad edit InfiniteRails_Data\config.txt. whitelist.txt vojta tippermetti lil kulħadd jissieħeb.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Dan jibda l-mappa EpicCity. Irrevedi l- port ta 'smigħ, il- limitu tal- plejer u l- isem tas- server qabel ma taqsam is- server tiegħek.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Iġġib server-config.json bil-maniġer tas-server imwaħħal jew is-server s --init-config opzjoni. Irrevedi l- konfigurazzjoni qabel tibda. Tħallix l-kredenzjali tas-servizz tad-direttorju fil-argumenti tal-bidu.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Issegwi l-gwida tal-installazzjoni taħt Setup Instructions u reviżjoni JsonData\ServerInfo.json qabel l-akkomodazzjoni. Iċċekkja r-rekwiżiti .NET għall-bini Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Reviżjoni KoA\Saved\Config\WindowsServer\GameExample.ini. Agħżel l- isem tas- sessjoni, żomm l- isem u l- password privata f' Game.ini qabel l- ospit.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Legends of Aria Eternal. Ikkonfigura l- skart tiegħek fil- lanċatur tas- server dedikat. Uża l-missile biex tibda u twaqqaf il-parti.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopja server.rp-example.cfg jew server.drift-example.cfg għal server.cfg u edita qabel tibda. Is-server juża r-relaġġ Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Il-pre-set DeathMatch ipprovdut juża DM-Mars u d-direttorju tal-konfigurazzjoni DedicatedServer2. Irrevedi l- Steam u l- portijiet tal- logħba qabel tibda.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Dan il-profil jeħtieġ mod interattiv. Segwi README_SERVER.txt għal DirectPlay u reġistrazzjoni ta' darba AllSrv f'modalità interattiva. Ikompli twaqqaf kwalunkwe servizz Allegiance Windows l- ewwel. Synix ma jinstallax jew jimmaniġġjax is-servizz.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dan jibda l- 4v4 Hunt preset fuq Mansion. Irrevedi r-regoli tar-reġjun u tal-logħba kontra l-start_server.bat ipprovdut meta tibdel l-għażliet tat-tnedija.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Is-server bla wiċċ juża l-port mill-Dedicated Server.bat ipprovdut bħala default. Irrevedi l- impostazzjonijiet tas- server qabel l- ospit.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix juża s-server Windows eżegwitabbli fit-tniżżil alfa. Irrevedi l- output tas- server u tlesti kwalunkwe setup backend meħtieġ qabel l- ospitazzjoni.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Operation Valor. Ikkonfigura s-server permezz tal-settings provduti tiegħu. Irrevedi l-modalità tal-logħba magħżula u s-settings tan-netwerk qabel ma tħalli lill-plejers jikkonnettjaw.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Reviżjoni SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Ara Outerstellar_ServerOverrides_Help.txt għall- settings appoġġjati.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Over The Top: WWI. Irrevedi ServerInfo.ini u ServerConfiguration.ini fil-fajls tas-server. Ikkonfigura l- settings tan-netwerk u aċċess hemm qabel tibda.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Past Fate. Irrevedi l- impostazzjonijiet tas- server dedikat u l- konfigurazzjoni tan-netwerk qabel l- ospitazzjoni. Il-kmand ta 'tnedija Windows ġej mill-għodda tas-server Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix jniedi l- binarju Windows imsejjaħ f'StartServer.bat. Irrevedi RemSurvival\Saved\Config\WindowsServer wara l-ewwel ġbir.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Agħmel Renown_Combat\Saved\Config\WindowsServer\Engine.ini bl-editur s server dedikat EpicOnlineServices settings l- ewwel. Żomm dawk il-valuri privati. Iċċekkja l-ibonn separat u RCON portijiet.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installa l-ħin ta 'xjugħ x64 .NET 8. F'config.json, imposta AutoStartWorldName għal dinja eżistenti jew ikkonfigura AutoCreateAndLoadWorld. Żomm backup qabel ma jinbidlu d-dinja.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix jibda l-server headless. Irrevedi l- settings tal- logħba qabel ma jaqsmu l- indirizz tagħha.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Uża l- lanċatur tas- server ipprovdut biex tikkonfigura s- sessjoni u tibda s- server. Ikompli tpoġġi s-sessjoni fil-launcher qabel ma tagħlaqha.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg qabel tibda. Irrevedi Readme-Server.txt għal limiti tas-server u l-fajls taħt ServerConfig għal settings tal-logħba.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Aqra SERVER_HOSTING_AGREEMENT.txt qabel l- ospitanti. Is-server dedikat juża l-id tal-logħba bażi Steam meta tibda.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix jibda dedicated_server.exe direttament. Irrevedi l- impostazzjonijiet tal- console tas- server u tal- logħba qabel ma jaqsmu d-dettalji tal- konnessjoni.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Is-server jibda fil-modalità tal-komunità. Irrevedi l- fajls game_server_config JSON f' Bin.Release.Dedicated għas- sessjoni li inti ppjanat li timxi.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Irrevedi l- konfigurazzjoni tas- server u żżomm il- post wara l- ewwel tnixxija. Żomm il-kopja ta' data tal-ħżin esterna separatament jekk tkun barra mid-direttorju tal-installazzjoni.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Irrevedi l- serverconfig.txt inkluż qabel l- ospitanti. Iċċekkja l-logħba, trasferiment tal-fajl u Steam portijiet tal-mistoqsija f'dak il-fajl.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>L-ewwel bidu joħloq Configs\WorldConfig.ini. Stenna li l- inizjalizzazzjoni tkun lesta, twaqqaf is- server, imbagħad edita dak il- fajl qabel l- ospitazzjoni.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Starbound. Ibda darba, waqfa, imbagħad irrevedi storage\starbound_server.config. Agħżel restrizzjonijiet ta ' aċċess u kont tal- plejer hemm qabel ma taqsam is- server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste joħloq dinja default fl-ewwel bidu. Uża l- link tal- konnessjoni mal- ċertifikat imwaħħal mill- console tas- server. L-utenti lokali jistgħu jaraw il-password tal-konnessjoni jekk tiddaħħalha fl-għażliet tal-bidu.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Il- launch.bat provduti għall- mod server u l- mod tal- logħba. Ikompli ż- żewġ ordnijiet fil- finestra tas- server. Igħied dak il-fenestra wara li l-server joħroġ.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Irrevedi options.ini f'Community-Server-Build. Is-server ipprovdut jisma' fuq il-port TCP 58778. Agħti d-dettalji tal- konnessjoni biss ma ' plejers ta ' fiduċja.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Irrevedi l- settings tad- dinja f'settings.json qabel tibda. Synix iżomm is- setting tas- dinja installata meta tibdel is- isem tas- server, il- password, il- port jew il- limitu tal- plejer.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ikkonfigura żona bl- għodod tas- server ipprovduti. Irrevedi l-impostazzjonijiet ta' aċċess u r-rekwiżiti tan-netwerk qabel ma taqsam iż-żona.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Ibda darba, imbagħad tieqaf. Segwi SNM2020\Content\Docs\Dedicated-Server-README.txt biex tipprepara Saved\Config\WindowsServer\Game.ini. Agħżel l- ID tal- proprjetarju Steam u tuża isem server permess.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Agħżel slot biex tiffranka u l-mappa f'dedicated_server_config.json qabel l-hosting. Irrevedi s-settjar ta' backup u tal-pjaneta f'dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Irrevedi l- impostazzjonijiet tas- server u r- rotta wara l- ewwel bidu. L-għodda Steam tniedi s-server Windows taħt TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Il- viżibbiltà awtomatika hija LAN. Irrevedi server.cfg wara l- ewwel tniedi u agħmel password qabel ma tħalli l- plejers tal- Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Il-qtugħ Windows imwaħħal jeħtieġ PowerShell. Irrevedi README.en.md u konfigura l- ambjent qabel l- ospitanti. Il-fajl example.env huwa referenza biss.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix jibda s-server dedikat mal-server Steam u l-għażliet tal-log. Irrevedi l- log tas- server għal dettalji tal- konnessjoni tiegħek.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix jibda l- mod TTT magħquda fil- mod tal- console. Irrevedi ttt\server.cfg u r-rotazzjoni tal-mappa qabel l- ospitanti.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Irrevedi l- README_server.txt qabel l- ospitanti. Port tal-mistoqsija = Port tal-logħob + 1. Ħalli t-tnejn ħielsa għal kull każ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ikklikkja fuq Steam b'kont li għandu Ultimate Poker. Ikkonfigura t- tabella u l- settings ta ' aċċess tiegħek f' UP Server. Ikkonferma d-dettalji tal-konnessjoni fil-fenestra tagħha qabel ma tistieden il-plejers.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Żomm l- istess passi ta ' salvament u s- xenarju bejn it- tiġdid. Irrevedi r-rekwiżiti ta' ridistribuzzjoni Steam README ipprovduti. It-traffiku tal-logħba juża relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Irrevedi l- log tas- server u l- impostazzjonijiet tal- log mill- ewwel tniedi. Ikkonfigura aċċess fil-fajls tas-server tal-logħba.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Dan il-profil juża l-eżegwibbli Windows Vengeance Reboot mill-għodda tas-server dedikat. Irrevedi l- impostazzjonijiet tas- server qabel l- ospit.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edita playlist.txt u reviżjoni manual.txt qabel l- hosting. Il- preset ta' tniedija ta' Steam jiddefinixxi l-bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Ara l- fajls serverprefs installati u agħżel id- dinja fil- console tas- server. Uża l-istess preferenzi tas-server għall-bidu sussegwenti.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Uża l- provdut WildOmissionServerConfigurator.exe biex tikkonfigura s- server iddedikat qabel tibda fil Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Uża t- tieqa tas- server dedikat biex tagħżel u tkonfigura dinja. Ikkonferma l- impostazzjonijiet tan-netwerk għad- dinja magħżula qabel ma taqsamha.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Irrevedi l- settings u l- għażliet ta ' aċċess pprovduti minn Zector7Server qabel ma jaqsmu d-dettalji tal- konnessjoni tiegħek.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Din hija l- edizzjoni GoldSrc. Irrevedi zp\server.cfg qabel ma tibda u tuża mappi installati taħt zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Reviżjoni ZSGO\Content\DedicatedServer\ServerConfig.json. Uża valuri differenti għall-logħba u Steam portijiet ta 'mistoqsija.</value></data>
 </root>

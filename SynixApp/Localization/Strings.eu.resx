@@ -6034,6 +6034,7 @@ Aska ezazu lekua edo aukeratu beste gordetze-kokaleku bat, eta saiatu berriro.</
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam saio-hasiera bertan behera utzi da, baztertu egin da edo autentifikatutako instalazioa ezin izan da egiaztatu.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Sartu Steam zenbakian {0} ren jabe den kontu batekin.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam errorea: AppID ez da aurkitu, harpidetzarik ez dago, edo SteamCMDk huts egin du.</value>
   </data>
@@ -11896,11 +11897,11 @@ Atzera egin beharreko fitxategiak aldatu aurretik. Ez ordezkatu egungo mundua er
 JOKALARIEK EZIN BAITUTE BAT EGIN
 Begiratu edizioa, jokoaren/kargatzailearen bertsioak, beharrezko modak eta aukeratutako edizioaren portu/protokoloa. Irteera goiztiarra lortzeko, begiratu jokoaren egunerokoan adostasun, denbora, memoria edo mendekotasun-hutsegiteak.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Erabili game.mods GUID sarrera JSON zerbitzarian. Tokiko -addons/-addonsDir proba modu berezi bat da, ez Steam Workshop ID instalazioa.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
 
 1. Piztu zerbitzaria bere hasierako martxan jartzeko, itzali eta konfiguratu zerbitzariaren ezarpenak!
 
-2. "serverConfig_Core.txt" aldatu erregimentuaren aukerak, joko moduak eta administratzaileen identifikazioak egokitzeko.
+2. "serverconfig_default.txt" aldatu erregimentuaren aukerak, joko moduak eta administratzaileen identifikazioak egokitzeko.
 
 3. Dokumentazio ofiziala: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ezin izan da "{0}" duen gai bat aurkitu.
@@ -11910,13 +11911,13 @@ Saiatu esaldi laburrago bat erabiltzen edo bilatu erlazionatutako termino bat, h
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Artikulua</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Abiarazte aukerak eta kanpoko script- ak</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ez da behar</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
 
-1. Piztu zerbitzaria behin 'Settings.xml' sortzeko, eta itzali.
+1. Instalatu 64-bit .NET 6 martxan jartzeko denbora CryoFall rentzat, martxan jarri zerbitzaria behin, eta itzali.
 
-2. Editatu XML dokumentala jokoaren zerbitzariaren arauak eta babeserako balioak pertsonalizatzeko.
+2. "Data\SettingsServer.xml" editatu zerbitzaria eta bere eragileak konfiguratzeko.
 
-3. Dokumentazio ofiziala: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dokumentazio ofiziala: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix motorrak jakinarazitako uneko egoera</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
 
@@ -12133,11 +12134,11 @@ DIAGNOSTIKAK ETA ANTOLAMENDUAK
 Diagnostikak azken eguneroko erregistroak eta istripu-txostenak irakurtzen ditu Java, memoria, mendekotasuna, portua, mundua eta denbora martxan jartzen duten arazoetarako. Ez dago patroi detektaturik eta ez da frogatzen zerbitzaria osasuntsua denik. Eraginkortasuna baliabideen monitorea irekitzen du. CPU eta RAM neurketak ez dira jolas-txikien profilazioaren ordezkoak.
 
 Ordutegiek Synixren jatorrizko martxa eta mantentze-aukerak irekitzen dituzte. Aukeratu nahi dituzun egunak, orduak, jokalariaren itxaronaldia, segurtasun kopiak eta eguneratze aukerak, ondoren berrikusi eta gorde. Lan-espazioak ez du bigarren ordutegia sortzen edo zure ordutegia automatikoki aldatzen.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
 
-1. Sartu zerbitzaria behin 'ServerConfig.json' sortzeko, eta itzali.
+1. Begiratu TCP eta UDP portuak "SFS2X\config\server.xml ".
 
-2. JSON fitxategia eguneratu klanen arauak eta uharte motak definitzeko.
+2. Synix k Java zerbitzaria martxan jartzen du 'SFS2X\oor-server.bat' bidez.
 
 3. Dokumentazio ofiziala: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Jarduera-proba guztiak mugatu behar dira jokoaren benetako portu eta protokoloar
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Metamod:Source eta SourceMod eraikuntza bateragarriak behar dira zerbitzari bertsio honetarako. .smx plug-in konpilatuak sinergia / gehigarriak / iturri modua / plug-inetan sartzen dira; Eusko Jaurlaritzaren laguntzarekin egindako azpitituluak</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader zerbitzariaren mod-ak</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Garatzaileak mod multiplayerren babesa eta mod managerra dokumentatzen ditu. Build 41 eta Build 42 modak ez dira trukagarriak. Mod identifikatzaileak, mendekotasunak, karga ordena eta zerbitzari dedikatuaren konfigurazioa instalatutako eraikuntzarekin bat etorri behar dira. Aztertu ohartarazpenak eta aldaketak egin aurretik.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>KONFIGURAZIO KRITIKOA BEHAR DA:
 
 1. Piztu zerbitzaria bere hasierako martxan jartzeko, itzali eta konfiguratu zerbitzariaren ezarpenak!
 
-2. "Game.ini" aldatzea sektorearen arauak ezartzeko eta sarbide-kontrol seguruak egiteko.
+2. Begiratu 'DedicatedServerConfig.cfg' eta aldatu aurreikusitako pasahitza.
 
 3. Dokumentazio ofiziala: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Zerbitzariaren mod paketeak</value></data>
@@ -14401,4 +14402,92 @@ Baimendu soilik hau zure erabiltzaile-izena bada.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Urrutiko sarrera bikoiztea ez da transferitzen. Urrutiko sarbidea erabiltzen baduzu, bikoiztu ordenagailua manager.synix.info-ko zure kontuarekin Synix berrezarri ondoren.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Server moderen babesa ez da egiaztatu bertsio honetan. Begiratu mod-aren egilearen zerbitzari eskainitako argibideak karpeta bat aukeratu aurretik.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound rako mod paketeak</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Jarri .pak fitxategi bateragarriak zuzenean zerbitzari dedikatuaren mods karpetan. Erabili fitxategien izenak eta gorde zerbitzaria eta jokalariak bertsio bateragarrietan.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod eta CounterStrikeSharp ren eraikuntza bateragarriak instalatu game/csgo/addons azpian. Jarraitu plugin-aren egilearen argibideak dependentzietarako eta zerbitzariaren berrabiarazietarako.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Zerbitzariaren eraldaketa paketeak</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Aukeratu --mods-dir ko paketeetako karpeten jatorrizko erregistroa eta pasatu --enable-mods ra paketearen manifestoaren identifikazioak. Konpaktatu aurreztuaren bateragarritasuna berrikusi paketatzea ahalbidetu aurretik.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam tresna zuzenean abiatzen da AceSquaredDedicated.exe n. Zerbitzariaren ezarpenak berrikusi konexioa partekatu aurretik.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Lehen jaurtiketa Server Config.ini sortzen da. Geldiarazi zerbitzaria erreleboa aldatzeko eta sarbidearen ezarpenak bertan. Begiratu zure konsola-kodea.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Begiratu StartServer.bat eta zure zerbitzariaren konfigurazioa hasi aurretik. Irekigailua argitaletxearen zerbitzuaren online-errendagarriak kargatzen ditu.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Sartu Steam zenbakian Assetto Corsa EVO ren jabe den kontu batekin. Serbitzailearen abiatzailea erabili bideak, autoak, sarearen ezarpenak eta saioaren arauak aukeratzeko. Sesioak hasi eta bertan behera utzi.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Berrikuspena AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfiguratu pasahitza, gaitasuna eta administratzailearen Steam ID-ak hostatu aurretik.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Irakurri zerbitzariaren artxiboekin batera dagoen erantzukizun-bazterketa hasi aurretik. Begiratu zerbitzariaren ezarpenak eta gorde kokapena jokalariak gonbidatu aurretik.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Sarbide eta sareak kontrolatzeko zerbitzari dedikatuaren zehaztasunak erabili. Begiratu bere kontsola konektatzeko xehetasunen bila.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Berrikusi Birthright\Saved\Config\WindowsServer\Game.ini zerbitzariaren izena eta deskribapena. Zerbitzariak bere sarearen ezarpenak kudeatzen ditu.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Hasteko, zerbitzaria geldiarazi eta BRICK_2\Saved\BrickServer.json an administratzaileak eta munduko ezarpenak konfiguratuko dituzu. Begiratu SERVER_SETTINGS.txt koaderno berean.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia kontuan zerbitzari eskainitako zerbitzari-jartzailea sortzen da. Gorde pribatuan eta erabili token berezia.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopia ServerSettingsExample.ini tik CURE2\Saved\Config\WindowsServer\ServerSettings.ini ra, ez bada existitzen. Maparen biraketa, botak eta eguneratze automatikoak aztertu.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profil honetan CS2 zerbitzari publiko bat dago. App 730 deskarga osorako lekua utzi eta Steam Game Server Login Token berezia sortu. Gorde ezazu sekretuan.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall ak eskatzen duen 64-bit .NET 6 martxan jartzea. Data\SettingsServer.xml konfiguratzea lehen jaurtiketaren ondoren.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js instalatu eta start.bat hornitua berrikusi jaurtiketaren aurretik. npm install da eta npm start hurrengoa. Irteeran agindu leiho bat irekitzen da. settings.json konfiguratzen da.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Begiratu zerbitzari dedikatuaren konfigurazioa jokalariak gonbidatu aurretik. UDP 7777 eta 7778 erabiltzen dira.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Berrikusi zerbitzariaren IDa, eremua eta gordeak diren konfigurazioak hostatu aurretik. Aldaketa zerbitzariaren ID, hainbat kasutan host.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Berrikusi Start Dedicated Server.bat hornitua eta erabili baino lehen bere abiarazi konfigurazioa. Ez jarri web zerbitzuaren egiaztagiriak Synix ko martxan jartzeko argudioetan.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Begiratu duckoleon_content\config\ConfigTemplate.txt eta konfiguratzeko zerbitzaria emandako adibidea erabiliz. Jokoak bere sarearen konfigurazioa kudeatzen du.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix k Synix mundua erabiltzen du ServerData an. Berrikusi ServerData\appsettings.json eta munduko konfigurazioak ServerData\Worlds\Synix ean zerbitzaria jokalarientzat ireki aurretik.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Probatu zerbitzariaren ezarpenak eta README.md ean deskribatutako API egoera integratua. Egoeraren amaiera-puntuak 3000 portua erabiltzen du.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ak GrappleServer abian jartzen du. Erabili bere zerbitzariaren ezarpenak sarbide eta sareetarako.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam aurrez ezarritakoa Dropzone tik Wetlands ra abiatzen da. Serbitzailearen dokumentazioa erabili joko modua, boten kopurua eta pareko konfigurazioa berrikusteko.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Begiratu ServerConfig.ini hasi aurretik. Synix k ServerMap a martxan jartzen du, eskainitako konfigurazioarekin.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Erabili Configs\server.example.ini jokoaren erreferentzia gisa, Steam eta galderaren portuak. Editatzeko zure zerbitzariaren ezarpenak hostatzeko aurretik.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Lehen jaurtiketa server.yaml sortzen da. Gelditu zerbitzaria fitxategia editatu aurretik. Erabili server.example.yaml erreferentzia gisa eta berrikusi sarbide-mugaketa eta sare-errendapenak.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Sartu Steam zenbakian Gang Beasts ren jabe den kontu batekin. Izen, portu, pasahitza eta ikusgarritasun publikoa berrikusi hornitutako zerbitzariaren estalkian, ostatu eman aurretik.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profil honek GoldSrc zerbitzaria martxan jartzen du zamnhlmp modarekin. Begiratu modaren konfigurazioa eta instalatu diren mapaak.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Sartu Steam zenbakian Industrial Legion ren jabe den kontu batekin. Synix Warfare4Server tik hasten da Steam egunerokoarekin. Sarbidea eta sareak konfiguratzeko zerbitzari eskainitako ezarpenak erabili.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Hasteko, zerbitzaria gelditu, eta InfiniteRails_Data\config.txt editatzeko. whitelist.txt huts batek denoi uzten digu bat egiten.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>EpicCity ko mapa hasten da. Begiratu entzutea portua, jokalari muga eta zerbitzari izena zerbitzaria partekatu aurretik.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json sortu zerbitzari kudeatzaile multzo edo zerbitzari s --init-config aukera. Begiratu konfigurazioa hasi aurretik. Ez jarri zerbitzu-zerbitzuen identifikazioak martxan jartzeko argumentuetan.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Jarraitu Setup Instructions ko instalazio-gidariari eta berrikusi JsonData\ServerInfo.json-a ostatu eman aurretik. Begiratu .NET ko baldintzak Windows eraikitzeko.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Berrikuspena KoA\Saved\Config\WindowsServer\GameExample.ini. Sesioaren izena, izena eta pasahitza gorde Game.ini ean, gorde baino lehen.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Sartu Steam zenbakian Legends of Aria Eternal ren jabe den kontu batekin. Konfiguratu zure zatia zerbitzariaren jaurtigailuan. Jaurtigailua erabili eta zatia gelditu.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg edo server.drift-example.cfg kopiatu server.cfg ra eta hasi aurretik editatu. Zerbitzariak Steam erreleboa erabiltzen du.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Emandako DeathMatch aurrez ezarpenak DM-Mars eta DedicatedServer2 konfigurazio-zerrenda erabiltzen ditu. Begiratu Steam eta jokoaren portuak hasi aurretik.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profil honek modu interaktiboa behar du. Jarraitu README_SERVER.txt DirectPlay eta behin betiko AllSrv erregistroari modu interaktiboan Gelditu Allegiance Windows zerbitzua lehenik. Synix k ez du zerbitzua instalatzen edo kudeatzen.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>4v4 Hunt aurrez ezarritakoa Mansion n abiatzen da. Berrikusi eskualde eta joko arauak eskainitako start_server.bat aren aurka jaurtiketa aukerak aldatzean.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Buru gabeko zerbitzariak Dedicated Server.bat ko portua erabiltzen du. Berrikusi zerbitzariaren ezarpenak hostatu aurretik.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix k Windows zerbitzari exekutiboa erabiltzen du alfa deskargatuan. Berrikusi zerbitzariaren emaitza eta osatu beharreko atzerapen konfigurazioa hostatu aurretik.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Sartu Steam zenbakian Operation Valor ren jabe den kontu batekin. Konfiguratu zerbitzaria bere ezarpenen bidez. Jokalariek konektatzeko aukera eman aurretik, begiratu joko modua eta sarearen ezarpenak.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Berrikuspena SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Begiratu Outerstellar_ServerOverrides_Help.txt laguntzazko ezarpenetarako.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Sartu Steam zenbakian Over The Top: WWI ren jabe den kontu batekin. Begiratu ServerInfo.ini eta ServerConfiguration.ini zerbitzariaren artxiboetan. Sarea konfiguratzea eta bertan sartzea hasi aurretik.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Sartu Steam zenbakian Past Fate ren jabe den kontu batekin. Begiratu zerbitzari eskainitako konfigurazioa eta sarearen konfigurazioa hostatu aurretik. Windows ko jaurtiketa agindua Steam zerbitzari-tresnatik dator.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix k StartServer.bat an izendatutako Windows binarioa martxan jartzen du. Berrikusi RemSurvival\Saved\Config\WindowsServer lehen korrika egin ondoren.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Prestatu Renown_Combat\Saved\Config\WindowsServer\Engine.ini argitaratzailearen EpicOnlineServices zerbitzariaren ezarpenekin. Gorde balio horiek pribatuan. Begiratu bonbilla eta RCON portuak.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instalatu x64 .NET 8 ordua. config.json an, AutoStartWorldName mundua jartzea edo AutoCreateAndLoadWorld konfiguratzea. Mundua aldatu baino lehen, mantendu erreserbak.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix k burua gabeko zerbitzaria martxan jartzen du. Begiratu jokoaren ezarpenak helbidea partekatu aurretik.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sesioa konfiguratzeko eta zerbitzaria martxan jartzeko erabili hornitutako zerbitzaria. Gelditu saioa jaurtigailuan itxi aurretik.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>server.cfg editatzea hasi aurretik. Begiratu Readme-Server.txt zerbitzarien mugak eta ServerConfig arteko fitxategiak jokoaren ezarpenetarako.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Irakurri SERVER_HOSTING_AGREEMENT.txt a. Zerbitzariak Steam jokoa erabiltzen du.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix zuzenean hasten da dedicated_server.exe. Berrikusi zerbitzariaren kontsola eta jokoaren ezarpenak konektatzeko datuak partekatu aurretik.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Zerbitzaria komunitate-moduan abiatzen da. Begiratu game_server_config JSON fitxategiak Bin.Release.Dedicated ean, exekutatzeko asmoa duzun saioan.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Berrikusi zerbitzariaren konfigurazioa eta gorde kokapena lehen martxan jarri ondoren. Salbuespen-datuak aparte egin behar dira, instalazio-zerrendatik kanpo badago.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Begiratu serverconfig.txt barnean hartuta, ostatu eman aurretik. Begiratu partida, artxibo transferentzia eta Steam galderako portuak.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Lehen abiaketa Configs\WorldConfig.ini sortzen du. Itxoin hasiera bukatu arte, zerbitzaria geldiarazi, eta fitxategia editatu hostatu aurretik.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Sartu Steam zenbakian Starbound ren jabe den kontu batekin. Behin hasi, gelditu, eta berrikusi storage\starbound_server.config. Sarbide-mugak eta jokalari-kontuak ezarri zerbitzaria partekatu aurretik.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ak mundu bat sortzen du lehen abian. Erabili konektatzeko lotura, zerbitzariaren kontsolako ziurtagiriarekin. Bertako erabiltzaileek konektatzeko pasahitza ikus dezakete, martxan jartzeko aukeretan sartzen baduzu.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Zerbitzari moduko eta joko moduko launch.bat erantzunak eman dizkidate. Bete bi aginduak zerbitzari leihoan. Itxi leihoa zerbitzaria irtetean.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Berrikusi options.ini Community-Server-Build ean. Hornitutako zerbitzaria TCP portuan entzuten da 58778. Konektatzeko datuak konfiantzazko jokalariekin soilik partekatu.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Begiratu settings.json ko munduko jarduerak hasi aurretik. Synix k instalatu diren munduko ezarpenak gordetzen ditu zerbitzariaren izena, pasahitza, portua edo jokalariaren muga aldatzean.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Zonaren konfigurazioa eskainitako zerbitzari-tresnak erabiliz. Sarbidearen ezarpenak eta sare-eskakizunak aztertu zona partekatu aurretik.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Behin hasi, eta gero gelditu. Saved\Config\WindowsServer\Game.ini prestatzeko jarraitu SNM2020\Content\Docs\Dedicated-Server-README.txt ari. Steam jabearen identifikazioa jarri eta zerbitzari-izena erabili.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Aukeratu gorde-leku bat eta mapa dedicated_server_config.json an. Begiratu erreserbak eta planetak dedicated_server_attributes.txt an.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Begiratu zerbitzariaren ezarpenak eta ibilbidea lehen martxan jarri ondoren. Steam tresna Windows zerbitzaria TheBus\Binaries\Win64 azpian abiarazten du.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>LAN da ikusgai egotea. Begiratu server.cfg lehen abiarazi ondoren eta ezarri pasahitza Interneteko jokalariei baimena eman aurretik.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows jaurtigailuak PowerShell behar du. README.en.md berrikusi eta ingurua konfiguratuko duzu. example.env espedientea erreferentzia bat besterik ez da.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix k zerbitzari dedikatua abiatzen du Steam zerbitzariarekin eta egunerokoaren aukerekin. Begiratu zerbitzariaren egunerokoa konektatzeko datuak lortzeko.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix k TTT modua martxan jartzen du. Berrikusi ttt\server.cfg eta mapa biraketa.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Berrikusi README_server.txt a, hartu aurretik. Kontsultaren ataka = Joko-ataka + 1. Biak libre utz ditzakezu.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Sartu Steam zenbakian Ultimate Poker ren jabe den kontu batekin. Konfiguratu taula eta sarbide-aukerak UP Server an. Baieztatu konexioaren xehetasunak leihoan jokalariak gonbidatu aurretik.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Berriz martxan jartzeko bide eta eszenario berdinak mantendu. Berrikusi README eskainitako Steam beharrak. Steam erreleboa erabiltzen du.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Aztertu zerbitzariaren egunerokoa eta jokoaren ezarpenak lehen abiarazi ondoren. Sarrera konfiguratzea jokoaren zerbitzari fitxategietan.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profil honek Windows Vengeance Reboot exekutable erabiltzen du zerbitzari eskainitako tresna. Berrikusi zerbitzariaren ezarpenak hostatu aurretik.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Editatu playlist.txt eta berrikusi manual.txt gorde aurretik. Steam martxan jartzeko aurretiko konfigurazioak botak ahalbidetzen ditu.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Begiratu instalatutako serverprefs fitxategiak eta aukeratu mundua zerbitzariaren kontsola. Erabili zerbitzariaren hautaketa berdinak hurrengo martxan jarriz.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Erabili WildOmissionServerConfigurator.exe eskainitakoa zerbitzari dedikatua konfiguratzeko Synix ean abiatu aurretik.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Erabili zerbitzari eskainitako leihoa mundu bat hautatu eta konfiguratzeko. Baieztatu hautatu den munduko sare-jarduerak partekatu aurretik.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Begiratu Zector7Server k emandako konfigurazioak eta sarbide aukerak konexioaren datuak partekatu aurretik.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Hau GoldSrc edizioa da. Begiratu zp\server.cfg hasi aurretik eta erabili zp\maps atalean instalatutako mapak.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Berrikuspena ZSGO\Content\DedicatedServer\ServerConfig.json. Erabili balio desberdinak jokoan eta Steam galderako portuetan.</value></data>
 </root>

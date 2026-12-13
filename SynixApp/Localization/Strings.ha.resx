@@ -6034,6 +6034,7 @@ Ka saki sarari ko ka zaɓi wani wurin ajiyewa, sa'an nan ka sake gwadawa.</value
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>An soke shiga Steam, an ƙi shi, ko kuma ba za a iya tabbatar da shigarwar da aka tabbatar ba.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Ka shiga Steam da asusun da ke mallakar {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Kuskuren Steam: Ba a sami AppID ba, babu biyan kuɗi, ko kuma SteamCMD ya ba da rahoton gazawar.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ka tsaya kafin ka canja fayiloli da ke bukatar sake farawa. Kada ka maye gurbin 
 Idan 'Yan wasa ba za su iya shiga ba
 Duba edition, game / loader versions, da ake bukata mods, da kuma ainihin tashar jiragen ruwa / yarjejeniya na zaba edition. Don fita da wuri, bincika tarihin wasan don samun yarjejeniya, lokacin gudu, ƙwaƙwalwar ajiya, ko kuskuren dogaro.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Yi amfani da game.mods GUID shigarwa a cikin uwar garke JSON. Gwaje-gwajen -addons / -addonsDir na gida yanayin karɓar baƙi ne daban, ba shigarwar Steam Workshop ID ba.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
 
 1. Fara da uwar garken gaba daya don farawa na farko, kashe shi, sa'an nan kuma saita saitunan uwar garke!
 
-2. Gyara "serverConfig_Core.txt" don daidaita zaɓuɓɓukan ƙungiyar, yanayin wasa, da ID na mai gudanarwa.
+2. Gyara "serverconfig_default.txt" don daidaita zaɓuɓɓukan ƙungiyar, yanayin wasa, da ID na mai gudanarwa.
 
 3. Takaddun hukuma: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix bai iya samun batun da ke dauke da "{0}" ba.
@@ -11910,13 +11911,13 @@ Gwada taƙaitaccen jumla ko bincika kalmar da ke da alaƙa kamar Satisfactory, a
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Labari</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Ka ƙaddamar da Zaɓuɓɓuka da Rubutun waje</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ba a Bukata</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
 
-1. Ka fara aiki da uwar garken sau ɗaya don fitar da 'Settings.xml', sannan ka kashe shi.
+1. Ka shigar da 64-bit .NET 6 runtime ga CryoFall, fara da uwar garke sau daya, sa'an nan kuma kashe shi.
 
-2. Shirya takardar XML don daidaita dokokin uwar garken wasan da ƙimar kariya.
+2. Shirya 'Data\SettingsServer.xml' don saita uwar garke da masu aiki da shi.
 
-3. Takaddun hukuma: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Takaddun hukuma: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Yanayin halin yanzu da injin Synix ya bayar</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
 
@@ -12133,11 +12134,11 @@ GASKIYA DA KARANTA
 Diagnostics karanta kwanan nan log da kuma hadarin rahoton wutsiya ga kowa Java, memory, dependence, tashar jiragen ruwa, duniya, da tick-lokaci matsaloli. Babu wani tsari da aka gano ba tabbacin cewa uwar garken yana da lafiya ba. Ayyuka yana buɗe mai saka idanu na albarkatun; CPU da kuma RAM auna ba maye gurbin game tick profiling.
 
 Shirye-shiryen yana buɗe saitunan sake farawa da kiyayewar Synix na yanzu. Zabi da ake so kwanaki, lokaci, player- jiran hali, madadin, da kuma sabunta zažužžukan, sa'an nan duba da ajiye. Wurin aiki ba ya haifar da jadawalin na biyu ko canza jadawalin ku ta atomatik.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
 
-1. Gudanar da uwar garken sau ɗaya don samar da 'ServerConfig.json', sa'an nan kuma kashe shi.
+1. Bincika tashar jiragen ruwa TCP da UDP a cikin 'SFS2X\config\server.xml'.
 
-2. Sabunta fayil ɗin JSON don ƙayyade ƙa'idodin kabilanci da nau'ikan tsibirin.
+2. Synix yana farawa Java mai ba da sabis ta hanyar 'SFS2X\oor-server.bat'.
 
 3. Takaddun hukuma: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Ka kiyaye duk wani gwajin cibiyar sadarwa da ke da iyaka ga ainihin tashar jirag
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Yana bukatar a dace Metamod:Source da SourceMod gina ga wannan uwar garke version. An tattara .smx plugins tafi a synergy / addons / sourcemod / plugins; fassarar da ke tare da su, bayanan wasan kwaikwayo da kuma kari suna riƙe da manyan fayilolin da aka rubuta.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader sabobin</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Mai haɓakawa ya rubuta tallafi ga masu kunnawa da yawa da kuma mai sarrafa kayan aiki. Build 41 da Build 42 mods ba su musanya; Mod identifiers, dependencies, load tsari da kuma sadaukar da uwar garke saitin dole ne ya dace da shigar gina. Ka yi nazarin gargaɗin da ba shi da kyau kuma ka tallafa wa duniya kafin a yi canje-canje.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Ana Bukatar Ƙaddamarwa mai mahimmanci:
 
 1. Fara da uwar garken gaba daya don farawa na farko, kashe shi, sa'an nan kuma saita saitunan uwar garke!
 
-2. Sauya "Game.ini" don kafa ka'idojin bangaren da kuma tabbatar da kula da samun dama.
+2. Duba 'DedicatedServerConfig.cfg' kuma canza tsoho kalmar sirri kafin hosting.
 
 3. Takaddun hukuma: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Shirye-shiryen sabuntawa</value></data>
@@ -14401,4 +14402,92 @@ Ka amince kawai idan wannan sunan mai amfani ne.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ba a canja wurin haɗin kai na nesa ba. Idan kuna amfani da damar nesa, haɗa sabon kwamfutar tare da asusunku a manager.synix.info bayan dawo da Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ba a tabbatar da goyon baya ga sabobin uwar garke ba don wannan sigar. Ka duba umarnin mawallafin sadaukarwa na marubucin mod kafin ka zabi babban fayil.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Shirye-shiryen samfurin Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Sanya dace .pak fayiloli kai tsaye a cikin mods fayil na sadaukar da uwar garken. Yi amfani da sunayen fayiloli na musamman da kuma kiyaye uwar garke da 'yan wasa a kan sassan da suka dace.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Shigar da jituwa gina na Metamod da CounterStrikeSharp karkashin game/csgo/addons. Bi umarnin marubucin plugin don dogaro da sabuntawar uwar garke.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Shirye-shiryen gyara na uwar garke</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Zaɓi babban fayil na manyan fayilolin kunshin tare da --mods-dir kuma ku wuce ID na alamar kunshin zuwa --enable-mods. Kafin ka kunna fakitin, ka duba yadda aka ajiye shi.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Kayan aiki na Steam ya fara AceSquaredDedicated.exe kai tsaye. Duba saitunan uwar garken kafin raba haɗi.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Fitarwa ta farko ta haifar da Server Config.ini. Dakatar da uwar garken don canja saitunan watsa shirye-shirye da kuma samun dama a can. Ka duba na'ura mai kwakwalwa don samun lambar shiga.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ka duba saitunan StartServer.bat da ka bayar da kuma saitunan uwar garkenka kafin ka fara. Mai ƙaddamarwa yana loda saitunan sabis na kan layi na mai wallafa.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Assetto Corsa EVO. Yi amfani da ƙaddamar da uwar garken da aka bayar don zaɓar waƙoƙi, motoci, saitunan cibiyar sadarwa da ƙa'idodin zaman. Fara da kuma dakatar da zaman a cikin launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Binciken AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Saita kalmar sirri, damar da kuma gudanarwa Steam IDs kafin hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Karanta sanarwar da ke cikin fayilolin uwar garke kafin ka fara. Ka duba saitunan uwar garken ka ajiye wurin kafin ka gayyaci 'yan wasa.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Yi amfani da saitunan uwar garken da aka keɓe don sarrafa samun dama da sadarwar. Ka duba na'urar ta don samun cikakkun bayanai game da haɗi.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Bincika Birthright\Saved\Config\WindowsServer\Game.ini don sunan uwar garke da bayanin. Mai ba da sabis yana sarrafa saitunan cibiyar sadarwa.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Bayan farawa na farko, dakatar da uwar garken. Saita masu gudanarwa da saitunan duniya a cikin BRICK_2\Saved\BrickServer.json. Ka duba SERVER_SETTINGS.txt a cikin babban fayil guda.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Ka ƙirƙiri takardar shaidar baƙi mai ba da gudummawa a cikin asusunka na Brickadia. Ka riƙe shi a ɓoye kuma ka yi amfani da wata alama dabam don kowane hali.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kwafin ServerSettingsExample.ini zuwa CURE2\Saved\Config\WindowsServer\ServerSettings.ini idan bai riga ya wanzu ba. Ka duba zagayen taswirar, bots da sabuntawa ta atomatik a wurin.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Wannan bayanin martaba yana karɓar uwar garken jama'a CS2. Ka bar sarari ga cikakken App 730 download da kuma haifar da wani daban-daban Steam Game Server Login Token ga wannan misali. Ka riƙe alamar sirri.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Shigar da 64-bit .NET 6 gudu lokaci da ake bukata ta CryoFall. Saita Data\SettingsServer.xml bayan kaddamarwa ta farko.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Shigar da Node.js da kuma duba samar da start.bat kafin kaddamar. Yana gudu npm install sannan npm start kuma ya bar taga umarni a bude a fita. Ka saita settings.json kafin ka karbi bakuncin.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ka duba saitunan uwar garken da aka keɓe kafin ka gayyaci 'yan wasa. A tsoho dangane yana amfani da UDP 7777 da 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Ka duba ID na uwar garken, yankin da saitunan da aka adana kafin karbar bakuncin. Canja ID na uwar garken idan ka dauki bakuncin misalai da yawa.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Duba samar da Start Dedicated Server.bat da kuma saita saitin kaddamar da shi kafin amfani. Kada ku sanya takardun shaida na sabis na kan layi a cikin hujjojin farawa na Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Duba duckoleon_content\config\ConfigTemplate.txt da kuma saita uwar garke ta amfani da bayar misali. Wasan yana sarrafa saitunan cibiyar sadarwar sa.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix yana amfani da duniyar Synix a cikin ServerData. Ka duba ServerData\appsettings.json da saitunan duniya a ServerData\Worlds\Synix kafin ka bude uwar garken ga 'yan wasa.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Duba saitunan uwar garke da kuma halin da aka gina a API kamar yadda aka bayyana a README.md. Ƙarshen matsayi yana amfani da tashar 3000 ta tsoho.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ya fara GrappleServer na musamman tare da kunna logging. Yi amfani da saitunan uwar garken don samun dama da kuma sadarwa.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>A Steam preset fara Dropzone a kan Wetlands. Yi amfani da takardun uwar garken da aka bayar don duba yanayin wasan, ƙididdigar bot da saitunan wasa.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Ka duba ServerConfig.ini kafin ka fara. Synix ya kaddamar da ServerMap na musamman tare da tsarin da aka bayar.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Yi amfani da Configs\server.example.ini a matsayin tunani ga wasan, Steam da kuma tambaya tashoshin jiragen ruwa. Shirya saitunan uwar garkenka kafin ka dauki bakuncin.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Fitarwa ta farko ta haifar da server.yaml. Dakatar da uwar garken kafin gyara fayil. Yi amfani da server.example.yaml a matsayin tunani da kuma duba ƙuntatawa na samun dama da saitunan cibiyar sadarwa.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Gang Beasts. Bincika sunan, tashar jiragen ruwa, kalmar sirri da kuma bayyane ga jama'a a cikin kunshin uwar garken da aka bayar kafin karbar bakuncin.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Wannan bayanin martaba fara bundled GoldSrc uwar garken da zamnhlmp mod. Ka duba saitunan mod da kuma taswirar da aka shigar kafin karbar bakuncin.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Industrial Legion. Synix fara Warfare4Server tare da Steam log zaɓi. Yi amfani da saitunan uwar garken sadaukarwa don saita damar shiga da kuma sadarwar.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Fara sau ɗaya, dakatar da uwar garke, sa'an nan kuma gyara InfiniteRails_Data\config.txt. Baƙon whitelist.txt yana ba kowa damar shiga.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Wannan ya fara taswirar EpicCity. Ka duba tashar sauraro, iyakar mai kunnawa da sunan uwar garke kafin ka raba uwar garkenka.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Create server-config.json tare da bundled uwar garken sarrafa ko uwar garke s --init-config wani zaɓi. Ka duba tsarin kafin ka fara. Kada ka saka bayanan sabis na kundin adireshi a cikin maganganun farawa.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Ka bi jagorar shigarwa a ƙarƙashin Setup Instructions kuma ka duba JsonData\ServerInfo.json kafin ka dauki bakuncin. Ka duba bukatun .NET don gina Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Binciken KoA\Saved\Config\WindowsServer\GameExample.ini. Saita sunan zaman, adana sunan da kuma kalmar sirri a Game.ini kafin hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Legends of Aria Eternal. Ka saita shard dinka a cikin na'ura mai ba da gudummawa. Yi amfani da launcher don fara da kuma dakatar da shard.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kwafa server.rp-example.cfg ko server.drift-example.cfg zuwa server.cfg da kuma gyara shi kafin fara. Mai ba da sabis yana amfani da Steam reluwe.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>A samar DeathMatch preset amfani DM-Mars da kuma DedicatedServer2 sanyi directory. Ka duba Steam da kuma wasan tashoshin kafin fara.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Wannan bayanin martaba na bukatar yanayin mu'amala. Bi README_SERVER.txt don DirectPlay da kuma AllSrv rajista guda a cikin yanayin hulɗa. Dakatar da duk wani sabis na Allegiance Windows da farko. Synix ba ya shigar ko gudanar da sabis.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Wannan ya fara saitin 4v4 Hunt akan Mansion. Bincika yankin da kuma wasan dokokin da aka bayar start_server.bat a lokacin da canza kaddamarwa zažužžukan.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Mai ba da sabis ba tare da kai ba yana amfani da tashar jiragen ruwa daga Dedicated Server.bat da aka bayar ta tsoho. Ka duba saitunan uwar garken kafin ka dauki bakuncin.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix yana amfani da Windows uwar garken executable a cikin alpha download. Duba fitarwar uwar garke kuma kammala duk wani saitin baya da ake buƙata kafin karɓar baƙi.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Operation Valor. Shirya uwar garken ta hanyar saitunan da aka bayar. Ka duba yanayin wasan da aka zaɓa da kuma saitunan cibiyar sadarwa kafin ka ba 'yan wasa damar haɗi.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Binciken SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Ka duba Outerstellar_ServerOverrides_Help.txt don saitunan da ake tallafawa.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Over The Top: WWI. Bincika ServerInfo.ini da ServerConfiguration.ini a cikin fayilolin uwar garke. Saita saitunan cibiyar sadarwa da kuma samun dama a can kafin farawa.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Past Fate. Duba saitunan uwar garken sadaukarwa da kuma tsarin cibiyar sadarwa kafin karbar bakuncin. Umurnin ƙaddamar da Windows ya fito ne daga kayan aikin Steam na uwar garke.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ya kaddamar da binary Windows mai suna a StartServer.bat. Duba RemSurvival\Saved\Config\WindowsServer bayan gudu na farko.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Shirya Renown_Combat\Saved\Config\WindowsServer\Engine.ini tare da mai wallafa s sadaukar da uwar garke EpicOnlineServices saituna farko. Ka riƙe waɗannan dabi'u a ɓoye. Ka duba tashar jiragen ruwa dabam-dabam da tashar jiragen ruwan RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Ka shigar da lokacin gudu na x64 .NET 8. A config.json, saita AutoStartWorldName zuwa wani duniya data kasance ko saita AutoCreateAndLoadWorld. Ka riƙe wani goyon baya kafin ka canja duniya.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix yana kunna uwar garken da ba shi da kai. Ka duba saitunan wasan kafin ka raba adireshinsa.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Yi amfani da mai ƙaddamar da uwar garken da aka bayar don saita zaman kuma fara uwar garke. Ka dakatar da zaman a cikin firikwensin kafin ka rufe shi.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Shirya server.cfg kafin ka fara. Bincika Readme-Server.txt don iyakancewar uwar garke da fayiloli a ƙarƙashin ServerConfig don saitunan wasa.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Ka karanta SERVER_HOSTING_AGREEMENT.txt kafin ka karbi bakuncin. Sabon sadaukarwa yana amfani da ID na Steam lokacin da ya fara.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ya fara dedicated_server.exe kai tsaye. Ka duba saitunan na'ura mai ba da sabis da kuma wasan kafin ka raba bayanan haɗi.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>An fara sabobin a yanayin al'umma. Ka duba fayilolin game_server_config JSON a cikin Bin.Release.Dedicated don zaman da kake shirin gudanarwa.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Duba saitunan uwar garken da kuma ajiye wuri bayan farko kaddamar. Ajiyayyen waje adana bayanai dabam idan shi ne a waje da shigarwa directory.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Ka duba serverconfig.txt da aka haɗa kafin ka shirya. Duba wasan, canja wurin fayil da kuma Steam tambaya tashoshin a cikin wannan fayil.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Farawa ta farko ta haifar da Configs\WorldConfig.ini. Ka jira initialization ya gama, dakatar da uwar garke, sa'an nan kuma gyara cewa fayil kafin hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Starbound. Ka fara sau ɗaya, ka daina, sa'an nan kuma ka sake duba storage\starbound_server.config. Ka saita takunkumin shiga da kuma asusun mai kunnawa a wurin kafin ka raba uwar garken.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yana haifar da duniyar da aka saita a farkon farawa. Yi amfani da hanyar haɗi tare da takardar shaidar da aka saka daga na'urar sarrafa kwamfuta. Masu amfani na gida na iya ganin kalmar sirri ta haɗi idan ka haɗa ta a cikin zaɓuɓɓukan farawa.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>An ba da umarni na launch.bat don yanayin uwar garke da yanayin wasa. Cika duk umarni a cikin taga na uwar garke. Ka rufe taga bayan da uwar garken ya fita.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Duba options.ini a cikin Community-Server-Build. Sabis ɗin da aka bayar yana sauraro a tashar TCP 58778. Ka ba da cikakkun bayanai game da haɗin kai kawai ga 'yan wasan da za ka amince da su.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Ka duba yanayin duniya a shekara ta settings.json kafin ka soma. Synix yana adana saitunan duniya da aka shigar lokacin da ka canza sunan uwar garke, kalmar sirri, tashar jiragen ruwa ko iyakar mai kunnawa.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Shirya yankin ta amfani da kayan aikin uwar garke da aka bayar. Duba saitunan samun dama da kuma bukatun cibiyar sadarwa kafin raba yankin.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Ka fara sau ɗaya, sannan ka daina. Bi SNM2020\Content\Docs\Dedicated-Server-README.txt don shirya Saved\Config\WindowsServer\Game.ini. Ka saita mai shi Steam ID kuma ka yi amfani da sunan uwar garke da aka ba da izini.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Zaɓi wurin ajiya da taswira a dedicated_server_config.json kafin karɓar baƙi. Ka duba saitunan ajiya da na duniya a dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Duba saitunan uwar garke da kuma hanya bayan fara farko. Kayan aiki na Steam ya kaddamar da uwar garken Windows a karkashin TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ganinsa na asali shi ne LAN. Ka duba server.cfg bayan kaddamarwa ta farko ka kuma saita kalmar sirri kafin ka ba da damar kunnawa ta Intanet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Fuskar Windows da aka haɗa tana bukatar PowerShell. Bincika README.en.md da kuma saita yanayi kafin hosting. Fayil na example.env yana da amfani ne kawai.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix fara sadaukar da uwar garken da Steam uwar garke da kuma log zažužžukan. Ka duba rajistar uwar garken don samun bayanan haɗin ka.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ya fara motsi na TTT a yanayin na'ura mai kwakwalwa. Ka duba ttt\server.cfg da kuma zagaye taswira kafin hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Ka duba README_server.txt kafin ka karbi bakuncin. Tashar bincike = Wasanni + 1. Ka bar su duka biyu a kowane hali.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ka shiga Steam da asusun da ke mallakar Ultimate Poker. Shirya tebur da kuma shigarwa saituna a UP Server. Ka tabbatar da bayanin haɗin kai a cikin taga kafin ka gayyaci 'yan wasa.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Ka riƙe hanya da yanayin adanawa iri ɗaya tsakanin sake farawa. Bincike da samar README ga Steam sake rarraba bukatun. Tafiya ta wasa tana amfani da reluwe na Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Ka duba rajistar uwar garke da kuma saitunan wasan bayan kaddamarwa ta farko. Saita damar shiga a cikin wasan s uwar garken fayiloli.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Wannan bayanin martaba yana amfani da Windows Vengeance Reboot executable daga sadaukar da uwar garken kayan aiki. Ka duba saitunan uwar garken kafin ka karbi bakuncin.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Shirya playlist.txt da kuma duba manual.txt kafin hosting. A tsoho Steam kaddamarwa pre-saitin sa bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Duba shigar serverprefs fayiloli da kuma zabi duniya a cikin uwar garken na'ura mai kwakwalwa. Yi amfani da saitunan uwar garken guda ɗaya don farawa na gaba.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Yi amfani da samar da WildOmissionServerConfigurator.exe don saita sadaukar da uwar garken kafin fara shi a Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Yi amfani da taga mai ba da sabis don zaɓar da kuma saita duniya. Tabbatar da saitunan cibiyar sadarwa don zaɓaɓɓen duniya kafin raba shi.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Ka duba saitunan da zaɓuɓɓukan shiga da Zector7Server ya bayar kafin ka raba bayanan haɗin ka.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Wannan shi ne bugu na GoldSrc. Bincika zp\server.cfg kafin farawa da kuma amfani da taswirar da aka shigar a karkashin zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Binciken ZSGO\Content\DedicatedServer\ServerConfig.json. Yi amfani da daban-daban dabi'u ga game da Steam tambaya tashoshin.</value></data>
 </root>

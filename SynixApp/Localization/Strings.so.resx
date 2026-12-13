@@ -6034,6 +6034,7 @@ Xor u dhig meel ama dooro meel kale oo lagu badbaadiyo, ka dibna isku day mar ka
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login waa la joojiyay, diiday, ama rakibaadda la xaqiijiyay lama xaqiijin karo.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Isku qor Steam adoo adeegsanaya koonto leh {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Khaladaadka Steam: AppID lama helin, ma jiraan wax macaamiil ah, ama SteamCMD waxay soo sheegtay guuldarro.</value>
   </data>
@@ -11896,11 +11897,11 @@ Jooji ka hor intaadan bedelin faylasha u baahan in dib loo bilaabo. Ha ku bedeli
 Haddii ciyaartoyda aysan ku biirin karin
 Hubi daabacaadda, noocyada ciyaarta / xamuulka, qaababka loo baahan yahay, iyo dekedda dhabta ah / borotokoolka daabacaadda la doortay. Si aad u hesho bixitaan hore, hubi diiwaanka ciyaarta si aad u ogaato in ay jiraan khaladaad ku saabsan heshiiska, waqtiga socodka, xusuusta, ama ku tiirsan.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Isticmaal game.mods GUID entries ee serverka JSON. Tijaabinta maxalliga ah ee -addons / -addonsDir waa hab marti gelineed oo gooni ah, ma aha rakibidda Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>DHAGEYSO:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>DHAGEYSO:
 
 1. Si buuxda u bilow server-ka bilowgiisa bilowga ah, joojiso, ka dibna qaabeeyo goobaha server-kaaga!
 
-2. Wax ka beddelo 'serverConfig_Core.txt' si aad u hagaajisid ikhtiyaarrada guutada, hababka ciyaarta, iyo aqoonsiga maamulaha.
+2. Wax ka beddelo 'serverconfig_default.txt' si aad u hagaajisid ikhtiyaarrada guutada, hababka ciyaarta, iyo aqoonsiga maamulaha.
 
 3. Dukumiintiyada rasmiga ah: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ma helin mawduuc ka kooban "{0}".
@@ -11910,13 +11911,13 @@ Isku day weedho gaaban ama raadi erey la xiriira sida Satisfactory, token, Minec
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Qodobka</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Bilow fursadaha iyo qoraallada dibadda</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Looma baahna</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>DHAGEYSO:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>DHAGEYSO:
 
-1. Hal mar bilow server-ka si aad u soo baxdo 'Settings.xml', ka dibna dami.
+1. Ku rakib 64-bit .NET 6 runtime ee CryoFall, bilow serverka hal mar, ka dibna dami.
 
-2. Hagaaji dukumiintiga XML si loo habeeyo xeerarka server-ka ciyaarta iyo qiimaha ilaalinta.
+2. Hagaaji 'Data\SettingsServer.xml' si aad u qaabeysid serverka iyo hawlwadeennadiisa.
 
-3. Dukumiintiga rasmiga ah: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dukumiintiga rasmiga ah: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Xaaladda hadda la soo sheegay ee matoorka Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>DHAGEYSO:
 
@@ -12133,11 +12134,11 @@ DHAGEYSOoyinka iyo jadwalka
 Diagnostics wuxuu akhriyaa taariikhda dhawaan iyo warbixinta shil ee Java, xasuusta, ku tiirsanaanta, dekedda, adduunka, iyo dhibaatooyinka waqtiga tick-time. Qaabka aan la ogayn ma aha caddeyn in serverku caafimaad qabaa. Waxqabadka ayaa furaya kormeeraha kheyraadka; Qiyaasta CPU iyo RAM ma beddelaan qaabeynta ciyaarta.
 
 Jadwalku wuxuu furayaa goobaha dib u bilaabista iyo dayactirka ee jira ee Synix. Dooro maalmaha aad rabto, waqtiga, habdhaqanka ciyaaryahanka sugaya, gurmad, iyo fursadaha cusbooneysiinta, ka dibna dib u eeg oo badbaadi. Meesha shaqada ma abuurto jadwalka labaad ama isbeddel jadwalkaaga si otomaatig ah.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>DHAGEYSO:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>DHAGEYSO:
 
-1. Run server hal mar si ay u abuuraan 'ServerConfig.json', ka dibna dami.
+1. Hubi dekadaha TCP iyo UDP ee 'SFS2X\config\server.xml'.
 
-2. Cusboonaysii faylka JSON si loo qeexo xeerarka beelaha iyo noocyada jasiiradaha.
+2. Synix waxay bilaabataa serverka Java ee la isku daray iyada oo loo marayo 'SFS2X\oor-server.bat'.
 
 3. Dukumiintiga rasmiga ah: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tijaabada shabakadda oo dhan ku xiran dekedda dhabta ah ee ciyaarta iyo borotoko
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Waxay u baahan tahay Metamod:Source iyo SourceMod dhismaha la jaan qaada nooca server-ka. Plugins .smx ee la soo aruuriyay waxay ku shaqeeyaan synergy/addons/source mod/plugins; Turjumaadaha, xogta ciyaarta iyo kordhinta ay la socdaan waxay haystaan faylkooda dukumiintiyada.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Wax-ka-beddellada adeegaha ee Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Soo-saaraha wuxuu diiwaangeliyaa taageerada mod-ka ciyaaryahanka badan iyo maareeyaha mod-ka. Build 41 iyo Mods Build 42 lama beddeli karo; aqoonsiyada mod, ku xiran, amarka culeyska iyo qaabeynta server-ka loo qoondeeyey waa inay la jaan qaadaan dhismaha la rakibay. Dib u eeg digniino aan xasilloonayn oo dib u eeg adduunka ka hor inta isbeddelka.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>DHAGEYSO:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>DHAGEYSO:
 
 1. Si buuxda u bilow server-ka bilowgiisa bilowga ah, joojiso, ka dibna qaabeeyo goobaha server-kaaga!
 
-2. Wax ka beddelo "Game.ini" si loo dejiyo xeerarka waaxda iyo in la ilaaliyo xakamaynta helitaanka.
+2. Dib u eeg 'DedicatedServerConfig.cfg' oo beddelo lambarka sirta ah ka hor intaadan martigelin.
 
 3. Dukumiintiyada rasmiga ah: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Xirmooyinka server-ka</value></data>
@@ -14401,4 +14402,92 @@ Kaliya oggola haddii ay tani tahay magacaaga isticmaalaha.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Xidhiidhka helitaanka fog lama wareejiyo. Haddii aad isticmaasho helitaanka fog, isku xir kombiyuutarka cusub xisaabtaada manager.synix.info ka dib markaad soo celiso Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Taageerada loogu talagalay server mods lama xaqiijin version this. Hubi tilmaamaha server-ka u heellan ee qoraaga mod ka hor intaadan dooran gal.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Xirmooyinka mod ee Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Ku rid faylasha .pak ee la jaan qaada si toos ah galka mods ee server-ka khaaska ah. Isticmaal magacyada faylasha ee gaarka ah oo u ilaali serverka iyo ciyaartoyda noocyada la jaan qaada.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Ku rakib noocyada la jaan qaada ee Metamod iyo CounterStrikeSharp ee game/csgo/addons. Raac tilmaamaha qoraaga plugin-ka ee ku xiran iyo dib u bilaabashada server-ka.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Xirmooyinka wax ka beddelka serverka</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Xulo buugga waalidka ee fayl-yada baakadaha leh --mods-dir oo u gudbi aqoonsiyada muuqaalka baakadaha --enable-mods. Dib u eegida iswaafajinta keydinta ka hor intaadan awood u siin xirxirida.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Qalabka Steam wuxuu bilaabaa AceSquaredDedicated.exe si toos ah. Dib u eegista goobaha serverka ka hor intaadan wadaagin xiriir.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Duulimaadkii ugu horreeyay wuxuu abuuray Server Config.ini. Jooji server-ka si uu u beddelo isdhexgalka iyo helitaanka goobaha halkaas. Fiiri qalabka si aad u hesho koodhkaaga ku biirista.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Dib u eeg StartServer.bat iyo goobaha server-kaaga ka hor intaadan bilaabin. Qalabka bilaabaya wuxuu ku shubaa goobaha adeegga internetka ee daabacaha.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Assetto Corsa EVO. Isticmaal server-ka la bixiyay si aad u doorato wadooyinka, gawaarida, goobaha shabakadda iyo xeerarka fadhiga. Bilowga iyo joojinta kalfadhiga.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Dib u eegis AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Isku-xirka lambarka sirta ah, awoodda iyo aqoonsiga maamulaha Steam ka hor martigelinta.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Ka hor intaadan bilaabin aqri ogeysiiska mas'uuliyadda ee ku jira faylasha server-ka. Dib u eegista goobaha serverka iyo keydinta goobta ka hor intaadan ku casuumin ciyaartoyda.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Isticmaal goobaha server-ka gaarka loo leeyahay si loo xakameeyo marin u helka iyo shabakadaha. Fiiri qalabkiisa si aad u ogaato faahfaahinta xiriirka.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Dib u eeg Birthright\Saved\Config\WindowsServer\Game.ini magaca server iyo sharaxaadda. Serverku wuxuu maareeyaa goobaha shabakada.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ka dib markii bilowgii ugu horreeyay, jooji serverka. Qeex maamulayaasha iyo goobaha adduunka ee BRICK_2\Saved\BrickServer.json. Dib u eeg SERVER_SETTINGS.txt isla galka.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Abuur lambarka martigelinta server-ka khaaska ah koontadaada Brickadia. Si gaar ah u hayso oo u isticmaal calaamad gooni ah kiis kasta.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Nuqulka ServerSettingsExample.ini ilaa CURE2\Saved\Config\WindowsServer\ServerSettings.ini haddii aysan horay u jirin. Dib u eeg wareegga khariidadaha, bots iyo cusbooneysiinta tooska ah halkaas.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Muuqaalkan waxaa lagu martiqaadaa server dadweyne ah CS2. U oggolow meel download App 730 oo dhan iyo abuuro Steam Game Server Login Token gooni ah ee kiiskan. Si qarsoodi ah u ilaali calaamadda.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Ku rakib waqtiga hawlgalka 64-bit .NET 6 ee loo baahan yahay CryoFall. Qeex Data\SettingsServer.xml ka dib markii la bilaabay.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Ku rakib Node.js oo dib u eeg start.bat la soo bandhigay ka hor inta aan la bilaabin. Waxay socotaa npm install kadibna npm start waxayna ka tagtaa daaqad amar ah oo furan marka ay baxdo. Qeex settings.json ka hor martigelinta.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Hubi qaabeynta server-ka khaaska ah ka hor intaadan martiqaadin ciyaartoyda. Iskuxirka default wuxuu isticmaalaa UDP 7777 iyo 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Dib u eeg aqoonsiga serverka, gobolka iyo goobaha lagu keydiyay ka hor martigelinta. Beddel aqoonsiga server-ka haddii aad marti geliso dhacdooyin badan.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Dib u eeg Start Dedicated Server.bat la bixiyey iyo qaabeynta goobaha bilowga ka hor inta aan la isticmaalin. Ha gelin aqoonsiyada adeegga internetka ee doodda bilowga ee Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Dib u eeg duckoleon_content\config\ConfigTemplate.txt iyo qaabeynta server isticmaalaya tusaalaha la bixiyay. Ciyaarta waxay maamushaa goobaha shabakadeeda.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix waxay isticmaashaa adduunka Synix ee ServerData. Dib u eeg ServerData\appsettings.json iyo goobaha adduunka ee ServerData\Worlds\Synix ka hor intaadan u furin server-ka ciyaartoyda.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Dib u eegista goobaha serverka iyo xaaladda la dhisay API ee lagu sharaxay README.md. Xogta dhamaadka xaaladda waxay isticmaashaa dekedda 3000 sida caadiga ah.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix waxay bilaabataa GrappleServer oo loogu talagalay iyadoo la shaqeynayo diiwaangelinta. Isticmaal goobaha server-ka si aad u hesho helitaanka iyo shabakada.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Qorshaha Steam wuxuu bilaabmayaa Dropzone on Wetlands. Isticmaal dukumiintiga server-ka ee la bixiyay si aad u eegto habka ciyaarta, tirinta bot-ka iyo goobaha ku habboon.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Dib u eeg ServerConfig.ini ka hor intaadan bilaabin. Synix waxay bilaabataa ServerMap oo loogu talagalay qaabeynta la bixiyay.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Isticmaal Configs\server.example.ini sida tixraac u ciyaarta, Steam iyo baaritaan dekedaha. Hagaaji goobaha server-kaaga ka hor intaadan martigelin.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Duulimaadkii ugu horreeyay wuxuu abuuray server.yaml. Jooji serverka ka hor intaadan wax ka bedelin faylka. Isticmaal server.example.yaml tixraac ahaan oo dib u eeg xaddidaadaha helitaanka iyo goobaha shabakadda.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Gang Beasts. Dib u eeg magaca, dekedda, lambarka sirta ah iyo muuqaalka dadweynaha ee ku jira baakada server-ka la bixiyay ka hor intaadan martigelin.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Muuqaalkan wuxuu bilaabayaa serverka GoldSrc ee la isku daray oo leh zamnhlmp mod. Hubi goobaha mod iyo khariidadaha lagu rakibay ka hor intaadan martigelin.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Industrial Legion. Synix wuxuu bilaabmaa Warfare4Server ikhtiyaarka Steam log. Isticmaal goobaha server-ka loo qoondeeyay si loo qaabeeyo helitaanka iyo shabakadda.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Hal mar bilow, server-ka jooji, ka dibna tijaabi InfiniteRails_Data\config.txt. whitelist.txt oo madhan ayaa qof walba u ogolaanaya inuu ku biiro.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Tani waxay bilaabataa khariidadda EpicCity. Dib u eeg dekedda dhageysiga, xadka ciyaaryahanka iyo magaca serverka ka hor intaadan la wadaagin serverkaaga.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Abuur server-config.json adoo adeegsanaya maamulaha server-ka ama ikhtiyaarka server s --init-config. Dib u eeg qaabeynta ka hor intaadan bilaabin. Ha gelin aqoonsiyada adeegga buug-yaraha ee doodda bilowga.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Raac tilmaamaha rakibidda ee Setup Instructions oo dib u eeg JsonData\ServerInfo.json ka hor intaadan martigelin. Hubi shuruudaha .NET ee dhismaha Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Dib u eegis KoA\Saved\Config\WindowsServer\GameExample.ini. Go'aami magaca kalfadhiga, badbaadi magaca iyo erayada sirta ah ee Game.ini ka hor martigelinta.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Legends of Aria Eternal. Qeex qaybtaada server-ka loo qoondeeyay. Isticmaal qalabka sii deynta si aad u bilowdo oo aad u joojiso qaybta.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Nuqul server.rp-example.cfg ama server.drift-example.cfg ilaa server.cfg oo wax ka beddelo ka hor intaadan bilaabin. Serverku wuxuu isticmaalaa Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Deegaanka DeathMatch ee la soo bandhigay wuxuu isticmaalaa DM-Mars iyo buugga qaabeynta DedicatedServer2. Dib u eeg boggaga Steam iyo ciyaarta ka hor intaadan bilaabin.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Muuqaalkan wuxuu u baahan yahay habka isdhexgalka. Raac README_SERVER.txt ee DirectPlay iyo diiwaangelinta hal mar ee AllSrv ee habka isdhexgalka. Marka hore jooji adeegga Allegiance Windows. Synix ma rakibo ama maamusho adeegga.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tani waxay bilaabataa 4v4 Hunt oo ku habboon Mansion. Dib u eegista gobolka iyo xeerarka ciyaarta marka loo eego start_server.bat la soo bandhigay marka la beddelo ikhtiyaarrada bilowga.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Serverka madax la'aanta ah wuxuu isticmaalaa dekedda Dedicated Server.bat ee la bixiyay sida caadiga ah. Dib u eegista goobaha serverka ka hor intaadan martigelin.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix waxay isticmaashaa serverka Windows ee la fulin karo ee soo dejinta alfa. Dib u eeg wax soo saarka server-ka iyo dhammaystirka dhismaha backend kasta oo loo baahan yahay ka hor martigelinta.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Operation Valor. Qalabayso server-ka iyada oo loo marayo goobaha ay bixiyeen. Dib u eeg habka ciyaarta la doortay iyo goobaha shabakadda ka hor inta aadan u oggolaan ciyaartoyda inay isku xiraan.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Dib u eegis SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Fiiri Outerstellar_ServerOverrides_Help.txt si aad u hesho goobaha la taageeray.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Over The Top: WWI. Dib u eeg ServerInfo.ini iyo ServerConfiguration.ini faylasha serverka. Qalabayso goobaha shabakada iyo marin u hel ka hor intaadan bilaabin.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Past Fate. Dib u eegista goobaha server-ka gaarka loo leeyahay iyo qaabeynta shabakadda ka hor intaadan martigelin. Amarka bilowga Windows wuxuu ka yimaadaa qalabka serverka Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix waxay bilaabataa Windows binary oo lagu magacaabo StartServer.bat. Dib u eegis RemSurvival\Saved\Config\WindowsServer ka dib markii ay dhacday markii ugu horeysay.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Marka hore diyaari Renown_Combat\Saved\Config\WindowsServer\Engine.ini adigoo adeegsanaya daabacaha serverka EpicOnlineServices ee loo qoondeeyay. Qiimahaas gaarka ah iska ilaali. Hubi calaamadaha kala duwan iyo dekadaha RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Ku rakib waqtiga hawlgalka x64 .NET 8. config.json-ka, AutoStartWorldName-ka u dejiso adduun jira ama AutoCreateAndLoadWorld qaabeeyo. Ka dhig taageerada ka hor intaadan dunida bedelin.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix wuxuu bilaabaa serverka madax la'aanta ah. Dib u eeg goobaha ciyaarta ka hor intaadan cinwaanka la wadaagin.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Isticmaal qalabka server-ka ee la bixiyay si aad u qaabeysid kalfadhiga oo aad u bilowdo serverka. Jooji kalfadhiga ka hor intaadan xirin.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Wax ka beddelo server.cfg ka hor intaadan bilaabin. Dib u eeg Readme-Server.txt ee xadka serverka iyo faylasha hoos ServerConfig ee goobaha ciyaarta.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Akhri SERVER_HOSTING_AGREEMENT.txt ka hor intaadan marti gelin. Server-ka loo qoondeeyey wuxuu isticmaalaa xogta Steam ID marka uu bilaabo.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix waxay bilaabmaysaa dedicated_server.exe si toos ah. Dib u eegista server-ka iyo goobaha ciyaarta ka hor intaadan la wadaagin faahfaahinta xiriirka.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serverku wuxuu bilaabmayaa habka bulshada. Dib u eeg faylasha game_server_config JSON ee Bin.Release.Dedicated ee kalfadhiga aad qorsheyneyso inaad ku shaqeyso.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Dib u eegista qaabeynta server-ka iyo keydinta goobta ka dib markii bilowgii ugu horeysay. Kaabta xogta dibadda badbaadin si gooni ah haddii ay tahay ka baxsan buugga rakibidda.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Dib u eeg serverconfig.txt ka hor intaadan martigelin. Hubi ciyaarta, wareejinta faylka iyo dekedaha weydiinta Steam ee faylkaas.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Bilowga koowaad wuxuu abuuraa Configs\WorldConfig.ini. Sug in bilowga la dhammeeyo, jooji serverka, ka dibna wax ka beddelo faylka ka hor intaadan martigelin.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Starbound. Hal mar bilow, jooji, ka dibna dib u eeg storage\starbound_server.config. Go'aami xaddidaadaha helitaanka iyo xisaabaadka ciyaartoyda ka hor intaadan wadaagin serverka.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste waxay abuureysaa adduunka caadiga ah marka ugu horeysa. Isticmaal xiriirka isku xirka shahaadada lagu xidhay ee ka timid qalabka serverka. Isticmaalayaasha maxalliga ah waxay arki karaan lambarka sirta ah ee xiriirka haddii aad ku darto ikhtiyaarka bilowga.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat waxay bixisaa codsiyada habka serverka iyo habka ciyaarta. Buuxi labada codsi ee daaqadda serverka. Xidh daaqaddaas ka dib marka serverku baxo.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Dib u eegis options.ini ee Community-Server-Build. Adeegaha la bixiyay waxay ku dhegeystaan TCP port 58778. La wadaag macluumaadka xiriirka kaliya ciyaartoyda lagu kalsoon yahay.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Dib u eeg goobaha adduunka ee settings.json ka hor intaadan bilaabin. Synix waxay haysaa goobaha adduunka ee la rakibay marka aad bedesho magaca serverka, erayga sirta ah, dekedda ama xadka ciyaaryahanka.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Qalabayso aagga adoo isticmaalaya qalabka server-ka ee la bixiyay. Dib u eegista goobaha helitaanka iyo shuruudaha shabakadda ka hor intaadan la wadaagin aagga.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Hal mar bilow, ka dibna jooji. Raac SNM2020\Content\Docs\Dedicated-Server-README.txt si aad u diyaariso Saved\Config\WindowsServer\Game.ini. Deji Aqoonsiga milkiilaha Steam oo isticmaal magaca server-ka ee loo oggol yahay.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Dooro meel lagu keydiyo iyo khariidad dedicated_server_config.json ka hor intaadan martigelin. Dib u eeg nidaamyada gurmadka iyo meeraha dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Dib u eegista goobaha serverka iyo wadada ka dib bilowgii ugu horeeyay. Qalabka Steam wuxuu bilaabaa serverka Windows ee TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Muuqaalka caadiga ah waa LAN. Dib u eeg server.cfg ka dib markii la bilaabay markii ugu horeysay oo soo dejiso password ka hor inta aadan ogolaan ciyaartoyda internetka.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Duulimaadka Windows ee la soo bandhigay wuxuu u baahan yahay PowerShell. Dib u eeg README.en.md iyo qaabeynta deegaanka ka hor martigelinta. Faylka example.env waa tixraac kaliya.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix waxay bilaabataa server-ka khaaska ah oo leh serverka Steam iyo fursadaha diiwaangelinta. Dib u eeg diiwaanka server-ka si aad u hesho faahfaahinta xiriirka.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix waxay bilaabaneysaa TTT mod-ka oo ku jira qaabka qalabka. Dib u eeg ttt\server.cfg iyo wareegga khariidadda ka hor martigelinta.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Dib u eeg README_server.txt ka hor martigelinta. Dekedda su'aalaha = Dekedda ciyaarta + 1. Labadaba iska daa.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Isku qor Steam adoo adeegsanaya koonto leh Ultimate Poker. Qeex jadwalkaaga iyo goobaha helitaanka ee UP Server. Xaqiiji faahfaahinta xiriirka daaqadda ka hor intaadan martiqaadin ciyaartoyda.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Iska ilaali wadada kaydinta iyo muuqaalka isku midka ah inta u dhaxaysa dib u bilaabashada. Dib u eegida shuruudaha dib-u-qaybinta Steam ee README ee la bixiyay. Gaadiidka ciyaarta wuxuu isticmaalaa Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Dib u eeg diiwaanka serverka iyo goobaha ciyaarta ka dib markii bilowgii ugu horeysay. Qalabaynta helitaanka faylasha server-ka ciyaarta.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Muuqaalkan wuxuu isticmaalaa Windows Vengeance Reboot oo lagu fulin karo qalabka server-ka loo qoondeeyay. Dib u eegista goobaha serverka ka hor intaadan martigelin.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Hagaaji playlist.txt oo dib u eeg manual.txt ka hor intaadan martigelin. Qorshaha bilowga ee Steam wuxuu awood u siinayaa bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Dib u eeg faylasha serverprefs ee la rakibay oo dooro adduunka ku jira qalabka server-ka. Isticmaal isla doorbidayaasha server-ka bilowga dambe.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Isticmaal WildOmissionServerConfigurator.exe la siiyaa si loo qaabeeyo server-ka khaaska ah ka hor intaadan bilaabin Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Isticmaal daaqadda server-ka loo qoondeeyay si aad u doorato oo aad u qaabeysid adduunka. Xaqiiji goobaha shabakadda ee adduunka la doortay ka hor intaadan la wadaagin.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Dib u eeg goobaha iyo fursadaha helitaanka ee Zector7Server ka hor intaadan la wadaagin faahfaahinta xiriirkaaga.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Tani waa daabacaadda GoldSrc. Dib u eeg zp\server.cfg ka hor intaadan bilaabin iyo isticmaal khariidadaha lagu rakibay zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Dib u eegis ZSGO\Content\DedicatedServer\ServerConfig.json. Isticmaal qiimaha kala duwan ee ciyaarta iyo dekedaha weydiinta Steam.</value></data>
 </root>

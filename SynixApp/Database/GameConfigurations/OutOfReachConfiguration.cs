@@ -10,18 +10,17 @@
 //    rebrand, or sell this code or derivative works without written consent.
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
+using Synix_Control_Panel.SynixApp.ServerHandler;
+
 namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 {
-	internal sealed class OutOfReachConfiguration : TemplateConfigurationDefinition
+	internal sealed class OutOfReachConfiguration : ConfigurationDefinition
 	{
-		private static readonly ConfigurationTemplate[] Files =
-		[
-			new("ServerConfig.json",
-				"""{ "ServerName": "{ServerName}", "MaxPlayers": {MaxPlayers} }""")
-		];
-
+		// SmartFox ships the complete XML with separate TCP and UDP bindings.
+		// Leave those bindings and all other settings under the server's control.
 		public override string GameName => "Out of Reach";
-		protected override IReadOnlyList<ConfigurationTemplate> Templates => Files;
+		public override string RelativePath => @"SFS2X\config\server.xml";
+		public override ConfigFormat Format => ConfigFormat.XML;
 	}
 }
 

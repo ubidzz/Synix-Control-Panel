@@ -6034,6 +6034,7 @@ Llenar un espaciu o escoyer otru llugar d'alcuentru, y luego intentalo nuevament
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>La conexión a Steam foi cancelada, rechazada o la instalación autenticada nun pudo verificase.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Logue al Steam con una cuenta que tien {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Error: AppID nun se atopó, nun hai subscripción, o SteamCMD reportó un fallu.</value>
   </data>
@@ -11896,11 +11897,11 @@ Paez antes de cambiar archivos que requieren un reiniciu. Nun reemplace un mundu
 Si los jugadores nun pueden xunise
 Verificar l'edición, les versiones del xuegu/cargador, los mods necesarios y el puertu/protocol real de la edición seleccionada. Pa una salida temprana, inspeccione'l rexistru del xuegu pa detectar errores d'accordu, tiempu de funcionamientu, memoria o dependencia.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Utiliza les entredes de GUID de game.mods nel servidor JSON. La prueba local de -addons/-addonsDir ye un modu d'hosting independiente, non una instalación de Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
 
 1. El servidor empieza completamente pa la so iniciación inicial, apaga-y, y depués configure les configuraciones del servidor.
 
-2. Modificar "serverConfig_Core.txt" pa axustar les opciones del regimientu, los modos de xuegu y les identificaciones d'administradores.
+2. Modificar "serverconfig_default.txt" pa axustar les opciones del regimientu, los modos de xuegu y les identificaciones d'administradores.
 
 3. Documentación oficial: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix nun pudo atopar un tema que contenía "{0}".
@@ -11910,13 +11911,13 @@ Prueba una frase más curta o busca un términu relacionáu como Satisfactory, t
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTÍCULU</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>La creación d'opciones y scripts externos</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nun ye obligatoriu</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
 
-1. Initializar el servidor una vegada pa emitir 'Settings.xml', dempués apaga-lo.
+1. Instalo'l tiempu de funcionamientu 64-bit .NET 6 pa CryoFall, empieza'l servidor una vegada, y luego apaga-lo.
 
-2. Editar el documentu XML pa personalizar les regles del servidor del xuegu y los valores de protección.
+2. Editar 'Data\SettingsServer.xml' pa configurar el servidor y los sos operadores.
 
-3. Documentación oficial: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Documentación oficial: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>El motor Synix tien un estado de corriente.</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
 
@@ -12133,11 +12134,11 @@ DIAGNÓSTICOS y horarios
 Los diagnósticos lleen rexones y informes d'accidentes recientes pa problemes comunes de Java, memoria, dependencia, puertu, mundu y tiempu de tic. Ningún patrón detectáu nun ye prueba de que'l servidor sía saludable. El rendimientu abre'l monitor de recursos; Les midíes CPU y RAM nun sustituyen a la perfilada de tiques de xuegu.
 
 Los horarios abren les configuraciones de reiniciu y mantenimientu esistentes de Synix. Escueye los díes, hora, comportamientu d'espera del xugador, opciones de copia de seguridad y actualización deseyaos, dempués revisar y guardar. L'espaciu de trabayu nun crea un segundu programador o cambia'l so horariu automáticamente.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
 
-1. El servidor un añu pa generar 'ServerConfig.json', y depués apaga-lo.
+1. Verificar los puertos TCP y UDP nel "SFS2X\config\server.xml".
 
-2. Actualizar el ficheru JSON pa definir les regles del clan y los tipos d'islles.
+2. Synix inicia'l servidor Java en paquetes a través de 'SFS2X\oor-server.bat'.
 
 3. Documentación oficial: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ La prueba de rede tien un escalón estrechu al puertu y protocolu reales del xue
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Requiere una versión compatible de Metamod:Source y SourceMod pa esta versión del servidor. Los plugins .smx compilados van en sinerxía/addons/source mod/plugins; Les traducciones, gamedatos y extensiones que les acompañen conserven les sos carpetes documentadas.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader servidor mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>El desenvolvedor documenta'l soporte de mod multijugador y un xestionariu de mod. Los modus de Build 41 y Build 42 nun son intercambiables. Los identificadores de mod, les dependencies, l'orde de carga y la configuración del servidor dedicáu deben coincidir con la construcción instalada. Revise les advertencies inestables y respalde'l mundu antes de que cambie.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Requisitu d'estabilidá crítica:
 
 1. El servidor empieza completamente pa la so iniciación inicial, apaga-y, y depués configure les configuraciones del servidor.
 
-2. Modificar "Game.ini" pa establecer normes sectoriales y controles d'accesu seguros.
+2. Revisar 'DedicatedServerConfig.cfg' y cambiar la contraseña predeterminada antes d'acoger.
 
 3. Documentación oficial: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Los paquetes mod de servidor</value></data>
@@ -14401,4 +14402,92 @@ Aprobar solo si este ye'l so nome d'usuariu.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>La combinación d'accesos remotos nun se transfiere. Si utiliza accesu remotu, emparexe'l nuevu ordenador con la so cuenta en manager.synix.info dempués de restaurar Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>La compatibilidá con los mod de servidor nun foi verificada pa esta versión. En dellos casos, el sistema de control de datos puede ser utilizáu pa determinar si un módulu ye compatible con un módulu o un módulu.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pacaxes de mod pa Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Coloca los archivos .pak compatibles directamente na carpeta mods del servidor dedicáu. Utiliza nomes de archivos únicos y mantén el servidor y los reproductores en versiones compatibles.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installar versiones compatibles de Metamod y CounterStrikeSharp nel game/csgo/addons. Siguir les instrucciones de l'autor del plugin pa les dependencies y los reinicios del servidor.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Los paquetes de modificación del servidor</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Seleccione'l directoriu principal de les carpetes de paquetes con --mods-dir y pasa los identificadores del manifiestu de paquetes a --enable-mods. Revisar la compatibilidá de los archivos antes de activar un paquete.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>La máquina Steam empieza AceSquaredDedicated.exe directamente. Revisar les configuraciones del servidor antes de compartir una conexión.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>El primer llanzamientu crea'l Server Config.ini. Esta ye la base de datos del sistema de control. Verificar la consola pa unviar'l códigu.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Revisar el StartServer.bat suministráu y les configuraciones del servidor antes de empezar. El lanzador carga les configuraciones del serviciu online del editor.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Assetto Corsa EVO. Utiliza'l lanzador del servidor suministráu pa seleccionar pistes, coches, configuraciones de red y regles de sesión. Les sesiones empiecen y acaben nel lanzador.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Revisión AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configurar la contraseña, la capacidá y los identificadores d'administrador Steam antes d'acoger.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Llegó la declaración d'exclusión incluyida colos archivos del servidor antes de empezar. Revisar les configuraciones del servidor y guardar la ubicación antes d'invitar a los jugadores.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Utiliza les configuraciones del servidor dedicáu pa controlar l'accesu y la rede. Verificar la consola pa detalles de la conexión.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Revisar Birthright\Saved\Config\WindowsServer\Game.ini pa el nome y descripción del servidor. El servidor xestiona les sos configuraciones de rede.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>El primer arranque, detener el servidor. Configurar los administradores y les configuraciones mundiales en BRICK_2\Saved\BrickServer.json. Revisar SERVER_SETTINGS.txt na mesma carpeta.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generar un token d'hosting dedicáu al servidor na so cuenta Brickadia. Ello ye que nun se conoz a nadie.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>La copia ServerSettingsExample.ini a CURE2\Saved\Config\WindowsServer\ServerSettings.ini si nun esiste ya. Revise la rotación del mapa, los bots y les actualizaciones automátiques.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>El perfil tien un servidor públicu CS2. Permitir l'espaciu pa la descarga completa de App 730 y crear un Steam Game Server Login Token separáu pa esta instancia. Tien que guardar la ficha privada.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installar el tiempu de funcionamientu 64-bit .NET 6 requeríu por CryoFall. Configurar Data\SettingsServer.xml dempués del primer llanzamientu.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installar el Node.js y revisar el start.bat suministráu antes del llanzamientu. La so carrera ye npm install siguida por npm start y dexa una ventana de comandos abierta a la salida. Configurar settings.json antes de aloxase.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Verificar la configuración del servidor dedicáu antes d'invitar a los jugadores. La conexión predeterminada usa UDP 7777 y 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Revisar l'ID del servidor, la rexón y les configuraciones guardadas enantes d'albergase. Cambiar l'ID del servidor si aloxa múltiples instancies.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Revisar el Start Dedicated Server.bat suministráu y configurar les sos configuraciones de llanzamientu antes d'utilizar. La información de los servicios en línea nun pue incluyirse nos argumentos d'iniciu de Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Revisar duckoleon_content\config\ConfigTemplate.txt y configurar el servidor usando l'exemplu proporcionáu. El xuegu xestiona les sos propias configuraciones de red.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>El Synix usa'l mundu Synix nel ServerData. Revisar ServerData\appsettings.json y les configuraciones mundiales en ServerData\Worlds\Synix antes d'abrir el servidor a los jugadores.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Revisar les configuraciones del servidor y l'estáu integráu API descritos en README.md. El puntu final del estatus usa'l puertu 3000 por defectu.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>El Synix inicia'l GrappleServer dedicáu col logging activáu. Utiliza les configuraciones del servidor pa acceder y conectar.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>El preestablecimientu Steam empieza Dropzone en Wetlands. Utiliza la documentación del servidor suministrada pa revisar el modo de xuegu, el conteu de bots y les configuraciones de coincidencia.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Revisar ServerConfig.ini antes de empezar. El Synix llanza'l ServerMap dedicáu cola configuración suministrada.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Utiliza Configs\server.example.ini como referencia pa'l xuegu, Steam y puertos de consulta. Editar les configuraciones del servidor antes d'acoger.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>El primer llanzamientu crea'l server.yaml. Otopá'l servidor antes de editar el archivu. Utiliza'l server.example.yaml como referencia y revisa les restricciones d'accesu y les configuraciones de red.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Gang Beasts. Revisar el nome, puertu, contraseña y visibilidá pública na envoltura del servidor suministrada antes d'acoger.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>El perfil inicia'l servidor GoldSrc con el mod zamnhlmp. Verificar les configuraciones de mod y los mapas instalados antes d'albergase.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Industrial Legion. Synix empieza Warfare4Server con l'opción log Steam. Utiliza les configuraciones del servidor dedicáu pa configurar l'accesu y la rede.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Comienza una vegada, apaga'l servidor, y depués edita'l InfiniteRails_Data\config.txt. Un whitelist.txt vacíu dexa a tolos xunise.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Esto empieza'l mapa EpicCity. Revise'l puertu de escucha, l'equipu de control y el nome del servidor antes de compartir el servidor.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Crear server-config.json col servidor combináu o la opción de servidores s --init-config. Revisar la configuración antes de empezar. La documentación de los servicios de directoriu nun pue incluyirse nos argumentos de arranque.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Siguiendo la guía d'instalación de Setup Instructions y revisando JsonData\ServerInfo.json antes d'acoger. Verificar los requisitos de .NET pa la construcción de Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Revisión KoA\Saved\Config\WindowsServer\GameExample.ini. Configura en Game.ini el nome de la sesión, el nome de la partida guardada y les contraseñes privaes enantes d’abrir el sirvidor.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Legends of Aria Eternal. Configurar el so fragmentu nel lanzador del servidor dedicáu. Utiliza'l lanzador pa empezar y detener el fragmentu.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Copiar server.rp-example.cfg o server.drift-example.cfg a server.cfg y editar antes de empezar. El servidor usa'l relayu Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>La predefinición DeathMatch suministrada utiliza DM-Mars y el directoriu de configuración DedicatedServer2. Revise los puertos Steam y del xuegu antes de empezar.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>El perfil requiere un modo interactivu. Sigui les instrucciones de README_SERVER.txt pa configurar DirectPlay y rexistrar AllSrv una sola vez en mou interactivu. En primer llugar, apaga cualquier serviciu Allegiance Windows. Synix nun instala o administra'l serviciu.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Esto empieza'l preestablecimientu del 4v4 Hunt nel Mansion. Revisar les regles de la rexón y del xuegu frente al start_server.bat suministráu al modificar les opciones de llanzamientu.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>El servidor sin cabeza usa'l puertu del Dedicated Server.bat suministráu por defectu. Revisar les configuraciones del servidor antes d'acoger.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix usa l'executable del servidor Windows na descarga alfa. Revisar la salida del servidor y completar cualquier configuración de backend necesariu antes d'acoger.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Operation Valor. Configurar el servidor a través de les sos configuraciones suministradas. Revisar el modo de xuegu y la configuración de la rede seleccionada antes de dexar que los jugadores se conecten.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Revisión SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Vease Outerstellar_ServerOverrides_Help.txt pa les configuraciones compatibles.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Over The Top: WWI. Revisar ServerInfo.ini y ServerConfiguration.ini nos archivos del servidor. Configurar les configuraciones de la rede y acceder a les mesmes antes de empezar.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Past Fate. Revisar les configuraciones del servidor dedicáu y la configuración de la rede antes d'acoger. El mandatu de llanzamientu Windows provién de la herramienta de servidor Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>El Synix llanza'l binariu Windows llamáu nel StartServer.bat. Revisión RemSurvival\Saved\Config\WindowsServer dempués de la primer carrera.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Preparar Renown_Combat\Saved\Config\WindowsServer\Engine.ini col editor s servidor dedicáu EpicOnlineServices configuraciones primero. Tien que tener esos valores en privado. Verificar el faro separáu y los puertos RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instala'l tiempu de funcionamientu x64 .NET 8. En config.json, establez AutoStartWorldName nun mundu esistente o configure AutoCreateAndLoadWorld. Tien un respaldu antes de cambiar mundos.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix inicia'l servidor sin cabeza. Revisar les configuraciones del xuegu antes de compartir la so dirección.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Utilizar el lanzador de servidor suministráu pa configurar la sesión y iniciar el servidor. La sesión de la llanzadora nun se va cerrar.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edición server.cfg antes de empezar. Revisar Readme-Server.txt pa los límites del servidor y los archivos de ServerConfig pa les configuraciones del xuegu.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Llee'l SERVER_HOSTING_AGREEMENT.txt antes de recibir. El servidor dedicáu usa l'identificación del xuegu base Steam cuando empieza.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>El Synix empieza directamente col dedicated_server.exe. Revisar les configuraciones de la consola del servidor y del xuegu antes de compartir detalles de la conexión.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>El servidor empieza en mode comunidá. Revise los archivos game_server_config JSON en Bin.Release.Dedicated pa la sesión que planea executar.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Revisar la configuración del servidor y guardar la ubicación dempués del primer llanzamientu. Archivar datos de almacenamientu externos por separáu si son fuera del directoriu d'instalación.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Revise'l serverconfig.txt incluyíu enantes de recibir. Verificar el xuegu, la transferencia de archivos y los puertos de consulta Steam d'aquel archivu.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>La primer salida crea'l Configs\WorldConfig.ini. Esperar a que la inicialización acabe, detener el servidor, y depués editar'l ficheru antes d'acoger.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Starbound. Comienza una vegada, mira, y luego revisa'l storage\starbound_server.config. Configura les restricciones d’accesu y les cuentes de los xugadores enantes de compartir el sirvidor.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste crea un mundu predetermináu na primer salida. Utilizar el enlace de conexión col certificáu pegáu de la consola del servidor. Los usuarios locales pueden ver la contraseña de la conexión si la incluyes nes opciones de arranque.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>El launch.bat suministró instrucciones pa'l mode servidor y el mode de xuegu. Completar les dos instrucciones na ventana del servidor. Encerrar esa ventana dempués de que'l servidor salga.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Revisión options.ini en Community-Server-Build. El servidor suministráu escucha nel puertu TCP 58778. La conexión de los detalles de compartir solamente con jugadores de confianza.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Revisar les configuraciones del mundu en settings.json antes de empezar. Synix mantendrá les configuraciones del mundu instaláu cuando cambie'l nome del servidor, contraseña, puertu o llínitu del xugador.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configurar la zona usando les herramientes del servidor suministrada. Revisar les configuraciones d'accesu y los requisitos de rede antes de compartir la zona.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Comienza una vegada, y depués apaga. El SNM2020\Content\Docs\Dedicated-Server-README.txt ye'l siguiente pa preparar el Saved\Config\WindowsServer\Game.ini. Afita l’identificador de Steam del propietariu y usa un nome de sirvidor permitíu.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Escueye una ranura de almacenamientu y mapa en dedicated_server_config.json antes de aloxar. Revisar les configuraciones de respaldu y planetes nel dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Revisar les configuraciones del servidor y ruta dempués del primer arranque. La máquina Steam llanza'l servidor Windows debaxo del TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>La visibilidá predeterminada ye LAN. Revisar server.cfg dempués del primer llanzamientu y establecer una contraseña antes d'autorizar los reproductores d'Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>El lanzador Windows requiere PowerShell. Revisar README.en.md y configurar l'ambiente antes d'acoger. El ficheru example.env ye una referencia solamente.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix inicia'l servidor dedicáu col servidor Steam y les opciones de rexistru. Revisar el rexistru del servidor pa los detalles de la conexión.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>El Synix inicia'l mod TTT en mode consola. Revisar el ttt\server.cfg y la rotación del mapa antes d'acoger.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Revise'l README_server.txt antes de recibir. Puertu de consulta = Puertu de xogu + 1. Dexa los dos en llibertá pa cada casu.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Logue al Steam con una cuenta que tien Ultimate Poker. Configurar la tabla y les configuraciones d'accesu nel UP Server. Confirmar los detalles de la conexión na so ventana antes d'invitar a los jugadores.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Manténgase'l mesmu percorríu y escenariu de salvamentu ente los arranques. Revisar los requisitos redistribuibles de Steam README suministrados. El tráficu del xuegu usa un reléu Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Revisar el rexistru del servidor y les configuraciones del xuegu dempués del primer llanzamientu. Configurar l'accesu nos archivos del servidor del xuegu.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>El perfil utiliza'l Windows Vengeance Reboot executable de la herramienta de servidor dedicáu. Revisar les configuraciones del servidor antes d'acoger.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Editar playlist.txt y revisar manual.txt antes de la hospedaxe. La configuración predeterminada de llanzamientu Steam activa bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Revisar los archivos serverprefs instalados y escoyer el mundu na consola del servidor. Utilizar les mesmes preferencies del servidor pa les iniciales posteriores.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Utilizar el WildOmissionServerConfigurator.exe suministráu pa configurar el servidor dedicáu antes de empezar nel Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Utiliza la ventana servidor dedicáu pa seleccionar y configurar un mundu. Confirmar les configuraciones de rede del mundu seleccionáu antes de compartilo.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Revisar les configuraciones y opciones d'accesu proporcionada por Zector7Server antes de compartir los detalles de la conexión.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Esta ye l'edición GoldSrc. Revisar el zp\server.cfg antes de empezar y usar mapas instalados nel zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Revisión ZSGO\Content\DedicatedServer\ServerConfig.json. Utilizar valores distintos pa'l xuegu y puertos de consulta Steam.</value></data>
 </root>

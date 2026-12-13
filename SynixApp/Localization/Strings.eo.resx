@@ -6034,6 +6034,7 @@ Liberigu spacon aŭ elektu alian lokon por konservi, kaj poste provu denove.</va
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam enirigo estis nuligita, malakceptita, aŭ la autentigita instalaĵo ne povis esti konfirmita.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Enskribiĝu al Steam per konto posedanta {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Eraro: AppID ne trovita, neniu abono, aŭ SteamCMD raportis fiaskon.</value>
   </data>
@@ -11896,11 +11897,11 @@ Haltu antaŭ ŝanĝado de dosieroj, kiuj bezonas restarton. Ne anstataŭigu ekzi
 Se ludantoj ne povas aliĝi
 Kontrolu eldono, ludo/ŝarĝilo versiojn, postulataj modifoj, kaj la fakta haveno/protokolo de la elektita eldono. Por frua eliro, inspektu la ludregistaron por konsento, kuranta tempo, memoro, aŭ dependeco eraroj.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Uzu game.mods GUID en la servilo JSON. Loka -addons/-addonsDir-testado estas aparta gastigadmodo, ne Steam Workshop ID instalado.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP Required:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP Required:
 
 1. Komencu la serviston tute por ĝia komenca komenco, malŝaltu ĝin, kaj tiam konfiguru viajn servilojn!
 
-2. Modifu "serverConfig_Core.txt" por ĝustigi regimentopciojn, ludmodojn kaj admin ID-ojn.
+2. Modifu "serverconfig_default.txt" por ĝustigi regimentopciojn, ludmodojn kaj admin ID-ojn.
 
 3. Oficiala dokumentaĵo: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ne povis trovi temon enhavan "{0}".
@@ -11910,13 +11911,13 @@ Provu pli mallongan frazon aŭ serĉu rilatajn terminojn kiel Satisfactory, toke
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKLO</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Lanĉu elektojn kaj eksterajn skriptojn</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ne necesas</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP Required:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP Required:
 
-1. Unuafoje iniciatu la serviston por produkti "Settings.xml", kaj poste malŝaltu ĝin.
+1. Instalu la 64-bit .NET 6-an funkciantan tempon por CryoFall, startu la serviston unufoje, kaj poste malŝaltu ĝin.
 
-2. Redakti la XML-dokumenton por personecigi ludservilregulojn kaj protektajn valorojn.
+2. Redakti "Data\SettingsServer.xml" por konfiguri la serviston kaj ĝiajn funkciigistojn.
 
-3. Oficiala dokumentaĵo: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Oficiala dokumentaĵo: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Aktuala stato raportita de la motoro Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP Required:
 
@@ -12133,11 +12134,11 @@ Diagnostikoj kaj planoj
 La diagnozo legas lastatempajn registro- kaj akcidentajn raportojn por komunaj Java, memoro, dependeco, haveno, mondo, kaj tik-tempaj problemoj. Neniu detektita regulaĵo ne pruvas, ke la servilo estas sana. Efikeco malfermas la rimedmonitoron; La mezuroj CPU kaj RAM ne anstataŭas la profiladon de ludoj.
 
 Schedules malfermas la ekzistantajn redaktigojn kaj prizorgadon de Synix. Elektu la deziratajn tagojn, tempon, ludanto-atendo konduto, rezervo kaj ĝisdatigo opcioj, tiam revizi kaj konservi. La laborspaco ne kreas duan programiston aŭ ŝanĝas vian programon aŭtomate.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP Required:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP Required:
 
-1. Faru la serviston unufoje por generi "ServerConfig.json", kaj poste malŝaltu ĝin.
+1. Kontrolu la havenojn TCP kaj UDP en "SFS2X\config\server.xml".
 
-2. Ĝisdatigu la dosieron JSON por difini klanajn regulojn kaj insulajn tipojn.
+2. Synix komencas la grupigita Java servilo tra 'SFS2X\oor-server.bat'.
 
 3. Oficiala dokumentaĵo: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Konservu ĉiun retan teston limigita al la vera haveno kaj protokolo de la ludo.
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Necesas kongrua Metamod:Source kaj SourceMod konstrui por ĉi tiu servilo versio. Kompilitaj .smx aldonoj iras en sinergio / aldonoj / fontimodo / aldonoj; la akompanitaj tradukoj, gamedatoj kaj plilongigoj konservas siajn dokumentitajn dosierojn.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader servilo modoj</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>La programisto dokumentas multludilon mod subteno kaj mod manaĝero. Konstruo 41 kaj Konstruo 42 modoj ne estas interŝanĝeblaj; Mod-identigiloj, dependecoj, ŝarĝa ordo kaj la dediĉita servilo-konfiguro devas kongrui kun la instalita konstruo. Reviziu malstabilajn konstruajn avertojn kaj subtenu la mondon antaŭ ŝanĝoj.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP Required:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP Required:
 
 1. Komencu la serviston tute por ĝia komenca komenco, malŝaltu ĝin, kaj tiam konfiguru viajn servilojn!
 
-2. Modifi la "Game.ini" por establi sektorajn regulojn kaj sekurigi alirkontrolojn.
+2. Vidu "DedicatedServerConfig.cfg" kaj ŝanĝu la defaŭltan pasvorton antaŭ gastigado.
 
 3. Oficiala dokumentaĵo: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod paketoj</value></data>
@@ -14401,4 +14402,92 @@ Aprobi nur se tio estas via uzantnomo.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>La malproksima aliro ne transdonas. Se vi uzas malproksiman aliron, kunigu la novan komputilon kun via konto ĉe manager.synix.info post restarigo de Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Subteno por servistmodoj ne estis konfirmita por tiu versio. Kontrolu la instrukciojn de la mod-aŭtoro pri dediĉita servilo antaŭ ol elekti dosieron.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod paketoj por Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Metu kongruajn .pak dosierojn rekte en la mods dosiero de la dediĉita servilo. Uzu unikajn dosiernomojn kaj konservu la servilo kaj ludantojn en kongruaj versioj.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Instali kongruajn konstruojn de Metamod kaj CounterStrikeSharp sub game/csgo/addons. Sekvu la instrukciojn de la verkinto de la aldonaĵo por dependicoj kaj servilreŝartoj.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Servoro modifo pakoj</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Elektu la gepatran adresaron de la pakaĵaj dosieroj kun --mods-dir kaj pasigu la pakaĵajn manifesto-ID'ojn al --enable-mods. Reviziu la konpatibonecon de la pakaĵo antaŭ ol ebligi ĝin.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>La ilo Steam komencas AceSquaredDedicated.exe rekte. Reviziu la proprajn agordojn de la servilo antaŭ dividado de konekto.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>La unua lanĉo kreas Server Config.ini. Haltu la serviston por ŝanĝi la retpoŝtajn kaj alirajn agordojn tie. Kontrolu la konzolon por via aliĝkodo.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Reviziu la provizitan StartServer.bat kaj viajn servilojn antaŭ ol komenci. La lanĉilo ŝarĝas la rete servajn agordojn de la eldonisto.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Assetto Corsa EVO. Uzu la provizitan servilo lanĉilo por elekti trakojn, aŭtojn, retaro agordoj kaj sesio reguloj. Komencu kaj haltigu sesiojn en la lanĉilo.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Revizio AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfiguru la pasvorton, kapablon kaj administranto Steam ID-ojn antaŭ gastigado.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Legu la malpermeson inkluzivita kun la servilo dosieroj antaŭ ol komenci. Provizi la servilojn kaj konservi lokon antaŭ invitado de ludantoj.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Uzu la proprajn agordojn de la dediĉita servilo por kontroli aliron kaj retkonektadon. Kontrolu ĝian konzolon por detaloj pri konekto.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Reviziu Birthright\Saved\Config\WindowsServer\Game.ini por servilo nomo kaj priskribo. La servilo administras ĝiajn retojn.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Post la unua komenco, haltigu la serviston. Konfiguru administrantojn kaj mondojn en BRICK_2\Saved\BrickServer.json. Rigardu SERVER_SETTINGS.txt en la sama dosiero.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generu dediĉan serviston en via konto Brickadia. Konservu ĝin privata kaj uzu apartajn signojn por ĉiu okazaĵo.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopio ServerSettingsExample.ini ĝis CURE2\Saved\Config\WindowsServer\ServerSettings.ini se ĝi ne jam ekzistas. Rigardu la rotacion de la mapo, botojn kaj aŭtomatajn ĝisdatigojn tie.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Tiu profilo gastigas publikan CS2-servilon. Permesu spacon por la plena App 730 elŝuti kaj krei aparta Steam Game Server Login Token por ĉi tiu kazo. Konservu la simbolon privata.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Metu la 64-bit .NET 6 funkciantan tempon postulitan de CryoFall. Konfiguru Data\SettingsServer.xml post la unua lanĉo.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instalu Node.js kaj reviziu la provizitan start.bat antaŭ la lanĉo. Ĝi kuras npm install sekvita per npm start kaj lasas komandan fenestron malfermita ĉe eliro. Konfiguru settings.json antaŭ gastigado.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kontrolu la dediĉan servistokonfiguron antaŭ ol inviti ludantojn. La defaŭlta konekto uzas UDP 7777 kaj 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Vidu la servist-ID, regionon kaj savitajn agordojn antaŭ ol gastigado. Ŝanĝu la servist-ID se vi gastigas plurajn kazojn.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Provizi la provizitan Start Dedicated Server.bat kaj konfiguri ĝiajn lanĉaj agordojn antaŭ uzo. Ne metu rete servajn kreditaĵojn en la komencaj argumentoj de Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Reviziu duckoleon_content\config\ConfigTemplate.txt kaj konfiguri la servilo uzante la provizitan ekzemplon. La ludo administras siajn proprajn retojn.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix uzas la mondon Synix en ServerData. Reviziu ServerData\appsettings.json kaj la mondojn en ServerData\Worlds\Synix antaŭ ol malfermi la serviston al ludantoj.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Revizi la servilo agordoj kaj la enkonstruita stato API priskribita en README.md. La stato finpunkto uzas la havenon 3000 defaŭlte.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix komencas la dediĉitan GrappleServer kun logado aktivigita. Uzu ĝiajn servilojn por aliro kaj interreto.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>La Steam-antaŭdatigo komencas Dropzone sur Wetlands. Uzu la provizitan servilo dokumentoj por revizii la ludo reĝimo, bot nombro kaj matĉo agordoj.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Reviziu ServerConfig.ini antaŭ ol komenci. Synix lanĉas la dediĉitan ServerMap kun la provizita konfiguracio.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Uzu Configs\server.example.ini kiel referenco por la ludo, Steam kaj demando portoj. Redakti viajn proprajn servilojn antaŭ gastigado.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>La unua lanĉo kreas server.yaml. Haltu la serviston antaŭ ol redakti la dosieron. Uzu server.example.yaml kiel referenco kaj revizii aliro restriktoj kaj reto agordoj.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Gang Beasts. Provizi la nomon, havenon, pasvorton kaj publikan videblecon en la provizita servilo enpaketo antaŭ gastigado.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ĉi tiu profilo komencas la grupigita GoldSrc servilo kun la zamnhlmp mod. Kontrolu la instalojn de mod kaj instalitajn mapojn antaŭ ol gastigado.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Industrial Legion. Synix komencas Warfare4Server kun la opcio Steam registro. Uzu la dediĉan servilo agordoj por konfiguri aliron kaj retigado.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Komencu unufoje, haltigu la serviston, kaj poste redakti InfiniteRails_Data\config.txt. Malplena whitelist.txt permesas al ĉiu aliĝi.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ĉi tie komenciĝas la mapo EpicCity. Reviziu la aŭskulti-pordon, ludanto-limiton kaj servilan nomon antaŭ dividado de via servilo.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Kreu server-config.json kun la kunigita servistregisto aŭ la servist s --init-config eblo. Reviziu la konfiguriĝon antaŭ ol komenci. Ne metu la servajn kreditaĵojn en la komencaj argumentoj.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Sekvu la instaladgvidilon sub Setup Instructions kaj revizii JsonData\ServerInfo.json antaŭ gastigado. Kontrolu la postulojn de .NET por la konstruo de Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Revizio KoA\Saved\Config\WindowsServer\GameExample.ini. Setu la sesian nomon, konservi nomon kaj privatajn pasvortojn en Game.ini antaŭ gastigado.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Legends of Aria Eternal. Konfiguru vian ŝarĝon en la dediĉita servilo lanĉilo. Uzu la lanĉilon por komenci kaj haltigi la ŝarĝon.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopiu server.rp-example.cfg aŭ server.drift-example.cfg al server.cfg kaj redakti ĝin antaŭ ol komenci. La servilo uzas la Steam-releon.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>La provizita DeathMatch preset uzas DM-Mars kaj la DedicatedServer2 konfiguracio gvidlibro. Reviziu la Steam-an kaj la lud-porton antaŭ ol komenci.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Tiu profilo postulas interagan reĝimon. Sekvu README_SERVER.txt por DirectPlay kaj unufoja AllSrv registrado en interaga reĝimo. Unue ĉesigu la servon Allegiance Windows. Synix ne instalas aŭ administras la servon.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ĉi tio komencas la 4v4 Hunt antaŭinstalon sur Mansion. Revizii regiono kaj ludo reguloj kontraŭ la provizita start_server.bat kiam ŝanĝante la lanĉopciencojn.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>La senĉefa servilo uzas la havenon de la provizita Dedicated Server.bat laŭ defaŭlte. Reviziu la servilojn antaŭ ol gastigado.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix uzas la Windows-servilan ekzekutiblan en la alfa elŝuto. Reviziu la servilo produktaĵo kaj kompletigi ajnan bezonatan backend-konfiguras antaŭ gastigado.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Operation Valor. Konfiguru la serviston tra ĝiaj provizitaj agordoj. Reviziu la elektitan lud-reĝimon kaj retan agordon antaŭ ol permesi al ludantoj ligi.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Revizio SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Vidu Outerstellar_ServerOverrides_Help.txt por la subtenataj agordoj.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Over The Top: WWI. Reviziu ServerInfo.ini kaj ServerConfiguration.ini en la servilo dosieroj. Konfiguru retinstalojn kaj aliru ilin antaŭ komenci.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Past Fate. Provizi la dediĉan servistarojn kaj retkonfiguras antaŭ gastigado. La komando Windows venas de la servilo Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lanĉas la Windows binaran nomon en StartServer.bat. Reviziu RemSurvival\Saved\Config\WindowsServer post la unua kurado.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Preta Renown_Combat\Saved\Config\WindowsServer\Engine.ini kun la publikiganta dediĉita servilo EpicOnlineServices agordoj unue. Konservu tiujn valorojn privatajn. Kontrolu la apartajn signalojn kaj la havenojn RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Instalu la x64 .NET 8-an funkciantan tempon. En config.json, metu AutoStartWorldName en ekzistantan mondon aŭ konfiguru AutoCreateAndLoadWorld. Konservu rezervon antaŭ ol ŝanĝi mondojn.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ekfunkciigas la senkapan serviston. Revizitu la lud-instalojn antaŭ ol dividi ĝian adreson.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Uzu la provizitan servilo lanĉilo por konfiguri la sesion kaj komenci la servilo. Haltu la sesion en la lanĉilo antaŭ ol fermi ĝin.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Redakti server.cfg antaŭ komenci. Reviziu Readme-Server.txt por servilo limoj kaj la dosieroj sub ServerConfig por ludo agordoj.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Legu SERVER_HOSTING_AGREEMENT.txt antaŭ gastigado. La dediĉita servilo uzas la bazludon Steam ID kiam ĝi komenciĝas.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix komencas dedicated_server.exe rekte. Reviziu la servistranĉilon kaj la ludinstalojn antaŭ ol dividi konektdetalojn.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>La servilo ekfunkcias en komunuma modo. Rigardu la dosierojn game_server_config JSON en Bin.Release.Dedicated por la sesio, kiun vi planas prizorgi.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Reviziu la servistokonfiguradon kaj konservi lokon post la unua lanĉo. Rezervu eksterajn savdatojn aparte se ĝi estas ekster la instalado-direktivo.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Kontrolu la inkluditan serverconfig.txt antaŭ gastigado. Kontrolu la ludon, transdonon de dosieroj kaj la Steam-portojn de demandoj en tiu dosiero.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>La unua komenco kreas Configs\WorldConfig.ini. Atendu, ke la inicialo finiĝos, haltigu la serviston, kaj poste redakti tiun dosieron antaŭ ol aranĝi.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Starbound. Komencu unufoje, haltu, poste revizii storage\starbound_server.config. Setu aliro-restriktojn kaj ludanto-kontojn tie antaŭ dividado de la servilo.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste kreas defaultan mondon ĉe la unua komenco. Uzu la ligilon kun la alkroĉita atesto de la servistkonzolo. Lokaj uzantoj povas vidi la konektan pasvorton se vi inkluzivas ĝin en la komencaj opcioj.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>La provizitaj launch.bat instrukcioj por servilo modo kaj ludo modo. Plenigu ambaŭ instrukciojn en la servistfenestro. Fermu tiun fenestron post kiam la servilo eliros.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Revizi options.ini en Community-Server-Build. La provizita servilo aŭskultas en la TCP-porto 58778. Dividu kontaktojn nur kun fidindaj ludantoj.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Antaŭ ol komenci, revizii la mondojn de settings.json. Synix konservas la instalitajn mondojn, kiam vi ŝanĝas la serviran nomon, pasvorton, havenon aŭ ludanto limo.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfiguru la zonon uzante la provizitajn servilojn. Reviziu aliro-sekciojn kaj retpostulojn antaŭ dividado de la zono.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Komencu unufoje, kaj poste ĉesu. Sekvu SNM2020\Content\Docs\Dedicated-Server-README.txt por prepari Saved\Config\WindowsServer\Game.ini. Setu la posedanton Steam ID kaj uzu permesitan serviran nomon.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Elektu rezervan lokon kaj mapon en dedicated_server_config.json antaŭ gastigado. Rigardu la rezervan kaj planedan instalon en dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Reviziu la servilojn kaj itineron post la unua komenco. La ilo Steam lanĉas la serviston Windows sub TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>La defaŭlta videbleco estas LAN. Reviziu server.cfg post la unua lanĉo kaj metu pasvorton antaŭ ol permesi interretajn ludantojn.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>La lanĉilo Windows bezonas PowerShell. Reviziu README.en.md kaj konfiguri la medion antaŭ gastigado. La dosiero example.env estas nur referenca.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix komencas la dediĉitan serviston kun la Steam servilo kaj registro opcioj. Kontrolu la servilo-registro por informoj pri via konekto.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ekfunkciigas la kombinitan TTT-modulon en konsola modo. Reviziu ttt\server.cfg kaj la rotacion de la mapo antaŭ gastigado.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Reviziu README_server.txt antaŭ ol aranĝi. Demandi havenon = Ludo-haveno + 1. Lasu ambaŭ liberaj por ĉiu okazo.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Enskribiĝu al Steam per konto posedanta Ultimate Poker. Konfiguru viajn tabelojn kaj alirojn en UP Server. Konfirmu la konektdetalojn en ĝia fenestro antaŭ ol inviti ludantojn.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Konservu la saman sav-padon kaj scenaron inter reŝartoj. Revizi la provizita README por Steam redistribuaj postuloj. La trafiko de la ludo uzas Steam-releon.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Rigardu la registaron de la servilo kaj la ludojn post la unua lanĉo. Konfiguru aliron en la servilo dosieroj de la ludo.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Tiu profilo uzas la Windows Vengeance Reboot ekzekutibla de la dediĉita servilo ilo. Reviziu la servistarojn antaŭ gastigado.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Redakti playlist.txt kaj revizii manual.txt antaŭ gastigado. La defaŭlta Steam lanĉanta antaŭinstalo ebligas robotojn.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Rigardu la instalitajn dosierojn serverprefs kaj elektu la mondon en la servistkonzolo. Uzu la samajn servilo preferojn por postaj komencoj.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Uzu la provizitan WildOmissionServerConfigurator.exe por konfiguri la dediĉitan serviston antaŭ komenci ĝin en Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Uzu la dediĉitan servistfenestron por elekti kaj konfiguri mondon. Konfirmu la retan agordon por la elektita mondo antaŭ dividado.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Reviziu la agordojn kaj aliro opcioj provizitaj per Zector7Server antaŭ dividado de viaj konektaj detaloj.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Tio estas la GoldSrc eldono. Revizi zp\server.cfg antaŭ komenci kaj uzi mapojn instalitajn sub zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Revizio ZSGO\Content\DedicatedServer\ServerConfig.json. Uzu malsamajn valorojn por la ludo kaj Steam demandoj portoj.</value></data>
 </root>

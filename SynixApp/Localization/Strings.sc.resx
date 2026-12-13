@@ -6034,6 +6034,7 @@ Lìberas unu logu o eleges un'àteru logu de salvu, e poi provas a torrare.</val
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>S'iscritura de Steam est istada annullada, refudada o s'installatzione autenticada non podet èssere verificada.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Sighit a Steam cun unu contu chi possedit su {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Erru: AppID non est agatadu, no b'at abbonamentu, o SteamCMD at riferidu una fallimentu.</value>
   </data>
@@ -11896,11 +11897,11 @@ Ferma prima de cambiare sos archìvios chi depent èssere torrados a cumintzare.
 Si sos giogadores non podent aderire
 Verificare sa editzione, sas versiones de su giogu/carregadore, sos mod chi si cherent e su portu/protocolu reale de s'editzione seletzionada. Pro un'uscita pretzìdida, verificat su log de su giogu pro agatare errores de acòrdiu, tempus de curretzione, memòria o dipendèntzia.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Utilizare is intradas de su game.mods GUID in su serbidore JSON. Su test -addons/-addonsDir locale est una modalidade de acontèssida separada, non s'installazione de su Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
 
 1. Cumintzat su serbidore pro su cumintzu suo initziale, l'arrestat e a pustis configurat sas impostaziones de su serbidore!
 
-2. Modificare "serverConfig_Core.txt" pro ajustare sas opziones de regimentu, modos de giogu e identificadores de amministradore.
+2. Modificare "serverconfig_default.txt" pro ajustare sas opziones de regimentu, modos de giogu e identificadores de amministradore.
 
 3. Documentatzione ufitziale: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix no at agatadu unu tema chi cuntenet "{0}".
@@ -11910,13 +11911,13 @@ Proare una frase prus curtza o chircare unu tèrmine ligadu comente a Satisfacto
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIGULA</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Implementare sas opziones e sos script esternos</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Non est netzessàriu</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
 
-1. Initializare su serbidore una borta pro iscurtare 'Settings.xml', e poi abbaidare.
+1. Installare su 64-bit .NET 6 runtime pro su CryoFall, cumintzare su serbidore una borta, e poi abbatire.
 
-2. Editare su documentu XML pro personalizare sas règulas de su serbidore de su giogu e sos balores de protzessu.
+2. Editare 'Data\SettingsServer.xml' pro configurare su serbidore e sos operadores suos.
 
-3. Documentatzione ufitziale: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Documentatzione ufitziale: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>S'istadu atuale comunicadu dae su motore Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
 
@@ -12133,11 +12134,11 @@ DIGNOSTICAS E SEGUALIDADOS
 Sa diagnostica leget sas registratziones e is relatos de incumentzu pro sos problemas comunsos de Java, memòria, dipendèntzia, portu, mundu e timing-time. Niunu patrone detetadu no est una dimostrazione chi su serbidore est sanu. Su rendimentu at a abèrrere su monitor de sas risorsas; Sas medidas CPU e RAM non sunt unu sustitutu de sa profiliatzione de sas ticas de su giogu.
 
 Is oràrios aberent sas impostaziones esistentziadas de re-incumentzu e mantenimentu de su Synix. Iscolli sas dies, s'ora, su cumportamentu de s'attesa de su giogadore, sas opziones de backup e update, a pustis revisa e salvu. S'ispàtziu de traballu non creat unu segundu calendàriu o càmbiat su calendàriu automaticamente.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
 
-1. Impulsare su serbidore una borta pro generare 'ServerConfig.json', e poi abbatire.
+1. Verificare sos portos TCP e UDP in "SFS2X\config\server.xml".
 
-2. Agiornare su documentu JSON pro definire sas règulas de su clan e sos tipos de isula.
+2. Synix cumintzat su serbidore Java in bundle cun 'SFS2X\oor-server.bat'.
 
 3. Documentatzione ufitziale: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Tènnere cale si siat test de retza cun scopu istrintu a su portu e protocollu r
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Requerit una costruzione cumpatibile de Metamod:Source e SourceMod pro custa versione de servìtziu. Sos plugins .smx compilados andant in sinergia/addons/sourcemod/plugins; Sas tradutziones, sos datos de giogu e sas estensiones chi sighint mantent sas carpetas documentadas issoro.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Modificatziones de su serbidore Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>S'isvilupadore documentat su suportadu de mod multiplayer e unu gestore de mod. Su modulu de costrutzione 41 e su modulu de costrutzione 42 non sunt intercambiàbiles; mod identificators, dependencies, load order and the dedicated-server setup must match the installed build. Revisas sas ammonitziones instabiles e responghes su mundu in antis de sos cambiamentos.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>S'impreu criticu est netzessàriu:
 
 1. Cumintzat su serbidore pro su cumintzu suo initziale, l'arrestat e a pustis configurat sas impostaziones de su serbidore!
 
-2. Modificare "Game.ini" pro istabilire règulas de su setore e cuntrolles de acessu seguros.
+2. Revisare 'DedicatedServerConfig.cfg' e cambiare sa paràmetra predefinida prima de s'ospedare.
 
 3. Documentatzione ufitziale: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Packages mod de su serbidore</value></data>
@@ -14401,4 +14402,92 @@ Aproba solu si custu est su nùmene de usuàriu tuo.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>S'apareamentu de s'accessu remotu non si trasferit. Si usat s'accessu remotu, acoppiare su computador nou cun s'account tuo in manager.synix.info a pustis de torrare a bìdere Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Su supportu pro mod de su serbidore no est istadu verificadu pro custa versione. Verificare sas istrutziones de su serbidore dedicadu de s'autore de su mòdulu prima de chèrrere una carpeta.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Packages mod pro Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Ponent sos archìvios cumpatibles .pak diretamente in sa carpeta mods de su serbidore dedicadu. Utilizende nùmenes de archìvios ùnicos e mantènnere su serbidore e sos giogadores in versiones cumpàbiles.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installa sas edificatziones cumpatìbiles de su Metamod e su CounterStrikeSharp suta su game/csgo/addons. Segundu sas istrutziones de s'autore de su plugin pro sas dipendèntzias e sas torradas de su serbidore.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pacos de modificatzione de su serbidore</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Seletzionet su directoriu genitore de sas carchetas de su pacchetu cun --mods-dir e passat sas ID de manifestu de su pack a --enable-mods. Revisare sa cumpatibilidade de sa paghe prima de ativare su pacchettu.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>S'istrumentu Steam cumintzat a AceSquaredDedicated.exe diretamente. Revisare sas impostaziones pròpias de su serbidore prima de cundividare una connessione.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Su primu lanciamentu creat su Server Config.ini. Fermat su servìtziu pro cambiare s'arrestu e acceditare sas impostaziones. Verifica sa console pro su còdighe de aderèntzia.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Revisare su StartServer.bat fornidu e sas impostaziones de su serbidore prima de cumintzare. Su lanciadore carregat sas imposturas de su servìtziu online de s'editore.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Assetto Corsa EVO. Utilizende su lanciadore de su serbidore fornidu pro seletzione de tramas, carros, impostaziones de retza e règulas de sessione. Comintzare e interrompere sas sesiones in su lanciadore.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Revisione AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configurare sa paràula, sa capatzidade e sos identificadores de s'amministratore Steam in antis de s'ospedimentu.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Leghe su disclaimer incluidu cun sos archivos de su serbidore prima de cumintzare. Revisare sas impostaziones de su serbidore e agatare s'istadu prima de invitare sos giogadores.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Utilizende sas impostaziones pròpias de su serbidore dedicadu pro controllare s'atzessu e sa retza. Verificat sa consola pro sos detàllios de connessione.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Revista Birthright\Saved\Config\WindowsServer\Game.ini pro su nùmene e sa descritzione de su serbidore. Su serbidore gestit sas impostaziones de sa retza sua.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>A pustis de sa prima cumintzare, arresta su serbidore. Configurat sos amministradores e sas imposturas mundiales in BRICK_2\Saved\BrickServer.json. Revisare SERVER_SETTINGS.txt in sa matessi carpeta.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generare unu token dedicadu a s'hosting de su servìtziu in s'account Brickadia. Teniat in privadu e impreat unu token separadu pro cada istanza.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Copia ServerSettingsExample.ini a CURE2\Saved\Config\WindowsServer\ServerSettings.ini si non esistit giai. Revisare sa rotatzione de sa mapa, sos bot e sos aggiornamentos automàticos.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Custu profilu ospitat unu servidore pùblicu CS2. At a permìtere logu pro su download App 730 cumpletu e a creare unu Steam Game Server Login Token separadu pro custa istanza. Teniat su token privadu.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installare su tempus de curretzione 64-bit .NET 6 postu dae su CryoFall. Configurare su Data\SettingsServer.xml a pustis de su primu lanciamentu.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installare su Node.js e revìtere su start.bat fornidu in antis de su lanciu. Cuntzentrat su npm install sighidu dae su npm start e lassat aberta una finestra de cumandos a sa sorta. Configurare su settings.json prima de s'ospedare.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Verificare sa cunfigurazione de su serbidore dedicadu prima de invitare sos giogadores. Sa connessione predefinida impreat UDP 7777 e 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Revisare s'identidade de su serbidore, sa regione e sas impostaziones salvas in antis de s'ospedare. Cambiare s'identidade de su serbidore si ospitat medas istàntzias.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Rivistare su Start Dedicated Server.bat fornidu e configurare sas impostaziones de lanchamentu prima de s'impreu. Non ponent sas credenzìlias de su servìtziu online in sos argumentos de cumintzu de su Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Revisare su duckoleon_content\config\ConfigTemplate.txt e configurare su serbidore impreende s'esèmpiu fornidu. Su giogu gestit sas impostaziones de sa retza sua.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix impreat su mundu Synix in su ServerData. Revisare su ServerData\appsettings.json e sas impostaziones mundiales in su ServerData\Worlds\Synix prima de abèrrere su serbidore a sos giogadores.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Revisare sas impostaziones de su serbidore e s'istadu integradu API descritos in su README.md. Su puntu de fine de s'istadu impreat su portu 3000 pro paràmetru predefinidu.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Su Synix cumintzat su GrappleServer dedicadu cun sa logging ativada. Utilizende sas impostaziones de su serbidore pro s'accessu e sa retza.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Su Steam preset cumintzat a Dropzone in su Wetlands. Utilizende sa documentatzione de su serbidore fornida pro torrare a bìdere sa modalidade de su giogu, su nùmeru de bot e sas impostaziones de cumbatimentu.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Revisare ServerConfig.ini prima de comintzare. Synix lanchet su ServerMap dedicadu cun sa cunfigurazione fornida.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Utilizat su Configs\server.example.ini comente riferimentu pro su giogu, Steam e portos de chirca. Editat sas impostaziones de su servidore tuo prima de s'ospedare.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Su primu lanciamentu creat su server.yaml. Arresta su servìtziu prima de editare su file. Utilizare su server.example.yaml comente riferimentu e revìdere sas restritziones de accessu e sas impostaziones de retza.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Gang Beasts. Revisare su nùmene, su portu, sa paràula e sa visibilidade pùblica in s'invastu de su serbidore fornidu prima de s'ospedimentu.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Custu profilu cumintzat su serbidore GoldSrc cun su mod zamnhlmp. Verificare sas impostaziones de su mod e sas mapas installadas prima de s'ospedare.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Industrial Legion. Synix comintzat Warfare4Server cun s'opzione log Steam. Utilizende sas impostaziones de su serbidore dedicadu pro configurare s'accessu e sa retza.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Comintzat una borta, interrogat su serbidore, e poi editzat su InfiniteRails_Data\config.txt. Unu whitelist.txt vacante permitit a totus de partetzipare.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Comintzat sa mapa EpicCity. Revisare sa porta de istùdiu, su lìmite de su giogadore e su nùmene de su serbidore prima de partetzipare su servidore tuo.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Creare server-config.json cun s'opzione de su gestore de servìtziu bundled o su servìtziu s --init-config. Revisare sa configuratzione prima de cumintzare. Non impònnere sas credenzìlias de su servìtziu de diretòriu in sos argumentos de cumintzu.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Segundu sa ghiada de installazione in su Setup Instructions e revìtere su JsonData\ServerInfo.json in antis de s'ospedimentu. Verificare sos requisitos .NET pro sa costruzione Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Revisione KoA\Saved\Config\WindowsServer\GameExample.ini. Impostare su nùmene de sa sessione, salvare su nùmene e sas paràulas privadas in su Game.ini prima de s'ospedare.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Legends of Aria Eternal. Configurare su shard tuo in su lanciadore de su serbidore dedicadu. Utilizende su lanciadore pro cumintzare e interrompere su tramontu.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Copiai su server.rp-example.cfg o su server.drift-example.cfg a su server.cfg e editzai su prima de comintzare. Su serbidore impreat su relè Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Su preset DeathMatch fornidu impreat su DM-Mars e su diretoriu de cunfigurazione DedicatedServer2. Revisare su Steam e sos portos de su giogu prima de cumintzare.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Custu profilu rechedit sa modalidade interativa. Segundu su README_SERVER.txt pro su DirectPlay e sa registratzione ùnica de su AllSrv in modu interativu. In antis arresta su servìtziu Allegiance Windows. Synix non installa o gestit su servìtziu.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Custu cumintzat sa preset 4v4 Hunt in su Mansion. Revisione de sas règulas de sa regione e de su giogu contra a su start_server.bat fornidu cando cambiant sas opziones de lanzamentu.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Su serbidore sena testa usat sa porta dae su Dedicated Server.bat fornidu comente predefinidu. Revisare sas impostaziones de su serbidore in antis de s'ospedare.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix impreat su serbidore esecutàbile Windows in su download alfa. Rivistare sa produtzione de su serbidore e cumpletare s'impostazione de su backend netzessàriu prima de s'ospedare.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Operation Valor. Configurare su serbidore cun sas impostaziones impreadas. Revisare sa modalidade de su giogu e sas impostaziones de retza selezionadas prima de permìtere a sos giogadores de connòschere.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Revisione SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Vede Outerstellar_ServerOverrides_Help.txt pro sas impostaziones suportadas.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Over The Top: WWI. Revisare su ServerInfo.ini e su ServerConfiguration.ini in sos archìvios de su serbidore. Configurare sas impostaziones de retza e accedere a issos prima de cumintzare.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Past Fate. Revisare sas impostaziones de su serbidore dedicadu e sa cunfigurazione de sa retza prima de s'ospedimentu. Su cumandu de lanciamentu Windows benit dae s'istrumentu de servìtziu Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lanzat su binàriu Windows numenadu in StartServer.bat. Revisione RemSurvival\Saved\Config\WindowsServer a pustis de sa prima cursa.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Prepare Renown_Combat\Saved\Config\WindowsServer\Engine.ini cun s'editore s setziones de servìtziu dedicadu EpicOnlineServices prima. Tènnere custos valores in privadu. Verificare su fareddu separadu e sos portos RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installare su x64 .NET 8 in oràriu. In su config.json, impitare su AutoStartWorldName a unu mundu esistentziadu o configurare su AutoCreateAndLoadWorld. Tènnere una riserva prima de cambiare mundos.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Su Synix cumintzat su serbidore sena testa. Revisare sas impostaziones de su giogu prima de imparare s'indiritzu suo.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Utilizare su lanciadore de su serbidore fornidu pro configurare sa sessione e cumintzare su serbidor. Fermat sa sessione in su lanciadore prima de serrare.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Editare su server.cfg prima de cumintzare. Revisare su Readme-Server.txt pro sos lìmites de su serbidore e sos archivos suta su ServerConfig pro sas impostaziones de su giogu.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Leghe su SERVER_HOSTING_AGREEMENT.txt prima de s'ospedare. Su serbidore dedicadu impreat s'identidade de su giogu base Steam cando cumintzat.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix comintzat dedicated_server.exe diretamente. Revisare sas impostaziones de sa console de su serbidore e de su giogu prima de cundividare sos detàlios de connessione.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Su serbidore partetzipat in sa modalidade comuna. Revisare sos archìvios game_server_config JSON in Bin.Release.Dedicated pro sa sessione chi tenes a fàghere.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Revisare sa cunfigurazione de su serbidore e agatare logu a pustis de su primu cumintzu. Torra a sa copia de seguridade de datos de salvamentu esternu separadamente si est fora de sa diretoria de installazione.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Revisare su serverconfig.txt incluidu in antis de s'ospedare. Verificare su giogu, su trasferimentu de archìvios e sos portos de interrogazione Steam in cussu archìviu.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Su primu cumintzu creat su Configs\WorldConfig.ini. Aspetare chi s'inicializatzione finit, arresta su serbidore, e poi editare su documentu prima de s'ospedare.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Starbound. Comintzadu una borta, arrestat, a pustis revistare su storage\starbound_server.config. Impostare sas restritziones de accessu e sos contos de su giogadore in cue prima de partetzipare su serbidore.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste creat unu mundu predefinidu in su primu cumintzu. Utilizat su ligame de cunnessione cun su certificadu pinched dae sa console de su serbidore. Sos impitadores locales podent bìdere sa paràula de connessione si la includides in sas opziones de cumintzu.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Sas informatziones launch.bat pro su modu de servìtziu e su modu de giogu. Completare ambas sas informatziones in sa finestra de su serbidore. Chiudinde sa finestra cando su servìtziu si siat bessidu.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Revisione de su options.ini in su Community-Server-Build. Su serbidore fornidu at a istètere in su portu TCP 58778. Compartire sos datos de connessione solu cun giogadores de fidadu.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Revisare sas impostaziones mundiales in su settings.json prima de comintzare. Synix mantent sas impostaziones mundiales installadas cando mudas su nùmene de su serbidore, sa paràula, su portu o su lìmite de su giogadore.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configurare sa zona impreende sos istrumentos de su serbidore fornidos. Revisare sas impostaziones de accessu e sos requisitos de sa retza prima de partzire sa zona.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Comintzat una borta, e poi s'arrestat. Segundu su SNM2020\Content\Docs\Dedicated-Server-README.txt pro preparare su Saved\Config\WindowsServer\Game.ini. Impostare s'identificadore de su possedore Steam e impreare unu nùmene permìtidu de su serbidore.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Iscolhi una tzìnema de salvamentu e una mapa in su dedicated_server_config.json prima de s'ospedare. Rivistare sas impostaziones de backup e de su pianeta in su dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Revisare sas impostaziones de su serbidore e sa ruta a pustis de su primu cumintzu. S'istrumentu Steam lanzat su serbidore Windows suta TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Sa visibilidade predefinida est LAN. Revisare su server.cfg a pustis de su primu cumintzu e impostare una paràula prima de permìtere sos giogadores de Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Su lanciadore Windows impreadu tenet bisòngiu de PowerShell. Revisare su README.en.md e configurare s'ambiente prima de s'ospedare. Su documentu example.env est unu riferimentu solu.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix cumintzat su serbidore dedicadu cun s'opzione de serbidore Steam e log. Revisare su log de su serbidore pro sos detàllios de sa connessione sua.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix cumintzat su mod TTT in modu console. Revisare su ttt\server.cfg e sa rotatzione de sa mapa prima de s'ospedare.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Revisare su README_server.txt prima de s'ospedare. Portada de chirca = Portada de su giogu + 1. Lasciat ambos lìberos pro cada casu.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Sighit a Steam cun unu contu chi possedit su Ultimate Poker. Configurare sas imposturas de sa tàula e de s'atzessu in su UP Server. Confirmat sos detàlios de cunnessone in sa finestra sua prima de invitare sos giogadores.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Mantenghe su matessi caminu de salvamentu e su situ intre sas redisinnadas. Revisione de sos requisitos redistribuìbiles Steam de su README furnidu. Su trafficu de su giogu impreat su relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Rivistare su log de su serbidore e sas impostaziones de su giogu a pustis de su primu lanchamentu. Configurare s'atzessu in sos archivos de su serbidore de su giogu.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Custu profilu impreat su Windows Vengeance Reboot esecutàbile dae s'istrumentu de servìtziu dedicadu. Revisare sas impostaziones de su serbidore in antis de s'ospedare.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Editare su playlist.txt e revìtere su manual.txt prima de s'ospedare. S'impostazione predefinida de lanciamentu Steam atzetat sos bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Revisare sos archìvios serverprefs installados e seletzione de su mundu in sa console de su serbidore. Utilizat sas matessi preferèntzias de su serbidore pro sas cumintzas sighentes.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Utilizende su WildOmissionServerConfigurator.exe fornidu pro configurare su serbidore dedicadu prima de lu cumintzare in Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Utilizende sa finestra de su serbidore dedicadu pro seletzionare e configurare unu mundu. Confirmat sas impostaziones de rete pro su mundu selezionadu prima de partetzipare.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Revisare sas impostaziones e sas opziones de accessu disponidas dae Zector7Server prima de cundividare sos datos de sa connessione sua.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Custu est s'editzione GoldSrc. Revisare su zp\server.cfg prima de partire e impreare mapas installadas in su zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Revisione ZSGO\Content\DedicatedServer\ServerConfig.json. Utilizende valores diferentes pro su giogu e sos portos de interrogazione Steam.</value></data>
 </root>

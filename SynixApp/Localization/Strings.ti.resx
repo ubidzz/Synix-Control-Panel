@@ -6034,6 +6034,7 @@ Synix ዳግም እንተዘይተኸፊቱ፡ ነቲ ዘሎ Synix ፕሮግራ�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam ምዝገባ ተቛረጸ፡ ተሪፉ ወይ እቲ ዝተረጋገጸ ጭርሖ ክረጋገጽ ኣይከኣለን።</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. ናብ Steam ብምእታው፡ {0} ዝህልዎ ሕሳብ ኣግሂድዎ።</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam ስሕተት: AppID ኣይተረኽበን፡ ኣባልነት ኣይረኸበን፡ ወይ ድማ SteamCMD ስሕተት ዘመልክት።</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ነቲ ጽሑፍ ቅድሚ ምቕያር ወይ ምጅማሩ፡ ከምኡ'�
 ተፃወቲ ክሳተፉ እንተዘይክኢሎም
 ናይ ጸወታ/መጫወቲ ስሪታት፣ ዝድለ ሞዶች፣ ከምኡ'ውን ናይቲ ዝተመረጸት ስሪት ሓፈሻዊ ፖርት/ፕሮቶኮል መርምር። ኣቐዲምካ ክትወጽእ እንተ ደሊኻ፡ ኣብ መዝገብ ጸወታኻ ጌጋታት ስምምዕ፡ ግዜ ምምልላስ፡ ትዝታ ወይ ድማ ጥማረት ንምርካብ መርምር።</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>ኣብ ኣገልጋሊ JSON ናይ game.mods GUID ኣመልካቲ ይጥቀም። ናይ ከባቢ -addons/-addonsDir ፈተነ ዝተፈለየ ኣቀማምጣ ኣቀማምጣ እምበር ናይ Steam ዎርክሾፕ ID ምውካል ኣይኮነን።</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
 
 1. ነቲ ሰርቨር ምሉእ ብምሉእ ንፈለማ እዋን ንምጅማር፡ ጠጠው ኣቢልካ፡ ደሓር ድማ ኣቀማምጣ ሰርቨርካ ምጥንኻር!
 
-2. "serverConfig_Core.txt" ንመርገጽታት ቀበሌ፡ ኣገባባት ጸወታ፡ ከምኡ'ውን መለለዪ ኣመራርሓ ንምቕያር።
+2. "serverconfig_default.txt" ንመርገጽታት ቀበሌ፡ ኣገባባት ጸወታ፡ ከምኡ'ውን መለለዪ ኣመራርሓ ንምቕያር።
 
 3. ወግዓዊ ሰነድ: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" ዝሓዘ ኣርእስቲ ኣይረኸበን።
@@ -11910,13 +11911,13 @@ Synix ነቲ ጽሑፍ ቅድሚ ምቕያር ወይ ምጅማሩ፡ ከምኡ'�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ዓንቀጽ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ኣማራጺታትን ውጫዊ ስክሪፕቶታትን ምጅማር</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>ኣየድልዮን</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
 
-1. "Settings.xml" ንምውፃእ ሓደ ግዜ ነቲ ሰርቨር ምጅማር፣ ድሕሪኡ ድማ ምቁራጽ።
+1. ን CryoFall ናይ 64-bit .NET 6 ናይ ስርሒት ግዜ ተሃዊስዎ፣ ነቲ ሰርቨር ሓንሳእ ኣጀሚርዎ፣ ድሕሪኡ ጠጠውዎ።
 
-2. ንስርዓታት ኣገልጋሊ ጸወታን ክብርታት ምክልኻልን ንምምዝጋብ ነቲ XML ሰነድ ኣርትዕ።
+2. ነቲ ሰርቨርን ኦፕሬተሮቱን ንምምዝጋብ 'Data\SettingsServer.xml' ኣርትዕ።
 
-3. ወግዓዊ ሰነድ: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ወግዓዊ ሰነድ: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>ህሉው ኩነታት ሞተር Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
 
@@ -12133,11 +12134,11 @@ Synix እቲ ናይ ከባቢ መደምደምታ ነጥቢ ንተመረጸ ሰ�
 ዳያኖስቲክስ ንቀረባ እዋን ንዝተራእየ ናይ Java፡ ናይ ማህደረ ትውክልቲ፡ ናይ ፖርት፡ ናይ ዓለም፡ ከምኡ'ውን ናይ ታይክ-ታይም ሽግራት ዝምልከት ጸብጻብ ዘንብብ። ዝኾነ ዝተፈለጠ ኣሰራርሓ፡ እቲ ሰርቨር ጥዑይ ምዃኑ ዘረጋግጽ ኣይኮነን። ኣፈፃፅማ ነቲ ናይ ምንጭታት ተቖጻጻሪ ይኽፈት፣ ናይ CPUን RAMን መለክዒታት ንናይ ጸወታ ጠለባታት መገለጺ ምትካኽ የብሎምን።
 
 ሰሌዳታት ናይ Synix ህሉው ዳግም ምጅማርን ምክልኻልን ቅጥያታት ይኽፈት። ዝደለኻዮ መዓልታት፣ ሰዓት፣ ኣካይዳ ተፃዋቲ ምጽባይ፣ ምትሕልላፍ፣ ከምኡ'ውን ምምሕያሽ ኣማራጺታት ምረጽ። እቲ ናይ ስራሕ ቦታ ካልኣይ መርሃ ግብሪ ኣይፈጥርን ወይ መርሃ ግብሪካ ብገዛእ ርእሱ ኣይቅይርን እዩ።</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
 
-1. "ServerConfig.json" ንምፍጣር ነቲ ሰርቨር ሓንሳእ ስጉም፡ ድሕሪኡ ድማ ጠጠው በሎ።
+1. ኣብ 'SFS2X\config\server.xml' ኣብ መዕርፎታት TCP ን UDP ን መርመራ ግበር።
 
-2. ንስርዓታት ዓሌትን ዓይነታት ደሴታትን ንምግላጽ ናይ JSON ፋይል ዘዘኻኽሩ።
+2. Synix ነቲ ዝተኣከበ Java ሰርቨር ብ 'SFS2X\oor-server.bat' ይጅምር።
 
 3. ወግዓዊ ሰነድ: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hyper-V ወይ ሃርድዌር ቨርቹዋላይዜሽን ዘድልዮ ስር�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>ንዚ ናይ ሰርቨር ስሪት እዚ ተኳሃኒ Metamod:Source ከምኡ'ውን SourceMod build የድሊ። compileed .smx plugins in synergy/addons/sourcemod/plugins ይግበሩ፣ ተርጐምቲ፡ ጋሜዳታታትን ቅልውላውን ሰነዳዊ ኣቃሑፋቶም ይዕቀቡ።</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>እቲ ገንቢ ናይ multiplayer mod supportን ናይ mod managerን ሰነዳት የቕርብ። ናይ Build 41ን ናይ Build 42 ሞድስን ተለዋዋጢ ኣይኮኑን። መለለዪ ሞድ፣ ምውሳናት፣ ቅደም ተከተል ጭነት ከምኡ'ውን ውሱን ሰርቨር ምስ ዝተቐመጠ ሕንጸት ክመሳሰል ኣለዎ። ንዓለም ቅድሚ ምቕያር፡ ነቲ ዘይምዕሩይ መጠንቀቕታታት ኣስተንትነሉ።</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ክሪቲካዊ ውጥን ይሓትት፡
 
 1. ነቲ ሰርቨር ምሉእ ብምሉእ ንፈለማ እዋን ንምጅማር፡ ጠጠው ኣቢልካ፡ ደሓር ድማ ኣቀማምጣ ሰርቨርካ ምጥንኻር!
 
-2. "Game.ini" ንናይ ዓውዲ ሕግታት ንምፍጣርን ውሑስ መትረብ ምቁጽጻር ንምርግጋጽን ኪቕየር።
+2. 'DedicatedServerConfig.cfg' ክግምግሙ፡ ቅድሚ ምሕደራ ድማ እቲ ናይ ቅድመ-ትእዛዝ ቁልፍ ቃል ክቕይሩ።
 
 3. ወግዓዊ ሰነድ: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>ናይ ሰርቨር ሞድ ፓኬጅታት</value></data>
@@ -14401,4 +14402,92 @@ Synix ክፉት ወይ ውሑድ ግበሮ። ስቕ ዝበለ ምትእስሳ�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>ናይ ርሑቕ ኣቀራርባ ምትእስሳር ኣይሓልፍን። ናይ ርሑቕ ኣቀራርባ ምስ እትጥቀም ነቲ ሓድሽ ኮምፕዩተር ምስ መለያኻ ኣብ manager.synix.info ድሕሪ ምምላስ Synix ትኣሳሰር።</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>ደገፍ ናይ ኣገልጋሊ ሞድስ ኣብዚ ስሪት ኣይተረጋገጸን። ቅድሚ ኣቃፊዕካ ምምራጽካ ናይ ሞድ ደራሲ ናይ ውፉይ ሰርቨር መምርሒታት ኣረጋግጽ።</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>ሞድ ፓኬጅታት Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ተኳሃኒ ፋይላት .pak ብቐጥታ ኣብቲ mods ኣቃውማ ናይ'ቲ ዝተመደበ ኣገልጋሊ ኣንብቦ። ፍሉይ ናይ ፋይል ስማት ተጠቐመሉ ከምኡ'ውን ነቲ ሰርቨርን ተፃዋቲን ኣብ ተኳሃኒ ስሪታት ክሰርሑ።</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>ምስ Metamod ን CounterStrikeSharp ን ተሰማሚዑ ዝጸንሐ ኣሰራርሓታት ኣብ ትሕቲ game/csgo/addons ክተኣታተወሉ ይግባእ። ንተወሳሲታትን ዳግም ምጅማር ኣገልጋሊን ናይ ፕለጊን ደራሲ መምርሒታት ክትስዕብ።</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>ናይ ሰርቨር ምምሕያሽ ፓኬጅታት</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>ነቲ ናይ መቐመጢ ኣቃውማታት ዋና ዳይረክቶሪ --mods-dir ብምውስን ናይ መቐምጢ መቐመጺ IDታት ናብ --enable-mods ብምውሳድ። ቅድሚ ምትእኽኻብ ምትእኽካብ ምትእክኻብ ድሕነት መርምር።</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>እቲ መሳርሒ Steam ብቐጥታ AceSquaredDedicated.exe ይጅምር። ቅድሚ ምትእስሳር ምትእስያር ናይ ባዕሉ ኣዳሌታት ኣገልጋሊ ክግምግም።</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>እቲ ናይ ፈለማ ልዕልና Server Config.ini ይፈጥር። ነቲ ሰርቨር ነቲ ተለፎን ንምቕያር ደው ኣቢልካ ኣብኡ ንምእታው ቅንብራት ግበር። ነቲ ኮንሶል ኮድካ መርምሮ።</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>ቅድሚ ምጅማር ነቲ ዝተዋህበ StartServer.bat ን ኣሰራርሓ ኣገልጋሊኻን ኣስተንትነሉ። እቲ ላንቸር ነቲ ወሃቢ ህትመት ናይ ኦንላይን ኣገልግሎቱ ኣሰናዳኢታት ይጭፍልቕ።</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Assetto Corsa EVO ዝህልዎ ሕሳብ ኣግሂድዎ። ነቲ ዝተዋህበ ናይ ሰርቨር ላንቸር ተጠቒምካ ትራክታት፣ መካይን፣ ኣሰራርሓታት ኔትወርክን ስርዓታት ኣኼባን ንምምራጽ። ኣብ ላንቸር ናይ ምጅማርን ምቁራጽን ኣኼባታት።</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>ገምጋም AstroColony\Saved\Config\WindowsServer\ServerSettings.ini ቅድሚ ኣስተናጋጅ፡ ነቲ መወከሲ፣ ዓቕምን ኣማሓዳሪ Steam መወከስን ኣዋቅር።</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ቅድሚ ምጅማር ነቲ ምስ ናይ ኣገልጋሊ ፋይላት ዝተሓሓዝ ናይ ተሓታትነት መግለጺ ኣንብብ። ተጻወቲ ቅድሚ ምቕራብካ ኣቀማምጣ ኣገልጋሊ ኣስተንትኖ ግበር።</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ንምትሕልላፍ ተኽእሎታትን መርበብ ሓበሬታን ንገዛእ ኣዳናጺታት እቲ ውፉይ ሰርቨር ተጠቐም። ዝርዝራት ምትእስሳር ንምርካብ ነቲ ኮንሶል መርምር።</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>ስምን መግለጺን ኣገልጋሊ ንምርካብ Birthright\Saved\Config\WindowsServer\Game.ini ክግምግም። እቲ ሰርቨር ነቲ ናይ መርበብ ቅጥያታቱ ይቈጻጸሮ።</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>ድሕሪ ቀዳማይ ምጅማር፡ ነቲ ኣገልጋሊ ደው ኣቢልካ፡ ኣስተዳደርታትን ኣቀማምጣ ዓለምን ኣብ BRICK_2\Saved\BrickServer.json ኣሰናድኣ። SERVER_SETTINGS.txt ኣብ ተመሳሳሊ ኣቃውማ ኣስተንትነሉ።</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>ኣብ መለያ Brickadia ኻ ውፉይ ኣገልጋሊ ኣስተናጋጅ ትኮን ትፈጥር። ብሕታዊ ግበርን ንነፍሲ ወከፍ ኣጋጣሚ ፍሉይ ምልክት ግበርን።</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ቅዳሕ ServerSettingsExample.ini ክሳብ CURE2\Saved\Config\WindowsServer\ServerSettings.ini እንተድኣ ዘይህሉ ናይ ካርታ ምቅይያር፣ ቦታት ከምኡ'ውን ነባሪ ዝሕድሶታት ኣስተንትነሉ።</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>እዚ መገለጺ እዚ ህዝባዊ CS2 ኣገልጋሊ ይሕዝ። ንሙሉእ App 730 ናይ ምውራድ ቦታ ሃቡ፡ ነዚ instance'ዚ ድማ ፍሉይ Steam Game Server Login Token ፍጠር። ነቲ ምልክት ብሕታዊ ግበረሉ።</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>እቲ CryoFall ዝጠልቦ ናይ 64-bit .NET 6 ናይ ስራሕ ግዜ ኣጽኒዕዎ። Data\SettingsServer.xml ድሕሪ እቲ ናይ ፈለማ ምፍጣር ኣዋቅር።</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ተክኣል፡ ቅድሚ ምውዳቕ ድማ ነቲ ዝተዋህበ start.bat ኣስተንትነሉ። npm install ተጀሚሩ npm start ዝስዕብ ኮይኑ፡ ኣብ መውጽኢ ናይ ትእዛዝ መስኮት ይኽፈት። ቅድሚ ምቕማጥ settings.json ኣሰናድእ።</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ተጻወቲ ቅድሚ ምቕራቦም፡ ነቲ ውፉይ ኣገልጋሊ ውህደት ኣረጋግጽ። እቲ ነባሪ ምትእስሳር UDP 7777 ን 7778 ን ይጥቀም።</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ቅድሚ ኣስተናጋጅካ ናይ ኣገልጋሊ መንነት፣ ዞባን ዝተኣከቡ ኣቀማምጣትን ኣስተንትነሉ። እንተድኣ ብዙሕ ኣጋጣሚታት ኣስተናግድ እንተድኣ ኮይንካ ናይ ኣገልጋሊ መንነት ቀይር።</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>ነቲ ዝወሃበ Start Dedicated Server.bat ክግምግሞ፡ ቅድሚ ምጥቃሙ ድማ ንትውድባታት ምውዳቕኡ ክምዝገብ። ኣብ ናይ Synix ናይ ምጅማር ክርክር ናይ መስመር ኣገልግሎት ክእለታት ኣይትውሃቦ።</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt ኣስተንትነሉን ነቲ ዝተዋህበ ኣብነት ብምጥቃም ኣገልጋሊ ኣዋቅርን። እቲ ጸወታ ናይ ገዛእ ርእሱ ናይ መርበብ ቅጥያታት ይምራሕ።</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ኣብ ServerData ዓለምን Synix ዓለምን ይጥቀም። ነቲ ሰርቨር ንተጻወቲ ቅድሚ ምኽፋቱ፡ ServerData\appsettings.json ን ኣቀማምጣ ዓለም ServerData\Worlds\Synix ን ኣስተንትነሉ።</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>ኣብ README.md ዝተገልጸ ኣቀማምጣ ሰርቨርን ዝተሰርሐ ኩነታት API ን ክግምግም። እቲ ናይ ኩነታት ናይ መወዳእታ ነጥቢ ብደረት ፖርት 3000 ይጥቀም።</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ንተወፈየ GrappleServer ምስ ምዝገባ ይጅምር። ንምእታውን መርበብ ሓበሬታ ንምፍጣርን ናይ ኣገልጋሊ ኣዳሌታታት ይጥቀም።</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>እቲ ናይ Steam ቅድመ ቅዋም Dropzone ኣብ Wetlands ይጅምር። ነቲ ዝተዋህበ ሰነድ ኣገልጋሊ ብምጥቃም ነቲ ናይ ጸወታ ኣገባብ፣ ናይ ቦት ቆጸራን ምትእስሳር ቅጥያታትን ክትግምግም።</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>ቅድሚ ምጅማር፡ ServerConfig.ini ኣስተንትነሉ። Synix ነቲ ዝወሃቦ ውህደት ዝምልከት ServerMap ይጅምር።</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ንጨዋታ፡ Steam ን ናይ ጠለባት ፖርታትን ከም መረዳእታ ጌርካ ተጠቐም። ቅድሚ ኣስተናጋጅካ ናይ ገዛእ ርእስኻ ኣዳሌታት ኣገልጋሊ ኣርትዕ።</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>እቲ ናይ ፈለማ ልዕልና server.yaml ይፈጥር። ቅድሚ እቲ ፋይል ምስግጋር ነቲ ሰርቨር ደው በሎ። server.example.yaml ከም መወከሲ ተጠቒምካ ናይ ተኽእሎታት ምቅጻልን ኣሰራርሓታት መርበብን ኣስተንትኖ ግበር።</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Gang Beasts ዝህልዎ ሕሳብ ኣግሂድዎ። ቅድሚ ናይ ኣስተናጋጅ ኣወሃህባ፡ ነቲ ስም፡ ፖርት፡ ፓስወርድን ህዝባዊ ርኢቶን ኣብ ዝተዋህበ ናይ ሰርቨር መትከሊ ኣመልኪቱ።</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>እዚ መገለጺ እዚ ነቲ ዝተኣሳሰረ GoldSrc ሰርቨር ምስ zamnhlmp ሞድ ይጅምር። ቅድሚ ኣባይቲ ምምሕዳር ነቲ ሞድ ኣዳሌትን ዝተቐመጠ ካርታታትን ኣረጋግጽ።</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Industrial Legion ዝህልዎ ሕሳብ ኣግሂድዎ። Synix፡ Warfare4Server ምስ መርበብ መዝገብ Steam ይጅምር። ንምእታውን መርበብን ንምምዝጋብ፡ ነቲ ዝተመደበ ኣገልጋሊ ኣዳሌታት ተጠቐም።</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ሓንሳብ ምጅማር፣ ነቲ ኣገልጋሊ ደው ምባል፣ ድሕሪኡ ድማ InfiniteRails_Data\config.txt ምምዝጋብ። ሓደ ባዶ whitelist.txt ንኹሉ ሰብ ክቀላቐል ይፈቅድ።</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>እዚ ድማ ካርታ EpicCity ይጅምር። ቅድሚ ምስ ኣገልጋሊኻ ምክፋል፡ ነቲ ናይ ምስማዕ ፖርት፡ ናይ ተጻዋታይ ገደብ ከምኡ'ውን ናይ ኣገልጋሊ ስም ኣስተንትነሉ።</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json ምስ ናይ ባንድ ሰርቨር ማኔጀር ወይ ድማ ሰርቨር s --init-config ኣማራጺ ክፈጥር። ቅድሚ ምጅማር ነቲ ውህደት ጠመት። ኣብ ኣጀማምራ ኣጀንዳታት ናይ ኣገልግሎታት ዳይረክቶሪ ክእለታት ኣይትውሃቦ።</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>ነቲ ኣብ ትሕቲ Setup Instructions ዘሎ መምርሒ ምውሳድ ተኸታተሊ፡ ቅድሚ ምቕማጥ ድማ JsonData\ServerInfo.json ኣስተንትኖ ግበር። ን Windows ህንጸት ዘድሊ ብቕዓታት .NET መርምር።</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>ገምጋም KoA\Saved\Config\WindowsServer\GameExample.ini ቅድሚ ኣስተናጋጅ፡ ስም ኣኼባ፡ ስምን ናይ ውልቀ-መሓልፎን ኣብ Game.ini ኣዳሉ።</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Legends of Aria Eternal ዝህልዎ ሕሳብ ኣግሂድዎ። ነቲ ክፋልካ ኣብ'ቲ ወፍሪ ሰርቨር ላንቸር ኣዋቅር። ነቲ ፈነወ ንምጅማርን ንምቁራጽን ነቲ ፈነዋ ተጠቐም።</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ወይ server.drift-example.cfg ናብ server.cfg ኮፒ ብምግባር ቅድሚ ምጅማሩ ኣርትዑ። እቲ ሰርቨር ናይ Steam ሪሌ ይጥቀም፡ ናይ ፖርት ምምላስ ኣየድልን።</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>እቲ ዝተዋህበ DeathMatch ቅድመ ቅዋም DM-Mars ን ዳይሬክቶሪ ኮንፊግረሽን DedicatedServer2 ን ይጥቀም። ቅድሚ ምጅማር ነቲ Steam ን ናይ ጸወታ ፖርታትን ኣስተንትነሉ።</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>እዚ መገለጺ እዚ ናይ ምትሕብባር ኣገባብ የድልዮ እዩ። README_SERVER.txt ን DirectPlay ከምኡ'ውን ሓደ ግዜ AllSrv ምዝገባ ኣብ መስተጋብራዊ ኣገባብ ተኸታተሉ። ፈለማ ዝኾነ Allegiance Windows ኣገልግሎት ደው በል። Synix ነቲ ኣገልግሎት ኣይሰርሕን ወይ ኣይምራሕን እዩ።</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>እዚ ነቲ 4v4 Hunt ቅድመ ቅዋም ኣብ Mansion ይጅምር። ነቲ ዝተዋህቦ start_server.bat ምስ እትቕይር ናይ ምፍጣር ኣማራጺታት ናይ ዞባን ናይ ጸወታን ሕግታት ክትግምግሞ።</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>እቲ ርእሲ ዘይብሉ ሰርቨር ብነባሪ መገዲ ካብ'ቲ ዝወሃቦ Dedicated Server.bat ዝተባህለ ወደብ ይጥቀም። ቅድሚ ኣስተናጋጅካ ኣቀማምጣ ኣገልጋሊ ኣስተንትነሉ።</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ነቲ Windows ሰርቨር ኣብ ኣልፋ ዳውንሎድ ይጥቀም። ነቲ ናይ ኣገልጋሊ ውፅኢት ኣስተንትነሉ ቅድሚ ምቅጻል ዝኾነ ኣድላይ ናይ ድሕረ-መቐጸልታ ውፅኢት ድማ ኣጠናኺሩ።</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Operation Valor ዝህልዎ ሕሳብ ኣግሂድዎ። ነቲ ሰርቨር በቲ ዝህቦ ቅንብሮታት ኣሰናድኦ። ተጻወቲ ንምትእስሳር ቅድሚ ምፍቃዶም ነቲ ዝተመረጸ ኣገባብ ጸወታን ኣሰራርሓ ኔትወርክን ክግምግሙ ይኽእሉ።</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>ገምጋም SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini ንዝተደገፈ ኣሰራርሓታት Outerstellar_ServerOverrides_Help.txt ተወከስ።</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Over The Top: WWI ዝህልዎ ሕሳብ ኣግሂድዎ። ServerInfo.ini ን ServerConfiguration.ini ን ኣብ ናይ ኣገልጋሊ ፋይላት ኣስተንትነሉ። ቅድሚ ምጅማር ናይ መርበብ ቅጥዒታት ኣሰናድኣሉ ከምኡ'ውን ኣብኡ ክኣትዉ ይኽእሉ።</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Past Fate ዝህልዎ ሕሳብ ኣግሂድዎ። ቅድሚ ኣስተናጋጅ፡ ነቲ ውፉይ ኣገልጋሊ ኣሰናዳኣትን ውህደትን መርምሮ። እቲ ናይ Windows ናይ ምፍጣር ትእዛዝ ካብ መሳርሒ ሰርቨር Steam ዝመጸ እዩ።</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ነቲ ኣብ StartServer.bat ዝተጠቐሰ ባይናሪ Windows ፈነወ። ድሕሪ እቲ ናይ ፈለማ ፈተነ RemSurvival\Saved\Config\WindowsServer ክግምግም።</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>ፈለማ Renown_Combat\Saved\Config\WindowsServer\Engine.ini ምስ ኣሰራርሓታት ወፍሪ ሰራሕተኛ EpicOnlineServices ተዳልዩ። ነዘን እሴታት እዚአን ብሕታዊ ግበር። ነቲ ዝተፈለየ ነጸብራቕን ፖርትታት RCON ን መርምር።</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>ናይ x64 .NET 8 ናይ ስራሕ ግዜ ኣበርክት። ኣብ config.json፡ AutoStartWorldName ናብ ህሉው ዓለም ኣሰናድኦ ወይ AutoCreateAndLoadWorld ኣሰናድሮ። ቅድሚ ዓለም ምቕያር፡ ምትሕብባር ግበር።</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ነቲ ብዘይ ርእሲ ዘሎ ኣገልጋሊ ይጅምር። ኣድራሻኡ ቅድሚ ምዝርጋሕካ ነቲ ናይ ጸወታ ኣሰናዳኢት ጠውቕ።</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>ነቲ ክፍለ ግዜ ንምምዝጋብ እቲ ዝተዋህበ ናይ ሰርቨር ላንቸር ተጠቐመሉ ከምኡ'ውን ነቲ ሰርቨር ንምጅማር። ቅድሚ ምዕጻው እቲ ኣኼባ ኣብ ላንቸር ደው በሎ።</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ቅድሚ ምጅማር server.cfg ኣርትዕ። ናይ ኣገልጋሊ ገደብ Readme-Server.txt ን ናይ ጸወታ ቅጥዒታት ኣብ ትሕቲ ServerConfig ዘሎ ፋይላትን መርምር።</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ቅድሚ ምቕራብ SERVER_HOSTING_AGREEMENT.txt ኣንብብ። እቲ ውፉይ ኣገልጋሊ ነቲ መሰረታዊ ጸወታ Steam ID ይጥቀመሉ እዩ።</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ብቐጥታ dedicated_server.exe ይጅምር። ዝርዝራት ምትእስሳር ቅድሚ ምዝርጋሕ፡ ነቲ ናይ ኣገልጋሊ ኮንሶልን ናይ ጸወታ ኣሰናዳኣትን ኣስተንትነሉ።</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>እቲ ኣገልጋሊ ኣብ ናይ ማሕበረሰብ ኣገባብ ይጅምር። ነቲ ክትገብሮ ትሓስብሉ እዋን፡ ነቲ game_server_config JSON ኣብ Bin.Release.Dedicated ዘሎ ፋይላት ኣስተንትነሉ።</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>ነቲ ናይ ሰርቨር ውህደትን ቦታን ድሕሪ እቲ ናይ ፈለማ ምጅማር ከተጽንዕ። ውጫዊ ውሂብ ኣብ ወጻኢ ናይቲ ናይ መትረብ ዳይረክቶሪ እንተ ኾይኑ ብናጻ ምትሕልላፍ።</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>ቅድሚ ምቕናዕካ ነቲ serverconfig.txt ተካኢልካዮ ኣስተንትነሉ። ነቲ ጸወታ፣ ናይ ፋይል ምስግጋር ከምኡ'ውን ኣብቲ ፋይል ዘሎ ፖርትታት ሕቶ Steam መርምር።</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>እቲ ቀዳማይ ምጅማር Configs\WorldConfig.ini ይፈጥር። ነቲ ኣገልጋሊ ደው ኣቢልካ ነቲ ፋይል ቅድሚ ምቅላስካ ምጽባይ።</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Starbound ዝህልዎ ሕሳብ ኣግሂድዎ። ሓደ ግዜ ጀሚርካ ደው በል፡ ድሕሪኡ ድማ storage\starbound_server.config ኣስተንትነሉ። ቅድሚ እቲ ኣገልጋሊ ምዝርጋሕ ናይ ምብጻሕ ገደብ ከምኡ'ውን ናይ ተጻወቲ መለያታት ኣብኡ ኣንብብ።</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ኣብ ቀዳማይ ምጅማር ብደረት ዓለም ይፈጥር። ነቲ ናይ ምትእስሳር ትስእሊ ምስ'ቲ ካብ ኮንሶል ኣገልጋሊ ዝተኣሳሰር ምስክር ወረቐት ተጠቐም። ኣብቲ ናይ ምጅማር ኣማራጺታት እንተተኣታተወ፡ ናይ ምትእስሳር ፓስወርድ ናይ ከባቢ ተጠቀምቲ ክርእይዎ ይኽእሉ።</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>እቲ ዘቕረብዎ launch.bat ንሰርቨር ሞድ ከምኡ'ውን ናይ ጸወታ ሞድ ዝምልከት እዩ። ኣብ መስኮት ኣገልጋሊ ዘሎ ክልቲኡ ጠቕላላታት ምምላእ። እቲ ኣገልጋሊ ምስ ወጸ እቲ መስኮት ተዓጽዎ።</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>options.ini ኣብ Community-Server-Build ክግምገም እዩ። እቲ ዝተዋህበ ሰርቨር ኣብ TCP ፖርት 58778 ይስማዕ። ዝርዝራት ምትእስሳር ምስ እሙናት ተጻወቲ ጥራይ ይካፈሉ።</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ቅድሚ ምጅማር፡ ኣብ settings.json ዘሎ ኣቀማምጣ ዓለም ኣስተንትነሉ። Synix ስም ኣገልጋሊ፣ መሓልፎ ቃል፣ ፖርት ወይ ገደብ ተጻዋታይ ክትቅይር ከለኻ ዝተቐመጠ ኣቀማምጣ ዓለም ይሕልወካ።</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ነቲ ዞባ በቲ ዝተዋህበ መሳርሒታት ኣገልጋሊ ብምጥቃም ኣዋቅር። ነቲ ዞባ ቅድሚ ምፍጣር፡ ኣቀማምጣ ኣቀራርባን ድልየታት ኔትወርክን ክግምግም።</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ሓደ ግዜ ተጀሚርካ፡ ድሕሪኡ ደው በል። Saved\Config\WindowsServer\Game.ini ንምድላው SNM2020\Content\Docs\Dedicated-Server-README.txt ስዓብ። መንበሪ መንበሪ Steam ኣዳሊእካ ዝተፈቕደ ስም ኣገልጋሊ ተጠቐመሉ።</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ቅድሚ ኣባይቲ ምውሳድ ኣብ dedicated_server_config.json ናይ ምትሕልላፍ ቦታን ካርታን ሕረጽ። ነቲ ናይ ምትሕብባርን ናይ ፕላኔትን ኣቀማምጣ ኣብ dedicated_server_attributes.txt ኣስተንትነሉ።</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>ድሕሪ እቲ ቀዳማይ ምጅማር ነቲ ሰርቨር ኣማራጺታትን መገድን ኣስተንትነሉ። እቲ Steam መሳርሒ ነቲ Windows ሰርቨር ኣብ ትሕቲ TheBus\Binaries\Win64 ይጅምር።</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>እቲ ናይ ቅድመ-ትእዛዝ ርኢቶ LAN እዩ። server.cfg ድሕሪ እቲ ፈለማ ምስራሕ ክግምግሞን ቅድሚ ናይ ኢንተርነት ተፃወቲ ክፈቕደሉ ናይ ምስሊ መግለጺ ክቐውምን።</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>እቲ ዝተኣከበ Windows ላንቸር PowerShell የድልዮ እዩ። README.en.md ክግምግሞን ቅድሚ ኣባይቲ ምህናጽ ነቲ ከባቢ ክጣየሾን ኣለዎ። እቲ ፋይል example.env ናይ መረዳእታ ጥራይ እዩ።</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ነቲ ዝተመደበ ኣገልጋሊ ምስ ኣገልጋሊ Steam ን ኣማራጺታት መዝገብን ይጅምር። ዝርዝራት ምትእስሳርካ ንምፍላጥ ነቲ ናይ ኣገልጋሊ መዝገብ ኣስተንትነሉ።</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ነቲ ዝተኣሳሰረ TTT ሞድ ኣብ ሞድ ኮንሶል ይጅምር። ቅድሚ ኣዳራሽ፡ ttt\server.cfg ን ናይ ካርታ ዑደትን ኣስተንትነሉ።</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ቅድሚ ምቕናብ README_server.txt ኣስተንትነሉ። ናይ ሕቶ ወደብ = ናይ ጸወታ ፖርት + 1. ንኽልቲኦም ንነፍሲወከፍ ኣጋጣሚታት ነጻ ይሃብ።</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>ናብ Steam ብምእታው፡ Ultimate Poker ዝህልዎ ሕሳብ ኣግሂድዎ። ኣብ UP Server ኣብ ኣቀማምጣ ጠረጴዛኻን ኣቀማማምጣ ተለዊጥካ። ተጻወትቲ ቅድሚ ምቕራቦም ኣብ መስኮቱ ዘሎ ዝርዝራት ምትእስሳር ኣረጋግጽ።</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>ኣብ መንጎ ዳግም ምጅማር ሓደ ዓይነት ናይ ምትሕልላፍ መገዲን ስክሪፕትን ሓልዎ። ነቲ README ን Steam ዳግመ-ምፍጣር ዘድሊ ብቕዓታት ክግምግም። ትራፊክ ጸወታ Steam ተለፎን ይጥቀም።</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>ድሕሪ እቲ ፈለማ ምፍጣር ነቲ ናይ ኣገልጋሊ መዝገብን ኣሰራርሓ ጸወታን ኣስተንትነሉ። ኣብ ናይ ጸወታ ታት ናይ ኣገልጋሊ ፋይላት ኣቀራርባ።</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>እዚ መገለጺ እዚ ነቲ Windows Vengeance Reboot ካብ መሳርሒ ውፉይ ሰርቨር ዝጥቀም እዩ። ቅድሚ ኣስተናጋጅካ ቅጥያታት ኣገልጋሊ ኣስተንትነሉ።</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt ኣርትዑን ቅድሚ ምቕራብ manual.txt ኣስተንትነሉ። ነባሪ Steam ናይ ምትእትታው ቅድመ ቅዋም ንቦታት የኽእሎ እዩ።</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ነቲ ዝተቐመጠ ፋይላት serverprefs ኣስተንትነሉ ኣብ ኣገልጋሊ ኮንሶል ዘሎ ዓለም ሕረጽ። ንቀጻሊ ምጅማራት ተመሳሳሊ ኣወዳድባ ኣገልጋሊ ተጠቐም።</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>ቅድሚ ኣብ Synix ምጅማሩ ነቲ ዝወሃበ WildOmissionServerConfigurator.exe ተጠቐመሉ።</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ንዓለም ንምምራጽን ንምምጣንን ነቲ ተወፋይነት ዘለዎ መስኮት ሰርቨር ተጠቐም። ቅድሚ ምዝርጋሕካ ነቲ ዝተመረጸ ዓለም ናይ መርበብ ኣሰናዳኢት ኣረጋግጽ።</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ቅድሚ ዝርዝራት ምትእስሳርካ ነቲ Zector7Server ዝህቦ ኣማራጺታትን ኣማራጺታት ምብጻሕ።</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>እዚ ናይ GoldSrc ሕታም እዩ። ቅድሚ ምጅማር zp\server.cfg ክግምግሙ፡ ኣብ ትሕቲ zp\maps ዝተቐመጡ ካርታታት ድማ ክጥቀሙ ኣለዎም።</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ገምጋም ZSGO\Content\DedicatedServer\ServerConfig.json ንጨዋታ ዝተፈላለዩ እሴታትን Steam ናይ ሕቶ ፖርታትን ተጠቐም።</value></data>
 </root>

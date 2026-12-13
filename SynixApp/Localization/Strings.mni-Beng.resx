@@ -6034,6 +6034,7 @@ Synix অমুক হন্না হাংবা ঙমদ্রবদি, অ
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam লোগইন অসি কেন্সেল তৌখি, থুগাইখি, নৎত্রগা ওথেন্টিফিকেৎ তৌরবা ইনস্তোলেসন অদু য়েংশিনবা ঙমখিদে।</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা {0} দা সাইন ইন তৌবীয়ু।</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam অশোয়বা: AppID ফংদ্রে, সবস্ক্রিপসন অমত্তা লৈতে, নত্ত্রগা SteamCMDনা অশোয়বা রিপোর্ট তৌখি।</value>
   </data>
@@ -11896,11 +11897,11 @@ Synixনা ইন্ত্রি অদু শেমদোকপা নত্�
 প্লেয়রশিংনা শরুক য়াবা ঙমদ্রবদি
 ইদিসন, গেম/লোদর ভর্সনশিং, মথৌ তাবা মোদশিং অমসুং খনগৎলিবা ইদিসন অদুগী ফেক্ট পোর্ত/প্রোটোকল য়েংশিনবা। অঙনবা মতমদা থাদোকপা পাম্বৈ অমা ফংনবগীদমক্তা, এগ্রীমেন্ত, রানটাইম, মেমোরি, নত্ত্রগা দিপেন্দেন্সী ত্রোলশীংগীদমক গেম লোগ অদু য়েংশিনু।</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON সর্ভরদা game.mods GUID এন্ত্রিশিং শিজিন্নবা। লোকেল -addons/-addonsDir তেস্ত তৌবা হায়বসি তোঙানবা হোস্টিং মোদ অমনি, Steam ৱার্কশপ আই.দি. ইনস্তোল তৌবা নত্তে।</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
 
 1. সেভর অদু অহানবা হৌদোকপদা মপুং ফানা হৌদোকপা, মদু থিংজিনবা, অমসুং মসিগী মতুংদা অদোমগী সেভর সেতিংশিং অদু কনফিগার তৌবা!
 
-2. রেজিমেন্তকী ওপশনশিং, গেম মোদশিং অমসুং এদমিনিস্ত্রেসন আই.দি.শিং ওনলাইন তৌনবা 'serverConfig_Core.txt' শেমদোকপা।
+2. রেজিমেন্তকী ওপশনশিং, গেম মোদশিং অমসুং এদমিনিস্ত্রেসন আই.দি.শিং ওনলাইন তৌনবা 'serverconfig_default.txt' শেমদোকপা।
 
 3. ওফিসিএল দোক্যুমেন্তেশন: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synixনা "{0}" য়াওবা হীরম অমা ফংখিদে।
@@ -11910,13 +11911,13 @@ Synixনা ইন্ত্রি অদু শেমদোকপা নত্�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>আর্টিকেল</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ওপশনশিং অমসুং এক্সতর্ন স্ক্রিপ্টশিং হৌদোকপা</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>মথৌ তাদে</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
 
-1. 'Settings.xml' পুথোক্নবা সার্ভর অদু হন্না হৌদোকপা, অমসুং মদুগী মতুংদা থিংদোকপা.
+1. CryoFall গীদমক 64-bit .NET 6 রানটাইম ইনস্তোল তৌ, সার্ভর অসি অমরোমদা হৌদোকপা, অমসুং মদুগী মতুংদা মদু থিংদোকপা।
 
-2. গেম সর্ভরগী রুলশিং অমসুং প্রোতেক্সন ভেল্যুশিং কাস্তমাইজ তৌনবগীদমক্তা XML দোক্যুমেন্ত অদু শেমদোকপা।
+2. সর্বর অমসুং মসিগী ওপরেতরশিং কনফিগার তৌনবগীদমক্তা 'Data\SettingsServer.xml' শেমদোকপা।
 
-3. ওফিসিএল দোক্যুমেন্তেশন: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ওফিসিএল দোক্যুমেন্তেশন: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix ইঞ্জিননা রিপোর্ট তৌরিবা হৌজিক্কী ফিভম</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
 
@@ -12133,11 +12134,11 @@ Modrinth দাউনলোদশিং অসি হেশ-চেক তৌই�
 দাইগ্নোস্তিক্সনা শেংদোকপা Java, মেমোরি, দিপেন্দেন্সী, পোর্ত, মালেম, অমসুং টিক-টাইমগী খুদোংচাবশিংগী হৌজিত্তি থোকখিবা লোগ অমসুং ক্রাশ রিপোর্তকী ৱারোলশিং য়েংবা ঙমহল্লি। শকখঙবা মওং অমত্তা সেভর অসি হকচাং ফনা লৈরে হায়বগী প্রমান নত্তে। পর্ফোমেন্সনা রিসোর্স মনিটর অদু হাংদোকই; CPU অমসুং RAMগী চাংয়েংশিং অসি শান্নবগী মওং-মতৌগী প্রোফাইলিংগী মহুৎ শিন্দোকপা নত্তে।
 
 সেদ্যুলসনা Synixগী লৈরিবা রিস্তার্ট অমসুং মেন্টেনমেন্ত সেটিংশিং হাংদোকই। পামজবা নুমিৎশিং, মতম, প্লেয়র-অপেন্দ তৌবগী লমচৎ-শাজৎ, বেক-অপ অমসুং আপদেত তৌবা ওপশনশিং খনবীয়ু, মদুগী মতুংদা রিভিয়ু অমসুং সেভ তৌ। ৱার্কস্পেস অসিনা অনিশুবা সেদ্যুলর অমা শেমদে নত্রগা অদোমগী সেদ্যুল অদু ওতোমেতিক ওইনা হোংদে।</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
 
-1. 'ServerConfig.json' পুথোক্নবা সার্ভর অসি অমুক্তা চত্থোকপা, অমসুং মদুগী মতুংদা থিংদোকপা।
+1. TCP অমসুং UDP পোর্টশিং 'SFS2X\config\server.xml'দা য়েংশিনবা।
 
-2. ক্লান রুলশিং অমসুং আইলেন্দগী মখলশিং শন্দোক্নবা JSON ফাইল অদু শেংদোকপা।
+2. Synix না 'SFS2X\oor-server.bat'গী খুত্থাংদা বেন্দেল Java সর্ভর হৌদোকই।
 
 3. ওফিসিএল দোক্যুমেন্তেশন: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Javaগীদমক, Synixগী সেলেক্তরশীংদ�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>সার্ভরগী ভর্সন অসিগীদমক মেটামোদ:সোর্স অমসুং সোর্সমোদ বিল্দ কম্পিতিবল অমা মথৌ তাই। কম্পাইল তৌরবা .smx প্লাগইনশিং অসি সিনর্জী/এদ-অনশীং/সোর্স মোদ/প্লাগইনশীংদা চৎলি; অহোংবা, গেমেদাটা অমসুং এক্সতেন্সনশিং অসি মখোয়গী দোকুমেন্ত তৌরবা ফোল্দরশিং অদু ঙাকই।</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory মোদ লোদর সর্ভার মোদশিং</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>দিভেলপারনা মাল্টিপ্লেয়র মোদ সপোর্ট অমসুং মোদ মেনেজর অমা দোক্যুমেন্ত তৌই। বিল্ড 41 অমসুং বিল্ড 42 মোদশিং অসি শিনবা য়াদে; মোদ আইদেন্তিফেক্টরশিং, দিপেন্দেন্সীশিং, লোড ওর্দর অমসুং দেদিএটেদ-সার্ভর সেট-অপ অসি ইনস্তোল তৌরবা বিল্দ অদুগা মান্নগদবনি। অহোংবা পুরকদ্রিঙৈ মমাংদা অস্থিরবা পাউজেলশিং য়েংশিনবিয়ু।</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ক্রিতিকেল সেটআপ মথৌ তাই:
 
 1. সেভর অদু অহানবা হৌদোকপদা মপুং ফানা হৌদোকপা, মদু থিংজিনবা, অমসুং মসিগী মতুংদা অদোমগী সেভর সেতিংশিং অদু কনফিগার তৌবা!
 
-2. সেক্তরগী নিয়মশিং শেমগৎনবা অমসুং এক্সেস কন্ত্রোল ঙাকথোক্নবা "Game.ini" শেমদোকপা।
+2. 'DedicatedServerConfig.cfg' য়েংশিনবা অমসুং হোস্ত তৌদ্রিঙৈদা দিফল্ট পাসৱার্দ অদু হোংদোকপা।
 
 3. ওফিসিএল দোক্যুমেন্তেশন: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>সর্ভর মোদ পেকেজশিং</value></data>
@@ -14401,4 +14402,92 @@ Synix হাংদোক্তুনা নত্ত্রগা মাইনম
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>রিমোট এক্সেস পেয়রিং অসি ত্রান্সফর তৌদে। করিগুম্বা অদোম রিমোট এক্সেস শিজিন্নরবদি, Synix হল্লক্লবা মতুংদা manager.synix.infoদা লৈবা নহাক্কী একাউন্ট অদুগা অনৌবা কম্প্যুতর অদু পাপ্লু।</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>সর্ভর মোদশিংগী মতেং অসি মসিগী ভর্সন অসিগীদমক্তা ভেরিফাই তৌখিদে। ফোল্দর অমা খনবদা মোদ ওথরগী দেদিকেটেদ সর্ভর ইন্সত্রক্সনশীং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound গীদমক মোদ পেকেজ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>কম্পিটিবল .pak ফাইলশিংবু দেদিকেটেদ সর্ভরগী mods ফোল্দরদা হকথেংননা থম্নবা। তোঙান তোঙানবা ফাইল নেমশিং শীজিন্নবা অমসুং সর্বর অমসুং প্লেয়রশিংবু কম্পিতিবল ভর্সনশিংদা থম্নবা।</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod অমসুং CounterStrikeSharp গী মরী লৈনবা বিলশিং game/csgo/addons গী মখাদা ইনস্তোল তৌ। প্লাগইনগী ওথরগী মখা পোল্লি অমসুং সর্বর রিষ্টার্ট তৌনবগীদমক ইন্সট্রাক্সনশীং অদু হাপচিনবিয়ু।</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>সর্ভর মোদিফিকেসন পেকেজশিং</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>পেকেজ ফোল্দরগী মপুং ওইবা দাইরেক্তরী অদু --mods-dir দা খনগদবনি অমসুং পেকেজ মেনিত IDশিংবু --enable-mods দা পাস তৌগদবনি। পেকেজ অমা শক্তম লাংহন্দ্রিঙৈ মমাংদা সেভ কম্পিতিবিলিতী য়েংশিনবিয়ু।</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam খুৎলাই অসি হকথেংননা AceSquaredDedicated.exe হৌই। কনেক্সন শন্দোকপা মমাংদা সর্ভরগী মশাগী সেটিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>অহানবা লান্থোক অসিনা Server Config.ini শেম্মি। সেভর অদু রিলে শেমদোক্নবা অমসুং মফম অদুদা এক্সেস সেটিংশিং হোংদোক্নবা থিংজিন। নহাক্কী মরী লৈনবা কোদ অদু কনসোলদা য়েংশিনবিয়ু।</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>হৌদোকদ্রিঙৈ মমাংদা পীরিবা StartServer.bat অমসুং সার্ভরগী সেতিংশিং য়েংশিনবিয়ু। লানচেতর অসিনা লাইথোক্লিবা মীওই অদুগী ওনলাইন সর্ভিস সেটিংশিং লোদ তৌই।</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Assetto Corsa EVO দা সাইন ইন তৌবীয়ু। ত্র্যাকশিং, গাড়ীশিং, নেৎৱর্ক সেতিংসশিং অমসুং সেসনগী রুলশিং খনগৎনবা পীরিবা সর্ভার লানচর শিজিন্নবা। লানচেতরদা সেসনশিং হৌদোকপা অমসুং থিংদোকপা।</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>রিভিয়ু AstroColony\Saved\Config\WindowsServer\ServerSettings.ini হোস্টিং তৌদ্রিঙৈদা পাসৱার্দ, কেপাসিটি অমসুং এদমিনিস্ত্রেটর Steam আই.দি.শিং কনফিগার তৌ।</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>হৌদ্রিঙৈ মমাংদা সর্ভর ফাইলশিংগা লোয়ননা য়াওরিবা দিসক্লাইমর অদু মহৈরোয়শিংনা নৈনগদবনি। শান্নরোয়শিং তকশিন্দ্রিঙৈ মমাংদা সর্ভর সেতিংশিং য়েংশিনবিয়ু অমসুং মফম অদু সেভ তৌবিয়ু</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>এক্সেস অমসুং নেটৱার্কিং কন্ত্রোল তৌনবগীদমক্তা দেদিকেটেদ সর্বরগী মশাগী সেটিংশিং শিজিন্নবা। মরীগী অকুপ্পা মরোলগীদমক মহাক্কী কন্সোল অদু য়েংশিনবিয়ু।</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>সেভরগী মমিং অমসুং শন্দোকপগীদমক Birthright\Saved\Config\WindowsServer\Game.ini য়েংশিনবিয়ু। সর্ভর অদুনা মসিগী নেতৱর্ক সেতিংসশিংবু মেনেজ তৌই।</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>অহানবা হৌদোক্লবা মতুংদা, সর্বর অদু থিংথানবিয়ু। BRICK_2\Saved\BrickServer.json দা এদমিনিস্ত্রেটরশিং অমসুং ৱার্ল্দ সেটিংশিং কনফিগার তৌ। মান্নবা ফোল্দরদা SERVER_SETTINGS.txt য়েংশিনবিয়ু।</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>নহাক্কী Brickadia একাউন্ততা দেদিএটেদ সর্ভর হোস্তিং টোকেন অমা জেনারেট তৌ। মসি প্রাইভেট ওইনা থম্লু অমসুং ইনস্পেন্স খুদিংমক্তা তোঙানবা টোকেন অমা শিজিন্নু।</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>হৌজিক ফাওবা লৈতবদি ServerSettingsExample.ini দগী CURE2\Saved\Config\WindowsServer\ServerSettings.ini ফাওবগী কোপি। মফম অদুদা মেপ রোটেশন, বোটশিং অমসুং ওতোমেতিকেল আপদেতশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>প্রোফাইল অসি পব্লিক CS2 সর্ভার অমা হোস্ত তৌই। মপুং ফানা App 730 দাউনলোদ তৌনবগীদমক্তা মফম অমা পী অমসুং মসিগীদমক্তা তোঙানবা Steam Game Server Login Token অমা শেম্মী। টোকেন অদু প্রাইভেট ওইনা থমজিনবিয়ু।</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall না মথৌ তাবা 64-bit .NET 6 রানটাইম ইনস্তোল তৌ। অহানবা লান্থোক্লবা মতুংদা Data\SettingsServer.xml কনফিগার তৌ।</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ইনস্তোল তৌবীয়ু অমসুং লঞ্চ তৌদ্রিঙৈ মমাংদা পীরিবা start.bat য়েংশিনবিয়ু। মসি npm install গী মতুংইন্না npm start গী মতুং ইন্না চৎলি অমসুং থাদোকপদা কমান্দ ফিন্দো অমা হাংদোক্লি। হোস্টিং তৌদ্রিঙৈদা settings.json কনফিগার তৌ।</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>প্লেয়রশিং তকশিন্দ্রিঙৈ মমাংদা দেদিকেটেদ সর্ভর কনফিগমেন্ত অদু য়েংশিনবিয়ু। দিফোল্ত কনেক্সন অসিনা UDP 7777 অমসুং 7778 শিজিন্নৈ।</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>হোস্ত তৌদ্রিঙৈ মমাংদা সর্ভর আইদি, রিজন অমসুং সেভ তৌরবা সেটিংশিং য়েংশিনবিয়ু। করিগুম্বা নহাক্না ইনস্তেন্স কয়া অমা হোস্ত তৌরবদি সর্ভর আইদি হোংদোকপা।</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>পোৎথোকখিবা Start Dedicated Server.bat অদু য়েংশিনবা অমসুং শিজিন্নদ্রিঙৈ মমাংদা মসিগী লান্থোক পথাপশিং কনফিগার তৌবা। Synix গী হৌদোকপগী আর্গুমেন্তশিংদা ওনলাইন সর্ভিসকী কেদেনসিএলশিং থম্বা য়াদে।</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>পীরিবা খুদমদু শিজিন্নদুনা সর্ভর duckoleon_content\config\ConfigTemplate.txt য়েংশিনবা অমসুং কনফিগার তৌবা। গেম অসিনা মশাগী নেৎৱার্ক সেতিংশিং মেনেজ তৌই।</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix না ServerData দা Synix গী মালেম শিজিন্নৈ। প্লেয়রশীংদা সর্ভর হাংদ্রিঙৈ মমাংদা ServerData\appsettings.json অমসুং ServerData\Worlds\Synix দা লৈরিবা মালেমগী সেতিংসশীং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md দা তাকপা সর্বর সেটিংশিং অমসুং বিল্ত-ইন স্তেতস API য়েংশিনবা। ষ্টেটস এন্দপোইন্তনা পোর্ত 3000 দিফোল্ত ওইনা শিজিন্নৈ।</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix না লেগিং তৌবা য়াহল্লগা দেদিকেটেদ GrappleServer হৌদোকই। সেভরগী সেতিংশিং অসি এক্সেস অমসুং নেতৱার্কিংগীদমক্তা শিজিন্নবা।</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam গী প্রিসেটনা Dropzone দা Wetlands দা হৌই। গেম মোদ, বোট কাউন্ত অমসুং মেচ সেটিংশিং য়েংশিন্নবা পীরিবা সর্ভর দোক্যুমেন্তেশন শিজিন্নবা।</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>হৌদ্রিঙৈ মমাংদা ServerConfig.ini য়েংশিনবিয়ু। Synix না দিফেক্ত ServerMap অদু পীরিবা কনফিগরমেসনগা লোয়ননা হৌদোকই।</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>গেম, Steam অমসুং ক্যুইর পোর্টশীংগীদমক্তা রেফরেন্স ওইনা Configs\server.example.ini শিজিন্নবা। হোস্ত তৌদ্রিঙৈ মমাংদা অদোমগী সেভর সেতিংস শেমদোকপা।</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>অহানবা লান্থোক অসিনা server.yaml শেম্মি। ফাইল অদু ইদিৎ তৌদ্রিঙৈদা সর্বর অদু থিংদোকপা। রেফরেন্স ওইনা server.example.yaml শিজিন্নবা অমসুং এক্সেস রিষ্ট্রিকচরশিং অমসুং নেতৱার্ক সেতিংশিং য়েংশিনবা।</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Gang Beasts দা সাইন ইন তৌবীয়ু। হোস্টিং তৌদ্রিঙৈ মমাংদা পীরিবা সর্ভর ৱালপর্দা মমিং, পোর্ত, পাসৱার্দ অমসুং পব্লিক ভিজিবিলিটি য়েংশিনবা।</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>মসিগী প্রোফাইল অসিনা zamnhlmp মোদগা লোয়ননা বেন্দেল GoldSrc সর্ভর হৌদোকই। হোস্ত তৌদ্রিঙৈ মমাংদা মোদ সেটিংশিং অমসুং ইনস্তোল তৌরবা মেপশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Industrial Legion দা সাইন ইন তৌবীয়ু। Synix না Warfare4Server দা Steam লোগ ওপসনগা হৌই। এক্সেস অমসুং নেটৱার্কিং কনফিগার তৌনবগীদমক্তা দেদিকেটেদ সর্ভর সেটিংশিং শিজিন্নবা।</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>অহানবদা হৌদোকপা, সর্ভর থিংদোকপা, অমসুং মদুগী মতুংদা InfiniteRails_Data\config.txt শেমদোকপা। শূন্য whitelist.txt না মীপুম খুদিংমকপু শরুক য়াবা য়াহল্লি।</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>মসিনা EpicCity গী মপ অসি হৌদোকই। অদোমগী সর্ভর শ্বেয়র তৌদ্রিঙৈ মমাংদা শক্নাইরবা পোর্ত, প্লেয়র লিমিট অমসুং সর্ভরগী মমিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>বন্দেদ সর্ভর মেনেজর নত্ত্রগা সর্ভর s --init-config ওপশনগা server-config.json শেম্মী। হৌদ্রিঙৈ মমাংদা কনফিগরমেসন অদু য়েংশিনবিয়ু। হৌদোকপগী আর্গুমেন্তশিংদা দাইরেক্তোরী সর্ভিসকী ক্রদেনসিএলশিং থম্বা য়াদে।</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions গী মখাদা ইনস্তোল তৌবগী গাইদ অদু পাংথোকপা অমসুং হোস্ত তৌদ্রিঙৈদা JsonData\ServerInfo.json য়েংশিনবা। Windows বিল্দগীদমক .NET গী মথৌ তাবশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>রিভিয়ু KoA\Saved\Config\WindowsServer\GameExample.ini সেসনগী মমিং, মমিং অমসুং প্রাইভেট পাসৱার্দশিং হোস্ত তৌদ্রিঙৈদা Game.ini দা সেট তৌ।</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Legends of Aria Eternal দা সাইন ইন তৌবীয়ু। অদোমগী শার্দ অদু দিদিক্রেতেদ সর্ভর লানচরদা কনফিগার তৌ। লানচেতর অসি শীজিন্নদুনা শক্তম অদু হৌদোকপা অমসুং থিংদোকপা।</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg নত্ত্রগা server.drift-example.cfg গী server.cfg দা কপি তৌদুনা হৌদ্রিঙৈদা ইদিট তৌ। সর্ভার অদুনা Steam রিলে শিজিন্নৈ পোর্ত ফোরৱার্দ তৌবা মথৌ তাইদে।</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>পীরবা DeathMatch প্রিসেতনা DM-Mars অমসুং DedicatedServer2 কনফিগরমেসন দিরেক্তোরি শিজিন্নৈ। হৌদ্রিঙৈ মমাংদা Steam অমসুং গেম পোর্তশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>প্রোফাইল অসিনা ইন্তরেক্তিব মোদ মথৌ তাই। DirectPlay গীদমক README_SERVER.txt অমসুং ইন্তরেক্তিব মোদতা ওন-ওন AllSrv রেজিষ্ট্রেসনগীদমক মখা তাউ। অহানবদা Allegiance Windows সর্ভিস অমহেক্ত থিংদোকপা। Synix না সর্ভিস অদু ইনস্তোল তৌদ্রে নত্ত্রগা মেনেজ তৌদে।</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>মসিনা Mansion দা 4v4 Hunt গী প্রিসেট হৌহল্লি। হৌদোকপগী ওপশনশিং হোংদোকপা মতমদা পীরিবা start_server.bat গী মায়োক্তা লমদম অমসুং শান্নবগী রুলশিং য়েংশিনবা।</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>হেদলেস সর্ভরনা সপ্লাই তৌরবা Dedicated Server.bat গী পোর্ত অসি দিফল্ট ওইনা শিজিন্নৈ। হোস্টিং তৌদ্রিঙৈদা সর্বর সেতিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix না অলফা দাউনলোদ তৌবদা Windows সর্বর এক্সিকিউতেবল শিজিন্নৈ। সর্ভরগী পুথোকপা অদু য়েংশিনবিয়ু অমসুং হোস্তিং তৌদ্রিঙৈদা মথৌ তাবা বেকএন্দ সেত-অপশিং অদু লোইশিনবিয়ু।</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Operation Valor দা সাইন ইন তৌবীয়ু। সেভর অদুগী সপ্লাই তৌরবা সেতিংসশীংগী খুত্থাংদা কনফিগার তৌ। প্লেয়রশিংদা কনেক্ত তৌনবগী অয়াবা পীদ্রিঙৈদা খনগৎলকপা গেম মোদ অমসুং নেতৱার্ক সেতিংস অদু য়েংশিনবিয়ু।</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>রিভিয়ু SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini সপোর্ট তৌরবা সেটিংশীংগীদমক Outerstellar_ServerOverrides_Help.txt দা য়েংউ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Over The Top: WWI দা সাইন ইন তৌবীয়ু। সর্ভর ফাইলশিংদা ServerInfo.ini অমসুং ServerConfiguration.ini য়েংশিনবিয়ু। হৌদ্রিঙৈগী মমাংদা নেটৱার্ক সেটিংশিং অমসুং মদুদা এক্সেস তৌবা কনফিগার তৌ।</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Past Fate দা সাইন ইন তৌবীয়ু। হোস্ত তৌদ্রিঙৈ মমাংদা দেদিকেটেদ সর্ভর সেতিংস অমসুং নেতৱার্ক কনফিগুরেসন য়েংশিনবিয়ু। Windows হৌদোকপগী কমান্দ অসি Steam সর্ভারগী খুৎলাইদগী লাক্লি।</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix না StartServer.bat দা মমিং চৎলিবা Windows বাইনারী হৌদোকই। অহানবা রনগী মতুংদা RemSurvival\Saved\Config\WindowsServer রিভিয়ু তৌ।</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>অহানবা ওইনা Renown_Combat\Saved\Config\WindowsServer\Engine.ini লাইথোকপা গী দেদিকেটেদ সর্ভর EpicOnlineServices সেটিংশিং শেম্বা। হায়রিবা ভেল্যুশিং অসি মীৎয়েং থাদোকই। তোঙান তোঙানবা ময়েক অমসুং RCON পোর্টশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 রানটাইম ইনস্তোল তৌ। config.json দা, AutoStartWorldName বু লৈরিঙৈগী মালেম অমদা সেত তৌবা নৎত্রগা AutoCreateAndLoadWorld কনফিগর তৌবা। মালেমশিং অহোংবা পুরকদ্রিঙৈ মমাংদা বেকপ অমা থম্লু।</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix মকোক থোংদবা সর্ভর হৌদোকই। মসিগী এদ্রেস অদু শন্দোকপা মমাংদা গেম সেটিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>সেসন অদু কনফিগার তৌনবা অমসুং সর্বর হৌদোকপদা পীরিবা সর্ভার লঞ্চর শিজিন্নবা। লানচেতরদা সেসন অদু থিংজিন্দ্রিঙৈ মমাংদা থিংজিল্লু।</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>হৌদ্রিঙৈ মমাংদা server.cfg শেমদোকপা। সর্ভর লিমিটশীংগীদমক্তা Readme-Server.txt য়েংশিনবা অমসুং গেম সেটিংশীংগীদমক্তগীদমক্তা, ServerConfig গী মখাদা লৈবা ফাইলশীং য়েংশিনবীয়ু।</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>হোস্টিং তৌদ্রিঙৈদা SERVER_HOSTING_AGREEMENT.txt থিবা। সেদিকাই তৌরবা সর্ভর অদুনা হৌদোকপা মতমদা বেজ গেম Steam ID শিজিন্নৈ।</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix না dedicated_server.exe দা হকথেংননা হৌই। মরীগী অকুপ্পা মরোলশিং শন্দোকপদা সার্ভর কন্সোল অমসুং গেম সেটিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>সর্ভর অসি কম্ম্যুনিটি মোদতা হৌই। নহাক্না চত্থনবা থৌরাং তৌরিবা সেসনগীদমক্তা game_server_config JSON ফাইলশিং Bin.Release.Dedicated দা য়েংশিনবিয়ু।</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>সর্ভরগী কনফিগমেন্ত অদু য়েংশিনবা অমসুং অহানবা হৌদোকপগী মতুংদা মফমদু থাদোকপা। ইনস্তোলেসন দিরেক্তোরিগী মপান্দা লৈরবদি মপান্দগী সেভ দেতা খক্তদা বেক-অপ তৌ।</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>হোস্ত তৌদ্রিঙৈ মমাংদা য়াওরিবা serverconfig.txt য়েংশিনবিয়ু। গেম, ফাইল ত্রান্সফর অমসুং মদুগী ফাইল অদুগী Steam ক্যুইর পোর্টশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>অহানবা হৌরকপদগী Configs\WorldConfig.ini শেম্মী। ইনিসিএলাইসন লোইশিনবগীদমক থিংজিনবিয়ু, সর্ভার অদু থিংজিন্নবিয়ু অমসুং হোস্তিং তৌদ্রিঙৈদা ফাইল অদু শেমদোকপা।</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Starbound দা সাইন ইন তৌবীয়ু। অহানবদা হৌদোকপা, থিংজিনবা, অমসুং মদুগী মতুংদা storage\starbound_server.config য়েংশিনবা। সর্ভর শ্বেয়র তৌদ্রিঙৈ মমাংদা মফম অদুদা এক্সেস রিষ্ট্রিক্সন অমসুং প্লেয়র একাউন্তশীং সেট তৌবা।</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste না অহানবা হৌরকপদা দিফোল্ত ওইবা মালেম অমা শেম্মি। সেভর কন্সোলদগী পিন তৌরবা সর্টিফিকেৎ অদুগা মরী লৈনবা লিঙ্ক অদু শিজিন্নৌ। লোকেল শিজিন্নরিবশীংনা কনেক্সনগী পাসৱার্দ অদু ষ্টার্টঅপ ওপশনশীংদা য়াওরবদি উবা য়াই।</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>সেভর মোদ অমসুং গেম মোদকীদমক launch.bat প্রোম্পটশিং পীখি। সর্ভর ৱিন্দোদা পুক্নিং থৌগৎপা অনিমক লোইশিনবিয়ু। সেভর অদু থাদোক্লবা মতুংদা মদুগী ৱিন্দো অদু চংলকই।</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build দা options.ini রিভিয়ু তৌবা। সপ্লাই তৌরবা সর্ভরনা TCP পোর্ত 58778 দা শুই। মরীগী অকুপ্পা মরোলশিং থাজবা লৈবা শান্নরোয়শিংগা খক্তদা শন্দোকপা।</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>হৌদ্রিঙৈগী মমাংদা settings.json দা লৈরিবা মালেমগী সেতিংসশিং য়েংশিনবিয়ু। Synix না সর্ভরগী মমিং, পাসৱার্দ, পোর্ত নত্ত্রগা প্লেয়র লিমিট হোংলকপা মতমদা ইনস্তোল তৌরবা মালেমগী সেটিংশিং অদু লেপ্পা লৈ।</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>পীরিবা সর্ভর খুৎলাইশিং শিজিন্নদুনা জোন অদু কনফিগার তৌ। জোন শন্দোকপা মমাংদা এক্সেস সেতিংস অমসুং নেটৱার্কগী মথৌ তাবশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>অহানবদা হৌদোকপা, অদুগা থিংজিনবা। Saved\Config\WindowsServer\Game.ini শেম্নবা SNM2020\Content\Docs\Dedicated-Server-README.txt গী মতুংইন্না চৎকদবনি। মপু Steam আই.দি. অমা সেত তৌ অমসুং য়াবা সর্ভর মমিং অমা শীজিন্নবা।</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>হোস্টিং তৌদ্রিঙৈদা সেভ স্লোৎ অমসুং মেপ dedicated_server_config.json দা খনবিয়ু। dedicated_server_attributes.txt দা বেক-অপ অমসুং প্লানেৎ সেটিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>অহানবা হৌদোক্লবা মতুংদা সর্ভর সেটিং অমসুং রুট অদু য়েংশিনবিয়ু। Steam খুৎলাই অসিনা TheBus\Binaries\Win64 গী মখাদা Windows সর্বর হৌদোকই।</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>দিফোল্ত ওইনা য়েংবা য়াবা অসি LAN নি। অহানবা হৌদোকপগী মতুংদা server.cfg য়েংশিনবা অমসুং ইন্তর্নেৎ প্লেয়রশিং থাদোকপদা পাসৱার্দ অমা সেত তৌবা।</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>পুক্নিং চিংশিনবা Windows লানচেরনা PowerShell মথৌ তাই। হোস্ত তৌদ্রিঙৈদা README.en.md য়েংশিনবা অমসুং অকোয়বগী ফিভম কনফিগার তৌবীয়ু। example.env ফাইল অসি রেফরেন্স খক্তনি।</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix না Steam সর্বর অমসুং লোগ অপশনশিংগা লোয়ননা দেদিকেটেদ সর্বর হৌদোকই। অদোমগী মরীগী অকুপ্পা মরোলশীংগীদমক্তা সর্ভর লোগ অদু য়েংশিনবিয়ু।</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix না কনসোল মোদতা মোদ TTT বু হৌদোকই। হোস্টিং তৌদ্রিঙৈদা ttt\server.cfg অমসুং মপকী রোটেশন য়েংশিনবিয়ু।</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>হোস্টিং তৌদ্রিঙৈদা README_server.txt য়েংশিনবিয়ু। ক্বিয়রি পোর্ট = গেম পোর্ট + 1. খুদম খুদিংমক্কীদমক অনিমক ফ্রী থাদোকপা।</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Steam গী মপু ওইবা একাউন্ট অমা শিজিন্নদুনা Ultimate Poker দা সাইন ইন তৌবীয়ু। UP Server দা নহাক্কী তেবল অমসুং এক্সেস সেটিংশিং কনফিগার তৌবীয়ু প্লেয়রশিং তকশিন্দ্রিঙৈ মমাংদা মসিগী ৱিন্দোদা কনেক্সনগী অকুপ্পা মরোলশিং কনফার্ম তৌ।</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>রিস্তার্ট অনিগী মরক্তা সেভ পাথ অমসুং সেনসর অদু চপ মান্ননা থম্নবা। Steam গী রিদিস্ত্রীব্যুতেবল রিজার্ভশীংগীদমক পীরিবা README য়েংশিনবা। গেম ত্রাফিকনা Steam রিলে শিজিন্নৈ।</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>অহানবা হৌদোকপগী মতুংদা সর্ভরগী লোগ অমসুং গেম সেটিংশিং য়েংশিনবিয়ু। গেমগী সর্ভর ফাইলশিংদা এক্সেস কনফিগার তৌ।</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>প্রোফাইল অসিনা দেদিকেটেদ সর্ভরগী খুৎলাইদগী এক্সিকিউতেবল Windows Vengeance Reboot শিজিন্নৈ। হোস্ত তৌদ্রিঙৈ মমাংদা সর্ভর সেতিংশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>হোস্টিং তৌদ্রিঙৈদা playlist.txt শেমদোকপা অমসুং manual.txt য়েংশিনবা। দিফোল্ত Steam হৌদোকপগী প্রিসেতনা বোটশিংবু এক্টিভ তৌই।</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ইনস্তোল তৌরবা serverprefs ফাইলশিং য়েংশিনবিয়ু অমসুং সর্ভার কন্সোলদা মালেম খনবিয়ু। মখা তানা হৌদোকপদা সার্ভরগী ইচিল-ইনাওশিং অসি হন্না হন্না শিজিন্নবা।</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix দা হৌদোক্নবগী মমাংদা দেদিকেটেদ সর্ভর অদু কনফিগার তৌনবগীদমক্তা পীরিবা WildOmissionServerConfigurator.exe শিজিন্নবা।</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>মালেম অমা খনগৎনবা অমসুং কনফিগার তৌনবগীদমক্তা দেদিকেটেদ সর্ভর ৱিন্দো শিজিন্নবা। শ্বেয়র তৌদ্রিঙৈ মমাংদা খনখিবা মালেমগী নেটৱার্ক সেটিংশিং কনফার্ম তৌ।</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>নহাক্কী কনেক্সনগী অকুপ্পা মরোলশিং শন্দোকপদা Zector7Server না পীরিবা সেটিংশিং অমসুং এক্সেস ওপশনশিং য়েংশিনবিয়ু।</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>মসি GoldSrc ইদিসননি। zp\maps গী মখাদা ইনস্তোল তৌরবা মপশীং শিজিন্নবা অমসুং হৌদ্রিঙৈদা zp\server.cfg য়েংশিনবা।</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>রিভিয়ু ZSGO\Content\DedicatedServer\ServerConfig.json গেম অমসুং Steam ক্যোয়ারী পোর্টশীংগীদমক তোঙান তোঙানবা ভেল্যুশীং শিজিন্নবা।</value></data>
 </root>

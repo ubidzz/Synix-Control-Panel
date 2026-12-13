@@ -6034,6 +6034,7 @@ Spás a shaoradh nó suíomh sábhála eile a roghnú, ansin déan iarracht arí
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam Cealaíodh an logáil isteach, diúltaíodh dó, nó níorbh fhéidir an suiteáil fhíordheimhnithe a fhíorú.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Clóscríobh le Steam le cuntas a bhfuil {0} aige.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Earráid: Níor aimsíodh AppID, níl aon síntiús ann, nó thuairiscigh SteamCMD teip.</value>
   </data>
@@ -11896,11 +11897,11 @@ Stop sula n-athraíonn tú comhaid a theastaíonn athghníomhú. Ná athsholáth
 Mura féidir le himreoirí páirt a ghlacadh
 Déan seiceáil ar eagrán, leaganacha cluiche / loader, modhanna riachtanacha, agus an port/prótacal iarbhír an eagrán roghnaithe. Chun dul amach go luath, seiceáil an leabhar cluiche ar choinníollacha comhaontú, rith-am, cuimhne, nó brath.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Úsáid iontrálacha game.mods GUID sa fhostóir JSON. Tá tástáil -addons / -addonsDir áitiúil ina modh óstála ar leithligh, ní suiteáil Steam ID Oibriú.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
 
 1. Osclódáil an fhostóir go hiomlán chun a thosú tosaigh, é a dhúnadh, agus ansin a shuiteáil do shuíomhanna seirbhíseach!
 
-2. Athraigh 'serverConfig_Core.txt' chun roghanna na regiment, modhanna cluiche agus aitheantais riaracháin a choigeartú.
+2. Athraigh 'serverconfig_default.txt' chun roghanna na regiment, modhanna cluiche agus aitheantais riaracháin a choigeartú.
 
 3. Cláir oifigiúil: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Níorbh fhéidir le Synix ábhar a aimsiú ina bhfuil "{0}".
@@ -11910,13 +11911,13 @@ Bain triail as frása níos giorra nó téarma gaolmhar a chuardach, mar shampla
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>AIRTEAGAL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Roghanna Tosaithe agus Scripteanna Seachtracha</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Gan Riachtanas</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
 
-1. Cuir an fhostóir ar bun uair amháin chun 'Settings.xml' a chur amach, ansin é a dhúnadh.
+1. Install an 64-bit .NET 6 rithamhas le haghaidh CryoFall, tosaigh an fhostóir uair amháin, ansin é a dhúnadh.
 
-2. Leasuigh an doiciméad XML chun rialacha seirbhíseach an chluiche agus luachanna cosanta a shaincheapadh.
+2. Leasuigh 'Data\SettingsServer.xml' chun an fhostóir agus a oibreoirí a choigeartú.
 
-3. Tacaíocht Oifigiúil: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Tacaíocht Oifigiúil: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Stádas reatha tuairiscithe ag an inneall Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
 
@@ -12133,11 +12134,11 @@ Diagnóisic agus sceidil
 Léann Diagnóstach réasúnta log agus tuairisc bhrú ar ais le haghaidh coitianta Java, cuimhne, brath, port, domhan, agus tick-am fadhbanna. Níl aon patrún a aithnítear ná fianaise nach bhfuil an fhostóir sláintiúil. Is é an feidhmíocht a osclaíonn an monatóir acmhainní; Ní mhaolann tomhais CPU agus RAM le próifíláil tics cluiche.
 
 Osclaíonn Schedules suíomhanna aththosaigh agus cothabhála atá ann cheana féin Synix. Roghnaigh na laethanta, an t-am is mian leat, iompar ag fanacht leis an imreoir, rogha saoilíneachta, agus nuashonrú, ansin athbhreithniú agus shábháil. Ní chruthaíonn an spás oibre dara sceidealóir ná ní athraíonn do sceideal go huathoibríoch.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
 
-1. Tabhair an fhostóir uair amháin chun 'ServerConfig.json' a ghiniúint, ansin é a dhúnadh.
+1. Déan seiceáil ar na calafoirt TCP agus UDP i 'SFS2X\config\server.xml'.
 
-2. Athnuachan an comhad JSON chun rialacha clan agus cineálacha oileán a shainiú.
+2. Synix tosaíonn an búndaithe Java seirbhíseach trí 'SFS2X\oor-server.bat'.
 
 3. Tacaíocht Oifigiúil: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Coinnigh aon tástáil líonra a scope strangely go port agus prótacal fíor an
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Éilíonn suiteáil comhoiriúnach Metamod:Source agus SourceMod don leagan seirbhíseach seo. Iarrann plugins .smx comhchuibhithe i synergy/addons/sourcemod/plugins; Coinníonn na haistriúcháin, na sonraí geama agus na leaganacha a ghabhann leo a n-ordáin doiciméadaithe.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Tá an t-fhorbairtóir ag doiciméadú tacú le mod multiplayer agus bainisteoir mod. Ní féidir modhanna Build 41 agus Build 42 a mhalartú; ní mór do shainaithritheoirí mod, na brathanna, ordú ualach agus an suiteáil servír tiomnaithe a chomhoiriúnú leis an tógáil suiteáilte. Déan athbhreithniú ar na rabhaidh neamhstabartha a thógáil agus tacú leis an domhan sula n-athraíonn sé.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>SETUP CRITICAL ag teastáil:
 
 1. Osclódáil an fhostóir go hiomlán chun a thosú tosaigh, é a dhúnadh, agus ansin a shuiteáil do shuíomhanna seirbhíseach!
 
-2. Athchóiriú a dhéanamh ar "Game.ini" chun rialacha earnálacha a bhunú agus rialúanna rochtana slándála.
+2. Déan athbhreithniú ar 'DedicatedServerConfig.cfg' agus déan pasfhocal réamhshocraithe a athrú sula gcuireann tú ar fáil.
 
 3. Cláir oifigiúil: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pacáistí modhnaithe freastalaí</value></data>
@@ -14401,4 +14402,92 @@ Ceadaigh ach amháin má tá sé seo d'ainm úsáideora.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ní aistriúann pairing rochtain ar shiúl. Má úsáideann tú rochtain ar shiúl, pairing an ríomhaire nua le do chuntas ag manager.synix.info tar éis athchóiriú Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Níor fhíoradh tacaíocht do modhanna seirbhíseach don leagan seo. Déan seiceáil ar an údar mod s treoracha seirbhíseach tiomnaithe sula roghnaíonn tú cóip.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Pacaigeanna mod le haghaidh Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Cuir comhoiriúnach .pak comhaid go díreach i mods cóip an fhreastalaí tiomnaithe. Bain úsáid as ainmneacha comhaid uathúla agus coinnigh an fhostóir agus na h-imreoirí ar leagan comhoiriúnach.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Déan tógálacha comhoiriúnach Metamod agus CounterStrikeSharp a shuiteáil faoi game/csgo/addons. Lean na treoracha an t-údar plugin chun brathanna agus athghníomhú an tseirbhís.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pacaí modhnuithe seirbhíseach</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Roghnaigh an t-aisteoir mháthair de na foilseoirí pacáiste le --mods-dir agus pasáil IDanna manifasta pacáiste go --enable-mods. Déan athbhreithniú ar chomhoiriúnacht a shábháil sula gcuireann tú pacáiste ar bun.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Tosaíonn an uirlis Steam AceSquaredDedicated.exe go díreach. Déan athbhreithniú ar shuiteáin an fhostóra féin sula gcuireann tú nasc ar fáil.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Cruthaíonn an chéad scaoileadh Server Config.ini. Stop an fhostóir a athrú relay agus rochtain ar shuíomhanna ann. Déan seiceáil ar an gconsól ar do chód a bheith páirteach.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Déan athbhreithniú ar an StartServer.bat a sholáthraítear agus ar shuiteáin do sheirbhís sula dtosaíonn tú. Lodaíonn an toscaitheoir socruithe seirbhíse ar líne an foilsitheora.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Assetto Corsa EVO aige. Bain úsáid as an t-ionchar seirbhíseach a sholáthraítear chun trialacha, carranna, socruithe líonra agus rialacha seisiúin a roghnú. Seisiún tús agus stad sa thosaitheoir.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Athbhreithniú AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Déan an pasfhocal, an cumas agus an t-ainmneacha riaracháin Steam a shuiteáil sula gcuireann tú an t-árasán ar fáil.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Léigh an sciathú a chuirtear leis na comhaid seirbhíseoirí sula dtosaíonn tú. Déan athbhreithniú ar shuíomhanna an fhrithealaithe agus coimeád suíomh roimh cuireadh a thabhairt do chluicheoirí.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Bain úsáid as na socruithe féin an fhreastalaí tiomanta chun rochtain agus líonraíocht a rialú. Déan seiceáil ar a chonsol le haghaidh mionsonraí nasc.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Athbhreithniú Birthright\Saved\Config\WindowsServer\Game.ini le haghaidh ainm agus cur síos ar an tseirbhís. Déanann an t-ardán a shuíomhanna líonra a bhainistiú.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Tar éis an chéad tosaithe, stopadh an fhostóir. Coinnigh na rialtóirí agus na socruithe domhan i BRICK_2\Saved\BrickServer.json. Athbhreithniú SERVER_SETTINGS.txt sa charr céanna.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Cruthaigh comhartha óstála seirbhíseach tiomnaithe i do chuntas Brickadia. Coinnigh sé príobháideach agus úsáid comhartha ar leithligh do gach cás.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Cóip ServerSettingsExample.ini go CURE2\Saved\Config\WindowsServer\ServerSettings.ini más rud é nach bhfuil ann cheana. Athbhreithniú ar rotáil mapa, botanna agus nuashonruithe uathoibríoch ann.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Tá an próifíl seo ina chónaí ar sheirbhís phoiblí CS2. Tabhair spás don íoslódáil iomlán App 730 agus cruthú Steam Game Server Login Token ar leithligh don chás seo. Coinnigh an comhartha príobháideach.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Cuir an t-am rith 64-bit .NET 6 a theastaíonn ón CryoFall ar bun. Déan an Data\SettingsServer.xml a shuiteáil tar éis an chéad loingseoireacht.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Install Node.js agus athbhreithniú ar an start.bat a sholáthraítear sula dtosaíonn sé. Ritheann sé npm install ina dhiaidh sin npm start agus fhágann sé uinneog comórtas oscailte ag dul amach. Déan settings.json a shuiteáil sula gcuireann tú ar fáil.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Déan seiceáil ar an gcustaiméir tiomnaithe sula n-iarrann tú ar imreoirí. Úsáidtear an nasc réamhshocraithe UDP 7777 agus 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Déan athbhreithniú ar ID an fhrithealaithe, ar an réigiún agus ar na socruithe a shábháil sula gcuireann tú óstáil. Athraigh an t-ainm an fhostóir má tá tú ag freastal ar níos mó cásanna.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Déan athbhreithniú ar an Start Dedicated Server.bat a sholáthraítear agus a shuiteáil a shuiteáin seoladh sula n-úsáidtear sé. Ná cuir creidmheasanna seirbhíse ar líne isteach i argóintí tosaithe Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Athbhreithniú duckoleon_content\config\ConfigTemplate.txt agus an fhostóir a chumrú ag baint úsáide as an sampla a sholáthraítear. Déanann an cluiche a shuíomh gréasáin féin a bhainistiú.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix úsáideann an domhan Synix i ServerData. Athbhreithniú ServerData\appsettings.json agus na socruithe an domhain i ServerData\Worlds\Synix sula n-osclaíonn tú an fhostóir do imreoirí.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Athbhreithniú ar shuíomhanna an fhrithealaithe agus ar an stádas API atá suite i README.md. Úsáideann an ceannpoint stádas port 3000 de réir réamhshocraithe.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Tosaíonn Synix an GrappleServer tiomanta le logging a chumasú. Úsáid a shuíomhanna serváir le haghaidh rochtain agus líonraithe.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>An Steam réamhshocraithe tosaíonn Dropzone ar Wetlands. Úsáid an doiciméadaíocht sheirbhís a sholáthraítear chun athbhreithniú a dhéanamh ar an modh cluiche, ar líon bot agus ar shuiteáin chomhionannas.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Athbhreithniú ServerConfig.ini sula dtosaíonn tú. Thosaíonn Synix an ServerMap tiomanta leis an gcumhlaíocht a sholáthraítear.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Úsáid Configs\server.example.ini mar thagairt don chluiche, Steam agus puirt iarratais. Déan do shuíomhanna seirbhíseoirí féin a eisiúint sula gcuireann tú óstáil.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Cruthaíonn an chéad scaoileadh server.yaml. Stop an fhostóir sula ndéanann sé an comhad a eisiúint. Úsáid server.example.yaml mar thagairt agus athbhreithniú a dhéanamh ar srianta rochtain agus ar shuíomhanna líonra.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Gang Beasts aige. Déan athbhreithniú ar an t-ainm, ar an port, ar an pasfhocal agus ar an bhfearúlacht phoiblí sa bhailiúchán seirbhíseach a sholáthraítear sula gcuirtear an t-íospartaíocht ar fáil.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Tosaíonn an próifíl seo an tSeirbhís GoldSrc bundled leis an mod zamnhlmp. Déan seiceáil ar na socruithe mod agus ar na cártaí suiteáilte sula gcuireann tú ar fáil.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Industrial Legion aige. Tosaíonn Synix Warfare4Server leis an rogha log Steam. Bain úsáid as na socruithe seirbhíseach tiomanta chun rochtain agus líonraíocht a choigeartú.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Tosaíonn sé uair amháin, stopadh an fhostóir, agus ansin athchóiriú InfiniteRails_Data\config.txt. Ceadaíonn whitelist.txt folamh do gach duine dul isteach.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Tosaíonn sé seo an mapa EpicCity. Déan athbhreithniú ar an port éisteachta, teorainn an imreoir agus ainm an fhostóir sula gcuireann tú do fhostóir ar fáil.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Cruthaigh server-config.json leis an bainisteoir búndaithe seirbhíse nó an rogha --init-config seirbhíse. Déan athbhreithniú ar an gcomhlacht sula dtosaíonn tú. Ná cuir creidmheasanna seirbhíse cathainmhéide isteach i argóintí tosaithe.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Lean an treoir suiteála faoi Setup Instructions agus déan athbhreithniú ar JsonData\ServerInfo.json sula n-iontrálann tú. Déan seiceáil ar riachtanais .NET don tógáil Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Athbhreithniú KoA\Saved\Config\WindowsServer\GameExample.ini. Cuir ainm an seisiúin, ainm agus pasfhocal príobháideach a shábháil i Game.ini roimh óstáil.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Legends of Aria Eternal aige. Déan do shard a shuiteáil sa scaoileadh seirbhíseach tiomnaithe. Bain úsáid as an scaoileadh chun tús a chur agus stop a chur ar an shard.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Déan cóipeáil server.rp-example.cfg nó server.drift-example.cfg go server.cfg agus déan é a eisiamh sula dtosaíonn tú. Úsáideann an fhostóir an Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Úsáidtear an réamhshocraithe DeathMatch a sholáthraítear DM-Mars agus an leabharlann comhsheasmhachta DedicatedServer2. Déan athbhreithniú ar an Steam agus ar na portaí cluiche sula dtosaíonn tú.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Éilíonn an próifíl seo modh idirghníomhach. Lean README_SERVER.txt le haghaidh DirectPlay agus clárú aonair AllSrv i modh idirghníomhach. Stop aon seirbhís Allegiance Windows ar dtús. Ní chuireann Synix an tseirbhís ar fáil nó ní bhainistíonn sé an tseirbhís.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tosaíonn sé seo an 4v4 Hunt réamhshocraithe ar Mansion. Déan athbhreithniú ar rialacha réigiúin agus cluiche i gcoinne an start_server.bat a sholáthraítear nuair a athraíonn siad na roghanna seoladh.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Úsáideann an tseirbhís gan cheann an port ón Dedicated Server.bat a sholáthraítear de réir réamhshocraithe. Déan athbhreithniú ar shuíomhanna an fhostála sula gcuireann tú óstáil.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix úsáideann an Windows seirbhíseach executable i Alpha íoslódáil. Athbhreithniú ar an toradh an fhrithealaithe agus críochnú aon shuiteáil iarbhunaithe is gá sula gcuireann tú óstáil.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Operation Valor aige. Déan an fhostóir a shuiteáil trína shuíomhanna a sholáthraítear. Déan athbhreithniú ar an modh cluiche agus ar na socruithe líonra roghnaithe sula gceadaíonn tú do imreoirí nasc a dhéanamh.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Athbhreithniú SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Féach Outerstellar_ServerOverrides_Help.txt le haghaidh na socruithe atá faoi thacú.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Over The Top: WWI aige. Athbhreithniú ServerInfo.ini agus ServerConfiguration.ini i dtimpeallaí an fhostóra. Déan socrú ar shuíomh gréasáin agus rochtain a fháil air sula dtosaíonn tú.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Past Fate aige. Déan athbhreithniú ar shuíomhanna an fhrithealaithe tiomanta agus ar shuíomh líonra roimh an óstáil. Tá an t-ordú seoladh Windows tagtha ón uirlis sheirbhís Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix a sheoladh an Windows binary ainmnithe i StartServer.bat. Athbhreithniú RemSurvival\Saved\Config\WindowsServer tar éis an chéad rith.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Déan ullmhúchán Renown_Combat\Saved\Config\WindowsServer\Engine.ini leis an bhfoilseacher s saincheaptha servers EpicOnlineServices socraithe ar dtús. Coinnigh na luachanna sin go príobháideach. Déan seiceáil ar an bhócaire ar leithligh agus ar na calafoirt RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Install an x64 .NET 8 runtime. I config.json, socraigh AutoStartWorldName go saol atá ann cheana féin nó cumhdaigh AutoCreateAndLoadWorld. Coinnigh cuardach roimh athrú saol.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix tosaíonn an Seirbhíseach headless. Déan athbhreithniú ar shuiteáin an chluiche sula gcuirimid a sheoladh.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Bain úsáid as an loinnéir sheirbhís a sholáthraítear chun an seisiún a choigeartú agus an sheirbhís a thosú. Stop an seisiún sa launcher sula dúnann sé.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Leighis server.cfg sula dtosaíonn tú. Athbhreithniú Readme-Server.txt do theorainneacha seirbhíse agus na comhaid faoi ServerConfig do shuíomhanna cluiche.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Léigh SERVER_HOSTING_AGREEMENT.txt sula gcuireann tú ar fáil. Úsáideann an tseirbhís tiomnaithe an t-ainm bunaidh Steam nuair a thosóidh sé.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix tosaíonn dedicated_server.exe go díreach. Déan athbhreithniú ar shuíomhanna an chonsóil seirbhíseach agus an chluiche sula gcuireann tú sonraí nasc ar fáil.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Tosaíonn an fhostóir i modh pobail. Déan athbhreithniú ar na comhaid game_server_config JSON i Bin.Release.Dedicated don seisiún a bhfuil tú ag pleanáil a rith.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Athbhreithniú ar an gcustaim séardaí agus coimeád suíomh tar éis an chéad sheoladh. Cúltaca sonraí cuardaigh seachtracha ar leithligh má tá sé lasmuigh den leabharlann suiteála.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Déan athbhreithniú ar an serverconfig.txt san áireamh sula nglacfaidh tú. Déan seiceáil ar an gcluiche, aistriú comhad agus Steam pórt iarratais sa chomhad sin.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>An chéad tús cruthaíonn Configs\WorldConfig.ini. Feicfidh tú go mbeidh an t-úsáide críochnaithe, stopadh an fhostóir, ansin déan an comhad a eisiúint sula gcuireann tú an t-ábhar ar fáil.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Starbound aige. Tosaíonn sé uair amháin, stop, ansin athbhreithniú storage\starbound_server.config. Cuir teorainneacha rochtain agus cuntas imreoir ann sula gcuireann tú an fhostóir ar fáil.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Cruthaíonn Starwaste saol réamhshocraithe ar an gcéad tús. Bain úsáid as an nasc nasc leis an deimhniú pinned ón gconsol an fhostóir. Is féidir le húsáideoirí áitiúla an pasfhocal nasc a fheiceáil má chuireann tú é san rogha tosaithe.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>An launch.bat soláthar a chur ar fáil a chur ar aghaidh le haghaidh modh seirbhíseach agus modh cluiche. Críochnaigh an dá fhógraí sa fhuinneog seirbhíseach. Cuir an fhuinneog sin i gcrích tar éis don fhostóir a fhágáil.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Athbhreithniú options.ini i Community-Server-Build. Freagraíonn an fhostóir a sholáthraítear ar phort TCP 58778. Déan sonraí teagmhála a roinnt ach le himreoirí iontaofa.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Athbhreithniú ar shuiteáin an domhain i settings.json sula dtosaíonn tú. Synix coinníonn na socruithe domhan suiteáilte nuair a athraíonn tú an t-ainm seirbhíseach, pasfhocal, puirt nó teorainn an imreoir.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Déan an limistéar a shuiteáil ag baint úsáide as na uirlisí seirbhíse a sholáthraítear. Déan athbhreithniú ar shuíomhanna rochtain agus ar riachtanais an ghréasáin sula roinntear an limistéar.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Tosaíonn sé uair amháin, ansin stop. Lean SNM2020\Content\Docs\Dedicated-Server-README.txt chun Saved\Config\WindowsServer\Game.ini a ullmhú. Cuir isteach an t-ainm Steam úinéir agus úsáid ainm seirbhíseach ceadaithe.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Roghnaigh spás a shábháil agus mapa i dedicated_server_config.json roimh óstáil. Déan athbhreithniú ar na socruithe cúltaca agus ar na pláinéid i dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Athbhreithniú ar shuíomhanna an fhrithealaithe agus ar an mbealach tar éis an chéad tús. Thosaíonn an uirlis Steam an fhostóir Windows faoi TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Is é an radharc réamhshocraithe LAN. Athbhreithniú server.cfg tar éis an chéad sheoladh agus pasfhocal a shuiteáil sula gceadaíonn tú imreoirí Idirlín.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Tá gá le PowerShell le seoltóir Windows. Déan athbhreithniú ar README.en.md agus an timpeallacht a choigeartú sula gcuireann sé ar fáil. Ní bhaineann an comhad example.env ach le tagairt.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Osclaíonn Synix an fhostóir tiomanta leis an fhostór Steam agus roghanna log. Déan athbhreithniú ar an log seirbhíseach do mhionsonraí nasc.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix tosaíonn an mod TTT bundled i modh console. Déan athbhreithniú ar ttt\server.cfg agus ar an gcuairte cart roimh óstáil.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Déan athbhreithniú ar README_server.txt sula nglacann tú. Port Iarratais = Port Cluiche + 1. Lig an dá cheann saor in aisce do gach cás.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Clóscríobh le Steam le cuntas a bhfuil Ultimate Poker aige. Déan do shuíomhchlár a shuiteáil agus do shuiteáin rochtain a choigeartú i UP Server. Déan cinnte go bhfuil na sonraí teagmhála i do fhuinneog sula n-iarrann tú ar imreoirí.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Coinnigh an bealach a shábháil agus an cás céanna idir aththosaigh. Athbhreithniú a dhéanamh ar na ceanglais athdháilte Steam README a sholáthraítear. Úsáidtear trácht cluiche relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Athbhreithniú ar an log seirbhíseach agus ar shuiteáin an chluiche tar éis an chéad sheoladh. Déan rochtain a choigeartú i gcomhad seirbhíse an chluiche.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Úsáideann an próifíl seo an Windows Vengeance Reboot a fheidhmeofar ón uirlis seirbhíseach tiomanta. Déan athbhreithniú ar shuíomhanna an fhrithealaithe sula gcuireann tú óstáil.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Déan le playlist.txt agus déan athbhreithniú ar manual.txt sula gcuireann tú ar fáil. Is é an réamhshocraithe seoladh Steam botanna a chumasú.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Athbhreithniú ar na comhaid serverprefs suiteáilte agus roghnaigh an domhan sa chonsol seirbhíseach. Úsáid na roghaanna seirbhíseach céanna le haghaidh tosaithe ina dhiaidh sin.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Bain úsáid as an WildOmissionServerConfigurator.exe a sholáthraítear chun an fhostóir tiomnaithe a shuiteáil sula dtosaíonn sé i Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Úsáid an fhuinneog seirbhíseach tiomnaithe chun domhan a roghnú agus a shuiteáil. Déan cinnte go bhfuil na socruithe líonraithe don domhan roghnaithe sula gcuireann tú é ar fáil.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Déan athbhreithniú ar na socruithe agus ar na roghanna rochtain a sholáthraíonn Zector7Server sula gcuireann tú do mhionsonraí nasc ar fáil.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Is é seo an GoldSrc eagrán. Athbhreithniú zp\server.cfg sula dtosaíonn tú agus úsáid a bhaint as cártaí suiteáilte faoi zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Athbhreithniú ZSGO\Content\DedicatedServer\ServerConfig.json. Úsáid luachanna éagsúla don chluiche agus do chalafoirt iarratais Steam.</value></data>
 </root>

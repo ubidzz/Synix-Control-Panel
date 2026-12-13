@@ -185,7 +185,8 @@ namespace Synix_Control_Panel.SynixEngine
 						LocalizationManager.Get(
 							"Guidance.Safety.InstallFolder.WillCreate")));
 
-			bool portsValid = server.Port is >= 1 and <= 65535 &&
+			bool portsValid = (server.Port is >= 1 and <= 65535 ||
+				(server.Port == 0 && game?.Port == 0)) &&
 				(server.QueryPort == 0 || server.QueryPort is >= 1 and <= 65535) &&
 				(!server.EnableRcon || server.RconPort is >= 1 and <= 65535);
 			string networkPorts = LocalizationManager.Get(
@@ -230,6 +231,9 @@ namespace Synix_Control_Panel.SynixEngine
 
 		internal static string GetPortSummary(GameServer server)
 		{
+			if (server.Port == 0 && GameDatabase.GetGame(server.Game)?.Port == 0)
+				return LocalizationManager.Get("Catalog.Details.Ports.AssignedDuringSetup");
+
 			List<string> ports =
 			[
 				LocalizationManager.Get(

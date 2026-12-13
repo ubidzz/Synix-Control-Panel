@@ -160,6 +160,9 @@ public sealed class TroubleshooterAndRecoveryTests
 	[Theory]
 	[InlineData("Fatal error! server packages file not found", true)]
 	[InlineData("Could not bind: address already in use", true)]
+	[InlineData(@"[WARNING] Save NOT promoted (temp write failed): 0\0\93_sv_state.tmp", true)]
+	[InlineData("[ERROR] Slot transfer aborted: source slot 0 has no core save", true)]
+	[InlineData("[error] EOS IS NOT READY TO CREATE LOBBIES\n[info] Lobbies (example): lobby created.", false)]
 	[InlineData("Server startup completed successfully", false)]
 	public void LogAnalyzer_FindsCommonStartupFailures(string log, bool expected)
 	{

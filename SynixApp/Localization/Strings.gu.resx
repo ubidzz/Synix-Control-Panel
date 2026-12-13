@@ -6034,6 +6034,7 @@ Synix સંચાલિત પાસવર્ડ્સ અને Discord વે
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam લૉગિન રદ કરવામાં આવ્યું હતું, નકારવામાં આવ્યું હતું અથવા પ્રમાણિત ઇન્સ્ટોલેશનની ચકાસણી કરી શકાઈ નથી.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam ભૂલ: એપ્લિકેશનઆઈડી મળી નથી, કોઈ સબ્સ્ક્રિપ્શન નથી, અથવા SteamCMD નિષ્ફળતાનો અહેવાલ આપ્યો છે.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix એ એન્ટ્રીને સંપાદિત કરતા પહ�
 જો ખેલાડીઓ જોડાઈ શકતા નથી
 ચકાસણી આવૃત્તિ, રમત / લોડર સંસ્કરણો, જરૂરી મોડ્સ અને પસંદ કરેલ આવૃત્તિના વાસ્તવિક પોર્ટ / પ્રોટોકોલ. પ્રારંભિક પ્રસ્થાન માટે, સંમતિ, રનટાઇમ, મેમરી અથવા નિર્ભરતા ભૂલો માટે રમત લોગ તપાસો.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>સર્વર JSON માં game.mods GUID એન્ટ્રીઝનો ઉપયોગ કરો. સ્થાનિક -addons / -addonsDir પરીક્ષણ એક અલગ હોસ્ટિંગ મોડ છે, Steam વર્કશોપ ID સ્થાપન નથી.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
 
 1. સર્વરને તેના પ્રારંભિક સ્ટાર્ટઅપ માટે સંપૂર્ણપણે પ્રારંભ કરો, તેને બંધ કરો, અને પછી તમારી સર્વર સેટિંગ્સને ગોઠવો!
 
-2. રેજિમેન્ટ વિકલ્પો, રમત સ્થિતિઓ અને એડમિન આઈડીને સમાયોજિત કરવા માટે 'serverConfig_Core.txt' ને સંશોધિત કરો.
+2. રેજિમેન્ટ વિકલ્પો, રમત સ્થિતિઓ અને એડમિન આઈડીને સમાયોજિત કરવા માટે 'serverconfig_default.txt' ને સંશોધિત કરો.
 
 3. સત્તાવાર દસ્તાવેજીકરણઃ https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" ધરાવતું વિષય શોધી શક્યું ન હતું.
@@ -11910,13 +11911,13 @@ Synix એ એન્ટ્રીને સંપાદિત કરતા પહ�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>લેખ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>વિકલ્પો અને બાહ્ય સ્ક્રિપ્ટો શરૂ કરો</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>જરૂરી નથી</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
 
-1. 'Settings.xml' આઉટપુટ કરવા માટે એકવાર સર્વર શરૂ કરો, પછી તેને બંધ કરો.
+1. CryoFall માટે 64-bit .NET 6 રનટાઇમ ઇન્સ્ટોલ કરો, એકવાર સર્વર શરૂ કરો, પછી તેને બંધ કરો.
 
-2. રમત સર્વર નિયમો અને રક્ષણ મૂલ્યોને કસ્ટમાઇઝ કરવા માટે XML દસ્તાવેજ સંપાદિત કરો.
+2. સર્વર અને તેના ઓપરેટરોને રૂપરેખાંકિત કરવા માટે 'Data\SettingsServer.xml' સંપાદિત કરો.
 
-3. સત્તાવાર દસ્તાવેજીકરણઃ https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. સત્તાવાર દસ્તાવેજીકરણઃ https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix એન્જિન દ્વારા જાણ કરાયેલ વર્તમાન સ્થિતિ</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
 
@@ -12133,11 +12134,11 @@ Modrinth ડાઉનલોડ્સ હેશ-ચેક થયેલ છે. �
 ડાયગ્નોસ્ટિક્સ સામાન્ય Java, મેમરી, નિર્ભરતા, બંદર, વિશ્વ અને ટાઇક-ટાઇમ સમસ્યાઓ માટે તાજેતરના લોગ અને ક્રેશ-રિપોર્ટ પૂંછડી વાંચે છે. કોઈ શોધી પેટર્ન સર્વર તંદુરસ્ત છે સાબિતી નથી. પ્રદર્શન સંસાધન મોનિટર ખોલે છે; CPU અને RAM માપન ગેમ ટીક પ્રોફાઇલિંગના સ્થાને નથી.
 
 શેડ્યૂલ્સ Synixના હાલના પુનઃપ્રારંભ અને જાળવણી સેટિંગ્સ ખોલે છે. ઇચ્છિત દિવસો, સમય, ખેલાડીની રાહ જોવાની વર્તણૂક, બેકઅપ અને અપડેટ વિકલ્પો પસંદ કરો, પછી સમીક્ષા કરો અને સાચવો. કાર્યસ્થળ બીજા શેડ્યૂલર બનાવતું નથી અથવા આપમેળે તમારા શેડ્યૂલને બદલતું નથી.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
 
-1. 'ServerConfig.json' જનરેટ કરવા માટે એક વાર સર્વર ચલાવો, પછી તેને બંધ કરો.
+1. 'SFS2X\config\server.xml' માં TCP અને UDP બંદરો તપાસો.
 
-2. કુળના નિયમો અને ટાપુ પ્રકારોને વ્યાખ્યાયિત કરવા માટે JSON ફાઇલને અપડેટ કરો.
+2. Synix 'SFS2X\oor-server.bat' દ્વારા બંડલ Java સર્વર શરૂ કરે છે.
 
 3. સત્તાવાર દસ્તાવેજીકરણઃ https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java માટે, Synixના પસંદગીકારોમાં
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>આ સર્વર સંસ્કરણ માટે સુસંગત મેટામોડઃસોર્સ અને સોર્સમોડ બિલ્ડની જરૂર છે. સંકલિત .smx પ્લગઇન્સ સિનર્જી / ઍડન્સ / સોર્સ મોડ / પ્લગઇન્સમાં જાય છે; અનુવાદ, ગેમેડેટા અને એક્સ્ટેન્શન્સ સાથે જોડાયેલા દસ્તાવેજી ફોલ્ડર્સ જાળવી રાખે છે.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod લોડર સર્વર મોડ્સ</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>વિકાસકર્તા મલ્ટિપ્લેયર મોડ સપોર્ટ અને મોડ મેનેજર દસ્તાવેજીકરણ કરે છે. બિલ્ડ 41 અને બિલ્ડ 42 મોડ્સ એકબીજાને બદલી શકાતા નથી; મોડ ઓળખકર્તાઓ, નિર્ભરતા, લોડ ક્રમ અને સમર્પિત સર્વર સેટઅપ ઇન્સ્ટોલ કરેલ બિલ્ડ સાથે મેળ ખાશે. અસ્થિર બિલ્ડ ચેતવણીઓ સમીક્ષા કરો અને ફેરફારો પહેલાં વિશ્વમાં બેકઅપ.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ક્રિટિકલ સેટઅપ જરૂરીઃ
 
 1. સર્વરને તેના પ્રારંભિક સ્ટાર્ટઅપ માટે સંપૂર્ણપણે પ્રારંભ કરો, તેને બંધ કરો, અને પછી તમારી સર્વર સેટિંગ્સને ગોઠવો!
 
-2. "Game.ini" ને સંશોધિત કરો જેથી ક્ષેત્રના નિયમો સ્થાપિત થાય અને ઍક્સેસ નિયંત્રણો સુરક્ષિત થાય.
+2. હોસ્ટિંગ પહેલાં 'DedicatedServerConfig.cfg' તપાસો અને ડિફૉલ્ટ પાસવર્ડ બદલો.
 
 3. સત્તાવાર દસ્તાવેજીકરણઃ https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>સર્વર મોડ પેકેજો</value></data>
@@ -14401,4 +14402,92 @@ Synix ને ખુલ્લુ અથવા ન્યૂનતમ રાખો.
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>દૂરસ્થ ઍક્સેસ જોડી પરિવહન કરતું નથી. જો તમે દૂરસ્થ ઍક્સેસનો ઉપયોગ કરો છો, તો Synix પુનઃસ્થાપિત કર્યા પછી નવા કમ્પ્યુટરને manager.synix.info પર તમારા એકાઉન્ટ સાથે જોડો.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>આ સંસ્કરણ માટે સર્વર મોડ્સ માટે સપોર્ટ ચકાસવામાં આવ્યો નથી. ફોલ્ડર પસંદ કરતા પહેલા મોડ લેખકનાં સમર્પિત સર્વર સૂચનો તપાસો.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound માટે મોડ પેકેજો</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>સમર્પિત સર્વરના mods ફોલ્ડરમાં સીધા સુસંગત .pak ફાઇલો મૂકો. અનન્ય ફાઇલ નામોનો ઉપયોગ કરો અને સર્વર અને પ્લેયર્સને સુસંગત સંસ્કરણો પર રાખો.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>game/csgo/addons હેઠળ Metamod અને CounterStrikeSharp ની સુસંગત બિલ્ડ્સ સ્થાપિત કરો. પલ્ગઇનની નિર્માતાની સૂચનાઓ પર આધાર રાખે છે અને સર્વર પુનઃશરૂ કરે છે.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>સર્વર ફેરફાર પેક</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir સાથે પેકેજ ફોલ્ડર્સની માતા-પિતા ડિરેક્ટરી પસંદ કરો અને પેકેજ મેનિફેસ્ટ ID ને --enable-mods પર પાસ કરો. પેકેજને સક્ષમ કરતા પહેલા સેવ સુસંગતતાની સમીક્ષા કરો.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam સાધન સીધા AceSquaredDedicated.exe શરૂ કરે છે. કનેક્શન શેર કરતા પહેલા સર્વર ની પોતાની સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>પ્રથમ લોન્ચ Server Config.ini બનાવે છે. રીલે અને ઍક્સેસ સેટિંગ્સ ત્યાં બદલવા માટે સર્વર રોકો. તમારા જોડાણ કોડ માટે કન્સોલ તપાસો.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>પ્રારંભ કરતા પહેલા પ્રદાન કરેલ StartServer.bat અને તમારા સર્વર સેટિંગ્સની સમીક્ષા કરો. લોન્ચર પ્રકાશનકર્તાની ઑનલાઇન સેવા સેટિંગ્સ લોડ કરે છે.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. ટ્રેક, કાર, નેટવર્ક સેટિંગ્સ અને સત્ર નિયમો પસંદ કરવા માટે પૂરા પાડવામાં આવેલ સર્વર લૉન્ચરનો ઉપયોગ કરો. લોન્ચરમાં સત્રો શરૂ કરો અને બંધ કરો.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>સમીક્ષા AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. હોસ્ટિંગ પહેલાં પાસવર્ડ, ક્ષમતા અને એડમિનિસ્ટ્રેટર Steam ID ને ગોઠવો.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>શરૂ કરતા પહેલા સર્વર ફાઇલો સાથે સમાયેલ ડિસ્કાઉન્ટર વાંચો. ખેલાડીઓને આમંત્રિત કરતા પહેલા સર્વર સેટિંગ્સની સમીક્ષા કરો અને સ્થાન સાચવો.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ઍક્સેસ અને નેટવર્કિંગને નિયંત્રિત કરવા માટે સમર્પિત સર્વરની પોતાની સેટિંગ્સનો ઉપયોગ કરો. જોડાણ વિગતો માટે તેના કન્સોલ તપાસો.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>સર્વર નામ અને વર્ણન માટે Birthright\Saved\Config\WindowsServer\Game.ini ની સમીક્ષા કરો. સર્વર તેના નેટવર્ક સેટિંગ્સ મેનેજ કરે છે.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>પ્રથમ પ્રારંભ પછી, સર્વર બંધ કરો. BRICK_2\Saved\BrickServer.json માં સંચાલકો અને વિશ્વ સેટિંગ્સ ગોઠવો. એ જ ફોલ્ડરમાં SERVER_SETTINGS.txt ની સમીક્ષા કરો.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>તમારા Brickadia એકાઉન્ટમાં સમર્પિત સર્વર હોસ્ટિંગ ટોકન જનરેટ કરો. તેને ખાનગી રાખો અને દરેક ઉદાહરણ માટે અલગ ટોકનનો ઉપયોગ કરો.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>કોપી ServerSettingsExample.ini થી CURE2\Saved\Config\WindowsServer\ServerSettings.ini જો તે પહેલાથી અસ્તિત્વમાં નથી. ત્યાં નકશા પરિભ્રમણ, બૉટો અને સ્વયંસંચાલિત અપડેટ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>આ પ્રોફાઇલ જાહેર CS2 સર્વર હોસ્ટ કરે છે. સંપૂર્ણ App 730 ડાઉનલોડ માટે જગ્યા આપો અને આ ઉદાહરણ માટે એક અલગ Steam Game Server Login Token બનાવો. ટોકન ખાનગી રાખો.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall દ્વારા જરૂરી 64-bit .NET 6 રનટાઇમ સ્થાપિત કરો. પ્રથમ લોન્ચ પછી Data\SettingsServer.xml રૂપરેખાંકિત કરો.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ઇન્સ્ટોલ કરો અને લોન્ચ પહેલાં પૂરી પાડવામાં આવેલ start.bat તપાસો. તે npm install ચલાવે છે અને npm start દ્વારા અનુસરવામાં આવે છે અને પ્રસ્થાન પર આદેશ વિંડો ખુલ્લી રાખે છે. હોસ્ટિંગ પહેલાં settings.json ને ગોઠવો.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ખેલાડીઓને આમંત્રિત કરતા પહેલા સમર્પિત સર્વર રૂપરેખાંકન તપાસો. ડિફૉલ્ટ કનેક્શન UDP 7777 અને 7778 નો ઉપયોગ કરે છે.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં સર્વર ID, પ્રદેશ અને સાચવેલ સેટિંગ્સને તપાસો. જો તમે બહુવિધ ઉદાહરણો હોસ્ટ કરો છો તો સર્વર ID બદલો.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>પૂરી પાડવામાં આવેલ Start Dedicated Server.bat ની સમીક્ષા કરો અને ઉપયોગ કરતા પહેલા તેના લોન્ચ સેટિંગ્સને ગોઠવો. Synix ના સ્ટાર્ટઅપ દલીલોમાં ઓનલાઈન સેવા ઓળખપત્રો ન મૂકો.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt ની સમીક્ષા કરો અને પ્રદાન કરેલ ઉદાહરણનો ઉપયોગ કરીને સર્વરને ગોઠવો. રમત તેના પોતાના નેટવર્ક સેટિંગ્સ મેનેજ કરે છે.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData માં Synix વિશ્વનો ઉપયોગ કરે છે. ખેલાડીઓ માટે સર્વર ખોલતા પહેલા ServerData\appsettings.json અને ServerData\Worlds\Synix માં વિશ્વ સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md માં વર્ણવેલ સર્વર સેટિંગ્સ અને બિલ્ટ-ઇન સ્થિતિ API ની સમીક્ષા કરો. સ્થિતિ અંત બિંદુ ડિફૉલ્ટ રૂપે પોર્ટ 3000 નો ઉપયોગ કરે છે.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix લોગિંગ સક્ષમ સાથે સમર્પિત GrappleServer શરૂ કરે છે. ઍક્સેસ અને નેટવર્કિંગ માટે તેના સર્વર સેટિંગ્સનો ઉપયોગ કરો.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam પ્રીસેટ Dropzone પર Wetlands શરૂ થાય છે. ગેમ મોડ, બોટની ગણતરી અને મેચ સેટિંગ્સની સમીક્ષા કરવા માટે પ્રદાન કરેલ સર્વર દસ્તાવેજીકરણનો ઉપયોગ કરો.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>શરૂ કરતા પહેલા ServerConfig.ini ની સમીક્ષા કરો. Synix આપેલ ગોઠવણી સાથે સમર્પિત ServerMap લોન્ચ કરે છે.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>રમત, Steam અને ક્વેરી પોર્ટ માટે સંદર્ભ તરીકે Configs\server.example.ini નો ઉપયોગ કરો. હોસ્ટિંગ પહેલાં તમારા પોતાના સર્વર સેટિંગ્સ સંપાદિત કરો.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>પ્રથમ લોન્ચ server.yaml બનાવે છે. ફાઇલને સંપાદિત કરતા પહેલા સર્વર બંધ કરો. સંદર્ભ તરીકે server.example.yaml નો ઉપયોગ કરો અને ઍક્સેસ પ્રતિબંધો અને નેટવર્ક સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. હોસ્ટિંગ પહેલાં નામ, પોર્ટ, પાસવર્ડ અને સાર્વજનિક દૃશ્યતા પ્રદાન કરેલ સર્વર પૅપરમાં તપાસો.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>આ પ્રોફાઇલ zamnhlmp મોડ સાથે બંડલ GoldSrc સર્વર શરૂ કરે છે. હોસ્ટિંગ પહેલાં મોડ સેટિંગ્સ અને સ્થાપિત નકશા તપાસો.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. Synix નો પ્રારંભ Warfare4Server સાથે થાય છે Steam લોગ વિકલ્પ. ઍક્સેસ અને નેટવર્કિંગને ગોઠવવા માટે સમર્પિત સર્વર સેટિંગ્સનો ઉપયોગ કરો.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>એકવાર શરૂ કરો, સર્વર બંધ કરો, પછી InfiniteRails_Data\config.txt સંપાદિત કરો. ખાલી whitelist.txt દરેકને જોડાવા દે છે.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>આ EpicCity નકશા શરૂ થાય છે. તમારા સર્વરને શેર કરતા પહેલા સાંભળો પોર્ટ, પ્લેયર મર્યાદા અને સર્વર નામની સમીક્ષા કરો.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>બંડલ સર્વર મેનેજર અથવા સર્વર s --init-config વિકલ્પ સાથે server-config.json બનાવો. પ્રારંભ કરતા પહેલા રૂપરેખાંકન તપાસો. સ્ટાર્ટઅપ દલીલોમાં ડિરેક્ટરી સર્વિસ ઓળખપત્રો ન મૂકો.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions હેઠળ સ્થાપન માર્ગદર્શિકાને અનુસરો અને હોસ્ટિંગ પહેલાં JsonData\ServerInfo.json ની સમીક્ષા કરો. Windows બિલ્ડ માટે .NET જરૂરિયાતો તપાસો.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>સમીક્ષા KoA\Saved\Config\WindowsServer\GameExample.ini. હોસ્ટિંગ પહેલાં સત્રનું નામ, નામ અને ખાનગી પાસવર્ડ Game.ini પર સાચવો.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. સમર્પિત સર્વર લોંચરમાં તમારા શેડને ગોઠવો. લોન્ચરનો ઉપયોગ કચરો શરૂ કરવા અને રોકવા માટે કરો.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg અથવા server.drift-example.cfg ને server.cfg પર કૉપિ કરો અને પ્રારંભ કરતા પહેલા તેને સંપાદિત કરો. સર્વર Steam રીલેનો ઉપયોગ કરે છે. પોર્ટ ફોરવર્ડિંગ જરૂરી નથી.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>પૂરી પાડવામાં આવેલ DeathMatch પ્રીસેટ DM-Mars અને DedicatedServer2 રૂપરેખાંકન ડિરેક્ટરીનો ઉપયોગ કરે છે. પ્રારંભ કરતા પહેલા Steam અને રમત પોર્ટ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>આ પ્રોફાઇલને ઇન્ટરેક્ટિવ મોડની જરૂર છે. ઇન્ટરેક્ટિવ મોડમાં DirectPlay અને એક વખત AllSrv નોંધણી માટે README_SERVER.txt અનુસરો. પહેલા કોઇ Allegiance Windows સેવા બંધ કરો. Synix સેવાને ઇન્સ્ટોલ અથવા મેનેજ કરતું નથી.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>આ Mansion પર 4v4 Hunt પ્રીસેટ શરૂ કરે છે. પ્રક્ષેપણ વિકલ્પો બદલવા માટે પૂરા પાડવામાં start_server.bat સામે પ્રદેશ અને રમત નિયમો સમીક્ષા કરો.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>હેડલેસ સર્વર ડિફૉલ્ટ રૂપે પૂરા પાડવામાં આવેલ Dedicated Server.bat માંથી પોર્ટનો ઉપયોગ કરે છે. હોસ્ટિંગ પહેલાં સર્વર સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix એ આલ્ફા ડાઉનલોડમાં Windows સર્વર એક્ઝેક્યુટેબલનો ઉપયોગ કરે છે. સર્વર આઉટપુટની સમીક્ષા કરો અને હોસ્ટિંગ પહેલાં કોઈપણ જરૂરી બેકએન્ડ સેટઅપ પૂર્ણ કરો.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. તેના પૂરી પાડવામાં આવેલ સેટિંગ્સ દ્વારા સર્વર ગોઠવો. ખેલાડીઓને કનેક્ટ કરવાની મંજૂરી આપતા પહેલા પસંદ કરેલ રમત મોડ અને નેટવર્ક સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>સમીક્ષા SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. આધારભૂત સેટિંગ્સ માટે Outerstellar_ServerOverrides_Help.txt જુઓ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. સર્વર ફાઇલોમાં ServerInfo.ini અને ServerConfiguration.ini ની સમીક્ષા કરો. પ્રારંભ કરતા પહેલા નેટવર્ક સેટિંગ્સ અને ત્યાં ઍક્સેસ ગોઠવો.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. હોસ્ટિંગ પહેલાં સમર્પિત સર્વર સેટિંગ્સ અને નેટવર્ક ગોઠવણીની સમીક્ષા કરો. Windows લોન્ચ આદેશ Steam સર્વર ટૂલ માંથી આવે છે.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat માં નામ આપવામાં આવ્યું દ્વિસંગી Windows લોન્ચ કરે છે. પ્રથમ રન પછી RemSurvival\Saved\Config\WindowsServer ની સમીક્ષા કરો.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>પ્રકાશનક ના સમર્પિત સર્વર EpicOnlineServices સેટિંગ્સ સાથે Renown_Combat\Saved\Config\WindowsServer\Engine.ini તૈયાર કરો. તે મૂલ્યોને ખાનગી રાખો. અલગ બેક અને RCON પોર્ટ તપાસો.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 રનટાઇમ સ્થાપિત કરો. config.json માં, AutoStartWorldName ને હાલની દુનિયામાં સેટ કરો અથવા AutoCreateAndLoadWorld ને ગોઠવો. વિશ્વ બદલતા પહેલા બેકઅપ રાખો.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix હેડલેસ સર્વર શરૂ કરે છે. તેના સરનામાંને શેર કરતા પહેલા રમત સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>સત્રને રૂપરેખાંકિત કરવા અને સર્વર શરૂ કરવા માટે પૂરા પાડવામાં આવેલ સર્વર લોંચરનો ઉપયોગ કરો. લોન્ચર બંધ કરતા પહેલા સત્રને બંધ કરો.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>પ્રારંભ કરતા પહેલા server.cfg સંપાદિત કરો. સર્વર મર્યાદાઓ માટે Readme-Server.txt અને રમત સેટિંગ્સ માટે ServerConfig હેઠળની ફાઇલોની સમીક્ષા કરો.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં SERVER_HOSTING_AGREEMENT.txt વાંચો. સમર્પિત સર્વર મૂળ રમત Steam ID ઉપયોગ કરે છે જ્યારે તે શરૂ થાય છે.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix સીધા dedicated_server.exe શરૂ થાય છે. કનેક્શનની વિગતો શેર કરતા પહેલા સર્વર કન્સોલ અને ગેમ સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>સર્વર સમુદાય સ્થિતિમાં શરૂ થાય છે. તમે જે સત્ર ચલાવવાનું વિચારી રહ્યા છો તે માટે Bin.Release.Dedicated માં game_server_config JSON ફાઇલોની સમીક્ષા કરો.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>પ્રથમ લોન્ચ પછી સર્વર રૂપરેખાંકન અને સ્થાન સાચવો. બાહ્ય બચત ડેટાને અલગથી બેકઅપ લો જો તે ઇન્સ્ટોલેશન ડિરેક્ટરીની બહાર હોય.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં સમાવિષ્ટ serverconfig.txt ની સમીક્ષા કરો. રમત તપાસો, ફાઇલ ટ્રાન્સફર અને તે ફાઇલમાં Steam ક્વેરી પોર્ટ.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>પ્રથમ પ્રારંભ Configs\WorldConfig.ini બનાવે છે. પ્રારંભ પૂર્ણ થાય ત્યાં સુધી રાહ જુઓ, સર્વર બંધ કરો, પછી હોસ્ટિંગ પહેલાં તે ફાઇલને સંપાદિત કરો.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. એકવાર શરૂ કરો, બંધ કરો, પછી storage\starbound_server.config સમીક્ષા કરો. સર્વર શેર કરતા પહેલા ઍક્સેસ પ્રતિબંધો અને ત્યાં ખેલાડી એકાઉન્ટ્સ સેટ કરો.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste પ્રથમ પ્રારંભ પર ડિફૉલ્ટ વિશ્વ બનાવે છે. સર્વર કન્સોલમાંથી પિન પ્રમાણપત્ર સાથે જોડાણ લિંકનો ઉપયોગ કરો. સ્થાનિક વપરાશકર્તાઓ જોડાણ પાસવર્ડ જોઈ શકે છે જો તમે તેને સ્ટાર્ટઅપ વિકલ્પોમાં શામેલ કરો.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>સર્વર મોડ અને ગેમ મોડ માટે launch.bat પ્રોમ્પ્ટ્સ પૂરા પાડવામાં આવ્યા હતા. સર્વર વિંડોમાં બંને પ્રોમ્પ્ટ્સ પૂર્ણ કરો. સર્વર બહાર જાય પછી તે વિંડો બંધ કરો.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build માં options.ini ની સમીક્ષા કરો. પૂરી પાડવામાં આવેલ સર્વર TCP પોર્ટ 58778 પર સાંભળે છે. ફક્ત વિશ્વસનીય ખેલાડીઓ સાથે કનેક્શનની વિગતો શેર કરો.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>પ્રારંભ કરતા પહેલા settings.json માં વિશ્વ સેટિંગ્સની સમીક્ષા કરો. Synix જ્યારે તમે સર્વર નામ, પાસવર્ડ, પોર્ટ અથવા ખેલાડી મર્યાદા બદલવા સ્થાપિત વિશ્વ સેટિંગ્સ રાખે છે.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>પૂરા પાડવામાં આવેલ સર્વર સાધનોનો ઉપયોગ કરીને ઝોનને ગોઠવો. ઝોનને વહેંચતા પહેલા ઍક્સેસ સેટિંગ્સ અને નેટવર્ક આવશ્યકતાઓની સમીક્ષા કરો.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>એકવાર શરૂ કરો, પછી બંધ કરો. Saved\Config\WindowsServer\Game.ini તૈયાર કરવા માટે SNM2020\Content\Docs\Dedicated-Server-README.txt અનુસરો. માલિક Steam ID સેટ કરો અને માન્ય સર્વર નામનો ઉપયોગ કરો.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં dedicated_server_config.json માં સેવ સ્લોટ અને નકશો પસંદ કરો. dedicated_server_attributes.txt માં બેકઅપ અને ગ્રહ સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>પ્રથમ પ્રારંભ પછી સર્વર સેટિંગ્સ અને રૂટની સમીક્ષા કરો. Steam ટૂલ Windows સર્વર TheBus\Binaries\Win64 હેઠળ લોન્ચ કરે છે.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ડિફૉલ્ટ દૃશ્યતા LAN છે. પ્રથમ લોન્ચ પછી server.cfg ની સમીક્ષા કરો અને ઇન્ટરનેટ પ્લેયર્સને મંજૂરી આપતા પહેલા પાસવર્ડ સેટ કરો.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>બંડલ Windows લોન્ચર PowerShell જરૂરી છે. README.en.md ની સમીક્ષા કરો અને હોસ્ટિંગ પહેલાં પર્યાવરણને ગોઠવો. example.env ફાઈલ માત્ર સંદર્ભ છે.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix Steam સર્વર અને લોગ વિકલ્પો સાથે સમર્પિત સર્વર શરૂ કરે છે. તમારા જોડાણ વિગતો માટે સર્વર લોગ તપાસો.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix કન્સોલ મોડમાં બંડલ TTT મોડ શરૂ કરે છે. હોસ્ટિંગ પહેલાં ttt\server.cfg અને નકશાના પરિભ્રમણની સમીક્ષા કરો.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં README_server.txt ની સમીક્ષા કરો. ક્વેરી પોર્ટ = ગેમ પોર્ટ + 1. દરેક કિસ્સામાં બંનેને મુક્ત છોડી દો.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker ના માલિક એકાઉન્ટ સાથે Steam પર સાઇન ઇન કરો. UP Server માં તમારા ટેબલ અને ઍક્સેસ સેટિંગ્સને ગોઠવો. ખેલાડીઓને આમંત્રિત કરતા પહેલા તેના વિંડોમાં જોડાણની વિગતોની પુષ્ટિ કરો.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>પુનઃપ્રારંભ વચ્ચે સમાન સાચવો પાથ અને દૃશ્ય રાખો. Steam માટે પૂરા પાડવામાં આવેલ README પુનર્વિતરણ આવશ્યકતાઓની સમીક્ષા કરો. રમત ટ્રાફિક Steam રીલે ઉપયોગ કરે છે.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>પ્રથમ લોન્ચ પછી સર્વર લોગ અને રમત સેટિંગ્સની સમીક્ષા કરો. રમત s સર્વર ફાઇલોમાં ઍક્સેસ ગોઠવો.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>આ પ્રોફાઇલ સમર્પિત સર્વર ટૂલમાંથી Windows Vengeance Reboot એક્ઝેક્યુટેબલનો ઉપયોગ કરે છે. હોસ્ટિંગ પહેલાં સર્વર સેટિંગ્સની સમીક્ષા કરો.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>હોસ્ટિંગ પહેલાં playlist.txt સંપાદિત કરો અને manual.txt સમીક્ષા કરો. ડિફૉલ્ટ Steam લોન્ચ પૂર્વ સેટ બૉટો સક્ષમ કરે છે.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ઇન્સ્ટોલ કરેલી serverprefs ફાઇલોને તપાસો અને સર્વર કન્સોલમાં વિશ્વ પસંદ કરો. અનુગામી સ્ટાર્ટ માટે સમાન સર્વર પસંદગીઓ વાપરો.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix માં પ્રારંભ કરતા પહેલા સમર્પિત સર્વરને રૂપરેખાંકિત કરવા માટે પ્રદાન કરેલ WildOmissionServerConfigurator.exe નો ઉપયોગ કરો.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>વિશ્વ પસંદ કરવા અને ગોઠવવા માટે સમર્પિત સર્વર વિંડોનો ઉપયોગ કરો. તેને શેર કરતા પહેલા પસંદ કરેલી દુનિયા માટે નેટવર્કિંગ સેટિંગ્સની પુષ્ટિ કરો.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>તમારા કનેક્શનની વિગતો શેર કરતા પહેલા Zector7Server દ્વારા પ્રદાન કરેલી સેટિંગ્સ અને ઍક્સેસ વિકલ્પોની સમીક્ષા કરો.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>આ GoldSrc આવૃત્તિ છે. પ્રારંભ કરતા પહેલા zp\server.cfg ની સમીક્ષા કરો અને zp\maps હેઠળ સ્થાપિત નકશાનો ઉપયોગ કરો.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>સમીક્ષા ZSGO\Content\DedicatedServer\ServerConfig.json. રમત અને Steam ક્વેરી પોર્ટ માટે વિવિધ મૂલ્યોનો ઉપયોગ કરો.</value></data>
 </root>

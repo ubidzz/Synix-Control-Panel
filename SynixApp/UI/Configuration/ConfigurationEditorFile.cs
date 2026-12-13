@@ -14,5 +14,5 @@ using Synix_Control_Panel.SynixApp.ServerHandler;
 
 namespace Synix_Control_Panel.SynixApp.UI.Configuration
 {
-	internal sealed record ConfigurationEditorFile(string Path, ConfigFormat Format);
+	internal sealed record ConfigurationEditorFile(string Path, ConfigFormat Format, bool AllowTextEditing = false);
 }

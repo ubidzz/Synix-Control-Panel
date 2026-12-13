@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "chivalry-deadliest-warrior",
   "catalogOrder": 173,
   "game": "Chivalry: Deadliest Warrior",
@@ -20,19 +20,43 @@
     "TD-Acropolis"
   ],
   "gameModes": [],
-  "configFileCreation": "Unknown",
+  "configFileCreation": "GameGenerated",
   "relativeConfigPath": "CDWGame\\Config\\PCServer-CDWGame.ini",
   "format": "StandardINI",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
   "optionalLaunchFiles": [],
   "launchFileSetupInstructions": "",
-  "needsConfigWarning": true,
-  "warningMessage": "This game requires configuration before it can boot properly.",
+  "needsConfigWarning": false,
+  "warningMessage": "",
   "iconUrl": "",
   "isQueryable": true,
   "probeProtocol": "Auto",
   "supportsManualConnectionTesting": true,
   "probePath": "",
-  "eosDeploymentId": ""
+  "eosDeploymentId": "",
+  "configuration": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "managedInputs": [
+      "ServerName",
+      "MaxPlayers",
+      "Port",
+      "QueryPort",
+      "ServerPassword",
+      "AdminPassword"
+    ],
+    "templates": [
+      {
+        "revision": 1,
+        "relativePath": "CDWGame\\Config\\PCServer-CDWGame.ini",
+        "templateFile": "PCServer-CDWGame.ini"
+      },
+      {
+        "revision": 1,
+        "relativePath": "CDWGame\\Config\\PCServer-CDWEngine.ini",
+        "templateFile": "PCServer-CDWEngine.ini"
+      }
+    ]
+  }
 }

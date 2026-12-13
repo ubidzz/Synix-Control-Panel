@@ -6034,6 +6034,7 @@ Synix فۆڵدەری ئۆکسیدەکەت یان پلگینەکانت نامێن
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>هاتنی Steam هەڵوەشێنرا، ڕەتکرایەوە، یان دانانی راستکراو نەیتوانیوە پشتڕاست بکرێتەوە.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی {0} ە.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>هەڵەی Steam: AppID نەدۆزرایەوە، هیچ بەشداربوونێک نەبوو، یان SteamCMD هەڵەیەکی ڕاگەیاند.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ئەم ڕێکخستنانە دووبارە دەخوێنێتەوە پێش �
 ئەگەر یاریزانەکان نەتوانن بچنە ناوەوە
 پشکنینی بڵاوکراوە، یاری/بڵاوکەرەوە، پێداویستییەکانی مۆد، و دەروازەی ڕاستەقینەی بڵاوکراوەی هەڵبژێردراو. بۆ دەرچوونی خێرا، پشکنینی تۆماری یاریەکە بکە بۆ ڕێککەوتن، کاتی ئەنجامدان، بیرەوەری، یان هەڵەی پشتبەستن.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>بەکاربهێنە game.mods GUID لە خزمەتگوزاری JSON -addons/-addonsDir تاقیکردنەوەیەکی ناوخۆییە کە جۆرێکی جیاوازە لە میوانداریکردن، نەک Steam Workshop ID دابەزاندنی.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
 
 1. سێرڤەرەکە بە تەواوی دەست پێ بکە بۆ دەستپێکردنی سەرەتایی، داببەزێنە و پاشان ڕێکخستنی پێناسەکانی سێرڤەرەکەت بکە!
 
-2. گۆڕینی "serverConfig_Core.txt" بۆ ڕێکخستنەوەی بژاردەکانی ریگمنٹ، شێوازی یاری و ناسنامەی بەڕێوەبەر.
+2. گۆڕینی "serverconfig_default.txt" بۆ ڕێکخستنەوەی بژاردەکانی ریگمنٹ، شێوازی یاری و ناسنامەی بەڕێوەبەر.
 
 3. بەڵگەنامەی فەرمی: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix نەیتوانی بابەتێک بدۆزێتەوە کە "{0}" تێدایە.
@@ -11910,13 +11911,13 @@ Synix ئەم ڕێکخستنانە دووبارە دەخوێنێتەوە پێش �
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>بابه ت</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>دەستپێکردنی بژاردەکان و سکریپتی دەرەکی</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>مەرج نییە</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
 
-1. جارێک سێرڤەرەکە دەستپێک بکە بۆ دەرهێنانی 'Settings.xml', پاشان دابگرە.
+1. کاتی ڕەوانەکردنی 64-bit .NET 6 بۆ CryoFall جێبه جێ بکە، جارێک серڤەرەکە دەست پێ بکە، پاشان دابخرە.
 
-2. دەستکاریکردنی بەڵگەنامەی XML بۆ تایبەتمەندیکردنی یاساکانی خزمەتگوزاری یاری و پێوەرەکانی پاراستن.
+2. دەستکاری "Data\SettingsServer.xml" بۆ ڕێکخستنەوەی خزمەتگوزاری و ئۆپەراتۆرەکانی.
 
-3. بەڵگەنامەی فەرمی: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. بەڵگەنامەی فەرمی: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>دۆخی ئێستای ڕاگەیاندنی بزوێنەری Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
 
@@ -12133,11 +12134,11 @@ Modrinth دابەزاندنەکان پشکنین کراون. پشتگیریکر�
 پشکنینەکان تۆماری نوێ دەخوێننەوە و ڕاپۆرتی شکست بۆ Java، بیرەوەری، پشتبەستن، پورت، جیهان، و کێشەکانی کات دەخوێننەوە. هیچ نمونەیەک نەدۆزراوەتەوە کە بسەلمێنێت کە خزمەتگوزاریەکە تەندروستیە. کارامەیی چاودێری داهاتی دادەخات CPU و RAM پێوانەکردنەکان جێگیر نین بۆ یاری تیک پرۆفیڵ.
 
 کاتی دیاریکراوەکان دەستپێکردنەوەی ئێستای Synix و ڕێکخستنەکانی خزمەتگوزاری دەکەنەوە. ڕۆژە پێویستەکان هەڵبژێرە، کات، هەڵسوکەوتی چاوەڕێکردنی یاریزان، پشتگیری و هەڵبژاردەکانی نوێکردنەوە، پاشان پشکنین و تۆمارکردن. شوێنی کارەکە کاتی دووەم دروست ناکات یان کاتی خۆت بە ئۆتۆماتیکی دەگۆڕێت.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>پێویست بە ڕێکخستنی گرنگە:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>پێویست بە ڕێکخستنی گرنگە:
 
-1. جارێکی تر خزمەتگوزاریەکە ڕابگرە بۆ دروستکردنی 'ServerConfig.json'، پاشان بیوەستێنە
+1. دەروازەکانی TCP و UDP لە "SFS2X\config\server.xml" بڕوانە.
 
-2. نوێکردنەوەی فۆڕمی JSON بۆ دیاریکردنی یاساکانی تیرە و جۆرەکانی دورگە
+2. Synix خزمەتگوزاری Java بە "SFS2X\oor-server.bat" دەستپێدەکات.
 
 3. بەڵگەنامە رەسمییەکان: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>پێویستی بە پێکهاتەیەکی متامۆد: سۆرس و سۆرس مۆد گونجاوە بۆ ئەم وەشانەی خزمەتگوزاری. پلگینەکانی .smx کە کۆپیل کراون بە سیستەمی سینێرجی/ زیادکردن/ شێوازی سەرچاوە/ پلگینەکان بەکاردەهێنن. وەرگێڕان و زانیارییە یارییەکان و درێژکراوەکان کە لەگەڵیاندا هاتوون، فولدێرە دۆکیومێنتەکانیان هەڵدەگرن.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>گەشەپێدەر بەڵگەنامەی پشتگیری مۆد multiplayer و بەڕێوەبەری مۆد. مۆدەکانی بونیاد 41 و بونیاد 42 ناگۆڕێن. پێناسەی مۆد، وابەستەییەکان، ڕیزبەندی بارکردن و دامەزراندنی خزمەتگوزاری تایبەت دەبێت هاوکێش بێت لەگەڵ بنیاتنانی دامەزراو. پێداچوونەوە بە هۆشدارییە ناسەقامەنەکان و پشتڕاستکردنەوەی جیهان پێش ئەوەی گۆڕانکارییەکان ڕووبدات.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>کۆکردنەوەی ڕەخنەیی پێویستە:
 
 1. سێرڤەرەکە بە تەواوی دەست پێ بکە بۆ دەستپێکردنی سەرەتایی، داببەزێنە و پاشان ڕێکخستنی پێناسەکانی سێرڤەرەکەت بکە!
 
-2. گۆڕینی "Game.ini" بۆ دانانی یاساکانی کەرت و کۆنترۆڵی گەیشتن بە سەلامەتی.
+2. پێداچوونەوە بە "DedicatedServerConfig.cfg" و گۆڕینی وشەی نهێنی پێش هەڵگرتنی.
 
 3. بەڵگەنامەی فەرمی: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>پاکێجەکانی مۆد سێرڤەر</value></data>
@@ -14401,4 +14402,92 @@ Synix بە کراوەیی بمێنێتەوە یان کەم بکرێتەوە. پ�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>جووتکردنی گەیشتنە لە دوورەوە گواستنەوەی نییە. ئه گه ر ده ستبه كاربكه یت به رێگه ی دووره وه ، دوای گه ڕانه وه ی Synix کۆمپیوته ره نوێیه كه له گه ڵ ئه كاونته كه ت له manager.synix.info جووت بكه .</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>پشتگیری بۆ مۆدەکانی серڤەر بۆ ئەم وەشانە پشتڕاست نەکراوە. پێش هەڵبژاردنی فولدرەکە، ڕێنماییەکانی خوێنەرە تایبەتەکەی مۆدەکان بنووسە.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>پەکەکانی مۆد بۆ Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>فایلە .pak گونجاوەکان ڕاستەوخۆ بخە فۆڵدەری mods لە серڤەری تایبەتدا. ناوی فایلە تایبەتەکان بەکاربهێنە و خزمەتگوزاری و یاریزانەکان لە وەشانە گونجاوەکاندا بپارێزە.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>دامەزراندنی دروستکراوەکانی Metamod و CounterStrikeSharp لە ژێر game/csgo/addons دا. ڕێنماییەکانی نووسەری پلگینەکان بۆ پشتبەستنەکان و دەستپێکردنەوەی خزمەتگوزاری جێبەجێ بکە.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>پەکەکانی گۆڕینی серڤەر</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>دایرکتۆری سەرەکی فۆڵدەرەکانی پاکتەکان بە --mods-dir هەڵبژێرە و ناسنامەی مانیستەکانی پاکتەکە بە --enable-mods تێپەڕێنە. پێداچوونەوە بە گونجاوبوونی پاشەکەوت بکە پێش ئەوەی کە پاکتەکە چالاک بکەیت.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>ئامرازی Steam ڕاستەوخۆ AceSquaredDedicated.exe دەستپێدەکات. پێش بڵاوکردنەوەی پەیوەندیەکە، پێناسەکانی خزمەتگوزاری خۆی پێداچوونەوە بکە.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>یەکەم هەڵدانە Server Config.ini دروست دەکات سێرڤەرەکە ڕابگرە بۆ گۆڕینی پێناسەکانی رێی و دەستپێکردن لەوێ. کۆنسۆلەکە پشکنین بکە بۆ کۆدی پەیوەندیکردنەکەت.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>پێش دەستپێکردنی پێداچوونەوە بە StartServer.bat و ڕێکخستنەکانی серڤەرەکەت بکە. دەستپێكەر پێناسەی خزمەتگوزاری ئینتەرنێتی بڵاوكەرەكە هەڵدەگرێت.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Assetto Corsa EVO ە. بەکاربهێنە دەستپێکەری خزمەتگوزاری دابینکراو بۆ هەڵبژاردنی پراکتی، ئۆتۆمبێل، پێناسەی تۆڕ و یاساکانی دانیشتن. دەستپێکردن و ڕاگرتنی دانیشتنەکان لە شاشەکە.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>پێداچوونەوە AstroColony\Saved\Config\WindowsServer\ServerSettings.ini پێش هەڵگرتنیش شفرەت و توانای و ناسنامەی بەڕێوەبەری Steam دابمەزرێنن.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>پێش دەستپێکردنی خوێندنەوە بۆ لێدوانە هەڵوەشاندنەکە کە لەگەڵ فایلەکانی серڤەردا هاتووە. پێداچوونەوە بە ڕێکخستنەکانی خزمەتگوزاری و پاشەکەوتکردنی شوێنی پێش بانگهێشتکردنی یاریزانەکان.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>بەکاربهێنە پێناسەکانی خزمەتگوزاری تایبەت بۆ کۆنتڕۆڵکردنی گەیشتن و تۆڕکردن. بۆ وردەکاری پەیوەندیەکان کۆنسۆلەکەی پشکنین بکە.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>پێداچوونەوەی Birthright\Saved\Config\WindowsServer\Game.ini بۆ ناو و پێناسەی خزمەتگوزاری. سێرڤەر پێناسەکانی تۆڕەکەی بەڕێوەبردەکات.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>دوای دەستپێکردنی یەکەم، سێرڤەرەکە ڕابگرە. ڕێکخستنەوەی بەڕێوەبەرەکان و پێناسەکانی جیهان لە BRICK_2\Saved\BrickServer.json. پێداچوونەوە SERVER_SETTINGS.txt لە هەمان فولدرە.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>تۆکنێکی تایبەت بە خزمەتگوزاری هۆستینگ لە هەژماری Brickadia ەکەت دروست بکە. بە نهێنی بپارێزە و بۆ هەر حاڵەتێک تۆکنێکی جیا بەکاربهێنە.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>کۆپی ServerSettingsExample.ini بۆ CURE2\Saved\Config\WindowsServer\ServerSettings.ini ئەگەر پێشتر بوونی نییە. پێداچوونەوە بە سووڕانەوەی نەخشەکان، بۆتەکان و نوێکارییە ئۆتۆماتیکییەکان لەوێ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ئەم پڕۆفایلە خاوەنی серڤەری گشتی CS2 یە. بۆ داگرتنی تەواوی App 730 جێگای بۆ دابنێ و Steam Game Server Login Token ێکی جیا بۆ ئەم نمونەیە دروست بکە. هێشتنەوەی هێمای نهێنی.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>کاتی 64-bit .NET 6 کە لە CryoFall دا پێویستە جێبه جێ بکرێت. لەدوای یەکەم هەڵدانەوە، Data\SettingsServer.xml دابمەزرێنە.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>دانانی Node.js و پێداچوونەوە بە start.bat پێش دەستپێکردن. npm install و npm start دێت و پەنجەرەی فەرمان لە دەرچووندا کراوەیە. پێش پێشکەشکردنی ماڵپەڕەکە settings.json دابمەزرێنە.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>پێش بانگهێشتکردنی یاریزانەکان کۆنفڕیناسیۆنی خزمەتگوزاری تایبەتەکان پشکنین بکە. پێوه ندی به شێوه یه کی پێشکه ش UDP 7777 و 7778 به کارده هێنرێت.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>پشکنینی ناسنامەی خزمەتگوزاری، ناوچەکە و پێناسەکانی پاشەکەوتکراو پێش میزبانیکردن. ناسنامەی خزمەتگوزاری بگۆڕە ئەگەر چەند حاڵەتێکی میزبانی بکەیت.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>پێداچوونەوە بە Start Dedicated Server.bat پێشکەشکراوەکە بکە و پێش بەکارھێنانی ڕێکخستنەکانی دەستپێکردنەکەشی کۆنگرە. بڕوانامەی خزمەتگوزاری ئۆنلاین لە ئارگۆمێنتی دەستپێکردن لە Synix دا دابنێن.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>پێداچوونەوە بە duckoleon_content\config\ConfigTemplate.txt و ڕێکخستنی خزمەتگوزاری بە بەکارهێنانی نموونەی پێشکەشکراو. یارییەکە ڕێکخستنەکانی تۆڕەکەی خۆی بەڕێوە دەبات.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix جیهانی Synix لە ServerData دا بەکاردەهێنێت. پێداچوونەوە بە ServerData\appsettings.json و ڕێکخستنەکانی جیهان لە ServerData\Worlds\Synix پێش کردنەوەی خزمەتگوزاری بۆ یاریزانان.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>پێداچوونەوە بە ڕێکخستنەکانی خزمەتگوزاری و دۆخی API ی ناوبراو کە لە README.md دا باس کراوە. خاڵی کۆتایی ڕەوش بە شێوەی پێشوەختە پۆرت 3000 بەکاردەهێنێت.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix دەستپێدەکات بە تایبەت GrappleServer بە چەککردنی دار. بۆ گەیشتن و پەیوەندیکردن بە تۆڕەکان بە پێناسەکانی خزمەتگوزاری بەکاربهێنە.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>دانانی پێشوەختەی Steam دەستپێدەکات Dropzone لەسەر Wetlands. بەکاربهێنە بەڵگەنامەی خزمەتگوزاری پێشکەشکراو بۆ پێداچوونەوە بە شێوازی یاری، ژماردنی بۆت و پێناسەکانی پێوەندی.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>پێش دەستپێکردنی پێداچوونەوە ServerConfig.ini Synix تایبەت بە ServerMap بە پێکهاتەی دابینکراو دەستپێدەکات.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini وەک ئاماژەیەک بەکاربهێنە بۆ یارییەکە، Steam و پۆرتەکانی پرسیار. دەستکاریکردنی پێناسەکانی خوێنەرەکەت پێش میزبانیکردن.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>یەکەم هەڵدانە server.yaml دروست دەکات پێش دەستکاریکردنی فایلەکە خزمەتگوزاری ڕابگرە. بەکارھێنانی server.example.yaml وەک ئاماژەیەک و پێداچوونەوە بە سنوردارکردنی گەیشتن و ڕێکخستنەکانی تۆڕ.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Gang Beasts ە. لە پێش پێشکەشکردنی هۆستینگدا ناو، پۆرت، وشەی نهێنی و بینایی گشتی لە پەردەی خزمەتگوزاری پێشکەشکراوەکە پێداچوونەوە بکە.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ئەم پرۆفایلە خزمەتگوزاری GoldSrc بە مۆد zamnhlmp دەستپێدەکات. پێش پێشکەشکردنی میوانداری، پێناسەکانی مۆد و نەخشەکانی دامەزراندنەکە بزانە.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Industrial Legion ە. Synix دەست پێدەکات بە Warfare4Server بە بژاردەی Steam log. بەکاربهێنە پێناسەی خزمەتگوزاری تایبەت بۆ ڕێکخستنی گەیشتن و تۆڕکردن.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>جارێک دەست پێ بکە، خادمەکە ڕابگرە، پاشان دەستکاری InfiniteRails_Data\config.txt بکە. بۆشایی whitelist.txt ڕێگە بە هەمووان دەدات بەشداری بکەن.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ئەمە نەخشەی EpicCity دەست پێ دەکات. بەر لە دابەشکردنی خزمەتگوزاریەکەت، بەندەری گوێگرتن، سنووری یاریزان و ناوی خزمەتگوزارییەکان پێداچوونەوە بکە.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json دروست بکە بە بەڕێوەبەری خزمەتگوزاریی بەستراوەوە یان خزمەتگوزاریی --init-config پێش دەستپێکردنی پێداچوونەوە بە پێکهاتەکە. بڕوانامەی خزمەتگوزاری دایرکتۆریش لە ئارگۆمێنتی دەستپێکردندا دابنێ.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>لەژێر (Setup Instructions) دا ڕێنمایی دامەزراندن جێبەجێ بکە و پێش دامەزراندنی (JsonData\ServerInfo.json) پێداچوونەوە بکە. پێداویستییەکانی .NET بۆ دروستکردنی Windows پشکنین بکە.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>پێداچوونەوە KoA\Saved\Config\WindowsServer\GameExample.ini ناوى دانیشتنه که دابنێ، ناو و پاسۆردى تایبه ت له Game.ini بپارێزێ پێش به ڕێوه بردنى.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Legends of Aria Eternal ە. شاردەکەت لە شاندەرێکی خزمەتگوزاری تایبەت پێکبهێنە. بۆ دەستپێکردن و وەستاندنی پارچەیەکە، بە دەستپێکردنەکە بەکاربهێنە.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>کۆپی server.rp-example.cfg یان server.drift-example.cfg بۆ server.cfg بکە و پێش دەستپێکردنی دەستکاری بکە. серڤەرەکە رێی Steam بەکاردەهێنێت. ناردنی بەندەر پێویست ناکات.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>پێناسەی پێشوەختەی DeathMatch کە دابینکراوە بەکاردەهێنێت DM-Mars و پێناسەی پێناسەی DedicatedServer2. پێش دەستپێکردنی پشکنین بۆ پۆرتەکانی Steam و یارییەکان بکە.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ئەم پرۆفایلە پێویستی بە شێوازی ئینتراکتیڤ هەیە. پەیڕەوی README_SERVER.txt بکە بۆ تۆمارکردنی DirectPlay و تۆمارکردنی یەکجار AllSrv لە شێوازی ئینتەرایکتیڤدا. سەرەتا خزمەتگوزاری Allegiance Windows ڕابگرن. Synix دامەزراندن و بەڕێوەبردنی خزمەتگوزارییەکە ناکات.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ئەمە دەست پێدەکات بە دانانی پێشوەختەی 4v4 Hunt لەسەر Mansion. پێداچوونەوە بە یاساکانی ناوچەکە و یارییەکە لە بەرامبەر start_server.bat کە پێشکەش کراوە کاتێک بژاردەکانی دەستپێکردن بگۆڕیت.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>خزمەتگوزاری بێ سەر بە شێوەی پێشەوا دەروازەی Dedicated Server.bat بەکاردەهێنێت. پێناسەکانی خزمەتگوزاری پێش میزبانی پێداچوونەوە بکە.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix بەکارھێنانی Windows server executable لە داگرتنی ئەلفا. پێداچوونەوە بە دەرچوونی خزمەتگوزاری و تەواوبوونی هەر دامەزراندنێکی پشتەوەی پێویست پێش میزبانیکردن.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Operation Valor ە. سیڤەرەکە بە پێی پێناسەکانی دابینکراو پیک بکە. پێداچوونەوە بە شێوازی یاریی دیاریکراو و پێناسەکانی تۆڕ پێش ئەوەی ڕێگە بە یاریزانەکان بدرێت پەیوەندی بکەن.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>پێداچوونەوە SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini بۆ دانانی پشتگیریکراو بڕوانە Outerstellar_ServerOverrides_Help.txt.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Over The Top: WWI ە. پێداچوونەوە ServerInfo.ini و ServerConfiguration.ini لە فایلەکانی خزمەتگوزاری. پێش دەستپێکردنی ڕێکخستنەکانی تۆڕ و گەیشتن بەو وێستگەیە دەستنیشان بکە.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Past Fate ە. پێداچوونەوە بە ڕێکخستنەکانی خزمەتگوزاری تایبەت و پێکهاتەی تۆڕ پێش پێشکەشکردنی میزبانی. فەرمانى دەستپێکردنى Windows لە ئامرازى خزمەتگوزاری Steam هاتووە.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix دوانەیی Windows بە ناوی StartServer.bat دەستپێدەکات. پێداچوونەوە بۆ RemSurvival\Saved\Config\WindowsServer دوای یەکەم هەڵگەڕانەوە.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>سەرەتا ئامادەکردنی Renown_Combat\Saved\Config\WindowsServer\Engine.ini لەگەڵ ڕێکخستنەکانی خزمەتگوزاری تایبەت بە بڵاوکەرەوە EpicOnlineServices ئەو نرخانە بە نهێنی بپارێزە. پشکنینی مۆری جیا و دەروازەکانی RCON بکە.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>کاتی ڕەوانەکردنی x64 .NET 8 جێگیر بکە. لە ساڵی config.json دا AutoStartWorldName بۆ جیهانێکی هەناسەدان دابنێ یان AutoCreateAndLoadWorld دابڕێژێ. پێش گۆڕینی جیهان پشتیوان بن</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix سێرڤەری بێ سەر دەست پێ دەکات. پێش بڵاوکردنەوەی ناونیشانی یارییەکە پێداچوونەوە بە ڕێکخستنەکان بکە.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>بەکاربهێنە دەستپێکەری خزمەتگوزاری دابینکراو بۆ ڕێکخستنەوەی دانیشتنەکە و دەستپێکردنی خزمەتگوزاریەکە. دانیشتنی لە شاشەکە ڕابگرە پێش داخستنی.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>پێش دەستپێکردنی دەستکاری server.cfg بکە. پێداچوونەوە Readme-Server.txt بۆ سنووری خزمەتگوزاری و فایلەکانی ژێر ServerConfig بۆ پێناسەی یاری.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>پێش پێشکەشکردنی بەرنامەکە SERVER_HOSTING_AGREEMENT.txt بخوێنەوە. خوێنەرە تایبەتەکە کاتێک دەستپێدەکات، ناسنامەی Steam ی یاری بنەڕەتی بەکاردەهێنێت.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ڕاستەوخۆ دەست پێدەکات dedicated_server.exe پێش ئەوەی وردەکاری پەیوەندیەکان بڵاو بکەیتەوە، پێناسەکانی کۆنسۆڵی خزمەتگوزاری و یارییەکان پێداچوونەوە بکە.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>سێرڤەرەکە لە شێوازی کۆمەڵی دەستپێدەکات. دۆسیەکانی game_server_config JSON لە Bin.Release.Dedicated بۆ دانیشتنەکە کە دەتەوێت ئەنجام بدەیت پێداچوونەوە بکە.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>کۆنفڕیناسیۆنی خزمەتگوزارییەکان پێداچوونەوە بکە و شوێنی پاش دەستپێکردنی یەکەم بپارێزە. پشتیوانکردنی داتاکانی پاشەکەوتکردنی دەرەکی بە جیا ئەگەر لە دەرەوەی دایرکتۆری دامەزراندن بێت.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>پێش پێشکەشکردنی ماڵپەڕەکە پشکنینی serverconfig.txt بکە. یارییەکە، گواستنەوەی فایلەکان و پۆرتەکانی پرسیارە Steam لەو فایلەدا بکۆڵە.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>یەکەم دەستپێک Configs\WorldConfig.ini دروست دەکات. چاوەڕێی دەستپێكردنە تا تەواو بێت، وەستاندنی خزمەتگوزاری، پاشان دەستکاری ئەو فایلە بکە پێش ئەوەی میزبانی بکەیت.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Starbound ە. جارێک دەست پێبکەن، وەستێنەوە، پاشان پێداچوونەوە storage\starbound_server.config بکەن. پێش به شداریکردن له سه ر سێرڤه ر، ڕێگریه کانی ده رچوون و حسابه کانی یاریزان دابنێن.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste جیهانێکی پێشوەختە دروست دەکات لە سەرەتادا. بەستەری پەیوەندی لەگەڵ بڕوانامەی پەیوەستکراو لە کۆنسۆڵی خزمەتگوزاری بەکاربهێنە. بەکارهێنەرانی ناوخۆیش لەوانەیە وشەی نهێنی پەیوەندیەکە ببینن ئەگەر لە بژاردەکانی دەستپێکردندا دابنێیت.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>بەرنامەی launch.bat بۆ شێوازی خزمەتگوزاری و شێوازی یاری دابینکراوە. هەردوو داواکارییەکە لە پەنجەرەی خزمەتگوزاری تەواو بکە. ئەو پەنجەرەیە داخستە دوای دەرچوونی خزمەتگوزارییەکە.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>پێداچوونەوە بە options.ini لە Community-Server-Build خزمەتگوزاری دابینکراو لە پۆرت TCP 58778 گوێ دەگرێت. زانیاری پەیوەندی تەنها لەگەڵ یاریزانانی متمانە پێکراو بڵاوبکەرەوە.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>پێش دەستپێکردنی پێداچوونەوە بە پێناسەکانی جیهان لە ساڵی settings.json Synix پێناسەی جیهانیی دامەزراوەکە لە کاتی گۆڕینی ناوی خزمەتگوزاری، وشەی نهێنی، بەندەر یان سنوورداری یاریزاندا دەپارێزێت.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ڕێکخستنی ناوچەکە بە بەکارهێنانی ئامرازەکانی خزمەتگوزاری دابینکراو. پێش دابەشکردنی ناوچەکە پێداچوونەوە بە پێناسەکانی گەیشتن و پێداویستییەکانی تۆڕ.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>جارێک دەست پێ بکە، پاشان ڕابگرە. SNM2020\Content\Docs\Dedicated-Server-README.txt بۆ ئامادەکردنی Saved\Config\WindowsServer\Game.ini پەیڕەو بکە. ناسنامەی خاوەن Steam دیاری بکە و ناوێکی خزمەتگوزاری بەکاربهێنە.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>پێش پێشکەشکردنی هۆستینگ شوێنی پاشەکشەکردن و نەخشە لە dedicated_server_config.json هەڵبژێرە. پێداچوونەوە بە پێناسەی پشتیوان و سیارەکان لە dedicated_server_attributes.txt</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>دوای دەستپێکردنی یەکەم پێداچوونەوە بە ڕێکخستنەکانی خزمەتگوزاری و ڕێڕەوەکە. ئامرازی Steam خزمەتگوزاری Windows لەژێر TheBus\Binaries\Win64 دەستپێدەکات.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>دیاردەی پێشوەختە LAN. دوای دەستپێکردنی یەکەم، پشکنینی server.cfg بکە و شفرەتێک دابنێ پێش ئەوەی ڕێگە بە یاریزانانی ئینتەرنێت بدەیت.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>لەشەکۆی Windows دا پێویستی بە PowerShell هەیە پێداچوونەوە بە README.en.md و ڕێکخستنەوەی ژینگە پێش کۆبوونەوە. دۆسیەی example.env تەنها ئاماژەیە.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix سێرڤەری تایبەت بە Steam دەستپێدەکات و بژاردەکانی سێرڤەر و تۆمار دەکات. بۆ وردەکاری پەیوەندییەکان لە ڕۆژنامەی خزمەتگوزارییەکان بڕوانە.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix مۆد TTT لە شێوازی کۆنسۆل دەستپێدەکات. پێداچوونەوە ttt\server.cfg و سووڕانەوەی نەخشە پێش پێشکەشکردن.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>پێش پێشکەشکردنی بەرنامە README_server.txt پێداچوونەوە بکە. دەروازەی پرسیار = دەروازەی یاری + 1. بۆ هەر حاڵەتێک هەردوکیان ئازاد بکە.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>پەیوەندی بە Steam بکە بە هەژمارێک کە خاوەنی Ultimate Poker ە. پێناسەی خشت و دەستپێكردنی دەستپێكردنەکەت لە UP Server دانەبەستن. پێش بانگهێشتی یاریزانەکان وردەکاری پەیوەندی لە پەنجەرەکەیدا پشتڕاست بکە.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>هەمان ڕێڕەوی پاشەکەوتکردن و سیناریۆی نێوان دەستپێکردنەوە بپارێزە. پێداچوونەوە بە پێداویستییە دابەشکراوەکانی README بۆ Steam. هاتووچۆی یارییەکە بە رێی Steam کاردەکات.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>پشکنینی تۆمار و پێناسەی یاریی خزمەتگوزاری دوای دەستپێکردنی یەکەم. دەستنیشانکردنی ڕەوانەکەر لە فایلەکانی خزمەتگوزاری یارییەکە.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ئەم پرۆفایلە بەکارھێنانی Windows Vengeance Reboot جێبەجێ دەکرێت لە کەرەستەی خزمەتگوزاری تایبەت. پێداچوونەوە بە ڕێکخستنەکانی خزمەتگوزاری پێش میزبانیکردن.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>دەستکاری playlist.txt و پێداچوونەوە manual.txt پێش پێش پێشوازی. پێناسەی پێشوەختەی دەستپێکردنی Steam بۆتەکان چالاک دەکات.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>فایلەکانی serverprefs ی دامەزراندوو پێداچوونەوە بکە و جیهان لە کۆنسۆڵی خزمەتگوزاری هەڵبژێرە. بۆ دەستپێکردنی دواتر هەمان هەڵبژاردنی خزمەتگوزاری بەکاربهێنە.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>بەکاربهێنە WildOmissionServerConfigurator.exe بۆ ڕێکخستنی серڤەری تایبەت پێش دەستپێکردنی Synix</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>لە پەنجەرەی سێرڤەری تایبەت بەکاربهێنە بۆ هەڵبژاردنی و ڕێکخستنەوەی جیهان. پێش ئەوەی بڵاو بکەیتەوە، پێناسەکانی تۆڕی پێوەندییەکان بۆ جیهانی هەڵبژێردراو پشتڕاست بکە.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>پێش ئەوەی وردەکاری پەیوەندیەکەت بڵاو بکەیتەوە، پێداچوونەوە بە پێناسەکان و بژاردەکانی گەیشتن کە لەلایەن Zector7Server ەوە دابینکراوە بکە.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ئەمە چاپی GoldSrc یە. پێش دەستپێکردن پێداچوونەوە بە zp\server.cfg بکە و نەخشەکانی ژێر zp\maps بەکاربهێنە.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>پێداچوونەوە ZSGO\Content\DedicatedServer\ServerConfig.json بەهای جیاواز بەکاربهێنە بۆ یارییەکە و پۆرتەکانی پرسیاری Steam.</value></data>
 </root>

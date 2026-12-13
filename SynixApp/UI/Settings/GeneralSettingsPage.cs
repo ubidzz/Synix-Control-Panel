@@ -25,6 +25,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Settings
 		{
 			InitializeComponent();
 			InitializeAppearanceCard();
+			InitializeHologramCard();
 			InitializeResponsiveCards();
 			PopulateLocalizedOptions();
 			cmbSteamCmdDownloadMode.SelectedIndexChanged +=

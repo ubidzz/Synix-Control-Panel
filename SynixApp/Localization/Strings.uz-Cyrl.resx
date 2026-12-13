@@ -6034,6 +6034,7 @@ Synix томонидан бошқариладиган махфий сўзлар 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam логин бекор қилинган, рад этилган ёки тасдиқланган ўрнатиш текширилмаган.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Хато: АппИД топилмади, абонент ёʻқ ёки SteamCMD хато ҳақида хабар берди.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ёзувни таҳрирлашдан ёки бошлашдан олдин
 Агар ўйинчилар қўшилолмаса
 Текшириш нашри, ўйин / юкловчи версияси, керакли модлар ва танланган нашрнинг ҳақиқий порт / протоколини. Эрта чиқиш учун ўйинлар дафтарида келишув, иш вақти, хотира ёки боғлиқлик хатолари мавжудлигини текширинг.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON серверида гаме.модс ГУИД ёзувларидан фойдаланинг. Маҳаллий -addons / -addonsDir синовлари алоҳида хостинг усули бўлиб, Steam Wоркшоп ИД ўрнатилиши эмас.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
 
 1. Серверни дастлабки ишга тушириш учун тўлиқ ишга туширинг, уни ўчириб қўйинг ва кейин сервер созламаларини созланг!
 
-2. "serverConfig_Core.txt" ни ўзгартириш регимент вариантлари, ўйин режимлари ва админ идентификаторларини мослаш учун.
+2. "serverconfig_default.txt" ни ўзгартириш регимент вариантлари, ўйин режимлари ва админ идентификаторларини мослаш учун.
 
 3. Расмий ҳужжатлар: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" га эга мавзу тополмади.
@@ -11910,13 +11911,13 @@ Synix ёзувни таҳрирлашдан ёки бошлашдан олдин
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>МАҚОЛАС</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Опциялар ва ташқи скриптларни ишга туширинг</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Зарур эмас</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
 
-1. Серверни "Settings.xml" ни чиқариб ташлаш учун бир марта бошланг, сўнгра уни ўчириб қўйинг.
+1. CryoFall учун 64-bit .NET 6 ишга тушириш вақтини ўрнатинг, серверни бир марта ишга туширинг, сўнгра уни ёпинг.
 
-2. Ўйин серверлари қоидалари ва ҳимоя қийматларини мослаштириш учун XML ҳужжатини таҳрирланг.
+2. Сервер ва унинг операторларини мослаш учун 'Data\SettingsServer.xml' ни таҳрирланг.
 
-3. Расмий ҳужжатлар: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Расмий ҳужжатлар: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix двигателининг ҳозирги ҳолати</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
 
@@ -12133,11 +12134,11 @@ Modrinth юклаб олишлари ҳаш-контролланган. Қўлл
 Диагностика Java, хотира, боғлиқлик, порт, дунё ва тик вақт муаммолари учун сўнгги йилларда рўйхатдан ўтказилган ва авж олган хабарларни ўқийди. Сервер соғломлигига ҳеч қандай аниқланган намуна далил эмас. Ишлаб чиқариш ресурс мониторини очади; CPU ва RAM ўлчашлар ўйин тиcк профилининг ўрнига эмас.
 
 Жадваллар Synixнинг мавжуд қайта ишга тушириш ва сақлаш созламаларини очади. Исталган кунларни, вақтни, ўйинчини кутиш хатти-ҳаракатини, эҳтиёт қисмини ва янгилаш вариантларини танланг, сўнгра кўриб чиқиш ва сақлаш. Иш майдонида иккинчи режалаштирувчи яратилмайди ёки жадвалингиз автоматик равишда ўзгартирилмайди.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
 
-1. Серверни бир марта ишга тушириб, "ServerConfig.json"ни ҳосил қилинг, сўнгра уни ўчириб қўйинг.
+1. "SFS2X\config\server.xml" портларида TCP ва UDP портларини текшириш.
 
-2. JSON файлини янгилаб, клан қоидалари ва орол турларини белгилаш.
+2. Synix "SFS2X\oor-server.bat" орқали Java серверини ишга туширади.
 
 3. Расмий ҳужжатлар: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java учун Synix селекторларидан қўллаб-қув
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Ушбу сервер версияси учун мослаштирилган Метамод:Соурcэ ва СоурcэМод қурилмасини талаб қилади. Қўйилган .смх плагинлари синергия / қўшимчалар / манба усули / плагинларда ишлайди; Қўшма таржималар, ўйин маълумотлари ва кенгайтмалар ҳужжатлаштирилган жилдларини сақлаб қолади.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Мод Лоадер сервер модлари</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Ишлаб чиқувчи кўп ўйинчи модни қўллаб-қувватлаш ва мод менежерини ҳужжатлаштиради. Буилд 41 ва Буилд 42 модлари бир-бири билан алмаштирилиши мумкин эмас; Мод идентификаторлари, боғлиқликлар, юк тартиби ва махсус серверни ўрнатиш ўрнатилган қурилишга мос бўлиши керак. Турмуш ўзгаришларидан олдин огоҳлантиришларни қайта кўриб чиқинг ва дунёни тикланг.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>МУҚАДДАС ЎНИМЛАР:
 
 1. Серверни дастлабки ишга тушириш учун тўлиқ ишга туширинг, уни ўчириб қўйинг ва кейин сервер созламаларини созланг!
 
-2. "Game.ini" нинг ўзгартирилиши сектор қоидаларини ўрнатиш ва кириш назоратини хавфсизлаштириш учун.
+2. "DedicatedServerConfig.cfg" ни кўриб чиқинг ва хостингдан олдин андоза паролни ўзгартиринг.
 
 3. Расмий ҳужжатлар: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Сервер мод пакетлари</value></data>
@@ -14401,4 +14402,92 @@ Synixни очинг ёки камайтиринг. Хотиржам алоқа 
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Масофадаги парлаш ўтказилмайди. Агар сиз масофадан фойдаланаётган бўлсангиз, Synixни тиклаганингиздан сўнг янги компютерни манагер.сйних.инфо номидаги ҳисоб қайдномангиз билан бирлаштиринг.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ушбу версия учун сервер модлари учун қўллаб-қувватлаш тасдиқланмаган. Жилдни танлашдан олдин мод муаллифининг махсус сервер кўрсатмаларини текширинг.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound учун мод пакетлари</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>мувофиқ .pak файлларини тўғридан-тўғри махсус сервернинг mods файлига қўйинг. Махсус файл номларидан фойдаланинг ва сервер ва ўйинчиларни мослашувчан версияларда сақланг.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod ва CounterStrikeSharp нинг game/csgo/addons остида мослаштирилган қурилмаларини ўрнатиш. Иловалар муаллифининг қўлланмаларига амал қилинг ва серверни қайта ишга туширинг.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Сервер ўзгартириш пакетлари</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir билан пакетлар жилдининг асосий директориясини танланг ва пакетлар манифестини --enable-mods рақамига ўтказинг. Қопишишни қўллашдан олдин сақлаш мослигини текширинг.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam воситаси тўғридан-тўғри AceSquaredDedicated.exe-ни ишга туширади. Алоқани алмашишдан олдин сервернинг ўз мосламаларини кўриб чиқинг.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Биринчи ишга тушиш Server Config.ini ни яратади. Серверни релени ўзгартириш ва у ерда кириш созламаларини тўхтатиш учун. Қўшилиш кодингиз учун консолдан текширинг.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ишлаб чиқишдан олдин тақдим етилган StartServer.bat ва серверингиз созламаларини кўриб чиқинг. Лаунчер нашриётчининг онлайн хизмат созламаларини юклайди.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Тарқатилган сервер ишга туширувчидан ё'налишлар, машиналар, тармоқ созламалари ва сеанс қоидалари танланишини танланг. Ўтказувчида машғулотларни бошлаш ва тўхтатиш.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini-ни кўриб чиқиш. Хостингдан олдин махфий сўз, қувват ва бошқарувчининг Steam ИД-ларини мослаш.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Бошланишдан олдин сервер файлларидаги жавобгарликдан озод қилиш тўғрисидаги хабарни ўқинг. Ўйинчиларни таклиф қилишдан олдин сервер созламаларини кўриб чиқиш ва жойни сақлаш.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Алоқа ва тармоқларни бошқариш учун махсус сервернинг ўз созламаларидан фойдаланинг. Уланиш тафсилотлари учун унинг консолини текширинг.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Сервер номи ва тавсифи учун Birthright\Saved\Config\WindowsServer\Game.ini-ни кўриб чиқинг. Сервер тармоқ созламаларини бошқаради.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Биринчи бошлангандан сўнг серверни тўхтатиш. BRICK_2\Saved\BrickServer.json-да бошқарувчилар ва дунё созламаларини мослаш. SERVER_SETTINGS.txt-ни худди шу жилдда кўриб чиқинг.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia ҳисобингизда махсус сервер ҳостинг токенини яратинг. Уни махфий сақланг ва ҳар бир ҳолат учун алоҳида токендан фойдаланинг.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Агар у аллақачон мавжуд бўлмаса, ServerSettingsExample.ini дан CURE2\Saved\Config\WindowsServer\ServerSettings.ini гача нусха. Харитани айлантиришни, ботларни ва автоматик янгиланишларни кўриб чиқинг.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Ушбу профилда CS2-сервер мавжуд. Тўлиқ App 730 юклаб олиш учун жой беринг ва ушбу ҳолат учун алоҳида Steam Game Server Login Token яратиш. Токени махфий сақланг.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall томонидан талаб етиладиган 64-bit .NET 6 иш вақти ўрнатилсин. Data\SettingsServer.xml-ни биринчи ишга туширилгандан сўнг конфигуратсия қилинг.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js-ни ўрнатинг ва ишга туширишдан олдин тақдим етилган start.bat-ни кўриб чиқинг. У npm install-дан сўнг npm start-га ўтади ва чиқишда буйруқ ойнасини очади. Хостингдан олдин settings.json ни ўрнатинг.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ўйинчиларни таклиф қилишдан олдин махсус сервер конфигуратсиясини текширинг. Андоза алоқа UDP 7777 ва 7778 дан фойдаланади.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Хостингдан олдин сервер ИД, минтақа ва сақланган мосламаларни кўриб чиқинг. Агар кўп марта уюштирсангиз, сервер идентификаторини ўзгартириш.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Берилган Start Dedicated Server.bat-ни кўриб чиқиш ва фойдаланишдан олдин унинг ишга тушириш созламаларини созлаш. Synix-нинг бошланғич аргументларига онлайн хизмат ма'лумотларини қўйманг.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt-ни кўриб чиқиш ва серверни тақдим етилган мисол ёрдамида конфигуратсиялаш. Ўйин ўз тармоқ созламаларини бошқаради.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData да Synix дунёсини ишлатади. Серверни ўйинчиларга очишдан олдин ServerData\appsettings.json ва ServerData\Worlds\Synix дунё созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md-бандида тасвирланган сервер созламаларини ва API-нинг ўрнатилган ҳолатини кўриб чиқиш. Статус охирги нуқтаси андоза равишда 3000 портидан фойдаланади.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ўзига хос GrappleServer-ни ё'лга қўйишни бошлайди. Сервер созламаларидан фойдаланиш.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam олдиндан ўрнатилганидан Dropzone Wetlands-да бошланади. Ўйин режимини, ботлар сони ва мослама созламаларини кўриб чиқиш учун тақдим етилган сервер ҳужжатларидан фойдаланинг.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Бошланғичдан олдин ServerConfig.ini-ни кўриб чиқинг. Synix тақдим етилган конфигуратсия билан махсус ServerMap-ни ишга туширади.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Ўйин, Steam ва сўров портлари учун Configs\server.example.ini-дан фойдаланиш. Хостингдан олдин ўзингизнинг серверингиз созламаларини таҳрирланг.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Биринчи ишга тушиш server.yaml ни яратади. Файлни таҳрирлашдан олдин серверни тўхтатиш. server.example.yaml-ни ма'лумот сифатида ишлатинг ва кириш чекловлари ва тармоқ созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Хостинг қилишдан олдин ном, порт, парол ва тақдим етилган сервер қадоқчасида оммавий кўринишни текширинг.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ушбу профил zamnhlmp мод билан GoldSrc серверини ишга туширади. Хостингдан олдин мод параметрларини ва ўрнатилган хариталарни текширинг.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Synix Warfare4Server Steam лог вариантидан бошланади. Алоқа ва тармоқни созлаш учун махсус сервер созламаларидан фойдаланинг.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Бир марта бошлаш, серверни тўхтатиш, сўнгра InfiniteRails_Data\config.txt ни таҳрирлаш. Бўш whitelist.txt ҳар кимга қўшилиш имконини беради.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Бу EpicCity харитаси бошланади. Серверингизни алмашишдан олдин тинглаш портини, ўйинчи чегарасини ва сервер номини кўриб чиқинг.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json-ни пакетли сервер менежери ёки сервер с --init-config-нинг вариантлари ёрдамида яратиш. Бошловдан олдин конфигуратсияни кўриб чиқинг. Дастурни ишга тушириш аргументларига директория хизмати ма'лумотларини қўйманг.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions бўйича ўрнатиш қўлланмаларига риоя қилинг ва JsonData\ServerInfo.json-ни қабул қилишдан олдин кўриб чиқинг. Windows қурилиши учун .NET талабларини текширинг.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini-ни кўриб чиқиш. Ўтириш номини, ном ва махфий сўзларни хостингдан олдин Game.ini га ўрнатинг.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Шардни махсус сервер ишга туширгичида созланг. Шардни бошлаш ва тўхтатиш учун лансердан фойдаланинг.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ёки server.drift-example.cfg-ни server.cfg-га нусха қилиб, бошлашдан олдин таҳрирланг. Сервер Steam релайидан фойдаланади. Портларни юбориш шарт емас.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Берилган DeathMatch олдиндан ўрнатилганида DM-Mars ва DedicatedServer2 конфигуратсиялар директорияси ишлатилади. Бошланишдан олдин Steam ва ўйин портларини кўриб чиқинг.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ушбу профил интерактив режимни талаб қилади. DirectPlay учун README_SERVER.txt ва интерактив режимда бир марталик AllSrv рўйхатдан ўтиш. Аввал Allegiance Windows хизматини тўхтатинг. Synix хизматни ўрнатмайди ёки бошқармайди.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Бу Mansion-да 4v4 Hunt олдиндан ўрнатилишини бошлайди. Ишлаб чиқариш вариантларини ўзгартирганда, start_server.bat та маҳсулотга нисбатан минтақа ва ўйин қоидаларини кўриб чиқиш.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Бошсиз сервер андоза равишда Dedicated Server.bat портидан фойдаланади. Хостингдан олдин сервер созламаларини текширинг.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix алфа юклаб олишда Windows серверни ишлайди. Серверни қайта кўриб чиқиш ва хостингдан олдин керакли орқа томонни ўрнатиш.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Серверни тақдим етилган мосламалар орқали конфигуратсия қилинг. Ўйинчиларга уланиш имконини бермасдан олдин танланган ўйин режими ва тармоқ созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini-ни кўриб чиқиш. Қўлланилган мосламалар учун Outerstellar_ServerOverrides_Help.txt-га қаранг.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. ServerInfo.ini ва ServerConfiguration.ini-ни сервер файлларида кўриб чиқиш. Ишлаб чиқишдан олдин тармоқ созламаларини ўрнатинг ва у йерга киринг.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Хостингдан олдин махсус сервер созламаларини ва тармоқ конфигуратсиясини кўриб чиқинг. Windows ишга тушириш қўмондони Steam сервер воситасидан келади.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat-да номланган Windows бинарини ишга туширади. Биринчи ҳаракатдан кейин RemSurvival\Saved\Config\WindowsServer-ни кўриб чиқинг.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Аввало, нашриётчининг EpicOnlineServices серверини ўрнатиш орқали Renown_Combat\Saved\Config\WindowsServer\Engine.ini ни тайёрланг. Ушбу қадриятларни махфий сақланг. алоҳида нишонча ва RCON портларини текширинг.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ишга тушириш вақтини ўрнатинг. config.json йилда AutoStartWorldName ни мавжуд дунёга ўрнатинг ёки AutoCreateAndLoadWorld ни созланг. Дунёларни ўзгартиришдан олдин еҳтиёт қисмини сақланг.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix бошсиз серверни ишга туширади. Ўйиннинг манзилини алмашишдан олдин ўйин созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Сессияни созлаш ва серверни ишга тушириш учун тақдим етилган сервер ишга туширгичидан фойдаланинг. Сессияни ёпишдан олдин ишга туширгичда тўхтатинг.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Иш бошлашдан олдин server.cfg ни таҳрирланг. Сервер чекловлари учун Readme-Server.txt-ни ва ўйин созламалари учун ServerConfig-нинг остидаги файлларни кўриб чиқиш.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Уйлашдан олдин SERVER_HOSTING_AGREEMENT.txt-ни ўқинг. Дедикатсияланган сервер ишга тушганда Steam асосий ўйин ИД-дан фойдаланади.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix тўғридан-тўғри dedicated_server.exe ни бошлайди. Алоқа тафсилотларини алмашишдан олдин сервер консолини ва ўйин созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Сервер жамоа режими билан ишга туширилади. Ўтказиб юборишни режалаштирган сеанс учун game_server_config JSON файлларини Bin.Release.Dedicated-да кўриб чиқинг.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Сервер конфигуратсиясини кўриб чиқиш ва биринчи ишга туширилгандан кейин жойни сақлаш. Агар ўрнатиш директориясидан ташқарида бўлса, ташқи сақлаш ма'лумотларини алоҳида қўллаб-қувватлаш.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Уйлашдан олдин serverconfig.txt-ни кўриб чиқинг. Ўйинни, файлни ўтказиш ва ушбу файлдаги Steam сўров портларини текширинг.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Биринчи бошланғичда Configs\WorldConfig.ini ҳосил бўлади. Бошлов бериш тугашини кутинг, серверни тўхтатиш, сўнгра хостингдан олдин файлни таҳрирлаш.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. Бир марта бошланг, тўхтатинг, сўнгра storage\starbound_server.config-ни кўриб чиқинг. Серверни алмашишдан олдин у ерда кириш чекловлари ва ўйинчи ҳисобларини ўрнатинг.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste дастлабки ишга тушишда андоза дунёни яратади. Сервер консолидан ўрнатилган сертификат билан боғланиш боғидан фойдаланинг. Маҳаллий фойдаланувчилар алоқаси паролини ишга тушириш вариантларига киритганингизда кўришлари мумкин.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Сервер ва ўйин режими учун launch.bat-да кўрсатмалар тақдим етилди. Сервер ойнасидаги иккала илтимосни тўлдиринг. Сервер чиқиб кетгандан сўнг ўша ойнани ёпинг.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build-да options.ini-ни қайта кўриб чиқиш. Берилган сервер TCP порт 58778-да тинглайди. Алоқа тафсилотларини фақат ишончли ўйинчилар билан бўлишинг.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Бошланишдан олдин settings.json-йилдаги дунёни кўриб чиқинг. Synix сервер номи, парол, порт ёки ўйинчи чегарасини ўзгартирганингизда ўрнатилган дунё созламаларини сақлайди.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ма'лум сервер воситаларидан фойдаланиб зонани мослаш. Зона бўлишдан олдин кириш созламаларини ва тармоқ талабларини кўриб чиқиш.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Бир марта бошланг, сўнгра тўхтатинг. Saved\Config\WindowsServer\Game.ini ни тайёрлаш учун SNM2020\Content\Docs\Dedicated-Server-README.txt га амал қилинг. Steam-ни ўрнатинг ва рухсат етилган сервер номидан фойдаланинг.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Хостингдан олдин dedicated_server_config.json-да сақлаш жойини ва харитани танланг. dedicated_server_attributes.txt-даги еҳтиёт ва сайёра созламаларини кўриб чиқинг.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Биринчи бошлангандан кейин сервер созламаларини ва ё'налишини кўриб чиқинг. Steam воситаси TheBus\Binaries\Win64 остида Windows серверини ишга туширади.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Андоза кўриниши LAN га тенг. Биринчи ишга туширилгандан сўнг server.cfg-ни кўриб чиқинг ва Интернет ўйинчиларига рухсат беришдан олдин парол ўрнатинг.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows ишга туширувчига PowerShell керак. README.en.md-ни кўриб чиқиш ва хостингдан олдин муҳитни мослаш. example.env файли фақат ма'лумот учун.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix махсус серверни Steam сервер ва лог вариантлари билан бошлайди. Алоқа тафсилотлари учун сервер логини кўриб чиқинг.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix консол режимида TTT модни ишга туширади. Хостингдан олдин ttt\server.cfg ва харитани айлантиришни кўриб чиқинг.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Уйлашдан олдин README_server.txt-ни кўриб чиқинг. Сўров портлари = Ўйин портлари + 1. Ҳар бир ҳолатда иккаласи ҳам бўш қолсин.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker рақамига егалик қилувчи ҳисоб рақамидан Steam рақамига киринг. UP Server-да жадвал ва кириш параметрларини мослаш. Ўйинчиларни таклиф қилишдан олдин унинг ойнасида алоқа тафсилотларини тасдиқланг.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Қайта ишга туширишлар орасидаги сақлаб қолиш ё'ли ва стсенарий бир хил бўлсин. Steam қайта тарқатиш талаблари учун тақдим етилган README-ни қайта кўриб чиқиш. Ўйинлар трафикида Steam релай ишлатилади.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Биринчи ишга туширилгандан сўнг сервер логини ва ўйин созламаларини кўриб чиқинг. Ўйин серверлари файлларида киришни созлаш.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ушбу профилда махсус сервер воситасидан Windows Vengeance Reboot ижро етилишини ишлатади. Хостингдан олдин сервер созламаларини текширинг.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt-ни таҳрирлаш ва ҳостингдан олдин manual.txt-ни кўриб чиқиш. Аввал кўрсатилган Steam ишга тушириш олдиндан ўрнатилган бўлиб, ботларни қўллайди.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Ўрнатилган serverprefs файлларни кўриб чиқинг ва сервер консолидаги дунёни танланг. Кейинги ишга туширишлар учун бир хил сервер преферентсияларидан фойдаланинг.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix-да ишга туширишдан олдин махсус серверни мослаш учун тақдим етилган WildOmissionServerConfigurator.exe-дан фойдаланинг.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Дунёни танлаш ва созлаш учун махсус сервер ойнасидан фойдаланинг. Танланган дунё учун тармоқ созламаларини тасдиқлашдан олдин у билан бўлишинг.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Боғланиш тафсилотларини баҳам кўришдан олдин Zector7Server томонидан тақдим етилган мосламалар ва кириш вариантларини кўриб чиқинг.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Бу GoldSrc нашр. zp\maps бўйича ўрнатилган хариталардан фойдаланиш ва zp\server.cfg-ни бошлашдан олдин кўриб чиқиш.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json-ни кўриб чиқиш. Ўйин ва Steam сўров портлари учун турли қийматлардан фойдаланинг.</value></data>
 </root>

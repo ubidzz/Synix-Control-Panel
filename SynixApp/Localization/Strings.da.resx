@@ -704,11 +704,11 @@ Stop før ændring af filer, der kræver en genstart. Erstat ikke en eksisterend
 Hvis spillere ikke kan deltage
 Tjek udgave, spil/loader versioner, nødvendige mods, og den valgte udgave&apos;s faktiske port/protokol. Hvis du vil afslutte spillet før tid, skal du undersøge spilloggen for fejl i aftaler, kørsel, hukommelse eller afhængigheder.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Brug game.mods GUID-poster i serveren JSON. Lokal -addons/-addonsDir test er en separat hosting-tilstand, ikke Steam Workshop ID installation.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kritisk SETUP påkrævet:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kritisk SETUP påkrævet:
 
 1. Start serveren helt for sin første opstart, lukke den ned, og derefter konfigurere dine serverindstillinger!
 
-2. Ændre &apos;serverConfig_Core.txt&apos; for at justere regiment muligheder, spilmodes, og admin id&apos;er.
+2. Ændre 'serverconfig_default.txt' for at justere regiment muligheder, spilmodes, og admin id'er.
 
 3. Officiel dokumentation: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix kunne ikke finde et emne, der indeholder &quot;{0}&quot;.
@@ -718,13 +718,13 @@ Prøv en kortere sætning, eller søg efter et relateret udtryk, f.eks. Satisfac
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKEL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Startindstillinger og eksterne scripts</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ikke påkrævet</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kritisk SETUP påkrævet:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kritisk SETUP påkrævet:
 
-1. Initialiser serveren én gang for at udsende &apos;Settings.xml&apos;, og luk den derefter ned.
+1. Installer 64-bit .NET 6 runtime til CryoFall, start serveren en gang, så luk den ned.
 
-2. Rediger dokumentet XML for at tilpasse spilserverregler og beskyttelsesværdier.
+2. Redigere "Data\SettingsServer.xml" for at konfigurere serveren og dens operatører.
 
-3. Officiel dokumentation: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Officiel dokumentation: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Aktuel tilstand rapporteret af motoren Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kritisk SETUP påkrævet:
 
@@ -941,11 +941,11 @@ Diagnostik og tidsplaner
 Diagnosticering læser de seneste log- og nedbrudsrapporthaler for almindelige Java, hukommelse, afhængighed, port, verden og tick-tidsproblemer. Intet registreret mønster er ikke et bevis på, at serveren er sund. Ydeevne åbner ressourceovervågning; CPU og RAM målinger er ikke en erstatning for spil tick profilering.
 
 Planer åbner Synix&apos;s eksisterende genstart og vedligeholdelsesindstillinger. Vælg de ønskede dage, tid, spiller-vente adfærd, backup og opdatering muligheder, derefter gennemgå og gemme. Arbejdsområdet opretter ikke en anden planlægger eller ændrer din tidsplan automatisk.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kritisk SETUP påkrævet:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kritisk SETUP påkrævet:
 
-1. Kør serveren én gang for at generere &apos;ServerConfig.json&apos;, og luk den derefter ned.
+1. Kontroller havnene TCP og UDP i "SFS2X\config\server.xml".
 
-2. Opdater filen JSON for at definere klaner og øtyper.
+2. Synix starter den bundlede Java server gennem 'SFS2X\oor-server.bat'.
 
 3. Officiel dokumentation: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -1663,11 +1663,11 @@ Hold enhver netværkstest snævert begrænset til spillets virkelige port og pro
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kræver en kompatibel Metamod:Source og SourceMod build til denne serverversion. Kompilerede.smx plugins går i synergy/addons/sourcemod/plugins; ledsagende oversættelser, spildata og udvidelser bevarer deres dokumenterede mapper.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader server modifikationer</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Udvikleren dokumenterer multiplayer mod support og en mod manager. Build 41 og Build 42 mods er ikke udskiftelige; mod identifikatorer, afhængigheder, indlæsningsrækkefølge og dedikeret server opsætning skal matche den installerede build. Gennemgå unstable-build advarsler og sikkerhedskopiere verden før ændringer.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kritisk SETUP påkrævet:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kritisk SETUP påkrævet:
 
 1. Start serveren helt for sin første opstart, lukke den ned, og derefter konfigurere dine serverindstillinger!
 
-2. Rediger &apos;Game.ini&apos; for at oprette sektorregler og sikre adgangskontrol.
+2. Tjek 'DedicatedServerConfig.cfg' og ændre standard adgangskoden før hosting.
 
 3. Officiel dokumentation: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod pakker</value></data>
@@ -4079,6 +4079,7 @@ Genopbyg Synix, og kør de indbyggede definitionstest, før du frigiver.</value>
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>nr. Java installeret</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>Et Steam kontonavn er påkrævet for dette spil.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Log på Steam med en konto, der ejer {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Fejl: AppID ikke fundet, intet abonnement, eller SteamCMD rapporterede en fejl.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam Kontogodkendelsen blev annulleret, afvist eller kunne ikke fuldføres.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD fejl (kode: {0})</value></data>
@@ -6924,4 +6925,92 @@ Godkend kun, hvis dette er dit brugernavn.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Parring til fjernadgang overføres ikke. Hvis du bruger fjernadgang, skal du parre den nye computer med din konto på manager.synix.info efter gendannelse af Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Støtte til servermoder er ikke verificeret for denne version. Kontroller mod-auteur's dedikerede server instruktioner, før du vælger en mappe.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Modpakker til Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Sæt .pak-filer direkte i mappen mods på den dedikerede server. Brug unikke filenavne og hold serveren og spillerne på kompatible versioner.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installer kompatible versioner af Metamod og CounterStrikeSharp under game/csgo/addons. Følg pluginforfatterens instruktioner for afhængigheder og server genstart.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Servermodifikationspakker</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Vælg hovedmappen for pakkemapperne med --mods-dir og indsæt pakkemanifest-ID'erne på --enable-mods. Undersøg kompatibiliteten af opsparingen, før du aktiverer en pakning.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam-værktøjet starter AceSquaredDedicated.exe direkte. Gennemgå serverens egne indstillinger, før du deler en forbindelse.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Den første lancering skaber Server Config.ini. Stop serveren for at ændre relé og adgang indstillinger der. Tjek konsolen for din tilmeldingskode.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Gennemgå de leverede StartServer.bat og dine serverindstillinger, før du starter. Lancereren indlæser udgiveren's online-tjenesteindstillinger.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Log på Steam med en konto, der ejer Assetto Corsa EVO. Brug den leverede server-launcher til at vælge spor, biler, netværksindstillinger og sessioneregler. Start og stop sessioner i launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Overvejelse AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigurere adgangskoden, kapaciteten og administrator-ID'erne Steam før hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Læs ansvarsfraskrivelsen, der er inkluderet i serverfilerne, før du starter. Gennemgå serverindstillingerne og gem placeringen, før du inviterer spillere.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Brug den dedikerede server's egne indstillinger til at kontrollere adgang og netværk. Tjek konsolen for forbindelse.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Undersøg Birthright\Saved\Config\WindowsServer\Game.ini for servernavn og beskrivelse. Serveren administrerer netværksindstillingerne.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Efter første start stopper du serveren og konfigurerer administratorer og verdensindstillinger i BRICK_2\Saved\BrickServer.json. Se SERVER_SETTINGS.txt i samme mappe.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generere et dedikeret server hosting token i din Brickadia konto. Hold det privat og brug et særskilt token for hvert tilfælde.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopie ServerSettingsExample.ini til CURE2\Saved\Config\WindowsServer\ServerSettings.ini hvis den ikke allerede findes. Gennemgå kortets rotation, bots og automatiske opdateringer der.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Denne profil har en offentlig CS2-server. Tillad plads til hele App 730 download og oprett en separat Steam Game Server Login Token for denne instance. Hold symbolen privat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installer 64-bit .NET 6-løbetiden, som CryoFall kræver. Konfigurere Data\SettingsServer.xml efter første lancering.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installer Node.js og gennemgå den leverede start.bat før lanceringen. Det kører npm install efterfulgt af npm start og efterlader et kommando vindue åbent ved udgangen. Konfigurere settings.json før hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Tjek den dedikerede server konfiguration, før du inviterer spillere. Standardforbindelsen bruger UDP 7777 og 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Gennemgå server-ID, region og gemte indstillinger, før du hoster. Ændre server-ID, hvis du hoster flere tilfælde.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Gennemgå den leverede Start Dedicated Server.bat og konfigurere dens startindstillinger før brug. Sæt ikke online-tjenesteoplysninger i startargumenterne i Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Gennemgå duckoleon_content\config\ConfigTemplate.txt og konfigurere serveren ved hjælp af det leverede eksempel. Spillet styrer sine egne netværksindstillinger.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix bruger Synix verden i ServerData. Gennemgå ServerData\appsettings.json og verdensindstillingerne i ServerData\Worlds\Synix før du åbner serveren for spillere.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Gennemgå serverindstillingerne og den indbyggede status API, der er beskrevet i README.md. Status-endpunktet bruger port 3000 som standard.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix starter den dedikerede GrappleServer med logging aktiveret. Brug dens serverindstillinger til adgang og netværk.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam-forindstilling starter med Dropzone på Wetlands. Brug den leverede serverdokumentation til at gennemgå spilmodus, bottantal og matchindstillinger.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Undersøg ServerConfig.ini før start. Synix lancerer den dedikerede ServerMap med den leverede konfiguration.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Brug Configs\server.example.ini som reference til spillet, Steam og forespørgselsporten. Redigér dine egne serverindstillinger før hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Den første lancering skaber server.yaml. Stop serveren, før du redigerer filen. Brug server.example.yaml som reference og gennemgå adgangsbegrænsninger og netindstillinger.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Log på Steam med en konto, der ejer Gang Beasts. Undersøg navn, port, adgangskode og offentlig synlighed i den leverede serverpakke før hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Denne profil starter den bundlede GoldSrc server med zamnhlmp mod. Tjek mod- indstillingerne og de installerede kort, før du hoster.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Log på Steam med en konto, der ejer Industrial Legion. Synix begynder Warfare4Server med logoptionen Steam. Brug serverindstillingerne til at konfigurere adgang og netværk.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Start én gang, stop serveren, så redigér InfiniteRails_Data\config.txt. En tom whitelist.txt giver alle mulighed for at deltage.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Her begynder kortet EpicCity. Se listenport, spillergrænse og servernavn, før du deler din server.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Oprett server-config.json med bundet servermanager eller server s --init-config mulighed. Gennemgå konfigurationen, før du starter. Lad være med at sætte registertjenesteoplysninger i startargumenterne.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Følg installationsvejledningen under Setup Instructions og gennemgå JsonData\ServerInfo.json før indlejring. Tjek .NET-kravene for Windows-bygningen.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Overvejelse KoA\Saved\Config\WindowsServer\GameExample.ini. Sæt sessionen navn, gem navn og private adgangskoder i Game.ini før hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Log på Steam med en konto, der ejer Legends of Aria Eternal. Konfigurere din shard i den dedikerede server launcher. Brug lanceringen til at starte og standse fragmentet.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopier server.rp-example.cfg eller server.drift-example.cfg til server.cfg og redigér den, før du starter. Serveren bruger Steam-reléet.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Det leverede DeathMatch-forindstilling anvender DM-Mars og DedicatedServer2-konfigurationsregisteret. Gennemgå Steam og spilportene, før du starter.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Denne profil kræver interaktiv tilstand. Følg README_SERVER.txt for DirectPlay og engangs AllSrv registrering i interaktiv tilstand. Sluk for Allegiance Windows først. Synix installerer eller administrerer ikke tjenesten.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dette starter 4v4 Hunt-forindstilling på Mansion. Gennemgå region- og spilreglerne i forhold til den leverede start_server.bat ved ændring af startmulighederne.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Den hovedløse server bruger porten fra den leverede Dedicated Server.bat som standard. Gennemgå serverindstillingerne før hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix bruger Windows-serveren i den alfa-download. Gennemgå serverudgangen og fuldføre alle nødvendige backend-indstillinger før hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Log på Steam med en konto, der ejer Operation Valor. Konfigurere serveren gennem de indstillede indstillinger. Gennemgå den valgte spiltilstand og netværksindstilling, før du tillader spillere at oprette forbindelse.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Overvejelse SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Se Outerstellar_ServerOverrides_Help.txt for de understøttede indstillinger.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Log på Steam med en konto, der ejer Over The Top: WWI. Undersøg ServerInfo.ini og ServerConfiguration.ini i serverfilerne. Konfigurere netværksindstillinger og få adgang til dem, før du starter.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Log på Steam med en konto, der ejer Past Fate. Gennemgå indstillingerne på den dedikerede server og netværkskonfigurationen før hosting. Windows-kommandoen kommer fra Steam-serverværktøjet.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lancerer den binære Windows opkaldt i StartServer.bat. Undersøg RemSurvival\Saved\Config\WindowsServer efter første run.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Forbered Renown_Combat\Saved\Config\WindowsServer\Engine.ini med udgiverens dedikerede server EpicOnlineServices indstillinger først. Hold disse værdier private. Tjek den separate beacon og RCON-porten.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installér x64 .NET 8 runtime. I config.json indstiller AutoStartWorldName til en eksisterende verden eller konfigurerer AutoCreateAndLoadWorld. Hold backup før verdener ændrer sig.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix starter den hovedløse server. Gennemgå indstillingerne inden du deler adressen.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Brug den leverede serverlauncher til at konfigurere sessionen og starte serveren. Stop sessionen i laceren, før du lukker den.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Redigér server.cfg før du starter. Undersøg Readme-Server.txt for servergrænser og filerne under ServerConfig for spilindstillinger.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Læs SERVER_HOSTING_AGREEMENT.txt før hosting. Den dedikerede server bruger Steam-ID, når det starter.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix begynder dedicated_server.exe direkte. Tjek serverkonsolen og spilindstillingerne, før du deler forbindelsedetaljer.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serveren starter i community mode. Gennemgå game_server_config JSON-filerne i Bin.Release.Dedicated for den session, du planlægger at køre.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Gennemgå serverkonfigurationen og gem placeringen efter første start. Bageafsætning af eksterne data separat, hvis de er uden for installationsregisteret.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Undersøg de inkluderede serverconfig.txt før hosting. Tjek spillet, filoverførslen og Steam forespørgselsportene i den fil.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Den første start skaber Configs\WorldConfig.ini. Vent på, at initialiseringen er færdig, stop serveren, og redig derefter filen før hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Log på Steam med en konto, der ejer Starbound. Start én gang, stop, så gennemgå storage\starbound_server.config. Sæt adgangsbegrænsninger og spillerkontoer der, før du deler serveren.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste skaber en standard verden ved første start. Brug forbindelseslenken med det festede certifikat fra serverkonsolen. Lokale brugere kan se forbindelseens adgangskode, hvis du indtaster den i startoptionerne.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>De leverede launch.bat-opkald til server- og spilmodus. Udfyld begge instruktioner i servervinduet. Luk vinduet, når serveren er ud.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Revision options.ini i Community-Server-Build. Den leverede server lytter på TCP-port 58778. Del forbindelsesdetaljer kun med betroede spillere.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Gennemgå verdensindstillinger i settings.json før du starter. Synix beholder de installerede indstillinger, når du ændrer servernavn, adgangskode, port eller spillergrænse.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigurere zonen ved hjælp af de leverede serverværktøjer. Undersøg adgangsindstillinger og netværkskrav, før du deler zonen.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Start én gang, så stop. Følg SNM2020\Content\Docs\Dedicated-Server-README.txt for at forberede Saved\Config\WindowsServer\Game.ini. Indsæt ejeren Steam ID og brug et tilladt servernavn.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Vælg et opsparingsrum og et kort i dedicated_server_config.json før hosting. Gennemgå backup- og planetindstillinger i dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Gennemgå serverindstillinger og rute efter første start. Steam-værktøjet starter Windows-serveren under TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Standard synlighed er LAN. Gennemgå server.cfg efter den første start og indsæt et password, før du tillader internetspiller.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows-skyderen kræver PowerShell. Gennemgå README.en.md og konfigurere miljøet før hosting. example.env-filen er kun en reference.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix starter den dedikerede server med Steam-serveren og logoptionerne. Gennemgå serverloggen for dine tilkoblingsdetaljer.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix starter den bundlede TTT mod i konsolmodus. Undersøg ttt\server.cfg og kortets rotation før hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Gennemgå README_server.txt før hosting. Forespørgselsport = Spilport + 1. Lad begge fri for hver enkelt sag.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Log på Steam med en konto, der ejer Ultimate Poker. Konfigurer dit bord og adgangsindstillinger i UP Server. Vurder forbindelsesdetaljerne i vinduet, før du inviterer spillere.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Hold den samme opsparingsvej og -scenario mellem genstart. Gennemgå de leverede README krav til Steam omfordeling. Spiltrafiken bruger Steam-relaje.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Gennemgå serverlog og spilindstillinger efter første start. Konfigurere adgang i spil s serverfiler.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Denne profil bruger Windows Vengeance Reboot-udførbaret fra det dedikerede serverværktøj. Gennemgå serverindstillingerne før hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Redigér playlist.txt og gennemgå manual.txt før hosting. Den standard Steam startforudsætning aktiverer bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Gennemgå de installerede serverprefs-filer og vælg verden i serverkonsollen. Brug de samme server præferencer til efterfølgende starts.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Brug den leverede WildOmissionServerConfigurator.exe til at konfigurere den dedikerede server, før du starter den i Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Brug det dedikerede servervindu for at vælge og konfigurere en verden. Vurder netværksindstillingerne for den valgte verden, før du deler den.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Gennemgå indstillingerne og adgangsmulighederne i Zector7Server, før du deler dine tilkoblingsoplysninger.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Det er GoldSrc-udgaven. Undersøg zp\server.cfg før start og brug af kort, der er installeret under zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Overvejelse ZSGO\Content\DedicatedServer\ServerConfig.json. Brug forskellige værdier for spillet og Steam forespørgselport.</value></data>
 </root>

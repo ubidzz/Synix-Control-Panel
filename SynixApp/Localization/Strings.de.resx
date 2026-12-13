@@ -5962,6 +5962,7 @@ Geben Sie Speicherplatz frei oder wählen Sie einen anderen Speicherort und vers
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Die Steam-Anmeldung wurde abgebrochen oder abgelehnt oder die authentifizierte Installation konnte nicht geprüft werden.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Melden Sie sich bei Steam mit einem Konto an, das {0} besitzt.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam-Fehler: AppID nicht gefunden, kein Abonnement oder SteamCMD hat einen Fehler gemeldet.</value>
   </data>
@@ -11853,11 +11854,11 @@ Beenden Sie, bevor Sie Dateien ändern, die einen Neustart erfordern. Ersetze ei
 WENN SPIELER NICHT MITMACHEN KÖNNEN
 Überprüfen Sie Edition, game/loader Versionen, erforderliche Mods und die tatsächliche port/protocol der ausgewählten Edition. Für einen vorzeitigen Abschluss überprüfen Sie das Spielprotokoll auf Fehler bei Vereinbarungen, Laufzeit, Speicher oder Abhängigkeiten.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Verwenden Sie game.mods GUID-Einträge im Server JSON. Lokale -addons/-addonsDir-Tests sind ein separater Hosting-Modus, nicht die Steam Workshop-ID-Installation.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
 
 1. Starten Sie den Server für den Erststart vollständig, schließen Sie ihn ab und konfigurieren Sie dann Ihre Servereinstellungen!
 
-2. Ändern Sie &apos;serverConfig_Core.txt&apos;, um Regimentsoptionen, Spielmodi und Admin-IDs anzupassen.
+2. Ändern Sie 'serverconfig_default.txt', um Regimentsoptionen, Spielmodi und Admin-IDs anzupassen.
 
 3. Offizielle Dokumentation: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix konnte kein Thema finden, das &quot;{0}&quot; enthält.
@@ -11867,13 +11868,13 @@ Versuchen Sie einen kürzeren Ausdruck oder suchen Sie nach einem verwandten Beg
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKEL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Startoptionen und externe Skripte</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nicht erforderlich</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
 
-1. Initialisieren Sie den Server einmal, um &apos;Settings.xml&apos; auszugeben, und schließen Sie ihn dann ab.
+1. Installieren Sie die 64-bit .NET 6-Laufzeitumgebung für CryoFall. Starten Sie den Server einmal und fahren Sie ihn dann herunter.
 
-2. Bearbeiten Sie das Dokument XML, um Spielserverregeln und Schutzwerte anzupassen.
+2. Bearbeiten Sie „Data\SettingsServer.xml“, um den Server und seine Operatoren zu konfigurieren.
 
-3. Offizielle Dokumentation: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Offizielle Dokumentation: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Aktueller Status, der von der Synix-Engine gemeldet wird</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
 
@@ -12090,11 +12091,11 @@ DIAGNOSTIK UND ZEITPLANUNG
 Die Diagnose liest aktuelle Protokoll- und Absturzbericht-Schweine für häufige Java-, Speicher-, Abhängigkeits-, Port-, Welt- und Tick-Time-Probleme. Kein erkanntes Muster ist kein Beweis dafür, dass der Server gesund ist. Performance öffnet den Ressourcenmonitor; CPU und RAM Messungen sind kein Ersatz für Game Tick Profiling.
 
 Zeitpläne öffnet die vorhandenen Neustart- und Wartungseinstellungen von Synix. Wählen Sie die gewünschten Tage, Uhrzeiten, Player-Warteverhalten, Backup- und Update-Optionen aus, überprüfen und speichern Sie sie. Der Arbeitsbereich erstellt keinen zweiten Planer und ändert Ihren Zeitplan nicht automatisch.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
 
-1. Führen Sie den Server einmal aus, um &apos;ServerConfig.json&apos; zu generieren, und schließen Sie ihn dann ab.
+1. Überprüfen Sie die Ports TCP und UDP in 'SFS2X\config\server.xml'.
 
-2. Aktualisieren Sie die Datei JSON, um Clanregeln und Inseltypen zu definieren.
+2. Synix startet den mitgelieferten Java-Server über „SFS2X\oor-server.bat“.
 
 3. Offizielle Dokumentation: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12812,11 +12813,11 @@ Beschränken Sie alle Netzwerktests auf den realen Port und das Protokoll des Sp
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Erfordert einen kompatiblen Build Metamod:Source und SourceMod für diese Serverversion. Kompilierte.smx Plugins gehen in synergy/addons/sourcemod/plugins; begleitende Übersetzungen, Spieldaten und Erweiterungen behalten ihre dokumentierten Ordner.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader Server-Mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Der Entwickler dokumentiert Multiplayer Mod Unterstützung und einen Mod Manager. Build 41 und Build 42 Mods sind nicht austauschbar; Mod-Bezeichner, Abhängigkeiten, Ladereihenfolge und die Dedicated-Server-Setup müssen mit dem installierten Build übereinstimmen. Überprüfen Sie Warnungen für unstable-Builds und sichern Sie die Welt vor Änderungen.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kritische Einrichtung erforderlich:
 
 1. Starten Sie den Server für den Erststart vollständig, schließen Sie ihn ab und konfigurieren Sie dann Ihre Servereinstellungen!
 
-2. Ändern Sie &apos;Game.ini&apos;, um Sektorregeln einzurichten und Zugriffskontrollen zu sichern.
+2. Überprüfen Sie 'DedicatedServerConfig.cfg' und ändern Sie das Standardpasswort vor dem Hosting.
 
 3. Offizielle Dokumentation: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server-Mod-Pakete</value></data>
@@ -14358,4 +14359,92 @@ Bestätigen Sie nur Ihren eigenen Benutzernamen.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Die Kopplung für den Fernzugriff wird nicht übertragen. Wenn Sie den Fernzugriff nutzen, koppeln Sie den neuen Computer nach der Wiederherstellung von Synix unter manager.synix.info mit Ihrem Konto.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Die Unterstützung für Server-Mods wurde für diese Version noch nicht bestätigt. Lesen Sie die Anweisungen des Mod-Autors für dedizierte Server, bevor Sie einen Ordner auswählen.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod-Pakete für Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Legen Sie kompatible .pak-Dateien direkt in den mods-Ordner des dedizierten Servers. Verwenden Sie eindeutige Dateinamen und halten Sie Server und Player auf kompatiblen Versionen.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installieren Sie kompatible Builds von Metamod und CounterStrikeSharp unter game/csgo/addons. Folgen Sie den Anweisungen des Plugin-Autors für Abhängigkeiten und Serverneustarts.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Mod-Pakete für Server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Wählen Sie das übergeordnete Verzeichnis der Pack-Ordner mit --mods-dir aus und übergeben Sie die Pack-Manifest-IDs an --enable-mods. Überprüfen Sie die Speicherkompatibilität, bevor Sie ein Paket aktivieren.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Das Werkzeug Steam startet AceSquaredDedicated.exe direkt. Überprüfen Sie die Einstellungen des Servers, bevor Sie eine Verbindung freigeben.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Der erste Start erzeugt Server Config.ini. Stoppen Sie den Server, um die Relay- und Zugriffseinstellungen dort zu ändern. Überprüfen Sie die Konsole auf Ihren Join-Code.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Überprüfen Sie die mitgelieferte StartServer.bat und Ihre Servereinstellungen, bevor Sie beginnen. Der Launcher lädt die Einstellungen für den Onlinedienst des Publishers.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Assetto Corsa EVO besitzt. Verwenden Sie den mitgelieferten Server-Starter, um Strecken, Autos, Netzwerkeinstellungen und Session-Regeln auszuwählen. Starten und stoppen Sie Sitzungen im Launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Überprüfen Sie AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigurieren Sie das Passwort, die Kapazität und die Administrator-IDs Steam vor dem Hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lesen Sie den Haftungsausschluss, der den Serverdateien beiliegt, bevor Sie beginnen. Überprüfen Sie die Servereinstellungen und speichern Sie den Standort, bevor Sie Spieler einladen.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Verwenden Sie die eigenen Einstellungen des dedizierten Servers, um Zugriff und Netzwerk zu steuern. Überprüfen Sie die Konsole auf Verbindungsdetails.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Überprüfen Sie Birthright\Saved\Config\WindowsServer\Game.ini für Servernamen und Beschreibung. Der Server verwaltet seine Netzwerkeinstellungen.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Nach dem ersten Start den Server stoppen und Administratoren und Welten in BRICK_2\Saved\BrickServer.json konfigurieren. Überprüfen Sie SERVER_SETTINGS.txt im gleichen Ordner.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generieren Sie ein Dedicated Server Hosting Token in Ihrem Brickadia Konto. Halten Sie es privat und verwenden Sie ein separates Token für jede Instanz.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopieren Sie ServerSettingsExample.ini nach CURE2\Saved\Config\WindowsServer\ServerSettings.ini, wenn es nicht bereits existiert. Überprüfen Sie Kartenrotation, Bots und automatische Updates dort.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Dieses Profil hostet einen öffentlichen CS2-Server. Lassen Sie Platz für den vollständigen Download von App 730 und erstellen Sie für diese Instanz einen separaten Steam Game Server Login Token. Halten Sie das Token privat.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installieren Sie die von CryoFall benötigte 64-bit .NET 6-Laufzeitumgebung. Konfigurieren Sie Data\SettingsServer.xml nach dem ersten Start.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installieren Sie Node.js und überprüfen Sie das mitgelieferte start.bat vor dem Start. Es führt npm install gefolgt von npm start aus und lässt beim Beenden ein Befehlsfenster offen. Konfigurieren Sie settings.json vor dem Hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Überprüfen Sie die Konfiguration des dedizierten Servers, bevor Sie Spieler einladen. Die Standardverbindung verwendet UDP 7777 und 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Überprüfen Sie vor dem Hosting die Server-ID, die Region und die gespeicherten Einstellungen. Ändern Sie die Server-ID, wenn Sie mehrere Instanzen hosten.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Überprüfen Sie das mitgelieferte Start Dedicated Server.bat und konfigurieren Sie seine Starteinstellungen vor der Verwendung. Geben Sie keine Onlinedienstanmeldeinformationen in die Startargumente von Synix ein.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Überprüfen Sie duckoleon_content\config\ConfigTemplate.txt und konfigurieren Sie den Server anhand des bereitgestellten Beispiels. Das Spiel verwaltet seine eigenen Netzwerkeinstellungen.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix verwendet die Synix Welt in ServerData. Überprüft ServerData\appsettings.json und die Welteinstellungen in ServerData\Worlds\Synix, bevor ihr den Server für Spieler öffnet.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Überprüfen Sie die Servereinstellungen und den integrierten Status API, der in README.md beschrieben wird. Der Statusendpunkt verwendet standardmäßig Port 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix startet den dedizierten GrappleServer mit aktivierter Protokollierung. Verwenden Sie die Servereinstellungen für Zugriff und Netzwerk.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Die Steam Preset startet Dropzone auf Wetlands. Verwenden Sie die mitgelieferte Serverdokumentation, um den Spielmodus, die Bot-Anzahl und die Match-Einstellungen zu überprüfen.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Lesen Sie ServerConfig.ini, bevor Sie beginnen. Synix startet den dedizierten ServerMap mit der gelieferten Konfiguration.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Verwenden Sie Configs\server.example.ini als Referenz für das Spiel, Steam und Abfrage-Ports. Bearbeiten Sie Ihre eigenen Servereinstellungen vor dem Hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Der erste Start erzeugt server.yaml. Beenden Sie den Server, bevor Sie die Datei bearbeiten. Verwenden Sie server.example.yaml als Referenz und überprüfen Sie Zugriffsbeschränkungen und Netzwerkeinstellungen.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Gang Beasts besitzt. Überprüfen Sie den Namen, den Port, das Passwort und die öffentliche Sichtbarkeit im mitgelieferten Server-Wrapper vor dem Hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Dieses Profil startet den mitgelieferten GoldSrc Server mit dem zamnhlmp Mod. Überprüfen Sie die Mod-Einstellungen und installierte Karten vor dem Hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Industrial Legion besitzt. Synix startet Warfare4Server mit der Steam log Option. Verwenden Sie die dedizierten Servereinstellungen, um Zugriff und Netzwerk zu konfigurieren.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Starten Sie einmal, stoppen Sie den Server und ändern Sie dann InfiniteRails_Data\config.txt. Ein leerer whitelist.txt ermöglicht es jedem, sich anzumelden.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Dies startet die EpicCity-Karte. Überprüfen Sie den Listening-Port, die Spielergrenze und den Servernamen, bevor Sie Ihren Server freigeben.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Erstellen Sie server-config.json mit dem mitgelieferten Server-Manager oder der Server-Option --init-config. Überprüfen Sie die Konfiguration, bevor Sie beginnen. Geben Sie keine Verzeichnisdienstanmeldeinformationen in die Startargumente ein.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Befolgen Sie die Installationsanleitung unter Setup Instructions und lesen Sie vor dem Hosting JsonData\ServerInfo.json durch. Überprüfen Sie die .NET-Anforderungen für den Windows-Build.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Überprüfen Sie KoA\Saved\Config\WindowsServer\GameExample.ini. Legen Sie den Session-Namen fest, speichern Sie den Namen und die privaten Passwörter in Game.ini vor dem Hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Legends of Aria Eternal besitzt. Konfigurieren Sie Ihren Shard im Dedicated Server Launcher. Verwenden Sie den Launcher, um den Scherben zu starten und zu stoppen.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopieren Sie server.rp-example.cfg oder server.drift-example.cfg in server.cfg und bearbeiten Sie es vor dem Start. Der Server verwendet das Relais Steam. Portweiterleitung ist nicht erforderlich.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Das mitgelieferte DeathMatch Preset verwendet DM-Mars und das DedicatedServer2 Konfigurationsverzeichnis. Überprüfen Sie die Steam und Spiel-Ports, bevor Sie beginnen.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Dieses Profil erfordert den interaktiven Modus. Folgen Sie README_SERVER.txt für DirectPlay und einmalige AllSrv Registrierung im interaktiven Modus. Beenden Sie zuerst jeden Allegiance Windows-Dienst. Synix installiert oder verwaltet den Dienst nicht.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dies startet die 4v4 Hunt Preset auf Mansion. Überprüfen Sie Region und Spielregeln gegen die mitgelieferte start_server.bat, wenn Sie die Startoptionen ändern.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Der headless Server verwendet standardmäßig den Port des mitgelieferten Dedicated Server.bat. Überprüfen Sie die Servereinstellungen vor dem Hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix verwendet die Windows-Server-Ausführungsdatei im Alpha-Download. Überprüfen Sie die Serverausgabe und schließen Sie alle erforderlichen Backend-Einstellungen vor dem Hosting ab.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Operation Valor besitzt. Konfigurieren Sie den Server über die bereitgestellten Einstellungen. Überprüfen Sie den ausgewählten Spielmodus und die Netzwerkeinstellungen, bevor Sie Spielern die Verbindung ermöglichen.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Überprüfen Sie SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Siehe Outerstellar_ServerOverrides_Help.txt für die unterstützten Einstellungen.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Over The Top: WWI besitzt. Überprüfen Sie ServerInfo.ini und ServerConfiguration.ini in den Serverdateien. Konfigurieren Sie die Netzwerkeinstellungen und greifen Sie darauf zu, bevor Sie beginnen.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Past Fate besitzt. Überprüfen Sie die dedizierten Servereinstellungen und die Netzwerkkonfiguration vor dem Hosting. Der Startbefehl Windows stammt aus dem Server-Tool Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix startet die Windows-Binärdatei, die in StartServer.bat benannt wurde. Überprüfen Sie RemSurvival\Saved\Config\WindowsServer nach dem ersten Lauf.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Bereiten Sie Renown_Combat\Saved\Config\WindowsServer\Engine.ini zunächst mit den Einstellungen des dedizierten Servers EpicOnlineServices des Herausgebers vor. Halten Sie diese Werte privat. Prüfen Sie die separaten Ports für Beacon und RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installieren Sie die x64 .NET 8 Runtime. Setzen Sie in config.json AutoStartWorldName auf eine vorhandene Welt oder konfigurieren Sie AutoCreateAndLoadWorld. Halten Sie ein Backup, bevor Sie Welten wechseln.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix startet den headless Server. Überprüfen Sie die Spieleinstellungen, bevor Sie die Adresse teilen.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Verwenden Sie den mitgelieferten Server-Starter, um die Sitzung zu konfigurieren und den Server zu starten. Beenden Sie die Sitzung im Launcher, bevor Sie ihn schließen.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Bearbeiten Sie server.cfg, bevor Sie beginnen. Überprüfen Sie Readme-Server.txt für Server-Limits und die Dateien unter ServerConfig für Spieleinstellungen.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lesen Sie SERVER_HOSTING_AGREEMENT.txt vor dem Hosting. Der dedizierte Server verwendet beim Start die Basisspiel-ID Steam.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix startet dedicated_server.exe direkt. Überprüfen Sie die Serverkonsole und die Spieleinstellungen, bevor Sie Verbindungsdetails freigeben.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Der Server startet im Community-Modus. Überprüfen Sie die Dateien game_server_config JSON in Bin.Release.Dedicated für die Sitzung, die Sie ausführen möchten.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Überprüfen Sie die Serverkonfiguration und speichern Sie den Speicherort nach dem ersten Start. Sichern Sie externe Speicherdaten separat, wenn sie sich außerhalb des Installationsverzeichnisses befinden.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Überprüfen Sie die enthaltenen serverconfig.txt vor dem Hosting. Überprüfen Sie das Spiel, die Dateiübertragung und die Steam-Ports in dieser Datei.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Der erste Start erzeugt Configs\WorldConfig.ini. Warten Sie, bis die Initialisierung abgeschlossen ist, stoppen Sie den Server und bearbeiten Sie die Datei, bevor Sie sie hosten.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Starbound besitzt. Starten Sie einmal, stoppen Sie, dann überprüfen Sie storage\starbound_server.config. Legen Sie dort Zugriffsbeschränkungen und Spielerkonten fest, bevor Sie den Server teilen.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste erstellt beim ersten Start eine Standardwelt. Verwenden Sie den Verbindungslink mit dem angepinnten Zertifikat aus der Serverkonsole. Lokale Benutzer können das Verbindungskennwort sehen, wenn Sie es in die Startoptionen aufnehmen.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Die mitgelieferte launch.bat fordert für Server-Modus und Spiel-Modus. Führen Sie beide Aufforderungen im Serverfenster aus. Schließen Sie dieses Fenster, nachdem der Server beendet wurde.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Bewertung options.ini in Community-Server-Build. Der mitgelieferte Server lauscht auf TCP Port 58778. Teilen Sie Verbindungsdetails nur mit vertrauenswürdigen Spielern.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Überprüfen Sie die Welteinstellungen in settings.json, bevor Sie beginnen. Synix behält die installierten Welteinstellungen bei, wenn Sie den Servernamen, das Passwort, den Port oder die Spielergrenze ändern.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigurieren Sie die Zone mithilfe der mitgelieferten Servertools. Überprüfen Sie die Zugriffseinstellungen und Netzwerkanforderungen, bevor Sie die Zone freigeben.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Einmal anfangen, dann aufhören. Folgen Sie SNM2020\Content\Docs\Dedicated-Server-README.txt, um Saved\Config\WindowsServer\Game.ini vorzubereiten. Legen Sie die Besitzer-ID Steam fest und verwenden Sie einen zulässigen Servernamen.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Wählen Sie vor dem Hosting einen Speicherplatz und eine Karte in dedicated_server_config.json aus. Überprüfen Sie die Backup- und Planeteneinstellungen in dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Überprüfen Sie die Servereinstellungen und Route nach dem ersten Start. Das Steam-Tool startet den Windows-Server unter TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Die Standard-Sichtbarkeit ist LAN. Überprüfen Sie server.cfg nach dem ersten Start und legen Sie ein Passwort fest, bevor Sie Internet-Player zulassen.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Der mitgelieferte Windows Launcher benötigt PowerShell. Überprüfen Sie README.en.md und konfigurieren Sie die Umgebung vor dem Hosting. Die example.env-Datei ist nur eine Referenz.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix startet den dedizierten Server mit den Steam Server- und Log-Optionen. Überprüfen Sie das Server-Protokoll für Ihre Verbindungsdetails.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix startet den mitgelieferten TTT Mod im Konsolenmodus. Überprüfen Sie ttt\server.cfg und die Kartenrotation vor dem Hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Überprüfen Sie README_server.txt vor dem Hosting. Abfrageport = Spielport + 1. Lassen Sie beide für jede Instanz frei.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Melden Sie sich bei Steam mit einem Konto an, das Ultimate Poker besitzt. Konfigurieren Sie Ihre Tabellen- und Zugriffseinstellungen in UP Server. Bestätigen Sie die Verbindungsdetails im Fenster, bevor Sie Spieler einladen.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Behalten Sie den gleichen Speicherpfad und das gleiche Szenario zwischen Neustarts bei. Überprüfen Sie die mitgelieferte README für Steam redistributable Anforderungen. Der Spielverkehr verwendet Steam Relais.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Überprüfen Sie nach dem ersten Start das Serverlog und die Spieleinstellungen. Konfigurieren Sie den Zugriff in den Serverdateien des Spiels.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Dieses Profil verwendet die ausführbare Datei Windows Vengeance Reboot aus dem dedizierten Server-Tool. Überprüfen Sie die Servereinstellungen vor dem Hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt bearbeiten und manual.txt vor dem Hosting überprüfen. Die standardmäßige Steam-Startvorgabe aktiviert Bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Überprüfen Sie die installierten serverprefs-Dateien und wählen Sie die Welt in der Serverkonsole aus. Verwenden Sie für nachfolgende Starts dieselben Servereinstellungen.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Verwenden Sie die mitgelieferte WildOmissionServerConfigurator.exe, um den dedizierten Server zu konfigurieren, bevor Sie ihn in Synix starten.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Verwenden Sie das dedizierte Serverfenster, um eine Welt auszuwählen und zu konfigurieren. Bestätigen Sie die Netzwerkeinstellungen für die ausgewählte Welt, bevor Sie sie freigeben.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Überprüfen Sie die von Zector7Server bereitgestellten Einstellungen und Zugriffsoptionen, bevor Sie Ihre Verbindungsdetails teilen.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Dies ist die GoldSrc-Ausgabe. Überprüfen Sie zp\server.cfg vor dem Start und verwenden Sie Karten, die unter zp\maps installiert wurden.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Überprüfen Sie ZSGO\Content\DedicatedServer\ServerConfig.json. Verwenden Sie unterschiedliche Werte für das Spiel und Steam Abfrage Ports.</value></data>
 </root>

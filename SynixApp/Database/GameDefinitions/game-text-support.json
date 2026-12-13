@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "scope": "Game-by-game online searches for all 220 built-in definitions on 2026-10-17. Evidence is field-specific. Unverified means the search did not establish international-character support, not that support is absent. No live game/client authentication certification. Authentication tokens, player usernames, directory names and third-party plugins have separate rules. Evidence notes retain their English source here and use compiled translations when displayed.",
+  "scope": "Online searches covered 220 original definitions on 2026-10-17 and 80 additions on 2026-12-12. Evidence is field-specific. Unverified means the search did not establish international-character support, not that support is absent. No live game/client authentication certification. Authentication tokens, player usernames, directory names and third-party plugins have separate rules. Evidence notes retain their English source here and use compiled translations when displayed.",
   "entries": [
     {
       "gameId": "7-days-to-die",
@@ -3825,6 +3825,1366 @@
       "gameId": "zombie-panic-source",
       "searchedOn": "2026-10-17",
       "searchQuery": "\"Zombie Panic! Source\" dedicated game server name password unicode UTF-8 characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "stormforge",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Stormforge\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "starwaste",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Starwaste\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "brick-2-rags-2-riches",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"BRICK 2 - Rags 2 Riches\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "the-heros-legacy",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"The Hero's Legacy\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "saurora",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Saurora\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "bellwright",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Bellwright\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "limp-mode",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"LIMP MODE\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "kaironia",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Kaironia\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "everlast-undying-tale",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Everlast: Undying Tale\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "duckoleon",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Duckoleon\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "scramble-knights-online",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Scramble Knights Online\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "big-wok",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Big Wok\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "infinite-rails",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Infinite Rails\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "past-fate",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Past Fate\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "assetto-corsa-evo",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Assetto Corsa EVO\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "starbound",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Starbound\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "over-the-top-wwi",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Over The Top: WWI\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "legends-of-aria-eternal",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Legends of Aria Eternal\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "industrial-legion",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Industrial Legion\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "operation-valor",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Operation Valor\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "gang-beasts",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Gang Beasts\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "ultimate-poker",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Ultimate Poker\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "counter-strike-2",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Counter-Strike 2\" dedicated server \"name\" \"password\" Unicode characters",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "brickadia",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Brickadia\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "alchemy-factory",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Alchemy Factory\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "astro-colony",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Astro Colony\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "terratech-worlds",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"TerraTech Worlds\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "romestead",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Romestead\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "draconia",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Draconia\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "swords-n-magic-and-stuff",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Swords 'n Magic and Stuff\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "rem-survival",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Rem Survival\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "never-split-the-party",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Never Split the Party\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "midnight-ghost-hunt",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Midnight Ghost Hunt\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "scp-reenter",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"SCP: ReEnter\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "turbo-sliders-unlimited",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Turbo Sliders Unlimited\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "uptime-a-cloud-provider-sim",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Uptime: A Cloud Provider Sim\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "ttt-classic",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"TTT Classic\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "zombie-panic",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Zombie Panic!\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "half-life-cross-product",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"HALF-LIFE: CROSS PRODUCT\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "ymir",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Ymir\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "animalia-survival",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Animalia Survival\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "dragonhold",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Dragonhold\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "codename-cure-ii",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Codename CURE II\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "birthright",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Birthright\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "deceive-inc",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Deceive Inc.\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "exfil",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Exfil\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "fight-or-flight",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Fight or Flight\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "fpv-kamikaze-drone",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"FPV Kamikaze Drone\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "fragsurf",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Fragsurf\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "galactic-prospectors",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Galactic Prospectors\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "jetball",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Jetball\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "key-to-heaven",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Key To Heaven\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "kingdom-of-atham-crown-of-the-champions",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Kingdom of Atham: Crown of the Champions\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "master-arena",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Master Arena\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "outerstellar",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Outerstellar\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "scp-containment-breach-2",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"SCP: Containment Breach 2\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "scp-containment-breach-multiplayer",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"SCP: Containment Breach Multiplayer\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "shatterline",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Shatterline\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "space-impossible",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Space Impossible\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "stockwave-online",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"STOCKWAVE ONLINE\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "ace-squared",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Ace Squared\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "deadswitch-3",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Deadswitch 3\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "fadeout-underground",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Fadeout: Underground\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "microsoft-allegiance",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Microsoft Allegiance\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "new-citizen",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"New Citizen\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "renown",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Renown\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "solace-crafting",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Solace Crafting\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "sphere-shootout",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Sphere Shootout\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "stickforge",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Stickforge\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "subspace-reticulum",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Subspace Reticulum\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "the-bus",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"The Bus\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "tidewrack",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Tidewrack\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "toaster-arena",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Toaster Arena\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "vector-strike",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Vector Strike\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "vengeance",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Vengeance\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "vox-machinae",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Vox Machinae\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "voxel-turf",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Voxel Turf\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "wild-omission",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Wild Omission\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "zector-7",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Zector 7\" dedicated server \"name\" \"password\" Unicode characters port settings config",
+      "serverTitle": {
+        "status": "Unverified"
+      },
+      "joinPassword": {
+        "status": "Unverified"
+      },
+      "adminPassword": {
+        "status": "Unverified"
+      },
+      "rconPassword": {
+        "status": "Unverified"
+      }
+    },
+    {
+      "gameId": "zombie-survival-game-online",
+      "searchedOn": "2026-12-12",
+      "searchQuery": "\"Zombie Survival Game Online\" dedicated server \"name\" \"password\" Unicode characters port settings config",
       "serverTitle": {
         "status": "Unverified"
       },

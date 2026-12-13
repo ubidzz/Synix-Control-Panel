@@ -6034,6 +6034,7 @@ antarikṣa mukta karēṁ yā ēka an'ya sahējēṁ sthāna cunēṁ, phira pu
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam lŏgina radda kara diyā gayā thā, asvīkāra kara diyā gayā thā, yā satyāpita sthāpanā kī puṣṭi nahīṁ kī jā sakī thī.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Jis khāte meṁ {0} hai, usse Steam meṁ sāin in kareṁ.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam truṭiḥ AppID nahīṁ milā, kō'ī sadasyatā nahīṁ, yā SteamCMD nē ēka viphalatā kī sūcanā dī.</value>
   </data>
@@ -11896,11 +11897,11 @@ una fā'ilōṁ kō badalanē sē pahalē rōkēṁ jinhēṁ punarārambha kī 
 yadi khilāṛī śāmila nahīṁ hō sakatē
 sanskaraṇa kī jām̐ca karēṁ, gēma/lōḍara sanskaraṇa, āvaśyaka mŏḍa aura cayanita sanskaraṇa kā vāstavika pōrṭa/prōṭōkŏla. jaldī bāhara nikalanē kē li'ē, sahamati, ranaṭā'ima, mēmōrī yā nirbharatā truṭiyōṁ kē li'ē gēma lŏga kī jān̄ca karēṁ.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>sarvara JSON mēṁ game.mods GUID praviṣṭiyōṁ kā upayōga karēṁ. sthānīya -addons/-addonsDir parīkṣaṇa ēka alaga hōsṭiṅga mōḍa hai, Steam kāryaśālā ā'īḍī sthāpanā nahīṁ.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
 
 1. sarvara kō apanē prārambhika sṭārṭa'apa kē li'ē pūrī taraha sē prārambha karēṁ, isē banda karēṁ, aura phira apanī sarvara sēṭiṅgsa kŏnfigara karēṁ!
 
-2. rējimēṇṭa vikalpōṁ, khēla mōḍa aura vyavasthāpaka ā'īḍī kō samāyōjita karanē kē li'ē 'serverConfig_Core.txt' kō sanśōdhita karēṁ.
+2. rējimēṇṭa vikalpōṁ, khēla mōḍa aura vyavasthāpaka ā'īḍī kō samāyōjita karanē kē li'ē 'serverconfig_default.txt' kō sanśōdhita karēṁ.
 
 3. ādhikārika pralēkhanaḥ https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" yukta viṣaya nahīṁ pā sakā.
@@ -11910,13 +11911,13 @@ saṅkṣipta vākyānśa kā prayāsa karēṁ yā Satisfactory, ṭōkana, Min
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>lēkha</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>vikalpa aura bāharī skripṭa lŏnca karēṁ</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>āvaśyaka nahīṁ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
 
-1. 'Settings.xml' ā'uṭapuṭa karanē kē li'ē sarvara kō ēka bāra prārambha karēṁ, phira isē banda karēṁ.
+1. CryoFall kē liē 64-bit .NET 6 ranaṭāima sthāpita karēṁ, sarvara kō ēka bāra śurū karēṁ, phira isē baṁda karēṁ.
 
-2. khēla sarvara niyamōṁ aura surakṣā mānōṁ kō anukūlita karanē kē li'ē XML dastāvēza sampādita karēṁ.
+2. sarvara aura usakē ŏparēṭarōṁ kō kŏnfigara karanē kē liē 'Data\SettingsServer.xml' saṁpādita karēṁ.
 
-3. ādhikārika pralēkhanaḥ https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ādhikārika pralēkhanaḥ https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix in̄jana dvārā ripōrṭa kī ga'ī vartamāna sthiti</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
 
@@ -12133,11 +12134,11 @@ punarprāpti isa kāryakṣētra dvārā ki'ē ga'ē fā'ila parivartanōṁ kī
 ḍāyagnōsṭiksa sāmān'ya Java, mēmōrī, nirbharatā, pōrṭa, duniyā aura ṭika-ṭā'ima samasyā'ōṁ kē li'ē hāliyā lŏga aura kraiśa ripōrṭa kī pūn̄cha paṛhatā hai. kō'ī patā lagāyā paiṭarna sarvara svastha hai ki sabūta nahīṁ hai. pradarśana sansādhana mŏniṭara kō khōlatā hai; CPU aura RAM māpa khēla ṭika prōphā'iliṅga kā vikalpa nahīṁ haiṁ.
 
 śēḍyūla Synix kī maujūdā punarārambha aura rakharakhāva sēṭiṅgsa khōlatā hai. vān̄chita dinōṁ, samaya, khilāṛī kē intajāra vyavahāra, baika'apa, aura adyatana vikalpōṁ kā cayana karēṁ, phira samīkṣā aura sahējēṁ. kāryakṣētra dūsarē śēḍyūlara kā nirmāṇa nahīṁ karatā hai yā āpakē śēḍyūla kō svacālita rūpa sē badalatā hai.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
 
-1. 'ServerConfig.json' utpanna karanē kē li'ē sarvara kō ēka bāra calā'ēṁ, phira isē banda karēṁ.
+1. SFS2X\config\server.xml mēṁ TCP aura UDP baṁdaragāhōṁ kī jāṁca karēṁ.
 
-2. kula niyama aura dvīpa prakārōṁ kō paribhāṣita karanē kē li'ē JSON fā'ila kō adyatana karēṁ.
+2. Synix baṁḍala Java sarvara kō 'SFS2X\oor-server.bat' kē mādhyama sē śurū karatā hai.
 
 3. ādhikārika pralēkhanaḥ https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ kisī bhī nēṭavarka parīkṣaṇa kō khēla kē vāstavika pōrṭa aura p
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>isa sarvara sanskaraṇa kē li'ē ēka saṅgata Metamod:Source aura SourceMod bilḍa kī āvaśyakatā hōtī hai. saṅkalita .smx plaga'insa synergy/addons/sourcemod/plugins mēṁ jātē haiṁ; sātha mēṁ anuvāda, gēmēḍāṭā aura ēksaṭēnśana apanē pralēkhita fōlḍarōṁ kō banā'ē rakhatē haiṁ.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory mōḍa lōḍara sarvara mōḍa</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ḍēvalapara malṭīplēyara mŏḍa samarthana aura ēka mŏḍa prabandhaka dastāvēja. bilḍa 41 aura bilḍa 42 mōḍa paraspara vinimaya yōgya nahīṁ haiṁ; mŏḍa pahacānakartā, nirbharatā'ēṁ, lōḍa krama aura samarpita sarvara sēṭa'apa sthāpita bilḍa kē anurūpa hōnā cāhi'ē. asthira nirmāṇa cētāvanī kī samīkṣā karēṁ aura parivartanōṁ sē pahalē duniyā kō baika'apa dēṁ.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>mahatvapūrṇa sēṭa'apa kī āvaśyakatāḥ
 
 1. sarvara kō apanē prārambhika sṭārṭa'apa kē li'ē pūrī taraha sē prārambha karēṁ, isē banda karēṁ, aura phira apanī sarvara sēṭiṅgsa kŏnfigara karēṁ!
 
-2. "Game.ini" kō sanśōdhita karēṁ tāki kṣētra kē niyama sthāpita ki'ē jā sakēṁ aura surakṣita pahun̄ca niyantraṇa hō sakē.
+2. 'DedicatedServerConfig.cfg' kī samīkṣā karēṁ aura hōsṭiṁga sē pahalē ḍifŏlṭa pāsavarḍa badalēṁ.
 
 3. ādhikārika pralēkhanaḥ https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>sarvara mŏḍa paikēja</value></data>
@@ -14401,4 +14402,92 @@ kēvala yadi yaha āpakā upayōgakartā nāma hai tō anumōdita karēṁ.</val
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>rimōṭa ēksēsa jōṛī sthānāntarita nahīṁ hōtī hai. yadi āpa rimōṭa ēksēsa kā upayōga karatē haiṁ, tō Synix kō bahāla karanē kē bāda manager.synix.info para apanē khātē kē sātha na'ē kampyūṭara kō jōṛēṁ.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>isa saṁskaraṇa kē liē sarvara mŏḍa kē liē samarthana satyāpita nahīṁ kiyā gayā hai. fōlḍara cunanē sē pahalē mŏḍa lēkhaka kē samarpita sarvara nirdēśōṁ kī jāṁca karēṁ.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound kē liē mŏḍa paikēja</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>saṁgata .pak fāilōṁ kō samarpita sarvara kē mods fōlḍara mēṁ sīdhē rakhēṁ. advitīya fāila nāmōṁ kā upayōga karēṁ aura sarvara aura khilāṛiyōṁ kō saṁgata saṁskaraṇōṁ para rakhēṁ.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>game/csgo/addons kē aṁtargata Metamod aura CounterStrikeSharp kē saṁgata bilḍa sthāpita karēṁ. nirbharatā aura sarvara rīsṭārṭa kē liē plagaina lēkhaka kē nirdēśōṁ kā pālana karēṁ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>sarvara saṁśōdhana paika</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir kē sātha paika fōlḍara kī mūla nirdēśikā cunēṁ aura paika mainisṭa āīḍī kō --enable-mods para pāsa karēṁ. paika kō sakṣama karanē sē pahalē sahējēṁ saṁgatatā kī samīkṣā karēṁ.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam upakaraṇa AceSquaredDedicated.exe sīdhē śurū hōtā hai. kanēkśana sājhā karanē sē pahalē sarvara kī apanī sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>pahalā prakṣēpaṇa Server Config.ini banātā hai. rilē aura vahā̃ pahũca sēṭiṁgsa badalanē kē liē sarvara rōkēṁ. apanē juṛanē kōḍa kē liē kaṁsōla kī jā̃ca karēṁ.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>prāraṁbha karanē sē pahalē pradāna kī gaī StartServer.bat aura apanē sarvara sēṭiṁgsa kī samīkṣā karēṁ. lāṁcara prakāśaka kī ŏnalāina sēvā sēṭiṁgsa kō lōḍa karatā hai.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. ṭraika, kāra, nēṭavarka sēṭiṁgsa aura satra niyama cunanē kē liē pradāna kiē gaē sarvara lŏncara kā upayōga karēṁ. lāṁcara mēṁ satra śurū aura baṁda karēṁ.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>samīkṣā AstroColony\Saved\Config\WindowsServer\ServerSettings.ini hōsṭiṁga sē pahalē pāsavarḍa, kṣamatā aura praśāsaka Steam āīḍī kŏnfigara karēṁ.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>āraṁbha karanē sē pahalē sarvara fāilōṁ kē sātha śāmila asvīkaraṇa paḍhēṁ. khilāṛiyōṁ kō āmaṁtrita karanē sē pahalē sarvara sēṭiṁgsa kī samīkṣā karēṁ aura sthāna sahējēṁ.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>pahũca aura nēṭavarkiṁga kō niyaṁtrita karanē kē liē samarpita sarvara kī apanī sēṭiṁgsa kā upayōga karēṁ. kanēkśana vivaraṇa kē liē usakē kaṁsōla kī jā̃ca karēṁ.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>sarvara nāma aura vivaraṇa kē liē Birthright\Saved\Config\WindowsServer\Game.ini kī samīkṣā karēṁ. sarvara apanī nēṭavarka sēṭiṁgsa kā prabaṁdhana karatā hai.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>pahalē prāraṁbha kē bāda, sarvara kō rōkēṁ. praśāsaka aura duniyā sēṭiṁgsa kō BRICK_2\Saved\BrickServer.json mēṁ kŏnfigara karēṁ. usī fōlḍara mēṁ SERVER_SETTINGS.txt kī samīkṣā karēṁ.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>apanē Brickadia khātē mēṁ ēka samarpita sarvara hōsṭiṁga ṭōkana utpanna karēṁ. isē nijī rakhēṁ aura pratyēka udāharaṇa kē liē ēka alaga ṭōkana kā upayōga karēṁ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini sē CURE2\Saved\Config\WindowsServer\ServerSettings.ini taka kī prati yadi yaha pahalē sē maujūda nahīṁ hai. vahā̃ nakśē rōṭēśana, bŏṭa aura svacālita apaḍēṭa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>isa prōfāila mēṁ ēka sārvajanika CS2 sarvara hai. pūrṇa App 730 ḍāunalōḍa kē liē sthāna kī anumati dēṁ aura isa udāharaṇa kē liē ēka alaga Steam Game Server Login Token banāē̃. ṭōkana kō nijī rakhēṁ.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall dvārā āvaśyaka 64-bit .NET 6 ranaṭāima sthāpita karēṁ. pahalī prakṣēpaṇa kē bāda Data\SettingsServer.xml kō kŏnfigara karēṁ.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js kō sthāpita karēṁ aura lŏnca sē pahalē āpūrti start.bat kī samīkṣā karēṁ. yaha npm install kē bāda npm start calātā hai aura bāhara nikalanē para ēka kamāṁḍa viṁḍō khōla dētā hai. hōsṭiṁga sē pahalē settings.json kō kŏnfigara karēṁ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>khilāṛiyōṁ kō āmaṁtrita karanē sē pahalē samarpita sarvara kŏnfigarēśana kī jāṁca karēṁ. ḍifŏlṭa kanēkśana UDP 7777 aura 7778 kā upayōga karatā hai.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>hōsṭiṁga sē pahalē sarvara āīḍī, kṣētra aura sahējē gaē sēṭiṁgsa kī samīkṣā karēṁ. yadi āpa kaī udāharaṇōṁ kī mējabānī karatē haiṁ tō sarvara āīḍī badalēṁ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>āpūrti kī gaī Start Dedicated Server.bat kī samīkṣā karēṁ aura upayōga sē pahalē isakī prakṣēpaṇa sēṭiṁgsa kō kŏnfigara karēṁ. Synix kē sṭārṭaapa tarkōṁ mēṁ ŏnalāina sēvā krēḍēṁśiyala na ḍālēṁ.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt kī samīkṣā karēṁ aura pradāna kiē gaē udāharaṇa kā upayōga karakē sarvara kō kŏnfigara karēṁ. khēla apanē svayaṁ kē nēṭavarka sēṭiṁgsa kā prabaṁdhana karatā hai.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData mēṁ Synix duniyā kā upayōga karatā hai. sarvara kō khilāṛiyōṁ kē liē khōlanē sē pahalē ServerData\appsettings.json aura ServerData\Worlds\Synix mēṁ duniyā sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md mēṁ varṇita sarvara sēṭiṁgsa aura aṁtarnihita sthiti API kī samīkṣā karēṁ. sṭēṭasa ēṁḍapŏiṁṭa ḍifŏlṭa rūpa sē pōrṭa 3000 kā upayōga karatā hai.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix lŏgiṁga sakṣama kē sātha samarpita GrappleServer śurū karatā hai. pahũca aura nēṭavarkiṁga kē liē usakē sarvara sēṭiṁgsa kā upayōga karēṁ.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam prīsēṭa Dropzone para Wetlands sē śurū hōtā hai. gēma mōḍa, bŏṭa kī ginatī aura maica sēṭiṁgsa kī samīkṣā karanē kē liē pradāna kiē gaē sarvara pralēkhana kā upayōga karēṁ.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>āraṁbha karanē sē pahalē ServerConfig.ini kī samīkṣā karēṁ. Synix pradāna kiē gaē vinyāsa kē sātha samarpita ServerMap lŏnca karatā hai.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>khēla kē liē saṁdarbha kē rūpa mēṁ Configs\server.example.ini kā upayōga karēṁ, Steam aura kvērī baṁdaragāhōṁ. hōsṭiṁga sē pahalē apanē svayaṁ kē sarvara sēṭiṁgsa saṁpādita karēṁ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>pahalā prakṣēpaṇa server.yaml banātā hai. fāila kō saṁpādita karanē sē pahalē sarvara kō rōkēṁ. saṁdarbha kē rūpa mēṁ server.example.yaml kā upayōga karēṁ aura pahũca pratibaṁdhōṁ aura nēṭavarka sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. hōsṭiṁga sē pahalē pradāna kiē gaē sarvara raipara mēṁ nāma, pōrṭa, pāsavarḍa aura sārvajanika dṛśyatā kī samīkṣā karēṁ.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>yaha prōfāila zamnhlmp mŏḍa kē sātha baṁḍala GoldSrc sarvara śurū karatā hai. hōsṭiṁga sē pahalē mŏḍa sēṭiṁgsa aura sthāpita mānacitrōṁ kī jāṁca karēṁ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. Synix lŏga vikalpa Steam kē sātha Warfare4Server śurū hōtā hai. pahũca aura nēṭavarkiṁga kō kŏnfigara karanē kē liē samarpita sarvara sēṭiṁgsa kā upayōga karēṁ.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ēka bāra śurū karēṁ, sarvara kō rōkēṁ, phira InfiniteRails_Data\config.txt saṁpādita karēṁ. ēka khālī whitelist.txt sabhī kō śāmila hōnē kī anumati dētā hai.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>yaha EpicCity mānacitra śurū hōtā hai. apanē sarvara kō sājhā karanē sē pahalē sunō pōrṭa, plēyara limiṭa aura sarvara nāma kī samīkṣā karēṁ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>baṁḍala sarvara prabaṁdhaka yā sarvara s --init-config vikalpa kē sātha server-config.json banāēṁ. prāraṁbha karanē sē pahalē kŏnfigarēśana kī samīkṣā karēṁ. sṭārṭaapa tarkōṁ mēṁ nirdēśikā sēvā krēḍēṁśiyala na ḍālēṁ.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions kē tahata sthāpanā gāiḍa kā pālana karēṁ aura hōsṭiṁga sē pahalē JsonData\ServerInfo.json kī samīkṣā karēṁ. Windows nirmāṇa kē liē .NET āvaśyakatāōṁ kī jā̃ca karēṁ.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>samīkṣā KoA\Saved\Config\WindowsServer\GameExample.ini hōsṭiṁga sē pahalē satra kā nāma, nāma aura nijī pāsavarḍa Game.ini mēṁ sahējēṁ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. samarpita sarvara lāṁcara mēṁ apanē ṭukaṛē kō kŏnfigara karēṁ. prakṣēpaṇa śurū karanē kē liē lāṁcara kā upayōga karēṁ aura ṭukaṛā baṁda.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg yā server.drift-example.cfg kō server.cfg para kŏpī karēṁ aura isē śurū karanē sē pahalē saṁpādita karēṁ. sarvara Steam rilē kā upayōga karatā hai. pōrṭa agrēṣaṇa kī āvaśyakatā nahīṁ hai.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>pradāna kī gaī DeathMatch prīsēṭa DM-Mars aura DedicatedServer2 kŏnfigarēśana nirdēśikā kā upayōga karatī hai. śurū karanē sē pahalē Steam aura khēla baṁdaragāhōṁ kī samīkṣā karēṁ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>isa prōfāila kō iṁṭaraikṭiva mōḍa kī āvaśyakatā hōtī hai. iṁṭaraikṭiva mōḍa mēṁ DirectPlay aura ēka bāra AllSrv paṁjīkaraṇa kē liē README_SERVER.txt kā pālana karēṁ. pahalē kisī bhī Allegiance Windows sēvā kō rōkēṁ. Synix sēvā kō sthāpita yā prabaṁdhita nahīṁ karatā hai.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>yaha Mansion para 4v4 Hunt pūrva nirdhārita śurū hōtā hai. prakṣēpaṇa vikalpōṁ kō badalatē samaya āpūrti start_server.bat kē khilāpha kṣētra aura khēla niyamōṁ kī samīkṣā karēṁ.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>hēḍalēsa sarvara ḍifŏlṭa rūpa sē āpūrti Dedicated Server.bat sē pōrṭa kā upayōga karatā hai. hōsṭiṁga sē pahalē sarvara sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix alphā ḍāunalōḍa mēṁ Windows sarvara niṣpādana yōgya kā upayōga karatā hai. sarvara āuṭapuṭa kī samīkṣā karēṁ aura hōsṭiṁga sē pahalē kisī bhī āvaśyaka baika-ēṁḍa sēṭaapa kō pūrā karēṁ.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. sarvara kō usakē pradāna kī gaī sēṭiṁgsa kē mādhyama sē kŏnfigara karēṁ. khilāṛiyōṁ kō kanēkṭa karanē sē pahalē cayanita gēma mōḍa aura nēṭavarka sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>samīkṣā SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini samarthita sēṭiṁgsa kē liē Outerstellar_ServerOverrides_Help.txt dēkhēṁ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. sarvara fāilōṁ mēṁ ServerInfo.ini aura ServerConfiguration.ini kī samīkṣā karēṁ. āraṁbha karanē sē pahalē nēṭavarka sēṭiṁgsa kō kŏnfigara karēṁ aura vahāṁ pahuṁcēṁ.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. hōsṭiṁga sē pahalē samarpita sarvara sēṭiṁgsa aura nēṭavarka kŏnfigarēśana kī samīkṣā karēṁ. Windows prakṣēpaṇa ādēśa Steam sarvara upakaraṇa sē ātā hai.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat mēṁ nāmita Windows bāinarī lŏnca karatā hai. pahalē rana kē bāda RemSurvival\Saved\Config\WindowsServer kī samīkṣā karēṁ.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>pahalē prakāśaka kē samarpita sarvara EpicOnlineServices sēṭiṁgsa kē sātha Renown_Combat\Saved\Config\WindowsServer\Engine.ini taiyāra karēṁ. una mūlyōṁ kō nijī rakhēṁ. alaga bainara aura RCON baṁdaragāhōṁ kī jā̃ca karēṁ.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ranaṭāima sthāpita karēṁ. config.json mēṁ, AutoStartWorldName kō maujūdā duniyā mēṁ sēṭa karēṁ yā AutoCreateAndLoadWorld kō kŏnfigara karēṁ. duniyā badalanē sē pahalē ēka baikaapa rakhēṁ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix sira rahita sarvara śurū karatā hai. isakē patē kō sājhā karanē sē pahalē khēla sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>satra kō kŏnfigara karanē aura sarvara kō āraṁbha karanē kē liē āpūrti kiē gaē sarvara lŏncara kā upayōga karēṁ. isē baṁda karanē sē pahalē lāṁcara mēṁ satra kō rōkēṁ.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>śurū karanē sē pahalē server.cfg saṁpādita karēṁ. sarvara sīmāōṁ kē liē Readme-Server.txt aura khēla sēṭiṁgsa kē liē ServerConfig kē tahata fāilōṁ kī samīkṣā karēṁ.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>hōsṭiṁga sē pahalē SERVER_HOSTING_AGREEMENT.txt paḍhēṁ. samarpita sarvara mūla khēla Steam āīḍī kā upayōga karatā hai jaba yaha śurū hōtā hai.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix sīdhē dedicated_server.exe sē śurū hōtā hai. kanēkśana vivaraṇa sājhā karanē sē pahalē sarvara kaṁsōla aura gēma sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>sarvara sāmudāyika mōḍa mēṁ śurū hōtā hai. āpa jisa satra kō calānē kī yōjanā banā rahē haiṁ usakē liē game_server_config JSON fāilōṁ kō Bin.Release.Dedicated mēṁ dēkhēṁ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>sarvara kŏnfigarēśana kī samīkṣā karēṁ aura pahalē lŏnca kē bāda sthāna sahējēṁ. bāharī sahējēṁ ḍēṭā kō alaga sē baikaapa lēṁ yadi yaha sthāpanā nirdēśikā kē bāhara hai.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>hōsṭiṁga sē pahalē śāmila serverconfig.txt kī samīkṣā karēṁ. usa fāila mēṁ khēla, fāila sthānāṁtaraṇa aura Steam kvērī pōrṭa kī jāṁca karēṁ.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>pahalī śuruāta Configs\WorldConfig.ini banātā hai. prāraṁbha samāpta hōnē kē liē pratīkṣā karēṁ, sarvara kō rōkēṁ, phira hōsṭiṁga sē pahalē usa fāila kō saṁpādita karēṁ.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. ēka bāra śurū karēṁ, baṁda, aura phira storage\starbound_server.config kī samīkṣā karēṁ. sarvara sājhā karanē sē pahalē vahā̃ pahũca pratibaṁdha aura khilāṛī khātōṁ sēṭa karēṁ.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste pahalī śuruāta para ēka ḍifŏlṭa duniyā banātā hai. sarvara kaṁsōla sē cipakē huē pramāṇapatra kē sātha kanēkśana liṁka kā upayōga karēṁ. sthānīya upayōgakartā kanēkśana pāsavarḍa dēkha sakatē haiṁ yadi āpa isē sṭārṭaapa vikalpōṁ mēṁ śāmila karatē haiṁ.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>sarvara mōḍa aura gēma mōḍa kē liē launch.bat saṁkētōṁ kī āpūrti kī. sarvara viṁḍō mēṁ dōnōṁ saṁkētōṁ kō pūrā karēṁ. sarvara bāhara jānē kē bāda usa khiṛakī kō baṁda karēṁ.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build mēṁ options.ini kī samīkṣā karēṁ. āpūrti kiē gaē sarvara TCP pōrṭa 58778 para sunatā hai. kēvala viśvasanīya khilāṛiyōṁ kē sātha kanēkśana vivaraṇa sājhā karēṁ.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>śurū karanē sē pahalē settings.json mēṁ duniyā kī sēṭiṁgsa kī samīkṣā karēṁ. Synix jaba āpa sarvara nāma, pāsavarḍa, pōrṭa yā plēyara sīmā badalatē haiṁ tō sthāpita duniyā sēṭiṁgsa rakhatā hai.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>pradāna kiē gaē sarvara ṭūla kā upayōga karakē kṣētra kō kŏnfigara karēṁ. kṣētra sājhā karanē sē pahalē ēksēsa sēṭiṁgsa aura nēṭavarka āvaśyakatāōṁ kī samīkṣā karēṁ.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ēka bāra śurū karēṁ, phira baṁda karō. Saved\Config\WindowsServer\Game.ini taiyāra karanē kē liē SNM2020\Content\Docs\Dedicated-Server-README.txt kā pālana karēṁ. mālika Steam āīḍī sēṭa karēṁ aura ēka anumata sarvara nāma kā upayōga karēṁ.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>hōsṭiṁga sē pahalē dedicated_server_config.json mēṁ ēka sahējēṁ slŏṭa aura nakśā cunēṁ. dedicated_server_attributes.txt mēṁ baikaapa aura graha sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>pahalē prāraṁbha kē bāda sarvara sēṭiṁgsa aura mārga kī samīkṣā karēṁ. Steam upakaraṇa Windows sarvara kō TheBus\Binaries\Win64 kē tahata lŏnca karatā hai.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ḍifŏlṭa dṛśyatā LAN hai. server.cfg kō pahalī bāra lŏnca karanē kē bāda samīkṣā karēṁ aura iṁṭaranēṭa plēyarsa kō anumati dēnē sē pahalē pāsavarḍa sēṭa karēṁ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>baṁḍala Windows lāṁcara PowerShell kī jarūrata hai. README.en.md kī samīkṣā karēṁ aura hōsṭiṁga sē pahalē paryāvaraṇa kō kŏnfigara karēṁ. example.env fāila kēvala ēka saṁdarbha hai.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix samarpita sarvara kō Steam sarvara aura lŏga vikalpōṁ kē sātha śurū karatā hai. apanē kanēkśana vivaraṇa kē liē sarvara lŏga kī samīkṣā karēṁ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix kaṁsōla mōḍa mēṁ baṁḍala TTT mōḍa śurū karatā hai. hōsṭiṁga sē pahalē ttt\server.cfg aura nakśē kē ghūrṇana kī samīkṣā karēṁ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>hōsṭiṁga sē pahalē README_server.txt kī samīkṣā karēṁ. kvērī pōrṭa = khēla pōrṭa + 1. pratyēka māmalē kē liē dōnōṁ kō mukta chōṛa dēṁ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker kē mālika kē khātē kē sātha Steam para sāina ina karēṁ. UP Server mēṁ apanī tālikā aura ēksēsa sēṭiṁgsa kō kŏnfigara karēṁ. khilāṛiyōṁ kō āmaṁtrita karanē sē pahalē usakē khiṛakī mēṁ kanēkśana vivaraṇa kī puṣṭi karēṁ.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>punaḥ āraṁbha kē bīca ēka hī sahēja patha aura paridṛśya banāē rakhēṁ. Steam punarvitaraṇa āvaśyakatāōṁ kē liē pradāna kī gaī README kī samīkṣā karēṁ. gēma ṭraifika Steam rilē kā upayōga karatā hai.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>pahalē prakṣēpaṇa kē bāda sarvara lŏga aura gēma sēṭiṁgsa kī samīkṣā karēṁ. khēla kē sarvara fāilōṁ mēṁ pahũca kō kŏnfigara karēṁ.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>yaha prōfāila samarpita sarvara ṭūla sē Windows Vengeance Reboot niṣpādita karatā hai. hōsṭiṁga sē pahalē sarvara sēṭiṁgsa kī samīkṣā karēṁ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>hōsṭiṁga sē pahalē playlist.txt saṁpādita karēṁ aura manual.txt kī samīkṣā karēṁ. ḍifŏlṭa Steam prakṣēpaṇa pūrva nirdhārita bŏṭa sakṣama karatā hai.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>sthāpita serverprefs fāilōṁ kī samīkṣā karēṁ aura sarvara kaṁsōla mēṁ duniyā cunēṁ. bāda kē prāraṁbhōṁ kē liē ēka hī sarvara varīyatāōṁ kā upayōga karēṁ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix mēṁ prāraṁbha karanē sē pahalē samarpita sarvara kō kŏnfigara karanē kē liē pradāna kī gaī WildOmissionServerConfigurator.exe kā upayōga karēṁ.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>duniyā cunanē aura kŏnfigara karanē kē liē samarpita sarvara viṁḍō kā upayōga karēṁ. sājhā karanē sē pahalē cayanita duniyā kē liē nēṭavarkiṁga sēṭiṁgsa kī puṣṭi karēṁ.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>apanē kanēkśana vivaraṇa sājhā karanē sē pahalē Zector7Server dvārā pradāna kī gaī sēṭiṁgsa aura ēksēsa vikalpōṁ kī samīkṣā karēṁ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>yaha GoldSrc saṁskaraṇa hai. prāraṁbha karanē sē pahalē zp\server.cfg kī samīkṣā karēṁ aura zp\maps kē tahata sthāpita mānacitrōṁ kā upayōga karēṁ.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>samīkṣā ZSGO\Content\DedicatedServer\ServerConfig.json khēla aura Steam kvērī pōrṭa kē liē vibhinna mānōṁ kā upayōga karēṁ.</value></data>
 </root>

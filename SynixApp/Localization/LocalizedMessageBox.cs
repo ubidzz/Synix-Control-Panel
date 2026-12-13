@@ -32,6 +32,7 @@ internal static class LocalizedMessageBox
 		MessageBoxDefaultButton defaultButton = MessageBoxDefaultButton.Button1,
 		MessageBoxOptions options = 0) =>
 		MessageBox.Show(
+			ApplicationUiService.DialogOwner,
 			LocalizationManager.TranslateMessageText(text),
 			LocalizationManager.TranslateMessageText(caption),
 			buttons, icon, defaultButton, WithReadingDirection(options));

@@ -27,6 +27,7 @@ namespace Synix_Control_Panel.SynixApp
 		[STAThread]
 		static void Main(string[] args)
 		{
+			Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
 			// Installer maintenance must not start the dashboard, restore jobs,
 			// watchdog, server migration, or the background agent.
 			if (SynixUninstallCommand.IsCommand(args))
@@ -117,6 +118,10 @@ namespace Synix_Control_Panel.SynixApp
 
 				using Control windowsFormsProbe = new();
 				windowsFormsProbe.CreateControl();
+				UI.Hologram.HologramWindow compactProbe = new();
+				compactProbe.ArrangeContent(UI.Hologram.HologramPlacement.Calculate(
+					new System.Windows.Point(0, 0), new System.Windows.Rect(0, 0, 1920, 1080), 1, false), 1);
+				compactProbe.Close();
 				return 0;
 			}
 			catch

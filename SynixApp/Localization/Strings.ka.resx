@@ -6034,6 +6034,7 @@ Synix-ის მიერ მართული პაროლები და 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam-ის შესვლა გაუქმდა, უარი თქვა ან ავთენტიფიცირებული ინსტალაცია ვერ შემოწმდა.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam შეცდომა: AppID არ არის ნაპოვნი, არანაირი აბონენტი ან SteamCMD-მა გამოაცხადა შეცდომა.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ამ პარამეტრებს კვლავ კითხუ�
 თუ მოთამაშეები ვერ შეუერთდებიან
 შეამოწმეთ გამოცემა, თამაშის / დამტვირთველის ვერსია, საჭირო მოდები და შერჩეული გამოცემის ფაქტობრივი პორტი / პროტოკოლი. ადრეული გამოსვლისთვის, შეამოწმეთ თამაშის ჩანაწერი შეთანხმების, გამართვის დროის, მეხსიერების ან დამოკიდებულების შეცდომებისთვის.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>გამოიყენეთ game.mods GUID შეყვანები სერვერში JSON. ადგილობრივი -addons/-addonsDir ტესტირება არის ცალკე ჰოსტინგის რეჟიმი, და არა Steam Workshop ID ინსტალაცია.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
 
 1. მთლიანად დაიწყეთ სერვერი მისი საწყისი დაწყებისთვის, ჩაკეტეთ იგი და შემდეგ კონფიგურირება თქვენი სერვერის პარამეტრები!
 
-2. შეცვალეთ "serverConfig_Core.txt" რეგლამენტის ვარიანტების, თამაშის რეჟიმებისა და ადმინისტრატორის ID-ების შესასწორებლად.
+2. შეცვალეთ "serverconfig_default.txt" რეგლამენტის ვარიანტების, თამაშის რეჟიმებისა და ადმინისტრატორის ID-ების შესასწორებლად.
 
 3. ოფიციალური დოკუმენტაცია: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ვერ იპოვა თემა, რომელიც შეიცავდა "{0}".
@@ -11910,13 +11911,13 @@ Synix ამ პარამეტრებს კვლავ კითხუ�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>სტატია</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ამოქმედეთ ვარიანტები და გარე სკრიპტები</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>არ არის საჭირო</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
 
-1. ოპერატორს ერთხელ დააინსტიალეთ "Settings.xml" გამოსასვლელად, შემდეგ ჩაკეტეთ იგი.
+1. აინსტალირეთ 64-bit .NET 6-ის გაშვების დრო CryoFall-ისთვის, გააჩერეთ სერვერი ერთხელ და შემდეგ ჩაკეტეთ იგი.
 
-2. შეცვალეთ XML დოკუმენტი თამაშის სერვერის წესებისა და დაცვის ღირებულებების მორგებისთვის.
+2. "Data\SettingsServer.xml"-ის რედაქტირება სერვერისა და მისი ოპერატორების კონფიგურაციისთვის.
 
-3. ოფიციალური დოკუმენტაცია: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ოფიციალური დოკუმენტაცია: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix ძრავის მიერ გამოქვეყნებული მიმდინარე მდგომარეობა</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
 
@@ -12133,11 +12134,11 @@ Modrinth გადმოწერები ჰეშ-შეამოწმებ
 დიაგნოსტიკა წაკითხავს ბოლოდროინდელი დღიურისა და ავარიის ანგარიშის კუდი Java, მეხსიერების, დამოკიდებულების, პორტის, სამყაროს და tick-time პრობლემებისათვის. არანაირი გამოვლენილი ნიმუში არ არის იმის მტკიცებულება, რომ სერვერი ჯანმრთელია. შესრულება გახსნის რესურსების მონიტორს; CPU-ის და RAM-ის ზომები არ შეცვლის თამაშის ტიკების პროფილირებას.
 
 განრიგები გახსნის Synix-ის არსებულ განახლებისა და შენარჩუნების პარამეტრებს. აირჩიეთ სასურველი დღეები, დრო, მოთამაშის მოლოდინის ქცევა, სარეზერვო და განახლების ვარიანტები, შემდეგ გადახედეთ და შეინახეთ. სამუშაო სივრცეში არ შეიქმნება მეორე დაგეგმვა ან შეცვლის თქვენს გრაფიკს ავტომატურად.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
 
-1. ოპვრთნა სერვერს ერთხელ "ServerConfig.json" გენერირება, შემდეგ მისი ჩაკეტვა.
+1. შეამოწმეთ პორტები TCP და UDP "SFS2X\config\server.xml".
 
-2. აჟღერებ JSON ფაილს კლანის წესებისა და კუნძულის ტიპების განსაზღვრის მიზნით.
+2. Synix იწყებს შეკრული Java სერვერს 'SFS2X\oor-server.bat' ზე.
 
 3. ოფიციალური დოკუმენტაცია: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hyper-V ან ჰარდვერის ვირტუალიზაცი�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>მოითხოვს თავსებადი Metamod:Source და SourceMod შენობა ამ სერვერის ვერსიისთვის. კომპილირებული .smx დანართები სინერგიის / დამატებების / წყაროების მოდისა / დანართების ფარგლებში; თანდართული თარგმანები, გემედატა და გაფართოებები ინარჩუნებენ დოკუმენტურ საქაღალდეებს.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader სერვერის მოდები</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>დეველოპერი დოკუმენტებს multiplayer მოდ მხარდაჭერა და მოდ მენეჯერი. Build 41 და Build 42 მოდები ერთმანეთს არ შეუცვლელია; მოდების იდენტიფიკატორები, დამოკიდებულებები, დატვირთვის რეჟიმი და სპეციალური სერვერის კონფიგურაცია უნდა შეესაბამებოდეს დამონტაჟებულ ნაგებობას. შეამოწმეთ არასტაბილური გაფრთხილებები და დაუბრუნდით სამყაროს სანამ ცვლილებები მოხდება.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>კრიტიკული დასკვნა საჭიროა:
 
 1. მთლიანად დაიწყეთ სერვერი მისი საწყისი დაწყებისთვის, ჩაკეტეთ იგი და შემდეგ კონფიგურირება თქვენი სერვერის პარამეტრები!
 
-2. შეცვალოს "Game.ini", რათა შეიქმნას დარგობრივი წესები და დაცული იყოს წვდომის კონტროლი.
+2. შეამოწმეთ 'DedicatedServerConfig.cfg' და შეცვალეთ გათვალისწინებული პაროლი ჰოსტინგის წინ.
 
 3. ოფიციალური დოკუმენტაცია: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>სერვერის მოდების პაკეტები</value></data>
@@ -14401,4 +14402,92 @@ Synix-ი კვლავ იყენებს მხარდაჭერი�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>დისტანციური წვდომის პარირება არ გადადის. თუ იყენებთ დისტანციურ წვდომას, შეაერთეთ ახალი კომპიუტერი თქვენს ანგარიშთან manager.synix.info-ზე Synix აღდგენის შემდეგ.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>სერვერის მოდების მხარდაჭერა ამ ვერსიისთვის არ არის შემოწმებული. შეამოწმეთ მოდ ავტორის სპეციალური სერვერის ინსტრუქცია, სანამ ფოლდერს აირჩევთ.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound-ის მოდების პაკეტები</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>შეუთავსებელი .pak ფაილები დაუყოვნებლივ განკუთვნილი სერვერის mods საქაღალდეში. გამოიყენეთ უნიკალური ფაილების სახელები და შეინარჩუნეთ სერვერი და მოთამაშეები თავსებად ვერსიებზე.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod და CounterStrikeSharp-ის game/csgo/addons ქვეშ შეთავსებული კომპეტენტური ბილდების დამონტაჟება. შეასრულეთ plugin ავტორის ინსტრუქციები დამოკიდებულებებისა და სერვერის განახლებისთვის.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>სერვერის მოდიფიცირების პაკეტები</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>შეარჩიეთ პაკეტის საქაღალდეების მშობლიური დირექტორი --mods-dir-ით და გადაიტანეთ პაკეტის მანიფესტის ID --enable-mods-ზე. შეამოწმეთ შეინახეთ თავსებადობა, სანამ შეავსება ჩართულია.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ინსტრუმენტი უშუალოდ იწყებს AceSquaredDedicated.exe-ს. შეამოწმეთ სერვერის საკუთარი პარამეტრები, სანამ გაზიარებთ კავშირს.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>პირველი გაშვება ქმნის Server Config.ini. ოპვრთრთვ ნა ოპვრთნარაჲ ეა ჟვ ჟრანთ რვლეჲ და ეა ჟვ ჟრაპთ ნა ოპვთნარაჲ ოჲჟლვევ ნა კჲნჲლჲჟა ჱა კჲდ ფჲეთრა.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>შეამოწმეთ მომწოდებული StartServer.bat და თქვენი სერვერის პარამეტრები, სანამ დაიწყებთ. საწყისი ატვირთავს გამომცემლის ონლაინ მომსახურების პარამეტრებს.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Assetto Corsa EVO. გამოიყენეთ მომწოდებული სერვერის გამშვები, რომ აირჩიოთ ტრეკები, მანქანები, ქსელის პარამეტრები და სესიის წესები. სეჟიონები დაიწყეთ და შეწყვიტეთ ლაანჩერში.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>განხილვა AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. კონფიგურაცია პაროლი, სიმძლავრე და ადმინისტრატორი Steam IDs სანამ მასპინძლობს.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>წაიკითხეთ სერვერის ფაილებთან დაკავშირებული დისკვალიფიკაციის განცხადება, სანამ დაიწყებთ. შეამოწმეთ სერვერის პარამეტრები და შეინახეთ ადგილმდებარეობა, სანამ მოთამაშეებს მიწვევთ.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>გამოიყენეთ სპეციალური სერვერის საკუთარი პარამეტრები წვდომისა და ქსელის კონტროლისათვის. ოჲჱნავეთ ჟრფა ნა ჟრფჲპარა ჱა დეტალნთრვ ოპვჟრგჲრ.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>შეამოწმეთ Birthright\Saved\Config\WindowsServer\Game.ini სერვერის სახელი და აღწერა. სერვერი მართავს ქსელის პარამეტრებს.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>პირველი დაწყების შემდეგ შეაჩერეთ სერვერი. კონფიგურაცია ადმინისტრატორები და სამყარო პარამეტრები BRICK_2\Saved\BrickServer.json. გაეცანით SERVER_SETTINGS.txt იმავე საქაღალდეში.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>გენერირეთ სპეციალური სერვერის ჰოსტინგის ტოკონი თქვენს Brickadia ანგარიშზე. ჱაღჲპთქთ ეა ჟვ პვრთნვქ თ ეა ჟვ ოპვრთნწ ჟსფთქთრვ ჱა კთჟრა.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini-დან CURE2\Saved\Config\WindowsServer\ServerSettings.ini-მდე ასლი, თუ ის უკვე არ არსებობს. გაეცანით რუკაზე როტაციას, ბოტებს და ავტომატურ განახლებებს.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ამ პროფილის მასპინძელია საჯარო CS2 სერვერი. დაუშვათ ადგილი სრული App 730 ჩამოტვირთვა და შეიქმნას ცალკე Steam Game Server Login Token ამ ინსტენსიისთვის. ეა ვ ჟვ ჲჟრანვმ ჱაღჲპარა.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>დაინსტალირეთ 64-bit .NET 6-ის გაშვების დრო, რომელიც CryoFall-ის მოთხოვნით არის საჭირო. Data\SettingsServer.xml-ის კონფიგურაცია პირველი გაშვების შემდეგ.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>აინსტალირეთ Node.js და გაეცანით მიწოდებულ start.bat-ს გაშვებამდე. ის მოძრაობს npm install და npm start დატოვებს ბრძანების ფანჯარა ღია გასასვლელზე. ოპვრთნვვ ჟვ ჟა settings.json ჟა ოპვრთნა.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>შეამოწმეთ სპეციალური სერვერის კონფიგურაცია, სანამ მოთამაშეებს მიწვევთ. დეფოლტური კავშირი იყენებს UDP 7777 და 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>შეამოწმეთ სერვერის ID, რეგიონი და შენახული პარამეტრები მასპინძლობამდე. შეცვალეთ სერვერის ID, თუ მასპინძლობთ მრავალჯერადი ინსტანციები.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>შეამოწმეთ მიწოდებული Start Dedicated Server.bat და კონფიგურირება მისი გაშვების პარამეტრები გამოყენების წინ. Synix-ის საწყისი არგუმენტებში ონლაინ მომსახურების სანებართვო მონაცემები არ უნდა იყოს.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>გადახედეთ duckoleon_content\config\ConfigTemplate.txt და კონფიგურირება სერვერის გამოყენებით მოწოდებული მაგალითი. თამაში მართავს საკუთარ ქსელურ პარამეტრებს.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix იყენებს Synix სამყაროს ServerData-ში. გაეცანით ServerData\appsettings.json-ს და სამყაროს პარამეტრებს ServerData\Worlds\Synix-ში, სანამ სერვერს მოთამაშეებისთვის გახსნით.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>შეამოწმეთ სერვერის პარამეტრები და README.md-ში აღწერილი ჩაშენებული სტატუსი API. სტატუსის ბოლო წერტილი იყენებს პორტს 3000 დეფოლუტურად.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix იწყებს სპეციალურ GrappleServer-ს ხეობის გათვალისწინებით. გამოიყენეთ მისი სერვერის პარამეტრები წვდომისა და ქსელებისათვის.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam წინასწარი განსაზღვრა იწყება Dropzone-ზე Wetlands-ზე. გამოიყენეთ მიწოდებული სერვერის დოკუმენტაცია თამაშის რეჟიმის, ბოტების რაოდენობის და მატჩის პარამეტრების შესამოწმებლად.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>გაეცანით ServerConfig.ini- ს დაწყებამდე. Synix აწარმოებს სპეციალურ ServerMap-ს მომწოდებული კონფიგურაციით.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>გამოიყენეთ Configs\server.example.ini როგორც რეფერენცია თამაშისთვის, Steam და შეკითხვის პორტები. შეადარეთ თქვენი სერვერის პარამეტრები მასპინძლობის წინ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>პირველი გაშვება ქმნის server.yaml. შეაჩერე სერვერი ფაილის რედაქტირებამდე. გამოიყენეთ server.example.yaml როგორც მინიშნება და გადახედეთ წვდომის შეზღუდვებს და ქსელის პარამეტრებს.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Gang Beasts. შეამოწმეთ სახელი, პორტი, პაროლი და საჯარო ხილვადობა მიწოდებული სერვერის ჩანართში მასპინძლობამდე.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ეს პროფილი იწყებს GoldSrc სერვერს zamnhlmp მოდთან ერთად. შეამოწმეთ მოდების პარამეტრები და დამონტაჟებული რუკები მასპინძლობამდე.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Industrial Legion. Synix იწყება Warfare4Server ოფციით Steam ლოგს. გამოიყენეთ სპეციალური სერვერის პარამეტრები წვდომისა და ქსელის კონფიგურაციისთვის.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ჲრთევთ ვ ჲრთევეთ სერვერი, კაჱაჳთ ჟჲდრა InfiniteRails_Data\config.txt. ცარიელი whitelist.txt ყველას საშუალებას აძლევს გაერთიანდეს.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ამით იწყება რუკა EpicCity. შეამოწმეთ მოუსმინეთ პორტი, მოთამაშე ლიმიტი და სერვერის სახელი თქვენი სერვერის გაზიარებამდე.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>შეიქმნას server-config.json ერთად სერვერის მენეჯერი ან სერვერ s --init-config ვარიანტი. გაეცანით კონფიგურაციას, სანამ დაიწყებთ. არ შეიყვანოთ დირექტორი სერვისის სანებართვო მონაცემები საწყის არგუმენტებში.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>დაიცავით ინსტალაციის სახელმძღვანელო Setup Instructions ქვეშ და გადახედეთ JsonData\ServerInfo.json სანამ მასპინძლობს. შეამოწმეთ .NET-ის მოთხოვნები Windows-ის შენობისთვის.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>განხილვა KoA\Saved\Config\WindowsServer\GameExample.ini. განსაზღვრეთ სესიის სახელი, დაინახეთ სახელი და პირადი პაროლი Game.ini სანამ მასპინძლობს.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Legends of Aria Eternal. შეამოწმე თქვენი ნაჭერი სპეციალურ სერვერის ლაუნჩერში. ოჲეჲბჲქთ ჟრანჟარა ეა ჲრთევქ და ეა ჟრანვქ.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ან server.drift-example.cfg ნომერიდან server.cfg ნომერზე გადაწერეთ და დაწყებამდე შეარედაქტირეთ. სერვერს იყენებს Steam რელე. პორტის გადამისამართება არ არის საჭირო.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>მიწოდებული DeathMatch წინასწარ დაყენება იყენებს DM-Mars და DedicatedServer2 კონფიგურაციის დირექტორი. გაეცანით Steam და თამაშის პორტებს, სანამ დაიწყებთ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ამ პროფილისთვის საჭიროა ინტერაქტიული რეჟიმი. DirectPlay და AllSrv ერთჯერადი რეგისტრაციის ინტერაქტიული რეჟიმში README_SERVER.txt-ის შესაბამისად. ოპვჟრთნვ ოპვრთრთნვ Allegiance Windows. Synix არ აყენებს ან მართავს მომსახურებას.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ეს იწყებს 4v4 Hunt-ის წინასწარი განსაზღვრას Mansion-ზე. შეამოწმეთ რეგიონის და თამაშის წესები მიწოდებული start_server.bat-ის წინააღმდეგ, როდესაც შეცვლით გაშვების ვარიანტები.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>უთვალთვალო სერვერი იყენებს პორტს მომწოდებული Dedicated Server.bat-დან. შეამოწმეთ სერვერის პარამეტრები მასპინძლობამდე.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix იყენებს Windows სერვერს, რომელიც ალაფა გადმოწერაში განხორციელდება. შეამოწმეთ სერვერის გამომუშავება და შეასრულეთ ნებისმიერი საჭირო ბაკენდის დაყენება მასპინძლობამდე.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Operation Valor. კონფიგურირება სერვერის მიერ მისი მიწოდებული პარამეტრები. შეამოწმეთ შერჩეული სათამაშო რეჟიმი და ქსელის პარამეტრები, სანამ მოთამაშეებს დაუკავშირდებით.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>განხილვა SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. იხილეთ Outerstellar_ServerOverrides_Help.txt მხარდაჭერილი პარამეტრები.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Over The Top: WWI. შეამოწმეთ ServerInfo.ini და ServerConfiguration.ini სერვერის ფაილებში. კონფიგურაცია ქსელის პარამეტრები და წვდომა იქ, სანამ დაიწყოს.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Past Fate. გადახედეთ სპეციალური სერვერის პარამეტრები და ქსელის კონფიგურაცია მასპინძლობამდე. Windows საშვო ბრძანება Steam სერვერის ინსტრუმენტიდან მოდის.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix აწარმოებს ბინარულ Windows-ს, რომელსაც StartServer.bat-ში დაასახელებენ. შეამოწმეთ RemSurvival\Saved\Config\WindowsServer პირველი გასვლის შემდეგ.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>პირველი, მომზადეთ Renown_Combat\Saved\Config\WindowsServer\Engine.ini გამომცემლის სპეციალური სერვერის EpicOnlineServices პარამეტრებით. ჱაღჲქთრვრვრვრვ ჱაღჲპთრვრვ. ოჲჟლვევ ჟვ ჲე ჲეალთრვ ჟრანთნთრვ ჟ პჲპრთრვ RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>აჱ ოპვრთრთვვ ჟმვჟრთრთნარა x64 .NET 8. config.json-ში, დააყენეთ AutoStartWorldName არსებულ სამყაროში ან კონფიგურირეთ AutoCreateAndLoadWorld. ოჲჟლვევ ეა ჟვ ოპვკაპამ ჟლვევ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix აწყობს უთავო სერვერს. გაეცანით თამაშის პარამეტრებს, სანამ მის მისამართს გააცნობთ.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>გამოიყენეთ მომწოდებული სერვერის გამშვები სისტემა სესიის კონფიგურაციისთვის და სერვერის დაწყებისთვის. ჟრანთვ ჟრანტვჟრაგა ეა ჟრანვმ ჟრანრთ.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ოპვრთრთვვვ ჟვ ოპვრთნვ server.cfg. შეამოწმეთ Readme-Server.txt სერვერის ლიმიტებისთვის და ფაილები ქვემოთ ServerConfig თამაშის პარამეტრებისათვის.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ოპვრთნწგაგა ეა დჲ ჟრწწ SERVER_HOSTING_AGREEMENT.txt. კუთვნილი სერვერი იყენებს საბაზისო თამაშის Steam ID-ს, როდესაც ის იწყება.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix უშუალოდ იწყება dedicated_server.exe. შეამოწმეთ სერვერის კონსოლი და თამაშის პარამეტრები, სანამ გაზიარებთ კავშირის დეტალებს.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>სერვერი იწყება საზოგადოების რეჟიმში. შეამოწმეთ game_server_config JSON ფაილები Bin.Release.Dedicated სესიისთვის, რომლის ჩატარებასაც გეგმავთ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>შეამოწმეთ სერვერის კონფიგურაცია და შეინახეთ ადგილმდებარეობა პირველი გაშვების შემდეგ. გარე მონაცემების ცალკე ბაკურინგი, თუ ეს არის ინსტალაციის დირექტორიდან გარეთ.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>გაეცანით serverconfig.txt-ს, სანამ მასპინძლობთ. შეამოწმეთ თამაში, ფაილების გადაცემა და Steam შეკითხვის პორტები ამ ფაილში.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>პირველი სტარტი ქმნის Configs\WorldConfig.ini. ველოდოთ ინიციალიზაციის დასრულებას, შეაჩერეთ სერვერი, შემდეგ შეარედაქტირეთ ის ფაილი ჰოსტინგამდე.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Starbound. ჲბთფამ, ჟოპამ, კაჱაჳ storage\starbound_server.config. შეამოწმე წვდომის შეზღუდვები და იქ მოთამაშე ანგარიშები სერვერის გაზიარებამდე.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste პირველი სტარტზე დეფოლტური სამყაროს ქმნის. გამოიყენეთ სერვერის კონსოლიდან ჩასმული სერტიფიკატის კავშირი. ადგილობრივმა მომხმარებლებმა შეიძლება ნახონ კავშირის პაროლი, თუ იგი შეათავსებთ სტარტაპის ვარიანტებში.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat-ის მოწოდება სერვერის რეჟიმისა და თამაშის რეჟიმისთვის. შეავსეთ ორივე შეტყობინება სერვერის ფანჯარაში. კაჱაჳ, კჲდარჲ თჱდლვზეა სერვერი.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>განხილვა options.ini Community-Server-Build-ში. შემოთავაზებული სერვერი მოისმენს TCP პორტზე 58778. გაზიარეთ კავშირის დეტალები მხოლოდ საიმედო მოთამაშეებთან.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ოჲეჲბჲეგაქ ჟრანთრვ ჟჲ settings.json-ს, კჲდარჲ ეა ჟრან. Synix ინსტალირებული სამყაროს პარამეტრებს ინახავს, როდესაც შეცვლით სერვერის სახელს, პაროლს, პორტს ან მოთამაშის ლიმიტს.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>კონფიგურაცია ზონა გამოყენებით მომწოდებული სერვერის ინსტრუმენტები. გადახედეთ წვდომის პარამეტრები და ქსელის მოთხოვნები ზონის გაზიარებამდე.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ჲბეეეჟ, პაეეჟ. Saved\Config\WindowsServer\Game.ini-ის მოსამზადებლად SNM2020\Content\Docs\Dedicated-Server-README.txt-ის შემდეგ. ადაპტირეთ მფლობელის ID Steam და გამოიყენეთ ნებადართული სერვერის სახელი.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>შეარჩიეთ სათავსო ადგილი და რუკა dedicated_server_config.json-ში, სანამ მასპინძლობთ. ოჲჱნავეთ ოპვრთრთნარა და პლანეტა dedicated_server_attributes.txt-ში.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>შეამოწმეთ სერვერის პარამეტრები და მარშრუტი პირველი დაწყების შემდეგ. Steam ინსტრუმენტი აწყობს Windows სერვერს TheBus\Binaries\Win64 ქვეშ.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ვადითი ხილვადობაა LAN. შეამოწმეთ server.cfg პირველი გაშვების შემდეგ და დააყენეთ პაროლი, სანამ ინტერნეტ-პლეიერებს დაუშვებთ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows-ის განმაწყნარებელმა ბუკლმა PowerShell-ის მოთხოვნა გააჩინა. გადახედეთ README.en.md და კონფიგურირება გარემო სანამ მასპინძლობს. example.env ფაილი მხოლოდ რეფერენციაა.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix იწყებს სპეციალურ სერვერს Steam სერვერით და ლოგის ვარიანტებით. ოჲჱნავეთ ჟრვერის ლოგი ჱა დეტალები ოპვრთნაჲ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix აწყობს TTT მოდს კონსოლას რეჟიმში. ოპვრთვვვ ჟვ ჲე ttt\server.cfg თ რჲთთთრვ რჲთრვ ჱა ოპვრთრთვ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>გაეცანით README_server.txt-ს, სანამ მასპინძლობთ. გამოკითხვის პორტი = სათამაშო პორტი + 1. ვ ვ ჟვ ვ ჲეალვვვ ჲეყლვ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>ოჲჱნავეთ ჟ Steam ფჲგვკჲნთ, კჲი ფჲგვკა Ultimate Poker. შეამოწმე თქვენი ცხრილი და წვდომის პარამეტრები UP Server-ში. ჟაჟრთნთ ჟაჟჟრთნარა ჟაჟთნარა ჟსჟთნრა ჟაჟტნარა ჟ ჟაჟრვნარა.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>შეინარჩუნეთ იგივე შენახვის გზა და სცენარი განახლების დროს. გადახედეთ მიწოდებულ README-ს Steam-ის გადანაწილებადი მოთხოვნებისთვის. ტრეფიკმა იყენებს Steam რელეას.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>გაეცანით სერვერის ლოგს და თამაშის პარამეტრებს პირველი გაშვების შემდეგ. კონფიგურაცია წვდომა თამაშის სერვერის ფაილებში</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ეს პროფილი იყენებს Windows Vengeance Reboot შესრულებადი სპეციალური სერვერის ინსტრუმენტიდან. გადახედეთ სერვერის პარამეტრები მასპინძლობის წინ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt-ის რედაქტირება და manual.txt-ის გადახედვა მასპინძლობამდე. Steam გათვალისწინებული გაშვების წინასწარი განსაზღვრა აძლევს ბოტებს.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>შეამოწმეთ დამონტაჟებული serverprefs ფაილები და აირჩიეთ სამყარო სერვერის კონსოლაში. გამოიყენეთ იგივე სერვერის პრეფერენციები შემდგომ სტარტებზე.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>გამოიყენეთ მომწოდებული WildOmissionServerConfigurator.exe დააკონფიგუროს სპეციალური სერვერი, სანამ ის დაიწყება Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>გამოიყენეთ სპეციალური სერვერის ფანჯარა სამყაროს შესარჩევად და კონფიგურაციისთვის. დაადასტურეთ ქსელის პარამეტრები არჩეული სამყაროსთვის, სანამ მას გაუზიარებთ.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>შეამოწმეთ Zector7Server-ის მიერ გათვალისწინებული პარამეტრები და წვდომის ვარიანტები თქვენი კავშირის დეტალების გაზიარებამდე.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ეს არის GoldSrc გამოცემა. განხილვა zp\server.cfg დაწყებამდე და გამოყენება რუკები დამონტაჟებული ქვეშ zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>განხილვა ZSGO\Content\DedicatedServer\ServerConfig.json. გამოიყენეთ სხვადასხვა მნიშვნელობა თამაშისთვის და Steam შეკითხვის პორტები.</value></data>
 </root>

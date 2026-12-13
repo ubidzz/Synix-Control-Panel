@@ -6034,6 +6034,7 @@ Synix द्वारा प्रबंधित पासवर्ड आ Disc
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam लॉगिन रद्द कएल गेल छल, अस्वीकार कएल गेल छल, अथवा प्रमाणीकृत स्थापना सत्यापित नहि कएल जा सकल छल।</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} क मालिकक खाताक संग Steam मे साइन इन करू।</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam त्रुटिः AppID नहि भेटल, कोनो सदस्यता नहि, या SteamCMD विफलताक सूचना देलक।</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix एंट्री केँ सम्पादन या आरंभ क
 जँ खेलाड़ी सभ जुड़ि नहि सकैत अछि
 संस्करण, गेम/लोडर संस्करण, आवश्यक मोड्स आ चयनित संस्करणक वास्तविक पोर्ट/प्रोटोकल जाँचू। प्रारम्भिक निर्गमनक लेल, सहमति, रनटाइम, मेमोरी, वा निर्भरता त्रुटिक लेल गेम लॉग जाँच करू।</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON सर्वरमे game.mods GUID प्रविष्टिक प्रयोग करू। स्थानीय -addons/-addonsDir परीक्षण एक अलग होस्टिंग मोड अछि, Steam कार्यशाला आईडी स्थापना नहि।</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
 
 1. सर्वर केँ अपन प्रारम्भिक स्टार्टअप लेल पूर्ण रूप सँ प्रारंभ करू, एकरा बंद करू, आ फेर अपन सर्वर सेटिंग्स केँ कॉन्फ़िगर करू!
 
-2. 'serverConfig_Core.txt' केँ बदला कऽ रेजिमेंट विकल्प, खेल मोड आ एडमिनिस्ट्रेटर आईडीकेँ समायोजित करू।
+2. 'serverconfig_default.txt' केँ बदला कऽ रेजिमेंट विकल्प, खेल मोड आ एडमिनिस्ट्रेटर आईडीकेँ समायोजित करू।
 
 3. आधिकारिक प्रलेखनः https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" युक्त विषय नहि पाबि सकल।
@@ -11910,13 +11911,13 @@ Synix एंट्री केँ सम्पादन या आरंभ क
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>लेख</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>विकल्पसभ आ बाह्य स्क्रिप्टसभकेँ प्रक्षेपित करू</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>आवश्यक नहि</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
 
-1. 'Settings.xml' केँ आउटपुट करबाक लेल एक बेर सर्वर आरंभ करू, तखन एकरा बंद करू.
+1. CryoFall क लेल 64-bit .NET 6 रनटाइम स्थापित करू, एक बेर सर्वर केँ चालू करू, आ फेर एकरा बन्द करू.
 
-2. खेल सर्वर नियम आ सुरक्षा मानकेँ अनुकूलित करबाक लेल XML दस्तावेज केँ संपादित करू.
+2. सर्वर आ एकर ऑपरेटरक कॉन्फिगर करबाक लेल 'Data\SettingsServer.xml' केँ संपादित करू।
 
-3. आधिकारिक प्रलेखनः https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. आधिकारिक प्रलेखनः https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix इंजन द्वारा रिपोर्ट कएल गेल वर्तमान स्थिति</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
 
@@ -12133,11 +12134,11 @@ Modrinth डाउनलोड ह्यास-चेक कएल गेल अ
 डायग्नोस्टिक्स सामान्य Java, मेमोरी, निर्भरता, पोर्ट, दुनिया, आ टिक-टाइम समस्याक लेल हालिया लॉग आ क्रैश-रिपोर्ट टेल पढ़ैत अछि। कोनो पता लगाओल पैटर्न सर्वर कें स्वस्थ होएबाक प्रमाण नहि अछि. प्रदर्शन संसाधन मॉनिटर खोलैत अछि; CPU आ RAM माप खेल टिक प्रोफाइलिंगक विकल्प नहि अछि।
 
 अनुसूची Synix क मौजूदा पुनः आरंभ आ रखरखाव सेटिंग खोलैत अछि। वांछित दिन, समय, प्लेयर-प्रतीक्षा व्यवहार, बैकअप, आ अपडेट विकल्प चुनू, तखन समीक्षा आ सहेज. कार्यक्षेत्रमे दोसर शेड्यूलर नहि बनैत अछि अथवा अहाँके शेड्यूल स्वचालित रूपसँ बदलैत अछि।</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
 
-1. सर्वरकेँ एक बेर चलाउ जाहिसँ 'ServerConfig.json' उत्पन्न होअय, तखन एकरा बन्द करू।
+1. 'SFS2X\config\server.xml' मे TCP आ UDP पोर्ट जाँचू।
 
-2. कुल नियम आ द्वीप प्रकारक परिभाषित करबाक लेल JSON फाइल केँ अपडेट करू।
+2. Synix बंडल Java सर्वर केँ 'SFS2X\oor-server.bat' सँ शुरू करैत अछि।
 
 3. आधिकारिक प्रलेखनः https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java लेल, Synixक चयनकर्तासभसँ सम�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>एहि सर्वर संस्करणक लेल एक संगत Metamod:Source आ SourceMod बिल्ड आवश्यक अछि। संकलित .smx प्लगइनसभ Synergy/addons/sourcemod/plugins मे जाइत अछि; अनुवाद, गेमेडाटा आ एक्सटेंशन सँ जुड़ल फाइलसभ अपन दस्तावेजीकृत फोल्डर राखैत अछि।</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory मोड लोडर सर्वर मोड</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>डेवलपर मल्टिप्लेयर मोड सपोर्ट आ एक मोड मैनेजर के दस्तावेज करैत अछि। बिल्ड 41 आ बिल्ड 42 मोड विनिमय योग्य नहि अछि; मोड पहचानकर्ता, निर्भरतासभ, लोड क्रम आ समर्पित-सर्भर सेटअप स्थापित बिल्ड सँ मेल खाएबाक चाही। अस्थिर-निर्माण चेतावनीक समीक्षा करू आ परिवर्तन सँ पहिने संसारक समर्थन करू।</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>महत्वपूर्ण सेटअप आवश्यकः
 
 1. सर्वर केँ अपन प्रारम्भिक स्टार्टअप लेल पूर्ण रूप सँ प्रारंभ करू, एकरा बंद करू, आ फेर अपन सर्वर सेटिंग्स केँ कॉन्फ़िगर करू!
 
-2. "Game.ini" क परिमार्जन क्षेत्रक नियम आ सुरक्षित पहुँच नियंत्रण स्थापित करबाक लेल कैल गेल अछि।
+2. 'DedicatedServerConfig.cfg' क समीक्षा करू आ होस्टिंग सँ पहिने डिफ़ॉल्ट पासवर्ड बदलू.
 
 3. आधिकारिक प्रलेखनः https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>सर्वर मोड पैकेजसभ</value></data>
@@ -14401,4 +14402,92 @@ Synix केँ खोलू वा कम सँ कम रखू। एकट�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>रिमोट एक्सेस युग्मन स्थानांतरण नहि करैत अछि। यदि अहाँ रिमोट एक्सेसक उपयोग करैत छी, तँ Synix केँ पुनर्स्थापित कएने बाद manager.synix.info पर अपन खाताक संग नव कम्प्युटर जोड़ू।</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>एहि संस्करणक लेल सर्वर मोडक समर्थन प्रमाणित नहि भेल अछि। फ़ोल्डर चुनने सँ पहिने मोड लेखकके समर्पित सर्वर निर्देश जाँचू।</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound लेल मोड पैकेज</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>संगत .pak फाइलकेँ सीधा समर्पित सर्वरक mods फोल्डरमे राखू। अनूठा फाइलनामक प्रयोग करू आ सर्वर आ प्लेयरकेँ संगत संस्करण पर राखू।</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod आ CounterStrikeSharp क संगत बिल्ड्स game/csgo/addons क तहत स्थापित करू। निर्भरता आ सर्वर रिस्टार्टक लेल प्लगइन लेखकक निर्देशक पालन करू.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>सर्वर परिमार्जन पैक</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir सँ पैक फोल्डरक मूल निर्देशिकाक चयन करू आ पैक मैनिफेस्ट आईडीकेँ --enable-mods पर पास करू। पैक सक्षम करबाक पूर्व सहेजीएल संगतताक समीक्षा करू।</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam उपकरण सीधे AceSquaredDedicated.exe सँ शुरू होइत अछि। कोनो कनेक्शन साझा करय सँ पहिने सर्वर क अपन सेटिंग्सक समीक्षा करू.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>पहिल प्रक्षेपण क्रिएट Server Config.ini. रिले परिवर्तन करबाक लेल सर्वर केँ रोकू आ ओहिठाम पहुँच सेटिंग्स। अपन जुड़बाक कोडक लेल कंसोल जाँचू।</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>आरम्भ करय सँ पहिने प्रदत्त StartServer.bat आ अहाँक सर्वर सेटिंग्सक समीक्षा करू। प्रक्षेपणकर्ता प्रकाशकक अनलाइन सेवा सेटिंग्स लोड करैत अछि।</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO क मालिकक खाताक संग Steam मे साइन इन करू। ट्रैक, कार, नेटवर्क सेटिंग्स आ सत्र नियमक चयन करबाक लेल प्रदत्त सर्वर लांचरक उपयोग करू। लांचर मे सत्र आरम्भ आ रोकल जाए।</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>समीक्षा AstroColony\Saved\Config\WindowsServer\ServerSettings.ini होस्टिंग सँ पहिने पासवर्ड, क्षमता आ प्रशासक Steam आईडी केँ कॉन्फ़िगर करू।</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>आरंभ करैसँ पहिने सर्वर फाइलसभक संग सम्मिलित अस्वीकरण पढ़ू। प्लेयरसभके आमन्त्रित करय सँ पहिने सर्वर सेटिंग्सक समीक्षा करू आ स्थान सहेजू ।</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>एक्सेस आ नेटवर्किङ क' नियंत्रित करबाक लेल समर्पित सर्वर क' अपन सेटिंग्स क' प्रयोग करू. कनेक्टिविटीक विवरणक लेल ओकर कंसोल जाँच करू।</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>सर्वर नाम आ वर्णनक लेल Birthright\Saved\Config\WindowsServer\Game.ini क समीक्षा करू। सर्वर अपन नेटवर्क सेटिंग प्रबंधित करैत अछि।</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>पहिल स्टार्ट के बाद, सर्वर केँ रोकू. प्रशासक आ विश्व सेटिंग्स केँ BRICK_2\Saved\BrickServer.json मे कॉन्फ़िगर करू. SERVER_SETTINGS.txt केँ ओही फोल्डर मे देखू।</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>अपन Brickadia खातामे एक समर्पित सर्वर होस्टिंग टोकन उत्पन्न करू। एकरा गोपनीय राखू आ प्रत्येक उदाहरणक लेल अलग-अलग टोकन प्रयोग करू।</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini सँ CURE2\Saved\Config\WindowsServer\ServerSettings.ini क प्रति यदि ई पहिलहि नहि अछि। नक्शा रोटेशन, बोट आ स्वचालित अपडेटसभक समीक्षा करू।</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ई प्रोफाइल सार्वजनिक CS2 सर्वर केँ होस्ट करैत अछि। पूर्ण App 730 डाउनलोडक लेल जगह दिअ आ एहि उदाहरणक लेल एकटा अलग Steam Game Server Login Token बनाउ। टोकन केँ गोपनीय राखू।</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall द्वारा आवश्यक 64-bit .NET 6 रनटाइम स्थापित करू। पहिल प्रक्षेपणक बाद Data\SettingsServer.xml केँ कॉन्फ़िगर करू।</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js केँ स्थापित करू आ प्रक्षेपण सँ पहिने आपूर्ति कएल गेल start.bat क समीक्षा करू। ई npm install के बाद npm start चलैत अछि आ बाहर निकला पर एकटा कमांड विंडो खोलैत अछि। होस्टिंग सँ पहिने settings.json केँ कॉन्फ़िगर करू।</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>खेलाडीसभक आमन्त्रण करय सँ पहिने समर्पित सर्वरक विन्यास जाँचू। डिफ़ॉल्ट कनेक्शन UDP 7777 आ 7778 क उपयोग करैत अछि।</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>होस्टिंग सँ पहिने सर्वर आईडी, क्षेत्र आ सहेजेल सेटिंग्सक समीक्षा करू। सर्वर आईडी केँ बदलू जँ अहाँ बहुविध उदाहरणकेँ होस्ट करैत छी।</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>प्रदत्त Start Dedicated Server.bat क समीक्षा करू आ प्रक्षेपणक सेटिंग्सक विन्यास प्रयोग सँ पहिने करू। Synix के स्टार्टअप तर्कमे ऑनलाइन सेवा क्रेडेंशियल नहि राखू।</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt क समीक्षा करू आ प्रदत्त उदाहरण क उपयोग करैत सर्वर क कॉन्फ़िगर करू. खेल अपन स्वयंक नेटवर्क सेटिंग प्रबंधित करैत अछि।</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData मे Synix दुनियाक उपयोग करैत अछि। प्लेयरसभक लेल सर्वर खोले सँ पहिने ServerData\appsettings.json आ ServerData\Worlds\Synix मे दुनियाँक सेटिंग्सक समीक्षा करू।</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md मे वर्णित सर्वर सेटिंग्स आ बिल्ट-इन स्टेटस API क समीक्षा करू। स्टेटस एंडपॉइंट डिफ़ॉल्ट रूप सँ पोर्ट 3000 क उपयोग करैत अछि।</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix समर्पित GrappleServer केँ लॉगिंग सक्षम करैत शुरू करैत अछि। पहुँच आ नेटवर्किंगक लेल एकर सर्वर सेटिंग्सक प्रयोग करू।</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam प्रीसेट Dropzone पर Wetlands सँ शुरू होइत अछि। गेम मोड, बोट गणना आ मैच सेटिंग्सक समीक्षा करबाक लेल प्रदत्त सर्वर दस्तावेजक उपयोग करू.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>आरंभ सँ पहिने ServerConfig.ini क समीक्षा करू। Synix प्रदत्त विन्यासक संग समर्पित ServerMap केँ प्रक्षेपित करैत अछि।</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini खेल, Steam आ क्वेरी पोर्टक लेल संदर्भक रूपमे प्रयोग करू। होस्टिंग सँ पहिने अपन स्वयंक सर्वर सेटिंग्स सम्पादन करू।</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>पहिल प्रक्षेपण क्रिएट server.yaml. फाइल सम्पादन सँ पहिने सर्वर केँ रोकू। server.example.yaml कें संदर्भक रूपमे प्रयोग करू आ पहुँचक प्रतिबंध आ नेटवर्क सेटिंग्सक समीक्षा करू.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts क मालिकक खाताक संग Steam मे साइन इन करू। होस्टिंग सँ पहिने प्रदत्त सर्वर रैपरमे नाम, पोर्ट, पासवर्ड आ सार्वजनिक दृश्यताक समीक्षा करू।</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ई प्रोफाइल बंडल GoldSrc सर्वर केँ zamnhlmp मोड सँ प्रारंभ करैत अछि। होस्टिंग सँ पहिने मोड सेटिंग्स आ स्थापित नक्शा जाँचू।</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion क मालिकक खाताक संग Steam मे साइन इन करू। Synix Warfare4Server सँ Steam लॉग विकल्प सँ शुरू होइत अछि। एक्सेस आ नेटवर्किंग केँ कॉन्फ़िगर करबाक लेल समर्पित सर्वर सेटिंग्सक प्रयोग करू.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>एक बेर शुरू करू, सर्वर केँ रोकू, तखन InfiniteRails_Data\config.txt केँ संपादित करू। एक खाली whitelist.txt सभकेँ शामिल होएबाक अनुमति दैत अछि।</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ई EpicCity नक्शा शुरू करैत अछि। अपन सर्वर साझा करय सँ पहिने सुनो पोर्ट, प्लेयर सीमा आ सर्वर नामक समीक्षा करू.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>बंडल सर्वर मैनेजर या सर्वर s --init-config विकल्प सँ server-config.json बनाउ। आरंभ होए सँ पहिने कॉन्फिगरेशनक समीक्षा करू। स्टार्टअप तर्कमे निर्देशिका सेवा क्रेडेंशियल नहि राखू।</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions क तहत स्थापना गाइड क पालन करू आ होस्टिंग सँ पहिने JsonData\ServerInfo.json क समीक्षा करू। Windows निर्माणक लेल .NET आवश्यकताक जाँच करू।</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>समीक्षा KoA\Saved\Config\WindowsServer\GameExample.ini होस्टिंग सँ पहिने सत्रक नाम, नाम आ निजी पासवर्ड केँ Game.ini मे सेट करू.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal क मालिकक खाताक संग Steam मे साइन इन करू। समर्पित सर्वर लांचरमे अपन स्कार्ड केँ कॉन्फ़िगर करू। लांचरक प्रयोग करू आ टुकड़ा केँ रोकू।</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg वा server.drift-example.cfg सँ server.cfg तक कॉपी करू आ शुरू होएबा सँ पहिने एकरा सम्पादन करू। सर्वर Steam रिले प्रयोग करैत अछि. पोर्ट फार्वर्डिंगक आवश्यकता नहि अछि.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>देल गेल DeathMatch प्रीसेटमे DM-Mars आ DedicatedServer2 कन्फिगरेसन निर्देशिका प्रयोग कएल गेल अछि। आरम्भ सँ पहिने Steam आ गेम पोर्टक समीक्षा करू।</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ई प्रोफाइल अन्तरक्रियात्मक मोडक आवश्यकता अछि। इंटरएक्टिव मोडमे DirectPlay आ एक बेरक AllSrv पंजीकरणक लेल README_SERVER.txt क पालन करू। पहिने Allegiance Windows सेवा रोकू। Synix सेवा केँ स्थापित या प्रबंधित नहि करैत अछि।</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ई Mansion पर 4v4 Hunt पूर्वसेट शुरू करैत अछि। प्रक्षेपण विकल्पकेँ बदलैत समय प्रदत्त start_server.bat क विरुद्ध क्षेत्र आ खेलक नियमकेँ समीक्षा करू।</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>हेडलेस सर्वर डिफ़ॉल्ट रूप सँ आपूर्ति कएल गेल Dedicated Server.bat सँ पोर्ट प्रयोग करैत अछि। होस्टिंग सँ पहिने सर्वर सेटिंग्सक समीक्षा करू.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix अल्फा डाउनलोडमे Windows सर्वर निष्पादन योग्य प्रयोग करैत अछि। होस्टिंग सँ पहिने सर्वर आउटपुटक समीक्षा करू आ आवश्यक बैकएंड सेटअप पूरा करू।</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor क मालिकक खाताक संग Steam मे साइन इन करू। सर्वर केँ ओकर आपूर्ति कएल गेल सेटिंग्स द्वारा कॉन्फ़िगर करू. प्लेयर्सकेँ कनेक्ट करबाक अनुमति देबासँ पहिने चयनित गेम मोड आ नेटवर्क सेटिंग्सक समीक्षा करू।</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>समीक्षा SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini समर्थित सेटिंग्सक लेल Outerstellar_ServerOverrides_Help.txt देखल जाय।</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI क मालिकक खाताक संग Steam मे साइन इन करू। सर्वर फाइलसभमे ServerInfo.ini आ ServerConfiguration.ini क समीक्षा करू। आरंभ होए सँ पहिने नेटवर्क सेटिंग्स केँ कॉन्फ़िगर करू आ ओहि पर पहुँच करू.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate क मालिकक खाताक संग Steam मे साइन इन करू। होस्टिंग सँ पहिने समर्पित सर्वर सेटिंग्स आ नेटवर्क कॉन्फ़िगरेशनक समीक्षा करू। Windows प्रक्षेपण कमान्ड Steam सर्वर टूल सँ आयल अछि।</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat मे नामित Windows बाइनरी केँ प्रक्षेपित करैत अछि। पहिल रन के बाद RemSurvival\Saved\Config\WindowsServer क समीक्षा करू.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>पहिने Renown_Combat\Saved\Config\WindowsServer\Engine.ini केँ प्रकाशनकर्ताक समर्पित सर्वर EpicOnlineServices सेटिंग्स सँ तैयार करू। ओ मूल्य सभ केँ गोपनीय राखू। अलग-अलग बैनर आ RCON पोर्टक जाँच करू।</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 रनटाइम स्थापित करू. config.json मे, AutoStartWorldName केँ विद्यमान दुनिया मे सेट करू अथवा AutoCreateAndLoadWorld केँ कॉन्फ़िगर करू। दुनियाँ बदलि जाए सँ पहिने backup राखू।</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix सिर रहित सर्वर केँ प्रारंभ करैत अछि। एकर पता साझा करय सँ पहिने गेम सेटिंग्सक समीक्षा करू।</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>सत्र केँ कॉन्फ़िगर करबाक लेल प्रदत्त सर्वर लॉन्चरक उपयोग करू आ सर्वर केँ प्रारंभ करू. प्रक्षेपक बन्द होएबा सँ पहिने प्रक्षेपक सत्र बंद करू।</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>आरम्भ होएबा सँ पहिने server.cfg केँ संपादित करू। सर्भर सीमाक लेल Readme-Server.txt आ गेम सेटिंग्सक लेल ServerConfig क तहत फाइलसभक समीक्षा करू।</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>होस्टिंग सँ पहिने SERVER_HOSTING_AGREEMENT.txt पढ़ू। समर्पित सर्वर बेस गेम Steam आईडी क उपयोग करैत अछि जखन ई शुरू होइत अछि।</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix सीधा dedicated_server.exe सँ शुरू होइत अछि। कनेक्सन विवरण साझा करय सँ पहिने सर्वर कंसोल आ गेम सेटिंग्सक समीक्षा करू.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>सर्वर सामुदायिक मोडमे शुरू होइत अछि। अहाँ जे सत्र चलाबए चाहै छी ताहि लेल game_server_config JSON फाइलकेँ Bin.Release.Dedicated मे देखू।</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>पहिल प्रक्षेपण के बाद सर्वर कॉन्फ़िगरेशनक समीक्षा करू आ स्थान सहेजू. बाह्य बचत डेटा केँ अलग-अलग बैकअप लेबाक लेल जँ ई स्थापना निर्देशिकाक बाहर अछि।</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>मेजबानी सँ पहिने serverconfig.txt केँ शामिल करू। खेल जाँचू, फाइल हस्तांतरण आ Steam क्वेरी पोर्ट ओहि फाइलमे अछि।</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>पहिल प्रक्षेपण Configs\WorldConfig.ini क निर्माण करैत अछि। आरंभिकरण समाप्त होए तक प्रतीक्षा करू, सर्वर केँ रोकू, तखन होस्टिंग सँ पहिने फाइल केँ संपादित करू.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound क मालिकक खाताक संग Steam मे साइन इन करू। एक बेर शुरू करू, रुकू, आ फेर storage\starbound_server.config केँ समीक्षा करू। सर्वर साझा करय सँ पहिने पहुँचक प्रतिबंध आ प्लेयर खाता ओहिठाम सेट करू.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste पहिल प्रक्षेपण पर डिफ़ॉल्ट दुनिया बना दैत अछि। सर्वर कंसोल स जुड़ल प्रमाणपत्रक संग कनेक्शन लिंक क उपयोग करू. स्थानीय प्रयोक्ता कनेक्सन क पासवर्ड देख सकैत अछि यदि अहाँ एकरा स्टार्टअप विकल्पमे शामिल करैत छी।</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>सर्वर मोड आ गेम मोडक लेल launch.bat प्रम्प्ट आपूर्ति कएल गेल छल। सर्वर विंडो मे दुनू प्रोम्प्ट पूरा करू. सर्वर बाहर निकलाक बाद ओ खिड़की बंद करू।</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build मे options.ini क समीक्षा। प्रदत्त सर्वर TCP पोर्ट 58778 पर सुनैत अछि। कनेक्टिविटी विवरण केवल भरोसेमंद खेलाडीसभक संग साझा करू।</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>आरम्भ सँ पहिने settings.json मे दुनियाँक सेटिंग्सक समीक्षा करू। Synix स्थापित दुनिया सेटिंग्स रखैत अछि जखन अहाँ सर्वर नाम, पासवर्ड, पोर्ट वा प्लेयर सीमा बदलत छी।</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>प्रदत्त सर्वर टूलसभक प्रयोगसँ क्षेत्रक विन्यास करू। क्षेत्र साझा करय सँ पहिने पहुँच सेटिंग्स आ नेटवर्क आवश्यकतासभक समीक्षा करू।</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>एक बेर शुरू करू, तखन रोकू। Saved\Config\WindowsServer\Game.ini तैयार करबाक लेल SNM2020\Content\Docs\Dedicated-Server-README.txt क अनुसरण करू। मालिकक Steam आईडी सेट करू आ अनुमति देल गेल सर्वर नामक प्रयोग करू.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>होस्टिंग सँ पहिने dedicated_server_config.json मे एक सहेज स्लॉट आ नक्शा चुनू। dedicated_server_attributes.txt मे बैकअप आ ग्रह सेटिंग्सक समीक्षा करू।</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>पहिल स्टार्ट के बाद सर्वर सेटिंग्स आ रूट के समीक्षा करू. Steam टूल Windows सर्वर कें TheBus\Binaries\Win64 के तहत लॉन्च करैत अछि.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>डिफ़ॉल्ट दृश्यता LAN अछि। पहिल प्रक्षेपण के बाद server.cfg क समीक्षा करू आ इंटरनेट प्लेयर कें अनुमति देबा सँ पहिने एकटा पासवर्ड सेट करू.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>बंडल Windows लांचर लेल PowerShell आवश्यक अछि। README.en.md केँ समीक्षा करू आ होस्टिंग सँ पहिने वातावरण केँ कॉन्फ़िगर करू। example.env फाइल केवल संदर्भक लेल अछि।</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix समर्पित सर्वर केँ Steam सर्वर आ लॉग विकल्पक संग प्रारंभ करैत अछि। अपन कनेक्शनक विवरणक लेल सर्वर लॉगक समीक्षा करू।</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix कन्सोल मोड मे बंडल TTT मोड केँ प्रारंभ करैत अछि। होस्टिंग सँ पहिने ttt\server.cfg आ नक्शा रोटेशनक समीक्षा करू।</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>होस्टिंग सँ पहिने README_server.txt समीक्षा करू। क्वेरी पोर्ट = खेल पोर्ट + 1. प्रत्येक घटनाक लेल दुनू केँ मुक्त छोड़ू।</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker क मालिकक खाताक संग Steam मे साइन इन करू। UP Server मे अपन तालिका आ पहुँच सेटिंग्स केँ कॉन्फ़िगर करू. खेलाडीसभक निमन्त्रणा सँ पहिने कनेक्टिकट विवरणसभ ओकर विंडोमे पुष्टि करू।</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>पुनः आरंभक बीच समान सहेज पथ आ परिदृश्य राखू। Steam पुनर्वितरण योग्य आवश्यकता सभक लेल README प्रदान कएल गेल आवश्यकताकेँ समीक्षा करू। गेम ट्राफिक Steam रिले प्रयोग करैत अछि।</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>पहिल प्रक्षेपणक बाद सर्वर लॉग आ गेम सेटिंग्सक समीक्षा करू। गेम के सर्वर फाइल मे एक्सेस कॉन्फ़िगर करू.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ई प्रोफाइल समर्पित सर्वर टूल सँ Windows Vengeance Reboot निष्पादन योग्य प्रयोग करैत अछि। होस्टिंग सँ पहिने सर्वर सेटिंग्सक समीक्षा करू।</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>होस्टिंग सँ पहिने playlist.txt केँ संपादित करू आ manual.txt केँ समीक्षा करू। पूर्वनिर्धारित Steam प्रक्षेपण पूर्वनिर्धारित बोट सक्षम करैत अछि।</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>स्थापित serverprefs फाइलसभक समीक्षा करू आ सर्वर कंसोलमे दुनिया चुनू। बादक प्रारंभक लेल ओही सर्वर प्राथमिकताकेँ प्रयोग करू.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix मे प्रारंभ होएबा सँ पहिने समर्पित सर्वर केँ कॉन्फ़िगर करबाक लेल उपलब्ध WildOmissionServerConfigurator.exe क उपयोग करू.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>एकटा विश्वक चयन आ कॉन्फिगर करबाक लेल समर्पित सर्वर विंडोक प्रयोग करू. साझा करय सँ पहिने चयनित दुनियाक लेल नेटवर्किंग सेटिंग्सक पुष्टि करू.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>अपन कनेक्शन विवरण साझा करय सँ पहिने Zector7Server द्वारा प्रदान कएल गेल सेटिंग्स आ एक्सेस विकल्पक समीक्षा करू.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ई GoldSrc संस्करण अछि। zp\maps क तहत स्थापित मानचित्रक प्रयोग करैत zp\server.cfg क जाँच शुरू होमए सँ पहिने करू।</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>समीक्षा ZSGO\Content\DedicatedServer\ServerConfig.json खेल आ Steam क्वेरी पोर्टक लेल अलग-अलग मानक प्रयोग करू.</value></data>
 </root>

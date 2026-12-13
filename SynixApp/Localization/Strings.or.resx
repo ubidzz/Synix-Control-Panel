@@ -6034,6 +6034,7 @@ Synix-ପ୍ରଚଳିତ ପାସୱାର୍ଡ ଏବଂ Discord ଏଥି
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam ଲଗଇନକୁ ବାତିଲ କରାଯାଇଛି, ଅଥବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଇଛି, ଅଥବା ପ୍ରମାଣିତ ସଂସ୍ଥାପନ ଯାଞ୍ଚ ହୋଇପାରିବ ନାହିଁ।</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ {0} ରହିଛି ।</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam ତ୍ରୁଟି: ଆପ୍ ଆଇଡି ମିଳିଲା ନାହିଁ, କୌଣସି ସବସ୍କ୍ରିପସନ୍ ନାହିଁ, କିମ୍ବା SteamCMD ଏକ ତ୍ରୁଟି ରିପୋର୍ଟ କରିଛି।</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix ଏଣ୍ଟ୍ରିକୁ ସମ୍ପାଦନା କରିବା କ�
 ଯଦି ଖେଳାଳିମାନେ ଯୋଗ ଦେଇପାରିବେ ନାହିଁ
 ଚେକ୍ ଏଡିସନ୍, ଗେମ୍/ଲୋଡର ସଂସ୍କରଣ, ଆବଶ୍ୟକୀୟ ମୋଡ୍ ଏବଂ ଚୟନ କରାଯାଇଥିବା ଏଡିଶନର ପ୍ରକୃତ ପୋର୍ଟ/ପ୍ରୋଟୋକଲ୍। ପ୍ରାରମ୍ଭିକ ପ୍ରସ୍ଥାନ ପାଇଁ, ରାଜିନାମା, ରନ୍ ଟାଇମ୍, ମେମୋରୀ କିମ୍ବା ନିର୍ଭରଶୀଳତା ତ୍ରୁଟି ପାଇଁ ଗେମ୍ ଲଗ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON ସର୍ଭରରେ game.mods GUID ଏଣ୍ଟ୍ରି ବ୍ୟବହାର କରନ୍ତୁ । ସ୍ଥାନୀୟ -addons/-addonsDir ପରୀକ୍ଷା ହେଉଛି ଏକ ପୃଥକ ହୋଷ୍ଟିଂ ମୋଡ୍, Steam ୱାର୍କଶାପ୍ ID ସଂସ୍ଥାପନ ନୁହେଁ।</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
 
 1. ସର୍ଭରକୁ ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ଷ୍ଟାର୍ଟଅପ୍ କରିବା, ଏହାକୁ ବନ୍ଦ କରିବା, ଏବଂ ପରେ ଆପଣଙ୍କର ସର୍ଭର ସେଟିଂସମୂହକୁ ବିନ୍ୟାସ କରନ୍ତୁ!
 
-2. 'serverConfig_Core.txt' କୁ ବଦଳାଇ ରେଜିମେଣ୍ଟ ଅପ୍ସନ, ଗେମ୍ ମୋଡ୍ ଏବଂ ଆଡମିନ ଆଇଡିକୁ ସଂଶୋଧନ କରନ୍ତୁ।
+2. 'serverconfig_default.txt' କୁ ବଦଳାଇ ରେଜିମେଣ୍ଟ ଅପ୍ସନ, ଗେମ୍ ମୋଡ୍ ଏବଂ ଆଡମିନ ଆଇଡିକୁ ସଂଶୋଧନ କରନ୍ତୁ।
 
 3. ଅଫିସିଆଲ ଡକ୍ୟୁମେଣ୍ଟେସନ: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" ଧାରଣ କରିଥିବା ବିଷୟବସ୍ତୁ ପାଇପାରିଲା ନାହିଁ ।
@@ -11910,13 +11911,13 @@ Synix ଏଣ୍ଟ୍ରିକୁ ସମ୍ପାଦନା କରିବା କ�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ଆର୍ଟିକିଲ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ବିକଳ୍ପ ଏବଂ ବାହ୍ୟ ସ୍କ୍ରିପ୍ଟଗୁଡିକ ଆରମ୍ଭ କରନ୍ତୁ</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>ଆବଶ୍ୟକ ନାହିଁ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
 
-1. 'Settings.xml' କୁ ଆଉଟପୁଟ୍ କରିବା ପାଇଁ ସର୍ଭରକୁ ଥରେ ଆରମ୍ଭ କରନ୍ତୁ, ତାପରେ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ.
+1. CryoFall ପାଇଁ 64-bit .NET 6 ରନ୍ ଟାଇମ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ, ସର୍ଭରକୁ ଥରେ ଷ୍ଟାର୍ଟ କରନ୍ତୁ, ତାପରେ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ.
 
-2. ଗେମ୍ ସର୍ଭର ନିୟମ ଏବଂ ସୁରକ୍ଷା ମୂଲ୍ୟକୁ କଷ୍ଟୋମାଇଜ୍ କରିବା ପାଇଁ XML ଡକ୍ୟୁମେଣ୍ଟ ସମ୍ପାଦନା କରନ୍ତୁ।
+2. ସର୍ଭର ଏବଂ ଏହାର ଅପରେଟରଗୁଡ଼ିକୁ ସଂରଚନା କରିବା ପାଇଁ 'Data\SettingsServer.xml' ସଂଶୋଧନ କରନ୍ତୁ.
 
-3. ଅଫିସିଆଲ ଡକ୍ୟୁମେଣ୍ଟେସନ: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ଅଫିସିଆଲ ଡକ୍ୟୁମେଣ୍ଟେସନ: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix ଇଞ୍ଜିନ୍ ଦ୍ୱାରା ସୂଚିତ ସାମ୍ପ୍ରତିକ ସ୍ଥିତି</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
 
@@ -12133,11 +12134,11 @@ Modrinth ଡାଉନଲୋଡ୍ଗୁଡିକ ହ୍ୟାସ-ଚେକ୍ �
 ଡିଗ୍ନୋଷ୍ଟିକ୍ସରେ ସାମାନ୍ୟ Java, ମେମୋରୀ, ନିର୍ଭରଶୀଳତା, ପୋର୍ଟ, ବିଶ୍ୱ ଏବଂ ଟିକ୍-ଟାଇମ୍ ସମସ୍ୟା ପାଇଁ ନିକଟରେ ହୋଇଥିବା ଲଗ୍ ଏବଂ କ୍ରାସ୍ ରିପୋର୍ଟର କଡ଼ଗୁଡ଼ିକୁ ପଢ଼ାଯାଏ । କୌଣସି ଚିହ୍ନଟ ନମୁନା ସାର୍ଭର ସୁସ୍ଥ ଅଛି ବୋଲି ପ୍ରମାଣିତ କରେ ନାହିଁ । କାର୍ଯ୍ୟଦକ୍ଷତା ସମ୍ବଳ ମନିଟର୍ ଖୋଲିବ; CPU ଏବଂ RAM ମାପଗୁଡ଼ିକ ଗେମ୍ ଟିକ୍ ପ୍ରୋଫାଇଲିଂର ସ୍ଥାନ ନୁହେଁ।
 
 ଅନୁସୂଚୀରେ Synix ର ବର୍ତ୍ତମାନର ପୁନଃଚାଳନ ଏବଂ ରକ୍ଷଣାବେକ୍ଷଣ ସେଟିଂସମୂହ ଖୋଲାଯାଏ। ମନୋନୀତ ଦିନ, ସମୟ, ପ୍ଲେୟାର ଅପେକ୍ଷାର ବ୍ୟବହାର, ବ୍ୟାକଅପ୍ ଏବଂ ଅପଡେଟ୍ ବିକଳ୍ପଗୁଡିକ ଚୟନ କରନ୍ତୁ, ତାପରେ ସମୀକ୍ଷା ଏବଂ ସଂରକ୍ଷଣ କରନ୍ତୁ। ୱାର୍କସ୍ପେସ୍ ଦ୍ବିତୀୟ ପ୍ଲାନର ସୃଷ୍ଟି କରେ ନାହିଁ କିମ୍ବା ଆପଣଙ୍କ ପ୍ଲାନର ସ୍ୱୟଂଚାଳିତ ପରିବର୍ତ୍ତନ କରେ ନାହିଁ ।</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
 
-1. ସର୍ଭରକୁ ଥରେ ଚଲାନ୍ତୁ ଏବଂ 'ServerConfig.json' ସୃଷ୍ଟି କରନ୍ତୁ, ତା'ପରେ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ।
+1. 'SFS2X\config\server.xml'ରେ TCP ଏବଂ UDP ପୋର୍ଟକୁ ଯାଞ୍ଚ କରନ୍ତୁ ।
 
-2. କ୍ଲାନ ନିୟମ ଏବଂ ଦ୍ୱୀପ ପ୍ରକାର ନିର୍ଦ୍ଧାରଣ କରିବା ପାଇଁ JSON ଫାଇଲକୁ ଅପଡେଟ୍ କରନ୍ତୁ ।
+2. Synix 'SFS2X\oor-server.bat' ମାଧ୍ୟମରେ ବଣ୍ଟେଡ Java ସର୍ଭରକୁ ଆରମ୍ଭ କରିଥାଏ ।
 
 3. ଅଫିସିଆଲ ଡକ୍ୟୁମେଣ୍ଟେସନ: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java ପାଇଁ, Synixର ଚୟନକର୍ତ୍ତାଙ୍କ �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>ଏହି ସର୍ଭର ସଂସ୍କରଣ ପାଇଁ ଏକ ସୁସଙ୍ଗତ Metamod:Source ଏବଂ SourceMod ବିଲ୍ଡ ଆବଶ୍ୟକ କରେ । .smx ପ୍ଲଗଇନଗୁଡିକ synergy/addons/sourcemod/plugins ରେ ଚାଲିଥାଏ; ଅନୁବାଦ, ଗେମେଡାଟା ଏବଂ ସଂପ୍ରସାରଣ ସହିତ ଥିବା ଡକ୍ୟୁମେଣ୍ଟେଡ୍ ଫୋଲ୍ଡରଗୁଡ଼ିକୁ ସାଇତାଯାଇଥାଏ।</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod ଲୋଡର ସର୍ଭର ମୋଡ୍</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ଡେଭଲପର୍ ଏକ ମଲ୍ଟିପ୍ଲେୟର ମୋଡ୍ ସପୋର୍ଟ ଏବଂ ଏକ ମୋଡ୍ ମ୍ୟାନେଜରକୁ ଡକ୍ୟୁମେଣ୍ଟ୍ କରନ୍ତି। Build 41 ଏବଂ Build 42 ମୋଡ୍ଗୁଡିକ ପରସ୍ପରକୁ ବଦଳାଯାଇନଥାଏ; ମୋଡ୍ ପରିଚୟକର୍ତ୍ତା, ନିର୍ଭରଶୀଳତା, ଲୋଡ୍ ଅର୍ଡର ଏବଂ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ସେଟଅପ୍ ଇନଷ୍ଟଲ୍ ହୋଇଥିବା ବିଲ୍ଡ ସହିତ ସମାନ ହେବା ଉଚିତ୍। ଅସ୍ଥିର ଚେତାବନୀଗୁଡ଼ିକୁ ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ପରିବର୍ତ୍ତନ ପୂର୍ବରୁ ବିଶ୍ୱକୁ ସମର୍ଥନ କରନ୍ତୁ ।</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>କ୍ରିଟିକାଲ ସେଟ୍ ଅପ୍ ଆବଶ୍ୟକଃ
 
 1. ସର୍ଭରକୁ ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ଷ୍ଟାର୍ଟଅପ୍ କରିବା, ଏହାକୁ ବନ୍ଦ କରିବା, ଏବଂ ପରେ ଆପଣଙ୍କର ସର୍ଭର ସେଟିଂସମୂହକୁ ବିନ୍ୟାସ କରନ୍ତୁ!
 
-2. "Game.ini"କୁ ପରିବର୍ତ୍ତନ କରି ସେକ୍ଟର ନିୟମ ଏବଂ ସୁରକ୍ଷିତ ଆକ୍ସେସ୍ କଣ୍ଟ୍ରୋଲ ବ୍ୟବସ୍ଥା ପ୍ରସ୍ତୁତ କରାଯିବ ।
+2. 'DedicatedServerConfig.cfg'କୁ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ପାସୱାର୍ଡ ପରିବର୍ତ୍ତନ କରନ୍ତୁ.
 
 3. ଅଫିସିଆଲ ଡକ୍ୟୁମେଣ୍ଟେସନ: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>ସର୍ଭର ମଡ ପ୍ୟାକେଜ</value></data>
@@ -14401,4 +14402,92 @@ Synix କୁ ଖୋଲା ରଖନ୍ତୁ କିମ୍ବା ଏହାକୁ 
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>ରିମୋଟ ଆକ୍ସେସ ଯୋଡ଼ିବା କାମ କରେ ନାହିଁ । ଯଦି ଆପଣ ରିମୋଟ୍ ଆକ୍ସେସ୍ ବ୍ୟବହାର କରୁଛନ୍ତି, ତେବେ Synix ପୁନରୁଦ୍ଧାର କରିବା ପରେ manager.synix.info ରେ ଥିବା ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ସହିତ ନୂତନ କମ୍ପ୍ୟୁଟରକୁ ଯୋଡ଼ନ୍ତୁ ।</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>ଏହି ସଂସ୍କରଣ ପାଇଁ ସର୍ଭର ମୋଡ୍ଗୁଡିକର ସମର୍ଥନ ଯାଞ୍ଚ କରାଯାଇ ନାହିଁ । ଏକ ଫୋଲଡର ବାଛିବା ପୂର୍ବରୁ ମଡ ଲେଖକଙ୍କ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ନିର୍ଦ୍ଦେଶାବଳୀ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound ପାଇଁ ମୋଡ୍ ପ୍ୟାକେଜ୍</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ସମର୍ପିତ ସର୍ଭରର mods ଫୋଲଡରରେ ସିଧାସଳଖ .pak ଫାଇଲଗୁଡ଼ିକୁ ରଖନ୍ତୁ । ଅନନ୍ୟ ଫାଇଲ ନାମ ବ୍ୟବହାର କରନ୍ତୁ ଏବଂ ସର୍ଭର ଏବଂ ପ୍ଲେୟର୍ଗୁଡ଼ିକୁ ସୁସଙ୍ଗତ ସଂସ୍କରଣରେ ରଖନ୍ତୁ।</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod ଏବଂ CounterStrikeSharp ର ଅନୁକୂଳ ବିଲ୍ଡଗୁଡ଼ିକୁ game/csgo/addons ଅଧୀନରେ ସ୍ଥାପନ କରନ୍ତୁ। ନିର୍ଭରଶୀଳତା ଏବଂ ସର୍ଭର ପୁନଃଚାଳନ ପାଇଁ ପ୍ଲଗଇନ ଲେଖକଙ୍କ ନିର୍ଦ୍ଦେଶାବଳୀ ଅନୁସରଣ କରନ୍ତୁ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>ସର୍ଭର ସଂଶୋଧନ ପ୍ୟାକ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir ସହିତ ପ୍ୟାକେଟ ଫୋଲଡରର ପିତାମାତା ଡାଇରେକ୍ଟୋରୀ ଚୟନ କରନ୍ତୁ ଏବଂ ପ୍ୟାକେଟ୍ ମନିଫେଷ୍ଟ ID କୁ --enable-mods କୁ ପଠାନ୍ତୁ। ପ୍ୟାକକୁ ସକ୍ଷମ କରିବା ପୂର୍ବରୁ ସେଭ୍ କମ୍ପାଟିବିଲିଟି ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ଉପକରଣ AceSquaredDedicated.exe କୁ ସିଧାସଳଖ ଆରମ୍ଭ କରିଥାଏ । ଏକ ସଂଯୋଗ ଅଂଶୀଦାର କରିବା ପୂର୍ବରୁ ସର୍ଭରର ନିଜସ୍ୱ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>ପ୍ରଥମ ଉତ୍କ୍ଷେପଣ Server Config.ini ସୃଷ୍ଟି କରେ । ସେବକକୁ ରିଲେ ବଦଳାଇବା ପାଇଁ ବନ୍ଦ କରନ୍ତୁ ଏବଂ ସେଠାକୁ ଆକସେସ୍ ସେଟିଙ୍ଗ୍ କରନ୍ତୁ । କନ୍ସୋଲକୁ ଯାଞ୍ଚ କରନ୍ତୁ ଆପଣଙ୍କର ଯୋଡି ହେବା ପାଇଁ କୋଡ୍ ପାଇଁ ।</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ StartServer.bat ଏବଂ ଆପଣଙ୍କର ସର୍ଭର ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ. ଲଞ୍ଚର ଦ୍ୱାରା ପ୍ରକାଶକଙ୍କ ଅନଲାଇନ୍ ସେବା ସେଟିଂସମୂହ ଲୋଡ୍ ହୋଇଥାଏ।</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Assetto Corsa EVO ରହିଛି । ଟ୍ରାକ୍, କାର୍, ନେଟୱର୍କ ସେଟିଂସମୂହ ଏବଂ ଅଧିବେଶନ ନିୟମ ଚୟନ କରିବା ପାଇଁ ପ୍ରଦାନ କରାଯାଇଥିବା ସର୍ଭର ଲଞ୍ଚର୍ ବ୍ୟବହାର କରନ୍ତୁ। ଲଞ୍ଚରରେ ଆରମ୍ଭ ଓ ବନ୍ଦ ସେସନ ।</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>ସମୀକ୍ଷା AstroColony\Saved\Config\WindowsServer\ServerSettings.ini ହୋଷ୍ଟିଂ କରିବା ପୂର୍ବରୁ ପାସୱାର୍ଡ, କ୍ଷମତା ଏବଂ ଆଡମିଟର Steam ଆଇଡିକୁ ବିନ୍ଯାସ କରନ୍ତୁ ।</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ସର୍ଭର ଫାଇଲଗୁଡ଼ିକ ସହିତ ଅନ୍ତର୍ଭୁକ୍ତ ଥିବା ଦାୟୀତ୍ବ ବିବରଣୀ ପଢ଼ନ୍ତୁ। ଖେଳାଳିଙ୍କୁ ନିମନ୍ତ୍ରଣ କରିବା ପୂର୍ବରୁ ସର୍ଭର ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ସ୍ଥାନ ସଂରକ୍ଷଣ କରନ୍ତୁ।</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ଆକ୍ସେସ୍ ଏବଂ ନେଟୱାର୍କିଂକୁ ନିୟନ୍ତ୍ରଣ କରିବା ପାଇଁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭରର ନିଜସ୍ୱ ସେଟିଂସମୂହ ବ୍ୟବହାର କରନ୍ତୁ। ସଂଯୋଗର ବିବରଣୀ ପାଇଁ ଏହାର କନ୍ସୋଲ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>ସର୍ଭର ନାମ ଏବଂ ବର୍ଣ୍ଣନା ପାଇଁ Birthright\Saved\Config\WindowsServer\Game.ini କୁ ଯାଞ୍ଚ କରନ୍ତୁ । ସର୍ଭର ଏହାର ନେଟୱର୍କ ସେଟିଂସମୂହ ପରିଚାଳନା କରେ ।</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>ପ୍ରଥମ ଷ୍ଟାର୍ଟ ପରେ ସର୍ଭରକୁ ବନ୍ଦ କରନ୍ତୁ. BRICK_2\Saved\BrickServer.json ରେ ପ୍ରଶାସକ ଏବଂ ବିଶ୍ୱ ସେଟିଂସମୂହକୁ ବିନ୍ଯାସ କରନ୍ତୁ. ସେହି ଫୋଲଡରରେ SERVER_SETTINGS.txt କୁ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>ଆପଣଙ୍କର Brickadia ଆକାଉଣ୍ଟରେ ଏକ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ହୋଷ୍ଟିଂ ଟୋକନ ସୃଷ୍ଟି କରନ୍ତୁ. ଏହାକୁ ଗୋପନୀୟ ରଖନ୍ତୁ ଏବଂ ପ୍ରତ୍ୟେକ ଘଟଣା ପାଇଁ ଅଲଗା ଟୋକନ ବ୍ୟବହାର କରନ୍ତୁ ।</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini ରୁ CURE2\Saved\Config\WindowsServer\ServerSettings.ini ନକଲ ଯଦି ଏହା ପୂର୍ବରୁ ନାହିଁ । ସେଠାରେ ନକ୍ସା ଘୁଞ୍ଚାଇବା, ବଟ ଏବଂ ସ୍ୱୟଂଚାଳିତ ଅପଡେଟ୍ ସମୀକ୍ଷା କରନ୍ତୁ ।</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ଏହି ପ୍ରୋଫାଇଲରେ ଏକ ସାର୍ବଜନୀନ CS2 ସର୍ଭର ଅଛି । ସମ୍ପୂର୍ଣ୍ଣ App 730 ଡାଉନଲୋଡ୍ ପାଇଁ ସ୍ଥାନ ଦିଅନ୍ତୁ ଏବଂ ଏହି ଉଦାହରଣ ପାଇଁ ଏକ ପୃଥକ Steam Game Server Login Token ସୃଷ୍ଟି କରନ୍ତୁ। ଟୋକନକୁ ଗୋପନ ରଖନ୍ତୁ ।</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall ରେ ଆବଶ୍ୟକ ହେଉଥିବା 64-bit .NET 6 ରନ୍ ଟାଇମ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ । Data\SettingsServer.xml କୁ ପ୍ରଥମ ପ୍ରକ୍ଷେପଣ ପରେ ସଂରଚନା କରନ୍ତୁ ।</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js କୁ ସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ଉତ୍କ୍ଷେପଣ ପୂର୍ବରୁ start.bat କୁ ଯାଞ୍ଚ କରନ୍ତୁ । ଏହା npm install ପରେ npm start ଚାଲିଥାଏ ଏବଂ ପ୍ରସ୍ଥାନ ସମୟରେ ଏକ କମାଣ୍ଡ ୱିଣ୍ଡୋ ଖୋଲା ରହିଥାଏ । ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ settings.json କୁ ସଂରଚନା କରନ୍ତୁ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ଖେଳାଳିଙ୍କୁ ନିମନ୍ତ୍ରଣ କରିବା ପୂର୍ବରୁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ସଂରଚନା ଯାଞ୍ଚ କରନ୍ତୁ। ଡିଫଲ୍ଟ ସଂଯୋଗରେ UDP 7777 ଏବଂ 7778 ବ୍ୟବହାର କରାଯାଏ ।</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ସର୍ଭର ID, ଅଞ୍ଚଳ ଏବଂ ସେଭ୍ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ. ଯଦି ଆପଣ ଏକାଧିକ ଉଦାହରଣକୁ ହୋଷ୍ଟ କରୁଛନ୍ତି ତେବେ ସର୍ଭର ID ପରିବର୍ତ୍ତନ କରନ୍ତୁ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>ପ୍ରଦତ୍ତ Start Dedicated Server.bat କୁ ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ବ୍ୟବହାର ପୂର୍ବରୁ ଏହାର ପ୍ରକ୍ଷେପଣ ସେଟିଂସମୂହକୁ ବିନ୍ୟାସ କରନ୍ତୁ। Synix ର ଷ୍ଟାର୍ଟଅପ୍ ଯୁକ୍ତିରେ ଅନଲାଇନ୍ ସେବା ମାନ୍ୟତା ଦିଅନ୍ତୁ ନାହିଁ ।</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt କୁ ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ପ୍ରଦାନ କରାଯାଇଥିବା ଉଦାହରଣ ବ୍ୟବହାର କରି ସର୍ଭରକୁ ବିନ୍ୟାସ କରନ୍ତୁ । ଏହି ଗେମ୍ ନିଜର ନେଟୱର୍କ ସେଟିଂସମୂହ ପରିଚାଳନା କରେ ।</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData ରେ Synix ଦୁନିଆକୁ ବ୍ୟବହାର କରେ । ServerData\appsettings.json ଏବଂ ServerData\Worlds\Synix ରେ ଥିବା ଦୁନିଆର ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ ସାର୍ଭରକୁ ଖେଳାଳିଙ୍କ ପାଇଁ ଖୋଲିବା ପୂର୍ବରୁ ।</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md ରେ ବର୍ଣ୍ଣିତ ସର୍ଭର ସେଟିଂସମୂହ ଏବଂ ବିଲ୍ଟ-ଇନ୍ ଷ୍ଟାଟସ୍ API କୁ ସମୀକ୍ଷା କରନ୍ତୁ । ଷ୍ଟାଟସ୍ ଏଣ୍ଡପଏଣ୍ଟରେ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଭାବରେ ପୋର୍ଟ 3000 ବ୍ୟବହାର କରାଯାଏ।</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ରେ ଲଗ୍ ଇନ୍ ସକ୍ରିୟ ଥିବା GrappleServer ଆରମ୍ଭ ହୁଏ । ସେବକ ସେଟିଂସମୂହକୁ ବ୍ୟବହାର କରି ପ୍ରବେଶ ଏବଂ ନେଟୱାର୍କିଂ କରନ୍ତୁ ।</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam ପ୍ରିସେଟ Dropzone ରୁ Wetlands ରେ ଆରମ୍ଭ ହୁଏ. ଗେମ୍ ମୋଡ୍, ବଟ୍ ଗଣତି ଏବଂ ମ୍ୟାଚ୍ ସେଟିଂଗୁଡିକ ସମୀକ୍ଷା କରିବା ପାଇଁ ପ୍ରଦାନ କରାଯାଇଥିବା ସର୍ଭର ଡକ୍ୟୁମେଣ୍ଟେସନ୍ ବ୍ୟବହାର କରନ୍ତୁ।</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ServerConfig.ini କୁ ଯାଞ୍ଚ କରନ୍ତୁ । Synix ନିର୍ଦ୍ଦିଷ୍ଟ ServerMap କୁ ପ୍ରଦାନ କରାଯାଇଥିବା ସଂରଚନା ସହିତ ଲଞ୍ଚ କରିଥାଏ ।</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>ଖେଳ ପାଇଁ Configs\server.example.ini ରେଫରେନ୍ସ, Steam ଏବଂ କ୍ୱେରି ପୋର୍ଟ ବ୍ୟବହାର କରନ୍ତୁ। ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ଆପଣଙ୍କର ନିଜସ୍ୱ ସର୍ଭର ସେଟିଂସମୂହ ସମ୍ପାଦନ କରନ୍ତୁ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>ପ୍ରଥମ ଉତ୍କ୍ଷେପଣ server.yaml ସୃଷ୍ଟି କରେ । ଫାଇଲକୁ ସମ୍ପାଦନା କରିବା ପୂର୍ବରୁ ସର୍ଭରକୁ ବନ୍ଦ କରନ୍ତୁ. server.example.yaml କୁ ରେଫରେନ୍ସ ଭାବରେ ବ୍ୟବହାର କରନ୍ତୁ ଏବଂ ଆକ୍ସେସ୍ କଟକଣା ଏବଂ ନେଟୱର୍କ ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Gang Beasts ରହିଛି । ହୋଷ୍ଟିଂ କରିବା ପୂର୍ବରୁ ଦିଆଯାଇଥିବା ସର୍ଭର ଆବରଣରେ ନାମ, ପୋର୍ଟ, ପାସୱାର୍ଡ ଏବଂ ସର୍ବସାଧାରଣଙ୍କ ଦୃଷ୍ଟିଭଙ୍ଗୀ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ଏହି ପ୍ରୋଫାଇଲ zamnhlmp ମଡ ସହିତ ବଣ୍ଡଲ GoldSrc ସର୍ଭର ଆରମ୍ଭ କରିଥାଏ । ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ ମଡ ସେଟିଂସମୂହ ଏବଂ ସ୍ଥାପିତ ମାନଚିତ୍ର ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Industrial Legion ରହିଛି । Synix ରୁ ଆରମ୍ଭ ହୁଏ Warfare4Server ରୁ Steam ଲଗ ବିକଳ୍ପ ସହିତ । ଆକ୍ସେସ୍ ଏବଂ ନେଟୱାର୍କିଂକୁ ବିନ୍ୟାସ କରିବା ପାଇଁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ସେଟିଂସମୂହ ବ୍ୟବହାର କରନ୍ତୁ।</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ଥରେ ଆରମ୍ଭ କରନ୍ତୁ, ସର୍ଭରକୁ ବନ୍ଦ କରନ୍ତୁ, ତା'ପରେ InfiniteRails_Data\config.txt କୁ ସମ୍ପାଦନା କରନ୍ତୁ । ଖାଲି whitelist.txt ରେ ସମସ୍ତେ ସାମିଲ ହୋଇପାରିବେ ।</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ଏହା EpicCity ମାନଚିତ୍ରର ଆରମ୍ଭ । ଆପଣଙ୍କର ସର୍ଭରକୁ ସେୟାର କରିବା ପୂର୍ବରୁ ଶୁଣ ପୋର୍ଟ, ପ୍ଲେୟାର ଲିମିଟ୍ ଏବଂ ସର୍ଭର ନାମକୁ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>ବଣ୍ଡଲ ସର୍ଭର ମ୍ୟାନେଜର କିମ୍ବା ସର୍ଭର s --init-config ବିକଳ୍ପ ସହିତ server-config.json ସୃଷ୍ଟି କରନ୍ତୁ. ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ସଂରଚନାକୁ ସମୀକ୍ଷା କରନ୍ତୁ. ଷ୍ଟାର୍ଟଅପ୍ ଯୁକ୍ତିରେ ଡାଇରେକ୍ଟୋରୀ ସର୍ଭିସ୍ କ୍ରେଡିଟେଲ୍ସ ଦିଅନ୍ତୁ ନାହିଁ ।</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions ରେ ଥିବା ଇନଷ୍ଟଲେସନ୍ ଗାଇଡ୍ ଅନୁସରଣ କରନ୍ତୁ ଏବଂ ହୋଷ୍ଟିଂ ପୂର୍ବରୁ JsonData\ServerInfo.json କୁ ଯାଞ୍ଚ କରନ୍ତୁ। Windows ନିର୍ମାଣ ପାଇଁ .NET ଆବଶ୍ୟକତାକୁ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>ସମୀକ୍ଷା KoA\Saved\Config\WindowsServer\GameExample.ini ସେସନ୍ ନାମ, ନାମ ଏବଂ ବ୍ୟକ୍ତିଗତ ପାସୱାର୍ଡକୁ Game.ini ରେ ସେଟ୍ କରନ୍ତୁ ହୋଷ୍ଟ୍ କରିବା ପୂର୍ବରୁ ।</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Legends of Aria Eternal ରହିଛି । ସମର୍ପିତ ସର୍ଭର ଲଞ୍ଚରରେ ଆପଣଙ୍କର ଷ୍ଟ୍ରାଇକକୁ ବିନ୍ୟାସ କରନ୍ତୁ । କ୍ଷେପଣାସ୍ତ୍ରକୁ ପ୍ରକ୍ଷେପଣ ଏବଂ ବନ୍ଦ କରିବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ ।</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg କିମ୍ବା server.drift-example.cfg କୁ server.cfg କୁ କପି କରନ୍ତୁ ଏବଂ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଏହାକୁ ସମ୍ପାଦନା କରନ୍ତୁ । ସର୍ଭର Steam ରିଲେ ବ୍ୟବହାର କରେ. ପୋର୍ଟ ଫରୱାର୍ଡ଼ର ଆବଶ୍ୟକତା ନାହିଁ.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>ପ୍ରଦତ୍ତ DeathMatch ପ୍ରିସେଟ୍ DM-Mars ଏବଂ DedicatedServer2 ସଂରଚନା ସୂଚକାଙ୍କ ବ୍ୟବହାର କରେ। ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ Steam ଏବଂ ଗେମ ପୋର୍ଟକୁ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ଏହି ପ୍ରୋଫାଇଲ ପାଇଁ ଇଣ୍ଟରଆକ୍ଟିଭ ମୋଡ ଆବଶ୍ୟକ । DirectPlay ପାଇଁ README_SERVER.txt ଏବଂ ଇଣ୍ଟରଆକ୍ଟିଭ୍ ମୋଡ୍ ରେ ଏକକାଳୀନ AllSrv ରେଜିଷ୍ଟ୍ରେସନ୍ ଅନୁସରଣ କରନ୍ତୁ। ପ୍ରଥମେ Allegiance Windows ସେବା ବନ୍ଦ କରନ୍ତୁ । Synix ଏହି ସେବାକୁ ସ୍ଥାପନ କିମ୍ବା ପରିଚାଳନା କରେ ନାହିଁ ।</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ଏହା Mansion ରେ 4v4 Hunt ପ୍ରିସେଟ୍ ଆରମ୍ଭ କରିଥାଏ । ପ୍ରକ୍ଷେପଣ ବିକଳ୍ପକୁ ପରିବର୍ତ୍ତନ କରିବା ସମୟରେ ପ୍ରଦତ୍ତ start_server.bat ବିପକ୍ଷରେ ଅଞ୍ଚଳ ଏବଂ ଖେଳ ନିୟମର ସମୀକ୍ଷା କରନ୍ତୁ ।</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>ମୁଣ୍ଡବିହୀନ ସର୍ଭର ଡିଫଲ୍ଟ ଭାବରେ ଯୋଗାଯାଇଥିବା Dedicated Server.bat ପୋର୍ଟକୁ ବ୍ୟବହାର କରିଥାଏ । ହୋଷ୍ଟିଂ କରିବା ପୂର୍ବରୁ ସର୍ଭର ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ଆଲଫା ଡାଉନଲୋଡରେ Windows ସର୍ଭର କାର୍ଯ୍ୟକାରୀ କରିଥାଏ । ସର୍ଭର ଆଉଟପୁଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ଆବଶ୍ୟକୀୟ ବ୍ୟାକଏଣ୍ଡ ସେଟଅପ୍ ସଂପୂର୍ଣ୍ଣ କରନ୍ତୁ।</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Operation Valor ରହିଛି । ସର୍ଭରକୁ ତାହାର ପ୍ରଦାନ କରାଯାଇଥିବା ସେଟିଂସମୂହ ମାଧ୍ୟମରେ ସଂରଚନା କରନ୍ତୁ. ପ୍ଲେୟାରଙ୍କୁ ସଂଯୋଗ କରିବା ପୂର୍ବରୁ ମନୋନୀତ ଖେଳ ମୋଡ୍ ଏବଂ ନେଟୱର୍କ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>ସମୀକ୍ଷା SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini ସମର୍ଥିତ ସେଟିଂସମୂହ ପାଇଁ Outerstellar_ServerOverrides_Help.txt ଦେଖନ୍ତୁ ।</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Over The Top: WWI ରହିଛି । ସର୍ଭର ଫାଇଲରେ ServerInfo.ini ଏବଂ ServerConfiguration.ini କୁ ଯାଞ୍ଚ କରନ୍ତୁ । ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ନେଟୱାର୍କ ସେଟିଂସମୂହ ଏବଂ ସେଠାକୁ ପ୍ରବେଶ ସଂରଚନା କରନ୍ତୁ.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Past Fate ରହିଛି । ହୋଷ୍ଟିଂ କରିବା ପୂର୍ବରୁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ସେଟିଂସମୂହ ଏବଂ ନେଟୱାର୍କ ସଂରଚନାକୁ ଯାଞ୍ଚ କରନ୍ତୁ। Windows ଲଞ୍ଚ କମାଣ୍ଡ Steam ସର୍ଭର ଟୁଲରୁ ଆସିଛି ।</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat ରେ ନାମିତ Windows ବାଇନାରୀକୁ ଲଞ୍ଚ କରେ । ପ୍ରଥମ ଦୌଡ ପରେ RemSurvival\Saved\Config\WindowsServer କୁ ସମୀକ୍ଷା କରନ୍ତୁ ।</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>ପ୍ରଥମେ Renown_Combat\Saved\Config\WindowsServer\Engine.ini କୁ ପ୍ରକାଶକ ର ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର EpicOnlineServices ସେଟିଂସମୂହ ସହିତ ପ୍ରସ୍ତୁତ କରନ୍ତୁ । ଏହି ମୂଲ୍ୟବୋଧକୁ ଗୋପନୀୟ ରଖନ୍ତୁ । ପୃଥକ ମାଇକଅପ ଏବଂ RCON ପୋର୍ଟକୁ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ରନ୍ ଟାଇମ୍ ଇନଷ୍ଟଲ୍ କର। config.json ରେ, AutoStartWorldName କୁ ଏକ ପ୍ରଚଳିତ ଦୁନିଆରେ ସେଟ୍ କରନ୍ତୁ କିମ୍ବା AutoCreateAndLoadWorld କୁ ସଂରଚନା କରନ୍ତୁ । ଦୁନିଆ ବଦଳିବା ପୂର୍ବରୁ backup ରଖନ୍ତୁ ।</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ମୁଣ୍ଡବିହୀନ ସର୍ଭର ଆରମ୍ଭ କରେ. ଏହାର ଠିକଣା ବାଣ୍ଟିବା ପୂର୍ବରୁ ଖେଳର ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>ସେସନକୁ ବିନ୍ୟାସ କରିବା ଏବଂ ସର୍ଭର ଆରମ୍ଭ କରିବା ପାଇଁ ପ୍ରଦାନ କରାଯାଇଥିବା ସର୍ଭର ଲଞ୍ଚର ବ୍ୟବହାର କରନ୍ତୁ। ସେସନ ବନ୍ଦ କରିବା ପୂର୍ବରୁ ଲଞ୍ଚରରେ ସେସନ ବନ୍ଦ କରନ୍ତୁ ।</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ server.cfg କୁ ସଂଶୋଧନ କରନ୍ତୁ. ସର୍ଭର ସୀମା ପାଇଁ Readme-Server.txt ଏବଂ ଖେଳ ସେଟିଂସମୂହ ପାଇଁ ServerConfig ଅନ୍ତର୍ଗତ ଫାଇଲଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରନ୍ତୁ।</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ SERVER_HOSTING_AGREEMENT.txt ପଢନ୍ତୁ । ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ଆରମ୍ଭ ହେବା ସମୟରେ ମୂଳ ଗେମ୍ Steam ID ବ୍ୟବହାର କରିଥାଏ ।</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ସିଧାସଳଖ dedicated_server.exe ରୁ ଆରମ୍ଭ ହୁଏ । ସଂଯୋଗ ବିବରଣୀ ବାଣ୍ଟିବା ପୂର୍ବରୁ ସର୍ଭର କନସୋଲ ଏବଂ ଗେମ୍ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>ସର୍ଭର କମ୍ୟୁନିଟି ମୋଡରେ ଆରମ୍ଭ ହୁଏ । Bin.Release.Dedicated ରେ ଥିବା game_server_config JSON ଫାଇଲଗୁଡ଼ିକୁ ଆପଣ ଚାଲୁ କରିବାକୁ ଯୋଜନା କରୁଥିବା ଅଧିବେଶନ ପାଇଁ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>ସର୍ଭର ସଂରଚନାକୁ ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ପ୍ରଥମ ପ୍ରକ୍ଷେପଣ ପରେ ସ୍ଥାନ ସଂରକ୍ଷଣ କରନ୍ତୁ। ବାହାର ଡାଟାକୁ ପୃଥକ ପୃଥକ ଭାବରେ ବ୍ୟାକଅପ୍ କରନ୍ତୁ, ଯଦି ଏହା ଇନଷ୍ଟଲମେଣ୍ଟ ଡାଇରେକ୍ଟୋରୀ ବାହାରେ ଅଛି ।</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ ଅନ୍ତର୍ଭୁକ୍ତ serverconfig.txt କୁ ଯାଞ୍ଚ କରନ୍ତୁ । ସେହି ଫାଇଲରେ ଖେଳ, ଫାଇଲ ଟ୍ରାନ୍ସଫର ଏବଂ Steam କ୍ୱେରି ପୋର୍ଟ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>ପ୍ରଥମ ଷ୍ଟାର୍ଟ Configs\WorldConfig.ini ସୃଷ୍ଟି କରେ । ପ୍ରାରମ୍ଭିକତା ଶେଷ ହେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ, ସର୍ଭରକୁ ବନ୍ଦ କରନ୍ତୁ, ତା'ପରେ ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ସେହି ଫାଇଲକୁ ସମ୍ପାଦନା କରନ୍ତୁ.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Starbound ରହିଛି । ଥରେ ଆରମ୍ଭ କର, ବନ୍ଦ କର, ତା'ପରେ storage\starbound_server.config କୁ ସମୀକ୍ଷା କର । ସେବକକୁ ସେୟାର କରିବା ପୂର୍ବରୁ ସେଠାରେ ପ୍ରବେଶ କଟକଣା ଏବଂ ପ୍ଲେୟାର ଆକାଉଣ୍ଟ ସେଟ୍ କରନ୍ତୁ।</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ପ୍ରଥମ ଷ୍ଟାର୍ଟରେ ଏକ ଡିଫଲ୍ଟ ଦୁନିଆ ସୃଷ୍ଟି କରିଥାଏ । ସର୍ଭର କନସୋଲରୁ ପିନ ହୋଇଥିବା ସାର୍ଟିଫିକେଟ୍ ସହିତ ସଂଯୋଗ ଲିଙ୍କ୍ ବ୍ୟବହାର କରନ୍ତୁ. ସ୍ଥାନୀୟ ଉପଭୋକ୍ତାମାନେ ସଂଯୋଗ ପାସୱାର୍ଡ ଦେଖିପାରିବେ ଯଦି ଆପଣ ଏହାକୁ ଷ୍ଟାର୍ଟଅପ୍ ବିକଳ୍ପରେ ଅନ୍ତର୍ଭୁକ୍ତ କରିବେ ।</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>ସେବକ ମୋଡ୍ ଓ ଗେମ୍ ମୋଡ୍ ପାଇଁ launch.bat ପ୍ରୋମ୍ପଟ ଯୋଗାଇ ଦିଆଗଲା । ସର୍ଭର ୱିଣ୍ଡୋରେ ଥିବା ଦୁଇଟି ଯାକ ପ୍ରିଣ୍ଟ ପୂରଣ କରନ୍ତୁ । ସର୍ଭର ବାହାରିବା ପରେ ସେହି ୱିଣ୍ଡୋକୁ ବନ୍ଦ କରନ୍ତୁ ।</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build ରେ options.ini ର ସମୀକ୍ଷା କରନ୍ତୁ । TCP ପୋର୍ଟ 58778 ରେ ପ୍ରଦାନ କରାଯାଇଥିବା ସର୍ଭର ଶୁଣୁଛି । କେବଳ ବିଶ୍ୱସ୍ତ ଖେଳାଳିଙ୍କ ସହ ଯୋଗାଯୋଗ ବିବରଣୀ ସେୟାର କରନ୍ତୁ।</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ settings.json ରେ ଥିବା ଦୁନିଆର ସେଟିଂକୁ ସମୀକ୍ଷା କରନ୍ତୁ । ଆପଣ ସର୍ଭର ନାମ, ପାସୱାର୍ଡ, ପୋର୍ଟ କିମ୍ବା ପ୍ଲେୟାର ସୀମା ପରିବର୍ତ୍ତନ କରିବା ସମୟରେ Synix ସ୍ଥାପିତ ବିଶ୍ୱ ସେଟିଂସମୂହକୁ ସଂରକ୍ଷଣ କରିଥାଏ ।</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ପ୍ରଦାନ କରାଯାଇଥିବା ସର୍ଭର ଉପକରଣଗୁଡିକ ବ୍ୟବହାର କରି ଜୋନ୍ ସଂରଚନା କରନ୍ତୁ. ଜୋନ୍ ସେୟାର୍ କରିବା ପୂର୍ବରୁ ଆକ୍ସେସ୍ ସେଟିଂସମୂହ ଏବଂ ନେଟୱର୍କ ଆବଶ୍ୟକତାକୁ ସମୀକ୍ଷା କରନ୍ତୁ।</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ଥରେ ଆରମ୍ଭ କର, ତା'ପରେ ବନ୍ଦ କର । Saved\Config\WindowsServer\Game.ini ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ SNM2020\Content\Docs\Dedicated-Server-README.txt କୁ ଅନୁସରଣ କରନ୍ତୁ । ମାଲିକ Steam ID ସେଟ୍ କରନ୍ତୁ ଏବଂ ଏକ ଅନୁମତି ପ୍ରାପ୍ତ ସର୍ଭର ନାମ ବ୍ୟବହାର କରନ୍ତୁ.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ dedicated_server_config.json ରେ ଏକ ସେଭ୍ ସ୍ଲଟ୍ ଏବଂ ମାନଚିତ୍ର ଚୟନ କରନ୍ତୁ. dedicated_server_attributes.txt ରେ ବ୍ୟାକଅପ ଏବଂ ଗ୍ରହ ସେଟିଂସମୂହକୁ ଯାଞ୍ଚ କରନ୍ତୁ ।</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>ପ୍ରଥମ ଷ୍ଟାର୍ଟ ପରେ ସର୍ଭର ସେଟିଂସମୂହ ଏବଂ ରୁଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ. Steam ଉପକରଣ TheBus\Binaries\Win64 ଅଧୀନରେ Windows ସର୍ଭର ଲଞ୍ଚ କରିଥାଏ ।</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଦୃଶ୍ୟତା ହେଉଛି LAN. ପ୍ରଥମ ପ୍ରକ୍ଷେପଣ ପରେ server.cfg କୁ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ଇଣ୍ଟରନେଟ୍ ପ୍ଲେୟରକୁ ଅନୁମତି ଦେବା ପୂର୍ବରୁ ଏକ ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>ବଣ୍ଟେଡ Windows ଲଞ୍ଚର ପାଇଁ PowerShell ଆବଶ୍ୟକ । README.en.md କୁ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ ପରିବେଶକୁ ବିନ୍ୟାସ କରନ୍ତୁ । example.env ଫାଇଲ କେବଳ ଏକ ରେଫରେନ୍ସ ଅଟେ ।</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix Steam ସର୍ଭର ଏବଂ ଲଗ ବିକଳ୍ପ ସହିତ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ଆରମ୍ଭ କରେ. ଆପଣଙ୍କର ସଂଯୋଗ ବିବରଣୀ ପାଇଁ ସର୍ଭର ଲଗକୁ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix କୁ କନ୍ସୋଲ ମୋଡରେ ବଣ୍ଡଲ TTT ମଡ ଆରମ୍ଭ କରା ଯାଏ. ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ ttt\server.cfg ଏବଂ ମାନଚିତ୍ରର ଘୁଞ୍ଚଣାର ସମୀକ୍ଷା କରନ୍ତୁ ।</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ README_server.txt କୁ ସମୀକ୍ଷା କରନ୍ତୁ । କ୍ୱେରି ପୋର୍ଟ = ଗେମ୍ ପୋର୍ଟ + 1. ପ୍ରତିଟି ଘଟଣା ପାଇଁ ଉଭୟଙ୍କୁ ମୁକ୍ତ ରଖନ୍ତୁ ।</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Steam ରେ ଏକ ଆକାଉଣ୍ଟ ଲଗଇନ୍ କରନ୍ତୁ, ଯେଉଁଥିରେ Ultimate Poker ରହିଛି । UP Server ରେ ଆପଣଙ୍କର ଟେବୁଲ୍ ଏବଂ ଆକ୍ସେସ୍ ସେଟିଂସମୂହକୁ ବିନ୍ଯାସ କରନ୍ତୁ. ଖେଳାଳିଙ୍କୁ ନିମନ୍ତ୍ରଣ କରିବା ପୂର୍ବରୁ ଏହାର ୱିଣ୍ଡୋରେ ସଂଯୋଗ ବିବରଣୀ ନିଶ୍ଚିତ କରନ୍ତୁ।</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>ପୁନଃଚାଳନ କରିବା ମଧ୍ୟରେ ସମାନ ସେଭ୍ ପଥ ଏବଂ ସ୍କେନିୟର୍ ରଖନ୍ତୁ। Steam ର ପୁନଃବଣ୍ଟନୀୟ ଆବଶ୍ୟକତା ପାଇଁ ଦିଆଯାଇଥିବା README ର ସମୀକ୍ଷା କରନ୍ତୁ । ଗେମ୍ ଟ୍ରାଫିକ୍ ବ୍ୟବହାର କରେ Steam ରିଲେ ।</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>ପ୍ରଥମ ପ୍ରକ୍ଷେପଣ ପରେ ସର୍ଭର ଲଗ ଏବଂ ଗେମ୍ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ । ଖେଳର ସର୍ଭର ଫାଇଲଗୁଡିକରେ ପ୍ରବେଶକୁ ବିନ୍ୟାସ କରନ୍ତୁ.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ଏହି ପ୍ରୋଫାଇଲରେ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ଉପକରଣରୁ Windows Vengeance Reboot କାର୍ଯ୍ୟକାରୀ ହୁଏ । ହୋଷ୍ଟିଂ ପୂର୍ବରୁ ସର୍ଭର ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt କୁ ସମ୍ପାଦନା କରନ୍ତୁ ଏବଂ ହୋଷ୍ଟ କରିବା ପୂର୍ବରୁ manual.txt କୁ ସମୀକ୍ଷା କରନ୍ତୁ. ପୂର୍ବନିର୍ଦ୍ଧାରିତ Steam ପ୍ରକ୍ଷେପଣ ପୂର୍ବନିର୍ଦ୍ଧାରଣ ବଟଗୁଡ଼ିକୁ ସକ୍ଷମ କରିଥାଏ ।</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ସ୍ଥାପିତ serverprefs ଫାଇଲଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ସର୍ଭର କନସୋଲରେ ଥିବା ଦୁନିଆକୁ ବାଛନ୍ତୁ। ପରବର୍ତ୍ତୀ ଷ୍ଟାର୍ଟ ପାଇଁ ସମାନ ସର୍ଭର ପସନ୍ଦଗୁଡିକ ବ୍ୟବହାର କରନ୍ତୁ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix ରେ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭରକୁ ବିନ୍ୟାସ କରିବା ପାଇଁ ପ୍ରଦତ୍ତ WildOmissionServerConfigurator.exe ବ୍ୟବହାର କରନ୍ତୁ।</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ଏକ ବିଶ୍ୱକୁ ବାଛିବା ଏବଂ ସେଟ୍ ଅପ୍ କରିବା ପାଇଁ ଉତ୍ସର୍ଗୀକୃତ ସର୍ଭର ୱିଣ୍ଡୋ ବ୍ୟବହାର କରନ୍ତୁ. ସେୟାର୍ କରିବା ପୂର୍ବରୁ ଚୟନ କରାଯାଇଥିବା ଦୁନିଆ ପାଇଁ ନେଟୱର୍କ ସେଟିଂସମୂହକୁ ନିଶ୍ଚିତ କରନ୍ତୁ.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ଆପଣଙ୍କର ସଂଯୋଗ ବିବରଣୀ ବାଣ୍ଟିବା ପୂର୍ବରୁ Zector7Server ଦ୍ୱାରା ପ୍ରଦାନ କରାଯାଇଥିବା ସେଟିଂସମୂହ ଏବଂ ଆକ୍ସେସ୍ ବିକଳ୍ପଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରନ୍ତୁ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ଏହା ହେଉଛି GoldSrc ସଂସ୍କରଣ । zp\maps ଅଧୀନରେ ସ୍ଥାପିତ ମାନଚିତ୍ର ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ zp\server.cfg କୁ ସମୀକ୍ଷା କରନ୍ତୁ ।</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ସମୀକ୍ଷା ZSGO\Content\DedicatedServer\ServerConfig.json ଖେଳ ଏବଂ Steam ପ୍ରଶ୍ନ ପୋର୍ଟ ପାଇଁ ଭିନ୍ନ ମୂଲ୍ୟ ବ୍ୟବହାର କରନ୍ତୁ.</value></data>
 </root>

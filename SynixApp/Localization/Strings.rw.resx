@@ -6034,6 +6034,7 @@ Jya ufungura ahantu runaka cyangwa uhitemo ahandi hantu ho kubika, maze wongere 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam kwinjira byahagaritswe, biracibwa, cyangwa iyo porogaramu yemejwe ntiyashoboye kwemezwa.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Shyiraho aderesi kuri Steam ukoresheje konti ifite {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Ikosa Steam: AppID ntiyabonetse, nta subscription, cyangwa SteamCMD yatangaje ikosa.</value>
   </data>
@@ -11896,11 +11897,11 @@ Irinde mbere yo guhindura dosiye zikeneye kongera gutangizwa. Ntusimbure isi iri
 Niba abakinnyi badashobora kwifatanya
 Reba inyandiko, verisiyo z'umukino/umujyanama, imikorere ikenewe, n'umudendezo nyawo w'inyandiko yatoranijwe. Kugira ngo usohoke hakiri kare, jya usuzuma inyandiko y'umukino kugira ngo urebe niba hari amakosa mu masezerano, igihe cyo gukora, kwibuka cyangwa kuba umuntu yarashinze imizi.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Koresha inyandiko za game.mods GUID muri seriveri JSON. Gusuzuma -addons / -addonsDir mu karere ni uburyo bwihariye bwo kwakira, ntabwo ari ugushyiraho Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
 
 1. Jya utangiza seriveri byimazeyo kugira ngo itangire gukora, uyihagarike, hanyuma utegure imiterere ya seriveri yawe!
 
-2. Hindura 'serverConfig_Core.txt' kugira ngo uhindure amahitamo ya regiment, imiterere y'umukino, n'ibimenyetso by'umuyobozi.
+2. Hindura 'serverconfig_default.txt' kugira ngo uhindure amahitamo ya regiment, imiterere y'umukino, n'ibimenyetso by'umuyobozi.
 
 3. Inyandiko z'ibanze: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ntiyashoboye kubona ingingo irimo "{0}".
@@ -11910,13 +11911,13 @@ Gerageza gukoresha imvugo ngufi cyangwa ushakishe ijambo rifitanye isano na ryo,
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>INKURU</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Jya utangiza amahitamo n'inyandiko zo hanze</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ntibirakenewe</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
 
-1. Jya utangiza seriveri rimwe kugira ngo usohoke 'Settings.xml', hanyuma uyihagarike.
+1. Shyiraho igihe cyo gutangiza 64-bit .NET 6 cya CryoFall, utume seriveri itangira rimwe, hanyuma uyihagarike.
 
-2. Jya uhindura inyandiko ya XML kugira ngo ushyireho amategeko y'umukinnyi w'umukinnyi n'indangagaciro zo kurinda.
+2. Jya uhindura 'Data\SettingsServer.xml' kugira ngo utunganye seriveri n'abakozi bayo.
 
-3. Inyandiko z'ibanze: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Inyandiko z'ibanze: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Ikirere cy'imodoka ya Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
 
@@ -12133,11 +12134,11 @@ INKURU N'IBIGENGE
 Ibaruramari ry'ibimenyetso ryerekana ibibazo bya Java bikunze kugaragara, kwibuka, guhohoterwa, icyambu, isi n'igihe cyo gukora. Nta kintu na kimwe kibonetse kitagaragaza ko seriveri ifite amagara mazima. Ibikorwa byugurura monitor y'ibikoresho; Ibipimo bya CPU na RAM ntabwo bisimbura imiterere y'imikino.
 
 Urutonde rw'ibihe rufungura imiterere ya Synix yo kongera gutangiza no gukora imirimo. Hitamo iminsi wifuza, igihe wifuza, imyitwarire yo gutegereza umukinnyi, uburyo bwo kubika no kuvugurura, hanyuma usuzume maze ubike. Mu mwanya w'akazi, nta gahunda y'umunsi wa kabiri ibaho cyangwa ngo ihindure gahunda yawe mu buryo bwikora.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
 
-1. Jya ukoresha seriveri rimwe kugira ngo utange 'ServerConfig.json', hanyuma uyihagarike.
+1. Reba ku cyambu cya TCP na UDP mu 'SFS2X\config\server.xml'.
 
-2. Shyiraho dosiye ya JSON kugira ngo usobanure amategeko y'imiryango n'ubwoko bw'ibirwa.
+2. Synix itangira seriveri Java ifunganijwe binyuze kuri 'SFS2X\oor-server.bat'.
 
 3. Inyandiko z'ibanze: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Jya ushyiraho uburyo bwo kugerageza imbuga nkoranyambaga kugira ngo ugere kuri p
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Bisaba uburyo buhuza Metamod:Source na SourceMod yubatse kuri iyi verisiyo ya seriveri. Plugins za .smx zashyizwe muri synergy/addons/sourcemod/plugins; inyandiko z'ubuhinduzi, amakuru y'imikino n'inyongera biherekejwe na byo bigumana imiterere yabyo.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader mod za seriveri</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Umushinga w'imfashanyigisho ugaragaza uburyo bwo gusesengura imideli mu mikino myinshi n'umuyobozi wa mod. 41 na 42 Mods z'ubwubatsi ntizivugururwa; ibimenyetso bya mod, dependencies, load order na dedicated-server setup bigomba guhura na build yashyizweho. Jya usuzuma imiburo idafite ishingiro kandi ushyigikire isi mbere y'uko ihinduka.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>IGIHAMBA CY'UBUGENGE cyasabwe:
 
 1. Jya utangiza seriveri byimazeyo kugira ngo itangire gukora, uyihagarike, hanyuma utegure imiterere ya seriveri yawe!
 
-2. Guhindura "Game.ini" kugira ngo hashyirweho amategeko y'urwego n'ibikoresho byo kugenzura uburyo bwo kugera.
+2. Reba 'DedicatedServerConfig.cfg' maze uhindure ijambo ry'ibanze ry'ibanga mbere yo kwakira.
 
 3. Inyandiko z'ibanze: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Ibikoresho by'imikorere ya seriveri</value></data>
@@ -14401,4 +14402,92 @@ Jya wemera gusa niba iri ari izina ryawe ry'umukoresha.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Gushyira hamwe ku buryo bwo kugera kure ntibigira icyo bimarira. Niba ukoresha uburyo bwo kugera kure, shyira mudasobwa nshya kuri konti yawe kuri manager.synix.info nyuma yo gusubiza Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Gushyigikirwa kwa mod ya seriveri ntabwo byemejwe kuri iyi verisiyo. Suzuma amabwiriza y'umukozi w'imodoka yitanze mbere yo guhitamo dosiye.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Amapaki ya mod ya Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Shyira dosiye zihuza na .pak mu orudinateri mods ya seriveri yihariye. Jya ukoresha amazina y'ibikoresho yihariye kandi ukomeze gukoresha seriveri n'abakinyi mu mashusho ahuje.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Gushyiraho inyubako zihuza za Metamod na CounterStrikeSharp munsi ya game/csgo/addons. Jya ukurikiza amabwiriza y'umwanditsi w'ibikoresho by'imashini ku birebana n'ibyo uhagarariye n'uko seriveri izongera gutangira.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Ibikoresho byo guhindura seriveri</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Hitamo urutonde rw'ibitabo by'ibikoresho by'ibisenge byanditseho --mods-dir maze ushyireho imyirondoro y'ibitabo byo mu isanduku y'ibisanduku by'ibitabo bya --enable-mods. Jya usuzuma niba iyo modoka ihuje n'amategeko mbere yo kuyikoresha.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Igikoresho cya Steam gitangira AceSquaredDedicated.exe byanze bikunze. Jya usuzuma imiterere ya seriveri mbere yo gusangira ikoranabuhanga.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Urutonde rwa mbere rw'ibisasu ruzatuma habaho Server Config.ini. Jya uhagarika seriveri kugira ngo ihindure imiterere y'ibikoresho by'ikoranabuhanga. Reba kuri console niba ufite kode yo kwifatanya.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Mbere yo gutangira, jya usuzuma imiterere ya StartServer.bat n'iya seriveri yawe. Igikoresho cyo gutangiza gitanga amabwiriza y'umurimo wo kuri interineti w'ikinyamakuru.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Assetto Corsa EVO. Jya ukoresha umuterankunga wa seriveri uhawe kugira ngo uhitemo inzira, imodoka, imiterere y'uruganda n'amategeko y'ikibazo. Gutangira no guhagarika imibonano mu cyuma cyo gutangiza.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Gusuzuma AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Shyiraho ijambo ry'ibanga, ubushobozi n'ibimenyetso by'umuyobozi Steam mbere yo kwakira.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Mbere yo gutangira, soma ibikubiye mu nyandiko y'ibanze y'ibikoresho bya seriveri. Jya usuzuma imiterere ya seriveri maze ukunde aho uherereye mbere yo gutumira abakinnyi.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Koresha imiterere ya seriveri yihariye kugira ngo ugenzure uburyo bwo kugera no gushyikirana. Reba uko ikoranabuhanga ryayo rihagaze.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Reba Birthright\Saved\Config\WindowsServer\Game.ini kugira ngo umenye izina rya seriveri n'isobanura ryayo. Umuyoboro ushinzwe gucunga imiterere y'urusobe rwawo.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Nyuma yo gutangira bwa mbere, uhagarike seriveri, utunganye abayobozi n'imiterere y'isi muri BRICK_2\Saved\BrickServer.json. Reba SERVER_SETTINGS.txt muri dosiye imwe.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Jya utanga ikimenyetso cyo kwakira seriveri yihariye kuri konti yawe ya Brickadia. Jya ubishyira mu mwanya w'abandi kandi ukoreshe ikimenyetso cyihariye kuri buri rugero.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopi ServerSettingsExample.ini kugeza CURE2\Saved\Config\WindowsServer\ServerSettings.ini niba itariho. Jya usuzuma uko amakarita agenda asimburana, uko bots zikorana n'ibikorerwa aho ngaho.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Iyi porogaramu ifite seriveri rusange ya CS2. Jya utanga umwanya wo gukuramo App 730 yuzuye maze ukore Steam Game Server Login Token yihariye kuri iyi nkuru. Jya urinda icyo kimenyetso ibanga.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Shyiraho igihe cyo gukora 64-bit .NET 6 gisabwa na CryoFall. Jya ushyiraho gahunda ya Data\SettingsServer.xml nyuma yo gutangira.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Shyira Node.js mu modoka maze usuzume start.bat yatanzwe mbere yo gutangira. Ikora npm install ikurikirwa na npm start kandi igasiga idirishya ry'ubuyobozi ryuguruye mu gihe cyo gusohoka. Jya utangiza settings.json mbere yo kwakira.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Mbere yo gutumira abakinnyi, gerageza kureba uko bakoresha seriveri. Ikoranabuhanga ry'ibanze rikoresha UDP 7777 na 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Reba ID y'igisonga, akarere n'ibishushanyo byabitswe mbere yo kwakira. Uhindure ID ya seriveri niba ukoresha imbonerahamwe nyinshi.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Gusuzuma Start Dedicated Server.bat yatanze no gutunganya imiterere yayo yo gutangiza mbere yo kuyikoresha. Ntukashyiremo amakuru y'ubufasha kuri interineti mu biganiro byo gutangiza Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Reba duckoleon_content\config\ConfigTemplate.txt maze utunganye seriveri ukoresheje urugero watanze. Umukino ushinzwe gucunga imiterere yawo yo mu muyoboro.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ikoresha isi ya Synix muri ServerData. Jya usuzuma imiterere ya ServerData\appsettings.json n'isi ya ServerData\Worlds\Synix mbere yo gufungura seriveri ku bakinnyi.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Gusuzuma imiterere ya seriveri n'imiterere ya API yashyizweho ivugwa muri README.md. Icyerekezo cy'imimerere gikoresha icyambu 3000 nk'ibisanzwe.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix itangira GrappleServer yihariye ifite uburyo bwo gutora. Jya ukoresha imiterere ya seriveri kugira ngo ugere kuri interineti.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Gushyiraho Steam bitangira Dropzone kuri Wetlands. Koresha inyandiko ya seriveri yoherejwe kugirango usuzume uburyo bwo gukina, kubara bots no guhuza imiterere.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Jya usuzuma ServerConfig.ini mbere yo gutangira. Synix ishyira mu bikorwa ServerMap yihariye ifite uburyo bwo kuyishyiraho.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Koresha Configs\server.example.ini nk'inkomoko y'umukino, Steam n'amavuko y'ibibazo. Jya uhindura imiterere ya seriveri yawe mbere yo kwakira.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Urutonde rwa mbere rw'ibisasu ruzatuma habaho server.yaml. Jya uhagarika seriveri mbere yo guhindura dosiye. Koresha server.example.yaml nk'ikigereranyo maze usuzume ibisabwa ku bijyanye no kugera no gushyiraho imiterere y'urubuga.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Gang Beasts. Jya usuzuma izina, icyambu, ijambo ry'ibanga n'ibimenyetso by'abantu bose mu gifubiko cya seriveri watanze mbere yo kwakira.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Iyi porogaramu itangira seriveri GoldSrc ifite mod zamnhlmp. Jya ureba imiterere ya mod n'amakarita yashyizweho mbere yo kwakira.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Industrial Legion. Synix itangira Warfare4Server n'ihitamo ry'ibitabo Steam. Jya ukoresha imiterere ya seriveri yihariye kugira ngo utume ubasha kugera no gukora imikorere ya interineti.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Tangira rimwe, uhagarike seriveri, hanyuma uhindure InfiniteRails_Data\config.txt. Iyo umuntu afite whitelist.txt y'ubusa, aba ashobora kwifatanya n'abandi.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Iyi ni yo karita ya EpicCity. Jya usuzuma igikoresho cyo kumva, umupaka w'umukinnyi n'izina ry'umushyikirizi mbere yo gusangiza umushyikirizo wawe.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Kora server-config.json ukoresheje umuyobozi wa seriveri yashizwe hamwe cyangwa seriveri s --init-config Jya usuzuma uko ibintu byatunganyijwe mbere yo gutangira. Ntukashyiremo amakuru y'ubuhinduzi mu biganiro byo gutangiza.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Jya ukurikiza igitabo cy'ubujyanama mu Setup Instructions kandi usuzume JsonData\ServerInfo.json mbere yo kwakira. Reba ibyo .NET isaba ku cyuma cy'ubwubatsi cya Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Gusuzuma KoA\Saved\Config\WindowsServer\GameExample.ini. Shyiraho izina ry'ikibazo, uzigame izina n'amagambo y'ibanga mu Game.ini mbere yo kwakira.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Legends of Aria Eternal. Jya utunganya icyapa cyawe mu gikoresho cyo gutangiza seriveri. Jya ukoresha icyuma cyo kurasa kugira ngo utume icyo gice gitangira no guhagarika.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Andika server.rp-example.cfg cyangwa server.drift-example.cfg kuri server.cfg maze uyikosore mbere yo gutangira. Iyo seriveri ikoresha interineti ya Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Iterambere ryatanzwe rya DeathMatch rikoresha DM-Mars na DedicatedServer2 igitabo cy'imiterere. Mbere yo gutangira, jya usuzuma porogaramu ya Steam n'iya game.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Iyi porogaramu ikeneye uburyo bwo gushyikirana. Gukurikiza README_SERVER.txt kuri DirectPlay no kugenzura AllSrv rimwe mu buryo bwo guhuza. Mbere na mbere uhagarike serivisi ya Allegiance Windows. Synix ntishyiraho cyangwa ngo ihagarike serivisi.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ibyo bituma 4v4 Hunt itangira gushyirwa ku murongo wa Mansion. Jya usuzuma amategeko y'akarere n'umukino ukurikije start_server.bat watanze mu gihe uhindura uburyo bwo gutangiza.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Umuyoboro udafite umutwe ukoresha icyambu cya Dedicated Server.bat gitangwa nk'ibisanzwe. Jya usuzuma imiterere ya seriveri mbere yo kwakira.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ikoresha seriveri ya Windows ikoreshwa mu gukuramo alpha. Jya usuzuma ibyo seriveri itanga kandi usohoze ibyo usabwa byose mbere yo kwakira.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Operation Valor. Jya utunganya seriveri ukoresheje imiterere yayo. Jya usuzuma uburyo bw'umukino n'ibishushanyo byo mu muyoboro watoranyijwe mbere yo kwemerera abakinnyi guhuza.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Gusuzuma SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Reba Outerstellar_ServerOverrides_Help.txt kugira ngo umenye imiterere yemewe.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Over The Top: WWI. Reba ServerInfo.ini na ServerConfiguration.ini mu dosiye za seriveri. Jya utangiza imiterere y'urubuga kandi ugereyo mbere yo gutangira.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Past Fate. Jya usuzuma imiterere ya seriveri yihariye n'imiterere y'umuyoboro mbere yo kwakira. Itegeko ryo gutangiza Windows rituruka ku gikoresho cy'umukozi wa Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ishyira mu bikorwa ikoranabuhanga rya Windows, ryiswe StartServer.bat. Gusuzuma RemSurvival\Saved\Config\WindowsServer nyuma yo gutangira.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Jya ubanza witegura Renown_Combat\Saved\Config\WindowsServer\Engine.ini ukoresheje imiterere y'umushyirahamwe w'abanditsi ya seriveri EpicOnlineServices. Jya ureka ibyo bintu bigamije inyungu zawe bwite. Reba ku cyuma gitandukanya amatara n'inzego za RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Shyiraho igihe cyo gukora cya x64 .NET 8. Mu mwaka wa config.json, shyira AutoStartWorldName mu isi iriho cyangwa utunganye AutoCreateAndLoadWorld. Jya ubaha ibikoresho mbere y'uko isi ihinduka.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix itangira seriveri idashobora umutwe. Jya usuzuma imiterere y'umukino mbere yo gutanga aderesi yawo.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Jya ukoresha umuterankunga wa seriveri wahawe kugira ngo utume uru rubanza rusubiraho maze utange seriveri. Mbere yo gufunga, uhagarike iyo porogaramu iri mu gikoresho cyo kurasa.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Jya uhindura server.cfg mbere yo gutangira. Reba Readme-Server.txt igaragaza imipaka y'abakozi n'ibikoresho biri munsi ya ServerConfig igaragaza imiterere y'umukino.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Soma SERVER_HOSTING_AGREEMENT.txt mbere yo kwakira. Iyo umukinnyi atangiye gukina, akoresha umwirondoro w'umukino Steam.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix itangira dedicated_server.exe byanze bikunze. Jya usuzuma imiterere ya console ya seriveri n'imikino mbere yo gusangira amakuru y'ikiganiro.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Seriveri itangira mu buryo bwa rusange. Reba dosiye ya game_server_config JSON muri Bin.Release.Dedicated kugira ngo urebe igihe uteganya gukora.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Jya usuzuma imiterere ya seriveri maze ucunge aho uherereye nyuma yo gutangira. Gufungura amakuru yo hanze mu buryo bwihariye niba atari mu gitabo cyo gushyiramo.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Jya usuzuma icyiciro cya serverconfig.txt mbere yo kwakira. Reba umukino, kohereza dosiye n'amavuko y'ibibazo Steam muri iyo dosiye.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Intangiriro ya mbere ituma habaho Configs\WorldConfig.ini. Tegereza ko igikorwa cyo gutangiza kirangira, uhagarike seriveri, hanyuma uhindure iyo dosiye mbere yo kuyikoresha.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Starbound. Tangira rimwe, uhagarare, hanyuma usuzume storage\starbound_server.config. Shyiraho inzitizi zo kugera n'ibitabo by'abakinnyi mbere yo gusangira seriveri.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ituma isi iba nk'aho itangiye. Jya ukoresha umurongo w'ifatizo wunganira icyemezo cyashyizwe kuri seriveri. Abakozi bo mu karere bashobora kubona ijambo ry'ibanze ry'umwirondoro niba warishyize mu byiciro byo gutangiza.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Amabwiriza yahawe launch.bat yo gukoresha imikorere ya seriveri n'imikorere y'umukino. Andika ibyo bintu byombi mu idirishya ry'ibikoresho. Funga icyo kidirishya umukozi amaze gusohoka.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Gusuzuma options.ini muri Community-Server-Build. Seriveri yoherejwe yumva ku cyambu cya TCP 58778. Gahunda yo guhanahana amakuru y'imishyikirano n'abakinnyi wizerwa gusa.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Mbere yo gutangira, reka dusuzume imiterere y'isi yo mu mwaka wa settings.json. Synix ikomeza imiterere y'isi yashyizweho iyo uhinduye izina rya seriveri, ijambo ry'ibanze, icyambu cyangwa imipaka y'umukinnyi.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Jya utunganya aka gace ukoresheje ibikoresho bya seriveri. Jya usuzuma imiterere y'uruhare n'ibisabwa ku muyoboro mbere yo gusangira akarere.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Tangira rimwe, hanyuma uhagarare. Jya ukurikiza SNM2020\Content\Docs\Dedicated-Server-README.txt kugira ngo utegure Saved\Config\WindowsServer\Game.ini. Shyiraho umukozi Steam kandi ukoreshe izina rya seriveri ryemewe.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Hitamo ahantu ho kubika n'ikarita mu dedicated_server_config.json mbere yo kwakira. Reba imiterere y'ibikoresho by'ubutabazi n'iby'imibumbe mu dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Jya usuzuma imiterere ya seriveri n'inzira nyuma yo gutangira. Igikoresho cya Steam gitangiza seriveri ya Windows munsi ya TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ikimenyetso cy'ibanze ni LAN. Reba server.cfg nyuma yo gutangiza bwa mbere kandi ushyireho ijambo ry'ibanga mbere yo kwemerera abakinyi ba interineti.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Icyuma cyo gutangiza Windows gikeneye PowerShell. Jya usuzuma README.en.md kandi utegure imiterere y'ibidukikije mbere yo kwakira. dosiye ya example.env ni igihamya gusa.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix itangira seriveri yihariye ikoresheje seriveri ya Steam n'amahitamo yo kwandika. Reba inyandiko y'umukozi kugira ngo umenye amakuru y'imishyikirano ufitanye na we.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix itangira mod TTT iri mu buryo bwa console. Jya usuzuma ttt\server.cfg n'ukuntu ikarita ikurikirana mbere yo kuyikoresha.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Jya usuzuma README_server.txt mbere yo kwakira. Icyambu cyo gushakisha = Icyambu cy'imikino + 1. Mujye mureka ibyo byombi bibaho.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Shyiraho aderesi kuri Steam ukoresheje konti ifite Ultimate Poker. Shyiraho imiterere y'ameza yawe no kwinjira muri UP Server. Mbere yo gutumira abakinnyi, ujye ubanza usome amakuru y'imikorere y'iyo porogaramu.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Jya ugumana inzira imwe n'imiterere imwe hagati yo gutangira. Gusuzuma ibyangombwa README byatanzwe ku byiciro Steam by'ibyangombwa by'ubushoramari. Ikoranabuhanga ry'imikino rikoresha intera ya Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Jya usuzuma imiterere y'umukinnyi n'ibikoresho by'imashini nyuma yo gutangiza bwa mbere. Jya utunganya uburyo bwo kugera ku dosiye z'umukinnyi.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Iyi porogaramu ikoresha Windows Vengeance Reboot ikoreshwa n'igikoresho cya seriveri cyihariye. Reba imiterere y'ikipe mbere yo kwakira.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Jya uhindura playlist.txt kandi usuzume manual.txt mbere yo kwakira. Gushyiraho uburyo bwo gutangiza Steam byanze bikunze bituma bots zibaho.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Reba dosiye za serverprefs zashyizweho maze uhitemo isi iri ku gikoresho cy'imashini. Jya ukoresha imiterere imwe n'imwe ya seriveri mu gutangiza izindi.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Koresha WildOmissionServerConfigurator.exe watanze kugira ngo utunganye seriveri yihariye mbere yo kuyitangira muri Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Jya ukoresha idirishya ry'abakozi ryihariye kugira ngo uhitemo kandi ushyireho isi. Mbere yo kubisangiza, jya ubanza ushimangire imiterere y'isi yatoranyijwe.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Jya usuzuma imiterere n'amahitamo y'uburyo bwo kugera kuri interineti ya Zector7Server mbere yo gusangiza abandi amakuru y'imikorere yawe.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Iyi ni iy'ubuhinduzi bwa GoldSrc. Reba zp\server.cfg mbere yo gutangira kandi ukoreshe amakarita yashyizweho munsi ya zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Gusuzuma ZSGO\Content\DedicatedServer\ServerConfig.json. Koresha indangagaciro zitandukanye z'umukino n'amavuko y'ibibazo Steam.</value></data>
 </root>

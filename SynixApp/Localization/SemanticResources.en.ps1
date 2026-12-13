@@ -1572,6 +1572,7 @@
     'Installer.SteamError.AuthorizationFailed' = "Steam account authorization was cancelled, rejected, or could not be completed."
     'Installer.SteamError.AccountRequired' = "A Steam account name is required for this game."
     'Installer.SteamError.LoginFailed' = "Steam login was cancelled, rejected, or the authenticated installation could not be verified."
+    'Installer.SteamError.NoSubscription' = "SteamCMD (AppID {1}) — No subscription. Sign in to Steam with an account that owns {0}."
     'Installer.SteamError.AppFailure' = "Steam Error: AppID not found, no subscription, or SteamCMD reported a failure."
     'Installer.SteamError.InvalidArguments' = "Invalid Arguments"
     'Installer.SteamError.DiskFull' = "Disk Space Full"

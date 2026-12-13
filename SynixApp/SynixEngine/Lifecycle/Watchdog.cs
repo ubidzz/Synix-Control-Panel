@@ -18,7 +18,6 @@ namespace Synix_Control_Panel.SynixEngine
 {
 	public partial class Core
 	{
-		private readonly Dictionary<int, int> _watchdogGracePeriods = [];
 		private static PerformanceCounter? _cpuCounter = null;
 		private long _lastTotalBytes = 0;
 		private static System.Net.NetworkInformation.NetworkInterface[]? _activeInterfaces = null;
@@ -35,96 +34,7 @@ namespace Synix_Control_Panel.SynixEngine
 
 				if (server.Status == StatusManager.GetStatus(ServerState.Starting))
 				{
-					if (!server.PID.HasValue &&
-						server.ServerProcesses.Count == 0 &&
-						!usesExternalLifecycle)
-					{
-						continue;
-					}
-
-					bool isAlive = usesExternalLifecycle ||
-						Servers.ReconcileActiveServerProcesses(server);
-
-					if (isAlive)
-					{
-						if (server.IsProbing && server.LastProbeTime.HasValue &&
-							(DateTime.Now - server.LastProbeTime.Value).TotalSeconds >= 45)
-						{
-
-							server.IsProbing = false;
-							LogLocalized("Watchdog.Activity.ProbeReset", Color.OrangeRed, false, server.ServerName);
-						}
-
-						if (!server.HasAnnouncedOnline && !server.IsProbing)
-						{
-							if (server.LastProbeTime == null || (DateTime.Now - server.LastProbeTime.Value).TotalSeconds >= 5)
-							{
-								bool isFirstProbe = server.LastProbeTime == null;
-								server.LastProbeTime = DateTime.Now;
-								server.IsProbing = true;
-								if (isFirstProbe)
-								{
-									LogLocalized("Watchdog.Activity.ProbeWaiting", Color.Cyan, false, server.ServerName);
-								}
-
-								_ = Task.Run(async () =>
-								{
-									try
-									{
-										bool isResponding = false;
-
-										isResponding = await ExecuteDynamicProbes(server, "127.0.0.1");
-
-										if (!isResponding)
-										{
-											string localIp = await GetLocalIP();
-											if (!string.IsNullOrEmpty(localIp))
-												isResponding = await ExecuteDynamicProbes(server, localIp);
-										}
-
-										if (!isResponding)
-										{
-											using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(3));
-											string publicIP = await GetPublicIP().WaitAsync(cts.Token);
-											if (!string.IsNullOrEmpty(publicIP))
-												isResponding = await ExecuteDynamicProbes(server, publicIP);
-										}
-
-										if (isResponding)
-										{
-											server.HasAnnouncedOnline = true;
-											_ = SendDiscordNotification(
-												server,
-												DiscordNotificationEvent.ServerOnline,
-												LocalizationManager.Get("Watchdog.Notification.Online.Title"),
-												LocalizationManager.Get("Watchdog.Notification.Online.Body"),
-												Color.LimeGreen);
-
-											server.Status = StatusManager.GetStatus(ServerState.Running);
-											UpdateGridStatus();
-										}
-									}
-									catch (Exception ex)
-									{
-										LogLocalized("Watchdog.Activity.Error", arguments: [server.Game, ex.Message]);
-									}
-									finally
-									{
-										server.IsProbing = false;
-									}
-								});
-							}
-						}
-					}
-					else
-					{
-						server.Status = StatusManager.GetStatus(ServerState.Stopped);
-						server.IsProbing = false;
-
-						UpdateGridStatus();
-
-						LogLocalized("Watchdog.Activity.StartupTerminated", arguments: [server.Game]);
-					}
+					CheckServerStartup(server, dbEntry, usesExternalLifecycle);
 					continue;
 				}
 
@@ -138,6 +48,113 @@ namespace Synix_Control_Panel.SynixEngine
 						}
 					}
 				}
+			}
+		}
+
+		internal void CheckServerStartup(GameServer server, GameInfo? game, bool external)
+		{
+			DateTime now = DateTime.Now;
+			DateTime started = server.StartTime ??= now;
+			bool expired = StartupLimitReached(started, now);
+			if (!expired && !external && !server.PID.HasValue && server.ServerProcesses.Count == 0)
+				return; // The launcher has not returned a process yet.
+
+			// Only the heartbeat changes state. A slow probe cannot extend the deadline or
+			// mark a stopped/restarted server online when it eventually completes.
+			Task<bool>? probe = server.StartupProbe;
+			bool ready = probe?.IsCompletedSuccessfully == true && probe.Result;
+			bool alive = (external && (!expired || ready)) || Servers.ReconcileActiveServerProcesses(server);
+			if (alive && expired && !ready)
+				ready = game?.DefinitionId == "cubic-odyssey"
+					? CubicOdysseySession.Current(server)?.LobbyKey != null
+					: HasReadyLog(server, game) || HasLocalPortBinding(server);
+
+			if (server.Status != StatusManager.GetStatus(ServerState.Starting) || server.StartTime != started)
+				return;
+
+			if (TryFinishStartup(server, now, alive, ready))
+			{
+				if (!alive)
+				{
+					CleanupStoppedState(server);
+					LogLocalized("Watchdog.Activity.StartupTerminated", arguments: [server.Game]);
+					return;
+				}
+				UpdateGridStatus();
+				if (ready)
+				{
+					RecordSuccessfulProbe(server, duringStartup: true);
+					_ = SendDiscordNotification(
+						server,
+						DiscordNotificationEvent.ServerOnline,
+						LocalizationManager.Get("Watchdog.Notification.Online.Title"),
+						LocalizationManager.Get("Watchdog.Notification.Online.Body"),
+						Color.LimeGreen);
+				}
+				else
+				{
+					LogLocalized("ServerSetup.Verification.Unverified", Color.Orange, false,
+						$"{server.ServerName} · {LocalizationManager.Get("Status.Running")} · " +
+						$"{LocalizationManager.Get("Text.1744B96470B51BF30935")} ({StartupVerificationLimit:mm\\:ss})");
+				}
+				return;
+			}
+
+			if (server.LastProbeTime is DateTime last)
+			{
+				if (now - last < TimeSpan.FromSeconds(5)) return;
+				if (probe is { IsCompleted: false })
+				{
+					if (now - last < TimeSpan.FromSeconds(45)) return;
+					LogLocalized("Watchdog.Activity.ProbeReset", Color.OrangeRed, false, server.ServerName);
+				}
+			}
+			else
+			{
+				LogLocalized("Watchdog.Activity.ProbeWaiting", Color.Cyan, false, server.ServerName);
+			}
+
+			server.LastProbeTime = now;
+			server.StartupProbe = Task.Run(() => ProbeStartupAsync(server, started, now));
+		}
+
+		internal static bool TryFinishStartup(GameServer server, DateTime now, bool alive, bool ready)
+		{
+			if (server.Status != StatusManager.GetStatus(ServerState.Starting)) return false;
+			if (alive && !ready && !StartupLimitReached(server.StartTime, now)) return false;
+
+			server.StartupProbe = null;
+			server.HasAnnouncedOnline = alive && ready;
+			server.Status = StatusManager.GetStatus(alive ? ServerState.Running : ServerState.Stopped);
+			return true;
+		}
+
+		private async Task<bool> ProbeStartupAsync(GameServer server, DateTime started, DateTime attempt)
+		{
+			bool Active() => server.Status == StatusManager.GetStatus(ServerState.Starting) &&
+				server.StartTime == started && server.LastProbeTime == attempt &&
+				!StartupLimitReached(started, DateTime.Now);
+
+			try
+			{
+				if (!Active()) return false;
+				// An idle EOS lobby has no reliable TCP or query listener.
+				if (GameDatabase.GetGame(server.Game)?.DefinitionId == "cubic-odyssey")
+					return CubicOdysseySession.Current(server)?.Probe() == true;
+				if (await ProbeAddressAsync(server, "127.0.0.1")) return true;
+				if (!Active()) return false;
+				string localIp = await GetLocalIP();
+				if (!string.IsNullOrEmpty(localIp) && Active() && await ProbeAddressAsync(server, localIp))
+					return true;
+
+				if (!Active()) return false;
+				string publicIp = await GetPublicIP().WaitAsync(TimeSpan.FromSeconds(3));
+				return !string.IsNullOrEmpty(publicIp) && Active() && await ProbeAddressAsync(server, publicIp);
+			}
+			catch (Exception ex)
+			{
+				if (Active()) LogLocalized("Watchdog.Activity.Error", arguments: [server.Game, ex.Message]);
+				return false;
 			}
 		}
 

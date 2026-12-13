@@ -458,7 +458,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				return false;
 			}
 
-			if (creationMode == ConfigFileCreationMode.GameGenerated)
+			if (creationMode == ConfigFileCreationMode.GameGenerated && !definition.CanSeedGeneratedConfiguration)
 			{
 				try
 				{
@@ -535,7 +535,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			string localIp = string.Empty;
 			string publicIp = string.Empty;
 			bool needsNetworkAddresses = definition.RequiresNetworkAddresses;
-			if (needsNetworkAddresses)
+			// A generated file can exist with the required address still blank.
+			if (needsNetworkAddresses && !definition.CanSeedGeneratedConfiguration)
 			{
 				try
 				{

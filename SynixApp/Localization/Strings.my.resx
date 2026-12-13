@@ -6034,6 +6034,7 @@ Synix ပြန်မဖွင့်ပါက သင့်ရဲ့ ရှိန
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam Login ကို ဖျက်သိမ်း၊ ပယ်ချလိုက်တယ်၊ ဒါမှမဟုတ် စစ်ဆေးထားတဲ့ တပ်ဆင်မှုကို စစ်ဆေးလို့မရခဲ့ဘူး။</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam အမှား: AppID မတွေ့ရ၊ စာရင်းမရှိ၊ သို့မဟုတ် SteamCMD သည် ပျက်ကွက်မှုတစ်ခုကို ဖော်ပြခဲ့သည်။</value>
   </data>
@@ -11896,11 +11897,11 @@ Versions (သို့) loader တွေကို မပြောင်းခင
 ကစားသမားတွေ မပါဝင်နိုင်ဘူးဆိုရင်
 ထုတ်ဝေမှု စစ်ဆေးခြင်း၊ ဂိမ်း/ဒေါင်းလုပ်ဗားရှင်းများ၊ လိုအပ်သော မော်ဒ်များနှင့် ရွေးချယ်ထားသော ထုတ်ဝေမှု၏ ပင်ကိုယ်ဆိပ်ကမ်း/ပရိုတိုကောကို စစ်ဆေးခြင်း။ အစောပိုင်းထွက်ဖို့ ဂိမ်းမှတ်တမ်းကို သဘောတူညီချက်၊ ပြေးချိန်၊ မှတ်ဉာဏ် (သို့) မှီခိုမှုအမှားတွေ ရှာဖွေပါ။</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON ဆာဗာမှာ game.mods GUID entries တွေကို အသုံးပြုပါ။ ဒေသတွင်း -addons/-addonsDir စမ်းသပ်မှုဟာ သီးခြား Hosting mode တစ်ခုဖြစ်ပြီး Steam Workshop ID တပ်ဆင်ခြင်းမဟုတ်ပါ။</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
 
 1. ပထမဦးဆုံးစတင်ဖို့ ဆာဗာကို လုံးဝစတင်ပြီး ပိတ်လိုက်ပြီး ဆာဗာ settings ကို ညှိပါ။
 
-2. "serverConfig_Core.txt" ကို ပြင်ဆင်ပြီး တပ်ဖွဲ့ ရွေးချယ်မှုတွေ၊ ကစားနည်းတွေနဲ့ အုပ်ချုပ်ရေးမှူး ID တွေကို ညှိပါ။
+2. "serverconfig_default.txt" ကို ပြင်ဆင်ပြီး တပ်ဖွဲ့ ရွေးချယ်မှုတွေ၊ ကစားနည်းတွေနဲ့ အုပ်ချုပ်ရေးမှူး ID တွေကို ညှိပါ။
 
 3. တရားဝင် မှတ်တမ်း: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix သည် "{0}" ပါသော အကြောင်းအရာကို ရှာမတွေ့နိုင်ပါ။
@@ -11910,13 +11911,13 @@ Versions (သို့) loader တွေကို မပြောင်းခင
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ဆောင်းပါး</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ရွေးချယ်မှုများနှင့် ပြင်ပ စာသားများကို စတင်ခြင်း</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>လိုအပ်ချက်မရှိ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
 
-1. "Settings.xml" ကို ထုတ်ဖို့ ဆာဗာကို တစ်ကြိမ်စတင်ပြီး ပိတ်လိုက်ပါ။
+1. CryoFall အတွက် 64-bit .NET 6 Runtime ကို တပ်ဆင်ပါ၊ ဆာဗာကို တစ်ကြိမ် စပြီး ပိတ်ပါ။
 
-2. XML စာရွက်စာတမ်းကို ပြင်ဆင်ပြီး ဂိမ်း ဆာဗာ စည်းမျဉ်းတွေနဲ့ ကာကွယ်မှု တန်ဖိုးတွေကို ပြုပြင်ပါ။
+2. "Data\SettingsServer.xml" ကို ပြင်ဆင်ပြီး Server နဲ့ ၎င်းရဲ့ Operator တွေကို ဖွဲ့စည်းပေးပါ။
 
-3. တရားဝင် မှတ်တမ်း: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. တရားဝင် မှတ်တမ်း: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix မော်တာမှ ထုတ်ပြန်ထားသော လက်ရှိအခြေအနေ</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
 
@@ -12133,11 +12134,11 @@ Recovery သည် ဤ workspace မှ ပြုလုပ်ထားသော 
 Diagnostics ဟာ မကြာသေးခင်က Java၊ မှတ်ဉာဏ်၊ မှီခိုမှု၊ ဆိပ်ကမ်း၊ ကမ္ဘာနဲ့ tick-time ပြဿနာတွေအတွက် မှတ်တမ်းတင်ပြီး ပျက်စီးမှု အစီရင်ခံစာတွေကို ဖတ်တယ်။ ရှာဖွေတွေ့ရှိထားတဲ့ ပုံစံက ဆာဗာဟာ ကျန်းမာတယ်လို့ သက်သေမပြပါဘူး။ စွမ်းဆောင်ရည်က အရင်းအမြစ်စောင့်ကြည့်စက်ကို ဖွင့်ပေးတယ်။ CPU နှင့် RAM တိုင်းတာချက်များသည် ဂိမ်းတစ်ကောင်၏ ပုံဖော်မှုကို အစားထိုးခြင်းမဟုတ်ပါ။
 
 Schedules က Synix ရဲ့ ရှိနေတဲ့ restart နဲ့ maintenance setting တွေကို ဖွင့်ပေးပါတယ်။ လိုချင်တဲ့ ရက်တွေ၊ အချိန်တွေ၊ ကစားသမားစောင့်နေပုံ၊ Backup နဲ့ Update ကို ရွေးပြီး ပြန်ကြည့်ပြီး Save လုပ်ပါ။ အလုပ်ခွင်က ဒုတိယ အချိန်ဆွဲသူကို ဖန်တီးတာ (သို့) သင့်ရဲ့ အချိန်ဆွဲမှုကို အလိုအလျောက် ပြောင်းလဲတာမဟုတ်ဘူး။</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
 
-1. "ServerConfig.json" ကို ဖန်တီးဖို့ ဆာဗာကို တစ်ကြိမ် ဖွင့်ပြီး ပိတ်လိုက်ပါ
+1. "SFS2X\config\server.xml" ထဲက TCP နဲ့ UDP ဆိပ်ကမ်းတွေကို စစ်ဆေးပါ။
 
-2. JSON ဖိုင်ကို ခရိုင်စည်းမျဉ်းတွေနဲ့ ကျွန်းအမျိုးအစားတွေကို သတ်မှတ်ဖို့ မွမ်းမံပါ။
+2. Synix က "SFS2X\oor-server.bat" မှတစ်ဆင့် ဘက်ဒယ်လိုက် Java ဆာဗာကို စပါတယ်။
 
 3. တရားဝင် မှတ်တမ်း: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Routers တချို့ဟာ NAT loopback ကို မထောက်ပံ
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>ဤ server version အတွက် Compatible Metamod:Source နှင့် SourceMod build ကိုလိုအပ်သည်။ compiled .smx plugins တွေဟာ synergy/addons/source mode/plugins တွေထဲ ဝင်ပါတယ်။ စကားပြန်များ၊ ဂိမ်းဒေတာများနှင့် ဖြန့်ချိချက်များကို အထောက်အထားပြုစုထားသော folder များတွင် သိမ်းဆည်းထားသည်။</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader ဆာဗာ mods များ</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ဒီဇိုင်နာက multiplayer mod support နဲ့ mod manager ကို မှတ်တမ်းတင်ထားပါတယ်။ Build 41 နဲ့ Build 42 mods တွေဟာ လဲလှယ်လို့မရဘူး။ mod identifier တွေ၊ dependencies တွေ၊ load order တွေနဲ့ dedicated server setup တွေဟာ install လုပ်ထားတဲ့ build နဲ့ ကိုက်ညီဖို့လိုပါတယ်။ မတည်ငြိမ်တဲ့ သတိပေးချက်တွေကို ပြန်လည်သုံးသပ်ပြီး ပြောင်းလဲမှုမဖြစ်ခင် ကမ္ဘာကို ထောက်ခံပါ။</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>CRITICAL SETUP လိုအပ်သည်
 
 1. ပထမဦးဆုံးစတင်ဖို့ ဆာဗာကို လုံးဝစတင်ပြီး ပိတ်လိုက်ပြီး ဆာဗာ settings ကို ညှိပါ။
 
-2. "Game.ini" ကို ပြင်ဆင်ခြင်းဖြင့် ကဏ္ဍဆိုင်ရာ စည်းမျဉ်းများကို ချမှတ်ပြီး ဝင်ရောက်မှု ထိန်းချုပ်မှုကို လုံခြုံစေရန်။
+2. "DedicatedServerConfig.cfg" ကို စစ်ဆေးပြီး ဟိုစတင်မလုပ်ခင် မူလ စကားဝှက်ကို ပြောင်းလဲပါ။
 
 3. တရားဝင် မှတ်တမ်း: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server Mod Packages များ</value></data>
@@ -14401,4 +14402,92 @@ Synix ကို ဖွင့်ထားပါ။ ဆိတ်ငြိမ်တ
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Remote access pairing က မလွှဲပြောင်းဘူး။ Synix ကိုပြန်လည်ပြုပြင်ပြီးနောက် remote access ကိုသုံးရင် manager.synix.info မှာရှိတဲ့ အကောင့်နဲ့ ကွန်ပြူတာသစ်ကိုတွဲပါ။</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>ဒီဗားရှင်းအတွက် server mods ကိုထောက်ပံ့မှုအား စစ်ဆေးခြင်းမရှိပါ။ မော်ဒယ် စာရေးသူရဲ့ ရည်စူးထားတဲ့ ဆာဗာ ညွှန်ကြားချက်တွေကို မော်ဒေးရှင်းတစ်ခု ရွေးခင် စစ်ဆေးပါ။</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound အတွက် Mod Packages များ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ကိုက်ညီတဲ့ .pak ဖိုင်တွေကို ရည်စူးထားတဲ့ ဆာဗာရဲ့ mods folder ထဲကို တိုက်ရိုက်ထည့်ပါ။ ထူးခြားတဲ့ ဖိုင်နာမ်တွေ သုံးပြီး ဆာဗာနဲ့ ကစားသမားတွေကို ကိုက်ညီတဲ့ ဗားရှင်းတွေမှာ ထားပါ။</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod နဲ့ CounterStrikeSharp ရဲ့ ကိုက်ညီတဲ့ build တွေကို game/csgo/addons အောက်မှာ တပ်ဆင်ပါ။ dependencies နဲ့ server restarts အတွက် plugin author ရဲ့ ညွှန်ကြားချက်တွေကို လိုက်နာပါ။</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>ဆာဗာ ပြုပြင်မှု Pack များ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir နဲ့ Pack Folders ရဲ့ parent directory ကို ရွေးပြီး Pack Manifesto ID တွေကို --enable-mods ကို Pass လုပ်ပါ။ Package ကို activate မလုပ်ခင် Save ကို Compatibility ကို Review လုပ်ပါ။</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ကိရိယာက AceSquaredDedicated.exe ကို တိုက်ရိုက်စတင်တယ်။ ချိတ်ဆက်မှုကို မျှဝေတာမလုပ်ခင် ဆာဗာရဲ့ ကိုယ်ပိုင် settings ကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>ပထမဆုံး လွှတ်တင်မှုက Server Config.ini ကို ဖန်တီးတယ်။ ဆာဗာကို အဆက်အသွယ်ပြောင်းဖို့ ရပ်လိုက်ပြီး အဲဒီမှာ ဝင်ရောက်မှုသတ်မှတ်ချက်တွေ လုပ်ပါ။ သင့်ရဲ့ Join Code ကို console မှာ စစ်ကြည့်ပါ။</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>မစခင် ပေးပို့ထားတဲ့ StartServer.bat နဲ့ ဆာဗာ settings တွေကို ပြန်ကြည့်ပါ။ Launcher က ထုတ်ဝေသူရဲ့ အွန်လိုင်း ဝန်ဆောင်မှု setting တွေကို load လုပ်ပေးတယ်။</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ ပေးပို့ထားတဲ့ server launcher ကို သုံးပြီး track တွေ၊ ကားတွေ၊ network settings တွေနဲ့ session rules တွေကို ရွေးချယ်ပါ။ လွှတ်တင်စက်မှာ အစည်းအဝေးတွေ စပြီး ရပ်ပါ။</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini ကို ပြန်လည်သုံးသပ်ပါ။ လက်ခံမပြုခင် Password၊ Capacity နဲ့ Administrator ID Steam ကို Configure လုပ်ပါ။</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>မစခင် ဆာဗာ ဖိုင်များနှင့်အတူပါဝင်သော ဝန်ထမ်းဝန်ဆောင်မှု ကင်းလွတ်ချက်စာကို ဖတ်ပါ။ ကစားသမားတွေကို ဖိတ်ကြားမပေးခင် ဆာဗာ settings တွေကို ပြန်ကြည့်ပြီး location ကို သိမ်းထားပါ။</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ဝင်ရောက်မှုနဲ့ ကွန်ရက်ချိတ်ဆက်မှုကို ထိန်းချုပ်ဖို့ ရည်စူးထားတဲ့ ဆာဗာရဲ့ ကိုယ်ပိုင် settings ကိုသုံးပါ။ ချိတ်ဆက်မှု အသေးစိတ်တွေအတွက် သူ့ကွန်စောကို စစ်ကြည့်ပါ။</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>ဆာဗာအမည်နဲ့ သရုပ်ဖော်ချက်အတွက် Birthright\Saved\Config\WindowsServer\Game.ini ကို ပြန်ကြည့်ပါ။ ဆာဗာက ၎င်းရဲ့ကွန်ရက်အဆင်တွေကို စီမံပေးတယ်။</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>ပထမဦးဆုံးစတင်ပြီးနောက် ဆာဗာကိုရပ်ပါ။ BRICK_2\Saved\BrickServer.json တွင် အုပ်ချုပ်ရေးမှူးများနှင့်ကမ္ဘာ settings ကိုသတ်မှတ်ပါ။ SERVER_SETTINGS.txt ကို အလားတူ folder ထဲမှာ ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>သင့် Brickadia အကောင့်မှာ ရည်စူးထားတဲ့ ဆာဗာ ဟိုစိုင်းတန်ဆာတစ်ခု ဖန်တီးပါ။ ဒါကို သီးသန့်ထားပြီး ဥပမာတစ်ခုစီအတွက် သီးခြား token ကိုသုံးပါ။</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini မှ CURE2\Saved\Config\WindowsServer\ServerSettings.ini အထိကို ကူးယူပါ မြေပုံ လည်ပတ်မှု၊ ဘော့တွေ၊ အလိုအလျောက် အပ်ဒေတာတွေကို ကြည့်ပါ။</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ဒီပရိုဖိုင်မှာ အများသုံး CS2 ဆာဗာတစ်ခုရှိတယ်။ Full App 730 download အတွက် နေရာလွတ်ပေးပြီး ဒီဥပမာအတွက် သီးခြား Steam Game Server Login Token ကို ဖန်တီးပါ။ token ကို သီးသန့်ထားပါ။</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall မှာ လိုအပ်တဲ့ 64-bit .NET 6 Runtime ကို တပ်ဆင်ပါ။ Data\SettingsServer.xml ကို ပထမဆုံး လွှတ်တင်ပြီးနောက် ချိတ်ဆက်ပါ။</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ကို တပ်ဆင်ပြီး လွှတ်တင်မတင်ခင် ပေးပို့ထားတဲ့ start.bat ကို ပြန်ကြည့်ပါ။ npm install ကို npm start နဲ့ လိုက်ပြီး ထွက်တဲ့အခါမှာ command window ကို ဖွင့်ထားတယ်။ settings.json ကို Hosting မလုပ်ခင် Configure လုပ်ပါ။</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ကစားသမားတွေကို ဖိတ်ကြားမပေးခင် ရည်စူးထားတဲ့ ဆာဗာ ကွန်ပြူတာကို စစ်ဆေးပါ။ မူရင်းဆက်သွယ်မှုက UDP 7777 နဲ့ 7778 ကိုသုံးတယ်။</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>လက်ခံမပြုခင် ဆာဗာ ID၊ ဒေသနှင့် သိမ်းထားသော settings ကို စစ်ဆေးပါ။ အခန်းပေါင်းများစွာကို လက်ခံထားရင် Server ID ကိုပြောင်းပါ။</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>ပေးသွင်းထားတဲ့ Start Dedicated Server.bat ကို စစ်ဆေးပြီး အသုံးပြုမည့်အရင် ၎င်းရဲ့ လွှတ်တင်မှု သတ်မှတ်ချက်တွေကို ညွှန်ကြားပါ။ အွန်လိုင်း ဝန်ဆောင်မှု မှတ်ပုံတင်ကို Synix ရဲ့ စတင်ပြချက်တွေမှာ မထည့်ပါနဲ့။</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt ကို ကြည့်ပြီး ပေးထားတဲ့ ဥပမာကို သုံးပြီး ဆာဗာကို ညှိပါ။ ဂိမ်းဟာ ၎င်းရဲ့ ကိုယ်ပိုင် ကွန်ရက် settings ကို စီမံခန့်ခွဲပါတယ်။</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ဟာ ServerData မှာ Synix ကမ္ဘာကို သုံးတယ်။ ServerData\appsettings.json နဲ့ ServerData\Worlds\Synix မှာရှိတဲ့ ကမ္ဘာ့ settings တွေကို စစ်ဆေးပြီး ကစားသမားတွေအတွက် server ကို ဖွင့်မပေးခင်။</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md မှာဖော်ပြထားတဲ့ Server Settings နဲ့ Built-in Status API ကို Review လုပ်ပါ။ Status Endpoint မှာ default အနေနဲ့ Port 3000 ကို အသုံးပြုပါတယ်။</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix က logging လုပ်ထားတဲ့ dedicated GrappleServer ကို စတယ်။ ၎င်းရဲ့ ဆာဗာ settings တွေကို အသုံးပြုပြီး ဝင်ရောက်ပြီး ကွန်ရက်ချိတ်ဆက်ပါ။</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam ကြိုတင်သတ်မှတ်ချက်က Dropzone ကို Wetlands မှာစတယ်။ ပေးပို့ထားသော ဆာဗာ မှတ်တမ်းများကို ကစားနည်း၊ ဘော့တွက်ချက်ခြင်းနှင့် ယှဉ်ပြိုင်မှု သတ်မှတ်ချက်များကို သုံး၍ သုံးပါ။</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>မစခင် ServerConfig.ini ကို ပြန်ကြည့်ပါ။ Synix က ပေးထားတဲ့ ဖွဲ့စည်းချက်နဲ့အတူ ရည်စူးထားတဲ့ ServerMap ကို လွှတ်တင်တယ်။</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ကို ဂိမ်း၊ Steam နဲ့ မေးမြန်းမှု ဆိပ်ကမ်းတွေအတွက် ရည်ညွှန်းချက်အဖြစ် အသုံးပြုပါ။ host မလုပ်ခင် မိမိရဲ့ server settings ကို edit လုပ်ပါ။</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>ပထမဆုံး လွှတ်တင်မှုက server.yaml ကို ဖန်တီးတယ်။ ဖိုင်ကို တည်းဖြတ်မလုပ်ခင် ဆာဗာကို ရပ်လိုက်ပါ။ server.example.yaml ကို ရည်ညွှန်းချက်အဖြစ် အသုံးပြုပြီး ဝင်ရောက်မှု ကန့်သတ်ချက်များနှင့် ကွန်ရက် သတ်မှတ်ချက်များကို ပြန်လည်သုံးသပ်ပါ။</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ host မလုပ်ခင် ပေးပို့ထားတဲ့ server wrapper ထဲက နာမည်၊ port၊ password နဲ့ အများသိနိုင်မှုကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ဒီ profile က zamnhlmp mod နဲ့ bundled GoldSrc server ကို စပါတယ်။ host မလုပ်ခင် mod settings နဲ့ တပ်ဆင်ထားတဲ့ map တွေကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ Synix က Warfare4Server ကို Steam log option နဲ့စတယ်။ Access နဲ့ Networking ကို Configure လုပ်ဖို့ Dedicated Server Settings ကို အသုံးပြုပါ။</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>တစ်ကြိမ်စပြီး ဆာဗာကိုရပ်ပြီး InfiniteRails_Data\config.txt ကို တည်းဖြတ်ပါ။ အလွတ် whitelist.txt ဟာ လူတိုင်း ပါဝင်ခွင့်ပေးတယ်။</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ဒါက EpicCity မြေပုံကို စပါတယ်။ Server ကို မျှဝေမပေးခင် Listen Port၊ Player Limit နဲ့ Server နာမည်ကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json ကို bundled server manager သို့မဟုတ် server s --init-config ရွေးချယ်မှုဖြင့် ဖန်တီးပါ။ မစခင် ဖွဲ့စည်းချက်ကို ပြန်ကြည့်ပါ။ Start argument ထဲမှာ Directory service ကို မထည့်ပါနဲ့။</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions အောက်က တပ်ဆင်မှု လမ်းညွှန်ချက်ကို လိုက်နာပြီး အိမ်ရှင်မဖြစ်ခင် JsonData\ServerInfo.json ကို ပြန်လည်သုံးသပ်ပါ။ Windows build အတွက် .NET လိုအပ်ချက်တွေကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini ကို ပြန်လည်သုံးသပ်ပါ။ Session နာမည်၊ နာမည်နဲ့ ပုဂ္ဂလိက စကားဝှက်တွေကို Game.ini မှာ သိမ်းထားပါ။</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ သင့်ရဲ့ shard ကို dedicated server launcher ထဲမှာ configure လုပ်ပါ။ ပစ်လွှတ်စက်ကို သုံးပြီး အပိုင်းအစကို စပြီး ရပ်ပါ။</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg သို့မဟုတ် server.drift-example.cfg ကို server.cfg သို့ ကူးယူပြီး မစခင် ပြင်ဆင်ပါ။ ဆာဗာက Steam အဆက်ဆက်ကို သုံးတယ်။ ဆိပ်ကမ်းပို့တာ မလိုပါဘူး။</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>ပေးပို့ထားတဲ့ DeathMatch ကြိုတင်သတ်မှတ်ချက်မှာ DM-Mars နဲ့ DedicatedServer2 ကွန်ပြူတာ စာရင်းကို အသုံးပြုပါတယ်။ မစခင် Steam နဲ့ ဂိမ်းဆိပ်ကမ်းတွေကို ကြည့်ပါ။</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>ဒီပရိုဖိုင်းအတွက် တုံ့ပြန်ဆက်သွယ်မှု mode လိုပါတယ်။ DirectPlay အတွက် README_SERVER.txt ကိုလိုက်ပြီး Interactive mode မှာ တစ်ကြိမ်တည်း AllSrv မှတ်ပုံတင်ပါ။ Allegiance Windows ဝန်ဆောင်မှုကို အရင်ရပ်ပါ။ Synix က ဝန်ဆောင်မှုကို တပ်ဆင်တာ (သို့) စီမံတာမဟုတ်ဘူး။</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ဒါက Mansion မှာ 4v4 Hunt ကြိုတင်သတ်မှတ်တာကို စပါတယ်။ မောင်းနှင်မှု ရွေးချယ်မှုကို ပြောင်းလဲတဲ့အခါ ပေးထားတဲ့ start_server.bat နဲ့ပတ်သက်ပြီး ဒေသနဲ့ ကစားနည်းတွေကို ပြန်လည်သုံးသပ်ပါ။</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Headless Server က Provided Dedicated Server.bat ကနေ Port ကို default အဖြစ် အသုံးပြုတယ်။ ဟိုတယ်မဖွင့်ခင် ဆာဗာ settings ကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ဟာ alpha download မှာ Windows server executable ကို သုံးတယ်။ ဆာဗာထုတ်လွှင့်မှုကို စစ်ဆေးပြီး ဟိုစတင်မလုပ်ခင် လိုအပ်တဲ့ backend setup ကို ပြီးစီးပါ။</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ ပေးထားတဲ့ settings တွေကနေ server ကို configure လုပ်ပါ။ ကစားသမားတွေ ချိတ်ဆက်ဖို့ ခွင့်ပြုခင် ရွေးချယ်ထားတဲ့ ဂိမ်း mode နဲ့ network setting တွေကို ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini ကို ပြန်လည်သုံးသပ်ပါ။ ထောက်ပံ့သော settings များအတွက် Outerstellar_ServerOverrides_Help.txt ကိုကြည့်ပါ။</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ ServerInfo.ini နဲ့ ServerConfiguration.ini ကို Server ဖိုင်တွေထဲမှာ ပြန်ကြည့်ပါ။ Network settings ကို configured လုပ်ပြီး start မလုပ်ခင် access လုပ်ပါ။</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ ဟိုစတင်မလုပ်ခင် dedicated server setting နဲ့ network configuration ကို စစ်ဆေးပါ။ Windows လွှတ်တင်မှု အမိန့်ဟာ Steam ဆာဗာ ကိရိယာကနေ လာတာပါ။</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix က StartServer.bat မှာ နာမည်ပေးထားတဲ့ Windows ဘိုင်နရီကို လွှတ်တင်တယ်။ ပထမပြေးပြီးနောက် RemSurvival\Saved\Config\WindowsServer ကို ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Renown_Combat\Saved\Config\WindowsServer\Engine.ini ကို ထုတ်ဝေသူရဲ့ ရည်စူးထားတဲ့ Server EpicOnlineServices Settings နဲ့ ပြင်ဆင်ပါ။ ဒီတန်ဖိုးတွေကို သီးသန့်ထားပါ။ သီးခြားမီးလုံးနဲ့ RCON ဆိပ်ကမ်းကို စစ်ပါ။</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 Runtime ကို တပ်ဆင်ပါ။ config.json မှာ AutoStartWorldName ကို တည်ရှိနေတဲ့ ကမ္ဘာတစ်ခုအဖြစ် သတ်မှတ်ထားတယ်။ (သို့) AutoCreateAndLoadWorld ကို ညှိပါ။ ကမ္ဘာတွေမပြောင်းခင် backup ကိုထားပါ။</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix က ခေါင်းမဲ့ ဆာဗာကို စပါတယ်။ ၎င်းရဲ့လိပ်စာကို မျှဝေမပေးခင် ဂိမ်း settings ကို ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Session ကို Configure လုပ်ပြီး Server ကို Start လုပ်ဖို့ Provided Server Launcher ကို သုံးပါ။ ပိတ်မထားခင် လွှတ်တင်စက်ထဲက အစည်းအဝေးကို ရပ်လိုက်ပါ။</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>မစခင် server.cfg ကို ပြင်ပါ။ ဆာဗာ ကန့်သတ်ချက်အတွက် Readme-Server.txt ကို စစ်ဆေးပြီး ဂိမ်း settings အတွက် ServerConfig အောက်က file တွေကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>အိမ်ရှင်မဖြစ်ခင် SERVER_HOSTING_AGREEMENT.txt ကိုဖတ်ပါ။ ရည်စူးထားတဲ့ ဆာဗာက စတဲ့အခါ အခြေခံဂိမ်း Steam ID ကို သုံးတယ်။</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix က dedicated_server.exe ကို တိုက်ရိုက်စတယ်။ ချိတ်ဆက်မှု အသေးစိတ်တွေကို မျှဝေမပေးခင် ဆာဗာကွန်စွန်းနဲ့ ဂိမ်း settings ကို ကြည့်ပါ။</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>ဆာဗာဟာ Community Mode မှာ စပါတယ်။ game_server_config JSON ဖိုင်တွေကို Bin.Release.Dedicated မှာ သင်စတင်ဖို့ စီစဉ်နေတဲ့ အစည်းအဝေးအတွက် ကြည့်ပါ။</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>ဆာဗာ ကွန်ပြူတာကို ပြန်ကြည့်ပြီး ပထမဆုံး လွှတ်တင်ပြီးနောက် တည်နေရာကို သိမ်းထားပါ။ အပြင်ဘက်က သိမ်းထားတဲ့ ဒေတာကို Install Directory အပြင်မှာရှိရင် သီးခြား Backup လုပ်ပါ။</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>အိမ်ရှင်မဖြစ်ခင် ပါဝင်တဲ့ serverconfig.txt ကို စစ်ဆေးပါ။ ဒီဖိုင်ထဲက ဂိမ်း၊ ဖိုင်လွှဲပြောင်းမှုနဲ့ Steam မေးမြန်းမှု ဆိပ်ကမ်းတွေကို စစ်ပါ။</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>ပထမဦးဆုံးစတင်မှုက Configs\WorldConfig.ini ကို ဖန်တီးတယ်။ အစပျိုးရေး ပြီးဆုံးဖို့ စောင့်ပါ၊ ဆာဗာကို ရပ်လိုက်ပါ၊ ပြီးရင် ဟိုတယ်မဖွင့်ခင် ဖိုင်ကို တည်းဖြတ်ပါ။</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ တစ်ကြိမ် စလိုက်၊ ရပ်လိုက်၊ storage\starbound_server.config ကို ပြန်ကြည့်လိုက်။ ဆာဗာကို ဝေမျှမပေးခင် ဝင်ရောက်မှု ကန့်သတ်ချက်တွေနဲ့ ကစားသမား အကောင့်တွေကို သတ်မှတ်ပါ။</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste က ပထမဦးဆုံး စတင်ချိန်မှာ အလိုအလျောက် ကမ္ဘာတစ်ခု ဖန်တီးတယ်။ ဆာဗာကွန်စွန်းက ပိတ်ထားတဲ့ လက်မှတ်နဲ့ ချိတ်ဆက်မှု လင့်ခ်ကို သုံးပါ။ Local users တွေက Connection Password ကို Start Options ထဲမှာ ထည့်သွင်းရင် မြင်နိုင်ပါတယ်။</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Server mode နဲ့ game mode အတွက် launch.bat က အော်တိုတွေ ပေးခဲ့တယ်။ Server window ထဲက အော်တို နှစ်ခုစလုံးကို ဖြည့်ပါ။ ဆာဗာ ထွက်သွားပြီးနောက် ဒီပြတင်းပေါက်ကို ပိတ်လိုက်ပါ။</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build မှာ options.ini ကို ပြန်လည်သုံးသပ်ပါ။ ပေးပို့ထားတဲ့ ဆာဗာဟာ TCP ဆိပ်ကမ်း 58778 မှာ နားထောင်တယ်။ ဆက်သွယ်မှု အသေးစိတ်ကို ယုံကြည်ရတဲ့ ကစားသမားတွေနဲ့ပဲ မျှဝေပါ။</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>စမစခင် settings.json မှာရှိတဲ့ ကမ္ဘာအဆင်တွေကို ပြန်ကြည့်ပါ။ Synix သည် Server နာမည်၊ စကားဝှက်၊ ဆိပ်ကမ်း (သို့) Player ကန့်သတ်ချက်ကို ပြောင်းလဲတဲ့အခါ တပ်ဆင်ထားသော ကမ္ဘာအလိုက် setting များကို ထိန်းထားသည်။</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ပေးထားတဲ့ server tool တွေကို သုံးပြီး zone ကို configured လုပ်ပါ။ ဇုန်ကို မျှဝေခြင်းမတိုင်မီ Access Settings နဲ့ Network Requirements ကို Review လုပ်ပါ။</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>တစ်ကြိမ်စပြီး ရပ်လိုက်ပါ Saved\Config\WindowsServer\Game.ini ကို ပြင်ဆင်ဖို့ SNM2020\Content\Docs\Dedicated-Server-README.txt ကိုလိုက်ပါ။ ပိုင်ရှင် ID Steam ကို သတ်မှတ်ပြီး ခွင့်ပြုထားတဲ့ ဆာဗာနာမည်ကို သုံးပါ။</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ဟိုတယ်မဖွင့်ခင် dedicated_server_config.json မှာ save slot နဲ့ map ကိုရွေးပါ။ dedicated_server_attributes.txt မှာ backup နဲ့ ဂြိုဟ်အလိုက် setting တွေကို ကြည့်ပါ။</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>ပထမဦးဆုံးစတင်ပြီးနောက် ဆာဗာ settings နဲ့ route ကို Review လုပ်ပါ။ Steam ကိရိယာက TheBus\Binaries\Win64 အောက်မှာ Windows ဆာဗာကို စတင်တယ်။</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>အလိုအလျောက်မြင်ကွင်းက LAN ပါ။ ပထမဦးဆုံး မိတ်ဆက်ပြီးနောက် server.cfg ကို စစ်ဆေးပြီး အင်တာနက်ကစားသမားတွေကို ခွင့်ပြုမပေးခင် စကားဝှက်ကို သတ်မှတ်ပါ။</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows စေလွှတ်စက်အတွက် PowerShell လိုပါတယ်။ README.en.md ကို စစ်ဆေးပြီး အိမ်ရှင်မဖြစ်ခင် ပတ်ဝန်းကျင်ကို ညှိပါ။ example.env ဖိုင်က ရည်ညွှန်းချက်တစ်ခုတည်းပါ။</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ဟာ Steam server နဲ့ log options တွေနဲ့ dedicated server ကို စပါတယ်။ ဆက်သွယ်ရေး အသေးစိတ်ကို ရှာဖွေရန် ဆာဗာမှတ်တမ်းကို ကြည့်ပါ။</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix က Console Mode မှာ bundled TTT mod ကို စပါတယ်။ ttt\server.cfg နဲ့ မြေပုံ လည်ပတ်မှုကို အိမ်ရှင်မဖြစ်ခင် ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>အိမ်ရှင်မဖြစ်ခင် README_server.txt ကို စစ်ဆေးပါ။ မေးမြန်းမှုဆိပ်ကမ်း = ဂိမ်းဆိပ်ကမ်း + 1. နှစ်ခုစလုံးအတွက် လွတ်လပ်စွာထားပါ။</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker ကိုပိုင်ဆိုင်တဲ့ အကောင့်တစ်ခုနဲ့ Steam ကို ဝင်ရောက်ပါ။ UP Server မှာ table နဲ့ access settings ကို configure လုပ်ပါ။ ကစားသမားတွေကို ဖိတ်ကြားမပေးခင် ၎င်းရဲ့ ပြူတင်းပေါက်မှာ ဆက်သွယ်မှု အသေးစိတ်ကို အတည်ပြုပါ။</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Restart အကြားမှာ Save Path နဲ့ Scenario တွေကို အတူတူ ထိန်းထားပါ။ Steam ပြန်လည်ဖြန့်ချိနိုင်မှုဆိုင်ရာ လိုအပ်ချက်များအတွက် ပေးပို့ထားသော README ကို ပြန်လည်သုံးသပ်ပါ။ Game Traffic က Steam relay ကို သုံးတယ်။</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>ပထမဦးဆုံး လွှတ်တင်ပြီးနောက် ဆာဗာမှတ်တမ်းနဲ့ ဂိမ်း settings တွေကို ပြန်ကြည့်ပါ။ Game ရဲ့ Server ဖိုင်တွေမှာ Access ကို Configure လုပ်ပါ။</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ဒီပရိုဖိုင်မှာ ရည်စူးထားတဲ့ ဆာဗာ ကိရိယာကနေ Windows Vengeance Reboot အကောင်အထည်ဖော်နိုင်တဲ့ ကိရိယာကို သုံးပါတယ်။ ဟိုတယ်မဖွင့်ခင် ဆာဗာ settings ကို Review လုပ်ပါ။</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt ကို တည်းဖြတ်ပြီး host မလုပ်ခင် manual.txt ကို ပြန်ကြည့်ပါ။ အလိုအလျောက် Steam အစပျိုးမှု ကြိုတင်သတ်မှတ်ချက်က bots တွေကို ဖွင့်ပေးပါတယ်။</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>တပ်ဆင်ထားတဲ့ serverprefs ဖိုင်တွေကို ကြည့်ပြီး Server Console ထဲက ကမ္ဘာကို ရွေးပါ။ နောက်တစ်ကြိမ် စတင်ရန်အတွက် Server Preferences ကိုပဲ အသုံးပြုပါ။</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix မှာစတင်မလုပ်ခင် ရည်စူးထားတဲ့ ဆာဗာကို သတ်မှတ်ဖို့ ပေးထားတဲ့ WildOmissionServerConfigurator.exe ကိုသုံးပါ။</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>dedicated server window ကိုသုံးပြီး world ကိုရွေးပြီး configure လုပ်ပါ။ မျှဝေမပေးခင် ရွေးချယ်ထားတဲ့ ကမ္ဘာအတွက် ကွန်ရက် settings ကို စစ်ဆေးပါ။</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ဆက်သွယ်မှု အသေးစိတ်ကို မျှဝေတာမတိုင်ခင် Zector7Server ကပေးထားတဲ့ Settings နဲ့ Access Options ကို ပြန်ကြည့်ပါ။</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ဒါက GoldSrc ထုတ်ပြန်ချက်ပါ။ zp\server.cfg ကိုစတင်မလုပ်ခင် ပြန်လည်သုံးသပ်ပြီး zp\maps အောက်မှာ တပ်ဆင်ထားတဲ့ မြေပုံတွေကို အသုံးပြုပါ။</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json ကို ပြန်လည်သုံးသပ်ပါ။ ဂိမ်းနဲ့ Steam မေးမြန်းမှုဆိပ်ကမ်းအတွက် မတူညီတဲ့တန်ဖိုးတွေကို အသုံးပြုပါ။</value></data>
 </root>

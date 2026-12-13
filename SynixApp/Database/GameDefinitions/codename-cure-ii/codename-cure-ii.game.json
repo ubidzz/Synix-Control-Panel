@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 2,
+  "id": "codename-cure-ii",
+  "catalogOrder": 270,
+  "game": "Codename CURE II",
+  "aliases": [],
+  "appId": "3725080",
+  "requiresSteamLogin": false,
+  "executable": "CURE2Server.exe",
+  "downloadUrl": "",
+  "arguments": "-log -port={port} -QueryPort={query}",
+  "rconSyntax": "",
+  "port": 7778,
+  "queryPort": 27016,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "SynixTemplate",
+  "relativeConfigPath": "CURE2\\Saved\\Config\\WindowsServer\\ServerSettings.ini",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "",
+  "needsConfigWarning": false,
+  "warningMessage": "Copy ServerSettingsExample.ini to CURE2\\Saved\\Config\\WindowsServer\\ServerSettings.ini if it does not already exist. Review map rotation, bots and automatic updates there.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "steamAppId": "2810210"
+  },
+  "configuration": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "managedInputs": ["ServerName"],
+    "templates": [
+      {
+        "revision": 1,
+        "relativePath": "CURE2\\Saved\\Config\\WindowsServer\\ServerSettings.ini",
+        "templateFile": "ServerSettings.ini"
+      }
+    ]
+  }
+}

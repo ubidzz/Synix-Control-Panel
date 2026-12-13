@@ -6034,6 +6034,7 @@ Frjálsaðu upp pláss eða veldu annað sparisvæði og prófaðu aftur.</value
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam innritun var aflýst, hafnað eða staðfest uppsetning var ekki hægt að staðfesta.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Skráðu þig inn á Steam með reikning sem á {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Mistök: AppID fannst ekki, engin áskrift eða SteamCMD greindi frá mistökum.</value>
   </data>
@@ -11896,11 +11897,11 @@ Stoppaðu áður en þú breytir skrám sem krefjast endurbyrjunar. Ekki skipta 
 Ef leikmenn geta ekki tekið þátt
 Skoðaðu útgáfu, leiks- / hlaðakerfisútgáfur, nauðsynlegar breytingar og raunverulega höfn/forritun valdu útgáfunnar. Til að komast snemma út skaltu skoða leikskráina fyrir samþykki, rekstrartíma, minni eða háðni mistök.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Notaðu game.mods GUID-upplýsingar í netþjónum JSON. Staðbundin -addons/-addonsDir prófun er sérstakur hýsingartilstand, ekki Steam verkstæði ID uppsetningu.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Krítískur uppsetningur:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Krítískur uppsetningur:
 
 1. Byrjaðu netþjóninn alveg fyrir upphaf, slökktu á honum og settu síðan stillingarnar á netþjóninn!
 
-2. Breyttu "serverConfig_Core.txt" til að stilla valkostum regimentsins, leikleiðum og kennslum stjórnenda.
+2. Breyttu "serverconfig_default.txt" til að stilla valkostum regimentsins, leikleiðum og kennslum stjórnenda.
 
 3. Ríkislega gögn: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix gat ekki fundið efni sem inniheldur "{0}".
@@ -11910,13 +11911,13 @@ Prófaðu styttri setningu eða leitaðu eftir tengdum hugtaki eins og Satisfact
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Í greininni</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Byrjaðu valkostir og ytri skriftir</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ekki krafist</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Krítískur uppsetningur:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Krítískur uppsetningur:
 
-1. Byrjaðu netþjóninn einu sinni til að koma út "Settings.xml", svo slökktu á honum.
+1. Settu upp 64-bit .NET 6 rekstrartímann fyrir CryoFall, kynntu netþjóninum einu sinni og loktu honum.
 
-2. Breyttu XML skjölinu til að sérsniðna leikjaþjónarreglur og verndargildi.
+2. Breyttu "Data\SettingsServer.xml" til að móta netþjóninn og rekstraraðila hans.
 
-3. Ríkislega heimild: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Ríkislega heimild: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Núverandi ástand sem tilkynnt er af vélinni Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Krítískur uppsetningur:
 
@@ -12133,11 +12134,11 @@ Greiningar og dagskrá
 Greiningar lesa nýlega skrá og hrun skýrslur um algeng Java, minni, háðni, höfn, heimur, og tick-tíma vandamál. Engin greind mynstur er ekki sönnun þess að netþjóninn sé heilbrigður. Virkni opnar auðlindaráðstöðuna; Mælingar CPU og RAM eru ekki í staðinn fyrir prófílingu leikstinga.
 
 Schedules opnar fyrirliggjandi endurbyrjun og viðhaldstillingar Synix. Veldu eftirsóknardagana, tímann, leikmann-veiting hegðun, varaupptöku og uppfærslu valkosti, svo endurskoða og vista. Vinnusvæðið skapar ekki annað skipulag eða breytir skipulagi þínu sjálfkrafa.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Krítískur uppsetningur:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Krítískur uppsetningur:
 
-1. Kynntu netþjóninn einu sinni til að búa til "ServerConfig.json", svo slökkva á honum.
+1. Skoðaðu höfn TCP og UDP í "SFS2X\config\server.xml".
 
-2. Uppfæra JSON skrá til að skilgreina klanreglur og eyja tegundir.
+2. Synix byrjar Java netþjóninn með "SFS2X\oor-server.bat".
 
 3. Ríkislega heimild: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Höldum netprófunni í þröngri átt við raunverulega höfnina og forritinu �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kröfur samhæfan Metamod:Source og SourceMod byggingu fyrir þessa netþjónustu útgáfu. Compiled .smx plugins fara í synergy/addons/sourcemod/plugins; Tilheyrandi þýðingar, leikupplýsingar og útbreiðslur varðveita skjalfestar möppur.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Netþjónaviðbætur fyrir Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Framleiðandinn skjalfestir fjölleikara móð stuðning og móð stjórnandi. Build 41 og Build 42 móðir eru ekki skiptast. Mod-tilkynningar, háðstæður, hleðsluskipan og uppsetningin á sérstökum netþjónum skulu samsvara við uppsett byggingu. Endurskoða óstöðugar viðvörur og styðja heiminn áður en breytingar koma.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Krítískur uppsetningur:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Krítískur uppsetningur:
 
 1. Byrjaðu netþjóninn alveg fyrir upphaf, slökktu á honum og settu síðan stillingarnar á netþjóninn!
 
-2. Breyta "Game.ini" til að setja upp reglur á sviði og tryggja aðgengi.
+2. Skoðaðu "DedicatedServerConfig.cfg" og breyttu sjálfgefið lykilorð áður en hýsing.
 
 3. Ríkislega gögn: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Þjónum mótun pakkar</value></data>
@@ -14401,4 +14402,92 @@ Aðeins samþykki ef þetta er notandanafn þitt.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Af fjarlægri aðgengi er ekki færð. Ef þú notar fjarfærslu skaltu tengja nýja tölvuna við reikninginn þinn á manager.synix.info eftir að hafa endurstætt Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Stuðningur við mótun á netþjónum hefur ekki verið staðfest fyrir þessa útgáfu. Skoðaðu fyrirmæli móðunarhöfundar s sérstaka þjónusta áður en þú velur möppu.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod-pakkanir fyrir Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Settu samhæfðar .pak skrár beint í mods möppunni af sérstaka netþjónum. Notaðu einstaka skránafn og geymdu netþjóninn og spilara á samhæfum útgáfum.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Setja upp sambærilegar uppbyggingar Metamod og CounterStrikeSharp undir game/csgo/addons. Fylgdu leiðbeiningum plugin höfundar fyrir afhendingar og server endurbyrjun.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Skipulagspakkar fyrir breytingar á netþjónum</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Veldu forráðaskrá pakkana með --mods-dir og færðu kennitölu á pakkann á --enable-mods. Skoðaðu samhæfni geymslu áður en pakka er virkt.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Verkið Steam byrjar beint AceSquaredDedicated.exe. Skoðaðu eigin stillingar netþjónarinnar áður en þú deilir tengingu.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Fyrsta losun skapar Server Config.ini. Stöðvaðu netþjóninn til að skipta um sendingu og aðgang að stillingum þar. Skoðaðu spilavítuna fyrir aðildarkóða.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Skoðaðu StartServer.bat og settingarnar á netþjónum áður en þú byrjar. Launcherinn hlaðir inn stillingar á netþjónustu útgefanda.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Assetto Corsa EVO. Notaðu útvegaðan netþjónustulöngu til að velja braut, bíla, nettiltökur og sessreglur. Byrjađ og hætt ūess ađ hefja.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Endurskoðun AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Sniðgefið lykilorð, getu og stjórnarmann Steam IDs áður en hýsing.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lestu ábyrgðarleysi með með sérverum áður en þú byrjar. Skoðaðu stillingarnar á netþjónum og geymdu staðsetningu áður en þú boðar leikmönnum.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Notaðu eigin stillingar sérstökuþjónarinnar til að stjórna aðgengi og netverki. Skoðaðu konsonuna fyrir tilkynningarupplýsingar.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Skoðaðu Birthright\Saved\Config\WindowsServer\Game.ini fyrir netþjónustunafn og lýsingu. Þjónninn stjórnar netinn stillingum.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Eftir fyrstu upphaf stöðvaðu netþjóninn og stilltu stjórnendur og stillingar heims í BRICK_2\Saved\BrickServer.json. Skoðaðu SERVER_SETTINGS.txt í sama möppunni.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Gerðu sérstakan netþjónustukort í Brickadia reikningnum þínum. Gefðu það einkalífi og nota sérstakt merki fyrir hvern tilviki.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Afrit ServerSettingsExample.ini til CURE2\Saved\Config\WindowsServer\ServerSettings.ini ef það er ekki til. Skoðaðu snúning kortsins, bot og sjálfvirkar uppfærslur þar.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Þessi prófíll hýsir opinberum CS2 netþjónum. Gefa pláss fyrir alla App 730 niðurhal og búa til sérstakt Steam Game Server Login Token fyrir þetta dæmi. Höldum merkiinu einkalífi.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Settu upp rekstrartímann 64-bit .NET 6 sem CryoFall krefst. Settu Data\SettingsServer.xml upp eftir fyrstu losun.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Settu Node.js upp og skoðaðu start.bat sem gefinn er áður en hún fer af stað. Hann fer npm install og eftir honum npm start og leitar yfir yfirskipunargluggi. Stilla settings.json fyrir hýsinguna.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Skoðaðu sérstökuþjónustukönnun áður en þú býður leikmenn. Vörulaus tengingur notar UDP 7777 og 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Skoðaðu netfangið, svæðið og vistað stillingar áður en hýsing. Breyttu netfangi ef þú hýsir fleiri dæmi.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Skoðaðu Start Dedicated Server.bat og stilla upp aftöku stillingar áður en notað er. Ekki setja trúnaðarupplýsingar um netþjónustu í upphafsgreinar Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Skoðaðu duckoleon_content\config\ConfigTemplate.txt og stillaðu netþjóninn með því að nota sýndu dæmi. Leikurinn stjórnar eigin netinn stillingar.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix notar Synix heiminn í ServerData. Skoðaðu ServerData\appsettings.json og stillingar heimsins í ServerData\Worlds\Synix áður en þú opnar netþjóninn fyrir leikmenn.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Skoðaðu stillingarnar á netþjónum og innbyggða stöðu API sem lýst er í README.md. Staða endpunkturinn notar höfn 3000 sjálfgefið.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix hefst GrappleServer með logging virk. Notaðu notenda stillingar til aðgangs og netverkefni.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam uppsetning byrjar Dropzone á Wetlands. Notaðu veittar netþjónustudokumentation til að skoða leik aðstæður, bot tal og samræmi stillingar.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Skoðaðu ServerConfig.ini áður en þú byrjar. Synix kynnir sér ServerMap með útvegaðri uppfærslu.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Notaðu Configs\server.example.ini sem vísbendingu fyrir leikinn, Steam og fyrirspurnartöfn. Breyttu eigin stillingum netþjónarinnar áður en þú hýsir.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Fyrsta losun skapar server.yaml. Stöðvaðu netþjóninn áður en þú breytir skráinni. Notaðu server.example.yaml sem vísitölu og skoðaðu aðgangarmarkanir og netstillingar.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Gang Beasts. Skoðaðu nafn, höfn, lykilorð og opinber sýnileika í veittum netþjónum umfang áður en hýsing.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Þessi prófíll byrjar GoldSrc netþjóninn með zamnhlmp mod. Skoðaðu stillingarnar á mod og settar kort áður en hýsing.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Industrial Legion. Synix byrjar Warfare4Server með Steam log valkost. Notaðu sérhæfða netþjónusta stillingar til að setja upp aðgang og netið.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Byrjaðu einu sinni, stöðvaðu netþjóninn og breyta InfiniteRails_Data\config.txt. Öll whitelist.txt leyfir öllum að taka þátt.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Þetta hefst á kortinu EpicCity. Skoðaðu hlustunarportinn, leikara takmörkun og netþjóninn áður en þú deilir netþjónum þínum.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Búðu til server-config.json með bundlaða netþjónustustjórnanda eða netþjónustan s --init-config valkost. Skoðaðu stillingu áður en þú byrjar. Ekki setja gögn um gögnum í upphafsargumentum.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Fylgdu uppsetningarleiðbeiningunni undir Setup Instructions og skoðaðu JsonData\ServerInfo.json áður en þú hýsir. Skoðaðu .NET kröfur fyrir Windows byggingu.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Endurskoðun KoA\Saved\Config\WindowsServer\GameExample.ini. Settu sessunarnavnið, vista nafnið og gagnaslög í Game.ini áður en hýsing er gerð.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Legends of Aria Eternal. Settu upp skarpinn þinn í sérstökuþjónustunni. Notaðu losarađ til ađ byrja og stöðva skarpuna.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Skýri server.rp-example.cfg eða server.drift-example.cfg til server.cfg og breyta henni áður en þú byrjar. Þjónninn notar Steam sendingu.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Í DeathMatch fyrirsettinu sem gefið er í notkun er DM-Mars og DedicatedServer2 uppsetningarskráin. Skoðaðu Steam og leikinn fyrir að byrja.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Þessi prófíll krefst samskiptaleiða. Fylgdu README_SERVER.txt fyrir DirectPlay og einföld AllSrv skráning í gagnvirkum standi. Hættu Allegiance Windows fyrst. Synix setur ekki upp eða stjórnar þjónustunni.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Þetta byrjar 4v4 Hunt fyrirsett á Mansion. Endurskoða svæðis- og leikreglur í samræmi við veitt start_server.bat þegar breytingar á kveðjuvali eru gerðar.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Höfuðlaus þjóninn notar höfn frá Dedicated Server.bat sem gefið er upp. Skoðaðu stillingarnar á netþjónum áður en þú hýsir.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix notar Windows framkvæmdaþjóninn í alfa niðurhalinu. Skoðaðu útgáfu netþjónarins og lokiðu öllum nauðsynlegum bakendsetningu áður en hýsing.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Operation Valor. Sniðgefa netþjóninn í gegnum settingarnar sem hann hefur gefið upp. Skoðaðu valið leikleiðslutíma og netasetningar áður en þú leyfir leikmönnum að tengjast.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Endurskoðun SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Sjá Outerstellar_ServerOverrides_Help.txt fyrir styrktar stillingar.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Over The Top: WWI. Skoðaðu ServerInfo.ini og ServerConfiguration.ini í netþjónum. Skipuleggðu netinn og fáðu aðgang að því áður en þú byrjar.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Past Fate. Skoðaðu sérhæfða netþjónustusta stillingar og nettilsetning áður en hýsing. Lögreglan Windows kemur frá Steam þjónarverkinu.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix sendir í gang Windows binary nefnt í StartServer.bat. Endurskoða RemSurvival\Saved\Config\WindowsServer eftir fyrsta hlaupið.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Búið að undirbúa Renown_Combat\Saved\Config\WindowsServer\Engine.ini með útgefandi s sérstaka netþjón EpicOnlineServices stillingar fyrst. Höldum þeim gildum einkalífi. Skoðaðu hvern ljósleiðara og RCON höfn.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Settu x64 .NET 8 upp. Í config.json settu AutoStartWorldName í veröld sem er til eða stilltu AutoCreateAndLoadWorld. Höldum backup áður en heimarnir breytast.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix byrjar höfuðlausn þjónn. Skoðaðu stillingarnar á leiknum áður en þú deilir heimilisfanginu.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Notaðu útvegað server launcher til að stilla upp sessuna og starta netþjóninn. Stöðvaðu sessuna í rakstöfunni áður en hún er lokuð.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Redigera server.cfg áður en byrjað er. Skoðaðu Readme-Server.txt fyrir netþjónustulöngu og skrár undir ServerConfig fyrir leikinn stillingar.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lestu SERVER_HOSTING_AGREEMENT.txt áður en þú hýsir. Sérhæfður netþjónn notar Steam kennitölu þegar hann byrjar.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix byrjar beint á dedicated_server.exe. Skoðaðu þjónustukonsola og leikinn stillingar áður en þú deilir tengingarupplýsingar.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Sjónvarpið byrjar í samfélagsstiði. Skoðaðu gögn game_server_config JSON í Bin.Release.Dedicated fyrir sessuna sem þú ætlar að keyra.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Endurskoða þjónustukönnun og vista staðsetningu eftir fyrstu starfið. Staðfylgjandi staðfestingar eru gerðar fyrir að taka upp gögn sem hafa verið gefin út fyrir uppsetningarskrá.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Skoðaðu serverconfig.txt áður en þú hýsir. Skoðaðu leikinn, skráarsendingu og Steam fyrirspurnarport í þeim skránni.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Fyrsta byrjunin skapar Configs\WorldConfig.ini. Bíddu eftir að upphafið er lokið, stöðva netþjóninn og breyta skráinni áður en þú hýsir.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Starbound. Byrjaðu einu sinni, stoppaðu og endurskoðuðu storage\starbound_server.config. Settu aðgangsafmörkun og spilakonton þar áður en þú deilir netþjónum.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste skapar sjálfgefið heim í fyrstu byrjun. Notaðu tengilinn með staðfestum vottorði frá netþjónustukonsoli. Staðbundnir notendur geta séð tengingar lykilorð ef þú leggur það inn í upphafsvalkostirnar.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat kom með fyrirvara fyrir netþjónustulíf og leiklík. Fylgdu út báðum auglýsingum í netþjónustulinn. Lokaðu glugganum eftir að netþjóninn fer út.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Endurskoðun options.ini í Community-Server-Build. Tækið sem er veitt hlustar á TCP-port 58778. Deildu tengslupplýsingum aðeins við traustir leikmenn.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Skoðaðu heimsstillingar í settings.json áður en byrjað er. Synix heldur upp settingar heimsins þegar þú breytir netfangi, lykilorði, höfn eða leikmannsmörk.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Skipuleggðu svæðið með því að nota veitt þjónustutæki. Skoðaðu aðgangsstillingar og netkröfur áður en deilt er svæðinu.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Byrjađu einu sinni og hætt. Fylgdu SNM2020\Content\Docs\Dedicated-Server-README.txt til að undirbúa Saved\Config\WindowsServer\Game.ini. Settu eiganda Steam kennitölu og nota leyfilegt netþjónnafn.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Veldu geymslu og kort í dedicated_server_config.json áður en þú hýsir. Skoðaðu varnar- og plánetastörfin í dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Skoðaðu stillingarnar á netþjónum og leiðina eftir fyrstu byrjun. Steam verkfæri starfar Windows netþjóninn undir TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Vinstandi sýnileiki er LAN. Skoðaðu server.cfg eftir fyrstu upphaf og stillaðu lykilorð áður en þú leyfir netleikjum.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Hægt er að setja Windows í bundinn og þurfa PowerShell. Skoðaðu README.en.md og stilltu umhverfið áður en þú hýsir. Skrárinn example.env er einungis tilvísun.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix hefur sérstakan netþjón með Steam netþjónum og skrá valkosti. Skoðaðu netþjónustulóginn fyrir tengslupplýsingar.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix hefur TTT mótun í konsólum. Skoðaðu ttt\server.cfg og snúning kortsins áður en hýsing.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Skoðaðu README_server.txt áður en þú hýsir. Umsóknarhöfn = Leikvöllur + 1. Láttu báða frjálsa fyrir hvern tilfinningu.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Skráðu þig inn á Steam með reikning sem á Ultimate Poker. Sniðgefðu borð og aðgangsstillingar í UP Server. Staðfestir tengingarupplýsingar í glugga hennar áður en þú býður leikmenn.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Haldið sömu sparistig og sviði milli endurbyrjun. Endurskoðaðu README fyrir Steam endurskiptanlegar kröfur. Leikferðin er með Steam relé.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Skoðaðu dagskrá netstjóra og stillingar leiks eftir fyrstu starfið. Skipuleggja aðgang í leiknum server skrár.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Þessi prófíll notar Windows Vengeance Reboot framkvæmdastykkið úr sérstökuþjónnartólinu. Skoðaðu stillingarnar á netþjónum áður en þú hýsir.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Breyttu playlist.txt og skoðaðu manual.txt áður en þú hýsir. Vörulaus Steam upphaf fyrirstillingin gerir vélmenni kleift.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Skoðaðu uppsett serverprefs skrár og veldu heiminn í netþjónustunni. Notaðu sömu forsetningar fyrir netþjónustuna í næstu byrjun.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Notaðu WildOmissionServerConfigurator.exe til að stilla sérstökuþjónustunni fyrir að byrja hana í Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Notaðu sérstökuþjónustulinn til að velja og stillta heiminn. Staðfestir neti stillingar fyrir valið heim áður en deilt er með því.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Skoðaðu stillingar og aðgangsaðval sem Zector7Server veitir áður en þú deilir tengslupplýsingum þínum.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Þetta er útgáfa GoldSrc. Skoðaðu zp\server.cfg áður en farið er í gang og notaðu kort sem sett eru upp undir zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Endurskoðun ZSGO\Content\DedicatedServer\ServerConfig.json. Notaðu mismunandi gildi fyrir leikinn og Steam fyrirspurnarport.</value></data>
 </root>

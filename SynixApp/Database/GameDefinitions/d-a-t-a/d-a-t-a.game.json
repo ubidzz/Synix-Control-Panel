@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "d-a-t-a",
   "catalogOrder": 157,
   "game": "D.A.T.A",
   "aliases": [],
   "appId": "965690",
   "requiresSteamLogin": false,
-  "executable": "WindowsServer\\ABYSS421\\Binaries\\Win64\\ABYSS421Server.exe",
+  "executable": "WindowsServer\\ABYSS420\\Binaries\\Win64\\ABYSS420Server.exe",
   "downloadUrl": "",
   "arguments": "?AdminPassword=\"{adminpass}\" -server -log -SteamServerName=\"{ServerName}\" -QueryPort={query} -Port={port} -SteamAppId={steamAppID}",
   "rconSyntax": "",
@@ -37,7 +37,7 @@
   "postInstallActions": [
     {
       "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "WindowsServer\\ABYSS421\\Binaries\\Win64"
+      "targetDirectory": "WindowsServer\\ABYSS420\\Binaries\\Win64"
     }
   ]
 }

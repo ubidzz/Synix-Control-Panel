@@ -23,6 +23,7 @@ using System.Runtime.InteropServices;
 using static Synix_Control_Panel.SynixEngine.Core;
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Localization;
+using Synix_Control_Panel.SynixApp.UI.Hologram;
 
 namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 {
@@ -111,6 +112,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.StyleIconButton(btnSettings, Properties.Resources.gear_icon, Color.FromArgb(200, 200, 200));
 			GridStyler.StyleIconButton(btnHelp, Properties.Resources.help, Color.FromArgb(200, 200, 200));
 			InitializeBusyStatusAnimation();
+			InitializeHologramMode();
 			ApplyServerFilter();
 
 			IntPtr roundedRegionHandle = CreateRoundRectRgn(0, 0, Width, Height, 15, 15);
@@ -129,6 +131,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private void MainGUI_Disposed(object? sender, EventArgs eventArgs)
 		{
+			DisposeHologramMode();
 			LocalizationManager.LanguageChanged -= InterfaceLanguageChanged;
 			ApplicationUiService.LogRequested -= ApplicationLogRequested;
 			ApplicationUiService.GridRefreshRequested -= ApplicationGridRefreshRequested;
@@ -1040,17 +1043,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private async void btnUpdate_Click(object sender, EventArgs e)
 		{
-			if (isInitializing) return;
-			GameServer? selectedServer = GetSelectedServer();
-			if (selectedServer == null) return;
-
-			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "Update"))
-			{
-				AppendLog(lockMsg, Color.Orange);
-				return;
-			}
-
-			await Core.Instance.UpdateServerAndReport(selectedServer, "UPDATE");
+			await RunPanelActionAsync(ServerPanelAction.Update);
 		}
 
 		private async void btnFileValidation_Click(object sender, EventArgs e)
@@ -1084,65 +1077,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private async void btnBackup_Click(object sender, EventArgs e)
 		{
-			GameServer? selectedServer = GetSelectedServer();
-			if (selectedServer == null)
-				return;
-
-			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "Backup"))
-			{
-				AppendLog(lockMsg, Color.Orange);
-				return;
-			}
-
-			ServerBackupPreflight preflight =
-				await Core.Instance.CreateServerBackupPreflightAsync(selectedServer);
-			if (!preflight.Succeeded)
-			{
-				LocalizedMessageBox.Show(
-					this,
-					preflight.Message,
-					LocalizationManager.Get(
-						"Dashboard.Backup.CheckFailed.Title"),
-					MessageBoxButtons.OK,
-					MessageBoxIcon.Error);
-				return;
-			}
-			if (!preflight.HasEnoughSpace)
-			{
-				LocalizedMessageBox.Show(
-					this,
-					LocalizationManager.Get(
-						"Dashboard.Backup.NotEnoughSpace.Body",
-						Core.FormatBytes(preflight.SourceBytes),
-						Core.FormatBytes(preflight.RequiredBytes),
-						Core.FormatBytes(preflight.AvailableBytes),
-						preflight.BackupFolder),
-					LocalizationManager.Get(
-						"Dashboard.Backup.NotEnoughSpace.Title"),
-					MessageBoxButtons.OK,
-					MessageBoxIcon.Warning);
-				return;
-			}
-
-			DialogResult confirmation = LocalizedMessageBox.Show(
-				this,
-				LocalizationManager.Get(
-					"Dashboard.Backup.Confirm.Body",
-					selectedServer.ServerName,
-					preflight.FileCount,
-					Core.FormatBytes(preflight.SourceBytes),
-					Core.FormatBytes(preflight.RequiredBytes),
-					Core.FormatBytes(preflight.AvailableBytes)),
-				LocalizationManager.Get("Dashboard.Backup.Confirm.Title"),
-				MessageBoxButtons.YesNo,
-				MessageBoxIcon.Information,
-				MessageBoxDefaultButton.Button2);
-			if (confirmation == DialogResult.Yes)
-			{
-				if (!await Core.Instance.ExecuteBackup(selectedServer, StartContext.Manual))
-					LocalizedMessageBox.Show(this, LocalizationManager.Get("Backup.Creation.Failed"),
-						LocalizationManager.Get("Backup.Notification.Failed.Title"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
-			}
+			await RunPanelActionAsync(ServerPanelAction.Backup);
 		}
 
 		private async void btnRestoreServerBackup_Click(object sender, EventArgs e)
@@ -1213,49 +1148,12 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private async void btnStart_Click(object sender, EventArgs e)
 		{
-			GameServer? selectedServer = GetSelectedServer();
-			if (selectedServer == null) return;
-
-			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "Start"))
-			{
-				AppendLog(lockMsg, Color.Orange);
-				return;
-			}
-			if (selectedServer.Status == StatusManager.GetStatus(ServerState.Stopped))
-			{
-				await Core.Instance.ExecuteStartSequence(selectedServer);
-			}
+			await RunPanelActionAsync(ServerPanelAction.Start);
 		}
 
 		private async void btnStop_Click(object sender, EventArgs e)
 		{
-			GameServer? selectedServer = GetSelectedServer();
-			if (selectedServer == null) return;
-
-			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "Stop"))
-			{
-				AppendLog(lockMsg, Color.Orange);
-				return;
-			}
-			if (selectedServer.Status == StatusManager.GetStatus(ServerState.Running))
-			{
-				try
-				{
-					await Core.Instance.StopServerAndReport(selectedServer);
-				}
-				catch (Exception ex)
-				{
-
-					AppendLocalizedLog(
-						"Dashboard.Activity.StopError",
-						Color.Red,
-						arguments:
-						[
-							selectedServer.ServerName,
-							ex.Message
-						]);
-				}
-			}
+			await RunPanelActionAsync(ServerPanelAction.Stop);
 		}
 
 		private void btnOpenConfig_Click(object sender, EventArgs e)
@@ -1513,35 +1411,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private async void btnRestart_Click(object sender, EventArgs e)
 		{
-			GameServer? selectedServer = GetSelectedServer();
-			if (selectedServer == null) return;
-			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "Restart"))
-			{
-				AppendLog(lockMsg, Color.Orange);
-				return;
-			}
-			if (selectedServer.Status == StatusManager.GetStatus(ServerState.Running))
-			{
-				try
-				{
-					await Core.Instance.ExecuteStartSequence(selectedServer, "RESTART");
-				}
-				catch (Exception ex)
-				{
-					AppendLocalizedLog(
-						"Dashboard.Activity.RestartError",
-						Color.Red,
-						arguments:
-						[
-							selectedServer.ServerName,
-							ex.Message
-						]);
-					PlainEnglishErrorDialog.ShowError(
-						this,
-						LocalizationManager.Get("Dashboard.ErrorAction.RestartServer"),
-						ex.Message);
-				}
-			}
+			await RunPanelActionAsync(ServerPanelAction.Restart);
 		}
 
 		private void dataGridView1_CellDoubleClick(object sender, DataGridViewCellEventArgs e)

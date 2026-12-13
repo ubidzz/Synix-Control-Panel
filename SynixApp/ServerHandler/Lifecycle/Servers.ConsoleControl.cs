@@ -10,6 +10,7 @@
 //    rebrand, or sell this code or derivative works without written consent.
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
+using Microsoft.Win32.SafeHandles;
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixEngine;
@@ -69,9 +70,14 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		[DllImport("kernel32.dll", SetLastError = true)]
 		private static extern IntPtr GetStdHandle(int standardHandle);
 
+		[DllImport("kernel32.dll", EntryPoint = "CreateFileW", CharSet = CharSet.Unicode, SetLastError = true)]
+		private static extern SafeFileHandle OpenConsoleInput(
+			string fileName, uint desiredAccess, uint shareMode, IntPtr securityAttributes,
+			uint creationDisposition, uint flags, IntPtr template);
+
 		[DllImport("kernel32.dll", EntryPoint = "WriteConsoleInputW", CharSet = CharSet.Unicode, SetLastError = true)]
 		private static extern bool WriteConsoleInput(
-			IntPtr consoleInput,
+			SafeFileHandle consoleInput,
 			InputRecord[] buffer,
 			uint numberOfEvents,
 			out uint numberOfEventsWritten);
@@ -166,18 +172,20 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		private static async Task<bool> TryWriteConsoleCommand(int targetPid, string command)
 		{
 			await _consoleLock.WaitAsync();
-			bool attached = false;
 
 			try
 			{
-				attached = AttachConsole((uint)targetPid);
-				if (!attached)
+				using ConsoleAttachment? attachment = ConsoleAttachment.TryAttach(targetPid);
+				if (attachment == null)
 				{
 					return false;
 				}
 
-				IntPtr inputHandle = GetStdHandle(STD_INPUT_HANDLE);
-				if (inputHandle == IntPtr.Zero || inputHandle == InvalidHandleValue)
+				// A redirected Synix stdin can survive AttachConsole. Open the
+				// attached console explicitly instead of writing to that stream.
+				using SafeFileHandle inputHandle = OpenConsoleInput(
+					"CONIN$", 0xC0000000, 3, IntPtr.Zero, 3, 0, IntPtr.Zero);
+				if (inputHandle.IsInvalid)
 				{
 					return false;
 				}
@@ -194,11 +202,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 			finally
 			{
-				if (attached)
-				{
-					FreeConsole();
-				}
-
 				_consoleLock.Release();
 			}
 		}
@@ -239,18 +242,18 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		private static async Task<bool> TrySendConsoleShutdownSignal(int targetPid, GameServer server)
 		{
 			await _consoleLock.WaitAsync();
-			bool attached = false;
 			bool ignoreHandlerInstalled = false;
 
 			try
 			{
-				attached = AttachConsole((uint)targetPid);
-				if (!attached)
+				using ConsoleAttachment? attachment = ConsoleAttachment.TryAttach(targetPid);
+				if (attachment == null)
 				{
 					return false;
 				}
 
 				ignoreHandlerInstalled = SetConsoleCtrlHandler(null, true);
+				if (!ignoreHandlerInstalled) return false;
 				bool signalSent = GenerateConsoleCtrlEvent(CTRL_C_EVENT, 0);
 
 				TryWriteRedirectedInput(server, "Y");
@@ -260,11 +263,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 			finally
 			{
-				if (attached)
-				{
-					FreeConsole();
-				}
-
 				if (ignoreHandlerInstalled)
 				{
 					SetConsoleCtrlHandler(null, false);

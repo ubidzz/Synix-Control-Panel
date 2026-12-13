@@ -704,11 +704,11 @@ A fájl visszavonása nem vonja vissza a szerver indítása után végrehajtott 
 Ha a játékosok nem tudnak csatlakozni
 Ellenőrizd a kiadást, a játék/betöltő verzióját, a szükséges módokat, és a kiválasztott kiadás aktuális portját/protokollját. A korai kilépéshez ellenőrizze a játéknaplót, hogy nincsenek-e benne megállapodás, futásidő, memória vagy függőségi hibák.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Használja a game.mods GUID bejegyzéseket a JSON kiszolgálón. A helyi -addons/-addonsDir tesztelés különálló üzemeltetési mód, nem a Steam Workshop azonosítójú telepítés.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kritikus beállítás szükséges:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kritikus beállítás szükséges:
 
 1. Indítsa el a szervert teljesen az első indításhoz, állítsa le, majd konfigurálja a szerver beállításait!
 
-2. Módosítsa a &apos;serverConfig_Core.txt&apos; fájlt az ezred beállításainak, játékmódjainak és adminisztrátori azonosítóinak módosításához.
+2. Módosítsa a 'serverconfig_default.txt' fájlt az ezred beállításainak, játékmódjainak és adminisztrátori azonosítóinak módosításához.
 
 3. Hivatalos dokumentáció: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix nem talált &quot;{0}&quot; szöveget tartalmazó témát.
@@ -718,13 +718,13 @@ Próbáljon rövidebb kifejezést használni, vagy keressen egy kapcsolódó kif
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>CIKK</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Indítási beállítások és külső parancsfájlok</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Nem kötelező</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kritikus beállítás szükséges:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kritikus beállítás szükséges:
 
-1. Inicializáljuk a szervert egyszer, hogy a &apos;Settings.xml&apos; kimenetet kapjuk, majd állítsuk le.
+1. Beállítsd a 64-bit .NET 6 futási időt a CryoFall-ra, indítsd meg egyszer a szervert, majd kapcsold le.
 
-2. Szerkessze a XML dokumentumot a játékszerver szabályainak és védelmi értékeinek testreszabásához.
+2. A "Data\SettingsServer.xml" szerver és üzemben tartó konfigurációja.
 
-3. Hivatalos dokumentáció: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Hivatalos dokumentáció: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>A Synix motor által jelentett aktuális állapot</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kritikus beállítás szükséges:
 
@@ -941,11 +941,11 @@ DIAGNOSZTIKA ÉS ÜTEMTERVEK
 A diagnosztika beolvassa a legutóbbi naplókat és összeomlási jelentéseket a gyakori Java, memória, függőség, port, világ és tick-time problémákra. Nem észlelt mintázat nem bizonyítja, hogy a szerver egészséges. A Teljesítmény megnyitja az erőforrás-figyelő eszközt; a CPU és a RAM mérések nem helyettesítik a játéktick profilalkotást.
 
 A Ütemezések megnyitja a Synix meglévő újraindítási és karbantartási beállításait. Válassza ki a kívánt napokat, időt, játékos-várakozási viselkedést, biztonsági mentést és frissítési beállításokat, majd ellenőrizze és mentse. A munkaterület nem hoz létre második ütemezőt, és nem módosítja automatikusan az ütemezést.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kritikus beállítás szükséges:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kritikus beállítás szükséges:
 
-1. Futtassa a szervert egyszer a &apos;ServerConfig.json&apos; létrehozásához, majd állítsa le.
+1. Ellenőrizze a TCP és a UDP-es kikötőket a "SFS2X\config\server.xml"-ben.
 
-2. Frissítsd a JSON fájlt a klánok szabályainak és szigettípusainak meghatározásához.
+2. A Synix a Java-es szervert "SFS2X\oor-server.bat" útján indítja.
 
 3. Hivatalos dokumentáció: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -1663,11 +1663,11 @@ A hálózati teszteket szűken a játék valódi portjára és protokolljára ko
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Ehhez a kiszolgálói verzióhoz kompatibilis Metamod:Source és SourceMod build szükséges. A lefordított.smx bővítmények a synergy/addons/sourcemod/plugins mappába kerülnek; a kísérő fordítások, játékadatok és bővítmények megtartják a dokumentált mappáikat.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader szerver módok</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>A fejlesztő dokumentálja a többjátékos mod támogatást és egy mod menedzsert. A Build 41 és a Build 42 modok nem cserélhetők fel egymással; a mod azonosítóknak, függőségeknek, betöltési sorrendnek és a dedikált szerver beállításnak meg kell egyeznie a telepített buildtel. Tekintse át az unstable-build figyelmeztetéseket, és készítsen biztonsági másolatot a világról a változások előtt.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kritikus beállítás szükséges:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kritikus beállítás szükséges:
 
 1. Indítsa el a szervert teljesen az első indításhoz, állítsa le, majd konfigurálja a szerver beállításait!
 
-2. Módosítsa a „Game.ini” értéket az ágazati szabályok és a biztonságos hozzáférés-vezérlés beállításához.
+2. Tekintse át a "DedicatedServerConfig.cfg"-t, és változtassa meg az alapértelmezett jelszót, mielőtt megteszi.
 
 3. Hivatalos dokumentáció: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Szerver mod csomagok</value></data>
@@ -4079,6 +4079,7 @@ A kiadás előtt építse újra a Synix-es verziót, és futtassa a beépített 
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>No Java telepítve</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>A Steam fióknév szükséges ehhez a játékhoz.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Jelentkezzen be a Steambe azzal a fiókkal, amelyhez a(z) {0} tartozik.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Hiba: AppID nem található, nincs előfizetés, vagy SteamCMD jelentett hibát.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam A fiók engedélyezését visszavonták, elutasították, vagy nem lehetett befejezni.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD Failure (kód: {0})</value></data>
@@ -6924,4 +6925,92 @@ Csak akkor hagyd jóvá, ha ez a te felhasználóneved.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>A távoli hozzáféréshez tartozó párosítás nem kerül át. Ha távoli hozzáférést használ, a Synix visszaállítása után párosítsa az új számítógépet a fiókjával a manager.synix.info oldalon.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>A szervermodusok támogatását nem ellenőrizték a jelen verzió esetében. Ellenőrizze a mod szerzőjének dedikált szerver utasításait, mielőtt egy mappát választaná.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound-es modcsomagok</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Tegye a kompatibilis .pak fájlokat közvetlenül a dedikált szerver mods mappájába. Használjon egyedi fájlnevet, és tartsa a szervert és a játékosokat kompatibilis verziókon.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>A Metamod és a CounterStrikeSharp kompatibilis felépítéseinek telepítése a game/csgo/addons alatt. Kövesse a plugin szerzői utasításokat a függőségek és a szerver újraindításához.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server módosítási csomagok</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Válassza ki a csomagolási mappák --mods-dir-es anyagi könyvtárát, és adja át a csomagjelző azonosítóit a --enable-mods-ra. Ellenőrizze a tárolás kompatibilitását a csomagolás engedélyezése előtt.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>A Steam eszköz közvetlenül AceSquaredDedicated.exe-t indítja. Ellenőrizze a szerver saját beállításait, mielőtt megosztja a kapcsolatot.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Az első rakéta Server Config.ini-et hoz létre. Állítsa meg a szervert, hogy megváltoztassa a relais beállításait. Ellenőrizze a konzolon a csatlakozási kódját.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ellenőrizze a megadott StartServer.bat-ot és a szerver beállításait, mielőtt elkezdi. Az indító feltölti a kiadó online szolgáltatási beállításait.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Assetto Corsa EVO-es számlával. Használja a szolgáltatott szerver-kibocsátót a pályák, autók, hálózati beállítások és a sessziós szabályok kiválasztásához. Kezdjük és állítsuk meg a műsorokat a kivetítőben.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini felülvizsgálat. A tárolás előtt beállítsa a jelszót, a kapacitást és az adminisztrátor Steam-es azonosítóját.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Olvassa el a szerverfájlokhoz tartozó felelősségmentességet, mielőtt elkezdené. Tekintse át a szerver beállításait és mentse meg a helyszínt, mielőtt meghívná a játékosokat.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Használja a dedikált szerver saját beállításait a hozzáférés és a hálózatépítés ellenőrzésére. Ellenőrizze a konzolját a kapcsolat részleteiért.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Ellenőrizze a Birthright\Saved\Config\WindowsServer\Game.ini-ot a szerver neve és leírása érdekében. A szerver kezel a hálózati beállításait.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Az első indulás után állítsa le a szervert, és állítsa be az adminisztrátorokat és a világ beállításait BRICK_2\Saved\BrickServer.json-ben. Átnézzük a SERVER_SETTINGS.txt-et ugyanabban a mappában.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generálj egy dedikált szerver tárolási jelzőt a Brickadia fiókodban. Tartsd magán és használj külön jelzőt minden esetben.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini-től CURE2\Saved\Config\WindowsServer\ServerSettings.ini-ig való másolat, ha már nem létezik. Tekintse meg a térképforgalmat, a botokat és az automatikus frissítéseket.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Ez a profil egy nyilvános CS2-es szervert tárol. Adjon helyet a teljes App 730 letöltéshez, és hozzon létre egy külön Steam Game Server Login Token-ot erre az esetre. Tartsd magán a jelzőt.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>A CryoFall által megkövetelt 64-bit .NET 6 futási idő telepítése. Az első indulás után konfigurálja a Data\SettingsServer.xml-et.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>A Node.js felszerelése és a szállított start.bat felszerelését megelőzően átvizsgálása. A npm install követve a npm start és nyitott egy parancs ablak a kijárat. A settings.json-as beállítása a szállítás előtt.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ellenőrizze a dedikált szerver konfigurációját, mielőtt meghívja a játékosokat. Az alapértelmezett csatlakozás UDP 7777 és 7778 használatával működik.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Ellenőrizze a szerver azonosítóját, a régiót és a mentett beállításokat a hosting előtt. A szerver azonosítóját módosítsa, ha több példányt foglalt.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Tekintse át a szállított Start Dedicated Server.bat-ot, és konfigurálja beindítási beállításait a használat előtt. A Synix-es indítási érvelésekbe ne tegyük be az online szolgáltatási hitelesítési adatokat.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Tekintse meg a duckoleon_content\config\ConfigTemplate.txt-ot és konfigurálja a szervert a megadott példa alapján. A játék saját hálózati beállításait kezel.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>A Synix a Synix-as világot használja a ServerData-ben. Ellenőrizd a ServerData\appsettings.json-et és a világ beállításait a ServerData\Worlds\Synix-ban, mielőtt megnyitod a szervert a játékosoknak.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Tekintse át a README.md-ban leírt szerver beállításait és a API beépített állapotát. A status végpont alapértelmezett módon 3000 portot használ.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>A Synix a GrappleServer-as adatot kezdeti, ha a lejárás engedélyezett. Használja a szerver beállításait a hozzáféréshez és a hálózatépítéshez.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>A Steam előre beállítása Dropzone-re Wetlands-re kezdődik. Használja a szolgáltatott szerver dokumentációját a játékmód, a botok számának és a beilleszkedési beállítások áttekintéséhez.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Ellenőrizze a ServerConfig.ini-ot, mielőtt elkezdjük. A Synix elindítja a speciális ServerMap-t a megadott konfigurációval.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Használd a Configs\server.example.ini-et a játékhoz, a Steam-et és a kérdési portokat. Szervezze meg a saját szerver beállításait a hosting előtt.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Az első rakéta server.yaml-et hoz létre. Állítsa le a szervert, mielőtt szerkesztné a fájlt. Referenciaként használja a server.example.yaml-ot, és vizsgálja át a hozzáférési korlátozásokat és a hálózati beállítást.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Gang Beasts-es számlával. A szállított szerver csomagban a név, port, jelszó és a nyilvános láthatóság felülvizsgálása a szállítás előtt.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ez a profil a GoldSrc-es szervert indítja a zamnhlmp modrel. Ellenőrizze a mod beállításait és a telepített térképeket a hosting előtt.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Industrial Legion-es számlával. Synix kezdődik Warfare4Server a Steam log opcióval. Használja a dedikált szerver beállításait a hozzáférés és a hálózatépítés konfigurálására.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Kezdje meg egyszer, állítsa le a szervert, aztán szerkesztse InfiniteRails_Data\config.txt. Egy üres whitelist.txt lehetővé teszi, hogy mindenki csatlakozzon.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Itt kezdődik a EpicCity-es térkép. Ellenőrizze a hallgatási kikötőt, a játékos határát és a szerver nevét, mielőtt megosztja a szerverét.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Készítsen server-config.json-ot a csomagolt szerverkezelővel vagy a szerver s --init-config-as lehetőséggel. Átnézze a konfigurációt, mielőtt elkezdi. Ne adja fel a tárolószolgálati hitelesítési adatokat a beindítási érvekbe.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Kövesse a Setup Instructions alá tartozó telepítési útmutatót, és vizsgálja át a JsonData\ServerInfo.json-ot a szállítás előtt. Ellenőrizze a .NET-es követelményeket a Windows-as építéshez.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini felülvizsgálat. Az ülési név, a név és a magánjelszó Game.ini-ban mentse be a hosting előtt.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Legends of Aria Eternal-es számlával. Konfiguráld meg a töredéket a dedikált szerver-kibocsátóban. Használd a rakétát, hogy megkezdd és megállítsd a töredéket.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopírozza a server.rp-example.cfg vagy a server.drift-example.cfg-ot a server.cfg-re, és írd be, mielőtt elkezded. A szerver a Steam-es relát használja.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>A megadott DeathMatch előre beállítása a DM-Mars és a DedicatedServer2 konfigurációs könyvtárat használja. Ellenőrizd a Steam-et és a játékot, mielőtt elkezded.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ez a profil interaktív módot igényel. A DirectPlay-as és az interaktív módban történő egyszeri AllSrv-es regisztráció esetén kövesse a README_SERVER.txt-ot. Először állítson le a Allegiance Windows szolgáltatást. Synix nem telepíti vagy kezelheti a szolgáltatást.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ez az 4v4 Hunt előkészülését indítja a Mansion-ra. A regionális és a játék szabályait a megadott start_server.bat ellen kell felülvizsgálni a kiindulási lehetőségek módosításakor.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>A fej nélküli szerver alapértelmezve használja a megadott Dedicated Server.bat portot. Ellenőrizze a szerver beállításait a tárolás előtt.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>A Synix az alfa letöltésben használja a Windows-es szerver futtathatóját. Átnézze a szerver kimenetelét, és készítsen el a szükséges háttérbeállítást a tárolás előtt.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Operation Valor-es számlával. A szervert a megadott beállításokon keresztül konfigurálja. Tekintse át a kiválasztott játékmódot és a hálózati beállításokat, mielőtt a játékosok csatlakozhatnak.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini felülvizsgálat. A támogatott beállításokra lásd Outerstellar_ServerOverrides_Help.txt.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Over The Top: WWI-es számlával. Tekintse át a ServerInfo.ini és a ServerConfiguration.ini-ot a szerver fájlokban. Beállítsa a hálózati beállításokat, és lépjen be oda, mielőtt elkezdené.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Past Fate-es számlával. Ellenőrizze a dedikált szerver beállításait és a hálózati konfigurációt a hosting előtt. A Windows-es parancs a Steam-es szervereszközből származik.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>A Synix a StartServer.bat-ben nevezett Windows binárisat indítja. Az első futás után vizsgálja meg a RemSurvival\Saved\Config\WindowsServer-et.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Először készítsd fel a Renown_Combat\Saved\Config\WindowsServer\Engine.ini-ot a kiadók dedikált EpicOnlineServices-es szerver beállításaival. Tartsa titokban ezeket az értékeket. Ellenőrizze a külön jelzőt és a RCON-es kikötőket.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Állítsd be a x64 .NET 8 futási időt. A config.json-ben a AutoStartWorldName-ot egy meglévő világra állítsuk be, vagy konfiguráljuk a AutoCreateAndLoadWorld-et. Tartsuk meg egy támasztót, mielőtt megváltozik a világ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix indítja a fej nélküli szervert. Ellenőrizd a játék beállításait, mielőtt megosztod a címét.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Használja a szolgáltatott szerver-kibocsátót a sessziót és indítsa a szervert. Állítsd le az ülést a rakétabe, mielőtt lezárod.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>A server.cfg-as szerkesztés a kezdés előtt. Tekintse át a Readme-Server.txt-et a szerver-korlátokra és a ServerConfig-as fájlokat a játék beállításaihoz.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Olvasd el a SERVER_HOSTING_AGREEMENT.txt-ot, mielőtt megtartod. A dedikált szerver az alapjáték Steam ID-t használja, amikor elkezdődik.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>A Synix egyenesen dedicated_server.exe-ot indítja. Ellenőrizze a szerverkonzol és a játék beállításait, mielőtt megosztja a kapcsolat adatait.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>A szerver a közösségi módban indul. Tekintse át a game_server_config JSON fájlokat a Bin.Release.Dedicated-ben a tervezett üléshez.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Ellenőrizd a szerver konfigurációt és mentse meg a helyszínt az első indítás után. A külső tárolási adatokat külön kell biztonsági menteni, ha a telepítési címlapon kívül található.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Átnézze a serverconfig.txt-as tartományt, mielőtt megtartja. Ellenőrizze a játékot, a fájlátviteli és a Steam-es kérdési portot a fájlban.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Az első indulás Configs\WorldConfig.ini-et hoz létre. Várjuk, hogy befejezzék a beindításokat, leállítsuk a szervert, és szerkesztjük a fájlt, mielőtt megtartjuk.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Starbound-es számlával. Kezdje egyszer, álljon meg, aztán nézze át a storage\starbound_server.config-et. Beállítsa a hozzáférési korlátozásokat és a játékos fiókokat a szerver megosztása előtt.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>A Starwaste alapértelmezett világot teremt az első induláson. Használd a csatlakozási linket a szerverkonzolhoz tartozó bejegyzett tanúsítványhoz. A helyi felhasználók láthatják a csatlakozási jelszót, ha a beindítási lehetőségek között szerepel.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>A launch.bat szolgáltatott üzeneteket a szerver és a játék módja számára. Töltse be mindkét kérdést a szerver ablakban. Zárd be az ablakot, ha a szerver kimegy.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>A options.ini-es felülvizsgálat Community-Server-Build-ben. A szolgáltatott szerver a TCP port 58778-on hallgat. Csak megbízható játékosokkal vegye fel a kapcsolatot.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Átnézzük a settings.json-es világ beállításait, mielőtt elkezdenénk. Synix megtartja a beállított világ beállításait, ha a szerver nevét, jelszót, kikötőt vagy a játékos határát változtatja.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>A szolgáltatott szervereszközök segítségével konfigurálja a zónát. A zóna megosztása előtt áttekintse a hozzáférési beállításokat és a hálózati követelményeket.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Kezdj egyszer, aztán állj meg. A Saved\Config\WindowsServer\Game.ini-es felkészítéshez SNM2020\Content\Docs\Dedicated-Server-README.txt-ot kövessük. Beállítsa a Steam tulajdonos azonosítóját, és használjon egy engedélyezett szerver nevet.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Válasszon egy mentőhelyet és térképet a dedicated_server_config.json-ben, mielőtt megtartja. Ellenőrizd a biztonsági és bolygó beállításait a dedicated_server_attributes.txt-ben.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Ellenőrizd a szerver beállításait és útvonalat az első indulás után. A Steam eszköze a Windows-es szervert indítja a TheBus\Binaries\Win64 alatt.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Az alapértelmezett láthatóság LAN. Ellenőrizd a server.cfg-ot az első indítás után, és állítsd be a jelszót, mielőtt engedélyeznéd az internetes lejátszókat.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>A csomagolt Windows-es rakéta PowerShell-et igényel. Tekintse át a README.en.md-ot és konfigurálja a környezetet a hostelés előtt. A example.env fájl csak hivatkozás.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>A Synix a Steam szerverrel és a napló opciókkal indítja a dedikált szervert. Átnézze a szerver naplóját a kapcsolat adataira.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>A Synix indítja a TTT modot a konzol módban. Ellenőrizd a ttt\server.cfg-et és a térkép forgását, mielőtt megtartod.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Ellenőrizze a README_server.txt-ot, mielőtt megtartja. Lekérdezési port = Játékport + 1. Mindkettőt szabaduljon meg minden esetben.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Jelentkezzen be a Steam-ra egy Ultimate Poker-es számlával. A táblázat és a hozzáférési beállítások beállítása UP Server-ben. Ellenőrizze a csatlakozási adatokat az ablakban, mielőtt meghívja a játékosokat.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>A visszaindítások között tartsa meg ugyanazt a mentési utat és a forgatókönyvet. A Steam-es átruházható követelmények tekintetében felülvizsgálja a megadott README-t. A játék forgalma Steam-as relével működik.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Tekintse át a szerver naplóját és a játék beállításait az első indítás után. A játék szerverfájlokhoz jusson be.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ez a profil a Windows Vengeance Reboot végrehajthatóját használja a dedikált szerver eszköztől. Ellenőrizze a szerver beállításait a hostelés előtt.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>A playlist.txt-ot szerkesztjük és átnézzük a manual.txt-ot, mielőtt megtartjuk. Az alapértelmezett Steam-es indulási előre beállítása lehetővé teszi a botokat.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Tekintse át a telepített serverprefs fájlokat, és válassza ki a világot a szerverkonzolban. Használja ugyanazokat a szerver preferenciákat a későbbi kezdésekre.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Használja a megadott WildOmissionServerConfigurator.exe-ot a dedikált szerver konfigurálására a Synix-es beindítás előtt.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Használd a dedikált szerver ablakot egy világ kiválasztásához és konfigurálásához. Ellenőrizze a kiválasztott világ hálózati beállításait, mielőtt megosztja.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Ellenőrizze a Zector7Server által megadott beállítások és hozzáférési lehetőségeket, mielőtt megosztaná a kapcsolat adatait.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ez a GoldSrc-es kiadás. A zp\maps alatt felszerelt térképek használatával a zp\server.cfg-es irányelvet meg kell vizsgálni a kezdés előtt.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json felülvizsgálat. Használja a játék és a Steam-es kérdőív különböző értékeket.</value></data>
 </root>

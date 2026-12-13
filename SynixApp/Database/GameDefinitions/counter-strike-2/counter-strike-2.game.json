@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "counter-strike-2",
+  "catalogOrder": 250,
+  "game": "Counter-Strike 2",
+  "aliases": [
+    "CS2"
+  ],
+  "appId": "730",
+  "requiresSteamLogin": false,
+  "executable": "game\\bin\\win64\\cs2.exe",
+  "downloadUrl": "",
+  "arguments": "-dedicated -console -usercon -port {port} +map {map} +hostname \"{ServerName}\" +sv_password \"{pass}\" +sv_setsteamaccount \"{auth_token}\"",
+  "rconSyntax": "",
+  "port": 27015,
+  "queryPort": 0,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [
+    "de_dust2",
+    "de_mirage",
+    "de_inferno"
+  ],
+  "gameModes": [],
+  "configFileCreation": "LaunchArgumentsOnly",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "",
+  "needsConfigWarning": true,
+  "warningMessage": "This profile hosts a public CS2 server. Allow space for the full App 730 download and create a separate Steam Game Server Login Token for this instance. Keep the token private.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "requiresAuthenticationToken": true,
+  "authenticationTokenLabel": "Steam Game Server Login Token (App 730)",
+  "authenticationTokenHelpUrl": "https://steamcommunity.com/dev/managegameservers",
+  "launchBehavior": {
+    "allowLaunchFileExport": false,
+    "useInstallDirectory": true
+  }
+}

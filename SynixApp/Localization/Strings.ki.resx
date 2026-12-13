@@ -6034,6 +6034,7 @@ Hũra handũ kana ũthuure handũ hangĩ ha kũhonokia, na ũgerie rĩngĩ.</val
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Gũthondekwo kwa Steam kwarĩ kũrigitwo, gũkarekererio, kana gwĩthondekwo kwa ũritũ gũtingĩahotire gwĩkwo.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Error: AppID ndironeka, gũtirĩ mũhothi, kana SteamCMD nĩ yambĩrĩirie kũhĩtia.</value>
   </data>
@@ -11896,11 +11897,11 @@ Hũra mbere ya kũgarũrĩra faili iria ciabataraga gũcokererio. Ndũgathũkie 
 ŨRĨA ANDŨ Matingĩingĩingĩra
 Rora mũhiano, macini cia gũcokia macini/maũndũ ma gũcokia macini, macini iria ciabataranĩtie, na kĩhumo/kĩhumo kĩa macini ĩrĩa ĩthuurĩtwo. Nĩgetha ũthiĩ na mbere gũtua itua rĩu-rĩ, rora mũtaratara-inĩ wa gũthondeka macini nĩguo wone kana nĩ kũrĩ mahĩtia megiĩ ũrũmwe wa macini, ihinda rĩa gũtwarithia macini, kĩririkano, kana ũritũ.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Hũthĩra ũhoro wa game.mods GUID thĩinĩ wa server ya JSON. Kũgerekania na local -addons/-addonsDir nĩ mũtaratara wa kũnyiita ũgeni, ti kũhingia ID ya Steam Workshop.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
 
 1. Ambĩrĩria wĩra wa kũhingia mũruti wa wĩra na njĩra ya kĩambĩrĩria, ũhinge mũruti ũcio, na thutha ũcio ũthondeke mĩbango ya mũruti wa wĩra!
 
-2. Hũthĩra 'serverConfig_Core.txt' kũhingia mĩbango ya mũingĩ, mĩbango ya gũcũrania, na marũa ma ũtongoria.
+2. Hũthĩra 'serverconfig_default.txt' kũhingia mĩbango ya mũingĩ, mĩbango ya gũcũrania, na marũa ma ũtongoria.
 
 3. Maũndũ marĩa maronekaga hatarĩ nganja: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ndũngĩahotire kuona kĩongo "{0}".
@@ -11910,13 +11911,13 @@ Geria ciugo nini kana ũthuthurie ciugo ta Satisfactory, token, Minecraft, impor
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>GĨCUNJĨ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Gũthondekithia Mĩeke ya Gũthuura na Maandĩko ma Gũtwarithia</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Gũtiagĩrĩirũo</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
 
-1. Twaria mũruti wa wĩra rĩmwe nĩguo ũrute 'Settings.xml', na thutha ũcio ũmĩniine.
+1. Rũmĩrĩra mũtaratara wa 64-bit .NET 6 wa CryoFall, wambĩrĩria wĩra wa server o rĩmwe, na ũmĩniine.
 
-2. Athondekage ndũmĩrĩri ya XML nĩguo ũhote kũmenyeria mawatho ma mũbira na ithimi cia ũgitĩri.
+2. Rũngarũ 'Data\SettingsServer.xml' nĩguo ũmenye mũtungatĩri na arĩa maarũgamĩrĩire.
 
-3. Maũndũ marĩa maronekaga hatarĩ nganja: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Maũndũ marĩa maronekaga hatarĩ nganja: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Ũhoro wa mahinda maya ũrĩa ũheanĩtwo nĩ injini ya Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
 
@@ -12133,11 +12134,11 @@ GĨCUNJĨ GĨA KŨRUTANIA THĨNA NA GĨCUNJĨ GĨKŨRUTANA
 Gũtuĩria nĩ gũthomaga ngathĩti ya ica ikuhĩ na riboti cia mũtaratara wa macini cia macini cia Java, meciria, ũritũ, gĩcukĩro, thĩ, na mathĩna marĩa makoragwo kuo hĩndĩ ya macini. Gũtirĩ mũtaratara o na ũmwe wonekaga ũtarĩ ũira wa atĩ seva ĩyo nĩ ĩrĩ ũgima mwega. Ũkinyanĩru nĩ ũhingũraga mũrori wa indo; Mĩikaro ya CPU na RAM ti mĩikarĩre ya gũthondeka mũtaratara wa macini.
 
 Mĩtaratara nĩ ĩhingũragia mĩtaratara ya kũambĩrĩria rĩngĩ na kũmenyeria ya Synix. Thuura matukũ marĩa ũrenda, ihinda, mĩtugo ya kũririkana mũrori, macokio, na maũndũ ma gũcokia macokio, na thutha ũcio ũthuthurie na ũige. Wĩra wa wĩra ndũngĩthondeka mũtaratara wa kerĩ kana ũgarũre mũtaratara waku na ihenya.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
 
-1. Rũmia server ĩmwe nĩguo ũrute 'ServerConfig.json', na ũmĩniine.
+1. Thuthuria ithuko cia TCP na UDP thĩinĩ wa 'SFS2X\config\server.xml'.
 
-2. Nĩguo ũmenye mawatho ma mĩhĩrĩga na mĩthemba ya gĩcigĩrĩra, hũra mbica ya JSON.
+2. Synix nĩ yambĩrĩirie wĩra wa kũruta wĩra wa Java kũgerera 'SFS2X\oor-server.bat'.
 
 3. Maũndũ marĩa maronekaga hatarĩ nganja: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Thiĩ na kĩgeranio gĩothe kĩa Intaneti na ũikare ũrĩ na ũhoti mũiganĩre
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Nĩ kũbataranagia Metamod:Source na SourceMod ĩrĩa ĩgwatanĩire ya server ĩno. Plugins cia .smx iria ciathondeketwo igathiĩ synergy/addons/sourcemod/plugins; Bibilia iria ciandĩkĩtwo hamwe na icunjĩ cia kũgarũrĩra, data cia mathako, na indo ingĩ ta icio nĩ ikoragwo na marũa ma cio.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Mods cia server cia mũiyũro</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Mũrutani ũcio nĩ arutanaga ũhoro wa kũhũthĩra macini nyingĩ na mũtongoria wa macini. Gũthondeka 41 na Gũthondeka 42 mods ti cia kũgarũrũka; Kũmenyithania mod, dependencies, load order na dedicated-server setup nĩ magĩrĩire kũiganania na taũni ĩrĩa ĩhingũrĩtwo. Wĩcirie ũhoro wa mogarũrũku marĩa marekĩka, na wĩyũmĩrĩrie nĩguo ũgarũrĩre maũndũ.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>GĨCUNJĨ GĨA KĨHŨRĨRIA KĨHŨRĨRIA:
 
 1. Ambĩrĩria wĩra wa kũhingia mũruti wa wĩra na njĩra ya kĩambĩrĩria, ũhinge mũruti ũcio, na thutha ũcio ũthondeke mĩbango ya mũruti wa wĩra!
 
-2. Kũgarũra "Game.ini" kũgerera kũhingia mawatho ma gĩcigo na kũgitĩra ũtongoria wa gũkinya.
+2. Rora 'DedicatedServerConfig.cfg' na ũgarũrĩre password ya kũhingia mbere ya kũhingĩria.
 
 3. Maũndũ marĩa maronekaga hatarĩ nganja: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Mbũri cia mũtaratara wa server</value></data>
@@ -14401,4 +14402,92 @@ Reke Synix ĩhingũre kana ĩnyihanyihe. Kũhĩtũkĩra na njĩra ĩtarĩ ya kwa
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Kũhingia mĩikaranĩrio ya kũhĩtũkĩra na njĩra ya kũraya gũtingĩka. Angĩkorũo nĩ ũhũthagĩra remote access, hũra kompiuta ĩyo njerũ hamwe na akaunti yaku thĩinĩ wa manager.synix.info thutha wa gũthondeka Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ũteithio wa macokio ma macokio ma server ndwarĩ wa gwĩkwo nĩ mũtaratara ũyũ. Thoma ũhoro wa mũrutani wa mũrutithania wa macini ya macini mbere ya gũthuura folda.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mbũri cia mod cia Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Twaria ũhoro wa .pak ũrĩ na ũrũmwe na ũrĩa ũrutaga wĩra wega na njĩra ya kwandĩkithia ũhoro wa mods thĩinĩ wa kabati ya server ĩrĩa ĩraruta wĩra. Hũthĩra marĩĩtwa ma faili na ũikare na mũrori na macini cia kũgwĩcũrania.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Kũiga mĩbango ya kũigana ya Metamod na CounterStrikeSharp rungu rwa game/csgo/addons. Rũmĩrĩra ũtongoria wa mũrutani wa plugin nĩ ũndũ wa kũrũgamĩrĩra maũndũ na gũcokia wĩra rĩngĩ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Mbũri cia gũcenjia servers</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Thuura mũtaratara wa mũciari wa folda cia pakiti na --mods-dir na ũhĩtũkie ID cia manifesto ya pakiti na [--enable-mods]. Gũthuthuria ũiguano wa gĩkũnjo mbere ya kũhingia pakiti.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Kĩhũngĩro kĩa Steam kĩambĩrĩria AceSquaredDedicated.exe ĩmwe kwa ĩmwe. Thuthuria itaratĩ cia mũtungatĩri mbere ya kũmenyithanagia ũhoro wa kwaranĩria.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Kĩambĩrĩria kĩa mwako ũcio nĩ gĩatũmire kũgĩe na mwako wa Server Config.ini. Nĩ wega kũrũgamia mũtungatĩri nĩguo agarũre mĩbango ya gũtwarithia ũhoro na gũkinya kuo. Thuthuria ũhoro wa kũingĩra thĩinĩ wa kambũni ĩyo.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Rora ũhoro wa StartServer.bat ũrĩa ũheanĩtwo na ũrĩa ũhingũrĩtwo nĩ mũtungatĩri waku mbere ya kwambĩrĩria. Kĩmĩrango gĩa gũthondeka mabuku nĩ kĩhingũragĩra mũbango wa kũhingũra mabuku thĩinĩ wa intaneti.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Assetto Corsa EVO. Hũthĩra mũtaratara ũrĩa ũheanagwo wa kũheana ũhoro wa macokio nĩguo ũmenye macokio ma macokio, ngari, mĩbango ya mũtambo na mawatho ma mĩbango. Rekei tũrambĩrĩrie na tũreke tũrambĩrie.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Gũthuthuria AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Hũra ũtambũri wa password, ũhoti na ID cia mũtongoria Steam mbere ya kũhingia.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Thoma ũhoro wa kũregana na mawĩra marĩa marekwo nĩ mũtungatĩri mbere ya kwambĩrĩria. Rora maũndũ marĩa marekagwo nĩ mũtungatĩri na ũigĩre handũ mbere ya kũhe andũ wĩra.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Hũthĩra maũndũ marĩa marekwo nĩ mũtungatĩri wa kũhingĩria ũhoro nĩguo ũhote kũhingia maũndũ na kũhingia ũhoro. Rora wone ũhoro wĩgiĩ kũhutania.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Rora Birthright\Saved\Config\WindowsServer\Game.ini nĩ ũndũ wa rĩĩtwa rĩa mũtungatĩri na ũtarĩki. Seva nĩ ĩhũthagĩra maũndũ marĩa ĩhũthagĩrũo kũhingia.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Thutha wa kwambĩrĩria, ĩra mũtungatĩri akĩrũgama, na ũhaarĩrie mũtongoria na mũbango wa thĩ thĩinĩ wa BRICK_2\Saved\BrickServer.json. Rora SERVER_SETTINGS.txt thĩinĩ wa folda o ĩyo.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Nĩ ũgũteithagia mũtaratara wa kũhingĩria mũbango thĩinĩ wa akaunti yaku ya Brickadia. Rũmia ũhoro ũcio na ũhũthĩre kĩmenyithia kĩerũ harĩ o ũndũ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kwiritana ServerSettingsExample.ini nginya CURE2\Saved\Config\WindowsServer\ServerSettings.ini angĩkorũo ndĩrĩ kuo. Rora macini cia macini, macini cia gũthondeka macini na gũthondeka macani ma macini ma macini.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Mũtaratara ũyũ ũkoragwo na mũbango wa kũruta wĩra wa mũingĩ wa CS2. Reke handũ ha gũthondeka App 730 yothe na wombĩre Steam Game Server Login Token ya mwanya ya mũtaratara ũyũ. Rũmia kĩmenyithia kĩu kĩhithĩte.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Hũthĩra mahinda ma wĩra ma 64-bit .NET 6 marĩa magĩrĩire nĩ CryoFall. Rũmbũyagia Data\SettingsServer.xml thutha wa kũharũrũkwo.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Ruta Node.js na ũthuthurie start.bat ĩrĩa yaheirũo mbere ya gũthondeka. Nĩ ĩgũtwarithia npm install ĩrũmĩrĩirũo nĩ npm start na ĩgatiga gĩcicio kĩa watho kĩhingũrĩtwo hĩndĩ ya gũthiĩ. Rũmĩrĩra mũtaratara wa settings.json mbere ya kũruta wĩra.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Rora ũmenyeru wa mũtungatĩri wa mũbira mbere ya kũnyita andũ ũgeni. Kũndũ kũngĩ kũhũthagĩrũo UDP 7777 na 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Thuthuria ID ya server, gĩcigo na mĩhaka ĩrĩa ĩigĩirũo mbere ya kũhingia. Ũgarũre ID ya mũtungatĩri ũngĩnyita ũgeni ciĩko nyingĩ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Rora Start Dedicated Server.bat ĩrĩa ĩheanĩtwo na ũmenyerie mĩbango yayo ya kwambĩrĩria mbere ya kũhũthĩrũo. Ndũgaikĩrie ũhoro wa ũtungata wa kũhingia maũndũ thĩinĩ wa mũtaratara wa kwambĩrĩria wa Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Rora duckoleon_content\config\ConfigTemplate.txt na ũhaarĩrie mũtungatĩri kũgerera kĩonereria kĩrĩa kĩheanĩtwo. Gĩthingithia gĩkĩ kĩrũgamĩrĩire mĩbango ya gĩcigo gĩakĩo.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix nĩ ĩhũthagĩra thĩ ya Synix mwaka-inĩ wa ServerData. Rora ServerData\appsettings.json na maũndũ marĩa marekĩka thĩinĩ wa thĩ ya ServerData\Worlds\Synix mbere ya kũhingũra server kũrĩ andũ arĩa marakinyanĩra.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Gũthuthuria mĩbango ya mũtungatĩri na mũtaratara wa gwĩkĩra API ũrĩa wonetwo thĩinĩ wa README.md. Ũhoro wa gũthira nĩ atĩ gĩikaro kĩa 3000 nĩ kĩahũthagĩrũo ta mũtaratara.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix nĩ yambĩrĩirie GrappleServer ĩiyũrĩtwo na njĩra ya kũhingũra. Hũthĩra indo iria ũigĩte cia server nĩguo ũhote kũhingia maũndũ na kũhingia ũhoro wa intaneti.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Ũkũrũngo wa Steam wambĩrĩirie Dropzone harĩ Wetlands. Hũthĩra ũhoro wa mũbango wa server gũthuthuria mũtaratara wa kũhũũra, gũthoma macini na gũthondeka macini.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Rora ServerConfig.ini mbere ya kwambĩrĩria. Synix nĩ ĩrathiĩ na mbere kũruta ServerMap ĩrĩ na mũtaratara ũrĩa ũheanĩtwo.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Hũthĩra Configs\server.example.ini ta mũtaratara wa gũcokia macini, Steam na macini cia gũcokia. Rũngariai mĩbango ya seva cianyu mbere ya gũikara mũciĩ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Kĩambĩrĩria kĩa mwako ũcio nĩ gĩatũmire kũgĩe na mwako wa server.yaml. Tigana na server mbere ya gũthondeka faili ĩyo. Hũthĩra server.example.yaml ta kĩongo na ũthuthurie mĩhaka ya kũhĩtũkĩra na mĩbango ya Intaneti.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Gang Beasts. Gũthuthuria rĩtwa, gĩcukĩro, password na kuoneka nĩ andũ othe thĩinĩ wa mũrango wa server mbere ya kũhingia.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Mũtaratara ũyũ ũrathiĩ na mbere na mũtaratara wa GoldSrc na mũtarata wa zamnhlmp. Rora maũndũ marĩa marekĩka mbere ya kũhingũra macokio.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Industrial Legion. Synix yambĩrĩirie Warfare4Server na mũtaratara wa Steam. Hũthagĩra maũndũ ma kũhingia ũhoro wa kũhingia wĩra na kũhingia Intaneti.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Ambĩrĩria o rĩmwe, ũrũgamie server, na ũgarũre InfiniteRails_Data\config.txt. Kĩbungo kĩa whitelist.txt gĩtingĩahotire mũndũ o wothe kũnyitanĩra.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ũndũ ũyũ ũratũma tũthome karatathi ka EpicCity. Thoma gũthikĩrĩria gĩcukĩro, mũico wa mũrori na rĩĩtwa rĩa server mbere ya kũgayania server yaku.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Ũũmba server-config.json na mũmenyereri wa server ya mũingĩ kana mũmenyereria wa server s --init-config. Thuthuria mũbango ũcio mbere ya kwambĩrĩria. Ndũgathondeke ũhoro wa kũhingia wĩra wa kũbanga.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Rũmĩrĩra ũtongoria wa gũthondekwo ta Setup Instructions na ũthuthurie JsonData\ServerInfo.json mbere ya gũthondekũo. Thuthuria mawatho ma .NET megiĩ mũbango wa Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Gũthuthuria KoA\Saved\Config\WindowsServer\GameExample.ini. Reke rĩĩtwa rĩa gĩthurano, wĩigĩre rĩĩtwa na ciugo cia hitho thĩinĩ wa Game.ini mbere ya gũikara.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Legends of Aria Eternal. Hũthagĩra mũbango wa kũhingũra mũbango ũcio. Hũthĩra thitima ya kũruta na kũrũgamia gĩcunjĩ.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kũũrania server.rp-example.cfg kana server.drift-example.cfg nginya server.cfg na ũigĩrie mbere ya kwambĩrĩria. Seva nĩ ĩhũthagĩra kĩhũngĩro kĩa Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Kĩrore kĩa DeathMatch kĩrĩa kĩheanĩtwo nĩ kĩhũthagĩra DM-Mars na mũtaratara wa kũmenyeria wa DedicatedServer2. Thuthuria ũhoro wa namba ya Steam na irĩa cia gũkenia mbere ya kwambĩrĩria.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ũndũ ũcio nĩ ũbataraga kũhũthĩra njĩra ya kũmenyithia andũ. Rũmĩrĩra README_SERVER.txt harĩ DirectPlay na kwandĩkithia AllSrv hĩndĩ ĩmwe na njĩra ya kũhutia. Ambĩrĩria wĩra wa Allegiance Windows. Synix ndirugamĩrithia kana ĩgathondeka wĩra ũcio.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ũndũ ũyũ nĩ ũratũma mũtaratara wa 4v4 Hunt wambĩrĩrie na Mansion. Rora mawatho ma gĩcigo na mathako kũringana na start_server.bat rĩrĩa wahũthĩra kũgarũra mĩbango ya kũheana.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Mũrori ũcio ũtarĩ na mũtwe nĩ ahũthagĩra gĩcukĩro kĩa Dedicated Server.bat ta mũtaratara wa ndũire. Rora maũndũ marĩa marekĩka mbere ya kũhingia mũbira.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix nĩ ĩhũthagĩra mũtaratara wa kũruta wĩra wa Windows thĩinĩ wa alpha download. Thuthuria output ya server na ũhingie mũbango o wothe wa backend mbere ya gũthondeka.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Operation Valor. Hũthagĩra maũndũ marĩa ũheanĩte kũgerera mũbango wa kũmenyeria. Rora mũtaratara wa kũhũthagĩra na mĩtaratara ya kũhũthagĩrũo mbere ya kũrekereria arĩa marakĩhũthagĩra manyitanĩre.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Gũthuthuria SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Rora Outerstellar_ServerOverrides_Help.txt nĩ ũndũ wa mĩbango ĩrĩa ĩrutagwo.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Over The Top: WWI. Thuthuria ũhoro wa ServerInfo.ini na ServerConfiguration.ini thĩinĩ wa mbica cia server. Thiĩ na mbere kũhingia maũndũ ma network na ũhote gũtoonya kuo mbere ya kwambĩrĩria.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Past Fate. Wĩrorere ũhingũrĩro wa server na mũbango wa netiweki mbere ya kũhingĩria. Ũrutani wa kũheana Windows woimĩte thĩinĩ wa kĩhũngĩro kĩa Steam server.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix nĩ ĩrathiĩ na mbere na kũhũthĩra namba ya Windows ĩrĩa ĩtagwo StartServer.bat. Thuthuria RemSurvival\Saved\Config\WindowsServer thutha wa rũthiomi rwa mbere.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Ambĩrĩria kũhaarĩria Renown_Combat\Saved\Config\WindowsServer\Engine.ini na mũhianĩre wa mũhianĩri wa wĩra wa mũtabarĩre wa EpicOnlineServices. Rũmia ithimi icio. Thuthuria gĩtabarĩ kĩa mũbira na gĩtabarĩri kĩa RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Hũthĩra mũrango wa kũruta wĩra wa x64 .NET 8. Mwaka-inĩ wa config.json, tũhũthagĩra namba ya AutoStartWorldName kũhingia thĩ ĩrĩa ĩrĩ kuo kana tũhũthagĩre namba ya AutoCreateAndLoadWorld. Rũmia mũbango wa gũcokia maũndũ mbere ya gũcenjia thĩ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix nĩ ĩambĩrĩria kũruta wĩra wa mũtungatĩri ũtarĩ mũtwe. Thoma gũthoma maũndũ marĩa marekanĩrũo mbere ya kũheana ũhoro wa mũbira ũcio.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Hũthĩra mũtaratara wa kũheana ũhoro wa kũhingũra nĩguo ũhingie mũtaratara na wambĩrĩrie mũtaratara. Tigana na mũtaratara ũcio mbere ya kũũhingia.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Rora server.cfg mbere ya kwambĩrĩria. Rora Readme-Server.txt nĩ ũndũ wa mĩhaka ya mũruti wa wĩra na mafaili marĩa marĩ rungu rwa ServerConfig nĩ ũndũ wa ithondekithia cia mũbira.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Thoma SERVER_HOSTING_AGREEMENT.txt mbere ya kũruta wĩra. Servers ĩrĩa ĩhandĩkirũo nĩ ĩhũthagĩra namba ya Steam ya mũbira wa mũthingi rĩrĩa ĩambĩrĩria.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix yambĩrĩirie dedicated_server.exe ĩmwe kwa ĩmwe. Thoma gũthondeka macini cia server na indo cia gũcũrania mbere ya kũmenyithĩria ũhoro wa kũhutania.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Seva nĩ yambĩrĩirie kũruta wĩra na njĩra ya kwaranĩria na andũ. Thoma ũhoro wa mabuku ma game_server_config JSON thĩinĩ wa Bin.Release.Dedicated nĩ ũndũ wa mũtaratara ũrĩa ũrabanga kũruta.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Thuthuria mũbango wa server na ũigĩre handũ thutha wa kwambĩrĩria. Kũhingũra data ya kũhonokia ya kũhonokania ya kũhonokana na ya kũhonokania ya kũhonoka.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Wĩrorere ũhoro ũrĩa ũrĩ thĩinĩ wa namba ya serverconfig.txt mbere ya gũceerera. Thuthuria mũbira, gũthamia ũhoro na gũthondeka ũhoro wa Steam thĩinĩ wa ũhoro ũcio.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Kĩambĩrĩria kĩa mbere gĩgĩthondeka namba ya Configs\WorldConfig.ini. Ngweterera ũtongoria ũhinge, ũrũgamie server, na ũgarũre faili ĩyo mbere ya gũthondeka.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Starbound. Ambĩrĩria o rĩmwe, ũrũgame, ũcoke ũthuthurie storage\starbound_server.config. Hũra mĩhaka ya kũhĩtũkĩra na mĩhaka ya macini mbere ya kũgayania server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste nĩ ĩtũmaga thĩ ĩgĩe na mũtaratara wa mbere. Hũthagĩra kĩhumo gĩa kwaranĩria na marũa ma gwĩkĩra marũa kuuma kũrĩ console ya server. Arĩa matungataga kũu no mone ũtũmani wa kwaranĩria ũngĩũingĩria thĩinĩ wa mĩbango ya kwambĩrĩria.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Mũrango wa launch.bat wa kũheana macokio ma mũtaratara wa server na mũtaratara-inĩ wa kũheania macokio. Thiĩ ũhingie maũndũ macio merĩ thĩinĩ wa windows ya server. Thika gĩcicio kĩu thutha wa mũtungatĩri kuuma.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Gũthuthuria options.ini thĩinĩ wa Community-Server-Build. Servers ĩrĩa ĩheanĩtwo ĩiguaga kĩhingo-inĩ kĩa TCP 58778. Kũmenyithanagia ũhoro wa kũhutania na andũ arĩa ũkwĩhokete no oiki.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Wĩrorere maũndũ marĩa marekĩka thĩinĩ wa thĩ ya settings.json mbere ya kwambĩrĩria. Synix nĩ ĩrũmagĩrĩra ũtongoria wa thĩ rĩrĩa wahũthĩra rĩĩtwa rĩa mũtungatĩri, password, gĩcukĩro kana mũico wa mũrori.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Hũra gĩcigo kĩu kũgerera indo iria ciheanĩtwo nĩ server. Gũthuthuria mĩbango ya gũkinya na mabataro ma netiweki mbere ya kũgayana gĩcigo.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Ambĩrĩria o rĩmwe, na ũtige. Rũmĩrĩra SNM2020\Content\Docs\Dedicated-Server-README.txt kũhaarĩria Saved\Config\WindowsServer\Game.ini. Hũra ID ya mwene Steam na ũhũthĩre rĩĩtwa rĩa mũtungatĩri.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Thuura handũ ha kũhonokia na wĩthuthurie karata thĩinĩ wa dedicated_server_config.json mbere ya gũikara. Thuthuria maũndũ ma gũcokia na gũcokia thĩ thĩinĩ wa dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Thuthuria mĩbango ya mũtungatĩri na njĩra thutha wa kwambĩrĩria. Kĩhũngĩro kĩa Steam kĩratũma Windows server ĩrute TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Mũrango wa kuona nĩ LAN. Thuthuria server.cfg thutha wa kwambĩrĩria na ũigie password mbere ya kũrekereria arĩa marakinyagĩra Intaneti.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Kĩmĩruru kĩa Windows kĩrabatara PowerShell. Rora README.en.md na ũthondeke mũthiũrũrũko mbere ya gũthondeka. Ibuku rĩa example.env nĩ rĩa bata tu.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix nĩ yambĩrĩirie server ya kwĩyamũrĩra ĩrĩ na macokio ma server ya Steam na log. Thoma ũhoro wa ũhoro wa kũhutania na mũtungatĩri.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix nĩ ĩambĩrĩria gũthondeka macini ya macini ya TTT na njĩra ya macini. Rora ttt\server.cfg na mũtaratara wa kũgarũrũka mbere ya gũthondeka mũciĩ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Rora README_server.txt mbere ya gũceerera. Igoti rĩa kũũria = Gĩthingithia gĩa Gĩthingithia + 1. Rekei o igĩrĩ irĩ na kĩhooto harĩ ũndũ o wothe.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Hũra namba ya Steam na ũthiĩ na mbere kũhingũra akaunti ya Ultimate Poker. Rũngariai gĩtarũa na mĩhaka ya gũkinyanĩra kĩrĩ UP Server. Nĩ wega ũthuthurie ũhoro ũrĩa ũrĩ thĩinĩ wa gĩcicio gĩake mbere ya gwĩtĩkĩra andũ marũe.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Rũmia njĩra o ĩyo ya kũhonokia na mũtaratara o ũmwe gatagatĩ-inĩ ka kũambĩrĩria rĩngĩ. Gũthuthuria mĩhaka ĩrĩa ĩheanĩtwo README nĩ ũndũ wa mĩhaka ĩrĩa ĩngĩheanagwo Steam. Ũrĩa ũrutaga wĩra thĩinĩ wa mũbira nĩ Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Rora maũndũ marĩa marekĩka thutha wa kũrutwo wĩra. Rũngariai ũkinyo thĩinĩ wa tũbũki twa server cia mũbira.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Gĩcunjĩ gĩkĩ kĩhũthagĩra mũtaratara wa kũhingia wa Windows Vengeance Reboot kuuma kĩhũngĩro-inĩ kĩa server. Rora maũndũ marĩa marekĩka mbere ya kũhingia mũbira.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Rora playlist.txt na ũthuthurie manual.txt mbere ya gũthondeka. Kũhingũra mũbango wa Steam nĩ kũhotithagia bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Thoma ũhoro wa faili cia serverprefs iria ciathondekwo na ũthuure thĩ thĩinĩ wa console ya server. Hũthĩra maũndũ mamwe ma server nĩ ũndũ wa kũambĩrĩria rĩngĩ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Tũmĩra WildOmissionServerConfigurator.exe ĩrĩa ĩheanĩtwo nĩguo ũmenye mũtungatĩri wa mwanya mbere ya kwambĩrĩria wĩra wa Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Hũthĩra gĩcango kĩa server ya kwĩyamũrĩra nĩguo ũthuure na ũhaarĩrie thĩ. Nĩguo ũhote kũmenyithia andũ arĩa ũracemania nao ũhoro-inĩ wa thĩ ĩrĩa ũracemanagia nao ũhoro-ini ũcio, hũra marũa macio mbere ya kũmaruta.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Rora maũndũ marĩa ũhingũrĩte na ũrĩa ũhingũragia ũhingũrio nĩ Zector7Server mbere ya kũheana ũhoro wa ũrata waku.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ũyũ nĩ mũtaratara wa GoldSrc. Gũthuthuria zp\server.cfg mbere ya kwambĩrĩria na kũhũthĩra mepa iria ciathondekwo rungu rwa zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Gũthuthuria ZSGO\Content\DedicatedServer\ServerConfig.json. Hũthĩra ithimi itiganĩte cia mũbira na ciikaro cia ciũria cia Steam.</value></data>
 </root>

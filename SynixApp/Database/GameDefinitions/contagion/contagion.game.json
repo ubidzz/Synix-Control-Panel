@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 4,
+  "definitionRevision": 5,
   "id": "contagion",
   "catalogOrder": 69,
   "game": "Contagion",
@@ -38,7 +38,7 @@
   "eosDeploymentId": "",
   "configuration": {
     "schemaVersion": 1,
-    "revision": 1,
+    "revision": 2,
     "managedInputs": [
       "ServerName",
       "ServerPassword",
@@ -46,7 +46,7 @@
     ],
     "templates": [
       {
-        "revision": 1,
+        "revision": 2,
         "relativePath": "contagion\\cfg\\server.cfg",
         "templateFile": "server.cfg"
       }

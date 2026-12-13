@@ -6034,6 +6034,7 @@ Synix јенидән ачылмаса, мөвҹуд олан Synix програ�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam ҝириши ләғв олунду, рәдд олунду ја да танынан гурулуш јохлана билмәди.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0}-үн саһиби олан бир һесабла Steam-ә дахил олун.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Хәта: АппЫД тапылмады, абунә јохдур, ја да SteamCMD хәта хәбәрдарлығы верди.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix бу параметрләри ҝириши редактә етмәздән
 Ојунчулар гошула билмирсә
 Версијасы, ојун/јүкләјиҹи версијалары, лазыми модлар вә сечилмиш версијасын реал порту/протоколуну јохлајын. Әввәлҹә чыхмаг үчүн, ојун лоҝ'унда разылашма, ишләмә вахты, јаддаш вә ја асылылыг хәталарыны јохлајын.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Сервердә ҝаме.модс ҜУЫД дахилолмаларыны истифадә ет JSONЈерли -addons/-addonsDir тест ајры һост модудур, јох Steam Wорксһоп ЫД гурашдырылмасы.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
 
 1. Сервери илк башланғыҹ үчүн тамамилә башлат, ону бағла вә сонра сервер параметрләринизи гур!
 
-2. 'serverConfig_Core.txt'-i дәјишдирәрәк дәстә сечимләрини, ојун үсулларыны вә администратор ЫД-ләрини дүзәлдин.
+2. 'serverconfig_default.txt'-i дәјишдирәрәк дәстә сечимләрини, ојун үсулларыны вә администратор ЫД-ләрини дүзәлдин.
 
 3. Рәсми сәнәдләр: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" ифадәсини еһтива едән мөвзу тапа билмәди.
@@ -11910,13 +11911,13 @@ Synix бу параметрләри ҝириши редактә етмәздән
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Мәгаләләр</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Башлатма сечимләри вә хариҹи скриптләр</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ҝәрәкли Дејил</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
 
-1. 'Settings.xml' чыхармаг үчүн серверә бир дәфә башланғыҹ вер, сонра ону сөндүрүн.
+1. CryoFall үчүн 64-bit .NET 6 иш вахты гурашдырын, бир дәфә серверә башлајын, сонра ону сөндүрүн.
 
-2. Ојун серверинин гајдалары вә горунма дәјәрләрини тәјин етмәк үчүн XML сәнәдини редактә ет.
+2. Сервери вә операторларыны гурмаг үчүн 'Data\SettingsServer.xml'ни редактә един.
 
-3. Рәсми сәнәдләр: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Рәсми сәнәдләр: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix мотору тәрәфиндән верилән һазыркы вәзијјәт</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
 
@@ -12133,11 +12134,11 @@ Modrinth јүкләмәләри һасһ-әзбәрләнир. Дәстәклә�
 Диагностика ән сон лоҝ вә чөкүш-һесабатын ахырынҹы һиссәсини охујур Java, јаддаш, асылылыг, порт, дүнја вә тиҹк-тиме проблемләри. Һеч бир ашкар едилмиш нүмунә серверин сағлам олдуғуна дәлил дејил. Перформанс ресурс мониторуну ачыр; CPU вә RAM өлчүләр ојун тиҹк профилләшдирмә үчүн бир әвәз дејил.
 
 Тәгвим Synix-нин мөвҹуд јенидән башлатма вә сахланма гурғуларыны ачыр. Истәнилән ҝүнләри, вахты, ојунчу ҝөзләмә давранышыны, еһтијат нүсхәсини вә јениләмә сечимләрини сечин, сонра бахын вә гејд един. Иш саһәси икинҹи планлајыҹы јарада билмәз ја да тәгвиминизи автоматик олараг дәјишдирмәз.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
 
-1. 'ServerConfig.json' јаратмаг үчүн сервери бир дәфә ишә салын, сонра ону сөндүрүн.
+1. "SFS2X\config\server.xml" портларында TCP вә UDP лиманларыны јохлајын.
 
-2. Клан гајдалары вә ада нөвләрини тәсвир етмәк үчүн JSON фајлыны јениләјин.
+2. Synix Java серверини "SFS2X\oor-server.bat" васитәсилә башлатыр.
 
 3. Рәсми сәнәдләр: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java үчүн, Synix сечиҹиләриндән дәстәкләнә
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Бу сервер версијасы үчүн ујғун Метамод:Соурҹе вә СоурҹеМод гурулушуну тәләб едир. Компили .смх плаҝинләри синержи / әлавәләр / мәнбә үсулу / плаҝинләрдә ҝедир; Әлавә едилмиш тәрҹүмәләр, ојун мәлуматлары вә узантылар сәнәдләшдирилмиш говлугларыны сахлајыр.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Мод Лоадер сервер модлары</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Јарадыҹы чох ојунчу мод дәстәк вә мод менеҹерини сәнәдләшдирир. 41 вә 42 модлары бир-бири илә әвәз олуна билмәз; мод идентификаторлары, асылылыглары, јүкләмә ардыҹыллығы вә хүсуси сервер гурғусу гурашдырылмыш гурулушла ујғун олмалыдыр. Унстабле-буилд хәбәрдарлыгларыны јохлајын вә дәјишикликләрдән әввәл дүнјаја еһтијат нүсхә верин.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ТӘЛӘБ ЕДИЛӘН КРИТИК ГАЈДАЛАР:
 
 1. Сервери илк башланғыҹ үчүн тамамилә башлат, ону бағла вә сонра сервер параметрләринизи гур!
 
-2. Сектор гајдалары вә тәһлүкәсиз чыхыш идарәсини гурмаг үчүн 'Game.ini' ни дәјишдирин.
+2. 'DedicatedServerConfig.cfg'ни нәзәрдән кечирин вә һостингдән әввәл стандарт шифрәни дәјишдирин.
 
 3. Рәсми сәнәдләр: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Сервер мод пакетләри</value></data>
@@ -14401,4 +14402,92 @@ Synix-и ачыг вә ја кичилдилмиш вәзијјәтдә сахл
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Узагдан әлдә едилән ҹүтләшмә көчүрүлмүр. Әҝәр узагдан истифадә едирсинизсә, Synix-и бәрпа етдикдән сонра јени компүтеринизи манаҝер.сјних.инфо һесабынызла бирләшдирин.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Бу версија үчүн сервер модларына дәстәк јохланылмајыб. Бир говшағы сечмәдән әввәл мод мүәллифинин хүсуси сервер тәлиматларыны јохлајын.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound үчүн мод пакетләри</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>.pak фајлларыны хүсуси серверин mods говлуғуна бирбаша гојун. Уникал фајл адларындан истифадә един вә сервер вә ојунчулары ујғун версијаларда сахлајын.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod вә CounterStrikeSharp-үн game/csgo/addons алтында ујғун гурулушлары гурашдырын. Әсаслыглар вә сервер јенидән башламаг үчүн плаҝин мүәллифинин тәлиматларына әмәл един.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Сервер дәјишдирмә пакетләри</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir илә пакет говшагларынын ана говшусуну сечин вә пакет манифестинин ЫД-ләрини --enable-mods-ә кечирин. Пакетә ҝирмәздән әввәл сахлама ујғунлуғуну јохлајын.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam аләти AceSquaredDedicated.exe-ү бирбаша башлатыр. Бир әлагә пајлашмадан әввәл серверин өз параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Илк атыш Server Config.ini јаратыр. Сервери дајандырын вә орада релај вә ҝириш параметрләрини дәјишдирин. Консолдан гошулма кодунузу јохлајын.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Башламаздан әввәл StartServer.bat вә сервер параметрләрини јохлајын. Лаунҹһер нәшријјатын онлајн хидмәт параметрләрини јүкләјир.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO-үн саһиби олан бир һесабла Steam-ә дахил олун. Тәдарүк олунан сервер фырлатыҹысыны истифадә едәрәк јоллары, автомобилләр, шәбәкә параметрләри вә сессија гајдаларыны сечин. Лаунҹһердә старт вә стоп сеанслары.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini-ҹи бахыш. Һостинҝдан әввәл шифрәни, габилијјәти вә идарәчи Steam ЫД-ләрини гурун.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Башламаздан әввәл сервер фајллары илә бағлы мәсулијјәтдән кәнарлашдырма мәлуматыны охујун. Ојунчулары дәвәт етмәздән әввәл сервер параметрләрини нәзәрдән кечирин вә јеринизи сахлајын.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Ҝириш вә шәбәкә гурулмасыны идарә етмәк үчүн хүсуси серверин өз параметрләриндән истифадә един. Бағланты мәлуматлары үчүн консолуну јохлајын.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Сервер ады вә тәсвири үчүн Birthright\Saved\Config\WindowsServer\Game.ini-ни јохлајын. Сервер шәбәкә параметрләрини идарә едир.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Биринҹи башланғыҹдан сонра серверини дајандырын. BRICK_2\Saved\BrickServer.json-дә администраторлары вә дүнја параметрләрини гурун. Ејни говлугда SERVER_SETTINGS.txt-и нәзәрдән кечирин.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia һесабынызда хүсуси сервер һостинҝ токенини јаратын. Буну ҝизли сахлајын вә һәр бир вәзијјәт үчүн ајры бир символдан истифадә един.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Әҝәр артыг мөвҹуд дејилсә, ServerSettingsExample.ini-дән CURE2\Saved\Config\WindowsServer\ServerSettings.ini-ә гәдәр нүсхә. Хәритә ротасијасыны, роботлары вә автоматик јениләмәләри нәзәрдән кечирин.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Бу профил CS2 иҹтимаи серверини сахлајыр. Бүтүн App 730 јүкләмә үчүн јер верин вә бу вәзијјәт үчүн ајры Steam Game Server Login Token јаратын. Гејдчини ҝизли сахла.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall-дә тәләб олунан 64-bit .NET 6 ишләмә вахтыны гурашдырын. Data\SettingsServer.xml-и илк атышдан сонра гур.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js-и гурашдырын вә фырлатмадан әввәл тәгдим олунан start.bat-и јохлајын. npm install-дән сонра npm start-дән сонра ҝедәр вә чыхаркән бир әмр пәнҹәрәси ачыг бурахыр. Горујушдан әввәл settings.json-и тәјин един.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ојунчулары дәвәт етмәздән әввәл хүсуси сервер конфиҝурасијасыны јохлајын. Стандарт бағланты UDP 7777 вә 7778 истифадә едир.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Сервер ЫД-ни, бөлҝәни вә сахланылан параметрләри һостингдән әввәл јохлајын. Бир нечә нүмунәни гәбул етсәниз, сервер кимлијини дәјишдирин.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Тәдарүк олунмуш Start Dedicated Server.bat-и нәзәрдән кечирин вә истифадәдән әввәл онун бурахылыш параметрләрини гурун. Synix-нин башланғыҹ арҝүментләринә онлајн хидмәт тәсдигнамәләрини дахил етмәјин.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt-ни нәзәрдән кечирин вә ҝөстәрилән нүмунәни истифадә едәрәк серверин конфигурасијасыны гурун. Ојун өз шәбәкә параметрләрини идарә едир.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData-ҹү илдә Synix дүнјасыны истифадә едир. Сервери ојунчулара ачмадан әввәл ServerData\appsettings.json вә ServerData\Worlds\Synix-ҹү дүнја параметрләрини арашдырын.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md-дә тәсвир олунан сервер параметрләрини вә дахили статус API-ни нәзәрдән кечирин. Стандарт сон нөгтәсиндә 3000 портундан истифадә олунур.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix хүсуси GrappleServer-ү гејдә алынма имканы илә башлајыр. Сервер параметрләриндән истифадә едәрәк дахил олмаг вә шәбәкә гурмаг.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam әввәлҹәдән Dropzone-дән Wetlands-ә башлајыр. Ојун режимини, бот сајыны вә ујғунлашдырма параметрләрини нәзәрдән кечирмәк үчүн тәгдим олунан сервер сәнәдләриндән истифадә един.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Башламаздан әввәл ServerConfig.ini- ни нәзәрдән кечирин. Synix тәҹһиз олунмуш конфиҝүрасија илә хүсуси ServerMap-и башлатыр.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ојуну, Steam вә сорғу лиманлары үчүн истинад кими истифадә един. Һостингдән әввәл өз сервер параметрләринизи дүзәлдин.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Илк атыш server.yaml јаратыр. Досјајы редактә етмәздән әввәл серверини дајандырын. server.example.yaml-дән истинад олараг истифадә един вә ҝириш мәһдудијјәтләрини вә шәбәкә параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts-үн саһиби олан бир һесабла Steam-ә дахил олун. Хостинҝдән әввәл верилән сервер габығында ад, порт, шифрә вә иҹтимаијјәтә ҝөрүнмәсини јохлајын.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Бу профил zamnhlmp мод илә GoldSrc серверини башлатыр. Һостингдән әввәл мод параметрләрини вә гурашдырылмыш хәритәләри јохлајын.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion-үн саһиби олан бир һесабла Steam-ә дахил олун. Synix Warfare4Server-дән Steam лоҝ сечими илә башлајыр. Ҝириш вә шәбәкә гурулмасы үчүн хүсуси сервер параметрләриндән истифадә един.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Бир дәфә башлајын, серверини дајандырын, сонра InfiniteRails_Data\config.txt-и редактә един. Бош бир whitelist.txt һәр кәсин гошулмасына имкан верир.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Бу, EpicCity хәритәсини башлајыр. Серверинизи пајлашмадан әввәл динләмә портуну, ојунчу лимитини вә сервер адыны јохлајын.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Бирләшмиш сервер идарәчиси вә ја сервер с --init-config сечими илә server-config.json јаратын. Башламаздан әввәл гурулушу јохлајын. Башланғыҹ арҝументләринә дизајн хидмәти мәлуматларыны дахил етмәјин.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions-ҹи һиссәдәки гурашдырма тәлиматына әмәл един вә JsonData\ServerInfo.json-ҹи һиссәни гәбул етмәздән әввәл нәзәрдән кечирин. Windows гурулушунун .NET тәләбләрини јохлајын.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini-ҹи бахыш. Сессијанын адыны, адыны вә шәхси шифрәни Game.ini-дә сахлајын.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal-үн саһиби олан бир һесабла Steam-ә дахил олун. Шәрһләринизи хүсуси сервер фырлатыҹысында гурун. Чыхышдан истифадә едәрәк һиссәни башлат вә дајандыр.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg вә ја server.drift-example.cfg илә server.cfg-ә нүсхә един вә башламаздан әввәл редактә един. Сервер Steam релајиндән истифадә едир.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Тәдарүк олунан DeathMatch әввәлҹәдән DM-Mars вә DedicatedServer2 конфиҝүратсија лүғәтиндән истифадә едир. Башламаздан әввәл Steam вә ојун портларыны нәзәрдән кечирин.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Бу профил интерактив режим тәләб едир. DirectPlay үчүн README_SERVER.txt вә интерактив режимдә бир дәфәлик AllSrv гејдијјатына әмәл един. Һәр һансы Allegiance Windows хидмәтини әввәлҹә дајандырын. Synix хидмәти гурашдырмыр вә идарә етмир.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Бу, Mansion-дә 4v4 Hunt-нин әввәлҹәдән тәјин едилмәсини башлајыр. Индирмә вариантларыны дәјишдирәркән тәгдим олунан start_server.bat илә реҝионун вә ојун гајдаларыны нәзәрдән кечирин.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Башсыз сервер стандарт олараг Dedicated Server.bat портундан истифадә едир. Гонагдан әввәл сервер параметрләрини јохлајын.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix алфа јүкләмәдә Windows серверин иҹра едилә биләҹәјини истифадә едир. Сервер чыхышы нәзәрдән кечирин вә һостингдән әввәл тәләб олунан һәр һансы бир баҹкенд гурашдырмасыны тамамлајын.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor-үн саһиби олан бир һесабла Steam-ә дахил олун. Сервери тәмин едилмиш параметрләр васитәсилә конфигурасија един. Ојунчуларын гошулмасына иҹазә вермәдән әввәл сечилмиш ојун режими вә шәбәкә параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini-ҹи бахыш. Дәстәкләнмиш параметрләр үчүн Outerstellar_ServerOverrides_Help.txt-ә бахын.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI-үн саһиби олан бир һесабла Steam-ә дахил олун. Сервер фајлларында ServerInfo.ini вә ServerConfiguration.ini-ү јохлајын. Башламаздан әввәл шәбәкә параметрләрини гурун вә ораја дахил олун.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate-үн саһиби олан бир һесабла Steam-ә дахил олун. Гонагдан әввәл хүсуси сервер параметрләрини вә шәбәкә конфиҝурасијасыны јохлајын. Windows-нин бурахылыш әмри Steam сервер васитәсиндән ҝәлир.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat-ҹү илдә адландырылан Windows бинарыны бурахыр. RemSurvival\Saved\Config\WindowsServer-и илк атышдан сонра нәзәрдән кечирин.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Әввәлҹә Renown_Combat\Saved\Config\WindowsServer\Engine.ini-и јајымчынын EpicOnlineServices хүсуси сервер параметрләри илә һазырлајын. Бу дәјәрләри ҝизли сахла. Ајры ишарә вә RCON лиманларыны јохлајын.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ишләмә вахты гурашдырын. config.json-ҹи илдә AutoStartWorldName-ү мөвҹуд бир дүнјаја чевирин вә ја AutoCreateAndLoadWorld-ү гурун. Дүнјаны дәјишдирмәздән әввәл једек сахлајын.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix башсыз серверә старт верир. Адресини пајлашмадан әввәл ојунун параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Сессијаны гурмаг вә серверә башламаг үчүн тәгдим олунан серверә башлатыҹыдан истифадә един. Сессијаны бағламаздан әввәл фырлатыҹыда дајандырын.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Башламаздан әввәл server.cfg-и дүзәлдин. Сервер лимитләри үчүн Readme-Server.txt-ни вә ојун параметрләри үчүн ServerConfig-дән ашағы олан фајллары јохлајын.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Гонаглашмадан әввәл SERVER_HOSTING_AGREEMENT.txt-и охујун. Тәсадүфи сервер башланғыҹда әсас ојун Steam ЫД-ни истифадә едир.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix бирбаша dedicated_server.exe-дән башлајыр. Бағланты мәлуматларыны пајлашмадан әввәл сервер консолу вә ојун параметрләрини јохлајын.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Сервер иҹтимаијјәт режиминдә башлајыр. game_server_config JSON фајлларыны Bin.Release.Dedicated-ҹү илдә планлашдырдығыныз сеанс үчүн нәзәрдән кечирин.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Сервер конфиҝүратсијасыны нәзәрдән кечирин вә илк бурахылышдан сонра јери сахлајын. гурашдырма дизајнынын хариҹиндәдирсә, хариҹи сахлама мәлуматларыны ајры-ајры једекләјин.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Гонагдан әввәл дахил олан serverconfig.txt-и јохлајын. Ојуну, фајл трансферини вә Steam сорғу портларыны јохлајын.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Илк башланғыҹ Configs\WorldConfig.ini јаратыр. Башланғыҹын битмәсини ҝөзләјин, серверин дајандырылмасыны ҝөзләјин, сонра һостингдән әввәл бу фајлы редактә един.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound-үн саһиби олан бир һесабла Steam-ә дахил олун. Бир дәфә башлајын, дајандырын, сонра storage\starbound_server.config-ни арашдырын. Сервери пајлашмадан әввәл ҝириш мәһдудијјәтләрини вә ојунчу һесабларыны тәјин един.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste илк башланғыҹда стандарт бир дүнја јарадыр. Сервер консолундан бағланмыш сертификатла әлагә бағлантысыны истифадә един. Јерли истифадәчиләр бағланты шифрәсини ачылыш сечимләринә дахил етсәләр ҝөрә биләрләр.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat сервер режимини вә ојун режимини тәмин етди. Сервер пәнҹәрәсиндәки һәр ики тапшырыгы јеринә јетирин. Сервер чыхдыгдан сонра о пәнҹәрәни бағлајын.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build-ҹү илдә options.ini-и нәзәрдән кечирин. Тәдарүк олунмуш сервер TCP порт 58778-дә динләјир. Јалныз етибарлы ојунчуларла әлагә мәлуматларыны пајлашын.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Башламаздан әввәл settings.json-ҹи илдәки дүнја параметрләрини нәзәрдән кечирин. Synix сервер ады, шифрәси, порт вә ја ојунчу мәһдудуну дәјишдирдијиниз заман гурашдырылмыш дүнја параметрләрини сахлајыр.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Зонаны тәгдим олунан сервер васитәләриндән истифадә едәрәк гурун. Бөлҝә бөлүшмәсиндән әввәл ҝириш параметрләрини вә шәбәкә тәләбләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Бир дәфә башлајын, сонра дајандырын. Saved\Config\WindowsServer\Game.ini һазырламаг үчүн SNM2020\Content\Docs\Dedicated-Server-README.txt-и изләјин. Steam саһибинин шәхсијјәтини тәјин един вә иҹазә верилән сервер адыны истифадә един.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Гонагдан әввәл dedicated_server_config.json-дә сахлама јувасыны вә хәритәни сечин. dedicated_server_attributes.txt-дә еһтијат вә планет параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Илк стартдан сонра сервер параметрләрини вә маршрутуну нәзәрдән кечирин. Steam аләти TheBus\Binaries\Win64 алтында Windows серверини башлатыр.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Әсас ҝөрүнүш LAN-дир. Илк бурахылышдан сонра server.cfg-ни нәзәрдән кечирин вә Интернет ојунчуларына иҹазә вермәздән әввәл шифрәни тәјин един.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows фырлатыҹысы PowerShell тәләб едир. README.en.md-ни нәзәрдән кечирин вә һостинҝдән әввәл әтраф мүһитини гурун. example.env сәнәди јалныз истинад үчүндир.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix Steam сервер вә лоҝ сечимләри илә хүсуси серверә башланыр. Бағланты мәлуматлары үчүн сервер лоҝуну јохлајын.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix TTT модуну консол режиминдә башлатыр. Гонагдан әввәл ttt\server.cfg вә хәритәнин дөнүшүнү нәзәрдән кечирин.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Гонагдан әввәл README_server.txt-и нәзәрдән кечирин. Порт: = Ојун портлары + 1. Һәр бир вәзијјәт үчүн һәр икисини дә бош бурах.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker-үн саһиби олан бир һесабла Steam-ә дахил олун. UP Server-дә маса вә ҝириш параметрләринизи гурун. Ојунчулары дәвәт етмәздән әввәл онун пәнҹәрәсиндәки бағланты мәлуматларыны тәсдигләјин.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Јениләмәләр арасында ејни сахлама јолу вә ссенари сахлајын. Тәдарүк едилмиш README үчүн Steam јенидән пајлана билән тәләбләри нәзәрдән кечирин. Ојун трафикинә Steam релај истифадә олунур.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Илк бурахылышдан сонра сервер лоҝуну вә ојун параметрләрини јохлајын. Ојунун сервер фајлларында ҝириш гурун.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Бу профил хүсуси сервер васитәсилә Windows Vengeance Reboot иҹра едилән истифадә едир. Гонагдан әввәл сервер параметрләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt-и редактә един вә һостингдән әввәл manual.txt-ү нәзәрдән кечирин. Стандарт Steam башланғыҹ әввәлҹәдән ботлары тәмин едир.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>гурашдырылмыш serverprefs фајллары нәзәрдән кечирин вә сервер консолдакы дүнјаны сечин. Сонракы стартлар үчүн ејни сервер сечимләриндән истифадә един.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Тәдарүк олунмуш WildOmissionServerConfigurator.exe-дән истифадә едәрәк Synix-дә башламаздан әввәл хүсуси серверин конфигурасијасыны гурун.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Бир дүнјаны сечмәк вә гурмаг үчүн хүсуси сервер пәнҹәрәдән истифадә един. Сечилмиш дүнја үчүн шәбәкә параметрләрини пајлашмадан әввәл тәсдигләјин.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Бағланты мәлуматларынызы пајлашмадан әввәл Zector7Server тәрәфиндән верилән параметрләри вә ҝириш сечимләрини нәзәрдән кечирин.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Бу, GoldSrc нөмрәли. zp\maps алтында гурашдырылмыш хәритәләрдән истифадә етмәк үчүн zp\server.cfg-и стартдан әввәл нәзәрдән кечирин.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json-ҹи бахыш. Ојун вә Steam сорғу портлары үчүн фәргли дәјәрләрдән истифадә един.</value></data>
 </root>

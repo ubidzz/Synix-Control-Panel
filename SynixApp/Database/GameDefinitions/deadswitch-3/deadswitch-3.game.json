@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "deadswitch-3",
+  "catalogOrder": 289,
+  "game": "Deadswitch 3",
+  "aliases": [],
+  "appId": "1696170",
+  "requiresSteamLogin": false,
+  "executable": "start.bat",
+  "downloadUrl": "",
+  "arguments": "",
+  "rconSyntax": "",
+  "port": 8081,
+  "queryPort": 0,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "Unknown",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [
+    "settings.json",
+    "package.json"
+  ],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "Install Node.js and review the supplied start.bat before launching. It runs npm install followed by npm start and leaves a command window open on exit. Configure settings.json before hosting.",
+  "needsConfigWarning": true,
+  "warningMessage": "Install Node.js and review the supplied start.bat before launching. It runs npm install followed by npm start and leaves a command window open on exit. Configure settings.json before hosting.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "requiresVisibleWindow": true
+  }
+}

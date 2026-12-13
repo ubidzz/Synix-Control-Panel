@@ -6034,6 +6034,7 @@ Synix-प्रबंधित पासवर्ड ते Discord वेबह
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam लॉगिन छू रद्दी, रिजेक्ट, या ऑथेंटिकेटेड इंस्टॉलेशन हकन न सत्यापित.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. येमि अकॉण्टस मंज़ {0} छु, तेमि अकॉण्ट सॕतۍ करिव Steam अस प८ठ साइन इन।</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam त्रुटि: अप्प आईडी ना मिल, कोई सब्सक्रिप्शन, या SteamCMD ने फेल रिपोर्ट की.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix छू एंट्री एडिटिंग या शुरू कर
 अगर प्लेयर्स कैन नॉन यूनीट
 चेक एडिशन, गेम्स/लोडर वेरियंस, ज़रूरी मॉड्स, त बै चुनिंदा एडिशन हुन्द असली पोर्ट/प्रोटोकॉल. युस जल्दी एक्जिट छी ,इंस्पेक्ट गेम्स लॉग मंज़ एग्रीमेंट ,रनटाइम ,मेमोरी ,या डिपेंडेंस त्रुटि</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>game.mods GUID एंट्रीज़ इस्तेमाल करने सर्वर JSON मंज़ लोकल -addons/-addonsDir टेस्ट छी अलग होस्टिंग मोड ,न Steam वर्कशॉप आईडी इंस्टॉलेशन</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
 
 1. सरवर शुरू करने खातर, बंद करने खातर, त बै सरवर सेटिंग्स कॉन्फ़िगर करने खातर!
 
-2. 'serverConfig_Core.txt' बदलन ताकि रेजिमेंट ऑप्शन, गेम मोड ते एडमिनिस्ट्रेटर आईडी समायोजित करा.
+2. 'serverconfig_default.txt' बदलन ताकि रेजिमेंट ऑप्शन, गेम मोड ते एडमिनिस्ट्रेटर आईडी समायोजित करा.
 
 3. ऑफिसियल डॉक्यूमेंटेशन: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ने "{0}" समाविष्ट करने वाला विषय नहीं पाये.
@@ -11910,13 +11911,13 @@ Synix छू एंट्री एडिटिंग या शुरू कर
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>आर्टिकल</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>ऑप्शन ते एक्सटर्नल स्क्रिप्ट्स लांच करा</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>इश्क छू ना</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
 
-1. 'Settings.xml' आउटपुट करने खातर सर्वर इनिशियल करा, फिर बंद करो.
+1. CryoFall खातर 64-bit .NET 6 रनटाइम इंस्टॉल करो, सर्वर एक बार शुरू करो, फिर बंद करो.
 
-2. गेम्स सर्वर रेगुल्स त बै प्रोटेक्शन वैल्यूज कस्टमाइज़ करने खातर XML डॉक्यूमेंट एडिट करा.
+2. 'Data\SettingsServer.xml' संपादित करने खातिर सर्वर ते इम सिंज ऑपरेटर कॉन्फ़िगर करने.
 
-3. ऑफिसियल डॉक्यूमेंटेशन: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. ऑफिसियल डॉक्यूमेंटेशन: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix इंजिन द्वारा रिपोर्ट की गई वर्तमान स्थिति</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
 
@@ -12133,11 +12134,11 @@ Modrinth डाउनलोड छी हैश-चेक युस जेएआ
 डायग्नोस्टिक्स छू हालिया लॉग त बै क्रैश-रिपोर्ट टाईल्स वुछने आम Java, मेमोरी, डिपेंडेंसी, पोर्ट, वर्ल्ड त बै टिक टाइम प्रॉब्लम्स खातिर. कहीं पैटर्न डिटेक्टेड छू न सबूत येवा की सर्वर छू सेहतदार परफॉरमेंस छू रिसोर्स मॉनिटर खोलने; CPU ते RAM माप छी न गेम्स टिक प्रोफाइलिंग हुन्द सप्लीमेंट
 
 शेड्यूल छू Synix सिंज मौजूदा रिस्टार्ट ते मर्मत सेटिंग्स खोलने. युस डेस, टाइम, प्लेयर-वेट बिहेवियर, बैकअप, बे अपडेट ऑप्शन छी चुनने ,तब रिव्यू ते सेव वर्कस्पेस छू न सेकंड शेड्यूलर बनावन या तेम सिंज शेड्यूल बदलन.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
 
-1. ' जनरेट करने खातर सर्वर एक बार चलाओServerConfig.json'ते फिर बंद करो.
+1. TCP ते UDP पोर्टस मंज़ 'SFS2X\config\server.xml' चेक करा.
 
-2. JSON फाइल अपडेट करने खातर क्लान रेगुल्स त बै आइलैंड टाइप डिफाइन करा.
+2. Synix छू बंडल Java सर्वर 'SFS2X\oor-server.bat' सेत शुरू करा.
 
 3. ऑफिसियल डॉक्यूमेंटेशन: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Minecraft Java खातर,युस सपोर्ट वर्जन/लो�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>युस मेटामॉडःसोर्स ते सोर्समोड बिल्ड छी वरीय जरूरी ये सर्वर वर्शन खातिर कॉम्पाइल .smx प्लगइन्स छू सिनेर्जी/एडॉन/सोर्स मोड/प्लागिन मंज़ तब्दीली, गेमेडाटा ते एक्सटेंशन्स छू तेम सिंज डॉक्यूमेंटेड फ़ोल्डर्स बनावन.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory मॉड लोडर सर्वर मॉड</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>डेवलपर छी डॉक्यूमेंट करा मल्टीप्लेयर मॉड सपोर्ट बे मॉड मैनेजर बिल्ड 41 ते बिल्ड 42 मोड छी न एक्सचेंजेबल; मॉड आइडेंटिफायर्स, डिपेंडेंस, लोड ऑर्डर त बै डेडिकेटेड-सर्वर सेटअप आव इंस्टॉल करा बिल्ड अस्थिर बिल्डिंग चेतावन त बै बैकअप दुनिया बदलाव सेत.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>क्रिटिकल सेटअप की ज़रूरतः
 
 1. सरवर शुरू करने खातर, बंद करने खातर, त बै सरवर सेटिंग्स कॉन्फ़िगर करने खातर!
 
-2. "Game.ini" बदलाव करने खातर सेक्टर रेगुलेशन त बै सिक्योरिटी एक्सेस कंट्रोल
+2. 'DedicatedServerConfig.cfg' रिव्यू करा ते होस्टिंग पैठ डिफ़ॉल्ट पासवर्ड बदल.
 
 3. ऑफिसियल डॉक्यूमेंटेशन: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>सर्वर मॉड पैकेजेस</value></data>
@@ -14401,4 +14402,92 @@ Synix ओपन या मिनिमम बनाये रखे. अख स�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>रिमोट एक्सेस पेरिंग छू न ट्रांसफर. अगर आप रिमोट एक्सेस इस्तेमाल करान, तब Synix रिस्टोर करने पैट, नव कम्प्यूटर खातर manager.synix.info पेठ.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>सर्वर मोडस खातर सपोर्ट छी न वेरिफाइड इस वर्शन खातर फोल्डर चुनने पैठ मॉड लेखक स डेडिकेटेड सर्वर इंस्ट्रूक्शन्स चेक करा.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound खातिर मॉड पैकेज</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>कॉम्पिटिबल .pak फाइल्स डायरेक्ट डिडिकेटेड सर्वर मंज़ mods फोल्डर मंज़ यूज़ अनूठी फाइलनेम्स त बै सेवर्स त बै प्लेयर्स अस कॉम्पीटिबल वर्जनस पेठ</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod ते CounterStrikeSharp मंज़ कम्पटिबल बिल्ड्स इंस्टॉल करा game/csgo/addons मंज़ डिपेंडेंस ते सर्वर रिस्टार्ट खातिर प्लगइन लेखक हिंज इशाराओं हुन्द पालना.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>सर्वर मॉडिफिकेशन पैक</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir सेत पैक फ़ोल्डर्स हुन्द माउंटर डायरेक्टरी चुनन ते पैक मैनिस्ट आईडी --enable-mods पेठ पास करान. पैक करने सेथ सेव कॉम्पिटिबिलिटी रिव्यू.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam टूल छी शुरू AceSquaredDedicated.exe सीधी कनेक्शन शेयर करने पैठ सर्वर की खुद की सेटिंग्स रिव्यू करा.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>गोड्नुइक लॉन्चर क्रिएट Server Config.ini रिले त बै एक्सेस सेटिंग्स बदलने खातिर सर्वर बंद करो. यिम कंसोल पेठ तेम सिंज लॉगिन कोड खातिर चेक करा.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>शुरू करने सेथ पुरित StartServer.bat ते इम सेवर सेटिंग्स चेक कर लॉन्चर छी लोड करने एडिटर की ऑनलाइन सर्विस सेटिंग्स</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Steam खातर साइन इन करा Assetto Corsa EVO खातर युस सर्वर लॉन्चर छी वरीय ज़याद वरीय ज़्याद आसान ,ये छी वरीय वरीय ज़यादा आसान आरंभ ते बंद सत्र लॉन्चर मध्ये.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>रिव्यू AstroColony\Saved\Config\WindowsServer\ServerSettings.ini होस्टिंग पैठ पासवर्ड, कैपेसिटी ते एडमिनिस्ट्रेटर Steam आईडी कॉन्फ़िगर करा.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>शुरू करने सेथ सर्वर फाइलस मंज़ शामिल डिस्क्लेमर पढ़े. प्लेयर्स आव आमंत्रित करने सेथ सर्वर सेटिंग्स ते सेव लोकेशन.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>एक्सेस ते नेटवर्किंग कंट्रोल करने खातर छी एवं इस्तेमाल करने डेडिकेटेड सर्वर की सेटिंग्स कनेक्टिविटी डिटेल्स खातर इम सिंज कंसोल चेक करा.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Birthright\Saved\Config\WindowsServer\Game.ini सेवर नाव ते डिस्क्रिप्शन खातिर रिव्यू करा. सरवर छू इम सिंज नेटवर्क सेटिंग्स मैनेज करान.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>गोड्नुइक स्टार्ट पात,स्टॉप सर्वर. कॉन्फिगर एडमिनिस्ट्रेटर ते वर्ल्ड सेटिंग्स BRICK_2\Saved\BrickServer.json मंज़. SERVER_SETTINGS.txt तेम फ़ोल्डर मंज़ रिव्यू.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>तेरे Brickadia अकाउंट मंज़ एक डेडिकेटेड सर्वर होस्टिंग टोकन जेनरेट करा. ये छुं छुं छुन छुं, ते हर इंस्टेंस खातर छुं अलग टोकन इस्तेमाल करान.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>कॉपी ServerSettingsExample.ini ते CURE2\Saved\Config\WindowsServer\ServerSettings.ini अगर इ छी वरीय ज़याद मैप रोटेशन, बॉट्स ते ऑटोमेटिक अपडेट तेम सिंज समीक्षा.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>ये प्रोफ़ाइल छी होस्ट करने पब्लिक CS2 सर्वर फुल App 730 डाउनलोड खातिर स्पेस इजाज़त ते बनाओ अलग Steam Game Server Login Token इस इंस्टेंस खातर टोकन प्राइवेट बनाये रखिये.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>64-bit .NET 6 रन टाइम इंस्टॉल करा CryoFall मंज़ ज़रूरत Data\SettingsServer.xml गोड्नुइक लॉन्चर पात कन्फिगर करा.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js इंस्टॉल करा त सप्लाई start.bat लंच करने सेथ रिव्यू करा. ये छी रनिंग npm install ते npm start ते छू छोड़ने कमाण्ड विंडो एक्सिट पेठ होस्टिंग सेथ settings.json कॉन्फ़िगर करा.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>प्लेयर्स आव आमंत्रित करने सेथ डेडिकेटेड सर्वर कॉन्फ़िगरेशन चेक करा. डिफ़ॉल्ट कनेक्शन छू UDP 7777 ते 7778 इस्तेमाल करने.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>होस्टिंग सेथ सर्वर आईडी, रीजन त बै सेव सेटिंग्स रिव्यू करा. येलि ज़न वारियाह इंस्टेंस आय होस्ट करान छि सरवर आइडी बदलान।</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Start Dedicated Server.bat सप्लाई करा ते इस्तेमाल करने सेथ इम सिंज लॉन्च सेटिंग्स कॉन्फ़िगर करा. Synix मंज़ स्टार्टअप आर्गुमेंट्स मंज़ ऑनलाइन सर्विस क्रेडेंशियल न डाले.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt रिव्यू त बै सर्वर कन्फिगर करा प्रदत्त मिसाल सेत. गेम्स छी एवं खुद नेटवर्क्स सेटिंग्स</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix छू ServerData मंज़ Synix वर्ल्ड इस्तेमाल करने. ServerData\appsettings.json ते वर्ल्ड सेटिंग्स ServerData\Worlds\Synix मंज़ रिव्यू करने पैठ सर्वर खोलने पैठ प्लेयर्स खातर.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md मंज़ वर्णित सर्वर सेटिंग्स त बै बिल्ट-इन स्टेटस API रिव्यू स्टेटस एंडपॉइंट छी एवं इस्तेमाल पोर्ट 3000 डिफ़ॉल्ट</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix छी शुरू कारन डेडिकेटेड GrappleServer लॉगिंग एक्टिवेटेड येलि ज़याद तर इस्तिमाल करा सरवर सेटिंग्स एक्सेस ते नेटवर्किंग खातर.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam प्रीसेट शुरू Dropzone पेठ Wetlands पेठ. गेम्स मोड, बॉट काउंट त बै मैच सेटिंग्स रिव्यू करने खातर इस्तिमाल करा सप्लाई करने वाले सर्वर डॉक्यूमेंट्रेशन</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>शुरू करने से पहले ServerConfig.ini की समीक्षा करें. Synix छू डेडिकेटेड ServerMap लांच करा वरीय डिफ़ॉल्ट कॉन्फ़िगरेशन सेत.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini छी इस्तेमाल कारन रेफरेंस गेम्स खातर , Steam ते क्वेरी पोर्ट होस्टिंग पैठ अपने सर्वर सेटिंग्स संपादित करा.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>गोड्नुइक लॉन्चर क्रिएट server.yaml फाइल एडिटिंग करने पैठ सर्वर बंद करो. server.example.yaml इस्तेमाल कारन रेफरेंस त बै रिव्यू एक्सेस रेस्ट्रीक्शन्स त बै नेटवर्क सेटिंग्स.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Steam खातर साइन इन करा Gang Beasts खातर युस नाव छी ,पोर्ट ,पासवर्ड ते पब्लिक सीनल छी एवं सप्लाई करने सर्वर वॉलपेपर मंज़ होस्टिंग</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>ये प्रोफ़ाइल छी शुरू करने बंडल GoldSrc सर्वर zamnhlmp मॉड सेथ मॉड सेटिंग्स ते इंस्टॉल मैप्स चेक करा होस्टिंग पैठ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Steam खातर साइन इन करा Industrial Legion खातर Synix शुरू छू Warfare4Server सेत Steam लॉग ऑप्शन सेत. एक्सेस ते नेटवर्किंग कन्फिगर करने खातर इस्तेमाल करा डेडिकेटेड सर्वर सेटिंग्स.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>एक बार शुरू करो, सर्वर बंद करो, फिर InfiniteRails_Data\config.txt संपादित करो. अख खाली whitelist.txt छू हर शख़्सस शामिल करनस मंज़ इजाज़त देवन.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>ये छी शुरू कारन EpicCity मैप सरवर शेयर करने पैठ सुनो पोर्ट, प्लेयर लिमिट ते सर्वर नाव चेक करा.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json बनाओ बंडल सर्वर मैनेजर या सर्वर s --init-config ऑप्शन सेत. शुरू करने सेथ कॉन्फ़िगरेशन रिव्यू करा. डायरेक्टरी सर्विस क्रेडेंशियल्स स्टार्टअप आर्गुमेंट्स मंज़ मत डालो.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions मंज़ इंस्टॉलेशन गाइड हुन्द फॉलो करा त JsonData\ServerInfo.json रिव्यू करा होस्टिंग सेथ. Windows बिल्ड खातर .NET रिक्तियां चेक करा.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>रिव्यू KoA\Saved\Config\WindowsServer\GameExample.ini सेशन नाम, सेव नाम त प्राइवेट पासवर्ड Game.ini मंज़ होस्टिंग सेथ</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Steam खातर साइन इन करा Legends of Aria Eternal खातर येलि ज़रयि ज़रयि शार्ट करान छि खास सर्वर लॉन्चर मंज़। लॉन्चर इस्तिमाल करिथ ताकि शार्ट शुरू त बै बंद करिथ.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg या server.drift-example.cfg पेठ server.cfg पेठ कॉपी करा ते शुरू करने सेथ एडिट करा. सरवर छू Steam रिले इस्तिमाल करने. पोर्ट फॉरवर्डिंग छू न ज़रूरी.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>युस DeathMatch प्रेसेट छी वरीय ज़याद इस्तेमाल कारन DM-Mars बे DedicatedServer2 कॉन्फ़िगरेशन डायरेक्टरी Steam ते गेम्स पोर्ट्स शुरू करने सेथ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>यि प्रोफ़ाइल छि इंटरएक्टिव मोड ज़रूरी। README_SERVER.txt पेठ DirectPlay पेठ AllSrv पेठ इंटरएक्टिव मोडस मंज़ रजिस्ट्रेशन Allegiance Windows सर्विस बंद करो. Synix छू न इंस्टॉल करने ते न मैनेज करने.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>ये छी शुरू 4v4 Hunt प्रीसेट Mansion पेठ रेजिजन त बै गेम्स रेगुल्स रिव्यू करा सप्लाई start_server.bat येलि लॉन्च ऑप्शन बदलान.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>हेडलेस सर्वर छू डिफ़ॉल्ट रूप से Dedicated Server.bat सेत पोर्ट इस्तिमाल करा. होस्टिंग सेथ सर्वर सेटिंग्स रिव्यू करा.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix छू अल्फा डाउनलोडस मंज़ Windows सर्वर एक्जीक्यूटेबल इस्तिमाल करने. सरवर आउटपुट रिव्यू करा त बै होस्टिंग सेथ की ज़रूरत अस बैकेंड सेटअप पूरा करा.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Steam खातर साइन इन करा Operation Valor खातर सर्वर कन्फिगर करा इम सिंज सप्लाई सेटिंग्स मंज़. प्लेयर्स सेत कनेक्ट करने सेथ चुनन गेम्स मोड त बै नेटवर्क सेटिंग्स रिवीज़ करा.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>रिव्यू SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini सपोर्ट करने वाली सेटिंग्स खातिर, Outerstellar_ServerOverrides_Help.txt मंज़ देखें.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Steam खातर साइन इन करा Over The Top: WWI खातर ServerInfo.ini ते ServerConfiguration.ini सर्वर फाइलस मंज़ रिव्यू करा. शुरू करने सेथ नेटवर्क्स सेटिंग्स कॉन्फ़िगर ते तेम तक पहुँच.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Steam खातर साइन इन करा Past Fate खातर होस्टिंग पैठ डेडिकेटेड सर्वर सेटिंग्स त बै नेटवर्क कॉन्फ़िगरेशन रिव्यू. Windows लांच कमांड आय Steam सर्वर टूल पेठ</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix छू Windows बाइनरी लॉंच करने,युस StartServer.bat मंज़ वनान छू. RemSurvival\Saved\Config\WindowsServer रिव्यू फर्स्ट रन पात.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Renown_Combat\Saved\Config\WindowsServer\Engine.ini तैयार करनुक साथ Publisher स डेडिकेटेड सर्वर EpicOnlineServices सेटिंग्स ये क़दरें छुप छुप कर रखिये. अलग बैनर ते RCON पोर्ट चेक करा.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 रनटाइम इंस्टॉल करा. config.json मंज़, सेट AutoStartWorldName एक एक्सिस्टेंट वर्ल्ड मंज़ या कॉन्फ़िगर AutoCreateAndLoadWorld. दुनिया बदलने से पहले बैकअप रखो.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix हेडलेस सर्वर शुरू करा. युस गेम्स सेटिंग्स छी ,युस एड्रेस छी वाना</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>सेशन कॉन्फ़िगर करने ते सर्वर शुरू करने खातर इस्तिमाल करा सप्लाई सर्वर लॉन्चर. बंद करने सेशन मंज़ लांचर मंज़ बंद करने सेथ.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>शुरू करने से पहले server.cfg एडिट करा. Readme-Server.txt मंज़ सर्वर लिमिट्स खातर त बै फाइल ServerConfig मंज़ गेम्स सेटिंग्स खातर.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>हॉस्टिंग सेथ SERVER_HOSTING_AGREEMENT.txt पढ़नुक. युस डेडिकेटेड सर्वर छी इस्तिमाल कारन बेसिस गेम्स Steam आईडी येल ते शुरू</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix छी शुरू dedicated_server.exe सीधी कनेक्टिविटी डिटेल्स शेयर करने पैठ सर्वर कंसोल ते गेम्स सेटिंग्स रिव्यू करा.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>सर्वर छू कम्युनिटी मोडस मंज़ शुरू. game_server_config JSON फाइल्स Bin.Release.Dedicated मंज़ सेशन खातर यिम तुम रन करने की योजना बनाओ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>सरवर कॉन्फ़िगरेशन रिव्यू त बै लोकेशन सेव करने प्रथम लॉंच पात. बाह्य सेव डाटा अलग सेत बैकअप अगर ये इंस्टॉलेशन डायरेक्टरी निष् छी</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>मेजबानी करने से पहले शामिल serverconfig.txt की समीक्षा करें. गेम्स,फ़ाइल ट्रांसफर ते Steam क्वेरी पोर्ट ते फाइल मंज़ चेक करा.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>गोड्नुइक स्टार्ट क्रिएट Configs\WorldConfig.ini इन्तजार इस्तिमाल करने खातर, सर्वर बंद करने, फिर होस्टिंग सेथ उस फाइल एडिट करने.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Steam खातर साइन इन करा Starbound खातर एक बार शुरू करो, रुको, फिर storage\starbound_server.config की समीक्षा करो. युस एक्सेस रेस्ट्रीक्शन्स ते प्लेयर अकाउंट छी एवं सेट करने सर्वर सेयर करने पैठ</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste छी बनाओ डिफ़ॉल्ट वर्ल्ड फर्स्ट स्टार्ट पेठ सरवर कंसोल सेत पिन करने वाले सर्टिफिकेट सेत कनेक्शन लिंक इस्तिमाल करा. लोकल यूजर्स हेकन कनेक्शन पासवर्ड देखान अगर तुम छी एवं स्टार्टअप ऑप्शन मंज़</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>युस launch.bat प्रोम्प्ट्स आव सप्लाई करने सर्वर मोड ते गेम मोड खातर सर्वर विंडो मंज़ दुनवई प्रॉम्प्ट्स पूरा करो. ये विंडो बंद करो server छूटे बाद.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build मंज़ रिव्यू options.ini सप्लाई करने वाले सर्वर छू TCP पोर्ट 58778 पेठ सुनोव. कनेक्टिविटी डिटेल्स सिर्फ भरोसेमंद प्लेयर्स सेत शेयर करा.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>settings.json मंज़ दुनिया की सेटिंग्स शुरू करने सेथ. Synix छू इंस्टॉल करने वरीय वर्ल्ड सेटिंग्स जब तुम सर्वर नाव, पासवर्ड, पोर्ट या प्लेयर लिमिट बदलान.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ज़ोन कन्फिगर करा वजा सेवर टूल्स सेत. ज़ोन बांटने सेथ एक्सेस सेटिंग्स त बै नेटवर्किंग ज़रूरतें रिवीज़ करा.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>एक बार शुरू करो, फिर बंद करो. Saved\Config\WindowsServer\Game.ini तैयार करने खातर SNM2020\Content\Docs\Dedicated-Server-README.txt पेठ फॉलो करा. मालिक Steam आइडी सेट करा ते इजाज़त सर्वर नाव इस्तेमाल करा.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>होस्टिंग सेथ सेव स्लॉट ते मैप dedicated_server_config.json मंज़ चुन. dedicated_server_attributes.txt मंज़ बैकअप ते प्लैनेट सेटिंग्स रिव्यू</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>गोड्नुइक स्टार्ट पात सर्वर सेटिंग्स ते रूट रिवीज करा. Steam टूल छू Windows सर्वर TheBus\Binaries\Win64 तहत लॉन्च करा.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>डिफ़ॉल्ट विज़िबिलिटी छू LAN. server.cfg रिव्यू करा गोड्नुइक लॉंच पात ते पासवर्ड सेट करा इंटरनेट प्लेयर्स इजाज़त करने पैठ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>बंडल Windows लांचर छी ज़रूरत PowerShell README.en.md रिव्यू ते होस्टिंग सेथ इकोनॉर्मेशन कॉन्फ़िगर करा. example.env फाइल छी रेफरेंस</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix छू डेडिकेटेड सर्वर शुरू करने Steam सर्वर ते लॉग ऑप्शन सेत. येलि ज़याद कनेक्शन डिटेल्स खातर सर्वर लॉग चेक करा.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix शुरू करा बंडल TTT मॉड कन्सोल मोड मंज़ ttt\server.cfg ते मैप रोटेशन आव होस्टिंग सेथ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>हॉस्टिंग सेथ README_server.txt रिव्यू करा. क्वेरी पोर्ट = गेम्स पोर्ट + 1. दुनवई छू हर इस्तिमाल खातर खाली छोड़ान.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Steam खातर साइन इन करा Ultimate Poker खातर UP Server मंज़ तालिका ते एक्सेस सेटिंग्स कन्फिगर करा. प्लेयर्स आव आमंत्रित करने सेत,युस विंडो मंज़ कनेक्शन डिटेल्स छू कन्फर्म करा.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>रिस्टार्ट्स दरमियान छी वरीय वरीय सेव पथ ते सीनियर Steam रिडिस्ट्रीब्यूटेबल रेसिपी खातिर README सप्लाई करने गेम्स ट्रैफिक छी इस्तेमाल कारन Steam रिले</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>सरवर लॉग त बै गेम्स सेटिंग्स आव पहली लॉंच पात रिव्यू करने. गेम्स स सर्वर फाइलस मंज़ एक्सेस कन्फिगर करा.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>ये प्रोफ़ाइल छी एवं इस्तेमाल करने Windows Vengeance Reboot एक्जीक्यूटेबल डेडिकेटेड सर्वर टूल सेथ होस्टिंग सेथ सर्वर सेटिंग्स रिव्यू.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt एडिट ते होस्टिंग पैठ manual.txt रिव्यू. डिफ़ॉल्ट Steam लॉंच प्रीसेट छू बॉट्स इजाज़त करा.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>इंस्टॉल serverprefs फाइल्स रिव्यू करा त बै चुन वर्ल्ड सर्वर कंसोल मंज़. येलि ज़याद शुरू करने खातर छी वरीयते सर्वर इस्तेमाल करने</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix मंज़ शुरू करने पैठ डेडिकेटेड सर्वर कन्फिगर करने खातर इस्तेमाल करा WildOmissionServerConfigurator.exe</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>वर्ल्ड सिलेक्ट करने ते कॉन्फ़िगर करने खातर छी इस्तेमाल करने डेडिकेटेड सर्वर विंडो युस वर्ल्ड छी एवं चुनन ,ये छी एवं वरीय ज़याद ज़रूरी</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Zector7Server मंज़ दीवान सेटिंग्स त बै एक्सेस ऑप्शन छी वरीय ज़याद वरीय ज़ेड करने सेथ</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>ये छी GoldSrc एडिशन zp\server.cfg शुरू करने पैठ रिव्यू करा त zp\maps तहत इंस्टॉल करने वाले मैप्स इस्तेमाल करा</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>रिव्यू ZSGO\Content\DedicatedServer\ServerConfig.json गेम्स ते Steam क्वेरी पोर्ट खातर अलग-अलग वैल्यूज इस्तिमाल करा.</value></data>
 </root>

@@ -65,8 +65,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameDefinitions
 		public string DownloadUrl { get; init; } = string.Empty;
 		public string Arguments { get; init; } = string.Empty;
 		public string RconSyntax { get; init; } = string.Empty;
-		public int Port { get; init; }
-		public int QueryPort { get; init; }
+		public int Port { get; init; } = -1;
+		public int QueryPort { get; init; } = -1;
 		public int? AppPort { get; init; }
 		public int MaximumPlayers { get; init; } = GameDefinition.DefaultMaximumPlayers;
 		public bool RequiresAdminPassword { get; init; }
@@ -406,8 +406,20 @@ namespace Synix_Control_Panel.SynixApp.Database.GameDefinitions
 						"GameDefinition.Error.RconSyntaxMissing",
 						resourceName));
 			}
-			ValidatePort(manifest.Port, "port", resourceName);
-			ValidatePort(manifest.QueryPort, "queryPort", resourceName);
+			// An explicit zero leaves the port to the server. Never probe or
+			// substitute a guessed port for Steam relay or native configuration.
+			bool needsEndpoint = manifest.IsQueryable || manifest.SupportsManualConnectionTesting;
+			ManagedConfigurationInput inputs = manifest.Configuration == null
+				? ManagedConfigurationInput.None
+				: GetTemplateManagedInputs(manifest.Configuration.Templates.Select(t => t.Content));
+			if (manifest.Port != 0 || needsEndpoint ||
+				manifest.Arguments.Contains("{port}", StringComparison.OrdinalIgnoreCase) ||
+				inputs.HasFlag(ManagedConfigurationInput.Port))
+				ValidatePort(manifest.Port, "port", resourceName);
+			if (manifest.QueryPort != 0 || needsEndpoint ||
+				manifest.Arguments.Contains("{query}", StringComparison.OrdinalIgnoreCase) ||
+				inputs.HasFlag(ManagedConfigurationInput.QueryPort))
+				ValidatePort(manifest.QueryPort, "queryPort", resourceName);
 			if (manifest.AppPort.HasValue)
 				ValidatePort(manifest.AppPort.Value, "appPort", resourceName);
 			if (manifest.MaximumPlayers is < 1 or > 100_000)
@@ -667,7 +679,10 @@ namespace Synix_Control_Panel.SynixApp.Database.GameDefinitions
 			}
 			if (!GameLaunchCommandBuilder.TryGetLauncherKind(
 				manifest.Executable,
-				out _))
+				out GameLauncherKind launcherKind) ||
+				(launcherKind == GameLauncherKind.CryoFallServer &&
+				 (manifest.Id != "cryofall" || manifest.AppId != "1061710" ||
+				  manifest.Executable != GameLaunchCommandBuilder.CryoFallEntryPoint)))
 			{
 				throw new InvalidDataException(
 					LocalizationManager.Get(

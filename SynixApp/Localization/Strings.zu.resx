@@ -6034,6 +6034,7 @@ Yenza isikhala sikhululeke noma ukhethe enye indawo yokugcina, bese uzama futhi.
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ukungena kwe-Steam kukhanselwe, kwenqatshelwe, noma ukufakwa okuqinisekisiwe akukwazanga ukuqinisekiswa.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-{0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Iphutha le-Steam: I-AppID ayitholakalanga, akukho okubhaliselweyo, noma i-SteamCMD ibike ukwehluleka.</value>
   </data>
@@ -11896,11 +11897,11 @@ Misa ngaphambi kokushintsha amafayela adinga ukuqala kabusha. Ungashintshi izwe 
 Uma abadlali bengakwazi ukujoyina
 Hlola inguqulo, inguqulo yomdlalo / yokulayisha, ama-mods adingekayo, kanye ne-port / protocol yangempela yenguqulo ekhethiwe. Ukuze uphume kusenesikhathi, hlola ilogi yomdlalo ukuze uthole amaphutha okuvumelana, isikhathi sokusebenza, inkumbulo noma ukuxhomeka.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Sebenzisa okufakiwe kwe-game.mods GUID kuseva JSON. Ukuhlolwa kwasendaweni kwe--addons / -addonsDir kuyindlela ehlukile yokubamba, hhayi ukufakwa kwe-Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
 
 1. Qalisa iseva ngokuphelele ukuze iqale, uyivale, bese ulungisa izilungiselelo zakho zeseva!
 
-2. Shintsha u-"serverConfig_Core.txt" ukuze ulungise izinketho ze-regiment, izindlela zomdlalo, namakhodi omqondisi.
+2. Shintsha u-"serverconfig_default.txt" ukuze ulungise izinketho ze-regiment, izindlela zomdlalo, namakhodi omqondisi.
 
 3. Idokhumenti Esemthethweni: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>I-Synix ayikwazanga ukuthola isihloko esiqukethe "I-{0}".
@@ -11910,13 +11911,13 @@ Zama ibinzana elifushane noma useshe igama elihlobene njenge-Satisfactory, ithok
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>INDABA</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Qalisa Izinketho Nemibhalo Yangaphandle</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Akudingekile</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
 
-1. Qalisa iseva kanye ukuze ukhiphe 'Settings.xml', bese uyivala.
+1. Faka isikhathi sokusebenza se-64-bit .NET 6 se-CryoFall, qala iseva kanye, bese uyivala.
 
-2. Hlela idokhumenti ye-XML ukuze wenze ngezifiso imithetho yeseva yomdlalo namagugu okuvikela.
+2. Hlela 'Data\SettingsServer.xml' ukuze ulungiselele iseva nabaqhubi bayo.
 
-3. Idokhumenti Esemthethweni: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Idokhumenti Esemthethweni: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Isimo samanje esibikwe yinjini ye-Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
 
@@ -12133,11 +12134,11 @@ I-DIAGNOSTICS NEZITHOMBE
 I-diagnostics ifunda izingcaphuno zakamuva zokubhalisa kanye nokubika ukuphazamiseka kwezinkinga ezivamile ze-Java, inkumbulo, ukuxhomekeka, isikhumulo, umhlaba nezinkinga ze-tick-time. Ayikho iphethini etholakele akubufakazi bokuthi iseva iphilile. Ukusebenza kuvula ukuqapha kwemithombo; Izilinganiso ze-CPU ne-RAM azifaki esikhundleni sokubekwa kwephrofayili ye-tick game.
 
 I-Schedules ivula izilungiselelo ezikhona zokuqala kabusha nokugcinwa kwe-Synix. Khetha izinsuku ezifiselekayo, isikhathi, ukuziphatha kokulinda komdlali, izinketho zokusekelayo nezokuvuselela, bese uhlola futhi ugcine. Isikhala somsebenzi asenzi uhlelo lwesibili noma sishintshe uhlelo lwakho ngokuzenzakalelayo.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
 
-1. Qalisa iseva kanye ukuze ukhiqize 'ServerConfig.json', bese uyivala.
+1. Hlola iziteshi ze-TCP ne-UDP 'SFS2X\config\server.xml'.
 
-2. Vuselela ifayela le- JSON ukuze uchaze imithetho yezizwe kanye nezinhlobo zeziqhingi.
+2. I-Synix iqala iseva ye-Java ehlanganisiwe nge-'SFS2X\oor-server.bat'.
 
 3. Idokhumenti Esemthethweni: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Gcina noma yikuphi ukuhlolwa kwenethiwekhi kunomkhawulo omncane wezibuko langemp
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kudinga ukwakhiwa okuhambisanayo kwe-Metamod:Source ne-SourceMod yale nguqulo yeseva. Ama-plugins .smx aqoshiwe ahamba nge-synergy/addons/sourcemod/plugins; izinguqulo ezihambisana nazo, idatha yemidlalo nezandiso zigcina amafolda abo abhalwe phansi.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader amaseva mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Umthuthukisi uqopha ukusekelwa kwe-mod multiplayer kanye nomphathi we-mod. Build 41 futhi Build 42 mods akuzona ukushintshaniswa; izikhombisi ze-mod, ukuxhomeka, ukuhleleka komthwalo kanye nokulungiswa kwesiphakeli esinikezelwe kufanele kuhambisane nokwakhiwa okufakiwe. Hlola izixwayiso ezingazinzile futhi usekele umhlaba ngaphambi kokuba ushintshe.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>KUDINGEKILE ukuhlolwa okubucayi:
 
 1. Qalisa iseva ngokuphelele ukuze iqale, uyivale, bese ulungisa izilungiselelo zakho zeseva!
 
-2. Shintsha igama elithi "Game.ini" ukuze kumiswe imithetho yomkhakha nokulawulwa kokufinyelela okuphephile.
+2. Hlola 'DedicatedServerConfig.cfg' bese ushintsha iphasiwedi engazenzakaleli ngaphambi kokubamba.
 
 3. Idokhumenti Esemthethweni: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Amaphakheji we-mod server</value></data>
@@ -14401,4 +14402,92 @@ Vuma kuphela uma leli igama lakho lomsebenzisi.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ukuhlanganiswa kokufinyelela okukude akudlulisi. Uma usebenzisa ukufinyelela okukude, xhuma ikhompyutha entsha ne-akhawunti yakho ku manager.synix.info ngemuva kokubuyisela i-Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ukusekelwa kwe-mods yesiphakeli akuqinisekisiwe kule nguqulo. Hlola imiyalo yomlobi we-mod yesiphakeli esizinikezele ngaphambi kokukhetha ifolda.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Amaphakheji we-Mod we-Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Beka amafayela ahambisanayo e-.pak ngqo kufolda ye-mods yesiphakeli esinikezelwe. Sebenzisa amagama amafayela ahlukile futhi ugcine iseva nabadlali bezinhlobo ezihambisanayo.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Faka ukwakhiwa okuhambisanayo kwe-Metamod ne-CounterStrikeSharp ngaphansi kwe-game/csgo/addons. Landela imiyalo yomlobi we-plugin ukuze uthole ukuxhomeka nokuqala kabusha kweseva.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Amaphakheji okuguqula amaseva</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Khetha umkhombandlela womzali wamafolda wephakeji nge---mods-dir bese udlulisa ama-ID womshini wokupakisha ku---enable-mods. Hlola ukuhambisana kwe- save ngaphambi kokuthi unike amandla ukupakisha.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ithuluzi Steam iqala AceSquaredDedicated.exe ngqo. Hlola izilungiselelo zesiphakeli ngaphambi kokwabelana ngokuxhumeka.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ukuqalisa kokuqala kwakha i-Server Config.ini. Misa iseva ukuze ishintshe izilungiselelo zokuxhuma nokufinyelela lapho. Hlola ikhonsoli ukuze uthole ikhodi yakho yokujoyina.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Hlola i-StartServer.bat enikeziwe nezilungiselelo zesiphakeli sakho ngaphambi kokuqala. I-launcher ilayisha izilungiselelo zensizakalo yomshicileli online.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Assetto Corsa EVO. Sebenzisa i-server launcher enikeziwe ukuze ukhethe amathrekhi, izimoto, izilungiselelo zenethiwekhi nemithetho yeseshini. Qala futhi uyeke ukusebenza ku-launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ukubuyekeza AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Lungiselela iphasiwedi, umthamo kanye ne-ID yomlawuli Steam ngaphambi kokubamba.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Funda isitatimende sokukhishwa kwezinsizakalo ezifakiwe emafayeleni wesiphakeli ngaphambi kokuqala. Hlola izilungiselelo zesiphakeli bese ugcina indawo ngaphambi kokumema abadlali.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Sebenzisa izilungiselelo zesiphakeli esizinikezele ukuze ulawule ukufinyelela nokuxhumana. Hlola ikhonsoli ukuze uthole imininingwane yokuxhuma.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Hlola u-Birthright\Saved\Config\WindowsServer\Game.ini ukuze uthole igama nesinqumo sesiphakeli. Iseva ilawula izilungiselelo zenethiwekhi yayo.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ngemva kokuqala kokuqala, yima iseva. Lungiselela izilawuli nezilungiselelo zomhlaba ku-BRICK_2\Saved\BrickServer.json. Hlola i-SERVER_SETTINGS.txt kufolda efanayo.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Yakha ithokheni yokusingatha iseva enikezelwe ku-akhawunti yakho ye-Brickadia. Yigcine iyimfihlo futhi usebenzise ithokheni ehlukile esimweni ngasinye.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Ikhophi ServerSettingsExample.ini kuya ku-CURE2\Saved\Config\WindowsServer\ServerSettings.ini uma ingekho kakade. Hlola ukujikeleza kwemephu, ama-bots kanye nokuvuselelwa okuzenzakalelayo lapho.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Le phrofayili ibamba iseva yomphakathi engu-CS2. Vumela isikhala sokulanda okugcwele kwe-App 730 bese udala i-Steam Game Server Login Token ehlukile kulokhu. Gcina ithokheni liyimfihlo.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Faka isikhathi sokusebenza se-64-bit .NET 6 esifunwa yi-CryoFall. Lungisa i-Data\SettingsServer.xml ngemva kokuthumela kokuqala.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Faka Node.js bese uhlola start.bat enikeziwe ngaphambi kokwethulwa. Ihamba ngo-npm install ilandelwa ngu-npm start futhi ishiya iwindi lomyalo livulekile lapho liphuma. Lungiselela i-settings.json ngaphambi kokubamba.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Hlola ukwakheka kweseva enikezelwe ngaphambi kokumema abadlali. Isixhumanisi esizenzakalelayo sisebenzisa UDP 7777 no 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Hlola i-ID yesiphakeli, isifunda nezilungiselelo ezigciniwe ngaphambi kokubamba. Shintsha i-ID yesiphakeli uma ubamba izikhathi eziningi.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Hlola Start Dedicated Server.bat enikeziwe futhi ulungiselele izilungiselelo zayo zokuqalisa ngaphambi kokusetshenziswa. Ungafaki izitifiketi zesevisi eku-inthanethi ezimpikiswaneni zokuqalisa ze-Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Hlola i-duckoleon_content\config\ConfigTemplate.txt bese ulungisa iseva usebenzisa isibonelo esinikeziwe. Umdlalo uphatha izilungiselelo zawo zenethiwekhi.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>I-Synix isebenzisa izwe le-Synix ku-ServerData. Hlola i-ServerData\appsettings.json nezilungiselelo zomhlaba ku-ServerData\Worlds\Synix ngaphambi kokuvula iseva kubadlali.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Hlola izilungiselelo zesiphakeli kanye nesimo esakhelwe ngaphakathi API esichazwe ku-README.md. Iphuzu lokugcina lesimo lisebenzisa i-port 3000 ngokuzenzakalelayo.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>I-Synix iqala i-GrappleServer enikeziwe ngenqubo yokufaka izingodo. Sebenzisa izilungiselelo zayo zesiphakeli ukuze ufinyelele futhi uhlanganyele.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Isethulo sangaphambilini sika-Steam siqala ngo-Dropzone ku-Wetlands. Sebenzisa idokhumenti yesiphakeli enikeziwe ukubuyekeza imodi yomdlalo, ukubalwa kwama-bot kanye nezilungiselelo zokufanisa.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Hlola ServerConfig.ini ngaphambi kokuqala. I-Synix iqalisa i-ServerMap enikeziwe.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Sebenzisa Configs\server.example.ini njengoba inkomba umdlalo, Steam kanye nemibuzo iziteshi. Hlela izilungiselelo zakho zesiphakeli ngaphambi kokubamba.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ukuqalisa kokuqala kwakha i-server.yaml. Misa iseva ngaphambi kokuhlela ifayela. Sebenzisa i-server.example.yaml njengesiphakamiso bese uhlola imikhawulo yokufinyelela nezilungiselelo zenethiwekhi.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Gang Beasts. Hlola igama, itheku, iphasiwedi kanye nokubonakala komphakathi ku-server wrapper ngaphambi kokubamba.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Le phrofayili iqala iseva GoldSrc ehlanganisiwe nge zamnhlmp mod. Hlola izilungiselelo ze-mod namamephu afakiwe ngaphambi kokubamba.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Industrial Legion. Synix iqala Warfare4Server nge Steam log inketho. Sebenzisa izilungiselelo zesiphakeli esinikezelwe ukuhlela ukufinyelela nokuxhumana.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Qala kanye, unqamule iseva, bese uhlela i-InfiniteRails_Data\config.txt. I-whitelist.txt engenalutho ivumela wonke umuntu ukuba ajoyine.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Lokhu kuqala ibalazwe EpicCity. Hlola isikhumulo sokulalela, umkhawulo womdlali negama leseva ngaphambi kokuba wabelane ngesiphakeli sakho.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Dala i-server-config.json nge-bundled server manager noma inketho ye-server s --init-config. Hlola ukucushwa ngaphambi kokuqala. Ungafaki izitifiketi zesevisi ye-directory ezingxoxweni zokuqalisa.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Landela umhlahlandlela wokufakwa ngaphansi kwe-Setup Instructions bese ubuyekeza i-JsonData\ServerInfo.json ngaphambi kokubamba. Hlola izidingo ze-.NET zokwakhiwa kwe-Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ukubuyekeza KoA\Saved\Config\WindowsServer\GameExample.ini. Setha igama leseshini, gcina igama namaphasiwedi wangasese ku-Game.ini ngaphambi kokubamba.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Legends of Aria Eternal. Lungiselela i-shard yakho ku-dedicated server launcher. Sebenzisa i-launcher ukuze uqale futhi umise i-shard.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopisha server.rp-example.cfg noma server.drift-example.cfg ukuze server.cfg bese uhlela ngaphambi kokuqala. Iseva isebenzisa i-Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Isethulo esivele sinikeziwe se-DeathMatch sisebenzisa isiqondisi sokusetha esingu-DM-Mars nesingu-DedicatedServer2. Hlola i-Steam kanye namatheku omdlalo ngaphambi kokuqala.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Le phrofayili idinga imodi yokuxhumana. Landela README_SERVER.txt ukuze DirectPlay kanye AllSrv ukubhaliswa okukodwa ngendlela interactive. Qeda noma iyiphi inkonzo ye-Allegiance Windows kuqala. I-Synix ayifaki noma iqondise isevisi.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Lokhu kuqala ukucushwa kwangaphambilini kwe-4v4 Hunt ku-Mansion. Hlola izifunda kanye nemithetho yomdlalo ngokumelene start_server.bat enikeziwe lapho ushintsha ukukhethwa kokwethulwa.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Iseva engenawo amakhanda isebenzisa isiteshi esivela ku-Dedicated Server.bat enikeziwe ngokuzenzakalelayo. Hlola izilungiselelo zesiphakeli ngaphambi kokubamba.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>I-Synix isebenzisa i-Windows server executable ku-alpha download. Hlola okukhiphayo kwesiphakeli bese uqedela noma yikuphi ukusetha okudingekayo ngaphambi kokubamba.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Operation Valor. Lungiselela iseva ngezilungiselelo zayo ezihlinzekwe. Hlola imodi yomdlalo ekhethiwe nezilungiselelo zenethiwekhi ngaphambi kokuvumela abadlali ukuba baxhumane.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ukubuyekeza SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Bheka Outerstellar_ServerOverrides_Help.txt ukuze uthole izilungiselelo ezisekelwayo.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Over The Top: WWI. Hlola amafayela we-ServerInfo.ini no-ServerConfiguration.ini kumaseva. Lungiselela izilungiselelo zenethiwekhi bese ufinyelela lapho ngaphambi kokuqala.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Past Fate. Hlola izilungiselelo zeseva ezinikezelwe nokulungiswa kwenethiwekhi ngaphambi kokubamba. Umyalo wokuqalisa we-Windows uvela kuthuluzi leseva le-Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>I-Synix iqalisa i-Windows binary ebizwa ngokuthi i-StartServer.bat. Buyekeza RemSurvival\Saved\Config\WindowsServer ngemva kokuqala.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Lungiselela i-Renown_Combat\Saved\Config\WindowsServer\Engine.ini ngezilungiselelo zesiphakeli esizinikezele se-EpicOnlineServices kuqala. Gcina lawo magugu eyimfihlo. Hlola isibonakaliso esihlukile kanye nezibuko RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Faka isikhathi sokusebenza se-x64 .NET 8. Ku-config.json, setha u-AutoStartWorldName emhlabeni okhona noma ulungise u-AutoCreateAndLoadWorld. Gcina isipele ngaphambi kokushintsha umhlaba.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>I-Synix iqala iseva engenazinhloko. Hlola izilungiselelo zomdlalo ngaphambi kokuba wabelane ngekheli layo.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sebenzisa i-launcher yeseva enikeziwe ukuhlela iseshini bese uqala iseva. Misa iseshini ku-launcher ngaphambi kokuyivala.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Hlela server.cfg ngaphambi kokuqala. Hlola u-Readme-Server.txt ukuze uthole imikhawulo yesiphakeli namafayela angaphansi kuka-ServerConfig ukuze uthole izilungiselelo zomdlalo.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Funda u-SERVER_HOSTING_AGREEMENT.txt ngaphambi kokubamba. Iseva enikezelwe isebenzisa i-ID yomdlalo oyisisekelo Steam lapho iqala.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix iqala dedicated_server.exe ngqo. Hlola izilungiselelo zekhonsoli yomsebenzisi nezemidlalo ngaphambi kokwabelana ngemininingwane yokuxhuma.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Iseva iqala imodi yomphakathi. Hlola amafayela e-game_server_config JSON ku-Bin.Release.Dedicated ukuze uthole iseshini ohlela ukuyiqhuba.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Hlola ukuhlelwa kwesiphakeli bese ugcina indawo ngemuva kokuqalisa kokuqala. Yenza isipele idatha yokugcina yangaphandle ngokwehlukana uma ingaphandle kwedatha yokufaka.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Hlola i-serverconfig.txt ngaphambi kokubamba. Hlola umdlalo, ukudluliswa kwefayela kanye namachweba okubuza angu-Steam kulelo fayela.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ukuqala kokuqala kwakha i-Configs\WorldConfig.ini. Lindela ukuqala ukuqeda, uyeke ukusebenza, bese uhlela lelo fayela ngaphambi kokubamba.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Starbound. Qala kanye, uyeke, bese uhlola i-storage\starbound_server.config. Setha imikhawulo yokufinyelela nama-akhawunti omdlali lapho ngaphambi kokwabelana ngeseva.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>I-Starwaste idala izwe elizenzakalelayo ekuqaleni kokuqala. Sebenzisa isixhumanisi sokuxhuma ngesitifiketi esibekiwe esivela ekhonsoli yeseva. Abasebenzisi bendawo bangase babone iphasiwedi yokuxhuma uma uyifaka kuzinketho zokuqalisa.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Izikhombisi ze-launch.bat ezihlinzekwe zenzelwe imodi yeseva nemodi yomdlalo. Gcwalisa zombili izicelo efasiteleni lesiphakeli. Vala lelo windi ngemva kokuphuma kwesiphakeli.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Buyekeza options.ini ngo Community-Server-Build. Iseva enikeziwe ilalela ku-TCP port 58778. Yabelana ngemininingwane yokuxhumana nabadlali abathembekile kuphela.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Hlola izilungiselelo zomhlaba ngo-settings.json ngaphambi kokuqala. I-Synix igcina izilungiselelo zomhlaba ezifakiwe lapho ushintsha igama leseva, iphasiwedi, itheku noma umkhawulo womdlali.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Lungiselela indawo usebenzisa amathuluzi wesiphakeli ahlinzekwe. Hlola izilungiselelo zokufinyelela nezidingo zenethiwekhi ngaphambi kokwabelana ngendawo.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Qala kanye, bese uyeka. Landela SNM2020\Content\Docs\Dedicated-Server-README.txt ukuze ulungiselele Saved\Config\WindowsServer\Game.ini. Setha i-ID yomnikazi Steam bese usebenzisa igama leseva elivunyelwe.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Khetha indawo yokulondoloza nebalazwe ku-dedicated_server_config.json ngaphambi kokubamba. Hlola izilungiselelo zokuxhaswa kanye nezaplanethi ku-dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Hlola izilungiselelo zesiphakeli nomzila ngemuva kokuqala kokuqala. Ithuluzi le-Steam livula iseva ye-Windows ngaphansi kwe-TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ukubonakala okuzenzakalelayo kungu-LAN. Hlola i-server.cfg ngemva kokuqalisa kokuqala bese usetha iphasiwedi ngaphambi kokuvumela abadlali be-Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>I-Windows launcher ehlanganisiwe idinga i-PowerShell. Hlola README.en.md futhi ulungise imvelo ngaphambi kokubamba. Ifayela elithi example.env liyisithasiselo kuphela.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>I-Synix iqala iseva ezinikezelwe nge-Steam iseva nezinketho zokubhalisa. Hlola ilogi yesiphakeli ukuze uthole imininingwane yakho yokuxhuma.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>I-Synix iqala i-TTT mod ehlanganisiwe kumodi yekhonsoli. Hlola i-ttt\server.cfg nokujikeleza kwemephu ngaphambi kokubamba.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Hlola README_server.txt ngaphambi kokubamba. Iphothifoliyo yombuzo = Isiteshi sokudlala + 1. Shiya kokubili mahhala.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Bhalisa ku-Steam usebenzisa i-akhawunti ephethe i-Ultimate Poker. Lungiselela itafula lakho nezilungiselelo zokufinyelela ku-UP Server. Qinisekisa imininingwane yokuxhuma efasiteleni layo ngaphambi kokuba umeme abadlali.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Gcina indlela efanayo yokulondoloza nesigcawu phakathi kokuqala kabusha. Hlola izidingo zokusabalalisa kabusha ze-Steam ezihlinzekwe ku-README. Umgwaqo womdlalo usebenzisa i-Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Hlola ilogi yeseva nezilungiselelo zomdlalo ngemva kokuqalisa kokuqala. Lungiselela ukufinyelela kumafayela womdlali womdlalo.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Le phrofayili isebenzisa i-Windows Vengeance Reboot esebenzayo kusuka kuthuluzi le-server elizinikezele. Hlola izilungiselelo zesiphakeli ngaphambi kokubamba.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Hlela playlist.txt bese uhlola manual.txt ngaphambi kokubamba. Isethulo esizenzakalelayo se-Steam sivumela ama-bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Hlola amafayela angu-serverprefs afakiwe bese ukhetha izwe kusikhungo sokusebenza. Sebenzisa izintandokazi ezifanayo zesiphakeli zokuqalisa okulandelayo.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Sebenzisa i-WildOmissionServerConfigurator.exe enikeziwe ukuze ulungiselele iseva enikeziwe ngaphambi kokuyiqalisa ku-Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Sebenzisa iwindi lesiphakeli esinikezelwe ukukhetha nokulungisa umhlaba. Qinisekisa izilungiselelo zenethiwekhi zezwe elikhethiwe ngaphambi kokuhlanganyela.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Hlola izilungiselelo nezinketho zokufinyelela ezinikezwa yi-Zector7Server ngaphambi kokwabelana ngemininingwane yakho yokuxhuma.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Lesi yisiqephu se-GoldSrc. Hlola u-zp\server.cfg ngaphambi kokuqala futhi usebenzise amamephu afakwe ngaphansi kuka-zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ukubuyekeza ZSGO\Content\DedicatedServer\ServerConfig.json. Sebenzisa amanani ahlukene umdlalo kanye Steam imibuzo port.</value></data>
 </root>

@@ -6034,6 +6034,7 @@ Synix به ستاسو د اکسایډ فولډر یا پلگ انونه حذف �
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>د Steam ننوتل لغوه شوي ، رد شوي ، یا تصدیق شوی نصب نشي تایید کیدی.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. د Steam سره لاسلیک وکړئ چې د {0} مالکیت لري.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam غلطي: د AppID نه موندل شوی ، هیڅ ګډون نشته ، یا SteamCMD د ناکامۍ راپور ورکړ.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix د ننوتلو تر سمون یا پیل کولو دمخه دا تنظی�
 که چیرې لوبغاړي ګډون ونکړي
 د خپرونې، د لوبې/لوډر نسخې، اړین موډونه، او د ټاکل شوي خپرونې اصلي بندر/پروټوکول چیک کړئ. د ژر وتلو لپاره، د موافقې، چلولو وخت، حافظې، یا انحصار غلطیو لپاره د لوبو دفتر وګورئ.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>په JSON سرور کې د game.mods GUID ننوتل وکاروئ. سیمه ایز -addons / -addonsDir ازموینه د کوربه کولو جلا حالت دی ، نه د Steam ورکشاپ ID نصب کول.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
 
 1. د خپل لومړني پیل لپاره سرور بشپړ پیل کړئ، دا بند کړئ، او بیا ستاسو د سرور تنظیمات تنظیم کړئ!
 
-2. "serverConfig_Core.txt" ته بدلون ورکړئ ترڅو د ډلې اختیارونه، د لوبې حالتونه او د مدیر پیژندګلوي تنظیم کړئ.
+2. "serverconfig_default.txt" ته بدلون ورکړئ ترڅو د ډلې اختیارونه، د لوبې حالتونه او د مدیر پیژندګلوي تنظیم کړئ.
 
 3. رسمي اسناد: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix د "{0}" په اړه موضوع ونه موندله.
@@ -11910,13 +11911,13 @@ Synix د ننوتلو تر سمون یا پیل کولو دمخه دا تنظی�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>مقالې</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>انتخابونه او بهرني سکریپټونه پیل کړئ</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>اړینه نه ده</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
 
-1. د "Settings.xml" لپاره یو ځل سرور پیل کړئ، بیا یې بند کړئ.
+1. د CryoFall لپاره د 64-bit .NET 6 چلولو وخت نصب کړئ، یو ځل سرور پیل کړئ، بیا یې بند کړئ.
 
-2. د XML سند ترمیم کړئ ترڅو د لوبې سرور قواعد او محافظت ارزښتونه تنظیم کړي.
+2. د سرور او د هغې د کاروونکو د تنظیم لپاره 'Data\SettingsServer.xml' ترمیم کړئ.
 
-3. رسمي اسناد: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. رسمي اسناد: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>د Synix موټرو لخوا راپور شوی اوسنی حالت</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
 
@@ -12133,11 +12134,11 @@ Synix تاییدوي چې سیمه ایز پای ټکی د غوره شوي سر�
 تشخیص د Java، حافظې، انحصار، بندر، نړۍ او د ټیک وخت ستونزو لپاره وروستي ورځپاڼې او د حادثې راپورونه لوستل کیږي. هیڅ پیژندل شوي نمونې د دې ثبوت نه دی چې سرور سالم دی. فعالیت د سرچینو څارونکی خلاصوي؛ د CPU او RAM اندازه کول د لوبې ټیک پروفایل کولو ځای نه نیسي.
 
 مهالویشونه د Synix موجوده بیا پیل او ساتنې تنظیمات خلاصوي. مطلوبې ورځې، وخت، د لوبغاړي انتظار چلند، بیک اپ او تازه کولو اختیارونه غوره کړئ، بیا بیا کتنه وکړئ او خوندي کړئ. د کار ځای دوهم مهالویش جوړ نه کوي او نه هم خپل مهالویش په اتوماتيک ډول بدلوي.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
 
-1. یو ځل د "ServerConfig.json" تولید لپاره سرور چل کړئ، بیا یې بند کړئ.
+1. په "SFS2X\config\server.xml" کې د TCP او UDP بندرونو وګورئ.
 
-2. د JSON فایل تازه کړئ ترڅو د کلان قواعد او ټاپو ډولونه وپیژني.
+2. Synix د "SFS2X\oor-server.bat " په واسطه د Java ډک شوي سرور پیل کوي.
 
 3. رسمي اسناد: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>د دې سرور نسخې لپاره د متامود: سرچینې او سرچینې ماډ جوړښت اړین دی. د .smx پلگ انونه په Synergy/addons/sourcemod/plugins کې ځي؛ د ژباړو، لوبې معلوماتو او غزونو سره ملګرتیا خپل مستند فولډرونه ساتي.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>د Satisfactory موډ لوډر سرور موډونه</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>د پراختیا کونکي د ملټي پلیر ماډ ملاتړ او د ماډ مدیر سندونه. د Build 41 او Build 42 موډونه متبادل ندي؛ د ماډ پیژندونکي ، انحصارونه ، د بار ترتیب او د وقف شوي سرور ترتیب باید د نصب شوي جوړښت سره مطابقت ولري. بې ثباته خبرداریونه وڅیړئ او مخکې له دې چې بدلونونه راشي، د نړۍ ملاتړ وکړئ.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>انتقادي سیټ اپ اړین دی:
 
 1. د خپل لومړني پیل لپاره سرور بشپړ پیل کړئ، دا بند کړئ، او بیا ستاسو د سرور تنظیمات تنظیم کړئ!
 
-2. "Game.ini" تعدیل کړئ ترڅو د سکتور مقررات تنظیم او د لاسرسي کنټرول خوندي کړي.
+2. د کوربه کولو دمخه 'DedicatedServerConfig.cfg' وګورئ او د پټنوم رمز بدل کړئ.
 
 3. رسمي اسناد: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>د سرور ماډ پیکجونه</value></data>
@@ -14401,4 +14402,92 @@ Synix خلاص وساتئ یا لږترلږه کړئ. یو خاموش اړیکه
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>د ریموټ لاسرسي جوړه کول نه لیږدول کیږي. که تاسو د ریموټ لاسرسی کاروئ ، نو د Synix بیرته راوستلو وروسته د مدیر.synix.info په نوم خپل حساب سره نوی کمپیوټر جوړه کړئ.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>د دې نسخه لپاره د سرور موډونو ملاتړ تایید شوی نه دی. د فولډر غوره کولو دمخه د موډ لیکوال د وقف شوي سرور لارښوونې چیک کړئ.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>د Starbound لپاره د موډ کڅوړې</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>د .pak مطابقت لرونکي فایلونه په مستقیم ډول د وقف شوي سرور mods فولډر کې ځای په ځای کړئ. د فایلونو ځانګړې نومونه وکاروئ او سرور او لوبغاړي په مطابقت وړ نسخو کې وساتئ.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>د game/csgo/addons لاندې د Metamod او CounterStrikeSharp مطابقت لرونکي جوړښتونه نصب کړئ. د انحصار او سرور بیا پیل لپاره د پلگ ان لیکوال لارښوونې تعقیب کړئ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>د سرور د تعدیل کڅوړې</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>د --mods-dir سره د بسته فولډرونو اصلي لارښود غوره کړئ او د کڅوړې manifest IDs --enable-mods ته واچوئ. د بسته بندۍ فعالولو دمخه د خوندي کولو مطابقت وڅیړئ.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>د Steam وسیله په مستقیم ډول AceSquaredDedicated.exe پیلوي. د اړیکې شریکولو دمخه د سرور خپل تنظیمات وګورئ.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>د لومړي الوتنې Server Config.ini رامنځته کوي. د رالی بدلولو لپاره سرور ودروئ او د لاسرسي تنظیمات هلته. د خپل ګډون کوډ لپاره د کنسول وګورئ.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>د پیل کولو دمخه د چمتو شوي StartServer.bat او ستاسو د سرور تنظیمات چیک کړئ. لانچر د خپرونکي د آنلاین خدماتو تنظیمات باروي.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Assetto Corsa EVO مالکیت لري. د چمتو شوي سرور لانچر څخه کار واخلئ ترڅو ټریکونه ، موټرونه ، د شبکې تنظیمات او د ناستې قواعد غوره کړئ. په لانچر کې د پیل او پای ناستې پیل کړئ.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>د AstroColony\Saved\Config\WindowsServer\ServerSettings.ini بیاکتنه. د کوربه کولو دمخه د رمز، ظرفیت او د مدیر Steam IDs تنظیم کړئ.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>د پیل کولو دمخه د سرور فایلونو سره شامل د مسؤلیت معافیت ولولئ. د لوبغاړو د بللو دمخه د سرور تنظیمات وڅیړئ او موقعیت خوندي کړئ.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>د لاسرسي او شبکې کنټرول لپاره د وقف شوي سرور خپل تنظیمات وکاروئ. د اړیکې د جزیاتو لپاره د هغې کنسول وګورئ.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>د سرور نوم او تشریح لپاره Birthright\Saved\Config\WindowsServer\Game.ini وګورئ. سرور د خپل شبکې تنظیمات اداره کوي.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>د لومړي پیل وروسته، سرور بند کړئ. په BRICK_2\Saved\BrickServer.json کې د مدیرانو او نړۍ تنظیمات تنظیم کړئ. په همدې فولډر کې د SERVER_SETTINGS.txt کتنه وکړئ.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>په خپل Brickadia حساب کې د وقف شوي سرور کوربه توکی تولید کړئ. دا پټ وساتئ او د هرې پیښې لپاره جلا ټوکن وکاروئ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>د ServerSettingsExample.ini څخه تر CURE2\Saved\Config\WindowsServer\ServerSettings.ini پورې کاپي که دا لا هم شتون نلري. د نقشې د دوران، بوټونو او اتوماتيک تازه معلوماتو ته کتنه وکړئ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>دا پروفایل د عام CS2 سرور کوربه کوي. د بشپړ App 730 ډاونلوډ لپاره ځای ورکړئ او د دې مثال لپاره جلا Steam Game Server Login Token جوړ کړئ. دا ټوکن پټ وساتئ.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>د CryoFall لخوا اړین 64-bit .NET 6 چلولو وخت نصب کړئ. د لومړي بار وړلو وروسته Data\SettingsServer.xml تنظیم کړئ.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js نصب کړئ او د پیل کولو دمخه چمتو شوي start.bat وګورئ. دا npm install تعقیبوي او npm start تعقیبوي او د وتلو پر مهال د امر کړکۍ خلاصوي. د کوربه کولو دمخه settings.json تنظیم کړئ.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>د لوبغاړو د بللو دمخه د وقف شوي سرور ترتیب چیک کړئ. د ډیفالټ اتصال UDP 7777 او 7778 کاروي.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>د کوربه کولو دمخه د سرور ID، سیمه او خوندي شوي تنظیمات وګورئ. د سرور ID بدل کړئ که تاسو ډیری مثالونه کوربه کړئ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>د Start Dedicated Server.bat چمتو شوي کتنه وکړئ او د کارولو دمخه د هغې د پیل تنظیمات تنظیم کړئ. د Synix د پیل کولو دلیلونو کې د آنلاین خدماتو اعتبارات مه اچوئ.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt وګورئ او د چمتو شوي مثال په کارولو سره سرور تنظیم کړئ. دا لوبه خپل د شبکې تنظیمات اداره کوي.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix په ServerData کې د Synix نړۍ کاروي. د لوبغاړو لپاره د سرور پرانیستلو دمخه ServerData\appsettings.json او د ServerData\Worlds\Synix کې د نړۍ تنظیمات وګورئ.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>په README.md کې تشریح شوي د سرور تنظیمات او د API په جوړ شوي حالت کې کتنه وکړئ. د حالت پای ټکي د 3000 پورټ په ډیفالټ ډول کاروي.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix د وقف شوي GrappleServer سره د کښت فعالولو سره پیل کوي. د لاسرسي او شبکې لپاره د دې سرور تنظیمات وکاروئ.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>د Steam پری سیټ په Wetlands کې Dropzone پیل کوي. د لوبې حالت، د بوټونو شمیر او د میچ ترتیباتو د کتلو لپاره چمتو شوي سرور اسناد وکاروئ.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>د پیل کولو دمخه ServerConfig.ini وګورئ. Synix د ورکړل شوي ترتیب سره د وقف ServerMap لانچ کوي.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>د لوبې، Steam او پوښتنو بندرونو لپاره د Configs\server.example.ini د مرجع په توګه وکاروئ. د کوربه کولو دمخه خپل سرور تنظیمات ترمیم کړئ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>د لومړي الوتنې server.yaml رامنځته کوي. د فایل د ترمیم کولو دمخه سرور بند کړئ. د server.example.yaml د مرجع په توګه وکاروئ او د لاسرسي محدودیتونه او د شبکې تنظیمات وګورئ.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Gang Beasts مالکیت لري. د کوربه کولو دمخه د چمتو شوي سرور پوښ کې د نوم ، بندر ، رمز او عامه لید لید چیک کړئ.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>دا پروفایل د zamnhlmp ماډ سره د GoldSrc سرور بډل پیل کوي. د کوربه کولو دمخه د ماډ تنظیمات او نصب شوي نقشه وګورئ.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Industrial Legion مالکیت لري. Synix د Warfare4Server سره پیل کیږي د Steam لوګ اختیار سره. د لاسرسي او شبکې جوړولو لپاره د وقف شوي سرور تنظیمات وکاروئ.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>یو ځل پیل کړئ، سرور بند کړئ، بیا InfiniteRails_Data\config.txt ترمیم کړئ. یوه خالي whitelist.txt هرڅوک ته اجازه ورکوي چې ګډون وکړي.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>دا د EpicCity نقشه پیلوي. مخکې له دې چې خپل سرور شریک کړئ، د غوږ پورت، د لوبغاړي حد او د سرور نوم وګورئ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json د بډل شوي سرور مدیر یا د سرور s --init-config اختیار سره رامینځته کړئ. د پیل کولو دمخه د ترتیباتو کتنه وکړئ. د پیل په دلیلونو کې د لارښود خدمت اعتبارات مه اچوئ.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>د Setup Instructions لاندې د نصب لارښود تعقیب کړئ او د کوربه کولو دمخه JsonData\ServerInfo.json وګورئ. د Windows جوړونې لپاره د .NET اړتیاوې وګورئ.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>د KoA\Saved\Config\WindowsServer\GameExample.ini بیاکتنه. د کوربه کولو دمخه د ناستې نوم، نوم او شخصي رمزونه په Game.ini کې وساتئ.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Legends of Aria Eternal مالکیت لري. خپل شیډ په وقف شوي سرور لانچر کې تنظیم کړئ. د لانچر څخه کار واخلئ ترڅو ټوټه پیل او ودروي.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg یا server.drift-example.cfg ته server.cfg کاپي کړئ او د پیل کولو دمخه یې ترمیم کړئ. سرور د Steam ریلی کاروي. د بندر لیږد اړین ندي.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>د وړاندې شوي DeathMatch پری سیټ د DM-Mars او DedicatedServer2 ترتیب لارښود کاروي. د پیل کولو دمخه د Steam او لوبې بندرونه وګورئ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>د دې پروفایل لپاره د تعامل حالت ته اړتیا ده. د DirectPlay لپاره د README_SERVER.txt تعقیب کړئ او په متقابل حالت کې د AllSrv یوځل ثبت کړئ. لومړی د Allegiance Windows خدماتو بند کړئ. Synix د دې خدمت نصب یا اداره نه کوي.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>دا په Mansion کې د 4v4 Hunt پری سیټ پیل کوي. کله چې د پیل کولو اختیارونه بدل شي د چمتو شوي start_server.bat سره د سیمې او لوبې قواعد بیاکتنه وکړئ.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>بې سر سرور په ډیفالټ ډول د ورکړل شوي Dedicated Server.bat بندر کاروي. د کوربه توب کولو دمخه د سرور تنظیمات چیک کړئ.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix په الفا ډاونلوډ کې د Windows سرور اجرا وړ کاروي. د کوربه کولو دمخه د سرور محصول چیک کړئ او هر اړین بیک اینډ ترتیب بشپړ کړئ.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Operation Valor مالکیت لري. د دې چمتو شوي تنظیماتو له لارې سرور تنظیم کړئ. د لوبغاړو ته د اړیکې اجازه ورکولو دمخه د لوبې انتخاب شوي حالت او د شبکې تنظیمات وګورئ.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>د SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini بیاکتنه. د ملاتړ شویو ترتیباتو لپاره Outerstellar_ServerOverrides_Help.txt وګورئ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Over The Top: WWI مالکیت لري. په سرور فایلونو کې ServerInfo.ini او ServerConfiguration.ini وګورئ. د پیل کولو دمخه د شبکې تنظیمات تنظیم کړئ او ورته لاسرسی وکړئ.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Past Fate مالکیت لري. د کوربه کولو دمخه د وقف شوي سرور تنظیمات او د شبکې ترتیب وګورئ. د Windows د پیل امر د Steam سرور وسیلې څخه راځي.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix په StartServer.bat کې د نومول شوي Windows دوه اړخیز لانچ کوي. د لومړي چلن وروسته RemSurvival\Saved\Config\WindowsServer ته کتنه وکړئ.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>لومړی د خپرونکي د وقف شوي سرور EpicOnlineServices تنظیماتو سره Renown_Combat\Saved\Config\WindowsServer\Engine.ini چمتو کړئ. دا ارزښتونه په پټه ساتئ. د جلا باین او RCON بندرونو وګورئ.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>د x64 .NET 8 د چلولو وخت نصب کړئ. په config.json کې، AutoStartWorldName په موجوده نړۍ کې تنظیم کړئ یا AutoCreateAndLoadWorld تنظیم کړئ. مخکې له دې چې نړۍ بدل شي، د ملاتړ ځای ونیسئ.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix د سر پرته سرور پیلوي. د دې پته شریکولو دمخه د لوبې تنظیمات وګورئ.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>د ناستې د تنظیم او د سرور د پیل لپاره چمتو شوي سرور لانچر وکاروئ. مخکې له دې چې دا بند شي، په لانچر کې د غونډې بندول.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>د پیل کولو دمخه د server.cfg ترمیم کړئ. د سرور محدودیتونو لپاره Readme-Server.txt او د لوبې تنظیماتو لپاره د ServerConfig لاندې فایلونه وګورئ.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>د کوربه کولو دمخه SERVER_HOSTING_AGREEMENT.txt ولولئ. وقف شوی سرور د اصلي لوبې Steam ID کاروي کله چې دا پیل کیږي.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix په مستقیم ډول dedicated_server.exe پیل کیږي. د اړیکې د جزیاتو شریکولو دمخه د سرور کنسول او د لوبې تنظیمات وګورئ.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>سرور د ټولنې په حالت کې پیل کیږي. په Bin.Release.Dedicated کې د game_server_config JSON فایلونه وګورئ د هغه ناستې لپاره چې تاسو یې پلان کوئ.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>د سرور ترتیب بیا وګورئ او د لومړي پیل وروسته موقعیت خوندي کړئ. د بهرني ذخیره کولو ډاټا جلا بیک اپ کړئ که دا د نصب لارښود څخه بهر وي.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>د کوربه توب کولو دمخه شامل serverconfig.txt وګورئ. د لوبې، فایلونو لیږد او په دې فایل کې د Steam پوښتنې بندرونه وګورئ.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>د لومړي پيل د Configs\WorldConfig.ini رامنځته کوي. د پیل کولو پای ته رسیدو ته انتظار وکړئ، سرور بند کړئ، بیا د کوربه کولو دمخه دا فایل ترمیم کړئ.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Starbound مالکیت لري. یو ځل پیل کړئ، ودریږئ، بیا د storage\starbound_server.config بیا کتنه وکړئ. د سرور شریکولو دمخه د لاسرسي محدودیتونه او د لوبغاړو حسابونه په کې تنظیم کړئ.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste په لومړي پیل کې د ډیفالټ نړۍ رامینځته کوي. د سرور کنسول څخه د تړل شوي تصدیق سره د اړیکې لینک وکاروئ. ځایی کاروونکي ممکن د اړیکې رمز وګوري که تاسو یې د پیل کولو اختیارونو کې شامل کړئ.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>د سرور حالت او لوبې حالت لپاره د launch.bat تلیفونونه چمتو شوي. د سرور په کړکۍ کې دواړه غوښتنې بشپړ کړئ. هغه کړکۍ بند کړئ کله چې سرور بهر شي.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>په Community-Server-Build کې د options.ini بیاکتنه. چمتو شوی سرور په TCP پورټ 58778 کې غوږ نیسي. د اړیکو تفصیلات یوازې د باور وړ لوبغاړو سره شریک کړئ.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>د پیل کولو دمخه په settings.json کې د نړۍ تنظیمات وګورئ. Synix د نصب شوي نړۍ تنظیمات ساتي کله چې تاسو د سرور نوم ، رمز ، بندر یا لوبغاړي حد بدل کړئ.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>د چمتو شوي سرور وسیلو په کارولو سره د زون ترتیب کړئ. د زون د شریکولو دمخه د لاسرسي تنظیمات او د شبکې اړتیاوې بیاکتنه وکړئ.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>یو ځل پیل کړئ، بیا ودروئ. د Saved\Config\WindowsServer\Game.ini چمتو کولو لپاره SNM2020\Content\Docs\Dedicated-Server-README.txt تعقیب کړئ. د مالک Steam ID ټاکئ او اجازه ورکړل شوي سرور نوم وکاروئ.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>د کوربه توب کولو دمخه د dedicated_server_config.json کې د خوندي کولو ځای او نقشه غوره کړئ. په dedicated_server_attributes.txt کې د بیک اپ او سیارټ تنظیمات وګورئ.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>د لومړي پیل وروسته د سرور تنظیمات او لارښود وګورئ. د Steam وسیله د TheBus\Binaries\Win64 لاندې د Windows سرور پیلوي.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>د مخکینی لید LAN دی. د لومړي پرانستلو وروسته server.cfg وګورئ او د انټرنیټ لوبغاړو ته اجازه ورکولو دمخه یو رمز تنظیم کړئ.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>د Windows ډله ایز لانچر PowerShell ته اړتیا لري. د کوربه توب کولو دمخه د README.en.md بیاکتنه وکړئ او چاپیریال تنظیم کړئ. د example.env دوسیه یواځې د حوالې لپاره ده.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix د Steam سرور او د ثبت اختیارونو سره وقف شوی سرور پیلوي. ستاسو د اړیکو تفصیلاتو لپاره د سرور لاگ وګورئ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix په کنسول حالت کې د TTT موډ بډل پیل کوي. د کوربه توب کولو دمخه د ttt\server.cfg او نقشه دوران وګورئ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>د کوربه توب کولو دمخه د README_server.txt کتنه وکړئ. د پوښتنې بندر = د لوبې بندر + 1. د هرې پېښې لپاره دواړه آزاد کړئ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>د Steam سره لاسلیک وکړئ چې د Ultimate Poker مالکیت لري. په UP Server کې خپل جدول او د لاسرسي تنظیمات تنظیم کړئ. مخکې له دې چې لوبغاړي وغوښتل شي، د اړیکې تفصیلات په کړکۍ کې تایید کړئ.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>د بیا پیل کولو ترمنځ د خوندي کولو لاره او سناریو ورته وساتئ. د Steam د بیا ویشلو اړتیاو لپاره د README چمتو شوي اړتیاوو بیاکتنه. د لوبو ترافیک د Steam ریلی کاروي.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>د لومړي لانچ وروسته د سرور لاگ او د لوبې تنظیمات وګورئ. د لوبې د سرور فایلونو کې د لاسرسي تنظیم کړئ.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>دا پروفایل د وقف شوي سرور وسیلې څخه د Windows Vengeance Reboot اجرا وړ کاروي. د کوربه کولو دمخه د سرور تنظیمات وګورئ.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>د کوربه کولو دمخه playlist.txt ترمیم او manual.txt بیاکتنه وکړئ. د ډیفالټ Steam لانچ پری سیټ بوټونه فعالوي.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>د serverprefs نصب شوي فایلونه وګورئ او د سرور کنسول کې نړۍ غوره کړئ. د راتلونکو پیلونو لپاره د سرور ورته غوره توبونه وکاروئ.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>په Synix کې د پیل کولو دمخه د وقف شوي سرور تنظیم کولو لپاره چمتو شوي WildOmissionServerConfigurator.exe وکاروئ.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>د نړۍ د ټاکلو او تنظیم کولو لپاره د وقف شوي سرور کړکۍ وکاروئ. مخکې له دې چې دا شریک کړئ د ټاکل شوي نړۍ لپاره د شبکې تنظیمات تایید کړئ.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>مخکې له دې چې خپل د اړیکې جزییات شریک کړئ، د Zector7Server لخوا چمتو شوي تنظیمات او د لاسرسي اختیارونه وګورئ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>دا د GoldSrc خپرونه ده. د zp\maps لاندې نصب شوي نقشې د پیل کولو دمخه د zp\server.cfg کتنه او کارول.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>د ZSGO\Content\DedicatedServer\ServerConfig.json بیاکتنه. د لوبې او Steam پوښتنې بندرونو لپاره مختلف ارزښتونه وکاروئ.</value></data>
 </root>

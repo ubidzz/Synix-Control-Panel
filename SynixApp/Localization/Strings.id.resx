@@ -2077,11 +2077,11 @@ Berhenti sebelum mengubah berkas yang memerlukan restart. Jangan ganti dunia yan
 Jika pemain tidak dapat bergabung
 Periksa edisi, versi game/loader, mod yang diperlukan, dan port/protokol yang sebenarnya dari edisi yang dipilih. Untuk keluar lebih awal, periksa log permainan untuk kesepakatan, runtime, memori, atau kesalahan dependensi.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Gunakan entri GUID game.mods di server JSON. Local -addons/-addonsDir testing adalah mode hosting terpisah, bukan instalasi ID Steam Workshop.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
 
 1. Mulai server sepenuhnya untuk peluncuran awal, tutup, dan kemudian konfigur pengaturan server Anda!
 
-2. Ubah &apos;serverConfig_Core.txt&apos; untuk mengatur pilihan resimen, mode permainan, dan ID admin.
+2. Ubah 'serverconfig_default.txt' untuk mengatur pilihan resimen, mode permainan, dan ID admin.
 
 3. Dokumen resmi: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix tidak dapat menemukan topik yang berisi &quot;{0}&quot;.
@@ -2091,13 +2091,13 @@ Cobalah frasa yang lebih pendek atau cari istilah terkait seperti Satisfactory, 
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Artikel</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Opsi Peluncuran dan Skrip Eksternal</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Tidak wajib</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
 
-1. Inisiasi server sekali untuk keluaran &apos;Settings.xml&apos;, lalu tutup.
+1. Instal 64-bit .NET 6 runtime untuk CryoFall, buka server sekali, lalu matikan.
 
-2. Sunting dokumen XML untuk menyesuaikan aturan server permainan dan nilai perlindungan.
+2. Mengedit 'Data\SettingsServer.xml' untuk mengkonfigurasi server dan operatornya.
 
-3. Dokumen resmi: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dokumen resmi: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Status saat ini dilaporkan oleh mesin Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
 
@@ -2314,11 +2314,11 @@ Diagnostik dan jadwal
 Diagnostik membaca log terbaru dan ekor laporan kegagalan untuk masalah umum Java, memori, ketergantungan, port, dunia, dan tick-time. Tidak ada pola yang dideteksi bukanlah bukti server sehat. Performa membuka monitor sumber daya; CPU dan RAM pengukuran tidak merupakan pengganti untuk game tick profiling.
 
 Jadwal membuka Synix&apos;s yang ada restart dan tetapan pemeliharaan. Pilih hari yang diinginkan, waktu, perilaku player-wait, backup, dan opsi pembaruan, kemudian periksa dan simpan. Ruang kerja tidak membuat scheduler kedua atau mengubah jadwal Anda secara otomatis.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
 
-1. Jalankan server sekali untuk menghasilkan &apos;ServerConfig.json&apos;, lalu tutup.
+1. Periksa port TCP dan UDP di 'SFS2X\config\server.xml'.
 
-2. Perbarui berkas JSON untuk mendefinisikan aturan klan dan jenis pulau.
+2. Synix memulai paket Java server melalui 'SFS2X\oor-server.bat'.
 
 3. Dokumen resmi: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -3036,11 +3036,11 @@ Jaga tes jaringan apapun yang terbatas pada port dan protokol permainan yang seb
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Memerlukan kompatibel Metamod:Source dan SourceMod build untuk versi server ini. Plugin.smx yang dikompilasi masuk ke synergy/addons/sourcemod/plugins; terjemahan yang disertakan, gamedata dan ekstensi mempertahankan folder dokumentasi mereka.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Mod server Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Pembangun dokumen multiplayer mod dukungan dan seorang mod manager. Build 41 dan Build 42 mods tidak dapat ditukar; mod identifiers, dependensi, urutan beban dan konfigurasi server khusus harus sesuai dengan build yang terinstal. Lihat peringatan build-unstable dan backup dunia sebelum perubahan.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>SETUP KRITIKAL DIPERLUKAN:
 
 1. Mulai server sepenuhnya untuk peluncuran awal, tutup, dan kemudian konfigur pengaturan server Anda!
 
-2. Ubah &apos;Game.ini&apos; untuk mengatur peraturan sektor dan mengamankan kontrol akses.
+2. Periksa 'DedicatedServerConfig.cfg' dan ubah kata sandi default sebelum hosting.
 
 3. Dokumen resmi: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Paket mod server</value></data>
@@ -5416,6 +5416,7 @@ Rebuild Synix dan jalankan tes definisi tertanam sebelum merilis.</value></data>
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>tidak ada Java terpasang</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>Nama akun Steam diperlukan untuk permainan ini.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Masuk ke Steam dengan akun yang memiliki {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Kesalahan: AppID tidak ditemukan, tidak ada langganan, atau SteamCMD melaporkan kegagalan.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam otoritas akun dibatalkan, ditolak, atau tidak dapat diselesaikan.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD Gagal (Kode: {0})</value></data>
@@ -7848,5 +7849,93 @@ Setujui hanya jika ini nama pengguna Anda.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Pemasangan untuk akses jarak jauh tidak ikut dipindahkan. Jika Anda menggunakan akses jarak jauh, pasangkan komputer baru dengan akun Anda di manager.synix.info setelah memulihkan Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Dukungan untuk server mod belum diverifikasi untuk versi ini. Periksa instruksi server khusus penulis mod sebelum memilih folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paket mod untuk Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Masukkan file .pak yang kompatibel langsung ke folder mods dari server khusus. Gunakan nama file yang unik dan simpan server dan pemain pada versi yang kompatibel.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Instal build yang kompatibel dari Metamod dan CounterStrikeSharp di bawah game/csgo/addons. Ikuti instruksi penulis plugin untuk ketergantungan dan restart server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Paket modifikasi server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Pilih direktori induk folder paket dengan --mods-dir dan paskan ID manifest paket ke --enable-mods. Periksa kompatibilitas save sebelum mengaktifkan paket.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Alat Steam memulai AceSquaredDedicated.exe langsung. Periksa pengaturan server sendiri sebelum berbagi koneksi.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Peluncuran pertama menciptakan Server Config.ini. Hentikan server untuk mengubah rel dan akses pengaturan di sana. Periksa konsol untuk kode bergabung Anda.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Periksa StartServer.bat dan pengaturan server Anda sebelum memulai. Launcher memuat pengaturan layanan online penerbit.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Assetto Corsa EVO. Gunakan peluncur server yang disediakan untuk memilih trek, mobil, pengaturan jaringan dan aturan sesi. Mulai dan berhenti sesi di peluncur.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ulasan AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigurasi kata sandi, kapasitas dan ID administrator Steam sebelum hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Baca pernyataan penolakan tanggung jawab yang termasuk dengan file server sebelum memulai. Periksa pengaturan server dan simpan lokasi sebelum mengundang pemain.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Gunakan pengaturan server khusus untuk mengontrol akses dan jaringan. Periksa konsolnya untuk rincian koneksi.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Periksa Birthright\Saved\Config\WindowsServer\Game.ini untuk nama dan deskripsi server. Server mengelola pengaturan jaringan.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Setelah memulai pertama kali, berhenti server. Mengkonfigurasi administrator dan pengaturan dunia di BRICK_2\Saved\BrickServer.json. Periksa SERVER_SETTINGS.txt di folder yang sama.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Menghasilkan token hosting server khusus di akun Brickadia Anda. Jaga rahasia dan gunakan token terpisah untuk setiap kasus.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Salinan ServerSettingsExample.ini sampai CURE2\Saved\Config\WindowsServer\ServerSettings.ini jika belum ada. Periksa rotasi peta, bot dan pembaruan otomatis di sana.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profil ini menampung server CS2 publik. Beri ruang untuk download App 730 penuh dan buat Steam Game Server Login Token terpisah untuk contoh ini. Jaga token pribadi.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Install 64-bit .NET 6 runtime yang dibutuhkan oleh CryoFall. Mengkonfigurasi Data\SettingsServer.xml setelah peluncuran pertama.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Instal Node.js dan periksa start.bat yang disediakan sebelum peluncuran. Ini berjalan npm install diikuti oleh npm start dan meninggalkan jendela perintah terbuka pada keluar. Mengkonfigurasi settings.json sebelum hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Periksa konfigurasi server khusus sebelum mengundang pemain. Koneksi standar menggunakan UDP 7777 dan 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Periksa ID server, wilayah dan pengaturan yang disimpan sebelum hosting. Mengubah ID server jika Anda meng-host beberapa instansi.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Periksa Start Dedicated Server.bat yang disediakan dan konfigurasi pengaturan peluncuran sebelum digunakan. Jangan masukkan kredensial layanan online ke dalam argumen startup dari Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Periksa duckoleon_content\config\ConfigTemplate.txt dan konfigurasi server menggunakan contoh yang diberikan. Permainan mengelola pengaturan jaringan sendiri.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix menggunakan dunia Synix di ServerData. Periksa ServerData\appsettings.json dan pengaturan dunia di ServerData\Worlds\Synix sebelum membuka server untuk pemain.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Periksa pengaturan server dan status built-in API yang dijelaskan dalam README.md. Status endpoint menggunakan port 3000 secara default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix memulai GrappleServer khusus dengan logging diaktifkan. Gunakan pengaturan servernya untuk akses dan jaringan.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam preset dimulai Dropzone pada Wetlands. Gunakan dokumentasi server yang disediakan untuk meninjau mode game, jumlah bot dan pengaturan pertandingan.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Periksa ServerConfig.ini sebelum memulai. Synix meluncurkan ServerMap khusus dengan konfigurasi yang disediakan.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Gunakan Configs\server.example.ini sebagai referensi untuk permainan, Steam dan port query. Mengedit pengaturan server Anda sendiri sebelum hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Peluncuran pertama menciptakan server.yaml. Hentikan server sebelum mengedit file. Gunakan server.example.yaml sebagai referensi dan meninjau pembatasan akses dan pengaturan jaringan.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Gang Beasts. Periksa nama, port, kata sandi dan visibilitas publik dalam wrapper server yang disediakan sebelum hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profil ini memulai server GoldSrc dengan mod zamnhlmp. Periksa pengaturan mod dan peta yang dipasang sebelum hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Industrial Legion. Synix dimulai Warfare4Server dengan opsi log Steam. Gunakan pengaturan server khusus untuk mengkonfigurasi akses dan jaringan.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Mulai sekali, berhenti server, lalu edit InfiniteRails_Data\config.txt. whitelist.txt kosong memungkinkan semua orang untuk bergabung.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ini memulai peta EpicCity. Periksa listen port, limit player dan nama server sebelum berbagi server Anda.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Buat server-config.json dengan pengelola server bundled atau pilihan server s --init-config. Periksa konfigurasi sebelum memulai. Jangan masukkan kredensial layanan direktori ke dalam argumen startup.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Ikuti panduan instalasi di bawah Setup Instructions dan periksa JsonData\ServerInfo.json sebelum hosting. Periksa persyaratan .NET untuk konstruksi Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ulasan KoA\Saved\Config\WindowsServer\GameExample.ini. Setel nama sesi, simpan nama dan kata sandi pribadi di Game.ini sebelum hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Legends of Aria Eternal. Mengkonfigurasi shard Anda di dedicated server launcher. Gunakan peluncur untuk memulai dan menghentikan pecahan.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Salin server.rp-example.cfg atau server.drift-example.cfg ke server.cfg dan edit sebelum memulai. Server menggunakan relay Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Preset DeathMatch yang disediakan menggunakan direktori konfigurasi DM-Mars dan DedicatedServer2. Periksa Steam dan port game sebelum memulai.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profil ini membutuhkan mode interaktif. Ikuti README_SERVER.txt untuk DirectPlay dan satu kali AllSrv pendaftaran dalam mode interaktif. Hentikan layanan Allegiance Windows dulu. Synix tidak menginstal atau mengelola layanan.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ini memulai preset 4v4 Hunt pada Mansion. Periksa aturan wilayah dan permainan terhadap start_server.bat yang disediakan saat mengubah opsi peluncuran.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Server tanpa kepala menggunakan port dari Dedicated Server.bat yang disediakan secara default. Periksa pengaturan server sebelum hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix menggunakan server Windows yang bisa dieksekusi dalam unduhan alfa. Periksa output server dan selesaikan pengaturan backend yang diperlukan sebelum hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Operation Valor. Mengkonfigurasi server melalui pengaturan yang disediakan. Periksa mode game dan pengaturan jaringan yang dipilih sebelum memungkinkan pemain untuk terhubung.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ulasan SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Lihat Outerstellar_ServerOverrides_Help.txt untuk pengaturan yang didukung.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Over The Top: WWI. Periksa ServerInfo.ini dan ServerConfiguration.ini di file server. Mengkonfigurasi pengaturan jaringan dan akses ke sana sebelum memulai.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Past Fate. Periksa pengaturan server khusus dan konfigurasi jaringan sebelum hosting. Komando peluncuran Windows berasal dari alat server Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix meluncurkan biner Windows yang dinamai di StartServer.bat. Ulasan RemSurvival\Saved\Config\WindowsServer setelah balapan pertama.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Persiapkan Renown_Combat\Saved\Config\WindowsServer\Engine.ini dengan penerbit s server khusus EpicOnlineServices pengaturan pertama. Jaga nilai-nilai itu rahasia. Periksa beacon terpisah dan RCON port.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Masukkan x64 .NET 8 runtime. Pada config.json, set AutoStartWorldName ke dunia yang ada atau mengkonfigurasi AutoCreateAndLoadWorld. Simpan cadangan sebelum mengubah dunia.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix memulai server tanpa kepala. Periksa pengaturan game sebelum berbagi alamatnya.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Gunakan peluncur server yang disediakan untuk mengkonfigurasi sesi dan memulai server. Hentikan sesi di peluncur sebelum menutupnya.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg sebelum memulai. Periksa Readme-Server.txt untuk batas server dan file di bawah ServerConfig untuk pengaturan game.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Baca SERVER_HOSTING_AGREEMENT.txt sebelum hosting. Server khusus menggunakan game dasar Steam ID saat dimulai.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix dimulai dedicated_server.exe langsung. Periksa pengaturan konsol server dan game sebelum berbagi rincian koneksi.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Server dimulai dalam mode komunitas. Periksa file game_server_config JSON di Bin.Release.Dedicated untuk sesi yang Anda rencanakan untuk dijalankan.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Periksa konfigurasi server dan simpan lokasi setelah peluncuran pertama. Membuat cadangan data penyimpanan eksternal secara terpisah jika berada di luar direktori instalasi.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Periksa serverconfig.txt sebelum hosting. Periksa game, transfer file dan port Steam query di file itu.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Awal pertama menciptakan Configs\WorldConfig.ini. Tunggu inisialisasi selesai, berhenti server, lalu edit file itu sebelum hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Starbound. Mulai sekali, berhenti, lalu meninjau storage\starbound_server.config. Tentukan batasan akses dan akun pemain di sana sebelum berbagi server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste menciptakan dunia default pada awal pertama. Gunakan tautan koneksi dengan sertifikat yang ditempel dari konsol server. Pengguna lokal mungkin melihat kata sandi koneksi jika Anda menyertakannya dalam opsi startup.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat yang disediakan untuk mode server dan mode game. Lengkapkan kedua perintah di jendela server. Tutup jendela itu setelah server keluar.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Periksa options.ini di Community-Server-Build. Server yang disediakan mendengarkan di TCP port 58778. Bagikan rincian koneksi hanya dengan pemain yang dapat diandalkan.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Lihat pengaturan dunia di settings.json sebelum memulai. Synix menyimpan pengaturan dunia yang terpasang ketika Anda mengubah nama server, kata sandi, port atau batas pemain.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Mengkonfigurasi zona menggunakan alat server yang disediakan. Periksa pengaturan akses dan persyaratan jaringan sebelum berbagi zona.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Mulai sekali, lalu berhenti. Ikuti SNM2020\Content\Docs\Dedicated-Server-README.txt untuk mempersiapkan Saved\Config\WindowsServer\Game.ini. Setel pemilik ID Steam dan gunakan nama server yang diizinkan.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pilih slot simpan dan peta di dedicated_server_config.json sebelum hosting. Periksa cadangan dan pengaturan planet di dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Periksa pengaturan server dan rute setelah awal pertama. Alat Steam meluncurkan server Windows di bawah TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Visibilitas standar adalah LAN. Periksa server.cfg setelah peluncuran pertama dan atur kata sandi sebelum memungkinkan pemain Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Peluncur Windows membutuhkan PowerShell. Ulasan README.en.md dan mengkonfigurasi lingkungan sebelum hosting. File example.env hanya referensi.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix memulai server khusus dengan server Steam dan opsi log. Periksa log server untuk rincian koneksi Anda.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix memulai mod TTT dalam mode konsol. Periksa ttt\server.cfg dan rotasi peta sebelum hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Periksa README_server.txt sebelum hosting. Port kueri = Port game + 1. Biarkan keduanya bebas untuk setiap kasus.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Masuk ke Steam dengan akun yang memiliki Ultimate Poker. Mengkonfigurasi tabel dan pengaturan akses Anda di UP Server. Konfirmasi rincian koneksi di jendela sebelum mengundang pemain.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Simpan jalur save dan skenario yang sama antara restart. Periksa kembali persyaratan README yang diberikan untuk Steam yang dapat didistribusikan. Lalu lintas game menggunakan Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Periksa log server dan pengaturan game setelah peluncuran pertama. Mengkonfigurasi akses di file server game.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profil ini menggunakan Windows Vengeance Reboot yang dapat dijalankan dari alat server khusus. Periksa pengaturan server sebelum hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Mengedit playlist.txt dan meninjau manual.txt sebelum hosting. Default Steam peluncuran prasetel memungkinkan bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Periksa file serverprefs yang terinstal dan pilih dunia di konsol server. Gunakan preferensi server yang sama untuk start berikutnya.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Gunakan WildOmissionServerConfigurator.exe yang disediakan untuk mengkonfigurasi server khusus sebelum memulai pada Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Gunakan jendela server khusus untuk memilih dan mengkonfigurasi dunia. Konfirmasi pengaturan jaringan untuk dunia yang dipilih sebelum membagikannya.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Periksa pengaturan dan opsi akses yang disediakan oleh Zector7Server sebelum berbagi rincian koneksi Anda.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ini edisi GoldSrc. Periksa zp\server.cfg sebelum memulai dan gunakan peta yang dipasang di bawah zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ulasan ZSGO\Content\DedicatedServer\ServerConfig.json. Gunakan nilai yang berbeda untuk permainan dan port kueri Steam.</value></data>
 </root>
 

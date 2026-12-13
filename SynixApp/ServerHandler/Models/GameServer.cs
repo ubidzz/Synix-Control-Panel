@@ -113,6 +113,7 @@ public sealed class GameLaunchBehavior
 {
 	// Some dedicated servers register with the client app ID, not their SteamCMD package ID.
 	public string SteamAppId { get; init; } = string.Empty;
+	public bool UseInstallDirectory { get; init; }
 	public bool RunElevated { get; init; }
 	public bool RequiresVisibleWindow { get; init; }
 	public GameLifecycleTrackingMode LifecycleTracking { get; init; } =
@@ -146,6 +147,9 @@ public class GameDefinition
 	public string ExternalDataFolderName { get; init; } = string.Empty;
 	[JsonIgnore]
 	public string[] RequiredLaunchFiles { get; init; } = [];
+	// These files come from a shared Steam depot, not a manual export from the client.
+	internal bool RequiresSharedSteamContent => DefinitionId == "blade-symphony";
+	internal bool RequiresManualLaunchFiles => RequiredLaunchFiles.Length > 0 && !RequiresSharedSteamContent;
 	[JsonIgnore]
 	public string[] OptionalLaunchFiles { get; init; } = [];
 	[JsonIgnore]
@@ -392,7 +396,7 @@ public class GameServer
 	public DateTime? StartTime { get; set; }
 	public double RamUsage { get; set; }
 	[JsonIgnore]
-	public bool IsProbing { get; set; } = false;
+	internal Task<bool>? StartupProbe { get; set; }
 	public string GameVersion { get; set; } = "Latest";
 	public string MinecraftEdition { get; set; } = "Java";
 	public string MinecraftLoader { get; set; } = "Vanilla";

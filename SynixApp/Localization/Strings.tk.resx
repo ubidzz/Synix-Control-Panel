@@ -6034,6 +6034,7 @@ Synix ýene-de açylmasa, eýýämki Synix programyňy ýükläň ýa-da GitHub-
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam girizi tükendi, ret edildi ýa-da tassyklanan gurluşykany barlap bolmady.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0}-iň eýesi bolan bir hasabat bilen Steam-e gir.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Hata: AppID tapylmady, abonament ýok, ýa-da SteamCMD hata habar berdi.</value>
   </data>
@@ -11896,11 +11897,11 @@ Täzeden işletmegi talap edýän faýllary üýtgetmezden öň serweri duruzyň
 Eger oýunçylar goşulyp bilmeseler
 Editany, oýun / yükleýji görnüşlerini, gerekli modlary we saýlanan edityň hakyky portuny/protokolyny barlaň. Ertir çykmak üçin oýun žurnalyny barlaň. Ýatlama, ýatlama ýa-da baglylyk ýalňyşlyklary bar.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON serwerinde game.mods GUID girizileri ulanyň. Lokal -addons/-addonsDir testi Steam Workshop ID quraşmasy däl-de, aýry hosting usulydyr.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kritik serişdeler gerek:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kritik serişdeler gerek:
 
 1. Serwerini başdan geçirmek üçin doly başla, ony söndür we soňra serwer parametrleriňi üýtget!
 
-2. "serverConfig_Core.txt" bölümiň saýlap-seçmegi, oýun görnüşleri we serkerdäniň ID-lerini üýtgetmek üçin üýtget.
+2. "serverconfig_default.txt" bölümiň saýlap-seçmegi, oýun görnüşleri we serkerdäniň ID-lerini üýtgetmek üçin üýtget.
 
 3. Resmi dokumentatsiya: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix "{0}" diýen tema tapyp bilmedi.
@@ -11910,13 +11911,13 @@ Gysyraky jümle ýa-da Satisfactory, token, Minecraft, import, transfer, backup,
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Makala</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Çykyşlary we daşky skriptleri başlaň</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Çykylmadyk</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kritik serişdeler gerek:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kritik serişdeler gerek:
 
-1. Serveri bir gezek "Settings.xml" çykarmak üçin başlat, soňra ony söndür.
+1. CryoFall-iň 64-bit .NET 6-iň işleýş wagtyny goý, bir gezek serwerini başla, soňra ony söndür.
 
-2. XML dokumentini oýun serveri kadalaryny we gorag qiymetlerini üýtgetmek üçin üýtget.
+2. Serwer we onuň işleýjileri üçin "Data\SettingsServer.xml" düzedişle.
 
-3. Resmi dokumentatsiya: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Resmi dokumentatsiya: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix motorynyň habar beren häzirki ýagdaýy</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kritik serişdeler gerek:
 
@@ -12133,11 +12134,11 @@ DİAGNOSTIK SYZLASY
 Diagnostika Java, ýatlatma, baglanyşygy, port, dünýä we tik wagt problemleri üçin soňky gün tertibini we uçuş hasabatyny okaýar. Serveriň saglygynyň subutnamasy bolmasa-da, bir nusga tapylmaýar. Sertifikasy resurs monitoryny açýar; CPU we RAM ölçegleri oýun ýykylma profilynyň ýerine gelmeýär.
 
 Jadwallar Synix-iň eýýämki täzeden başlamak we bejeriş parametrlerini açýar. Islän günleri, wagtyny, oýunçynyň garaşmagyny, gaýd etmegini we täzelenmegini saýlaň, soňra seredip saklaň. Iş meýdançasy ikinji planlama döretmeýär ýa-da özdiýen wagtyňy üýtgetmeýär.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kritik serişdeler gerek:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kritik serişdeler gerek:
 
-1. Serveri bir gezek "ServerConfig.json" döretmek üçin başla, soňra ony söndür.
+1. TCP we UDP portlaryny "SFS2X\config\server.xml" diýen bölümde barlaň.
 
-2. JSON faýlyny täzeden belläp geçiň.
+2. Synix "SFS2X\oor-server.bat" arkaly Java serwerini başlaýar.
 
 3. Resmi dokumentatsiya: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Uzak gözegçilik bilen oýunçynyň ulanmagy aýry ýoly. API ýa-da Discord ha
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Bu server versiýasy üçin Metamod:Source we SourceMod gurluşygyny talap edýär. .smx plaginleri synergy / goşmaçalar / esbap usullary / plaginler bilen goşulýar; terjimeleri, gamedatalary we uzaltmalaryny goldaýan dokumentleşdirilen galterleri saklaýarlar.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader server modlary</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Gelişimci köp oýnaýjy mod-lary goldaýar we mod-lar ýola getirýär. Build 41 we Build 42 modlary özara üýtgeşik däl; mod identifikatorlary, baglanyşygylar, yüklenme düzgüni we ýörite serwer düzgüni goýulýan gurluşyk bilen deň bolmaly. Ähli özgerişikler bolmanka, düýşüňi goramak üçin duýduryşlary gözden geçir.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kritik serişdeler gerek:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kritik serişdeler gerek:
 
 1. Serwerini başdan geçirmek üçin doly başla, ony söndür we soňra serwer parametrleriňi üýtget!
 
-2. "Game.ini" bölümini üýtgetmek üçin, sektor kadalaryny we howpsuz giriş kontrollerini döretmek.
+2. "DedicatedServerConfig.cfg" ny barlaň we hostingden öň öň öňki paroluny üýtget.
 
 3. Resmi dokumentatsiya: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod paketleri</value></data>
@@ -14401,4 +14402,92 @@ Eger bu seniň ulanýan adyň bolsa, ony kabul et.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Uzakdan barylýan eşikler geçirilmeýär. Eger siz uzyn ulansaňyz, Synix-i täzeden döredenden soň, täze kompýuteriňiz bilen administrator.synix.info adresindäki hasabatyňyz bilen birleşdiriň.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Serwer modlary üçin kömek bu versiýa üçin tassyklanmady. Bir folder saýlamazdan öň mod avtor s dedicated server görkezmelerini barlaň.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound mod paketleri</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>.pak faýlyny sada serweriniň mods möhürine goýmak. Ýeke faýl adlaryny ulan we serwer we oýnaýjylary deňeşdirilen görnüşlerde sakla.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod we CounterStrikeSharp-iň game/csgo/addons-iň deňeşdirilen gurluşykly ýüklerini goý. Baýlyklar we server gaýtargylary üçin ekleme avtorynyň görkezmesine eýeriň.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server üýtgeşik paketleri</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir-iň bilen paket kagyzdarynyň ana kagyzyny saýla we paket manifestiniň ID-lerini --enable-mods-e geç. Öýlenýän ýükümi açmazyndan öň, gaýd edýän ýükümiň deňeşdirilmegini barlaň.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam gural AceSquaredDedicated.exe-iň başlanmagyny başlaýar. Bir baglanyşygy paýlaşmazdan öň, serweriniň öz ayarlaryny barlaň.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ilkinji atyş Server Config.ini ýaradýar. Serveri retirle we oňa girmek üçin goý. Konsoldan şertnamanyňy barlaň.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Başlamazdan öň StartServer.bat-i we serwerinize seret. Launcher çapçynyň onlayn-servisini goýýar.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO-iň eýesi bolan bir hasabat bilen Steam-e gir. Server başlatyjyny ulanyp, yzlary, arabalary, tarapy gurallary we sessiýa kadalaryny saýlaň. Çykyşda oturyşyklary başla we toptama.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini-i barlaň Seretmezden öň, şifre, kapasitedi we Steam-iñ idlerini saýlap-seçen.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Başlamazdan öň server faýllary bilen baglanyşykly jogapkärçiligi taşlamak kararyny okamaly. Oýlanjylary çagyrmazdan öň, serwer düzümlerini barla we ýerini sakla.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Giriş we şertleşmegi kontrol etmek üçin, ýörite serveriň öz ayarlaryny ulan. Äht baglanyşygy maglumatlary üçin onuň konsoluny barlaň.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Server ady we taryhy üçin Birthright\Saved\Config\WindowsServer\Game.ini-i barlaň. Serwer öz tarapyndan guramalary bejerýär.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ilkinji başlanandan soň, serwerini sakla. BRICK_2\Saved\BrickServer.json-de serwerleri we düýş parametrlerini düzäň. SERVER_SETTINGS.txt-i şol bir folderda seret.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia hasabyňyza server hosting tokeni ýarat. Ony gizlin sakla we her gezek aýratyn belgini ulan.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini-den CURE2\Saved\Config\WindowsServer\ServerSettings.ini-e çenli nusgalar, eger ol eýýäm ýok bolsa. Harita döwrişini, robotlary we avtomatik täzelikleri barlaň.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Bu profyldaky CS2-iň umumy serveri bar. Bu mysal üçin App 730-iň doly alynmagy üçin ýer ber we aýry Steam Game Server Login Token-i ýarat. Tokeni gizlin sakla.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall-de talap edilýän 64-bit .NET 6-iň ýörite wagtyny goý. Data\SettingsServer.xml-i ilkinji atyşdan soň düzüň.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js-i goýup, çykyşdan öň berilýän start.bat-i barlaň. Ol npm install-iň yzyna npm start-iň gelmegi bilen çykyşda ähtiň penjiresi açylýar. Gowy öýden öň settings.json-i döret.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Çapany çagyrmazdan öň, ýörite server konfigurasyny barlaň. Pikirli ulanma UDP 7777 we 7778 ulanýar.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Server ID, bölge we salnan düzgüni barlaň. Eger sen köp mysallary goýsaň, server ID-ni üýtget.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Berilen Start Dedicated Server.bat-i seredip, ulanmazyndan öň, onuň başlatma düzgüniny üýtget. Synix-iň başlama argumentlerine onlayn-serwiziň aýratynlyklaryny goýma.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt-i barlaň we serveri berilýän mysal arkaly gurnaň. Oýun öz tarapyndan guramalary bejerýär.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ServerData-de Synix düýşüni ulanýar. Serveri oýunçylara açmazdan öň ServerData\appsettings.json we ServerData\Worlds\Synix-iň düýş ayarlaryny barlaň.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md-de beýan edilen serwer düzgüni we gurluşykly API-i barlaň. Status soňy nusgasy 3000 porty ulanýar.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix-de GrappleServer-i başlaýar. Serwerini ulanmak we şertleşmek üçin goý.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam öňürti Dropzone-i Wetlands-de başlaýar. Oýun rejimini, botlaryň sanyny we deňleşme parametrlerini barlamak üçin berilýän server dokumentasiýasyndan ulanyň.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Başlamazdan öň ServerConfig.ini-i barlaň. Synix-iň täzeden berilýän konfigüratsiýasy bilen ServerMap-i başlatýar.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini-i oýun, Steam-i we soragyň portlary üçin görkezme hökmünde ulanyň. Server gurallaryňy özleşdiriň.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ilkinji atyş server.yaml ýaradýar. Faýly üýtgetmezden öň, serwerini sakla. server.example.yaml-i görkezme hökmünde ulanyň we girişiň çäkleri we şebeke guramalaryny barlaň.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts-iň eýesi bolan bir hasabat bilen Steam-e gir. Serwerde berilýän äpişgede at, port, şertnamany we ilatyň görünişini hostingden öň barlaň.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Bu profyly GoldSrc serwerini zamnhlmp mod bilen başlaýar. Howsetişden öň mod parametrlerini we goýlan haritalary barlaň.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion-iň eýesi bolan bir hasabat bilen Steam-e gir. Synix Warfare4Server-i Steam-iň log saýlamasy bilen başlaýar. Giriş we şertleşmegi gurnamak üçin ýörite serişdaryň goýmalaryny ulanyň.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Bir gezek başlaň, serwerini saklaň, soňra InfiniteRails_Data\config.txt-i üýtget. Boş whitelist.txt-de her kes goşulmaga rugsat berilýär.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Bu EpicCity haritasyny başlaýar. Serwerini paýlaşmazdan öň diňläň portuny, oýnajy limitini we server adyny barlaň.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json-i paketli serwer menajeri ýa-da serwer s --init-config-i saýlamak bilen ýarat. Başlamazdan öň konfigurasy barlaň. Başlawma argumentlerine katalog gullugynyň aýratynlyklaryny goýmaň.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions-de goýulýan gurluşyk görkezmesine eýeriň we JsonData\ServerInfo.json-i barlaň. Windows-iň gurluşygy üçin .NET talaplaryny barlaň.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini-i barlaň Sessiýa adyny, adyny we özge şifrelerini Game.ini-de goýup, barlamazdan öň goý.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal-iň eýesi bolan bir hasabat bilen Steam-e gir. Serwer başlatmaçynda şardyňy düzüň. Çykyşy başlamak we durmak üçin lanseri ulan.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ýa-da server.drift-example.cfg-i server.cfg-e nusgalap, başlamazdan öň düzediş ediň. Serwer Steam relayly ulanýar. Port ýüklemek gerek däl.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Berilen DeathMatch öňürti goýulmasynda DM-Mars we DedicatedServer2 konfigüratyonyň görkezmesi ulanylýar. Başlamazdan öň Steam we oýun portlaryny barlaň.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Bu profil interaktiv mody talap edýär. DirectPlay we interaktiv rejimde bir gezekli AllSrv-i ýazmak üçin README_SERVER.txt-i berjaý ediň. Öňürti Allegiance Windows serişdesini togtadyň. Synix hyzmaty goýmaýar ýa-da oňa gözegçilik etmeýär.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Bu Mansion-de 4v4 Hunt öňürti goýulmagy başlaýar. Başlatma saýlamalaryny üýtgetende, start_server.bat-iň berilýän görnüşine görä region we oýun kadalaryny barlaň.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Başsyz serwer öňünden berilýän Dedicated Server.bat portuny ulanýar. Serwer guramalaryny barlamazdan öň barlaň.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix alfa downloadda Windows serwerini ulanýar. Serwer çykyşyny barlaň we hostingden öň gerekli arka çep düýbüni goýuň.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor-iň eýesi bolan bir hasabat bilen Steam-e gir. Serveri onuň berilýän düzgüni bilen gural. Oýlan oýun rejimi we şebeke guramalaryny oýunçylara ulanmaga rugsat bermezden öň barlaň.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini-i barlaň Garawul diňi Outerstellar_ServerOverrides_Help.txt-iň tälimlenýän düzgüni gör.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI-iň eýesi bolan bir hasabat bilen Steam-e gir. Server faýllarynda ServerInfo.ini we ServerConfiguration.ini-i barlaň. Başlamazdan öň, tarapy gurnalýanlary we olara girmegi düzäň.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate-iň eýesi bolan bir hasabat bilen Steam-e gir. Serwerleriň guramalaryny we şablony barlamazdan öň seret. Windows başlatma buýrugy Steam server ýurdundan gelýär.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix StartServer.bat-de atlandyrylýan Windows binaryny başlatýar. RemSurvival\Saved\Config\WindowsServer-i ilkinji gezek seret.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Ilki bilen, Renown_Combat\Saved\Config\WindowsServer\Engine.ini-i çapçynyň EpicOnlineServices-iň serweriniň guramalary bilen taýýarlaň. Bu gymmatly zatlary gizlin saklaň. Aýrylyşygy we RCON portlaryny barlaň.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8-iň işleýş wagtyny goýuň. config.json-de AutoStartWorldName-i bar dünýä goýuň ýa-da AutoCreateAndLoadWorld-i düzülip goýuň. Dünýeleri üýtgetmezden öň, goşmaça goşma sakla.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix başsyz servery başlaýar. Adresini bölüşmezden öň, oýun düzümlerini barlaň.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sessiýany üýtgetmek we serwerni başlamak üçin berilýän serwer başlatyjyny ulanyň. Sesiýany ýapmakdan öň lanserde goý.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Başlamazdan öň server.cfg-i düzedişle. Serwer limitleri üçin Readme-Server.txt-i we oýun düzgüni üçin ServerConfig-iň aşagynda bolan faýllary barlaň.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Seretmezden öň SERVER_HOSTING_AGREEMENT.txt-i okamaly. Serwer başlanda Steam esas oýun ID-ni ulanýar.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix-den dedicated_server.exe-de başlaýar. Serwer konsoluny we oýun düzgüni paýlaşmazdan öň barlaň.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serwer jemagat modunda başlaýar. game_server_config JSON faýlyny Bin.Release.Dedicated-de geçirmekçi bolanyňyz üçin barlaň.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Serwer konfigüratsiýasyny barlaň we ilkinji başlatyşdan soň ýerini saklaň. Baglaýyş üçin daşky maglumatlary aýry gaýd et, eger olar montaj direktoriýasyndan daşyndady.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Seretmekden öň serverconfig.txt-i barlaň. Oýun, faýl transferini we şol faýlyň Steam soragy portlaryny barlaň.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Birinji başlanyş Configs\WorldConfig.ini döredýär. Başlanmagyň tamamlanmagyna garaşyň, serwerini sakla, soňra hostingden öň faýly düzedişläň.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound-iň eýesi bolan bir hasabat bilen Steam-e gir. Bir gezek başla, dur, soňra storage\starbound_server.config-i seret. Serveri paýlaşmazdan öň, barlama çäkleri we oýunçylar hasabatlaryny goý.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ilkinji başlangyçda öňürti dünýä döredýär. Server konsolundan seretilen sertifikat bilen baglanyşyk baglanyşygy ulan. Lokal ulanýanlar ulanyş şifresini başlatma saýlamalaryna salsalar görerler.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Serwer we oýun mody üçin launch.bat soragy berildi. Serwer penjiresinde ikisini-de tamamla. Serwer çykandan soň, bu äpişge ýap.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>options.ini-i Community-Server-Build-de barlaň. Berilen server TCP port 58778-de diňleýär. Baýlanýan oýunçylar bilen baglanyşyk jikme-jiklerini paýlaşyň.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Başlamazdan öň settings.json - nji ýylyň dünýä guramalaryny barlaň. Synix server adyny, paroluny, porty ýa-da oýnajynyň çäkini üýtgedeniňde, goýulýan düýş düzgüni saklaýar.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Serwerde berilýän esbaplary ulanyp, bölümi düzäň. Zona bölünişmezden öň, girişim parametrlerini we tarapy talaplaryny barlaň.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Bir gezek başla, soňra toptan. Saved\Config\WindowsServer\Game.ini-i taýýarlamak üçin SNM2020\Content\Docs\Dedicated-Server-README.txt-i berjaý ediň. Saýlan Steam-i saýla we rugsat berilýän serwer ady ulan.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Seretmekden öň, dedicated_server_config.json-de saklaň we harita saýlaň. dedicated_server_attributes.txt-de gaýd we planetary guramalary barlaň.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Birinji başlanyşdan soň serwer düzgüni we ýoluny barlaň. Steam esbap Windows serwerini TheBus\Binaries\Win64 serwerine başlaýar.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Default görgiçligi LAN server.cfg-i birinji gezek açylandan soň seret we Internet oýnaýjylara rugsat bermezden öň parol goý.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows güýçiniň serişdesine PowerShell gerek. README.en.md-i barlaň we gurama geçirmeden öň mühiti üýtget. example.env faýly diňe görkezme üçin.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix Steam server we log saýlamalary bilen ýörite serverni başlaýar. Çykyş maglumatlary üçin serwer logyny barlaň.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix konsol modunda TTT mody başlaýar. ttt\server.cfg-i we harita döwrileşmesini barlaň öýlendirmegiň öň ýanynda.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>README_server.txt-i öýden geçirmezden öň seret. Saýlanan port = Oyun porty + 1. Her bir ýagdaý üçin ikisini hem boş goýuň.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker-iň eýesi bolan bir hasabat bilen Steam-e gir. UP Server-de tabla we barlama düzgüni üýtget. Oýlyjylary çagyrmazdan öň, onuň penjiresinde ulanma jikme-jiklerini tassyklaň.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Başlangyşlar arasyndaky gaýd et ýoly we senaryony saklaň. Steam-iň paýlanylýan talaplary üçin berilýän README-i barlaň. Oýunda Steam relay ulanýar.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Birinji başlatyşdan soň, serwer logyny we oýun goýularyny barlaň. Oýunun server faýllarynda girişi düzüň.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Bu profýl Windows Vengeance Reboot-i ulanylýan serwer ýurdundan ulanýar. Serwer guramalaryny barlaň hostingden öň.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt-i üýtget we manual.txt-i barlaň. Steam başlatma öňürti goýulmagy robotlary açýar.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>serverprefs faýlyny barlaň we serwer konsolunda dünýä saýlaň. Galyberse-de, indiki başlanmalar üçin şol bir serwer saýlamalaryny ulan.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix-de başlamazdan öň, berilýän WildOmissionServerConfigurator.exe-i ulanyp, ýörite serwerini gurna.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Dünýäni saýlamak we düzmek üçin dedicated server penjiresini ulanyň. Öň muny paýlamagyň öňürti saýlanan dünýä üçin tarapyndaky guramalary tassyklaň.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Çykyş maglumatlaryňy paýlaşmazdan öň, Zector7Server tarapyndan berilýän düzgüni we girişim saýlamalaryny barlaň.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Bu GoldSrc sany. zp\server.cfg-i başlamazdan öň seret we zp\maps-iň aşagynda goýlan haritalary ulanyň.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json-i barlaň Oýun we Steam soragy portlary üçin dürli qiymetler ulan.</value></data>
 </root>

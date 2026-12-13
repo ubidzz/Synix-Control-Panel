@@ -191,8 +191,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 				_server.IsDiscordAlertEnabled || enabledDiscordRoutes > 0);
 
 			lblMaxPlayersText.Text = _server.MaxPlayers.ToString();
-			lblGamePortText.Text = _server.Port.ToString();
-			lblQueryPortText.Text = _server.QueryPort.ToString();
+			lblGamePortText.Text = _server.Port > 0 ? _server.Port.ToString() : "N/A";
+			lblQueryPortText.Text = _server.QueryPort > 0 ? _server.QueryPort.ToString() : "N/A";
 			lblRconPortText.Text = _server.RconPort.ToString();
 			lblAppPortText.Text = _server.AppPort?.ToString() ?? "N/A";
 			ShowServerValue(lblServerNameText, _server.ServerName);

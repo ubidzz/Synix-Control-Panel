@@ -6034,6 +6034,7 @@ Yud kar dak, kata yier kama inyalo ketoe weche e yo machielo, kae to item kendo.
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login ne ogol oko, ne otamgi, kata ne ok onyal ng'eyo ni en adier.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Error: AppID ne ok oyudore, onge kwayo mar kwayo, kata SteamCMD ne onyiso kethruok.</value>
   </data>
@@ -11896,11 +11897,11 @@ We timo kamano kapok iloko fail ma dwaro ni ichak iti kodgi kendo. Kik ichak tiy
 Kapo ni JUTIO ok nyal riwore
 Non ane weche ma yudore e gasedno, weche mag game/loader, mods madwarore, kod chike mag port/protocol mar gasedno moyier. Mondo ing'e kaka inyalo wuok chon, ne weche ma yudore e gaset mar tuke mondo ine ka be nitie ketho mag winjruok, tiyo gi kinde, paro, kata bedo maluor.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Ti gi weche mag game.mods GUID e server mar JSON. Teste mag -addons/-addonsDir e alwora marwa en yo mopogore mar rito ji, to ok mise mar Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
 
 1. Tieg server chuth mondo ochak tiyo, gol kode, kae to ilos chenro mag server!
 
-2. Lok 'serverConfig_Core.txt' mondo oket chenro mag lweny, yore mag tuke, kod weche mag admin.
+2. Lok 'serverconfig_default.txt' mondo oket chenro mag lweny, yore mag tuke, kod weche mag admin.
 
 3. Weche mag Ofis: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ne ok nyal yudo sula moting'o "{0}".
@@ -11910,13 +11911,13 @@ Tem tiyo gi weche machuok kata manyo weche motudore kodgi kaka Satisfactory, tok
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>WECHE MA OWITHO E WACH</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Tiyo gi Gik Moyier kod Ndiko mag Kelo</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ok Dwarore</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
 
-1. Tieg server dichiel mondo omi 'Settings.xml' owuog, kae to igonye.
+1. Ket chenro mar 64-bit .NET 6 mar CryoFall, chak server dichiel, kae to iweye.
 
-2. Tim lokruok e gaset mar XML mondo iti gi chike mag server mag tuke kod nengo mag ritruok.
+2. Lok 'Data\SettingsServer.xml' mondo iket server kod joritne.
 
-3. Weche mag Ofis: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Weche mag Ofis: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Masini mar Synix nyiso chal mar sani</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
 
@@ -12133,11 +12134,11 @@ TEMBE MA NYALO KONYO JI OYIENY
 Nonro mar nonro osenono weche ma ne otimore e kind gik ma ne timore e ndalo mokalo kod weche ma ne otimore bang' masira mar Java, weche ma ji paro, gik ma ng'ato oketoe pache kuom gimoro, gik ma timorega e piny, koda chandruoge ma yudo ka ng'ato otimo gimoro marach. Onge ranyisi moro amora ma ok onyal fwenyore manyiso ni misonari en ng'at maber. Tiyo gi gik moko e yo maber biro miyo ng'ato obed gi teko mar neno gik moko; CPU kod RAM ok nyal kawo kar ng'iyo weche mag tuke.
 
 Schedules yawo kuonde ma Synix chako kendo ritoe. Yier odiechieng' kod sa midwaro, tim mar rito joluo, timo backups, kod timo lokruok, kae to inon kendo irit. Kama itiyogo ok nyal chweyo chenro mar ariyo kata loko chenroni.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
 
-1. Ti gi server dichiel mondo ichak 'ServerConfig.json', kae to igonye.
+1. Non dho wath TCP kod UDP e 'SFS2X\config\server.xml'.
 
-2. Tim nonro mar JSON mondo ing'e chike mag anyuola kod kit chulni.
+2. Synix chako tiyo gi Java server kokalo kuom 'SFS2X\oor-server.bat'.
 
 3. Weche mag Ofis: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Ket chenro moro amora mar timo nonro e Intanet mondo obed machiegni gi chike kod
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Dwarore ni oti gi Metamod:Source kod SourceMod modhi maber e timo kamano. Plugins mag .smx ma ochan-go tiyo gi synergy/addons/source mod/plugins; Weche molos gi weche molok, kod weche molos gi weche molosgo, biro siko ka gin kaka kalatese ma ondikgi.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Lokruok mag Server mar Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Jal moloso programno oting'o weche motudore gi timo tuke mag loyo mich kuom hawi kod mod manager. 41 kod 42 mods ok lokre; Mod identifiers, dependencies, load order and the dedicated-server setup must match the installed build. Non ane siem ma ne ochiw mondo okel lokruok e piny.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>THOKO MA MUMA CHUNYORE:
 
 1. Tieg server chuth mondo ochak tiyo, gol kode, kae to ilos chenro mag server!
 
-2. Lokruok mar "Game.ini" mondo oket chike e yore mopogore opogore kendo omi sirkal obed gi rit maber.
+2. Non 'DedicatedServerConfig.cfg' kendo ilok paro ma ok kare kapok itimo hosting.
 
 3. Weche mag Ofis: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pakiti mag mod mag server</value></data>
@@ -14401,4 +14402,92 @@ Yie mana ka in gi nyingno.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ng'ato ok nyal tiyo gi yorno. Kapo ni itiyo gi yo mar tudruok man mabor, tud kompyuta manyien gi account mari e manager.synix.info bang ' duoko Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Podho mar mods mag server ne ok ong'ere e gochoni. Non weche ma jandiko mar mod wacho kapok iyiero folda.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Bokis mag mod mar Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Ket fail .pak mowinjore e folda mods mar server. Ti gi nyinge mag faile mopogore opogore kendo rit server kod joluo obed gi loko mowinjore.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Ket kuonde motudore gi Metamod kod CounterStrikeSharp e bwo game/csgo/addons. Luw weche ma jandiko mar plugin wacho mondo iyud weche ma nyalo konyi bedo gi geno kendo chako kendo tiyo gi server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Pak mag loko server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Yier folda ma wuon folda mar package gi --mods-dir kendo ket ID mag manifesto mar package gi namba --enable-mods. Non ane kaka weche ma nokorgo ne chal kapok ichako tiyo kodgi.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Masinde mag Steam chako AceSquaredDedicated.exe achiel kachiel. Non chenro mag server kapok ipogo tudruok.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Lando mokwongo loso Server Config.ini. We server olok kuonde ma idhiye kendo idonjie kuno. Non kodhi mar riwruok mar oganda Jehova e kompyuta.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Non ane weche ma isemiyo StartServer.bat kod weche misetigo kapok ichako. Giko mar tij lendo e Intanet mar jandik - gaset en gima jatimore e kompyuta.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Assetto Corsa EVO. Ti gi server launcher mondo iyier kuonde mitimoe wuoth, mtokni, kuonde mitimo network, kod chike mag chokruok. Ti gi chenro mar chako kendo weyo tijno.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Nonro mar AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Ket weche moting'o weche moting', nyalo, kod ID mag jorit Steam kapok itimo hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Som weche moting'o siem ma yudore e fise mag server kapok ichako. Non ane kuonde ma isetiyogo e server kae to iket kama idakie kapok igwelo jorit.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Ti gi chenro mag server mondo ing'i kaka inyalo yudo gik moko kendo iti gi chenro mag intanet. Non ane weche ma nyiso ni en gi tudruok.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Non ane Birthright\Saved\Config\WindowsServer\Game.ini mondo ine nying' kod kaka ne itime. Server ema tayo chenro mag network.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Bang' chako mokwongo, chung' server, kendo ket chenro mag admin kod piny e BRICK_2\Saved\BrickServer.json. Non ane sula mar SERVER_SETTINGS.txt e folda achielno.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Ti gi tokeni mar hosting mar server mochiw e bengi mar Brickadia. Ket wechego obed maling'ling' kendo ti gi ranyisi mopogore opogore e kinde ka kinde.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopi mar ServerSettingsExample.ini nyaka CURE2\Saved\Config\WindowsServer\ServerSettings.ini kapo ni ok ochopo. Non ane kaka mapno ne lokore, kod weche ma ne itiyogo e loso mapno.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Weche manie sulani oting'o server mar CS2. Weuru thuolo mar golo App 730 duto kendo keturu Steam Game Server Login Token mopogore. Kik iket fwenyno e pach ji.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Ket chenro mar tiyo gi 64-bit .NET 6 ma dwarore e CryoFall. Lok Data\SettingsServer.xml bang' ka osegonygi.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Ket Node.js kendo ne start.bat ma ne omiyi kapok igolo. Owuotho npm install kae to oluwe gi npm start kae to oweyo dirisa mar chik ka owuok. Ket settings.json kapok ichako rwako welo.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Non ane chenro mar server kapok igwelo jotugo. Riwruok mapile tiyo gi UDP 7777 kod 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Non ane ID mar server, alwora, kod kuonde ma isekano kapok itimo hosting. Loko ID mar server kapo ni idwaro bedo gi ranyisi mang'eny.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Non ane Start Dedicated Server.bat ma ne omiyi kendo iket chenro mar chako tiyo kode kapok itiyo kode. Kik iket weche motudore gi tij lendo e Intanet e weche mag chako tiyo e Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Non ane duckoleon_content\config\ConfigTemplate.txt kendo ilos server kitiyo gi ranyisi ma nomiyeno. Lwenyno tiyo gi gik ma en owuon oketo e net.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix tiyo gi piny Synix e higa ServerData. Non ane weche ma noket e ServerData\appsettings.json kod ma ne oket e piny ServerData\Worlds\Synix kapok ichako tiyo gi server.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Non ane kuonde mitimoe server kod kuonde moting'o weche mag API moler e README.md. Okang ' mogik mar status tiyo gi port 3000 e yo masie.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix chako tiyo gi GrappleServer ma en chenro mar timo nonro. Ti gi chenro mag server mondo iyud thuolo mar tudori gi jomoko.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Paro mar Steam chakore gi Dropzone e Wetlands. Ti gi weche ma sirkal osemiyi mondo inon kaka tugono tiyo, kwan mar jotugo, kod kaka gik moko nyalo chal.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Non ane ServerConfig.ini kapok ichako. Synix chako tiyo gi ServerMap moting'o gik moko duto.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Ti gi Configs\server.example.ini kaka ranyisi mar tuke, Steam kod penjo. Tim lokruok e chenro mag serverni kapok itimo hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Lando mokwongo loso server.yaml. We server otiek kapok iloso failno. Ti gi namba server.example.yaml kaka ranyisi kendo ne kuonde ma idwaro donjoe kod kuonde mitimoe network.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Gang Beasts. Non nying'no, dho wath, wach mar sirkal, kod neno mar ji duto e sanduk mar server kapok itimo hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Mani en profil ma chako server mar GoldSrc gi mod mar zamnhlmp. Non ane kuonde mitimoe mod kod map moket kapok ichako idho.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Industrial Legion. Synix chakore Warfare4Server gi thuolo mar log Steam. Ti gi chenro mag server mondo iket chenro mar yudo thuolo mar tiyo gi intanet.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Chak ane dichiel, to iwe server, kae to ilok InfiniteRails_Data\config.txt. whitelist.txt ma onge gimoro amora nyalo miyo ng'ato ang'ata obed achiel.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Mapiyo nono, ne achako nono map mar EpicCity. Non ane dho wath mar winjo, tong ' mar jatuwo, kod nying server kapok ipogo ne jatuwo.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Tim server-config.json kitiyo gi server manager kata server s --init-config option. Non chenro kapok ichako. Kik iket weche moting'o weche mag sirkal e weche mag chako tiyo.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Luw kaka ondiki e sula mar Setup Instructions kendo item nono sula mar JsonData\ServerInfo.json kapok ichako dak. Non ane chike mag .NET e wi gedo mar Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Nonro mar KoA\Saved\Config\WindowsServer\GameExample.ini. Ket nying mar tudruok, ket nying' kod weche moting'o weche motudore gi weche motudore kod weche motudore kode e Game.ini ka pok itiyo gi websait mar hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Legends of Aria Eternal. Ket sanduk mar gago e server maloso gik moko. Ti gi misonari mondo ichak kendo imak misonari.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopo server.rp-example.cfg kata server.drift-example.cfg nyaka server.cfg kendo iloki kapok ichako. Server tiyo gi Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch ma ne ochiw otiyo gi DM-Mars kod DedicatedServer2 ma en yo ma ne iketoe weche. Non ane chike Steam kod mag tuke kapok ichako.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Mani dwaro ni oti gi yore mag tudruok. Luw chike README_SERVER.txt e wi DirectPlay kod AllSrv e yo mar tudruok. Mokwongo, chung' ne sirkal moro amora mar Allegiance Windows. Synix ok ket kata rito tijno.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Mani chako keto 4v4 Hunt e Mansion. Non ane chike mag alwora kod mag tugo ka luwore gi start_server.bat michiwo ka iloko yore mag chako tiyo.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Siro ma onge wiye tiyo gi dho wath mar Dedicated Server.bat e yo masie. Non ane gik ma itiyogo e server kapok itimo hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix tiyo gi Windows server executable e download mar alpha. Non weche ma server wacho kendo ilos chenro duto mag backend kapok itimo hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Operation Valor. Tieg server kaluwore gi gik mochiw. Non ane yore mag tuke ma ne iyiero kod kuonde mitimoe network ka pok iyie mondo jorit oti gi kompyuta.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Nonro mar SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Ne Outerstellar_ServerOverrides_Help.txt mondo ing'e kaka inyalo tiyo gi gik ma idwaro.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Over The Top: WWI. Non ane weche ServerInfo.ini kod ServerConfiguration.ini e fise mag server. Ket chenro mar tiyo gi intanet kendo idonj e intanet kapok ichako.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Past Fate. Non chenro mag server kod chenro mar net before hosting. Chik mar chako Windows wuok kuom masin mar server mar Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix chako riwruok mar Windows ma ne oluong ni StartServer.bat. Non ane RemSurvival\Saved\Config\WindowsServer bang' ringo mokwongo.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Ikri mokwongo ne Renown_Combat\Saved\Config\WindowsServer\Engine.ini kitiyo gi chenro mag server EpicOnlineServices mar jorit. Kik iket weche ma kamago e pach ji. Nonuru fweny moting'o ripot kod dho wath RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Ket chenro mar x64 .NET 8. E higa mar config.json, ket AutoStartWorldName e piny masani kata ket AutoCreateAndLoadWorld. Bed gi jolendo moko kapok iloko piny.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix chako server maonge wiye. Non ane kaka inyalo keto weche mag tuke kapok ipogo adresne.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Ti gi server launcher mondo ilos session kendo ichak server. Weye mondo oketh program kapok ichungo.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Lok server.cfg kapok ichako. Non Readme-Server.txt mondo ine tong' mag server kod weche manie bwo ServerConfig mondo ine kaka inyalo keto tuke.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Som sula mar SERVER_HOSTING_AGREEMENT.txt kapok ichano. Siro ma ne ochiw tiyo gi namba mar Steam mar tugono sama ochako.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix chako dedicated_server.exe achiel kachiel. Non ane kuonde mitimoe tuke kod konsoli mag server kapok ipogo weche mag tudruok.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Server chako tiyo gi yore mag kanyakla. Non ane weche manie game_server_config JSON e Bin.Release.Dedicated mondo ine kaka ibiro tiyo gi thuolono.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Non chenro mar server kae to iket kama idakie bang' chako tijno. Tim backups mag weche ma ok ni e bwo kama idwaro ketoe gik moko.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Non ane weche manie sula mar serverconfig.txt kapok ichako rwako ji. Non weche mag tuke, loko fail, kod chike mag penjo mag Steam manie failno.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Chakruok mokwongo miyo wabedo gi namba Configs\WorldConfig.ini. Warit mondo initialization otiek, chung' server, kae to ilok failno kapok itimo hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Starbound. Chak ane dichiel, to iweye, kae to inon ane storage\starbound_server.config. Ket tong' mag yudo gik moko kod weche mag joluo kuno kapok ipogo weche mag server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste loso piny ma ok kare e chakruok mokwongo. Ti gi tudruok mar tudruok gi sirkal mar server. Joma tiyo e alworau nyalo neno weche moting'o weche motudore ka ikete e yo ma ginyalo chako tiyogo.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Ne omiwa chike launch.bat ma ne nyalo miyo ng'ato oti gi yore mag server kod mag tuke. Chop weche ariyogo e dirisa mar server. Wuo gi ng'atno bang' ka osedhi.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Non ane sula mar options.ini e sula mar Community-Server-Build. Siro ma ne ochiwno winjo e dho wath TCP 58778. Wuo mana gi jogo migeno.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Non ane kaka piny ne chalo e higa mar settings.json ka pok ichako. Synix biro rito kuonde mitimoe lokruok e piny sama iloko nying server, password, port, kata tong ' mar jatuwo.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ket tong'no kitiyo gi gige tich ma ne omiyi. Non ane gik ma dwarore mondo omi ng'ato oyud thuolo mar tiyo gi Intanet kapok opogo alwora.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Chak ane dichiel, kae to iweye. Luw ranyisi mar SNM2020\Content\Docs\Dedicated-Server-README.txt mondo ichan Saved\Config\WindowsServer\Game.ini. Ket ID mar wuon ot Steam kendo ti gi nying mar server.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Yier kar kano weche kod map e dedicated_server_config.json kapok ichano. Non ane weche ma noket mondo okony piny kod piny e dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Non chenro mag server kod yo mar wuoth bang ' chako. Chenro mar Steam chako tiyo gi Windows server e bwo TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Fweny ma ok ne en LAN. Non server.cfg bang' chako tijno, kendo ket weche motudore gi weche mitiyogo ka pok iyie gi jorit mag Intanet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Lando mar Windows ma ne opong' gi gik moko duto, ne dwaro PowerShell. Non ane README.en.md kendo ilos alwora kapok itimo hosting. Fichni example.env gin mana mar wuoyo.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix chako tiyo gi server mar Steam kod yore mag ndiko weche. Non ane weche machuok e wi tudruok ma in-go gi server.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix chako mod TTT e yo mar konzoli. Non ane ttt\server.cfg kod kaka mapno ne wuotho kapok ichako rwako welo.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Non ane README_server.txt kapok ichano. Yore mag manyo dwoko = Puodho mar tugono + 1. Weuru gik moko ariyogo obed thuolo.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Donj e simo mar Steam kitiyo gi achiel kuom joma nigi simo mar Ultimate Poker. Ket chenro mar migawoni kod mar donjo e UP Server. Ka pok igwelo jotugo, ne ane weche motudore gi riwruok mar oganda Jehova.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Bed gi yo achiel mar reso kod chal mar weche e kind chako kendo. Non ane chike ma ne oket e README ne Steam ma ne inyalo pogi kendo. Ng'ato ka ng'ato kuom jogo tiyo gi Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Non ane weche ma ne itiyogo e loso weche mag server kod tuke bang ' chako tijno. Ket chenro mar donjo e weche mag server mag tuke.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Mani tiyo gi program mar Windows Vengeance Reboot ma tiyo gi server malosiki. Non gik ma itimo ne server kapok itimo hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Lok playlist.txt kendo ne manual.txt kapok itimo hosting. Yo ma ne iketgo motelo mar chako Steam miyo bots tiyo.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Non ane weche duto manie serverprefs kendo yier piny manie konzoli mar server. Ti gi gik ma jatichno ohero timo bang'e.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Ti gi WildOmissionServerConfigurator.exe ma ne omiyi mondo iket server malosiki kapok ichako tiyo gi Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Ti gi dirisa mar server mondo iyier kendo ilos piny. Ka pok ing'ado mar pogo weche e Intanet, yie ing'e kaka inyalo tiyo gi Intanet.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Non ane kaka inyalo tiyo gi Zector7Server ka pok ing'eyo weche duto motudore gi tudruok mari.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Mano en gocho mar GoldSrc. Non zp\server.cfg kapok ichako kendo iti gi map moket e bwo zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Nonro mar ZSGO\Content\DedicatedServer\ServerConfig.json. Ti gi weche mopogore opogore e tuke koda e kuonde mag manyo weche Steam.</value></data>
 </root>

@@ -17,6 +17,7 @@ using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixEngine;
+using Synix_Control_Panel.SynixEngine.ModManagement;
 using System.ComponentModel;
 using System.Reflection;
 using System.Runtime.InteropServices;
@@ -62,6 +63,10 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 		private bool _fileSelectionIsUpdating;
 		private int _selectedFileIndex;
 		private List<ConfigLine> _fileData = new();
+		private string? _initialText;
+		private string? _gridSource;
+		private string? _textProjection;
+		private bool EditingText => _textProjection != null;
 		private bool _rowsAreLoading;
 		private bool _dataLoaded;
 		private bool _allowClose;
@@ -133,6 +138,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 		private void InitializeLocalizedControls()
 		{
+			txtRawPreview.TextChanged += (_, _) =>
+			{
+				if (EditingText) UpdateChangePresentation();
+			};
+			txtRawPreview.AcceptsTab = true;
 			PopulateTypeFilterOptions();
 			if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
 			{
@@ -319,6 +329,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 			string formatName = ConfigHandler.GetFormatDisplayName(_format);
 
 			Text = LocalizationManager.Get("Configuration.Editor.Title", fileName);
+			if (_server != null) Text += " · " + _server.ServerName;
 			lblFileName.Text = fileName;
 			lblFormatBadge.Text = formatName;
 			if (_configurationFiles.Count > 1)
@@ -338,8 +349,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 				_fileSelector.SelectedIndex = _selectedFileIndex;
 				_fileSelectionIsUpdating = false;
 			}
-			btnFixConfig.Visible = _server != null &&
-				GameFix.CanResetManagedConfiguration(_server);
+			btnFixConfig.Visible = CanFixConfiguration();
 			btnRestoreBackup.Visible = _server != null;
 			btnValidateConfig.Visible = _server != null;
 			btnValidateConfig.Enabled = _server != null;
@@ -476,9 +486,16 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 		private void LoadConfiguration()
 		{
 			_dataLoaded = true;
+			_initialText = _gridSource = _textProjection = null;
+			txtRawPreview.Clear();
+			txtRawPreview.ReadOnly = true;
+			bool editable = _server != null && _configurationFiles[_selectedFileIndex].AllowTextEditing;
+			LocalizationManager.BindText(btnRawPreview, editable ? "Option.ConfigType.Text" : "Text.4C328BF4603F8E856CAD");
 
 			try
 			{
+				if (_server != null)
+					ModPathSafety.EnsureNoLinks(_path);
 				if (!File.Exists(_path))
 				{
 					if (CanFixConfiguration())
@@ -499,18 +516,21 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 				}
 
 				_loadedFileHash = Synix_Control_Panel.SynixEngine.Minecraft.MinecraftContentTransactions.HashFile(_path);
-				_fileData = ConfigHandler.LoadConfig(_path, _format);
+				if (editable)
+				{
+					_initialText = _gridSource = ConfigurationTextSnapshot.Read(_path).Text;
+					_fileData = ConfigHandler.LoadConfigText(_gridSource, _format);
+				}
+				else
+					_fileData = ConfigHandler.LoadConfig(_path, _format);
 				dgvConfig.Enabled = true;
 				btnStructured.Enabled = true;
 				btnRawPreview.Enabled = true;
-				LocalizationManager.BindText(
-					lblPreservationTitle,
-					"Text.BF239CF13522B7D2F15A");
-				LocalizationManager.BindText(
-					lblPreservationText,
-					"Text.A8796566765C1117B49C");
 				PopulateGrid();
 				ShowStructuredView();
+				// A comment-only Source file or an empty mod list has no grid rows yet.
+				if (editable && _fileData.Count == 0)
+					ShowRawPreview();
 				UpdateFixConfigAvailability();
 			}
 			catch (Exception exception)
@@ -538,7 +558,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 		private bool CanFixConfiguration()
 		{
-			return _server != null && GameFix.CanResetManagedConfiguration(_server);
+			return _server != null && GameFix.CanResetManagedConfiguration(_server) &&
+				GameFix.TryGetConfiguration(_server.Game, out var definition) && definition != null &&
+				definition.ResolveConfigurationPaths(_server).Contains(_path, StringComparer.OrdinalIgnoreCase);
 		}
 
 		private void UpdateFixConfigAvailability()
@@ -612,7 +634,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 				ApplyFilters();
 				UpdateChangePresentation();
-				btnSave.Enabled = _fileData.Count > 0;
+				btnSave.Enabled = _fileData.Count > 0 || _initialText != null;
 			}
 			finally
 			{
@@ -752,6 +774,10 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 		private bool HasUnsavedChanges()
 		{
+			if (EditingText)
+				return CurrentText() != _initialText;
+			if (_gridSource != _initialText)
+				return true;
 			if (!_dataLoaded || dgvConfig.Rows.Count == 0)
 			{
 				return false;
@@ -789,9 +815,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 				return;
 			}
 
-			int changedCount = dgvConfig.Rows
-				.Cast<DataGridViewRow>()
-				.Count(RowHasChanged);
+			int changedCount = EditingText ? (HasUnsavedChanges() ? 1 : 0) :
+				dgvConfig.Rows.Cast<DataGridViewRow>().Count(RowHasChanged) + (_gridSource != _initialText ? 1 : 0);
 			LocalizationManager.BindText(
 				lblModifiedCount,
 				changedCount == 1
@@ -806,6 +831,18 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 		private void ResetChanges()
 		{
+			if (_initialText != null)
+			{
+				_gridSource = _initialText;
+				_fileData = ConfigHandler.LoadConfigText(_initialText, _format);
+				if (EditingText)
+				{
+					_textProjection = _initialText;
+					txtRawPreview.Text = _initialText;
+				}
+				PopulateGrid();
+				return;
+			}
 			_rowsAreLoading = true;
 			try
 			{
@@ -830,6 +867,27 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 
 		private void ShowStructuredView()
 		{
+			if (EditingText)
+			{
+				try
+				{
+					string text = CurrentText();
+					_fileData = ConfigHandler.LoadConfigText(text, _format);
+					_gridSource = text;
+					_textProjection = null;
+					PopulateGrid();
+				}
+				catch (Exception exception)
+				{
+					LocalizedMessageBox.Show(this, LocalizationManager.Get("Configuration.Editor.PreviewFailed", exception.Message),
+						Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+					return;
+				}
+			}
+			LocalizationManager.BindText(lblPreservationTitle, "Text.BF239CF13522B7D2F15A");
+			LocalizationManager.BindText(lblPreservationText, "Text.A8796566765C1117B49C");
+			LocalizationManager.BindText(lblFormatState, "Configuration.Editor.StructurePreserved",
+				ConfigHandler.GetFormatDisplayName(_format));
 			txtRawPreview.Visible = false;
 			dgvConfig.Visible = true;
 			dgvConfig.BringToFront();
@@ -839,14 +897,40 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 			btnRawPreview.ForeColor = SettingsPalette.SecondaryText;
 		}
 
+		private string CurrentText()
+		{
+			if (_textProjection != null)
+			{
+				// RichTextBox exposes LF even when the server uses CRLF. Keep an untouched
+				// projection byte-for-byte, including mixed line endings and trailing lines.
+				string text = txtRawPreview.Text;
+				if (text == _textProjection.ReplaceLineEndings("\n"))
+					return _textProjection;
+				string newline = _initialText!.Contains("\r\n") ? "\r\n" : _initialText.Contains('\r') ? "\r" : "\n";
+				return text.ReplaceLineEndings(newline);
+			}
+			return _gridSource == null
+				? ConfigHandler.CreatePreview(_path, CollectUpdatedData(), _format)
+				: ConfigHandler.BuildUpdatedText(_gridSource, CollectUpdatedData(), _format);
+		}
+
 		private void ShowRawPreview()
 		{
+			if (EditingText) return;
 			try
 			{
-				txtRawPreview.Text = ConfigHandler.CreatePreview(
-					_path,
-					CollectUpdatedData(),
-					_format);
+				string text = CurrentText();
+				txtRawPreview.ReadOnly = _initialText == null;
+				txtRawPreview.Text = text;
+				if (_initialText != null)
+				{
+					_textProjection = text;
+					LocalizationManager.BindText(lblPreservationTitle, "Configuration.Editor.Title", _server!.ServerName);
+					lblPreservationText.Text = IsServerBusy(_server)
+						? LocalizationManager.Get("ServerActions.Edit.StopFirst") : _path;
+					LocalizationManager.BindText(lblFormatState, "Option.ConfigType.Text");
+					UpdateChangePresentation();
+				}
 				dgvConfig.Visible = false;
 				txtRawPreview.Visible = true;
 				txtRawPreview.BringToFront();
@@ -879,16 +963,17 @@ namespace Synix_Control_Panel.SynixApp.UI.Configuration
 		{
 			try
 			{
+				if (_server != null)
+					ModPathSafety.EnsureNoLinks(_path);
 				if (_loadedFileHash != Synix_Control_Panel.SynixEngine.Minecraft.MinecraftContentTransactions.HashFile(_path))
 					throw Synix_Control_Panel.SynixEngine.Minecraft.MinecraftContentTransactions.Error("Changed");
-				if (_server != null && HasUnsavedChanges())
-					_ = GameFix.BackupManagedConfiguration(
-						_server,
-						LocalizationManager.Get(
-							"Configuration.Editor.BackupReason"));
 				if (_server != null)
 				{
-					string preview = ConfigHandler.CreatePreview(_path, CollectUpdatedData(), _format);
+					string preview = CurrentText();
+					if (EditingText) _ = ConfigHandler.LoadConfigText(preview, _format);
+					if (HasUnsavedChanges())
+						_ = GameFix.BackupManagedConfiguration(_server,
+							LocalizationManager.Get("Configuration.Editor.BackupReason"));
 					ServerConfigurationSync.Save(_server, _path, preview, _format,
 						_loadedFileHash, PersistServerChanges);
 				}

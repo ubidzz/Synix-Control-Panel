@@ -6034,6 +6034,7 @@ Ampahafantaro toerana na safidio toerana hafa hamonjena, ary manandrama indray.<
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ny fidirana Steam dia nofoanana, nolavina, na tsy azo antoka ny fametrahana voamarina.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Fahadisoana Steam: Tsy hita ny AppID, tsy misy famandrihana, na SteamCMD dia nitatitra tsy fahombiazana.</value>
   </data>
@@ -11896,11 +11897,11 @@ Atsaharo alohan'ny hanovana rakitra mitaky famerenana amin'ny laoniny. Aza manol
 Raha TSY MAHAJALANA ny mpilalao
 Jereo ny fanontana, ny kinova lalao / loader, ny mods takiana, ary ny seranan-tsambo / protocol marina amin'ny fanontana voafantina. Raha te hiala aloha ianao, jereo ny rakitsoratry ny lalao raha misy fahadisoana amin'ny fifanarahana, ny fotoana fandefasana, ny fitadidiana, na ny fiankinan-doha.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Ampiasao ny fidirana GUID game.mods ao amin'ny mpizara JSON. Ny fitsapana eo an-toerana -addons / -addonsDir dia fomba fampiantranoana misaraka, fa tsy fametrahana Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
 
 1. Atombohy tanteraka ny mpizara amin'ny fanombohany voalohany, apetraho ary apetraho avy eo ny fikirakirana ny mpizara!
 
-2. Hanova ny 'serverConfig_Core.txt' mba hanitsiana ny safidin'ny andian-tafika, ny fomba filalaovana ary ny mombamomba ny mpitantana.
+2. Hanova ny 'serverconfig_default.txt' mba hanitsiana ny safidin'ny andian-tafika, ny fomba filalaovana ary ny mombamomba ny mpitantana.
 
 3. Fanamarihana ofisialy: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Tsy nahita lohahevitra misy "{0}" i Synix.
@@ -11910,13 +11911,13 @@ Andramo fehezanteny fohy kokoa na tadiavo ny teny mifandraika amin'izany toy ny 
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>MATOAN-DAHATSA</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Ampidiro ny safidy sy ny script ivelany</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Tsy Ilaina</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
 
-1. Atombohy indray mandeha ny mpizara mba hamoahana 'Settings.xml', avy eo apetraho.
+1. Ampidiro ny 64-bit .NET 6 Runtime ho an'ny CryoFall, atombohy indray mandeha ny mpizara, ary avy eo apetraho.
 
-2. Amboary ny antontan-taratasy XML mba hanamboarana ny fitsipiky ny mpizara lalao sy ny soatoavina fiarovana.
+2. Amboary ny 'Data\SettingsServer.xml' mba hametrahana ny mpizara sy ny mpandraharaha ao aminy.
 
-3. Fanamarihana ofisialy: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Fanamarihana ofisialy: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Ny toe-javatra ankehitriny notaterin'ny motera Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
 
@@ -12133,11 +12134,11 @@ DIAGnostika sy fandaharam-potoana
 Ny diagnostika dia mamaky ny tonian-dahatsoratra farany sy ny tatitra momba ny fahasimban'ny Java, ny fitadidiana, ny fiankinan-doha, ny seranan-tsambo, ny tontolo ary ny olana amin'ny tick-time. Tsy porofo fa salama ny mpizara raha tsy misy endrika hita. Ny fampisehoana dia manokatra ny fanaraha-maso ny loharanon-karena; Ny fandrefesana CPU sy RAM dia tsy fanoloana ny famaritana ny tsindry lalao.
 
 Manokatra ny toe-javatra fanombohana sy fikojakojana Synix efa misy ny fandaharam-potoana. Misafidiana ny andro, fotoana tadiavina, fitondran-tena miandry ny mpilalao, safidy backup, ary fanavaozana, avy eo avereno jerena ary tehirizo. Tsy mamorona fandaharam-potoana faharoa ny habaka fiasana na manova ny fandaharam-potoananao ho azy.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
 
-1. Alefaso indray mandeha ny mpizara mba hamoronana 'ServerConfig.json', ary avy eo apetraho.
+1. Jereo ny seranan-tsambo TCP sy UDP ao amin'ny 'SFS2X\config\server.xml'.
 
-2. Fanavaozana ny rakitra JSON mba hamaritana ny fitsipiky ny foko sy ny karazana nosy.
+2. Synix dia manomboka ny mpizara Java miaraka amin'ny alalan'ny 'SFS2X\oor-server.bat'.
 
 3. Fanamarihana ofisialy: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Ataovy voafaritra tsara ny fitsapana amin'ny tambajotram-pifandraisana rehetra h
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Mitaky fananganana mifanaraka amin'ny Metamod:Source sy SourceMod ho an'ity kinova mpizara ity. Ny plugins .smx voaangona dia mandeha amin'ny synergy/addons/sourcemod/plugins; Ny fandikan-teny, ny angon-drakitra momba ny lalao ary ny fanitarana dia mitazona ireo lahatahiry voarakitra.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Ny mpamorona dia manoratra ny fanohanan'ny mod multiplayer sy ny mpitantana mod. Tsy azo ovaina ny mody Build 41 sy Build 42; Ny famantarana mod, ny fiankinan-doha, ny filaharan'ny enta-mavesatra ary ny fametrahana ny mpizara natokana dia tsy maintsy mifanaraka amin'ny fananganana napetraka. Avereno jerena ireo fampitandremana tsy milamina ary arovy ny tontolo alohan'ny hanovana.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>FANONTONTONTONTONTONTONTRA:
 
 1. Atombohy tanteraka ny mpizara amin'ny fanombohany voalohany, apetraho ary apetraho avy eo ny fikirakirana ny mpizara!
 
-2. Hanova ny "Game.ini" mba hametrahana fitsipika momba ny sehatra sy hiarovana ny fanaraha-maso ny fidirana.
+2. Avereno jerena ny 'DedicatedServerConfig.cfg' ary manova ny tenimiafina tsy voatery alohan'ny hampiantranoana.
 
 3. Fanamarihana ofisialy: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Fonosana Mod Server</value></data>
@@ -14401,4 +14402,92 @@ Manaiky ihany raha io no anaranao mpampiasa.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Ny fampifanarahana ny fidirana lavitra dia tsy mamindra. Raha mampiasa fidirana lavitra ianao dia ampifanaraho amin'ny kaontinao ao amin'ny manager.synix.info ny solosaina vaovao rehefa avy namerina ny Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Tsy voamarina ny fanohanana ny server mod amin'ity kinova ity. Zahao ny torolàlana momba ny mpizara natokana ho an'ny mpanoratra mod alohan'ny hisafidianana lahatahiry.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Fonosana Mod ho an'ny Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Apetraho mivantana ao amin'ny fampirimana mods ao amin'ilay mpizara natokana ireo rakitra .pak mifanentana. Ampiasao ny anaran'ny rakitra tsy manam-paharoa ary mitazona ny mpizara sy ny mpilalao amin'ny kinova mifanaraka.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Ampidiro ireo fananganana mifanaraka amin'ny Metamod sy CounterStrikeSharp ao ambanin'ny game/csgo/addons. Araho ny toromarika momba ny fiankinan-doha sy ny famerenana amin'ny laoniny ny mpamorona ny plugin.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Fonosana fanovana mpizara</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Safidio ny lahatahiry lehibe ao amin'ny lahatahiry fonosana misy ny --mods-dir ary ampidiro amin'ny --enable-mods ny ID manifesto fonosana. Avereno jerena ny mifanentana amin'ny famonosana alohan'ny hampiasana ny fonosana.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ny fitaovana Steam dia manomboka mivantana amin'ny AceSquaredDedicated.exe. Avereno jerena ny fikirakirana ny mpizara alohan'ny hizarana fifandraisana.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Mamorona Server Config.ini ny fandefasana voalohany. Atsaharo ny mpizara mba hanova ny fifandimbiasana sy ny fidirana toerana eo. Jereo ao amin'ny console ny kaody fidirana.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Avereno jerena ny StartServer.bat nomenao sy ny fikirakirana ny mpizarao alohan'ny hanombohana. Mametraka ny fametrahana ny tolotra an-tserasera an'ny mpanonta ny lohateny.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Assetto Corsa EVO. Ampiasao ny lohatenin'ny mpizara nomena mba hisafidianana ny làlana, ny fiara, ny fikirakirana ny tambajotra ary ny fitsipiky ny fotoam-pivoriana. Manomboha sy mijanona ny fivoriana ao amin'ny fandefasana.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Famerenana AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Ampifanaraho ny tenimiafina, ny fahafaha-manao ary ny mpandraharaha Steam IDs alohan'ny fampiantranoana.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Vakio ny fanafoanana andraikitra tafiditra ao amin'ireo rakitra mpizara alohan'ny hanombohana. Avereno jerena ny fikirakirana ny mpizara ary arovy ny toerana misy azy alohan'ny hanasana mpilalao.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Ampiasao ny fametrahana ny mpizara manokana mba hifehezana ny fidirana sy ny tambajotra. Jereo ny console ho an'ny antsipirian'ny fifandraisana.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Avereno jerena ny Birthright\Saved\Config\WindowsServer\Game.ini raha te hahalala ny anaran'ny mpizara sy ny famaritana azy. Ny mpizara no mitantana ny fikirakirana ny tambajotran'izy ireo.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Aorian'ny fanombohana voalohany, atsaharo ny mpizara. Amboary ny mpitantana sy ny tontolon'ny tontolo ao amin'ny BRICK_2\Saved\BrickServer.json. Avereno jerena ao amin'ny lahatahiry mitovy ny SERVER_SETTINGS.txt.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Mamorona mari-pamantarana fampiantranoana mpizara natokana ao amin'ny kaontinao Brickadia. Ataovy miafina izany ary ampiasao mari-pamantarana misaraka isaky ny tranga.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopia ServerSettingsExample.ini ka hatramin'ny CURE2\Saved\Config\WindowsServer\ServerSettings.ini raha mbola tsy misy. Avereno jerena ny fihodinan'ny sarintany, ny bots ary ny fanavaozana mandeha ho azy ao.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Ity mombamomba ity dia misy mpizara CS2 ampahibemaso. Avelao ny toerana ho an'ny App 730 feno Download ary mamorona manokana Steam Game Server Login Token ho an'ity tranga ity. Ataovy miafina ny famantarana.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Ampidiro ny fotoana fandefasana 64-bit .NET 6 takian'ny CryoFall. Ampifanaraho ny Data\SettingsServer.xml aorian'ny fandefasana voalohany.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Ampidiro ny Node.js ary avereno jerena ny start.bat nomena alohan'ny handefasana azy. Mandeha npm install arahin'ny npm start izy ary mamela varavarankely fanaraha-maso misokatra amin'ny fivoahana. Ampifanaraho ny settings.json alohan'ny hampiantranoana.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Zahao ny fanamboarana ny mpizara natokana alohan'ny hanasana mpilalao. Mampiasa ny UDP 7777 sy 7778 ny fifandraisana tsy tapaka.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Avereno jerena ny ID mpizara, ny faritra ary ny fikirakirana voatahiry alohan'ny hampiantranoana. Ovao ny solontenan'ny mpizara raha mampiantrano tranga maro ianao.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Avereno jerena ny Start Dedicated Server.bat nomena ary apetraho mialoha ny fametrahana ny fandefasana azy. Aza apetrakao ao anatin'ny firesahana fanombohana ao amin'ny Synix ny mari-pahaizana momba ny serivisy an-tserasera.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Avereno jerena ny duckoleon_content\config\ConfigTemplate.txt ary amboary ny mpizara amin'ny fampiasana ny ohatra nomena. Ny lalao dia mitantana ny fikirakirana ny tambajotran'ny tambajotra.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix dia mampiasa ny tontolon'ny Synix amin'ny ServerData. Avereno jerena ny ServerData\appsettings.json sy ny tontolon'ny tontolo ao amin'ny ServerData\Worlds\Synix alohan'ny hanokafana ny mpizara ho an'ny mpilalao.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Avereno jerena ny fikirakirana ny mpizara sy ny toe-piainana API voafaritra ao amin'ny README.md. Mampiasa ny seranan-tsambo 3000 amin'ny toerana misy anao ny toerana misy anao.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix dia manomboka ny GrappleServer manokana miaraka amin'ny fisoratana anarana azo atao. Ampiasao ny fikirakirana ny mpizara ho an'ny fidirana sy ny tambajotra.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Manomboka Dropzone amin'ny Wetlands ny fametrahana mialoha ny Steam. Ampiasao ny antontan-taratasy voatolotra amin'ny mpizara mba hamerenana ny maody lalao, ny isan'ny bot ary ny fikirakirana ny lalao.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Avereno jerena ny ServerConfig.ini alohan'ny hanombohana. Ny Synix dia mandefa ny ServerMap manokana miaraka amin'ny fikirakirana nomena.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Ampiasao Configs\server.example.ini ho toy ny boky ho an'ny lalao, Steam sy ny fangatahana seranan-tsambo. Amboary ny fikirakirana ny mpizara anao alohan'ny hampiantranoana.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Mamorona server.yaml ny fandefasana voalohany. Atsaharo ny mpizara alohan'ny hanovana ilay rakitra. Ampiasao ny server.example.yaml ho fanondroana ary avereno jerena ny famerana ny fidirana sy ny fikirakirana ny tambajotra.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Gang Beasts. Avereno jerena ny anarana, ny seranan-tsambo, ny tenimiafina ary ny fahitana ny besinimaro ao amin'ny fonosana mpizara nomena alohan'ny hampiantranoana.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ity mombamomba ity dia manomboka ny mpizara GoldSrc miaraka amin'ny zamnhlmp mod. Jereo ny fikirakirana ny mod sy ny sarintany napetraka alohan'ny hampiantranoana.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Industrial Legion. Synix dia manomboka Warfare4Server amin'ny safidy log Steam. Ampiasao ny fikirakirana mpizara natokana hanamboarana ny fidirana sy ny tambajotra.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Atombohy indray mandeha, atsaharo ny mpizara, ary avy eo manova ny InfiniteRails_Data\config.txt. Ny whitelist.txt tsy misy na inona na inona dia mamela ny rehetra hiditra.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Manomboka amin'ity ny sarintany EpicCity. Avereno jerena ny seranan'ny fihainoana, ny fetran'ny mpilalao ary ny anaran'ny mpizara alohan'ny hizaranao ny mpizara anao.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Mamorona server-config.json amin'ny alalan'ny mpitantana mpizara voaangona na ny mpizara s --init-config safidy. Avereno jerena ny fikirakirana alohan'ny hanombohana. Aza apetraho ao amin'ny arguments fanombohana ny mombamomba ny tolotra lahatahiry.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Araho ny torolàlana momba ny fametrahana ao amin'ny Setup Instructions ary avereno jerena ny JsonData\ServerInfo.json alohan'ny hampiantranoana. Jereo ny fepetra takiana amin'ny .NET ho an'ny Windows fananganana.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Famerenana KoA\Saved\Config\WindowsServer\GameExample.ini. Mametraha ny anaran'ny fotoam-pivoriana, tehirizo ny anarana sy ny tenimiafina manokana ao amin'ny Game.ini alohan'ny hampiantranoana.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Legends of Aria Eternal. Ampifanaraho ao amin'ny lohatenin'ny mpizara natokana ny fisarahanao. Ampiasao ny fandefasana mba hanombohana sy hampitsaharana ny sombintsombiny.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Manaova kopia server.rp-example.cfg na server.drift-example.cfg ho server.cfg ary manova azy alohan'ny hanombohana. Mampiasa ny fifandimbiasan'ny Steam ny mpizara.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Ny preset DeathMatch nomena mampiasa DM-Mars sy ny DedicatedServer2 Configuration Directory. Avereno jerena ny Steam sy ny seranan-tsambo alohan'ny hanombohana.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Mitaky fomba fifandraisana ity mombamomba ity. Araho ny README_SERVER.txt ho an'ny DirectPlay sy ny fisoratana anarana tokana AllSrv amin'ny fomba interactive. Atsaharo aloha ny serivisy Allegiance Windows. Synix dia tsy mametraka na mitantana ny fanompoana.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Manomboka amin'ny Mansion ny 4v4 Hunt efa napetraka mialoha. Avereno jerena ny fitsipiky ny faritra sy ny lalao manoloana ny start_server.bat nomena rehefa manova ny safidy fandefasana.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Mampiasa ny servera tsy misy lohany ny seranana avy amin'ny Dedicated Server.bat omena amin'ny alàlan'ny default. Avereno jerena ny fikirakirana ny mpizara alohan'ny hampiantranoana.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix mampiasa ny Windows mpanome tolotra azo ampiharina ao amin'ny Alpha Download. Avereno jerena ny vokatra avy amin'ny mpizara ary ataovy feno ny fananganana backend rehetra ilaina alohan'ny hampiantranoana.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Operation Valor. Ampifanaraho amin'ny alàlan'ny fikirakirana omena ny mpizara. Avereno jerena ny fomba filalaovana voafantina sy ny fikirakirana tambajotra alohan'ny hamelana ny mpilalao hifandray.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Famerenana SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Jereo ny Outerstellar_ServerOverrides_Help.txt ho an'ny toe-javatra tohanana.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Over The Top: WWI. Avereno jerena ao amin'ny rakitra mpizara ny ServerInfo.ini sy ServerConfiguration.ini. Ampifanaraho ny fikirakirana ny tambajotram-pifandraisana sy ny fidirana ao alohan'ny hanombohana.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Past Fate. Avereno jerena ny fikirakirana ny mpizara natokana sy ny fikirakiran'ny tambajotram-pifandraisana alohan'ny hampiantranoana. Avy amin'ny fitaovana mpizara Steam ny baiko fandefasana Windows.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix dia mandefa ny binary Windows nomena anarana ao amin'ny StartServer.bat. Avereno jerena ny RemSurvival\Saved\Config\WindowsServer aorian'ny fihodinana voalohany.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Amboary aloha ny Renown_Combat\Saved\Config\WindowsServer\Engine.ini miaraka amin'ny fametrahana ny mpizara EpicOnlineServices natokana ho an'ny mpanonta. Ataovy miafina ireo soatoavina ireo. Zahao ny jiro misaraka sy ny seranan-tsambo RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Ampidiro ny x64 .NET 8 Runtime. Ao amin'ny config.json, apetraho amin'ny tontolo efa misy ny AutoStartWorldName na apetraho ny AutoCreateAndLoadWorld. Ataovy backup alohan'ny hanovana tontolo.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Manomboka ny mpizara tsy misy loha ny Synix. Avereno jerena ny fametrahana ny lalao alohan'ny hizarana ny adiresy.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Ampiasao ny lohatenin'ny mpizara omena mba hanamboarana ny fivoriana sy hanombohana ny mpizara. Atsaharo ny fotoam-pivoriana ao amin'ny fandefasana alohan'ny hanakatonana azy.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Amboary ny server.cfg alohan'ny hanombohana. Avereno jerena ny Readme-Server.txt raha misy fetra amin'ny mpizara ary ny rakitra ambanin'ny ServerConfig raha misy ny fametrahana lalao.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Vakio ny SERVER_HOSTING_AGREEMENT.txt alohan'ny hampiantranoana. Mampiasa ny ID Steam ny mpizara natokana rehefa manomboka.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix dia manomboka mivantana amin'ny dedicated_server.exe. Avereno jerena ny fametrahana ny console mpizara sy ny lalao alohan'ny hizarana ny antsipirian'ny fifandraisana.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Manomboka amin'ny maody fiaraha-monina ny mpizara. Avereno jerena ireo rakitra game_server_config JSON ao amin'ny Bin.Release.Dedicated ho an'ny fotoam-pivoriana kasainao hatao.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Avereno jerena ny fametrahana ny mpizara ary tehirizo ny toerana aorian'ny fandefasana voalohany. Ampidiro misaraka ny tahirin-kevitra fitehirizana ivelany raha ivelan'ny lahatahiry fametrahana izy io.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Avereno jerena ny serverconfig.txt tafiditra ao alohan'ny hampiantranoana. Jereo ny lalao, ny famindrana rakitra ary ny seranan-tsambo Steam ao amin'io rakitra io.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ny fiandohan'ny voalohany dia mamorona Configs\WorldConfig.ini. Miandrasa ny famaranana ny fanombohana, atsaharo ny mpizara, ary avy eo avereno avereno jerena ilay rakitra alohan'ny hampiantranoana azy.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Starbound. Atombohy indray mandeha, mijanona, ary avy eo avereno jerena ny storage\starbound_server.config. Mametraha ny famerana ny fidirana sy ny kaonty mpilalao ao alohan'ny hizarana ny mpizara.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Mamorona tontolon'ny default ny Starwaste amin'ny fanombohana voalohany. Ampiasao ny rohy fampifandraisana amin'ny taratasy fanamarinana voahidy avy amin'ny console mpizara. Mety hahita ny tenimiafina fifandraisana ireo mpampiasa eo an-toerana raha ampidirinao ao anatin'ireo safidy fanombohana izany.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Ny launch.bat nanome fampitandremana ho an'ny fomba mpizara sy ny lalao fomba. Fenoy ny fampandrenesana roa ao amin'ny varavarankely mpizara. Hikatona io varavarankely io rehefa mivoaka ny mpizara.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Famerenana ny options.ini ao amin'ny Community-Server-Build. Ny mpizara nomena dia mihaino amin'ny seranan-tsambo TCP 58778. Mizara ny antsipirian'ny fifandraisana amin'ireo mpilalao atokisanao ihany.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Avereno jerena ny tontolon'ny settings.json alohan'ny hanombohana. Synix dia mitazona ny fametrahana ny tontolon'ny fametrahana rehefa manova ny anaran'ny mpizara, ny tenimiafina, ny seranan-tsambo na ny fetran'ny mpilalao.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ampifanaraho amin'ny alalan'ny fitaovana mpizara omena ny faritra. Avereno jerena ny fametrahana ny fidirana sy ny fepetra takian'ny tambajotra alohan'ny hizarana ny faritra.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Manomboka indray mandeha, ary avy eo mijanona. Araho ny SNM2020\Content\Docs\Dedicated-Server-README.txt mba hanomanana ny Saved\Config\WindowsServer\Game.ini. Mametraha ny tompony Steam ID ary ampiasao ny anaran'ny mpizara avela.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Misafidiana toerana fitehirizana sy sarintany ao amin'ny dedicated_server_config.json alohan'ny hampiantranoana. Avereno jerena ny fametrahana ny backup sy ny planeta ao amin'ny dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Avereno jerena ny fikirakirana ny mpizara sy ny làlana aorian'ny fanombohana voalohany. Ny fitaovana Steam dia mandefa ny mpizara Windows eo ambanin'ny TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>LAN ny fahitana default. Avereno jerena ny server.cfg aorian'ny fanombohana voalohany ary apetraho ny tenimiafina alohan'ny hamelana ireo mpilalao amin'ny aterineto.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Mila ny PowerShell ny fandefasana Windows. Avereno jerena ny README.en.md ary apetraho ny tontolo iainana alohan'ny hampiantranoana. Ny rakitra example.env dia fanondroana fotsiny.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix dia manomboka ny mpizara natokana amin'ny mpizara Steam sy ny safidy fisoratana anarana. Avereno jerena ny fitantaran'ny mpizara mba hahitana ny antsipirian'ny fifandraisana.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Manomboka ny Mod TTT ao anaty console ny Synix. Avereno jerena ny ttt\server.cfg sy ny fihodinan'ny sarintany alohan'ny hampiantranoana.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Avereno jerena ny README_server.txt alohan'ny hampiantranoana. Fandefasana fangatahana = Fandefasana lalao + 1. Avelao ho afaka ny roa amin'ny tranga tsirairay.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Midira ao amin'ny Steam amin'ny alalan'ny kaonty manana Ultimate Poker. Ampifanaraho amin'ny UP Server ny tabilao sy ny fikirakirana ny fidirana. Manamarina ny antsipirian'ny fifandraisana ao amin'ny varavarankeliny alohan'ny hanasana mpilalao.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Ataovy mitovy ny lalana fitehirizana sy ny scenario eo anelanelan'ny famerenana amin'ny laoniny. Avereno jerena ny fepetra README nomena ho an'ny Steam azo zaraina indray. Ny fifamoivoizana amin'ny lalao dia mampiasa relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Avereno jerena ny rakitsoratry ny mpizara sy ny fikirakirana lalao aorian'ny fandefasana voalohany. Ampifanaraho ny fidirana ao amin'ny rakitra mpizara ny lalao .</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ity mombamomba ity dia mampiasa ny Windows Vengeance Reboot azo ampiharina avy amin'ny fitaovana mpizara natokana. Avereno jerena ny fikirakirana ny mpizara alohan'ny hampiantranoana.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Amboary ny playlist.txt ary avereno jerena ny manual.txt alohan'ny hampiantranoana. Ny fametrahana mialoha ny fanombohana Steam dia ahafahan'ny bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Avereno jerena ireo rakitra serverprefs napetraka ary safidio ny tontolo ao amin'ny console mpizara. Ampiasao ireo safidin'ny mpizara ireo ihany amin'ny fanombohana manaraka.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Ampiasao ny WildOmissionServerConfigurator.exe nomena mba hanamboarana ny mpizara natokana alohan'ny hanombohana azy amin'ny Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Ampiasao ny varavarankely mpizara natokana mba hisafidianana sy hametrahana tontolo. Hamarino ny fametrahana tambajotra ho an'ny tontolo voafantina alohan'ny hizarana azy.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Avereno jerena ireo toe-javatra sy safidy fidirana omen'ny Zector7Server alohan'ny hizaranao ny antsipirian'ny fifandraisana.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ity no andiany GoldSrc. Avereno jerena ny zp\server.cfg alohan'ny hanombohana ary ampiasao ny sarintany napetraka eo ambanin'ny zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Famerenana ZSGO\Content\DedicatedServer\ServerConfig.json. Ampiasao ny soatoavina samihafa ho an'ny lalao sy ny seranan-tsambo Steam.</value></data>
 </root>

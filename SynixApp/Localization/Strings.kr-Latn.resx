@@ -6034,6 +6034,7 @@ Kǝrǝnzǝye kǝlanzǝyin au fǝrǝnzǝ gade kǝlanzǝyin, daji bǝrni.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam login dǝ koltǝgǝna, gǝnatǝgǝna, au kǝla kǝlanzǝ kǝlanzǝ kǝlanzǝ kǝlanzǝ kǝlanzǝ kalkaljin ba.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Kǝre: AppID diye sǝkǝna, subscription diye sǝkǝnyi, au SteamCMDye kasatsǝgǝ ro bayantǝna.</value>
   </data>
@@ -11896,11 +11897,11 @@ Futu fayilan faltǝro faltǝdǝga sǝdǝna. Kǝla duno ngǝwusoye zaumaro faidat
 Kammabo so dǝ raksǝ kǝltǝyin ba
 Kǝla gade-gade, game/loader versions, required mods, and the actual port/protocol of the selected edition. Kǝla kǝrma ro, game log dǝga zaumaro hangal, runtime, memory, au dependence error-a mbeji.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>game.mods GUID entries dǝga server JSON lan faidatǝ. Lokal -addons/-addonsDir kulashi shima modǝ hostingbe gade, shi notǝ Steam Workshop ID installationbe.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kǝrmai Kǝrmai Kǝrmai:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kǝrmai Kǝrmai Kǝrmai:
 
 1. Server dǝga badiyaram kǝlanzǝro start-tǝyin, shut-tǝyin, daji server kǝlanzǝbe kǝlanzǝna!
 
-2. "serverConfig_Core.txt" dǝga faltǝ gǝnyi ro waljin sǝdǝna, game modes-a admin ID-a.
+2. "serverconfig_default.txt" dǝga faltǝ gǝnyi ro waljin sǝdǝna, game modes-a admin ID-a.
 
 3. Huwuma Kǝreye: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix diye kǝla kǝla "{0}" kǝlanzǝnyi.
@@ -11910,13 +11911,13 @@ Fasal kurtabe kozǝna au lamarra kǝltǝbe alama Satisfactory, token, Minecraft,
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>SHAWATIN Dǝa</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Cidawu Kǝla-a Scripts Yedǝn Gǝmnatiyin</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Awo Wazǝnyi</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>setup mǝradǝtǝna dǝ:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>setup mǝradǝtǝna dǝ:
 
-1. Kǝrmai kǝnǝgǝna dǝ ro walzǝna dǝ "Settings.xml" lan, daji kǝnǝgǝna.
+1. تَضَعْ 64-bit .NET 6 تَشْغِيلَ لِCryoFall, تَشَغّلُ الخَادِمَ مَرَّةً، ثُمَّ أَغْلِقْهُ.
 
-2. Huwuma XMLbe kǝrmai game serverbe-a karewa kǝrmai-a kǝrmai-a kǝrmai-a kǝrmai-a.
+2. تَحْرِيكُ "Data\SettingsServer.xml" لِتَشْكِيلِ الخَادِمِ وَمُشْغِلِيهِ.
 
-3. Huwuma Kǝreye: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Huwuma Kǝreye: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Kǝla lamarra Synixye bayantǝyin.</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>setup mǝradǝtǝna dǝ:
 
@@ -12133,11 +12134,11 @@ Nashawu Kǝla Kǝla Kǝla Kǝla Kǝla Kǝla Kǝla Kǝla Kǝlan
 Diagnostics dǝye log bǝlin-a kwasa kazǝmube-a kǝla kaziyiya Java be-a, memory be-a, dependency be-a, port be-a, world be-a, kuru tick-time be-a ro kǝrajin. Kǝla fasal laa asutǝnyi dǝ hujja donyi server dǝ kalkal gǝnyi ma wo. Performance dǝ resource monitor-a sutuluyin; Ngaltǝwu CPU-a RAM-a dǝ sandima kalkal gǝnyi kǝla nzǝrtaliu tick game ye dǝn.
 
 Schedules dǝ Synix's dǝga waltǝ badijin-a kuru nzǝli nzǝliwobe-a sutuluyin. Kǝnda-a, loktu-a, bikke makkarbe-a, backup-a, kuru awowa bǝlinbe-a gozǝyin, daji kulashin-a sutuluyin. Na cidabe dǝ kalkallo kalkalma kǝn indimi gǝnyi au kalkalnǝmma faltin ba.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>setup mǝradǝtǝna dǝ:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>setup mǝradǝtǝna dǝ:
 
-1. Kǝrmai server dǝga loktu kǝlanzǝ "ServerConfig.json" kǝlanzǝyin, daji kǝlanzǝyin.
+1. فَاحْصُلْ بَابَيْ TCP وَ UDP فِي "SFS2X\config\server.xml".
 
-2. Fasal JSON dǝga kǝlanzǝnzǝ kǝlanzǝ-a kǝlanzǝ-a kǝlanzǝ-a kǝlanzǝ-a kǝlanzǝna.
+2. Synix يَبْدَأُ خَادِمَ Java مُتَعَلِّقَ بِ"SFS2X\oor-server.bat".
 
 3. Huwuma Kǝreye: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Kǝla nzǝrawu kǝnǝgǝna dǝye kǝnǝgǝna kǝnǝgǝna kǝnǝgǝna kǝnǝgǝna
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Metamod:Source-a SourceMod-a faidatǝga mǝradǝtǝna. Plugins .smx-a samǝnadǝ shima synergy/addons/sourcemod/plugins-a. Kǝla bayanna, gamedata-a kuru faidatǝ-a sandidǝye sandima sandiye fayil-a faidatǝ-a sadin.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Sabtǝram Satisfactory Mod Loaderye falzǝna</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Kǝla fuwutǝbedǝye awoa gadegadǝn faidatǝgǝ kuru awoa gadegadǝn faidatǝgǝna. Mod 41-a Mod 42-a dǝ zaumaro faidatǝgǝnyi; mod identifiers, dependencies, load order a kuru gargam server-a tǝdǝna dǝga faidatǝga faidatǝga faidatǝgǝnyi.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kǝrmai Kǝrmai Kǝrmai:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kǝrmai Kǝrmai Kǝrmai:
 
 1. Server dǝga badiyaram kǝlanzǝro start-tǝyin, shut-tǝyin, daji server kǝlanzǝbe kǝlanzǝna!
 
-2. "Game.ini" dǝga faltǝ kǝndaramye'a kǝrtǝ'a kǝrtǝ'a kǝrtǝ'a kǝrtǝ'a kǝrtǝ'a.
+2. رَأِي "DedicatedServerConfig.cfg" وَ تَغَيَّرِ السَّرِّ الْمُتَقَدِّمَ قَبْلَ الْمَضْمُونِ.
 
 3. Huwuma Kǝreye: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Paket mod serverbedǝ</value></data>
@@ -14401,4 +14402,92 @@ Adǝga adǝga faidatǝgǝro nankaro kǝlanzǝna.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Kǝla kǝnǝnga kǝnǝnga kǝlanzǝye dǝga tǝbandinba. Suro faidatǝ kǝrmai kureye faidatǝyen, kǝrmai bǝlinbedǝ account-a manager.synix.info-a kǝltǝna ngawo Synix-a kozǝnadǝn.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>لَمْ تُحقَقْ الدّعمُ لِمُعَدّلِي الخادمِ لِهَذِهِ النّسْخِ. تَفَقَّدْ أَوْصِيَاتَ خَادِمِ الْمُتَمَدِّدِينَ مِنْ طَرِيقِ مُصَنِّفِي الْمَوْق</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>حِبَالَةُ الْمُعَدِّلِ لِStarbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ضَعْ مُتَطَابِقَاتِ .pak مُقَابِلَةً بِالْمُسْتَعْمَلَةِ فِي مَنْظَرِ mods مِنْ خ استخدم أسماء ملفات فريدة و أبق الخادم واللاعبين على نسخ متوافقة.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>تَثْبِتُ مَبْنِيَّاتٍ مُتَتَطَاوِعَةِ Metamod وَ CounterStrikeSharp فِي game/csgo/addons. اتّبعَ إرَامَةَ مؤلفِ المُضَافَةِ لِأَعْمَالِ الْعَلَقَاتِ وَإعادةِ إشْتِغَالِ الخادمِ.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>أَحْوَالُ تَعْدِيلِ الخَادِمِ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>“Karno awo do ne “”package folders”” lan bowotin də, --mods-dir lan kuru awo do ne “”package manifest IDs”” bowotin ma də, --enable-mods ro.”” فَرِحْ مُوافَقَةَ الْحَفْظِ قَبْلَ أَنْ تُؤَدِّيَ الْخُبْزَ.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>أَداةُ Steam تَبْدَأُ AceSquaredDedicated.exe مباشرةً. تَرَقَّبْ إعدادَاتَ الخَادِمِ قَبْلَ مُشَارَكَةِ الإِتّصالِ.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>أَوَّلُ رَفْعٍ يَخْلُقُ Server Config.ini. أَمْنَعُ الخَادِمَ لِيَتَغَيَّرَ رَسْلَةَ وَالْوَجْهَةَ إِلَيْهَا. تَفَقّدْ الْكُونُولَ لِشَرْحِ الْمُتَضَمِّنِ.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>فَتَرَى الْمُعْطَى StartServer.bat وَ إعدادَاتَ خَادِمِكَ قَبْلَ الْبَدْءِ يَحْمِلُ الْمُطْلَقُ إعداداتِ الخِدْمَةِ الْمَنْشِرَةِ</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Assetto Corsa EVO. يَسْتَعْمِلُ الْمُشْتَرِقَ الْخَادِمَ الْمَوْهُوبَ لِيَخْتَارَ السَّبِيلَاتِ وَالْ يَبْدَأُ وَيَنْهَى الجُمْعَاتِ فِي الْقَارِعِ.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>المراجعة AstroColony\Saved\Config\WindowsServer\ServerSettings.ini تَشْكِيلُ كَلِمَةِ السَّمَاءِ وَالْقَوْمِ وَمَعْرِفَاتِ الْمُدَبِّرِينَ Steam قَبْلَ</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>قَرِأْ مَنْفَرَةَ الْمُسْلِمَةِ مَعَ مَصَايِبِ الخَادِمِ قَبْلَ الْبَدْءِ. فَرَحْ إعدادات الخادم وَ احفظ الموقع قبلَ دعوة اللاعبين.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>يَعْمَلُ الْخَادِمُ الْمُتَعَدِّيْنَ مِنْ إِعَادَاتِهِ لِتَحْكِيمِ الْوُجُوهِ وَ تَفَقّدْ مُرْكَبَتَهُ لِتَفَاصِيلِ الاتّصالِ.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>رَأِي Birthright\Saved\Config\WindowsServer\Game.ini لِسَمَاءِ الخَادِمِ وَتَصْفِيهِ. الخادم يُدِير إعدادات الشبكة</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ngawo badiyaram lan, server də dafkin. Administrations a kuru dunyabe fasalnzə BRICK_2\Saved\BrickServer.json lan. رَأِيْ SERVER_SETTINGS.txt فِي نفسِ المُجلَدِ.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>أَنْ تَجْمَعَ خَادِمَ مُقَدَّسٍ تَوْكِنَةَ الْمُضِيفِ فِي حَسَبِكَ Brickadia. خَفِيْهَا وَاعْمَلْ شَرْحَةً مُفَرَّدَةً لِكُلِّ مَثَلٍ.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>نسخة ServerSettingsExample.ini إلى CURE2\Saved\Config\WindowsServer\ServerSettings.ini إذا لم تكن موجودة بالفعل. رَأْسُ تَدْوِيرَ خَطَائِبَ، الْبُوتِ وَالتّحَديثِ تَطَوَّعَ هُنَاكَ.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>هَذَا الْمُخْتَبَرُ يَمْلِكُ خَادِمَةً عامَةً CS2. تَسْمَحْ مَكَانًا لِلْمُحَمَّلِ App 730 الكَامِلِ وَاخْتَلِقْ Steam Game Server Login Token مُفَرَّدًا لَهَذَا ال أَبْقِي الْعَلامَةَ سِرّاً.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>إثبَتْ الْمَوْقِعَةَ 64-bit .NET 6 تَحْتَ تَلْزَمَةِ CryoFall. تَشْكِيلُ Data\SettingsServer.xml بَعْدَ الْإِطْلَاقِ الأَوَّلِ.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>تَثْبِتُ Node.js وَتَرَى start.bat مُسَلَّمَةَ قَبْلَ الإِطْلَاقِ يَجْرِي npm install يَتْبَعُهُ npm start وَيَتْرُكُ نافذةَ أَمْرٍ مَفْتُوحَةَ عندَ الخُرُوجِ. إعداد settings.json قبل استضافة</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>تحقق من تكوين الخادم المخصص قبل دعوة اللاعبين الإتّصال الاَْساسي يَتّعْمِلُ UDP 7777 و 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>فَرَحْ هَدْيَ الْخَادِمِ وَالْمَنْطَقَةَ وَالإِعَادَاتِ الْمُخْتَلَفَةَ قَبْل تَغْيِيرُ هَدْيِ الخَادِمِ إنْ أَمْسَكْتَ عَدَدَ الْمَثَلِ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>رَأْيُوا الْمُعْطَى Start Dedicated Server.bat وَاجْعَلُوا إعداداتَ إطلاقِهِ قَبْلَ الإِسْتِعْمَالِ. Online service credentials dəa suro arguments Synix ye də’a ikko ba.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>رَأْيُ duckoleon_content\config\ConfigTemplate.txt وَتَشْكِيلُ الْخَادِمِ بِالْمَثَلِ الْمُعْطَى. اللعبة تُدِير إعدادات الشبكة الخاصة</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix يَعْمَلُ الْعَالَمَ Synix فِي ServerData. رَأِيْ ServerData\appsettings.json وَالْعَالَمِيْنَ إعدادِ ServerData\Worlds\Synix قَبْلَ تَفْتِيْحُ الْخَبِيْرِ لِلْعَبِيدِ.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>رَأْيُ إعداداتِ الخادمِ وَحَالِ الْمُدَوَّنِ API الْمَوْصُولِينَ فِي README.md. النقطة النهائية الحالة تستخدم البورط 3000 بطبيعة الحال.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix يَبْدَأُ GrappleServer مُتَمَدِّدَةً بِتَسْقِيَةٍ مُسْتَطِيعَةٍ. استخدم إعدادات خادمها للوصول والشبكة</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam الْمُسْتَقْبِلُ يَبْدَأُ Dropzone عَلَى Wetlands. يُسْتَعْمَلُ مِنْ مَوْضُوعِ مَوَضُوعَةِ الْخَادِمِ لِمَعْرِفَةِ أَمْوَالِ اللَّ</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>فَرَحْ ServerConfig.ini قَبْلَ البَدْءِ. Synix يَطْلُقُ الْمُتَمَدِّدَ ServerMap بِالتَشْكِيلِ المُعْطَى.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>استخدمْ Configs\server.example.ini كَإِحْذَارِ لِلْعَبْرِ، Steam وَالمَسْأَلَةِ مَنَازِلَ. تَحْرِيكَ إعدادَاتَ خَادِمِكَ قَبْلَ الْمُضِيفِ.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>أَوَّلُ رَفْعٍ يَخْلُقُ server.yaml. أوقف الخادم قبل تحرير الملف استخدمُ server.example.yaml كَإِشارَةٍ وَرَأِي قَيَدَاتَ الْوُجُوهِ وَإِقَارَاتَ الشبَابِ.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Gang Beasts. رَأِي الاسمَ وَالمَحَلَّةَ وَالْكِتَابَ وَالرُّؤْيَةَ الجَمِيعِ في مَغْمُومِ الخَادِمِ الْمُس</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>يَبْدَأُ هَذَا الْمُخْتَصَرُ خَادِمَ GoldSrc مَعَ الْمَوْضُوعِ zamnhlmp. تحقق من إعدادات المود والخرائط المثبتة قبل الاستضافة.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Industrial Legion. Synix يَبْدَأُ Warfare4Server بِخَيْرِ سُجُودِ Steam. استخدم إعدادات الخادم المخصص لتنظيم الوصول والشبكة.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>بَدَأْ مَرَّةً، أَوْقِفْ الخَادِمَ، ثُمَّ حَرِّفْ InfiniteRails_Data\config.txt. whitelist.txt فَارِغٌ يَجْعَلُ كُلَّ مَنْ يَنْضِمُ.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>هَذَا يَبْدَأُ خَريطةَ EpicCity. فَرَحْ بَابَ الإِسْمَاعِ وَحَدَ الْمُسْتَعْبِدِ وَاسْمَ الْخَادِمِ قَبْلَ أَنْ تُ</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>أَصْنِعْ server-config.json بِمُدَبِّرِ خَادِمٍ مُتَعَبِّدٍ أَوْ خَدِمٍ s --init-config خِيَارَةً. فَرَحْ التَصَوُّرَ قَبْلَ الْبَدْءِ لَا تَضَعْ مَصْدَرَاتَ خِدْمَةِ السِّجْرِ فِي حُجَّةِ الْبَدْءِ.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>اتّبِعَ دَرَجَةَ الْوَضْعِ فِي Setup Instructions وَرَأِي JsonData\ServerInfo.json قَبْلَ الْمُضِيفِ. تَفَقّدْ شَرَائِعَ .NET لِبِنَاءِ Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>المراجعة KoA\Saved\Config\WindowsServer\GameExample.ini أَقِيمْ اسْمَ الْمَثَلِ، وَاحْفَظْ الاسْمَ وَالْكُفُولَ الْخَفِيَّةَ فِي Game.ini قَبْلَ الْ</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Legends of Aria Eternal. تَشَكَّلْ شَكْلَكَ فِي مُقَدِّمِ خَادِمٍ مُتَمَنِّدٍ. استخدمِ الرّقِيعَ لِتَبْدِيلِ وَإِيقافِ الشّقّةِ.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>نَسْخْ server.rp-example.cfg أو server.drift-example.cfg إلى server.cfg وَحَرِّفْهُ قَبْلَ البَدْءِ الخادم يَعْمَلُ رَيْلَةَ Steam. مَا يَحْتَاجُ إرْسَالَةَ المَحَلِّ.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch الْمُسْتَقْدَرَةُ الْمَوْهُوبَةُ تَعْمَلُ DM-Mars وَتَدْبِيرَ التَّشْكِيلِ DedicatedServer2. تَرَى Steam وَمَنْزِلَةَ اللَّيْلِ قَبْلَ البَدْءِ.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>هذا الملف يتطلب وضع تفاعلي تَبِعْ README_SERVER.txt لِDirectPlay وَالتَّسْتَأْجِيبِ مَرَّةً وَاحِدَةً AllSrv فِي الْمُتَعَامِلِينَ. أَوْقِفْ أيّ خدمةِ Allegiance Windows أولاً. Synix لَا يُثَبِّتُ وَلَا يَدِيرُ الخِدْمَةَ.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>هَذَا يَبْدَأُ الْمُسْتَقْبِلُ 4v4 Hunt عَلَى Mansion. رَأْيُ قَضَاءِ الْمَنْطِقَةِ وَالْعَبْرِ مُقَابِلَ الْمُعْطَى start_server.bat عِنْدَ تَغْي</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>الخادم بدون رأس يستخدم البوابة من Dedicated Server.bat المقدمة بشكل افتراضي. فَرَحْ إعدادات الخادم قبل الاستضافة.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix يَعْمَلُ خَادِمَ Windows مُتَفَرِّقَ في التَّنزِيلِ الألفي. فَرَحْ خَرَجَةَ الخَادِمِ وَأَكْمِلْ أَيَّةَ تَقْوِيمَةَ الْخَلْفِ الْمَحْتُومَ</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Operation Valor. إعداد الخادم من خلال إعداداته المقدمة رَأِيَ الْأَمْوَالَ الْمُخْتَارَةَ وَالْإِقَامَةَ لِلشَّبَكَةِ قَبْلَ أَنْ تَسْ</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>المراجعة SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini رَأْسُ Outerstellar_ServerOverrides_Help.txt لِلْإِقَامَاتِ الْمُعْتَمَدَةِ.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Over The Top: WWI. رَأِيْ ServerInfo.ini و ServerConfiguration.ini فِي مَفَايِلِ الخَادِمِ. إعداد إعدادات الشبكة والوصول إليها قبل البدء</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Past Fate. رَأِي إعدادات الخادم المخصص وتكوين الشبكة قبل الاستضافة. أَمْرُ إِطْلَاقِ Windows يَأْتِي مِنْ أَدْنَةِ خَادِمِ Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix يَطْلُقُ التَّكْنِيفَةَ Windows تُسَمَّى فِي StartServer.bat. رَأْيُ RemSurvival\Saved\Config\WindowsServer بَعْدَ الرِّكَابِ الأَوَّلِ</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>أَعِدْ Renown_Combat\Saved\Config\WindowsServer\Engine.ini بِإِعْمَالِ خَادِمِ الْمُعْتَمِدِينَ EpicOnlineServices أولاً خَفِيْنَ هَذِهِ القِيمِ. تَفَقَّدْ الْمُنْبِعَةَ الْمَفْرُوضَةَ وَمَحَازِنَ RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>أَوْضِعْ الْمَوْقِعَةَ x64 .NET 8. فِي config.json، أَقِيمْ AutoStartWorldName لِعَالَمٍ مَوْجُودٍ أَو تَشْكِيلْ AutoCreateAndLoadWorld. تَحْفَظْ نَسْلَةَ قَبْلَ تَبْدِيلِ الدُّنْيَا.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix يَشْتَغِلُ الخَادِمَ عَدَمَ الرَّأْسِ. فَرَحْ إعدادات اللعبة قبلَ مشاركة عنوانها.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>استخدمُ إطلاق الخادمِ المُقدّمَ لِتَشْكِيلِ الجَمَاعَةِ وَشَروعِ الخادمِ. أَمْكِنْ الجَمَاعَةَ فِي الْقَارِعِ قَبْلَ أَنْ يُغْلِقَهُ.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>تَحَرّكْ server.cfg قَبْلَ البَدْءِ. رَأْيُ Readme-Server.txt لِمُخْتَصَرَاتِ الخَادِمِ وَالْمَفَايِلُ تَحْتَ ServerConfig لِإِقَارَاتِ اللَّيْلِ</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>قَرِأْ SERVER_HOSTING_AGREEMENT.txt قَبْلَ الْمُضِيفِ. الخادم المخصص يستخدم هوية اللعبة الأساسية Steam عندما تبدأ</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix يَبْدَأُ dedicated_server.exe مباشرةً. فَرَحْ إعدادَاتَ الكُنُوزُلِ وَالْعَبْدِ قَبْلَ مُشَارَكَةِ تفاصيلِ الإتّصالِ.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>يَبْدَأُ الخَادِمُ فِي أَمْرِ المُجَمَّعِ. تَرَى الملفاتِ game_server_config JSON في Bin.Release.Dedicated لِلْجِمَاعِ الَّذِي تَنْوِيهِ</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>استعرض تَصَوُّرَ الخَادِمِ وَحُفظُ المَكَانِ بَعْدَ الْإِطْلَاقِ الأَوَّلِ نَسْخُ الْمَوْضُوعَاتِ الْمُخْتَلَقَةِ الْخَارِجِيَّةِ بِفَرْقٍ إِنْ كَانَتْ خَ</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>فَرَحْ المَضْمُونَةَ serverconfig.txt قَبْلَ الإضْطِيفِ. تَفَقّدْ اللّعبةَ، مُحَمّلَ مَلفِ وَSteam مَحَلْ مَسْأَلَةِ في ذلك الملفِ.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>الْبَدْءُ الْأَوَّلُ يَخْلُقُ Configs\WorldConfig.ini. إنتظرُ التَبْدِيلَ يَكْمُلُ، أَوْقِفُ الخَادِمَ، ثُمَّ حَرِّفُ ذَلِكَ الملفَ قَبْلَ الْمُ</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Starbound. يَبْدَأُ مَرَّةً وَيَتَوَقَّفُ، ثُمَّ يَرَوْنَ storage\starbound_server.config. قَيِّدْ قَيَادَاتَ الْوَجْهِ وَحُسَبَاتَ اللاعبِ هُنَاكَ قَبْلَ تَقْسِيمِ الخادمِ.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste يُخلِقُ عالمَ افتراضيَ في البَدْءِ الأولِ. استخدمْ الرابطَ المُتَعَلِّقَ بِشَهَادَةِ الْمُحَرَّكَةِ مِنْ أَعْمَالِ الخَادِمِ. يُمْكِنُ لِلْمُسْتَعْمِلِينَ الْمُحْتَضَرِينَ أَنْ يَرَوْا كِفَارَةَ الْقَب</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>أَعْطَيْتُهُ launch.bat مُسْتَعْلَمَاتُ لِمَنْظَرِ الْخَادِمِ وَمَنَظَرَةِ اللَّعْنِ أَكْمِلْ كِلْتَيْنِ الأَعْلَامِ فِي نَوْفَةِ الخَادِمِ. أَغْلِقْ تلكَ النافذةِ بَعْدَ خُرُوجِ الخادمِ.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>رَأْيُ options.ini فِي Community-Server-Build. الخادم المُسَلَّمُ يَسْتَمِعُ بِTCP بُرْتَ 58778. شَرِكْ تفاصيلَ الاتّصالاتْ فقط مع اللاعبِينَ المُتَوَكّلِينَ.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>رَأْسُ إعدادِ العالمِ في settings.json قبلَ البَدْءِ. Synix يَحْفَظُ الإعدادات العالميةَ المُثبتَةَ عندما تَتَغَيَّرُ اسْمَ الخادمِ وَ كلمة السرِ وَالمَوْصِلَةَ وَحُد</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>إعداد المنطقة باستخدام أدوات الخادم المقدمة. رَأْيُ إعداداتِ الوصولِ وَ متطلباتِ الشبكةِ قَبْلَ تَقْسِيمِ المنطقةِ.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>أَبْدِئْ مَرَّةً، ثُمَّ أَقِفْ. تَبِعْ SNM2020\Content\Docs\Dedicated-Server-README.txt لِإِعْدَادِ Saved\Config\WindowsServer\Game.ini. أَعْمَلْ هَدْمَ المُلْكِ Steam وَاستعملْ اسمَ الخادمِ المُسَمَحْ.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>اختر فتحة حفظ وخريطة في dedicated_server_config.json قبل الاستضافة. رَأِيَ الْمُؤَخَّرَاتِ وَالْكَوْنَةِ إعدادِ فِي dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>فَرَحْ إعدادات الخادمِ وَالطّريقِ بعدَ البَدْءِ الأولِ. أداة Steam تُطلق خادم Windows تحت TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>الْمُبَيِّنَةُ الْمَقْصُودَةُ LAN. فَرَحْ server.cfg بَعْدَ الْإِطْلَاقِ الْأَوَّلِ وَاخْتَارْ كِفَارَةً قَبْلَ أَنْ تَسْمَ</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>رَفْعَةُ Windows مَحْفُوظَةٌ تَحْتَاجُ PowerShell. فَرَحْ README.en.md وَتَشَكَّلْ البَيْتَ قَبْلَ الْمُضِيفِ. ملف example.env إشارة فقط</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix يَبْدَأُ الخادمَ المُتَعَطّى بِخَيْرِ الخادمِ وَسُجُودِ Steam. فَرَحْ سَفِيرَ الخَادِمِ لِتَفَاصِيلِ اتّصالِكَ.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix يَبْدَأُ الْمُحَافِظُ TTT مُحَفَّلَةً في وضعِ الْكُنُوزُولِ. فَرَحْ ttt\server.cfg وَالتَّحَوُّلِ خَطْرَةَ قَبْلَ الْمُضِيفِ.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>فَرَحْ README_server.txt قَبْلَ الْمُضِيفِ. Kǝla kǝrmaiye = Game port dǝ + 1. تَرَكْ كِلَاهُمَا حُرًّا لِكُلِّ حَالٍ.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>إِدْخُلْ إِلَى Steam بِحَسَبٍ يَمْلِكُ Ultimate Poker. تَشَكَّلْ خَيْطَكَ وَتَقْبِيلَاتِ الْوَجْهِ فِي UP Server. تأكّدُ تفاصيلَ الاتّصالِ في نافذةِهِ قبلَ دعوةِ اللاعبينِ.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>إبقِي نفسَ مسارِ الاحتفاظِ وَ السينارِيُوْنَ بَيْنَ إعادةِ التشغيلِ رَأْسُ الْمَوْضُوعِ README لِلْمَشْرُوعِيَّاتِ Steam. حَرَكَةُ اللَّعْنَةِ تَعْمَلُ رَيْلَةَ Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>فَرَحْ سَنَةَ الخَادِمِ وَ إعدادَاتَ اللّعبةِ بَعْدَ الْإِطلاقِ الأولِ. تَشْكِيلُ الْوَجْهِ فِي مَصَايِحِ خَادِمِ اللَّيْلِ</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>يَتَعَمَّلُ هَذَا الْمَذْهَبُ بِالْمُتَفَرِّدِ Windows Vengeance Reboot مِنْ أَدَةِ خَادِمٍ مُتَع رَأِي إعدادات الخادم قبل الاستضافة.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>تَحْرِيكُ playlist.txt وَرَأْيُ manual.txt قَبْلَ الْمُضِيفِ. تَقْدِيمُ إطلاقِ Steam يُمْكِنُ الْبُوتِ.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>قَدْ رَأَيْتُ مَفَايِلَ serverprefs الْمُثَبَّتَةَ وَاخْتَارْ الدُّنْيَا فِي مَكَانِ الْخَادِ استخدم نفس تفضيلات الخادم للاشتباكات اللاحقة.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>WildOmissionServerConfigurator.exe lan faidatin sandiro tartiffa sasərtəbe kawu sha Synix lan baditinno.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>استخدم نافذة الخادم المخصص لتحديد وتكوين عالم تأكّد إعدادات الشبكة للعالم المُختَرَرْ قبلَ مشاركته.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>قَبْلَ أَنْ تُشَارِكَ تفاصيلَ الاتّصالاتِ تَرَى الإعداداتَ وَ خيارَاتَ الوصولِ الْمُقدَمَةَ بِZector7Server.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>هَذَا نَسْخَةُ GoldSrc. رَأْيُ zp\server.cfg قَبْلَ الْبَدْءِ وَاعْتَمِلُ خُطُورًا مُثَبَّتَةً تَحْتَ zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>المراجعة ZSGO\Content\DedicatedServer\ServerConfig.json إستخدمْ القِيمْ المُختلفَةْ لِلْعَبْرِ وَمَنْزِلْ المَسْأَلَةْ Steam.</value></data>
 </root>

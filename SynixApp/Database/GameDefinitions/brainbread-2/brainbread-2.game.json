@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 3,
+  "definitionRevision": 4,
   "id": "brainbread-2",
   "catalogOrder": 124,
   "game": "BrainBread 2",
@@ -37,7 +37,7 @@
   "eosDeploymentId": "",
   "configuration": {
     "schemaVersion": 1,
-    "revision": 1,
+    "revision": 2,
     "managedInputs": [
       "ServerName",
       "ServerPassword",
@@ -45,7 +45,7 @@
     ],
     "templates": [
       {
-        "revision": 1,
+        "revision": 2,
         "relativePath": "brainbread2\\cfg\\server.cfg",
         "templateFile": "server.cfg"
       }

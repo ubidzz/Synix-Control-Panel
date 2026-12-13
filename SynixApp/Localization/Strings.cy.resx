@@ -6034,6 +6034,7 @@ Rhyddhawch le neu dewiswch leoliad cadw arall, a cheisiwch eto.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Diddymwyd neu gwrthodwyd mewngofnodi Steam, neu ni ellir gwirio'r gosod dilysedig.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Gofrestru i Steam gyda cyfrif sy'n berchen ar {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Gwall Steam: ni chanfuwyd IDRhaglen, dim tanysgrifiad, neu mae SteamCMD wedi adrodd methiant.</value>
   </data>
@@ -11896,11 +11897,11 @@ Stop cyn newid ffeiliau sy'n gofyn am ailgychwyn. Peidiwch â newid byd presenno
 Os na all chwaraewyr ymuno
 Archwilio'r ediwn, fersiynau gêm / llwytho, modiadau sydd eu hangen, a port/protocol gwirioneddol yr ediwn a ddewiswyd. Er mwyn gadael cynnar, archwilio'r cofnod gêm ar gyfer cytundeb, runtime, cof, neu ddibyniaeth camgymeriadau.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Defnyddiwch gofnodion game.mods GUID yn y gweinydd JSON. Mae prawf lleol -addons/-addonsDir yn reodi cynnal ar wahân, nid gosod Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Angen Ffurfweddu
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Angen Ffurfweddu
 
 1. Dechreuwch y gweinydd yn llwyr ar gyfer ei gychwyn cychwynnol, cau ef i ffwrdd, ac yna gosod eich lleoliadau gweinydd!
 
-2. Edrychwch ar 'serverConfig_Core.txt' i addasu opsiynau y regiment, modiadau gêm, a IDs gweinyddwr.
+2. Edrychwch ar 'serverconfig_default.txt' i addasu opsiynau y regiment, modiadau gêm, a IDs gweinyddwr.
 
 3. Documentiaeth swyddogol: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Ni allai Synix ganfod pwnc sy’n cynnwys "{0}".
@@ -11910,13 +11911,13 @@ Rhowch gynnig ar ymadrodd byrrach neu chwiliwch am derm cysylltiedig fel Satisfa
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Erthygl</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Dewisiadau Cychwyn a Sgriptiau Allanol</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Dim Angenrheidiol</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Angen Ffurfweddu
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Angen Ffurfweddu
 
-1. Cychwyn y gweinydd unwaith i gyhoeddi 'Settings.xml', yna cau ef.
+1. gosod yr amser rhedeg 64-bit .NET 6 ar gyfer CryoFall, cychwyn y gweinydd unwaith, ac yna cau ei.
 
-2. Edythu'r ddogfen XML i addasu rheolau gweinydd y gêm a gwerthoedd amddiffyniad.
+2. Edythau 'Data\SettingsServer.xml' i addasu'r gweinydd a'i weithwyr.
 
-3. Documentiaeth swyddogol: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Documentiaeth swyddogol: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Y cyflwr cyfredol a gofnodwyd gan y peiriant Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Angen Ffurfweddu
 
@@ -12133,11 +12134,11 @@ Diagnosteg a Chynllunio
 Mae dadansoddiadau'n darllen llogiau diweddar a chyflwyniadau crash ar gyfer problemau cyffredin Java, cof, dibynnu, porth, byd, a tick-time. Nid yw patrwm canfodedig yn dystiolaeth bod y gweinydd yn iach. Mae perfformiad yn agor monitwr adnoddau; Nid yw mesuriaethau CPU a RAM yn amnewid ar profio tics gêm.
 
 Mae'r amserlennau yn agor lleoliadau ailgychwyn a chadw presennol Synix. Dewiswch y dyddiau, amser, ymddygiad aros chwaraewr, copi wrth gefn, a diweddaru opsiynau, yna adolygu ac arbed. Nid yw'r maes gwaith yn creu ail gynllunio neu newid eich amserlen yn awtomatig.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Angen Ffurfweddu
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Angen Ffurfweddu
 
-1. Ewch i'r gweinydd unwaith i gynhyrchu 'ServerConfig.json', yna ei dorri.
+1. Archwilio'r porthiau TCP a UDP yn 'SFS2X\config\server.xml'.
 
-2. Adnewyddu'r ffeil JSON i ddiffinio rheolau clân a thypiau ynys.
+2. Synix yn dechrau'r gweinydd Java wedi'i gasglu trwy 'SFS2X\oor-server.bat'.
 
 3. Documentiaeth swyddogol: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Cadwch unrhyw prawf rhwydwaith yn gyfyngedig i'r porth a'r protocol gwirioneddol
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Mae'n gofyn am adeiladu Metamod:Source a SourceMod cyfateb i'r fersiwn gweinydd hwn. Mae plugins .smx wedi'u compile yn mynd mewn synergy/addons/mod ffynhonnell/plugins; Mae'r cyfieithiadau, y data gamedata a'r estyniadau sy'n ei ddogfen yn cadw eu dosbarthiadau dogfenol.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Addasiadau gweinydd Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Mae'r datblygwr yn dogfennau cymorth mod multiplayer a rheolwr mod. Nid yw modiadau Build 41 a Build 42 yn gyfnewid; Rhaid i adnabod mod, cyfyngiadau, gorchymyn llwytho a lleoliad gweinydd ymroddedig fod yn cyd-fynd â'r adeiladu gosod. Adolygu rhybuddion adeiladau annheg a chymeradwyo'r byd cyn newid.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Angen Ffurfweddu
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Angen Ffurfweddu
 
 1. Dechreuwch y gweinydd yn llwyr ar gyfer ei gychwyn cychwynnol, cau ef i ffwrdd, ac yna gosod eich lleoliadau gweinydd!
 
-2. Cywiro "Game.ini" er mwyn sefydlu rheolau'r sector a rheoliadau mynediad diogel.
+2. Darllenwch 'DedicatedServerConfig.cfg' a newid y cyfrinair parfodaidd cyn cynnal.
 
 3. Documentiaeth swyddogol: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pecynnau mod gweinydd</value></data>
@@ -14401,4 +14402,92 @@ Cymeradwywch dim ond os mai hwn yw eich enw defnyddiwr.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Nid yw parcio mynediad o bell yn trosglwyddo. Os ydych chi'n defnyddio mynediad bell, cymerwch y cyfrifiadur newydd â'ch cyfrif ar manager.synix.info ar ôl adfer Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Nid yw cefnogaeth ar gyfer modiau gweinyddwyr wedi'u cadarnhau ar gyfer y fersiwn hon. Gweler cyfarwyddiadau gweinyddydd ymroddedig yr awdur mod cyn dewis folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paciau mod ar gyfer Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Rhowch ffeiliau .pak cyfatebol yn uniongyrchol yn y ffolder mods o'r gweinydd ymroddedig. Defnyddiwch enwau ffeil unigryw a cadwch y gweinydd a'r chwaraewyr ar fersiynau cyfateb.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>I osod adeiladau cyfatebol Metamod a CounterStrikeSharp o dan game/csgo/addons. dilynwch cyfarwyddiadau'r awdur y plugin i ddibyniaethau a ailgychwyn y gweinydd.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Mae pecynnau newid gweinyddwr</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Dewiswch y canllaw rhiant o'r ffolder y pecyn gyda --mods-dir a chyflwyno IDiau manifesti'r pecyn i --enable-mods. Adolygu'r cydnawsedd ar gyfer cofrestru cyn galluogi'r pecyn.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Mae'r offer Steam yn dechrau AceSquaredDedicated.exe yn uniongyrchol. Edrychwch ar leoliadau'r gweinydd ei hun cyn rhannu cysylltiad.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Mae'r lansio cyntaf yn creu Server Config.ini. Stop y gweinydd i newid relay a mynediad lleoliadau yno. Archwilio'r console am eich cod ymuno.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Darllenwch y StartServer.bat a ddarperir a'ch lleoliadau gweinydd cyn dechrau. Mae'r lancer yn llwytho gosodiadau gwasanaeth ar-lein y cyhoeddwr.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Assetto Corsa EVO. Defnyddiwch y lanchwr gweinydd a ddarperir i ddewis traciau, cerbydau, lleoliadau rhwydwaith a rheolau sesiwn. Dechreuwch ac arhoswch sesiynau yn y lanchwr.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Adolygu AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configuro'r cyfrinair, y gallu a'r IDs gweinydd Steam cyn cynnal.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Darllenwch y datganiad disgyblaeth a gynigir gyda'r ffeiliau gweinydd cyn dechrau. Edrychwch ar y gosodiadau gweinydd ac arbed lleoliad cyn gwahodd chwaraewyr.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Defnyddiwch y dosbarthiadau ei hun y gweinydd ymroddedig i reoli mynediad a rhwydweithio. Archwilio ei console ar gyfer manylion cysylltiad.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Edrychwch ar Birthright\Saved\Config\WindowsServer\Game.ini am enw a disgrifiad y gweinydd. Mae'r gweinydd yn rheoli ei gosodiadau rhwydwaith.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Ar ôl y dechrau cyntaf, atal y gweinydd. Configurwch addaniadwyr a lleoliadau byd yn BRICK_2\Saved\BrickServer.json. Adolygu SERVER_SETTINGS.txt yn yr un ffolder.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generwch token cynnal gweinydd ymroddedig yn eich cyfrif Brickadia. Cadwch ei fod yn gyfrinachol a defnyddio token ar wahân ar gyfer pob achos.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Copi ServerSettingsExample.ini i CURE2\Saved\Config\WindowsServer\ServerSettings.ini os nad oes eisoes. Edrychwch ar dreulio map, botiau a diweddariadau awtomatig yno.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Mae'r proffil hwn yn cynnal gweinydd cyhoeddus CS2. Gadewch le i'r App 730 lawrlwytho llawn a creu Steam Game Server Login Token ar wahân ar gyfer y enghraifft hon. Cadwch y token yn gyfrinachol.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Yn gosod amser rhedeg 64-bit .NET 6 sy'n ofynnol gan CryoFall. Configure Data\SettingsServer.xml ar ôl y lansio cyntaf.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Yn gosod Node.js ac adolygu'r start.bat a ddarperir cyn lansio. Mae'n rhedeg npm install a dilynir gan npm start ac yn gadael ffenestr gorchymyn agored ar y myned allan. Configure settings.json cyn cynnal.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Gweler y ffurflenni gweinydd ymroddedig cyn gwahodd chwaraewyr. Mae'r cysylltiad default yn defnyddio UDP 7777 a 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Edrychwch ar ID y gweinydd, rhanbarth a safonau wedi'u cadw cyn cynnal. newid ID y gweinyddwr os ydych yn cynnal sawl achos.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Adolygu'r Start Dedicated Server.bat a ddarperir a gosodi ei gosodiadau lansio cyn ei ddefnyddio. Peidiwch â rhoi gwybodaeth am wasanaethau ar-lein yn argwmnau dechrau Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Adolygu duckoleon_content\config\ConfigTemplate.txt a gosodi'r gweinydd gan ddefnyddio'r enghraifft a ddarperir. Mae'r gêm yn rheoli ei leoliadau rhwydwaith ei hun.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix yn defnyddio'r byd Synix yn ServerData. Adolygu ServerData\appsettings.json a'r gofynion byd yn ServerData\Worlds\Synix cyn agor y gweinydd i chwaraewyr.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Adolygu lleoliadau'r gweinyddwr a'r statws API a ddisgrifir yn README.md. Mae'r pwynt diweddar statws yn defnyddio port 3000 fel default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix yn dechrau'r GrappleServer ymroddedig gyda logging yn cael ei galluogi. Defnyddiwch ei leoliadau gweinydd ar gyfer mynediad a rhwydweithio.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Mae'r Steam preset yn dechrau Dropzone ar Wetlands. Defnyddiwch y dogfennau gweinydd sydd wedi'u darparu i adolygu'r modd gêm, cyfrif bot a lleoliadau cyfateb.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Darllenwch ServerConfig.ini cyn dechrau. Synix yn lansio'r ServerMap ymroddedig gyda'r ffurflenni cyflenwi.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Defnyddiwch Configs\server.example.ini fel cyfeirio i'r gêm, Steam a porth y cwestiwn. Edydwch eich gosodiadau gweinydd eich hun cyn cynnal.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Mae'r lansio cyntaf yn creu server.yaml. Stop y gweinydd cyn golygu'r ffeil. Defnyddiwch server.example.yaml fel cyfeirio a gwirio cyfyngiadau mynediad a gosodiadau rhwydwaith.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Gang Beasts. Adolygu'r enw, y port, y cyfrinair a'r golygfeydd cyhoeddus yn y lladr gweinydd a ddarperir cyn cynnal.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Mae'r proffil hwn yn cychwyn y gweithiwr GoldSrc cwnc gyda'r zamnhlmp mod. Gweler y gosodiadau mod a'r mapiau a osodwyd cyn cynnal.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Industrial Legion. Synix yn dechrau Warfare4Server gyda'r opsiwn Steam log. Defnyddiwch y gosodiadau gweinydd ymroddedig i addasu mynediad a rhwydweithio.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Dechreuwch unwaith, atal y gweinydd, yna golygu InfiniteRails_Data\config.txt. Mae whitelist.txt wag yn caniatáu i bawb ymuno.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Mae hyn yn dechrau'r map EpicCity. Darllenwch y port gwrando, terfyn chwaraewr a'r enw gweinydd cyn rhannu'ch gweinydd.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Creu server-config.json gyda'r rheolwr gweinydd cwnc neu'r opsiwn gweinydd s --init-config. Edrychwch ar y ffurflen cyn dechrau. Peidiwch â rhoi'r credentïau gwasanaeth cyfeiriadur yn y argomïau dechrau.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>dilynwch y canllaw gosod dan Setup Instructions a darllenwch JsonData\ServerInfo.json cyn cynnal. Gweler y gofynion .NET ar gyfer adeiladu Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Adolygu KoA\Saved\Config\WindowsServer\GameExample.ini. gosod enw'r sesiwn, arbed enw a cyfrinair preifat yn Game.ini cyn cynnal.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Legends of Aria Eternal. Configuro'ch sgarth yn y lanchwr gweinydd ymroddedig. Defnyddiwch y lanchwr i gychwyn a rhoi'r argyfwng i ffwrdd.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Cofiwch server.rp-example.cfg neu server.drift-example.cfg i server.cfg a'i addasu cyn dechrau. Mae'r gweinydd yn defnyddio'r Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Mae'r preset DeathMatch a ddarperir yn defnyddio DM-Mars a'r canllaw ar gyfer y ffurflennau DedicatedServer2. Adolygu'r Steam a porthnau gêm cyn dechrau.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Mae'r proffil hwn yn gofyn am reodi rhyngweithiol. Cysylltwch â README_SERVER.txt am DirectPlay a AllSrv ar gyfer cofrestru unwaith mewn modd rhyngweithiol. Stop unrhyw wasanaeth Allegiance Windows yn gyntaf. Synix nid yw'n gosod na rheoli'r gwasanaeth.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Mae hyn yn dechrau'r preset 4v4 Hunt ar Mansion. Adolygu rheolau'r rhanbarth a'r gêm yn erbyn y start_server.bat a ddarperir wrth newid y dewisiadau lansio.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Mae'r gweinydd headless yn defnyddio'r porth o'r Dedicated Server.bat a ddarperir fel default. Darllenwch y gosodiadau gweinyddwr cyn cynnal.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix yn defnyddio'r Windows gweinydd gweithredu yn y lawrlwytho alpha. Adolygu'r cynhyrchu'r gweinydd a cwblhau unrhyw osod ôl-ddiwedd angenrheidiol cyn cynnal.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Operation Valor. Configuro'r gweinydd trwy ei leoliadau a ddarperir. Edrychwch ar y modd gêm a ddewiswyd a lleoliadau rhwydwaith cyn caniatáu i chwaraewyr gysylltu.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Adolygu SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Gweler Outerstellar_ServerOverrides_Help.txt am y gosodiadau a gymeradwyir.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Over The Top: WWI. Adolygu ServerInfo.ini a ServerConfiguration.ini yn y ffeiliau gweinydd. Configuro lleoliadau rhwydwaith a mynediad yno cyn dechrau.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Past Fate. Edrychwch ar y gosodiadau gweinydd ymroddedig a'r ffurflen rhwydwaith cyn cynnal. Mae'r gorchymyn lansio Windows yn dod o'r offerwr Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix yn lansio'r Windows binary enw mewn StartServer.bat. Adolygu RemSurvival\Saved\Config\WindowsServer ar ôl y daith gyntaf.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Paratoi Renown_Combat\Saved\Config\WindowsServer\Engine.ini gyda'r cyhoeddwr s gosodydd gweinydd EpicOnlineServices ymroddedig yn gyntaf. Cadwch y gwerthoedd hynny yn gyfrinachol. Gweler y ffocwm a'r porthnau RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>gosod yr amser rhedeg x64 .NET 8. Yn config.json, gosod AutoStartWorldName i fyd presennol neu addasu AutoCreateAndLoadWorld. Cadwch gynorthwydion cyn newid bydiau.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix yn dechrau'r gweinydd headless. Edrychwch ar y gosodiadau gêm cyn rhannu ei gyfeiriad.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Defnyddiwch y lanchwr gweinydd wedi'i ddarparu i addasu'r sesiwn a dechrau'r gweinydd. Stop y sesiwn yn y lanchwr cyn ei gau.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edythau server.cfg cyn dechrau. Adolygu Readme-Server.txt ar gyfer terfynau gweinydd a'r ffeiliau dan ServerConfig ar gyfer gosodiadau gêm.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Darllenwch SERVER_HOSTING_AGREEMENT.txt cyn cynnal. Mae'r gweithiwr ymroddedig yn defnyddio'r gêm sylfaenol Steam ID pan fydd yn dechrau.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix yn dechrau dedicated_server.exe yn uniongyrchol. Edrychwch ar y console gweinydd a'r gosodiadau gêm cyn rhannu manylion cysylltiad.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Mae'r gweinydd yn dechrau mewn modd cymunedol. Edrychwch ar y ffeiliau game_server_config JSON yn Bin.Release.Dedicated ar gyfer y sesiwn rydych chi'n bwriadu ei redeg.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Adolygu'r ffurflen y gweinydd ac arbed lleoliad ar ôl y lansio cyntaf. Cefnodi data cadw allanol ar wahân os yw'n y tu allan i'r canllaw gosod.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Adolygu'r serverconfig.txt a gynigir cyn cynnal. Gweler y gêm, trosglwyddo ffeil a porthiau cais Steam yn y ffeil hwnnw.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Mae'r dechrau cyntaf yn creu Configs\WorldConfig.ini. Arhoswch i'r fideo gael ei gychwyn, atal y gweinydd, ac yna addasu'r ffeil cyn cynnal.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Starbound. Dechreuwch unwaith, stopio, yna adolygu storage\starbound_server.config. gosod cyfyngiadau mynediad a cyfrifon chwaraewr yno cyn rhannu'r gweinydd.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste yn creu byd default ar y dechrau cyntaf. Defnyddiwch y cysylltiad cysylltiad gyda'r dystysgrif wedi'i chipio o'r console gweinydd. Gall defnyddwyr lleol weld y cyfrinair cysylltiad os ydych yn ei gynnwys yn y opsiynau dechrau.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Mae'r launch.bat yn dod â'r galwadau ar gyfer modd gweinyddwr a'r modd gêm. Cwblhau'r ddau awgrym yn y ffenestr gweinydd. Caru'r ffenestr hwnnw ar ôl i'r gweinydd adael.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Adolygu options.ini yn Community-Server-Build. Mae'r gweinydd a ddarperir yn gwrando ar port TCP 58778. Cysylltwch fanylion cysylltiad dim ond â chwaraewyr ymddiriedol.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Adolygu lleoliadau byd yn settings.json cyn dechrau. Synix yn cadw'r lleoliadau byd wedi'u gosod pan fyddwch yn newid enw y gweinydd, cyfrinair, port neu gyfyngiad chwaraewr.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configuro'r ardal gan ddefnyddio'r offer gweinydd a ddarperir. Adolygu gosodiadau mynediad a gofynion rhwydwaith cyn rhannu'r ardal.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Dechreuwch unwaith, yna stopio. Cysylltwch â SNM2020\Content\Docs\Dedicated-Server-README.txt i baratoi Saved\Config\WindowsServer\Game.ini. gosod ID perchennog Steam a defnyddio enw gweinydd cyfreithlon.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Dewiswch slot cadw a map yn dedicated_server_config.json cyn cynnal. Adolygu'r gofynion adfer a'r planedd yn dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Edrychwch ar y gosodiadau gweinydd a'r llwybr ar ôl y dechrau cyntaf. Mae'r offer Steam yn lansio'r gweinydd Windows dan TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Mae'r gweledigaeth default yn LAN. Adolygu server.cfg ar ôl y lansio cyntaf a gosod cyfrinair cyn caniatáu chwaraewyr Rhyngrwyd.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Mae'r lanchwr Windows wedi'i bwnc yn gofyn am PowerShell. Adolygu README.en.md a gosodi'r amgylchedd cyn cynnal. Mae'r ffeil example.env yn cyfeirio yn unig.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix yn cychwyn y gweinydd ymroddedig gyda'r gweinydd Steam a opsiynau log. Edrychwch ar y log gweinydd ar gyfer eich manylion cysylltiad.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix yn dechrau'r mod TTT yn y modd console. Adolygu ttt\server.cfg a'r cartiwrsio cyn cynnal.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Adolygu README_server.txt cyn cynnal. Porth Ymholiad = Porth gêm + 1. Gadewch y ddau yn rhydd ar gyfer pob achos.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Gofrestru i Steam gyda cyfrif sy'n berchen ar Ultimate Poker. Configuro'ch tabl a'ch lleoliadau mynediad yn UP Server. Ceisiwch gadarnhau manylion y cysylltiad yn ei ffenestr cyn gwahodd chwaraewyr.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Cadwch yr un llwybr achub a'r senario rhwng ailgychwyn. Adolygu'r gofynion README a ddarperir ar gyfer Steam sy'n cael ei drefnu'n ôl. Mae traffig gêm yn defnyddio Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Edrychwch ar y log gweinydd a lleoliadau gêm ar ôl y lansio cyntaf. Configuro mynediad yn y ffeiliau gweinydd y gêm.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Mae'r proffil hwn yn defnyddio'r Windows Vengeance Reboot gweithredu o'r offerwr ymroddedig offeryn. Darllenwch gosodiadau gweinyddwr cyn cynnal.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Edythau playlist.txt a hadolygu manual.txt cyn cynnal. Mae'r preset lansio Steam wrth gwrs yn galluogi botiau.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Edrychwch ar y ffeiliau serverprefs a osodwyd a dewiswch y byd yn y console gweinydd. Defnyddiwch yr un blaenoriaethau gweinyddwr ar gyfer cychwyn nesaf.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Defnyddiwch y WildOmissionServerConfigurator.exe a ddarperir i gosodi'r gweithiwr ymroddedig cyn ei gychwyn yn Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Defnyddiwch y ffenestr gweinydd ymroddedig i ddewis a gosod byd. Ceisiwch gadarnhau'r gosodiadau rhwydwaith ar gyfer y byd a ddewiswyd cyn ei rannu.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Edrychwch ar y gosodiadau a'r opsiynau mynediad a ddarperir gan Zector7Server cyn rhannu eich manylion cysylltiad.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Dyma'r ediwsio GoldSrc. Adolygu zp\server.cfg cyn dechrau a defnyddio mapiau wedi'u gosod dan zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Adolygu ZSGO\Content\DedicatedServer\ServerConfig.json. Defnyddiwch gwerthoedd gwahanol ar gyfer y gêm a porthiau cais Steam.</value></data>
 </root>

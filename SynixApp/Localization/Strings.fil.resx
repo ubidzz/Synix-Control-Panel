@@ -6034,6 +6034,7 @@ Magpalaya ng puwang o pumili ng ibang lokasyon ng pag-iimbak, pagkatapos ay subu
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Ang pag-login sa Steam ay kinansela, tinanggihan, o ang naka-authenticated na pag-install ay hindi maaaring mapatunayan.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Mag-sign in sa Steam gamit ang isang account na may {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Error ng Steam: Hindi natagpuan ang AppID, walang subscription, o iniulat ng SteamCMD ang isang kabiguan.</value>
   </data>
@@ -11896,11 +11897,11 @@ Huminto bago baguhin ang mga file na nangangailangan ng muling pagsisimula. Huwa
 Kung ang mga manlalaro ay hindi maaaring sumali
 Suriin ang edisyon, bersyon ng laro / loader, kinakailangang mods, at ang aktwal na port / protocol ng napiling edisyon. Para sa maagang pag-alis, suriin ang log ng laro para sa mga pagkakasundo, runtime, memorya, o dependency errors.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Gamitin game.mods GUID mga entry sa server JSON. Ang lokal na -addons/-addonsDir testing ay isang hiwalay na mode ng pagho-host, hindi pag-install ng Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
 
 1. Simulan ang server nang ganap para sa unang pagsisimula nito, patayin ito, at pagkatapos ay i-configure ang iyong mga setting ng server!
 
-2. Baguhin ang 'serverConfig_Core.txt' upang ayusin ang mga pagpipilian ng regiment, mga mode ng laro, at mga ID ng admin.
+2. Baguhin ang 'serverconfig_default.txt' upang ayusin ang mga pagpipilian ng regiment, mga mode ng laro, at mga ID ng admin.
 
 3. Opisyal na Dokumentasyon: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Hindi mahanap ng Synix ang isang paksa na naglalaman ng "{0}".
@@ -11910,13 +11911,13 @@ Subukan ang isang mas maikling parirala o maghanap para sa isang kaugnay na term
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKULO</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Mga pagpipilian sa paglulunsad at mga panlabas na script</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Hindi Kinakailangan</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
 
-1. I-initialize ang server nang isang beses upang i-output ang 'Settings.xml', pagkatapos ay isara ito.
+1. I-install ang 64-bit .NET 6 runtime para sa CryoFall, i-start ang server minsan, at pagkatapos ay i-off ito.
 
-2. I-edit ang XML na dokumento upang ipasadya ang mga patakaran ng game server at mga halaga ng proteksyon.
+2. I-edit ang 'Data\SettingsServer.xml' upang i-configure ang server at ang mga operator nito.
 
-3. Opisyal na Dokumentasyon: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Opisyal na Dokumentasyon: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Kasalukuyang estado na iniulat ng Synix engine</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
 
@@ -12133,11 +12134,11 @@ DIAGNOSTIKA at mga iskedyul
 Nagbabasa ang Diagnostics ng mga bagong log at crash-report tails para sa mga karaniwang Java, memory, dependency, port, world, at tick-time problems. Ang walang nakikitang pattern ay hindi patunay na ang server ay malusog. Ang pagganap ay nagbubukas ng monitor ng mapagkukunan; ang mga pagsukat ng CPU at RAM ay hindi kapalit ng pag-profile ng laro.
 
 Ang mga iskedyul ay nagbubukas ng umiiral na mga setting ng pag-restart at pagpapanatili ng Synix. Piliin ang mga ninanais na araw, oras, pag-uulit ng manlalaro, backup, at mga pagpipilian sa pag-update, pagkatapos ay suriin at i-save. Ang workspace ay hindi lumilikha ng pangalawang scheduler o awtomatikong nagbabago ng iyong schedule.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
 
-1. Patakbuhin ang server nang isang beses upang makabuo ng 'ServerConfig.json', pagkatapos ay isara ito.
+1. Suriin ang mga puerto ng TCP at UDP sa 'SFS2X\config\server.xml'.
 
-2. Baguhin ang JSON file upang tukuyin ang mga patakaran ng clan at mga uri ng isla.
+2. Synix ay nagsisimula sa bundled Java server sa pamamagitan ng 'SFS2X\oor-server.bat'.
 
 3. Opisyal na Dokumentasyon: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Panatilihin ang anumang pagsubok sa network sa tunay na port at protocol ng laro
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Kinakailangan ang isang katugma na Metamod:Source at SourceMod build para sa bersyon ng server na ito. Compiled .smx plugins pumunta sa synergy/addons/sourcemod/plugins; kasama ang mga pagsasalin, gamedata at extension panatilihin ang kanilang dokumentadong mga folder.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Mga mod ng server para sa Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Ang developer ay nagdokumento ng suporta sa mod ng multiplayer at isang mod manager. Ang mga mod ng Build 41 at Build 42 ay hindi maaaring palitan; ang mga mod na tagapagkilala, mga pagkakapantay-pantay, pagkakasunud-sunod ng pag-load at ang pag-setup ng dedikadong server ay dapat na tumugma sa naka-install na build. Suriin ang mga babala sa hindi matatag na pagbuo at mag-backup ng mundo bago magbago.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>KAILANGAN NG MAHALAGANG PAG-SETUP:
 
 1. Simulan ang server nang ganap para sa unang pagsisimula nito, patayin ito, at pagkatapos ay i-configure ang iyong mga setting ng server!
 
-2. Baguhin ang 'Game.ini' upang magtakda ng mga patakaran sa sektor at ligtas na kontrol sa pag-access.
+2. Suriin ang 'DedicatedServerConfig.cfg' at baguhin ang default na password bago mag-host.
 
 3. Opisyal na Dokumentasyon: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Mga pakete ng mod ng server</value></data>
@@ -14401,4 +14402,92 @@ Aprubahan lang kung ito ang iyong username.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Hindi naililipat ang pagpapares para sa malayuang pag-access. Kung gumagamit ka ng malayuang pag-access, ipares ang bagong computer sa iyong account sa manager.synix.info pagkatapos ibalik ang Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ang suporta para sa mga mod ng server ay hindi nakumpirma para sa bersyon na ito. Suriin ang mga tagubilin ng mod author ng dedikadong server bago pumili ng isang folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod packages para sa Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>I-install ang mga katugma .pak file nang direkta sa mods folder ng dedikadong server. Gamitin ang mga natatanging pangalan ng file at panatilihin ang server at mga player sa mga compatible na bersyon.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>I-install ang mga compatible build ng Metamod at CounterStrikeSharp sa ilalim ng game/csgo/addons. Sundin ang mga tagubilin ng may-akda ng plugin para sa mga dependency at restart ng server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Mga pakete ng pagbabago ng server</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Piliin ang pangunahing direktoryo ng mga folder ng pack na may --mods-dir at ipasok ang mga ID ng manifesto ng pack sa --enable-mods. Suriin ang pagkakapareho ng pag-save bago i-enable ang pag-pack.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ang Steam tool ay nagsisimula sa AceSquaredDedicated.exe nang direkta. Suriin ang sariling mga setting ng server bago magbahagi ng isang koneksyon.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ang unang paglunsad ay lumilikha ng Server Config.ini. I-stop ang server upang baguhin ang mga setting ng relay at access doon. Suriin ang console para sa iyong join code.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Suriin ang ibinigay na StartServer.bat at ang iyong mga setting ng server bago simulan. Ang launcher ay nag-load ng mga setting ng online service ng publisher.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Assetto Corsa EVO. Gamitin ang ibinigay na server launcher upang pumili ng mga track, mga kotse, mga setting ng network at mga patakaran ng sesyon. Magsimula at tumigil ng mga sesyon sa launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Pag-aralan AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. I-configure ang password, kapasidad at administrator Steam ID bago host.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Basahin ang disclaimer na kasama sa mga file ng server bago simulan. Suriin ang mga setting ng server at i-save ang lokasyon bago i-invite ang mga manlalaro.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Gamitin ang sariling mga setting ng dedikadong server upang kontrolin ang pag-access at networking. Suriin ang console nito para sa mga detalye ng koneksyon.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Suriin ang Birthright\Saved\Config\WindowsServer\Game.ini para sa pangalan at paglalarawan ng server. Sinasasagawa ng server ang mga setting ng network nito.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Matapos ang unang pagsisimula, ihinto ang server. I-configure ang mga administrador at setting ng mundo sa BRICK_2\Saved\BrickServer.json. Suriin ang SERVER_SETTINGS.txt sa parehong folder.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Maglikha ng isang dedikadong server hosting token sa iyong Brickadia account. Panatilihin itong pribado at gamitin ang isang hiwalay na token para sa bawat pagkakataon.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopya ServerSettingsExample.ini hanggang CURE2\Saved\Config\WindowsServer\ServerSettings.ini kung wala na ito. Suriin ang pag-ikot ng mapa, bot at awtomatikong mga update doon.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Ang profile na ito ay nag-host ng isang pampublikong CS2 server. Bigyan ng espasyo para sa buong App 730 download at lumikha ng isang hiwalay na Steam Game Server Login Token para sa kasong ito. Panatilihin ang token pribado.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>I-install ang 64-bit .NET 6 runtime na kinakailangan ng CryoFall. I-configure ang Data\SettingsServer.xml pagkatapos ng unang paglunsad.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>I-install ang Node.js at suriin ang ibinigay na start.bat bago mag-launch. Naglalakad ito sa npm install na sinusundan ng npm start at iniwan ang isang bintana ng utos na bukas sa pag-alis. I-configure ang settings.json bago mag-host.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Suriin ang nakatuon na configuration ng server bago iimbita ang mga manlalaro. Ang default na koneksyon ay gumagamit ng UDP 7777 at 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Suriin ang server ID, rehiyon at naka-save na mga setting bago mag-host. Baguhin ang ID ng server kung marami kang host.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Suriin ang ibinigay na Start Dedicated Server.bat at i-configure ang mga setting ng paglalabas nito bago gamitin. Huwag ilagay ang mga credential ng online service sa mga argumento ng pagsisimula ng Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Suriin ang duckoleon_content\config\ConfigTemplate.txt at i-configure ang server gamit ang ibinigay na halimbawa. Ang laro ay nagpapatakbo ng kanyang sariling network setting.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ay gumagamit ng Synix mundo sa ServerData. Suriin ang ServerData\appsettings.json at ang mga setting ng mundo sa ServerData\Worlds\Synix bago buksan ang server sa mga manlalaro.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Suriin ang mga setting ng server at ang built-in na estado API na inilarawan sa README.md. Ang status endpoint ay gumagamit ng port 3000 sa default.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Ang Synix ay nagsisimula sa dedikadong GrappleServer na may pinapayagan na pag-logging. Gamitin ang mga setting ng server nito para sa access at networking.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Ang Steam preset ay nagsisimula sa Dropzone sa Wetlands. Gamitin ang ibinigay na dokumentasyon ng server upang suriin ang mode ng laro, bilang ng bot at mga setting ng tugma.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Suriin ang ServerConfig.ini bago simulan. Sinimulan ng Synix ang dedikadong ServerMap na may ibinigay na konfigurasyon.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Gamitin Configs\server.example.ini bilang isang talaan para sa laro, Steam at query ports. I-edit ang iyong sariling mga setting ng server bago mag-host.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ang unang paglunsad ay lumilikha ng server.yaml. I-stop ang server bago i-edit ang file. Gamitin ang server.example.yaml bilang isang talaan at suriin ang mga paghihigpit sa pag-access at mga setting ng network.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Gang Beasts. Suriin ang pangalan, port, password at pananaw ng publiko sa ibinigay na server wrapper bago mag-host.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Ang profile na ito ay nagsisimula sa bundled GoldSrc server sa zamnhlmp mod. Suriin ang mga setting ng mod at mga naka-install na mapa bago mag-host.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Industrial Legion. Synix nagsisimula Warfare4Server sa Steam log pagpipilian. Gamitin ang mga setting ng dedikadong server upang i-configure ang access at networking.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Magsimula minsan, i-stop ang server, pagkatapos ay i-edit ang InfiniteRails_Data\config.txt. Ang walang whitelist.txt ay nagpapahintulot sa lahat na sumali.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ito ay nagsisimula sa EpicCity mapa. Suriin ang listen port, limitasyon ng player at pangalan ng server bago ibahagi ang iyong server.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Gumawa ng server-config.json sa bundled server manager o sa server s --init-config pagpipilian. Suriin ang configuration bago magsimula. Huwag ilagay ang mga credentials ng serbisyo ng direktoryo sa mga argumento ng pagsisimula.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Sundin ang gabay sa pag-install sa ilalim ng Setup Instructions at suriin ang JsonData\ServerInfo.json bago mag-host. Suriin ang mga kinakailangan ng .NET para sa Windows build.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Pag-aralan KoA\Saved\Config\WindowsServer\GameExample.ini. I-set ang pangalan ng sesyon, i-save ang pangalan at pribadong password sa Game.ini bago ang pag-host.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Legends of Aria Eternal. I-configure ang iyong shard sa dedikadong server launcher. Gamitin ang launcher upang simulan at ihinto ang shard.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>I-copy ang server.rp-example.cfg o server.drift-example.cfg sa server.cfg at i-edit ito bago simulan. Ang server ay gumagamit ng Steam relay.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Ang ibinigay na preset DeathMatch ay gumagamit ng DM-Mars at ang DedicatedServer2 na direktoryo ng mga konfigurasyon. Suriin ang Steam at game ports bago magsimula.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Ang profile na ito ay nangangailangan ng interactive mode. Sundin ang README_SERVER.txt para sa DirectPlay at isang beses na AllSrv registration sa interactive mode. I-stop ang anumang Allegiance Windows service muna. Synix ay hindi nag-install o nagpapatakbo ng serbisyo.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ito ay nagsisimula sa 4v4 Hunt preset sa Mansion. Suriin ang mga panuntunan ng rehiyon at laro laban sa ibinigay na start_server.bat kapag nagbabago ng mga pagpipilian sa paglunsad.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Ang headless server ay gumagamit ng port mula sa ibinigay na Dedicated Server.bat sa pamamagitan ng default. Suriin ang mga setting ng server bago mag-host.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ay gumagamit ng Windows server executable sa alpha download. Suriin ang output ng server at kumpletuhin ang anumang kinakailangang pag-setup ng backend bago mag-host.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Operation Valor. I-configure ang server sa pamamagitan ng mga setting nito. Suriin ang pinili na mode ng laro at mga setting ng network bago pa mapayagan ang mga manlalaro na kumonekta.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Pag-aralan SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Tingnan ang Outerstellar_ServerOverrides_Help.txt para sa mga suportadong setting.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Over The Top: WWI. Suriin ang ServerInfo.ini at ServerConfiguration.ini sa mga file ng server. I-configure ang mga setting ng network at ma-access doon bago magsimula.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Past Fate. Suriin ang mga setting ng dedikadong server at konfigurasyon ng network bago mag-host. Ang Windows launch command ay nagmula sa Steam server tool.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Ang Synix ay naglulunsad ng binaryong Windows na pinangalanan sa StartServer.bat. Review RemSurvival\Saved\Config\WindowsServer pagkatapos ng unang run.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Maghanda ng Renown_Combat\Saved\Config\WindowsServer\Engine.ini sa mga setting ng publisher s dedicated server EpicOnlineServices muna. Panatilihin ang mga halaga na iyon nang pribado. Suriin ang hiwalay na beacon at RCON ports.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>I-install ang x64 .NET 8 runtime. Sa config.json, i-set ang AutoStartWorldName sa isang umiiral na mundo o i-configure ang AutoCreateAndLoadWorld. Panatilihin ang isang backup bago magbago ng mga mundo.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix nag-start ng headless server. Suriin ang mga setting ng laro bago ibahagi ang address nito.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Gamitin ang ibinigay na server launcher upang i-configure ang sesyon at simulan ang server. I-stop ang sesyon sa launcher bago ito isara.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>I-edit ang server.cfg bago simulan. Suriin ang Readme-Server.txt para sa mga limitasyon ng server at ang mga file sa ilalim ng ServerConfig para sa mga setting ng laro.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Basahin ang SERVER_HOSTING_AGREEMENT.txt bago mag-host. Ang dedikadong server ay gumagamit ng base game Steam ID kapag ito ay nagsisimula.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Ang Synix ay nagsisimula sa dedicated_server.exe nang direkta. Suriin ang mga setting ng server console at laro bago ibahagi ang mga detalye ng koneksyon.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Ang server ay nagsisimula sa pamayanan ng komunidad. Suriin ang mga file ng game_server_config JSON sa Bin.Release.Dedicated para sa sesyon na plano mong palabasin.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Suriin ang configuration ng server at i-save ang lokasyon pagkatapos ng unang paglunsad. Mag-backup ng panlabas na i-save data nang hiwalay kung ito ay nasa labas ng direktoryo ng pag-install.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Suriin ang kasama na serverconfig.txt bago mag-host. Suriin ang laro, file transfer at Steam query ports sa file na iyon.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ang unang pagsisimula ay lumilikha ng Configs\WorldConfig.ini. Maghintay para sa initialisation upang matapos, ihinto ang server, pagkatapos ay i-edit ang file bago hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Starbound. Magsimula sa isang beses, tumigil, at pagkatapos ay suriin storage\starbound_server.config. I-set ang mga paghihigpit sa pag-access at mga account ng manlalaro doon bago ibahagi ang server.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ay lumilikha ng isang default na mundo sa unang pagsisimula. Gamitin ang link ng koneksyon na may pin certificate mula sa server console. Maaaring makita ng mga lokal na gumagamit ang password ng koneksyon kung isasama mo ito sa mga pagpipilian sa pagsisimula.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Nagbigay ang launch.bat prompt para sa server mode at game mode. Kumpletohin ang parehong mga prompt sa window ng server. Tapusin ang bintana pagkatapos lumabas ang server.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Pag-aralan options.ini sa Community-Server-Build. Ang ibinigay na server ay nakikinig sa TCP port 58778. Ibahagi lamang ang mga detalye ng koneksyon sa mga pinagkakatiwalaan na manlalaro.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Suriin ang mga setting ng mundo sa settings.json bago magsimula. Ang Synix ay nagpapanatili ng mga naka-install na setting ng mundo kapag binago mo ang pangalan ng server, password, port o limitasyon ng player.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>I-configure ang zone gamit ang ibinigay na mga tool ng server. Suriin ang mga setting ng access at network requirements bago magbahagi ng zone.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Magsimula minsan, pagkatapos ay huminto. Sundin ang SNM2020\Content\Docs\Dedicated-Server-README.txt upang maghanda ng Saved\Config\WindowsServer\Game.ini. I-set ang may-ari Steam ID at gamitin ang isang pinapayagan na pangalan ng server.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pumili ng isang pag-save slot at mapa sa dedicated_server_config.json bago mag-host. Suriin ang backup at mga setting ng planeta sa dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Suriin ang mga setting ng server at ruta pagkatapos ng unang pagsisimula. Ang Steam tool ay naglulunsad ng Windows server sa ilalim ng TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Ang default na pagkakakikita ay LAN. Suriin ang server.cfg pagkatapos ng unang pagpapatupad at i-set ang isang password bago mapayagan ang mga player sa Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Ang bundled Windows launcher ay nangangailangan ng PowerShell. Suriin README.en.md at i-configure ang kapaligiran bago host. Ang file ng example.env ay isang reference lamang.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Ang Synix ay nagsisimula sa dedikadong server na may Steam server at log na mga pagpipilian. Suriin ang log ng server para sa iyong mga detalye ng koneksyon.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Sinimulan ng Synix ang bundled na TTT mod sa mode ng console. Suriin ang ttt\server.cfg at ang pag-ikot ng mapa bago mag-host.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Suriin ang README_server.txt bago mag-host. Port ng query = Port ng laro + 1. Iwan ang parehong libre para sa bawat kaso.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Mag-sign in sa Steam gamit ang isang account na may Ultimate Poker. I-configure ang iyong talahan at access setting sa UP Server. Kumpirmahin ang mga detalye ng koneksyon sa kanyang bintana bago iimbita ang mga manlalaro.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Panatilihin ang parehong paraan ng pag-save at senaryo sa pagitan ng muling pagsisimula. Suriin ang ibinigay na README para sa Steam redistributable requirements. Ang trapiko ng laro ay gumagamit ng Steam relay.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Suriin ang log ng server at mga setting ng laro pagkatapos ng unang paglunsad. I-configure ang pag-access sa file ng server ng laro.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Ang profile na ito ay gumagamit ng Windows Vengeance Reboot executable mula sa dedicated server tool. Suriin ang mga setting ng server bago mag-host.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>I-edit ang playlist.txt at suriin ang manual.txt bago mag-host. Ang default na Steam launch preset ay nagbibigay-daan sa mga bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Suriin ang mga naka-install na serverprefs file at piliin ang mundo sa server console. Gamitin ang parehong mga kagustuhan ng server para sa mga susunod na pagsisimula.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Gamitin ang ibinigay na WildOmissionServerConfigurator.exe upang i-configure ang dedikadong server bago magsimula ito sa Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Gamitin ang window ng dedikadong server upang pumili at kumonfigure ng isang mundo. Kumpirmahin ang mga setting ng networking para sa pinili na mundo bago ibinahagi ito.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Suriin ang mga setting at mga pagpipilian sa pag-access na ibinigay ng Zector7Server bago ibahagi ang iyong mga detalye ng koneksyon.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ito ang GoldSrc edisyon. Suriin ang zp\server.cfg bago simulan at gamitin ang mga mapa na naka-install sa ilalim ng zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Pag-aralan ZSGO\Content\DedicatedServer\ServerConfig.json. Gamitin ang iba't ibang mga halaga para sa laro at Steam query ports.</value></data>
 </root>

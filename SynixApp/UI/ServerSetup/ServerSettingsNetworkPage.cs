@@ -22,6 +22,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		private bool _editMode;
 		private bool _isLoading;
 		private bool _isApplyingPortOffset;
+		private bool HasLinkedPorts => _gameData?.DefinitionId == "creativerse";
 
 		public event EventHandler? SettingsChanged;
 
@@ -47,8 +48,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		public string RconPassword => txtRconPassword.Text;
 		public bool RconEnabled => chkEnableRcon.Enabled && chkEnableRcon.Checked;
 		public bool GamePortEnabled => numPort.Enabled;
-		public bool QueryPortEnabled => numQueryPort.Enabled;
-		public bool AppPortEnabled => numAppPort.Enabled;
+		public bool QueryPortEnabled => numQueryPort.Enabled || (HasLinkedPorts && GamePortEnabled);
+		public bool AppPortEnabled => numAppPort.Enabled || (HasLinkedPorts && GamePortEnabled);
 		public void SetAdvancedMode(bool enabled) => cardRcon.Visible = enabled;
 
 		public void SetPrivacyMode(bool enabled) =>
@@ -74,6 +75,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					server.AppPort ?? numAppPort.Minimum,
 					numAppPort.Minimum,
 					numAppPort.Maximum);
+				if (HasLinkedPorts) SetLinkedPorts(GamePort);
 				chkEnableRcon.Checked = server.EnableRcon;
 				numRconPort.Value = Math.Clamp(
 					server.RconPort,
@@ -106,6 +108,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		{
 			_gameData = gameData;
 			_editMode = editMode;
+			numPort.Maximum = HasLinkedPorts ? CreativerseConfiguration.MaxGamePort : 65535;
+			numAppPort.Minimum = HasLinkedPorts ? 1026 : 10000;
+			numPort.Minimum = gameData?.Port == 0 ? 0 : 1024;
+			numQueryPort.Minimum = gameData?.QueryPort == 0 ? 0 : 1024;
 			GameManagementCapability capabilities = gameData == null
 				? GameManagementCapability.None
 				: GameFix.GetManagementCapabilities(gameData);
@@ -121,6 +127,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			numPort.Tag = Supports(GameManagementCapability.Port);
 			numQueryPort.Tag = Supports(GameManagementCapability.QueryPort);
 			numAppPort.Tag = Supports(GameManagementCapability.AppPort);
+			if (HasLinkedPorts) SetLinkedPorts(GamePort);
 			chkEnableRcon.Tag = Supports(GameManagementCapability.Rcon);
 			LocalizationManager.BindText(
 				QueryPortLabel,
@@ -134,8 +141,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		public void ApplyAvailability(bool hasGame)
 		{
 			numPort.Enabled = hasGame && numPort.Tag is true;
-			numQueryPort.Enabled = hasGame && numQueryPort.Tag is true;
-			numAppPort.Enabled = hasGame && numAppPort.Tag is true;
+			numQueryPort.Enabled = hasGame && numQueryPort.Tag is true && !HasLinkedPorts;
+			numAppPort.Enabled = hasGame && numAppPort.Tag is true && !HasLinkedPorts;
 			chkEnableRcon.Enabled = hasGame && chkEnableRcon.Tag is true;
 			bool rconActive = chkEnableRcon.Enabled && chkEnableRcon.Checked;
 			numRconPort.Enabled = rconActive;
@@ -156,11 +163,21 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					gameData.QueryPort,
 					(int)numQueryPort.Minimum,
 					(int)numQueryPort.Maximum);
-				if (!_editMode)
+				if (!_editMode && gamePort > 0)
 				{
 					gamePort = ExistingServerImport.FindAvailablePort(
 						gamePort,
-						ServerRegistry.Servers);
+						ServerRegistry.Servers,
+						HasLinkedPorts ? 3 : 1);
+				}
+				if (HasLinkedPorts)
+				{
+					numPort.Value = gamePort;
+					SetLinkedPorts(gamePort);
+					return;
+				}
+				if (!_editMode && queryPort > 0)
+				{
 					queryPort = ExistingServerImport.FindAvailablePort(
 						queryPort,
 						ServerRegistry.Servers.Concat([
@@ -274,6 +291,20 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			return new PortValidationResult(false, string.Empty);
 		}
 
+		private void SetLinkedPorts(int gamePort)
+		{
+			try
+			{
+				_isApplyingPortOffset = true;
+				numQueryPort.Value = gamePort + 1;
+				numAppPort.Value = gamePort + 2;
+			}
+			finally
+			{
+				_isApplyingPortOffset = false;
+			}
+		}
+
 		private void GamePortTextChanged(object? sender, EventArgs eventArgs)
 		{
 			if (_isLoading ||
@@ -322,8 +353,9 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 		private void SettingsControlChanged(object? sender, EventArgs eventArgs)
 		{
-			if (!_isLoading)
-				SettingsChanged?.Invoke(this, EventArgs.Empty);
+			if (_isLoading || (_isApplyingPortOffset && HasLinkedPorts)) return;
+			if (sender == numPort && HasLinkedPorts) SetLinkedPorts(GamePort);
+			SettingsChanged?.Invoke(this, EventArgs.Empty);
 		}
 	}
 

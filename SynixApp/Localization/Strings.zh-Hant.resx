@@ -2097,11 +2097,11 @@ Synix 在編輯條目或啟動它之前重新讀取這些設定，並在停止�
 如果玩家不能加入
 檢視版本，game/loader版本，所需的模組，以及選定版本的實際port/protocol。 若要提前退出, 請檢查遊戲日誌是否有協議、執行時間、記憶體或依賴性錯誤。</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>使用game.mods GUID條目在伺服器JSON。 本地-addons/-addonsDir測試是獨立的託管模式，而不是Steam Workshop ID安裝。</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>關鍵設定要求:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>關鍵設定要求:
 
 1. 完全啟動伺服器以進行初始啟動, 關閉它, 然後配置您的伺服器設定!
 
-2. 修改 &apos;serverConfig_Core.txt&apos; 以調整軍團選項、遊戲模式和管理員ID。
+2. 修改 'serverconfig_default.txt' 以調整軍團選項、遊戲模式和管理員ID。
 
 3. 官方檔案：https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix 找不到包含&quot;{0}&quot;的主題。
@@ -2111,13 +2111,13 @@ Synix 在編輯條目或啟動它之前重新讀取這些設定，並在停止�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>文章</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>啟動選項和外部指令碼</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>不需要</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>關鍵設定要求:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>關鍵設定要求:
 
-1. 初始化一次伺服器以輸出 &apos;Settings.xml&apos;，然後關閉它。
+1. 請安裝 CryoFall 所需的 64-bit .NET 6 執行階段，啟動伺服器一次後再將其關閉。
 
-2. 編輯XML檔案以自定義遊戲伺服器規則和保護值。
+2. 請編輯「Data\SettingsServer.xml」來設定伺服器和管理員。
 
-3. 官方檔案：https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. 官方檔案：https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix引擎報告的當前狀態</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>關鍵設定要求:
 
@@ -2334,11 +2334,11 @@ Modrinth個下載的檔案都經過了雜湊檢查 。 在不執行 JAR 的情�
 診斷 讀取最近的日誌和崩潰報告尾部，以檢查常見的 Java、記憶體、依賴關係、埠、世界和時鐘問題。 沒有偵測到的模式並不證明伺服器是正常的 Performance 開啟資源監視器；CPU 和 RAM 測量值並不能替代遊戲特徵分析。
 
 排程 開啟 Synix 現有的重新啟動和維護設定。 選擇所需的日期、時間、玩家等待行為、備份和更新選項,然後檢視和儲存。 工作空間不會建立第二個排程器或自動更改您的排程。</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>關鍵設定要求:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>關鍵設定要求:
 
-1. 執行一次伺服器以產生 &apos;ServerConfig.json&apos;，然後關閉它。
+1. 請檢查「SFS2X\config\server.xml」中的 TCP 和 UDP 連接埠。
 
-2. 更新 JSON 檔案以定義氏族規則和島嶼型別。
+2. Synix 會透過「SFS2X\oor-server.bat」啟動隨附的 Java 伺服器。
 
 3. 官方檔案：https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -3056,11 +3056,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>此伺服器版本需要相容Metamod:Source和SourceMod的構建。 已編譯的.smx外掛放在synergy/addons/sourcemod/plugins；伴隨的翻譯、遊戲資料和擴充套件保留在資料夾中。</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory 模組載入器伺服器模組</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>開發者記錄了多人模組支援和一個模組管理器。 Build 41 和 Build 42 的模組不能互換；模組識別符號、依賴關係、載入順序和專用伺服器設定必須與安裝的模組相匹配。 檢視不穩定版本的警告，並在改變之前備份世界。</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>關鍵設定要求:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>關鍵設定要求:
 
 1. 完全啟動伺服器以進行初始啟動, 關閉它, 然後配置您的伺服器設定!
 
-2. 修改 &apos;Game.ini&apos; 以設定區域規則和安全的存取控制。
+2. 請先檢查「DedicatedServerConfig.cfg」並更改預設密碼，再開放伺服器。
 
 3. 官方檔案：https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>伺服器修改包</value></data>
@@ -5415,6 +5415,7 @@ Hyper-V 需要 Windows Professional 或更高版本，因此選擇 Hyper-V 也�
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>沒有安裝Java</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>此遊戲需要一個 Steam 帳戶名稱。</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. 請使用擁有 {0} 的帳號登入 Steam。</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam 錯誤：AppID 未找到，沒有訂閱，或 SteamCMD 報告失敗。</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam 帳戶授權被取消、拒絕或無法完成。</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD 程式碼: {0})</value></data>
@@ -7847,5 +7848,93 @@ ARK會在你啟動伺服器時從{2}下載這個模組。 Synix 不會複製或�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>遠端存取配對不會隨移轉轉移。如果您使用遠端存取，請在還原 Synix 後，於 manager.synix.info 將新電腦與您的帳戶配對。</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>尚未確認此版本是否支援伺服器模組。 選擇資料夾前，請先查看模組作者提供的專用伺服器安裝說明。</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound 模組套件</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>將兼容的 .pak 檔案直接放在專用伺服器的 mods 文件夾中。 使用獨特的檔案名稱,並將伺服器和播放器保持在兼容版本上.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp 加上 Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>在 game/csgo/addons 下安裝 Metamod 和 CounterStrikeSharp 的兼容版本。 請按照插件作者指示進行依賴和伺服器重啟.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>伺服器模組套件</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>用 --mods-dir 選擇包裝文件夾的父目錄，並將包裝清單 ID 傳遞給 --enable-mods。 在啟動包裝之前, 檢查保存的兼容性.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam 工具直接啟動 AceSquaredDedicated.exe。 在分享連接之前, 檢查伺服器的設定.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>第一次發射創造了 Server Config.ini。 請先停止伺服器，再修改檔案中的中繼和存取設定。 請查看控制台是否有加入代碼.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>在開始之前，請先查看所提供的 StartServer.bat 和您的伺服器設定。 發射器會加載出版商的網路服務設定.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>請使用擁有 Assetto Corsa EVO 的帳號登入 Steam。 使用提供的伺服器啟動器來選擇軌跡,車輛,網絡設定和會議規則. 開始和停止在發射器中.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>回顧 AstroColony\Saved\Config\WindowsServer\ServerSettings.ini。 在托管之前配置密碼、容量和管理員 Steam ID。</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>在開始之前, 請閱讀伺服器檔案中包含的免責声明. 邀請玩家之前，請檢查伺服器設定和存檔位置。</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>使用專用伺服器的設定來控制接入和網絡. 查看控制台的連接細節。</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>查看 Birthright\Saved\Config\WindowsServer\Game.ini 的伺服器名稱和描述。 服務器管理其網路設定.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>首次啟動後，停止伺服器。 在 BRICK_2\Saved\BrickServer.json 中配置管理員和世界設定。 在同一個文件夾中查看 SERVER_SETTINGS.txt。</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>在您的 Brickadia 帳戶中生成一個專用伺服器托管令牌。 請將它保密, 並使用不同的代號.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>將 ServerSettingsExample.ini 複製到 CURE2\Saved\Config\WindowsServer\ServerSettings.ini，如果它不存在。 檢視地圖轉動, 機器人和自動更新.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>這個檔案存放了公共的 CS2 伺服器。 為完整的 App 730 下載留出空間，並為此實例創建單獨的 Steam Game Server Login Token。 請保持密碼的隱私.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>安裝 CryoFall 所需的 64-bit .NET 6 運行時。 首次發射後配置 Data\SettingsServer.xml。</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>安裝 Node.js，並在啟動前查看所提供的 start.bat。 它會依序執行 npm install 和 npm start，結束時仍會保留命令視窗。 在主機之前配置 settings.json</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>在邀請玩家之前檢查專用伺服器配置. 默認的連結使用 UDP 7777 和 7778。</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>在托管之前檢查伺服器ID,地區和保存的設定. 如果您托管多個實例，請更改伺服器 ID。</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>在使用前查看提供的 Start Dedicated Server.bat 并配置其启动设置。 不要在 Synix 的启动参数中输入在线服务凭据。</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>回顧 duckoleon_content\config\ConfigTemplate.txt 并使用提供的示例配置伺服器。 該遊戲管理自己的網路設定.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix 使用 ServerData 的 Synix 世界。 在向玩家開放伺服器之前, 檢查 ServerData\appsettings.json 和 ServerData\Worlds\Synix 的世界設定。</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>查看在 README.md 中描述的伺服器設定和內建狀態 API。 狀態端點默認使用端口 3000。</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix 啟動專用的 GrappleServer 啟用日誌記錄。 使用它的伺服器設定來進入和連結。</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam 預設在 Wetlands 上開始 Dropzone。 使用提供的伺服器文獻來檢查遊戲模式,機器人數量和匹配設定.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>開始之前先回顧一下 ServerConfig.ini。 Synix 發射專用的 ServerMap，並提供配置。</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>使用 Configs\server.example.ini 作為遊戲、 Steam 和查詢端口的參考。 在托管之前, 編輯您自己的伺服器設定.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>第一次發射創造了 server.yaml。 在編輯檔案之前停止服務器. 使用 server.example.yaml 作為參考，並檢視存取限制和網路設定。</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>請使用擁有 Gang Beasts 的帳號登入 Steam。 在托管之前檢查提供的伺服器包裝中的名稱,端口,密碼和公開可見性.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>此配置文件會使用 zamnhlmp 模組啟動附帶的 GoldSrc 伺服器。 在托管之前檢查模組設定和安裝的地圖.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>請使用擁有 Industrial Legion 的帳號登入 Steam。 Synix 開始 Warfare4Server 使用 Steam 對數選項。 使用專用伺服器設定來設定接入和網絡.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>開始一次， 停止服務器， 然後編輯 InfiniteRails_Data\config.txt。 空白的 whitelist.txt 允許每個人加入。</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>這樣就開始了 EpicCity 地圖。 在分享伺服器之前, 檢查聽端口,播放器限制和伺服器名稱.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>使用捆綁的伺服器管理器或伺服器的 --init-config 選項創建 server-config.json。 在開始之前檢查設定. 請不要將目錄服務憑證放入啟動論點中.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>遵循 Setup Instructions 下的安裝指南，並在主機之前查看 JsonData\ServerInfo.json。 查看 Windows 構建的 .NET 要求。</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>回顧 KoA\Saved\Config\WindowsServer\GameExample.ini。 開放伺服器前，請在 Game.ini 中設定工作階段名稱、存檔名稱和私人密碼。</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>請使用擁有 Legends of Aria Eternal 的帳號登入 Steam。 在專用伺服器發射器中設定您的碎片. 請使用發射機啟動和停止碎片.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>將 server.rp-example.cfg 或 server.drift-example.cfg 複製到 server.cfg，並在開始之前編輯它。 伺服器使用 Steam 中繼。 不需要端口轉發。</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>提供的 DeathMatch 預設使用 DM-Mars 和 DedicatedServer2 配置目錄。 開始之前，請先查看 Steam 和遊戲端口。</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>這樣的配置需要互動模式. 在互動模式下，按照 README_SERVER.txt 到 DirectPlay 和一次性 AllSrv 注冊。 先停止任何 Allegiance Windows 服務。 Synix 不安裝或管理服務。</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>這會開始在 Mansion 上預設 4v4 Hunt。 在更改發射選項時，根據提供的 start_server.bat 查看地區和遊戲規則。</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>无头服务器默认使用提供的 Dedicated Server.bat 端口。 在托管之前檢查伺服器設定.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix 使用 Windows 伺服器的可執行檔在Alpha下載。 在托管之前, 檢查伺服器輸出並完成任何必要的後端設定.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>請使用擁有 Operation Valor 的帳號登入 Steam。 透過提供的設定設定配置伺服器. 在讓玩家連接之前, 檢查選定的遊戲模式和網絡設定.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>回顧 SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini。 支持的設定請參閱 Outerstellar_ServerOverrides_Help.txt。</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>請使用擁有 Over The Top: WWI 的帳號登入 Steam。 檢查伺服器檔案中的 ServerInfo.ini 和 ServerConfiguration.ini。 在開始之前配置網路設定並進入那裡。</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>請使用擁有 Past Fate 的帳號登入 Steam。 在托管之前, 檢查專用伺服器設定和網絡配置. Windows 發射命令來自 Steam 伺服器工具。</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix 發佈了 Windows 二進制， 名為 StartServer.bat。 第一次運行後重新檢視 RemSurvival\Saved\Config\WindowsServer。</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>首先使用出版商的专用服务器 EpicOnlineServices 设置准备 Renown_Combat\Saved\Config\WindowsServer\Engine.ini。 保持這些價值觀的隱私. 檢查獨立的信號和 RCON 端口。</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>安裝 x64 .NET 8 運行時 在 config.json 中, 將 AutoStartWorldName 設定為已有的世界或配置 AutoCreateAndLoadWorld。 在改變世界之前保持備份.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix 啟動無頭伺服器。 在分享地址之前, 檢查遊戲設定.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>使用提供的伺服器開啟器來設定會議,並啟動伺服器. 在關閉之前, 停止發射器中的會議.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>開始之前編輯 server.cfg。 請參閱 Readme-Server.txt 瞭解伺服器限制，並在 ServerConfig 下的檔案中查看遊戲設定。</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>在主持節目之前， 先讀 SERVER_HOSTING_AGREEMENT.txt。 專用伺服器在啟動時使用基本遊戲 Steam ID。</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix 直接開始 dedicated_server.exe。 在分享連接詳細之前, 檢查伺服器控制台和遊戲設定.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>服務器開始使用社群模式. 請針對準備執行的工作階段，檢查 Bin.Release.Dedicated 下的 game_server_config JSON 檔案。</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>檢查伺服器配置,並在第一次啟動後保存位置. 如果外部保存数据位于安装目录之外,请单独备份。</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>主持人之前查看包含的 serverconfig.txt。 檢查該文件中的遊戲、文件傳輸和 Steam 查詢端口。</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>第一個開始創造了 Configs\WorldConfig.ini。 等待初始化完成，停止服務器，然後在托管之前編輯該文件。</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>請使用擁有 Starbound 的帳號登入 Steam。 開始一次， 停下來， 然後重複 storage\starbound_server.config。 在共享伺服器之前，在那裡設置存取限制和玩家帳戶。</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste 在第一次啟動時就創造了一個默認的世界。 使用從伺服器控制台中帶有固定證書的連接連結。 如果您在启动选项中包含了连接密碼, 本地用户可以看到它。</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>所提供的 launch.bat 提示為伺服器模式和遊戲模式。 在伺服器窗口中填寫兩個提示. 服務器出門後關閉窗口.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>用 Community-Server-Build 來回顧 options.ini。 提供的伺服器在 TCP 端口 58778 上監聽。 只有與值得信賴的玩家分享聯繫資訊.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>開始前請先查看 settings.json 的世界設定 Synix 在你更改伺服器名稱、密碼、端口或玩家限制時，會保留已安裝的世界設定。</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>使用提供的伺服器工具設定區域. 在區域共享之前, 檢查接入設定和網絡要求.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>開始一次,然後停止. 按照 SNM2020\Content\Docs\Dedicated-Server-README.txt 來準備 Saved\Config\WindowsServer\Game.ini。 設定所有者 Steam ID 並使用允許的伺服器名稱。</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>開放伺服器前，請在 dedicated_server_config.json 中選擇存檔欄位和地圖。 檢查 dedicated_server_attributes.txt 中的備份和行星設定</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>首次啟動後檢查伺服器設定和路由。 Steam 工具在 TheBus\Binaries\Win64 下啟動 Windows 伺服器。</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>默認的可見度是 LAN。 首次啟動後查看 server.cfg，並在允許互聯網玩家之前設置密碼。</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows 發射器需要 PowerShell 在主機之前重新檢視 README.en.md 並配置環境。 example.env 文件只是參考。</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix 啟動專用伺服器，使用 Steam 伺服器和日誌選項。 查看伺服器日誌以了解您的連接細節。</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix 會以主控台模式啟動隨附的 TTT 模組。 主持人之前檢查 ttt\server.cfg 和地圖旋轉。</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>主持人之前先檢查 README_server.txt。 查詢連接埠 = 遊戲連接埠 + 1. 這兩者都是免費的.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>請使用擁有 Ultimate Poker 的帳號登入 Steam。 在 UP Server 中配置表格和存取設定。 在邀請玩家之前，在窗口中確認連接詳細。</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>在重新啟動之間保持相同的儲存路徑和情景. 查看所提供的 README for Steam redistributable 要求。 遊戲流量使用 Steam 中繼器。</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>在首次發射後檢查伺服器日志和遊戲設定. 設定遊戲伺服器檔案中的接入.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>此配置文件使用專用伺服器工具中的 Windows Vengeance Reboot 可執行檔。 在托管之前檢查服務器設定.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>編輯 playlist.txt， 審查 manual.txt， 再放上網。 默認的 Steam 啟動預設允許機器人。</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>查看已安裝的 serverprefs 文件，並在伺服器控制台中選擇世界。 使用相同的伺服器偏好進行下一次啟動.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>使用提供的 WildOmissionServerConfigurator.exe 配置專用伺服器，然後在 Synix 中啟動。</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>使用專用伺服器窗口選擇和配置世界. 在分享之前, 確認選定的世界網絡設定.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>在分享您的連接細節之前，請先查看 Zector7Server 提供的設定和接入選項。</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>這是 GoldSrc 版本。 開始前重讀 zp\server.cfg，並使用在 zp\maps 下安裝的地圖。</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>回顧 ZSGO\Content\DedicatedServer\ServerConfig.json。 使用不同的值為遊戲和 Steam 查詢端口。</value></data>
 </root>
 

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 2,
+  "definitionRevision": 3,
   "id": "blade-symphony",
   "catalogOrder": 190,
   "game": "Blade Symphony",
   "aliases": [],
   "appId": "228780",
-  "requiresSteamLogin": false,
+  "requiresSteamLogin": true,
   "executable": "bin\\win32\\srcds.exe",
   "downloadUrl": "",
-  "arguments": "-console -port {port} +maxplayers {MaxPlayers} +map {map} +hostname \"{ServerName}\" +sv_password \"{pass}\" {rcon} -SteamAppId={steamAppID}",
+  "arguments": "-console -port {port} +maxplayers {MaxPlayers} +map {map} +hostname \"{ServerName}\" +sv_password \"{pass}\" {rcon}",
   "rconSyntax": "+rcon_password \"{rcon_pass}\"",
   "port": 27015,
   "queryPort": 27015,
@@ -22,9 +22,12 @@
   "gameModes": [],
   "configFileCreation": "Unknown",
   "relativeConfigPath": "berimbau\\cfg\\server.cfg",
-  "format": "StandardINI",
+  "format": "Space",
   "externalDataFolderName": "",
-  "requiredLaunchFiles": [],
+  "requiredLaunchFiles": [
+    "berimbau\\GameInfo.txt",
+    "berimbau\\maps\\duel_winter.bsp"
+  ],
   "optionalLaunchFiles": [],
   "launchFileSetupInstructions": "",
   "needsConfigWarning": false,
@@ -34,5 +37,8 @@
   "probeProtocol": "Auto",
   "supportsManualConnectionTesting": true,
   "probePath": "",
-  "eosDeploymentId": ""
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "steamAppId": "225600"
+  }
 }

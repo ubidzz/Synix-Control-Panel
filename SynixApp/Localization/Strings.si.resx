@@ -6034,6 +6034,7 @@ Synix නැවත විවෘත නොවේ නම්, ඔබගේ පව�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam පිවිසුම අවලංගු කරන ලදී, ප් රතික්ෂේප කරන ලදී, නැතහොත් සත් යාපිත ස්ථාපනය සත් යාපනය කළ නොහැක.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam දෝෂය: AppID සොයාගත නොහැක, දායකත්වයක් නොමැත, හෝ SteamCMD අසාර්ථක බව වාර්තා විය.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix මෙම සැකසුම් සංස්කරණය කිරීම�
 ක් රීඩකයින්ට එකතු වෙන්න බැරි නම්
 සංස්කරණය පරීක්ෂා කරන්න, ගේම්/ලෝඩර් අනුවාදයන්, අවශ් ය මොඩ්ස් සහ තෝරාගත් සංස්කරණයේ සැබෑ පෝට්/ප් රොටෝකෝලය. ඉක්මන් පිටවීමක් සඳහා, ගිවිසුම, ධාවන කාලය, මතකය හෝ යැපීමේ දෝෂ සඳහා ක් රීඩා ලොග් පරීක්ෂා කරන්න.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON සේවාදායකයේ game.mods GUID සටහන් භාවිතා කරන්න. දේශීය -addons/-addonsDir පරීක්ෂණය වෙනම සත්කාරක මාදිලියක් වන අතර Steam වැඩමුළුව ID ස්ථාපනය නොවේ.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
 
 1. සේවාදායකය මුලදී ආරම්භ කිරීම සඳහා සම්පූර්ණයෙන්ම ආරම්භ කරන්න, එය වසා දමන්න, පසුව ඔබේ සේවාදායක සැකසුම් සකසන්න!
 
-2. 'serverConfig_Core.txt' වෙනස් කරන්න පාලකයන්ගේ විකල්ප, ක් රීඩා මාදිලි සහ පරිපාලක හැඳුනුම්පත් සකස් කිරීම සඳහා.
+2. 'serverconfig_default.txt' වෙනස් කරන්න පාලකයන්ගේ විකල්ප, ක් රීඩා මාදිලි සහ පරිපාලක හැඳුනුම්පත් සකස් කිරීම සඳහා.
 
 3. නිල ලේඛනය: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synixට "{0}" අඩංගු මාතෘකාවක් සොයාගත නොහැකි විය.
@@ -11910,13 +11911,13 @@ Synix මෙම සැකසුම් සංස්කරණය කිරීම�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ලිපිය</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>විකල්ප සහ බාහිර පිටපත් දියත් කරන්න</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>අවශ් ය නැහැ</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
 
-1. සර්වර් එක පාරක් ආරම්භ කරලා 'Settings.xml' නිකුත් කරන්න, ඊට පස්සේ ඒක අක් රිය කරන්න.
+1. CryoFall සඳහා 64-bit .NET 6 ධාවන වේලාව ස්ථාපනය කරන්න, සේවාදායකය එකපාරක් ආරම්භ කරන්න, පසුව එය වසා දමන්න.
 
-2. XML ලේඛනය සංස්කරණය කරන්න ක් රීඩා සේවාදායක නීති සහ ආරක්ෂණ අගයන් අභිරුචිකරණය කිරීමට.
+2. සේවාදායකය සහ එහි මෙහෙයුම්කරුවන් වින් යාස කිරීම සඳහා 'Data\SettingsServer.xml' සංස්කරණය කරන්න.
 
-3. නිල ලේඛනය: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. නිල ලේඛනය: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix එන්ජිම මගින් වාර්තා කරන ලද වර්තමාන තත්ත්වය</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
 
@@ -12133,11 +12134,11 @@ Modrinth බාගත කිරීම් හෑෂ් චෙක් කරලා 
 රෝග විනිශ්චය මගින් මෑත ලෝග් සහ අනතුර වාර්තා වල නියැලීම් කියවනවා පොදු Java, මතකය, යැපීම, වරාය, ලෝකය සහ ටික් ටයිම් ගැටළු. කිසිදු අනාවරණය කරන ලද රටාවක් සේවාදායකයා සෞඛ් ය සම්පන්න බව ඔප්පු කරන්නේ නැහැ. කාර්ය සාධනය සම්පත් මොනිටරය විවෘත කරයි; CPU සහ RAM මිනුම් ක් රීඩා ටික් පැතිකඩ වෙනුවට නොවේ.
 
 Schedules විවෘත කරන්නේ Synix හි පවතින නැවත ආරම්භ කිරීමේ සහ නඩත්තු කිරීමේ සැකසුම්. අවශ් ය දිනය, වේලාව, ක් රීඩකයාගේ බලා සිටීමේ හැසිරීම, උපස්ථ සහ යාවත්කාලීන කිරීමේ විකල්ප තෝරන්න, පසුව සමාලෝචනය කර සුරකින්න. වැඩ අවකාශය දෙවන කාලසටහනක් නිර්මාණය නොකරයි හෝ ඔබේ කාලසටහන ස්වයංක්රීයව වෙනස් නොකරයි.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
 
-1. සර්වර් එක පාරක් ක් රියාත්මක කරලා 'ServerConfig.json' උත්පාදනය කරන්න, ඊට පස්සේ ඒක වහන්න.
+1. TCP සහ UDP වරායන් පරීක්ෂා කරන්න "SFS2X\config\server.xml".
 
-2. JSON ගොනුව යාවත්කාලීන කරන්න ගෝත් ර නීති සහ දූපත් වර්ග නිර්වචනය කරන්න.
+2. Synix මඟින් Java සේවාදායකය 'SFS2X\oor-server.bat' හරහා ආරම්භ වෙනවා.
 
 3. නිල ලේඛනය: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hyper-V හෝ දෘඩාංග අථත්යකරණය අවශ්ය �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>මෙම සේවාදායක අනුවාදය සඳහා අනුකූල Metamod:Source සහ SourceMod ගොඩනැගීම අවශ් ය වේ. සම්පාදනය කරන ලද .smx ප්ලගිනයන් Synergy/addons/source mod/plugins ලෙස ක් රියා කරයි; අනුගමනය කරන පරිවර්තන, ක් රීඩා දත්ත සහ දිගු කිරීම් ඔවුන්ගේ ලේඛනගත ෆෝල්ඩර තබා ගනී.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader සේවාදායකයේ mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>සංවර්ධකයා බහු ක් රීඩක මොඩ් සහාය සහ මොඩ් කළමනාකරුවෙකු ලේඛනගත කරයි. Build 41 සහ Build 42 mods එකිනෙකට හුවමාරු කළ නොහැකිය. මොඩ් හඳුනාගැනීම්, රඳා පවතින දේවල්, පැටවීමේ අනුපිළිවෙල සහ කැපවූ සේවාදායකයේ සැකසුම ස්ථාපනය කර ඇති ගොඩනැගිල්ලට අනුරූප විය යුතුය. ස්ථාවර නොවන අනතුරු ඇඟවීම් සමාලෝචනය කරන්න සහ වෙනස්කම් වලට පෙර ලෝකය සහාය දෙන්න.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>විවේචනාත්මක සැකසුමක් අවශ් යයි:
 
 1. සේවාදායකය මුලදී ආරම්භ කිරීම සඳහා සම්පූර්ණයෙන්ම ආරම්භ කරන්න, එය වසා දමන්න, පසුව ඔබේ සේවාදායක සැකසුම් සකසන්න!
 
-2. "Game.ini" සංශෝධනය කිරීම ක්ෂේත් රයේ නීති සම්පාදනය කිරීම සහ ආරක්ෂිත ප් රවේශ පාලනය කිරීම සඳහා.
+2. 'DedicatedServerConfig.cfg' පරීක්ෂා කරලා සත්කාරකත්වය ලබාගන්න කලින් පෙරනිමි මුරපදය වෙනස් කරන්න.
 
 3. නිල ලේඛනය: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>සේවාදායක මාදිලි පැකේජ</value></data>
@@ -14401,4 +14402,92 @@ Synix විවෘතව තියාගන්න හෝ අවම කරන්�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>දුරස්ථ ප් රවේශ සබැඳිය සම්ප් රේෂණය නොවේ. ඔබ දුරස්ථ ප් රවේශය භාවිතා කරන්නේ නම්, Synix නැවත ස්ථාපනය කිරීමෙන් පසු manager.synix.info හි ඔබගේ ගිණුම සමඟ නව පරිගණකය සම්බන්ධ කරන්න.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>මෙම අනුවාදය සඳහා සේවාදායක මොඩ්ස් සඳහා සහය තහවුරු කර නොමැත. ෆෝල්ඩරයක් තෝරා ගැනීමට පෙර mod author s කැපවූ සේවාදායක උපදෙස් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound සඳහා වන මොඩ් පැකේජ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>අනුකූල .pak ලිපිගොනු කෙලින්ම කැපවූ සේවාදායකයේ mods ෆෝල්ඩරයට දාන්න. අද්විතීය ගොනු නාම භාවිතා කරන්න සහ සේවාදායකය සහ ක් රීඩකයන් අනුකූල අනුවාදයන් මත තබා ගන්න.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>game/csgo/addons යටතේ Metamod සහ CounterStrikeSharp වල අනුකූල ගොඩනැගිලි ස්ථාපනය කරන්න. ප්ලගිනයේ කතුවරයාගේ උපදෙස් අනුගමනය කරන්න.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>සේවාදායක වෙනස් කිරීමේ පැකේජ</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir සහිත පැකේජ ෆෝල්ඩරවල මූලික නාමාවලිය තෝරන්න සහ පැකේජ් ප් රදර්ශන හැඳුනුම්පත් --enable-mods වෙත යොමු කරන්න. පැකේජය සක් රීය කිරීමට පෙර සුරැකීමේ අනුකූලතාවය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam උපකරණය AceSquaredDedicated.exe එක කෙලින්ම පටන් ගන්නවා. සම්බන්ධතාවයක් බෙදාගන්න කලින් සේවාදායකයේ සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>පලවෙනි ප් රහාරය Server Config.ini නිර්මාණය කරනවා. සේවාදායකය නවත්වන්න රේලේ වෙනස් කරන්න සහ එහි ප් රවේශ සැකසුම්. ඔයාගේ සම්බන්ධතා කේතය ගැන කොන්සෝලයෙන් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>ආරම්භ කරන්න කලින් ලබාදුන් StartServer.bat සහ ඔබේ සේවාදායකයේ සැකසුම් පරීක්ෂා කරන්න. ප් රේරකය විසින් ප් රකාශකයාගේ ඔන්ලයින් සේවා සැකසුම් පටවනවා.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. සපයන ලද සේවාදායක දියත් කිරීමේ යන්ත් රය භාවිතා කර ධාවන පථ, වාහන, ජාල සැකසුම් සහ සැසි නීති තෝරන්න. ට් රයිලර් එකේ පටන් ගන්න සහ නතර කරන්න.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini සමාලෝචනය සත්කාරකයට පෙර මුරපදය, ධාරිතාව සහ පරිපාලක ID Steam සැකසීම.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ආරම්භ කිරීමට පෙර සේවාදායක ලිපිගොනු සමඟ ඇතුළත් කළ වගකීමෙන් ඉවත්වීම කියවන්න. ක් රීඩකයන් ආරාධනා කිරීමට පෙර සේවාදායකයේ සැකසුම් පරීක්ෂා කර ස්ථානය සුරකින්න.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ප් රවේශය සහ ජාලකරණය පාලනය කිරීම සඳහා කැපවූ සේවාදායකයාගේම සැකසුම් භාවිතා කරන්න. සම්බන්ධතා විස්තර හොයන්න එයාගෙ කොන්සෝලය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>සේවාදායක නාමය සහ විස්තරය සඳහා Birthright\Saved\Config\WindowsServer\Game.ini සමාලෝචනය කරන්න. සේවාදායකයා තමාගේ ජාල සැකසුම් පාලනය කරනවා.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>පළමු ආරම්භයෙන් පසු සේවාදායකය නවත්වන්න. BRICK_2\Saved\BrickServer.json හි පරිපාලකයන් සහ ලෝක සැකසුම් සැකසීම. SERVER_SETTINGS.txt එකම ෆෝල්ඩරයේම බලන්න.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>ඔබේ Brickadia ගිණුමේ කැපවූ සේවාදායක සත්කාරක ටෝකනයක් ජනනය කරන්න. ඒක පෞද්ගලිකව තියාගන්න, හැම සිද්ධියකටම වෙනම ටෝකනයක් පාවිච්චි කරන්න.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini සිට CURE2\Saved\Config\WindowsServer\ServerSettings.ini දක්වා පිටපතක් දැනටමත් නොතිබුණොත්. සිතියම් භ් රමණය, බොට්ස් සහ ස්වයංක් රීය යාවත්කාලීන කිරීම් බලන්න.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>මේ ප් රොෆයිල් එකේ තියෙන්නේ CS2 සර්වර් එකක්. සම්පූර්ණ App 730 බාගත කිරීම සඳහා ඉඩ සලසන්න සහ මෙම අවස්ථාවට වෙනම Steam Game Server Login Token එකක් නිර්මාණය කරන්න. සංකේතය පෞද්ගලිකව තියාගන්න.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall මගින් අවශ් ය 64-bit .NET 6 ධාවන වේලාව සවි කරන්න. Data\SettingsServer.xml ප් රථම ප් රහාරයෙන් පසුව සකසන්න.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js ස්ථාපනය කරලා මුදා හැරීමට පෙර ලබාදුන් start.bat පරීක්ෂා කරන්න. ඒක npm install ක් රියාත්මක වෙනවා npm start ක් අනුගමනය කරනවා වගේම පිටවීමේදී විවෘත වින්ඩෝස් එකක් තියනව. සත්කාරකයට පෙර settings.json සකසන්න.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>ක් රීඩකයන් ආරාධනා කිරීමට පෙර කැපවූ සේවාදායකයේ වින් යාසය පරීක්ෂා කරන්න. පෙරනිමි සම්බන්ධතාවය UDP 7777 සහ 7778 භාවිතා කරයි.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>සත්කාරකත්වය ලබා ගැනීමට පෙර සේවාදායක හැඳුනුම්පත, කලාපය සහ සුරැකූ සැකසුම් පරීක්ෂා කරන්න. ඔබ අවස්ථා කිහිපයක් සත්කාරකත්වය නම් සේවාදායකයේ හැඳුනුම්පත වෙනස් කරන්න.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>ලබා දී ඇති Start Dedicated Server.bat සමාලෝචනය කරන්න සහ භාවිතයට පෙර එහි දියත් කිරීමේ සැකසුම් සකසන්න. Synix හි ආරම්භක තර්ක වලදී අන්තර්ජාල සේවාව පිළිබඳ තොරතුරු ඇතුළත් නොකරන්න.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt සමාලෝචනය කර සපයන ලද උදාහරණය භාවිතයෙන් සේවාදායකය වින් යාස කරන්න. ක් රීඩාව තමන්ගේම ජාල සැකසුම් කළමනාකරණය කරයි.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix භාවිතා කරන්නේ Synix ලෝකයේ ServerData දී. සේවාදායකය ක් රීඩකයන්ට විවෘත කිරීමට පෙර ServerData\appsettings.json සහ ServerData\Worlds\Synix හි ලෝක සැකසුම් සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md හි විස්තර කර ඇති සේවාදායකයේ සැකසුම් සහ API හි ගොඩනඟන ලද තත්ත්වය සමාලෝචනය කරන්න. ස්ටැට්ස් ඇන්ඩ් පොයින්ට් එක 3000 port එක පාවිච්චි කරනවා.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ආරම්භ කරන්නේ කැපවූ GrappleServer logging සක් රීය කර ඇති විට. සේවාදායකයේ සැකසුම් භාවිතයෙන් ප් රවේශය සහ ජාලකරණය.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam පෙර සැකසුම Dropzone සිට Wetlands දක්වා ආරම්භ වේ. ගේම් මාදිලිය, බොට් ගණන් කිරීම සහ ගැලපෙන සැකසුම් සමාලෝචනය කිරීම සඳහා සපයන ලද සේවාදායක ලියකියවිලි භාවිතා කරන්න.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>ආරම්භ කරන්න කලින් ServerConfig.ini පරීක්ෂා කරන්න. Synix මඟින් නිශ්චිත ServerMap නිකුත් කරනු ලබයි.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini ක් රීඩාව, Steam සහ විමසීමේ වරායන් සඳහා යොමු කිරීමක් ලෙස භාවිතා කරන්න. සත්කාරකත්වයට පෙර ඔබේම සේවාදායක සැකසුම් සංස්කරණය කරන්න.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>පලවෙනි ප් රහාරය server.yaml නිර්මාණය කරනවා. ගොනුව සංස්කරණය කරන්න කලින් සර්වර් එක නවත්වන්න. server.example.yaml යොමු කිරීමක් ලෙස භාවිතා කර ප් රවේශ සීමාවන් සහ ජාල සැකසුම් සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. සත්කාරකත්වය ලබා දීමට පෙර සැපයුම් සේවාදායකයේ නම, වරාය, මුරපදය සහ ප් රසිද්ධියේ දැකිය හැකි බව පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>මේ ප් රොෆයිල් එක zamnhlmp මොඩ් එකත් එක්ක GoldSrc සර්වර් එක ආරම්භ කරනවා. සත්කාරකත්වයට පෙර මොඩ් සැකසුම් සහ ස්ථාපනය කර ඇති සිතියම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. Synix පටන් ගන්නේ Warfare4Server වලින් Steam ලොග් විකල්පය. ප් රවේශය සහ ජාලකරණය සැකසීම සඳහා කැපවූ සේවාදායක සැකසුම් භාවිතා කරන්න.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>එක පාරක් පටන් ගන්න, සර්වර් එක නවත්වන්න, පස්සේ InfiniteRails_Data\config.txt සංස්කරණය කරන්න. හිස් whitelist.txt එකකින් හැමෝටම එකතු වෙන්න පුළුවන්.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>මේකෙන් EpicCity සිතියම පටන් ගන්නවා. ඔබගේ සේවාදායකය බෙදා ගැනීමට පෙර සවන් දීමේ වරාය, ක් රීඩක සීමාව සහ සේවාදාක නාමය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json නිර්මාණය කරන්න බණ්ඩල් සර්වර් මැනේජර් හෝ සර්වර් s --init-config විකල්පය සමඟ. ආරම්භ කරන්න කලින් සැකසුම පරීක්ෂා කරන්න. ආරම්භක තර්ක වලදී නාමාවලි සේවාව පිළිබඳ තොරතුරු ඇතුළත් නොකරන්න.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions යටතේ ඇති ස්ථාපන මාර්ගෝපදේශය අනුගමනය කරන්න සහ සත්කාරකත්වය ලබා ගැනීමට පෙර JsonData\ServerInfo.json පරීක්ෂා කරන්න. Windows ගොඩනැගීම සඳහා .NET අවශ් යතා පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini සමාලෝචනය සැසි නම, නම සහ පෞද්ගලික මුරපද Game.ini හි සත්කාරකත්වය ලබා ගැනීමට පෙර සකසන්න.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. කැපවූ සේවාදායක දියත් කරන්නා තුළ ඔබේ කැබැල්ල සැකසන්න. ප් රහාරය ආරම්භ කිරීමට හා නැවැත්වීමට ප් රහාරකය භාවිතා කරන්න.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg හෝ server.drift-example.cfg සිට server.cfg දක්වා පිටපත් කර ආරම්භ කිරීමට පෙර සංස්කරණය කරන්න. සේවාදායකයා Steam රේලේ පාවිච්චි කරනවා.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>ලබා දී ඇති DeathMatch පෙර සැකසුම DM-Mars සහ DedicatedServer2 වින් යාස නාමාවලිය භාවිතා කරයි. පටන් ගන්න කලින් Steam සහ ගේම් පෝට් එක බලන්න.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>මේ ප් රොෆයිල් එකට අන්තර්ක් රියාකාරී මාදිලිය අවශ් යයි. DirectPlay සහ එකවර AllSrv ලියාපදිංචි කිරීම සඳහා README_SERVER.txt අනුගමනය කරන්න අන්තර්ක් රියාකාරී මාදිලිය. මුලින්ම Allegiance Windows සේවාව නවත්වන්න. Synix සේවාව ස්ථාපනය හෝ කළමනාකරණය කරන්නේ නැහැ.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>මේකෙන් Mansion ට 4v4 Hunt පෙර සැකසීම ආරම්භ වෙනවා. දියත් කිරීමේ විකල්ප වෙනස් කිරීමේදී ලබා දී ඇති start_server.bat වලට එරෙහිව කලාපීය සහ ක් රීඩා නීති රීති සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>හෙඩ්ලස් සේවාදායකය පෙරනිමි ලෙස ලබා දී ඇති Dedicated Server.bat සිට වරාය භාවිතා කරයි. සත්කාරකත්වය ලබාගැනීමට පෙර සේවාදායකයේ සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix භාවිතා කරන්නේ Windows සේවාදායකය අල්ෆා බාගත කිරීමේදී. සේවාදායක නිමැවුම සමාලෝචනය කරන්න සහ සත්කාරකත්වයට පෙර අවශ් ය ඕනෑම පසුබිම් සැකසුමක් සම්පූර්ණ කරන්න.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. සැපයූ සැකසුම් හරහා සේවාදායකය සැකසීම. ක් රීඩකයන්ට සම්බන්ධ වීමට ඉඩ දීමට පෙර තෝරාගත් ක් රීඩා මාදිලිය සහ ජාල සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini සමාලෝචනය සහාය දක්වන සැකසුම් සඳහා Outerstellar_ServerOverrides_Help.txt බලන්න.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. සේවාදායක ගොනු වල ServerInfo.ini සහ ServerConfiguration.ini පරීක්ෂා කරන්න. ආරම්භ කිරීමට පෙර ජාල සැකසුම් සැකසීම සහ එහි ප් රවේශ වීම.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. සත්කාරකත්වයට පෙර විශේෂිත සේවාදායක සැකසුම් සහ ජාල සැකසුම පරීක්ෂා කරන්න. Windows ප් රදර්ශන විධානය එන්නේ Steam සේවාදායක මෙවලමෙන්.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix විසින් StartServer.bat හි නම් කරන ලද Windows ද්විමය දියත් කරයි. පළමු ධාවනයෙන් පසු RemSurvival\Saved\Config\WindowsServer පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>මුලදී Renown_Combat\Saved\Config\WindowsServer\Engine.ini නිකුත්කරුවාගේ කැපවූ සේවාදායකයේ EpicOnlineServices සැකසුම් සමඟ සූදානම් කරන්න. ඒ වටිනාකම් පෞද්ගලිකව තියාගන්න. වෙනම බීකන් එක සහ RCON වරාය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ධාවන වේලාව සවි කරන්න. config.json දී AutoStartWorldName ක් පවතින ලෝකයක් ලෙස සකසන්න, නැත්නම් AutoCreateAndLoadWorld සකසනවා. ලෝකය වෙනස් වෙන්න කලින් backup එකක් තියාගන්න.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix හිස් රහිත සේවාදායකය ආරම්භ කරයි. එහි ලිපිනය බෙදාගන්න කලින් ගේම් සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>සැසිවාරය සැකසීමට සහ සේවාදායකය ආරම්භ කිරීමට සැපයුම් සේවාදාකරණ දියත් කරන්නා භාවිතා කරන්න. ඒක වහන්න කලින් ට් රයිලර් එකේ සැසිය නවත්වන්න.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>ආරම්භ කරන්න කලින් server.cfg සංස්කරණය කරන්න. සේවාදායක සීමාවන් සඳහා Readme-Server.txt සහ ක් රීඩා සැකසුම් සඳහා ServerConfig යටතේ ඇති ලිපිගොනු පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>සත්කාරකයට පෙර SERVER_HOSTING_AGREEMENT.txt කියවන්න. කැපවූ සේවාදායකය ආරම්භ කරන විට මූලික ක් රීඩාව Steam හැඳුනුම්පත භාවිතා කරයි.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix පටන් ගන්නේ කෙලින්ම dedicated_server.exe. සම්බන්ධතා විස්තර බෙදාගන්න කලින් සේවාදායක කොන්සෝලය සහ ක් රීඩා සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>සේවාදායකය ප් රජා මාදිලියේ ආරම්භ වෙනවා. game_server_config JSON ලිපිගොනු Bin.Release.Dedicated හි ඔබ ධාවනය කිරීමට සැලසුම් කරන සැසිය සඳහා පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>සර්වර් සංකේතය පරීක්ෂා කරලා පලවෙනි ප් රදර්ශනයෙන් පස්සේ ස්ථානය save කරන්න. බාහිර ගබඩා දත්ත වෙන්ව පිටපත් කරන්න එය ස්ථාපන නාමාවලියෙන් පිටත නම්.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>සත්කාරකත්වය ලබාගන්න කලින් ඇතුලත් serverconfig.txt පරීක්ෂා කරන්න. ක් රීඩාව, ගොනු මාරු කිරීම සහ එම ගොනුවේ ඇති Steam විමසුම් වරාය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>පළමු ආරම්භය Configs\WorldConfig.ini නිර්මාණය කරයි. ආරම්භය අවසන් වෙනකම් ඉන්න, සර්වර් එක නවත්වන්න, ඊට පස්සේ සත්කාරකත්වය ලබාගන්න කලින් ඒ ගොනුව සංස්කරණය කරන්න.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. එක පාර පටන් ගන්න, නවත්තන්න, පස්සේ storage\starbound_server.config බලන්න. සේවාදායකය බෙදාගන්න කලින් එහි ප් රවේශ සීමා සහ ක් රීඩක ගිණුම් සකසන්න.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste පළමු ආරම්භයේදී පෙරනිමි ලෝකයක් නිර්මාණය කරයි. සර්වර් කොන්සෝලයේ සවි කරන ලද සහතිකය සමග සම්බන්ධතා සම්බන්ධකය භාවිතා කරන්න. දේශීය පරිශීලකයින් සම්බන්ධතා මුරපදය දකිනු ඇත ඔබ එය ආරම්භක විකල්පයට ඇතුළත් කළහොත්.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>සේවාදායක මාදිලිය සහ ක් රීඩා මාදිලිය සඳහා launch.bat උපදෙස් ලබා දුන්නා. සේවාදායකයේ කවුළුව තුල ඇති උපදෙස් දෙකම සම්පූර්ණ කරන්න. සේවාදායකයා පිටව ගියාට පස්සේ ඒ කවුළුව වහන්න.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build හි options.ini සමාලෝචනය කරන්න. සැපයූ සේවාදායකය TCP වරාය 58778 මත සවන් දෙයි. සම්බන්ධතා තොරතුරු බෙදාගන්න විශ්වාසවන්ත ක් රීඩකයන් එක්ක විතරයි.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>ආරම්භයට පෙර settings.json ලෝකයේ සැකසුම් පරීක්ෂා කරන්න. Synix ඔබ සේවාදායක නාමය, මුරපදය, වරාය හෝ ක් රීඩක සීමාව වෙනස් කරන විට ස්ථාපනය කර ඇති ලෝක සැකසුම් රඳවා තබා ගනී.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>සැපයූ සේවාදායක මෙවලම් භාවිතයෙන් කලාපය සැකසීම. කලාපය බෙදාගන්න කලින් ප් රවේශ සැකසුම් සහ ජාල අවශ් යතා සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>එක පාරක් පටන් ගන්න, ඊට පස්සේ නවත්තන්න. Saved\Config\WindowsServer\Game.ini හදන්න SNM2020\Content\Docs\Dedicated-Server-README.txt අනුගමනය කරන්න. අයිතිකාරයා Steam හැඳුනුම්පත සකසන්න සහ අවසර ලත් සේවාදායක නාමයක් භාවිතා කරන්න.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>සත්කාරකයට පෙර dedicated_server_config.json හි සුරකින්න සහ සිතියමක් තෝරන්න. dedicated_server_attributes.txt වල උපස්ථ සහ ග් රහලෝක සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>පළමු ආරම්භයෙන් පසු සේවාදායකයේ සැකසුම් සහ මාර්ගය පරීක්ෂා කරන්න. Steam මෙවලම TheBus\Binaries\Win64 යටතේ Windows සේවාදායකය දියත් කරයි.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>පෙරනිමි දෘශ් යතාවය LAN. මුලදී server.cfg පරීක්ෂා කරලා මුරපදය සකසන්න අන්තර්ජාල ප්ලේයර් වලට ඉඩ දෙන්න කලින්.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows දියත් කරන්නාට PowerShell අවශ් යයි. README.en.md සමාලෝචනය කරලා සත්කාරකත්වය ලබාගන්න කලින් පරිසරය සකස් කරන්න. example.env ලිපිගොනුව යොමු කිරීමක් විතරයි.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix විසින් Steam සේවාදායකය සහ ලොග් විකල්පයන් සමඟ කැපවූ සේවාදායකය ආරම්භ කරයි. ඔබගේ සම්බන්ධතා තොරතුරු සඳහා සේවාදායකයේ ලොග් එක පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix සන්සුර මාදිලියේ TTT මොඩ් එක ආරම්භ කරනවා. සත්කාරකයට පෙර ttt\server.cfg සහ සිතියමේ භ් රමණය පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>සත්කාරකයට පෙර README_server.txt සමාලෝචනය කරන්න. විමසීමේ වරාය = ගේම් පෝර්ට් + 1. හැම අවස්ථාවක්ම දෙන්න.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker හිමිකරු ගිණුමක් සමග Steam වෙත ලියාපදිංචි වෙන්න. UP Server එකේ ඔයාගේ මේසය සහ ප් රවේශ සැකසුම් සකසන්න. ක් රීඩකයන් ආරාධනා කිරීමට පෙර එහි ජනේලයේ ඇති සම්බන්ධතා තොරතුරු තහවුරු කරන්න.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>නැවත ආරම්භ කරන අතරතුර එකම save path සහ scenario එක තියාගන්න. Steam නැවත බෙදාහැරීමේ අවශ් යතා සඳහා සපයන ලද README සමාලෝචනය කරන්න. ක් රීඩා රථවාහන Steam රේලියක් භාවිතා කරනවා.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>පළවෙනි විකාශනයෙන් පස්සේ සේවාදායකයේ ලොග් සහ ගේම් සැකසුම් පරීක්ෂා කරන්න. ක් රීඩාවේ සේවාදායක ගොනු වල ප් රවේශය සැකසීම.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>මේ ප් රොෆයිල් එක පාවිච්චි කරන්නේ කැපවූ සර්වර් මෙවලමෙන් Windows Vengeance Reboot ක් රියාත්මක කරන්න පුළුවන්. සත්කාරකත්වය ලබාගැනීමට පෙර සේවාදායකයේ සැකසුම් පරීක්ෂා කරන්න.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt සංස්කරණය කරන්න සහ සත්කාරකත්වය ලබාගැනීමට පෙර manual.txt සමාලෝචනය කරන්න. පෙරනිමි Steam දියත් කිරීමේ පෙර සැකසුම බොට්ස් වලට සක් රීය කරයි.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>ස්ථාපනය කර ඇති serverprefs ගොනු පරීක්ෂා කර සේවාදායක කොන්සෝලයේ ලෝකය තෝරන්න. ඊළඟ ආරම්භය සඳහා එකම සේවාදායක අභිරුචි භාවිතා කරන්න.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>ලබාදුන් WildOmissionServerConfigurator.exe භාවිතා කරන්න Synix තුල ආරම්භ කිරීමට පෙර කැපවූ සේවාදායකය සැකසීමට.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>ලෝකයක් තෝරා ගැනීමට සහ සැකසීමට කැපවූ සේවාදායක කවුළුව භාවිතා කරන්න. තෝරාගත් ලෝකය සඳහා ජාල සැකසුම් තහවුරු කරන්න එය බෙදා ගැනීමට පෙර.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ඔබගේ සම්බන්ධතා තොරතුරු බෙදා ගැනීමට පෙර Zector7Server විසින් සපයනු ලබන සැකසුම් සහ ප් රවේශ විකල්ප සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>මේක GoldSrc සංස්කරණය. zp\maps යටතේ ස්ථාපනය කරන ලද සිතියම් ආරම්භ කිරීමට පෙර zp\server.cfg සමාලෝචනය කරන්න.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json සමාලෝචනය ක් රීඩාව සහ Steam විමසුම් වරාය සඳහා විවිධ අගයන් භාවිතා කරන්න.</value></data>
 </root>

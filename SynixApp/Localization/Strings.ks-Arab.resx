@@ -6034,6 +6034,7 @@ Synix منظم پاس ورڈ تہٕ Discord ویب ہوک چِھ Windows صار�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam لاگ ان اوس منسوخ کرنہٕ آمت، رد کرنہٕ آمت، یا تصدیق شدہ تنصیب ہیکو نہٕ تصدیق کرتھ۔</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس {0} چ مالک چُھ۔</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam غلطی: ایپ آئی ڈی نہٕ لبنہٕ، نہٕ رکنیت، یا SteamCMD چُھ ناکأمی ہنٛد اطلاع دِنہٕ آمُت۔</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix چُھ اندراجچ ترمیم یا شروع کرنہٕ برونٛہہ �
 اگر کھلاڑی نہٕ شٲمل گژھتھ
 چیک ایڈیشن، گیم/لوڈر ورژن، مطلوبہ موڈ، تہٕ منتخب ایڈیشنچ اصل پورٹ/پروٹوکول۔ برونٹھ ننہٕ خٲطرٕہ، معاہدٕ، رن ٹائم، میموری، یا انحصارک غلطین خاطرٕ گیم لاگچ جانچ۔</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>JSON سرورس منٛز game.mods GUID اندراجات استعمال کٔرِتھ۔ مقامی -addons/-addonsDir ٹیسٹنگ چُھ اکھ الگ ہوسٹنگ موڈ، نہٕ Steam ورکشاپ ID تنصیب۔</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
 
 1. ساروی کھوتہٕ گوڑنک آغاز خٲطرٕہ سرور مکمل طور پأنٹھ شروع کرُن، اتھ بند کرُن، تہٕ پتہٕ پننہٕ سرور سیٹنگز ترتیب دِتھ!
 
-2. ریگمنٹک اختیارات، گیم موڈ، تہٕ ایڈمن آئی ڈیز ایڈجسٹ کرنہٕ خٲطرٕہ 'serverConfig_Core.txt' تبدیل کرُن۔
+2. ریگمنٹک اختیارات، گیم موڈ، تہٕ ایڈمن آئی ڈیز ایڈجسٹ کرنہٕ خٲطرٕہ 'serverconfig_default.txt' تبدیل کرُن۔
 
 3. سرکاری دستاویزات: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ہیٛکہٕ نہٕ "{0}" شٲمل اکھ موضوع تلاش کرتھ۔
@@ -11910,13 +11911,13 @@ Synix چُھ اندراجچ ترمیم یا شروع کرنہٕ برونٛہہ �
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>آرٹیکل</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>اختیارات تہٕ بیرونی سکرپٹس شروع کرُن</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>نہٕ ضروری</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
 
-1. 'Settings.xml' آؤٹ پٹ کرنہٕ خٲطرٕہ اکھ بار سرور شروع کرُن، تہٕ پتہٕ بند کرُن۔
+1. CryoFall خٲطرٕ 64-bit .NET 6 رن ٹائم انسٹال کرُن، اکھ بار سرور شروع کرُن تہٕ پتہٕ بند کرُن۔
 
-2. گیم سرور قواعد تہٕ حفاظتی اقدار تخصیص کرنہٕ خٲطرٕ XML دستاویزچ ترمیم۔
+2. سرور تہٕ امک آپریٹرز ترتیب دینہٕ خٲطرٕہ 'Data\SettingsServer.xml' ترمیم۔
 
-3. سرکٲری دستاویزات: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. سرکٲری دستاویزات: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix موٹر سٕتۍ رپورٹ کرنہٕ آمُت موجودہ حالت</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
 
@@ -12133,11 +12134,11 @@ Modrinth ڈاؤن لوڈ چِھ ہیش چیک کرنہٕ یوان۔ سپورٹ �
 تشخیصہٕ چُھ عام Java، میموری، انحصار، پورٹ، دنیا، تہٕ ٹِک ٹائم مسائلن خٲطرٕ حالیہ لاگ تہٕ حادثاتی رپورٹن ہنز کٲم کران۔ کُنہٕ پتہ لگان نمونہٕ چُھ نہٕ سرور صحت مندچ ثبوت۔ کارکردگی چِھ وسائلک مانیٹر کھلوان۔ CPU تہٕ RAM پیمائش چھ نہٕ گیم ٹِک پروفائلنگُک متبادل۔
 
 شیڈولز چُھ Synix ہنز موجود ری اسٹارٹ تہٕ مینٹیننس سیٹنگز کھولان۔ مطلوبہٕ دن، وقت، پلیئر-انتظار سلوک، بیک اپ، تہٕ اپ ڈیٹ اختیاراتچ انتخاب، تہٕ پتہٕ ریویو تہٕ محفوظ۔ ورک اسپیس چُھ نہٕ دوٚیم شیڈولر بناوان یا پننہٕ شیڈول خود بخود تبدیل کران۔</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
 
-1. 'ServerConfig.json' پٲدٕ کرنہٕ خٲطرٕہ اکھ بار سرور چُھ چِھ چُھ پَد کران، تہٕ پتہٕ چُھ اتھ بند کران۔
+1. 'SFS2X\config\server.xml' منٛز TCP تہٕ UDP بندرگاہن چیک کرُن۔
 
-2. کلین قواعد تہٕ جزیرٕچ اقسامچ وضاحت کرنہٕ خٲطرٕ JSON فائلس اپ ڈیٹ۔
+2. Synix چُھ بٹنڈ Java سرور 'SFS2X\oor-server.bat' پیٹھ شروع کران۔
 
 3. سرکٲری دستاویزات: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hyper-V یا ہارڈ ویئر ورچوئلائزیشن کہِ ضرورتہٕ س
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>اتھ سرور ورژن خٲطرٕہ چُھ متوازن Metamod:Source تہٕ SourceMod بلڈچ ضرورت۔ مرتب کرنہٕ آمت .smx پلگ ان چِھ ہم آہنگی/ایڈونز/سورس موڈ/پلگینس منٛز گژھان۔ ترجمہٕ، گیمڈاٹا تہٕ توسیعہٕ چِھ یمن سۭتۍ ملحقہ فولڈرن ہنٛز دستاویزی فولڈر برقرار تھاوان۔</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader سرور ماڈل</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>ڈویلپر چُھ ملٹی پلیئر ماڈ سپورٹ تہٕ ماڈ مینیجر ہنٛز دستاویزات۔ Build 41 تہٕ Build 42 mods چِھ متبادل نہٕ۔ ماڈ شناخت کنندگان، انحصارات، لوڈ آرڈر تہٕ وقف شدہ سرور ترتیب چُھ انسٹال شدہ بلڈس سۭتۍ ملان۔ غیر مستحکم تعمیراتی انتباہاتک جائزہٕ تہٕ تبدیلیہٕ برونٹھ دنیاہس پیٹھ بیک اپ۔</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>اہم سیٹ اپچ ضرورت:
 
 1. ساروی کھوتہٕ گوڑنک آغاز خٲطرٕہ سرور مکمل طور پأنٹھ شروع کرُن، اتھ بند کرُن، تہٕ پتہٕ پننہٕ سرور سیٹنگز ترتیب دِتھ!
 
-2. "Game.ini" تبدیل کرنہٕ خٲطرٕہ سیکٹر قواعد مرتب کرنہٕ تہٕ محفوظ رسائی کنٹرول۔
+2. ہوسٹنگ برونٹھ 'DedicatedServerConfig.cfg'چ جانچ تہٕ ڈیفالٹ پاس ورڈ تبدیل۔
 
 3. سرکاری دستاویزات: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>سرور ماڈ پیکیجز</value></data>
@@ -14401,4 +14402,92 @@ Synix اوپن یا کم از کم رکھیں۔ اکھ خاموش کنیکشن �
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>ریموٹ رسائی جوڑٕ چُھ نہٕ منتقل گژھان۔ اگر تم ریموٹ رسائی استعمال کران، Synix بحال کرنہٕ پتہٕ manager.synix.info پیٹھ پننہٕ اکاؤنٹس سۭتۍ نٔو کمپیوٹر جوڑ۔</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>امہ ورژن خٲطرٕہ چُھ سرور ماڈلن خٲطرٕہ سپورٹ نہٕ تصدیق آمت کرنہٕ۔ اکھ فولڈر منتخب کرنہٕ برونٹھ ماڈل مصنفن وقف سرور ہدایاتچ جانچ پڑتال۔</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound خٲطرٕ موڈ پیکیج</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>مُتٲمی .pak فائلہٕ دِنہٕ براہ راست وقف سرور کہِ mods فولڈرس منز۔ منفرد فائلن ہنٛد ناو استعمال کٔرِتھ تہٕ سرور تہٕ پلیئرن مطابقت پذیر ورژن پیٹھ تھونہٕ۔</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod تہٕ CounterStrikeSharp کہِ تحت game/csgo/addons کہِ ہم آہنگ بلڈز انسٹال کٔرِتھ۔ انحصار تہٕ سرور ری اسٹارٹس خٲطرٕ پلگ ان مصنفن ہینز ہدایاتچ پیروی کریں۔</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>سرور ترمیم پیک</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir سۭتۍ پیکیج فولڈرن ہٕنٛدس ماڈرن ڈائرکٹری ہٕنٛز انتخاب کرُن تہٕ پیکیج مینفیس IDs --enable-mods پیٹھ منتقل کرُن۔ پیکیج چُھ فعال کرنہٕ برونٹھ محفوظ شدہ مطابقتچ جانچ۔</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ٹول چُھ براہ راست AceSquaredDedicated.exe شروع کران۔ کنکشن شٲمل کرنہٕ برونٹھ چُھ سرورٕچ اپنی ترتیبات چیک کران۔</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>گوڑنک لانچ چُھ Server Config.ini بناوان۔ ریلے تبدیل کرنہٕ خٲطرٕہ سرور روکو تہٕ وہاں رسائی ترتیبات۔ پننہِ شٲمل کوڈ خٲطرٕہ کنسولچ جانچ کٔرِتھ۔</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>شروع گژھنہٕ برونٹھ فراہم کرنہٕ آمت StartServer.bat تہٕ پننہٕ سرور سیٹنگزچ جانچ کرُن۔ لانچر چُھ ناشر سٕنز آن لائن سروس سیٹنگز لوڈ کران۔</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Assetto Corsa EVO چ مالک چُھ۔ ٹریک، کار، نیٹ ورک سیٹنگز تہٕ سیشن قواعد منتخب کرنہٕ خٲطرٕہ فراہم کرنہٕ آمت سرور لانچر استعمال کٔرِتھ۔ لانچرس منٛز شروع تہٕ بند سیشن۔</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>ریویو AstroColony\Saved\Config\WindowsServer\ServerSettings.ini ہوسٹنگ برونٹھ پاس ورڈ، صلاحیت تہٕ ایڈمنسٹریٹر Steam ID ترتیب دوان۔</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>شروع گژھنہٕ برونٹھ چُھ سرور فائلن سٕتۍ شٲمل ڈس کلیمرٕچ کتھ۔ کھلاڑین دعوت دنہٕ برونٹھ سرور سیٹنگزچ جانچ تہٕ مقام محفوظ کٔرو۔</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>رسائی تہٕ نیٹ ورکنگ کنٹرول کرنہٕ خٲطرٕہ مخصوص سرورٕچ اپنی ترتیبات استعمال کٔرِتھ۔ کنکشنچ تفصیلات خٲطرٕہ کنسولچ جانچ کٔرِتھ۔</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>سرورک ناو تہٕ وضاحت خٲطرٕہ Birthright\Saved\Config\WindowsServer\Game.ini چ جانچ کٔرو۔ سرور چُھ پننہٕ نیٹ ورک سیٹنگز سنٛد انتظام کران۔</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>گوڑنک آغاز پتہٕ، سرور بند کرُن۔ BRICK_2\Saved\BrickServer.json منٛز ایڈمنسٹریٹرز تہٕ عالمی ترتیبات ترتیب دینہٕ۔ SERVER_SETTINGS.txt ہٕ فولڈرس منز ہیکو بییہٕ کتھ کرنہٕ۔</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>پننہٕ Brickadia اکاؤنٹس منٛز اکھ وقف سرور ہوسٹنگ ٹوکن بناونہٕ۔ اتھ پرائیویٹ رکھ تہٕ ہر مثالس خٲطرٕہ الگ الگ ٹوکن استعمال کٔرِتھ۔</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini پیٹھہٕ CURE2\Saved\Config\WindowsServer\ServerSettings.ini تام کاپی، اگر یہٕ گوڈنٕکہٕ نہٕ موجود۔ نقشٕچ گردش، بوٹس تہٕ خودکار اپ ڈیٹس ہینز جانچ۔</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>اتھ پروفائلس منٛز چُھ اکھ عوٲمی CS2 سرور۔ مکمل App 730 ڈاؤن لوڈ کرنہٕ خٲطرٕہ جگہ فراہم کٔرو تہٕ اتھ مثالس خٲطرٕہ اکھ الگ Steam Game Server Login Token تخلیق کٔرو۔ ٹوکن پرائیویٹ رکھ۔</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall منٛز مطلوب 64-bit .NET 6 رن ٹائم انسٹال کرُن۔ Data\SettingsServer.xml گوڑنک لانچ پتہٕ ترتیب۔</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js انسٹال کرُن تہٕ لانچ کرنہٕ برونٹھ فراہم کرنہٕ آمت start.bat چ جانچ کرُن۔ یہٕ چُھ npm install پتہٕ npm start پتہٕ چُھ۔ تہٕ نِشہٕ پیٹھ چُھ اکھ کمانڈ ونڈو کھلاونہٕ یوان۔ ہوسٹنگ کرنہٕ برونٹھ settings.json ترتیب دوان۔</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>کھلاڑین دعوت دنہٕ برونٹھ وقف سرور ترتیبچ جانچ۔ ڈیفالٹ کنکشن چُھ UDP 7777 تہٕ 7778 استعمال کران۔</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ہوسٹنگ کرنہٕ برونٹھ سرور ID، علاقہٕ تہٕ محفوظ کردہ ترتیباتچ جانچ کریں۔ اگر تم متعدد مثالن ہوسٹ کرو تو سرور ID تبدیل۔</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>فراہم کرنہٕ آمُت Start Dedicated Server.bat چ جانچ کرُن تہٕ استعمال کرنہٕ برونٛہہ امچ لانچنگ ترتیبات ترتیب۔ Synix ہٕنٛدس شروع کرنٕچ دلیلس منٛز آن لائن سروس کریڈینٹیلز نہٕ دِنہٕ۔</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt چ جائزہٕ تہٕ فراہم کرنہٕ آمت مثالہٕ استعمال کرِتھ سرورچ ترتیب۔ گیم چُھ پننِس نیٹ ورک سیٹنگز سنٛد انتظام کران۔</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix چُھ ServerData منٛز Synix دنیا استعمال کران۔ ServerData\appsettings.json تہٕ ServerData\Worlds\Synix منٛز دُنیا ہنٛز ترتیباتچ جانچ کرُن، پلیئرن خٲطرٕہ سرور کھولنہٕ برونٛہہ۔</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md منٛز بیان کرنہٕ آمت سرور ترتیبات تہٕ بلٹ ان اسٹیٹس API چ جانچ۔ حالتٕک اختتام پوائنٹ چُھ ڈیفالٹ طورس پیٹھ پورٹ 3000 استعمال کران۔</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix چُھ مخصوص GrappleServer کوٛر لاگنگ فعال کرتھ شروع کران۔ رسائی تہٕ نیٹ ورکنگ خٲطرٕہ امک سرور سیٹنگز استعمال کٔرِتھ۔</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam پری سیٹ چُھ Dropzone پیٹھ Wetlands پیٹھ شروع کران۔ گیم موڈ، بوٹ گنتی تہٕ میچ سیٹنگزچ جانچ کرنہٕ خٲطرٕہ فراہم کرنہٕ آمت سرور دستاویزاتک استعمال۔</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>شروع گژھنہٕ برونٹھ ServerConfig.ini ہٕنٛز جانچ کرُن۔ Synix چُھ فراہم کرنہٕ آمت ترتیبس سۭتۍ مخصوص ServerMap لانچ کران۔</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>گیم، Steam تہٕ استفسار بندرگاہن خٲطرٕہ Configs\server.example.ini استعمال کٔر حوالہٕ۔ ہوسٹنگ برونٹھ پننہٕ سرور سیٹنگز چِھ ترمیم کران۔</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>گوڑنک لانچ چُھ server.yaml بناوان۔ فائلچ ترمیم کرنہٕ برونٹھ سرور روکو۔ server.example.yaml کِس حوالہٕ کِس طورس پیٹھ استعمال کٔرِتھ تہٕ رسٲئی ہند پابندین تہٕ نیٹ ورک سیٹنگن ہٕنٛز جانچ کٔرٕتھ۔</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Gang Beasts چ مالک چُھ۔ ہوسٹنگ برونٹھ فراہم کرنہٕ آمت سرور لفافہٕ منٛز ناو، پورٹ، پاس ورڈ تہٕ عوٲمی نمائشچ جانچ پڑتال۔</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>یِہ پروفائل چُھ zamnhlmp ماڈس سٕتۍ بٹنڈ GoldSrc سرور شروع کران۔ ہوسٹنگ برونٹھ ماڈ سیٹنگز تہٕ انسٹال شدہ نقشہٕ چیک کریں۔</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Industrial Legion چ مالک چُھ۔ Synix چُھ Warfare4Server پیٹھ Steam لاگ آپشن سۭتۍ شروع گژھان۔ رسائی تہٕ نیٹ ورکنگ ترتیب دینہٕ خٲطرٕ وقف سرور ترتیباتک استعمال۔</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>اکھ بار شروع، سرور بند، تہٕ InfiniteRails_Data\config.txt ترمیم۔ اکھ خالی whitelist.txt چُھ کُنہٕ تہٕ شخصس شٲمل گژھنک اجازت دِوان۔</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>یہٕ چُھ EpicCity نقشہٕ شروع کران۔ سُہٕ سُند سرور شیئر کرنہٕ برونٹھ سُہِ سن پورٹ، پلیئر لمیٹ تہٕ سرورُک ناوُک جائزہٕ کٔرِتھ۔</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>بٹنڈ سرور مینیجر یا سرور s --init-config آپشنس سۭتۍ server-config.json تخلیق کریں۔ شروع کرنہٕ برونٹھ ترتیبچ جانچ کرُن۔ سٹارٹ اپ دلیلن منٛز ڈائرکٹری سروس کریڈینٹیلز نہٕ دِنہٕ۔</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions منٛز انسٹالیشن گائیڈچ پیروی کٔرو تہٕ ہوسٹنگ برونٹھ JsonData\ServerInfo.json چ جانچ کٔرو۔ Windows بلڈس خٲطرٕ .NET تقاضہٕ چُھ چیک کران۔</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>ریویو KoA\Saved\Config\WindowsServer\GameExample.ini ہوسٹنگ برونٹھ سیشنُک نام، نام تہٕ نجی پاس ورڈ Game.ini منٛز محفوظ کٔرِتھ۔</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Legends of Aria Eternal چ مالک چُھ۔ وقف سرور لانچرس منٛز پننہٕ شیڈچ ترتیب دیُت۔ لانچر استعمال کٔرِتھ شِرک شروع تہٕ بند۔</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg یا server.drift-example.cfg پیٹھ server.cfg پیٹھ کاپی کرتھ تہٕ شروع کرنہٕ برونٹھ ترمیم کرتھ۔ سرور چُھ Steam ریلے استعمال کران۔ پورٹ فارورڈنگ چُھ نہٕ ضروری۔</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>فراہم کرنہٕ آمت DeathMatch پری سیٹ چِھ DM-Mars تہٕ DedicatedServer2 ترتیب ڈائرکٹری استعمال کران۔ شروع گژھنہٕ برونٹھ Steam تہٕ گیم پورٹس چیک کرُن۔</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>اتھ پروفائلس منٛز چُھ انٹرایکٹو موڈچ ضرورت۔ انٹرایکٹو موڈس منٛز DirectPlay تہٕ ایکہِ بار AllSrv رجسٹریشن خٲطرٕہ README_SERVER.txt پیٹھ عمل کٔرو۔ ساروی کھوتہٕ گوڑنک Allegiance Windows سروس بند۔ Synix چُھنہٕ خدمتچ تنصیب یا انتظام کران۔</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>یہٕ چُھ Mansion پیٹھ 4v4 Hunt پری سیٹ شروع کران۔ علاقہٕ تہٕ گیم قواعدس فراہم کرنہٕ آمت start_server.bat س خلاف جانچ کرتھ ییلہٕ لانچنگ اختیارات تبدیل کرنہٕ۔</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>ہیڈ لیس سرور چُھ ڈیفالٹ طور پٲنٹھ فراہم کرنہٕ آمت Dedicated Server.bat پیٹھ پورٹ استعمال کران۔ ہوسٹنگ برونٹھ سرور سیٹنگز چیک کرُن۔</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix چُھ الفا ڈاؤن لوڈس منٛز Windows سرور ایگزیکٹو استعمال کران۔ ہوسٹنگ برونٹھ سرور آؤٹ پٹچ جانچ تہٕ کُنہٕ مطلوبہ بیک اینڈ سیٹ اپ مکمل۔</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Operation Valor چ مالک چُھ۔ فراہم کرنہٕ آمت ترتیباتس سٕتۍ سرورچ ترتیب۔ کھلاڑیو کنکشنچ اجازت دینہٕ برونٹھ منتخب گیم موڈ تہٕ نیٹ ورک سیٹنگز چیک کرُن۔</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>ریویو SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini سپورٹ شدہ ترتیبات خٲطرٕہ، Outerstellar_ServerOverrides_Help.txt پیٚٹھ کَرنہٕ۔</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Over The Top: WWI چ مالک چُھ۔ سرور فائلن منٛز ServerInfo.ini تہٕ ServerConfiguration.ini چ جانچ کرُن۔ شروع گژھنہٕ برونٹھ نیٹ ورک سیٹنگز ترتیب تہٕ اتھ پیٹھ رسائی۔</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Past Fate چ مالک چُھ۔ ہوسٹنگ کرنہٕ برونٹھ وقف سرور ترتیبات تہٕ نیٹ ورک ترتیبچ جانچ پڑتال۔ Windows لانچ کمانڈ چُھ Steam سرور ٹولس پیٹھہٕ یوان۔</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix چُھ StartServer.bat منٛز ناو آمُت Windows بائنری لانچ کران۔ گوڑنک رن پتہٕ RemSurvival\Saved\Config\WindowsServer چ جانچ۔</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Renown_Combat\Saved\Config\WindowsServer\Engine.ini تیار کٔرِو پبلیشر س وقف سرور EpicOnlineServices ترتیباتن سۭتۍ گوڑنک۔ تمن اقدارن پرائیویٹ رکھ۔ علیحدہ مشعل تہٕ RCON بندرگاہن پیٹھ چِھ چیک کرنہٕ یوان۔</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 رن ٹائم انسٹال کٔرِتھ۔ config.json منٛز، AutoStartWorldName چُھ موجودٕ دنیاہس منٛز سیٹ کرنہٕ یا AutoCreateAndLoadWorld ترتیب دینہٕ۔ دُنیا بدلنہٕ برونٹھ بیک اپ رکھہٕ۔</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix چُھ ہیڈلیس سرور شروع کران۔ پننہٕ پتہٕ شیئر کرنہٕ برونٹھ گیم سیٹنگزچ جانچ۔</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>سیشن ترتیب دینہٕ تہٕ سرور شروع کرنہٕ خٲطرٕہ فراہم کرنہٕ آمت سرور لانچر استعمال کٔرِتھ۔ لانچرس منٛز سیشن بند کرُن، تمہٕ پتہٕ بند کرُون۔</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>شروع گژھنہٕ برونٹھ server.cfg ترمیم۔ سرور حدودن خٲطرٕ Readme-Server.txt تہٕ گیم سیٹنگن خٲطرٕہ ServerConfig تحت فائلن ہنٛز جانچ۔</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>ہوسٹنگ کرنہٕ برونٹھ SERVER_HOSTING_AGREEMENT.txt پیٹھ کتھ کرنہٕ۔ وقف شدہ سرور چُھ بیس گیم Steam ID استعمال کران ییلہٕ یہ شروع گژھان چُھ۔</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix چُھ براہ راست dedicated_server.exe شروع کران۔ کنکشنچ تفصیلات شیئر کرنہٕ برونٹھ چُھ سرور کنسول تہٕ گیم سیٹنگز چیک کران۔</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>سرور چُھ کمیونٹی موڈس منٛز شروع گژھان۔ سیشن خٲطرٕ game_server_config JSON فائلن Bin.Release.Dedicated منٛز نظر ثانی کٔرِتھ یُس تم چِھ چُھ پننِس منصوبس پیٹھ عمل کرُن۔</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>ساروی کھوتہٕ گوڑنک لانچ پتہٕ سرور ترتیبچ جانچ تہٕ مقام محفوظ۔ بیرونی محفوظ ڈیٹا الگ تھلگ بیک اپ اگر یہ تنصیب ڈائرکٹری کہِ باہر چُھ۔</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>میزبانی کرنہٕ برونٹھ شٲمل serverconfig.txt ہٕنٛز جانچ کرُن۔ گیم، فائل ٹرانسفر تہٕ اتھ فائلس منٛز Steam استفسار پورٹس چیک۔</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>گوڑنک آغاز چُھ Configs\WorldConfig.ini بناوان۔ شروع گژھن تام انتظار، سرور بند کرُن، تہٕ ہوسٹنگ کرنہٕ برونٹھ اَتھ فائلس ترمیم کرُن۔</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Starbound چ مالک چُھ۔ اکھ بار شروع، رک، تہٕ پتہٕ storage\starbound_server.config ہٕنٛز نظر ثانی۔ سرور شٲمل کرنہٕ برونٹھ رسائی ہنٛز پابندیاں تہٕ پلیئر اکاؤنٹس وہاں ترتیب دِتھ۔</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste چُھ گوڑنک آغازس پیٹھ ڈیفالٹ دنیا بناوان۔ سرور کنسولہٕ سٕتۍ منسلک سرٹیفکیٹس سٕتۍ کنکشن لنکُک استعمال کٔرِتھ۔ مقٲمی صارفین ہیکن کنکشن پاس ورڈ وچھتھ اگر تم یہٕ اسٹارٹ اپ کے اختیاراتس منٛز شٲمل کرتھ۔</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>سرور موڈ تہٕ گیم موڈ خٲطرٕہ فراہم کرنہٕ آمت launch.bat پرامپٹس۔ سرور ونڈوزس منٛز دۄنوٕیو پراکٹس مکمل کٔرِتھ۔ سرور چُھ نیران پتہٕ یہٕ ونڈو بند۔</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build منٛز options.ini چ جانچ۔ فراہم کرنہٕ آمُت سرور چُھ TCP پورٹ 58778 پیٹھ سننے یوان۔ صرف قابلِ اعتماد کھلاڑیو سٕتۍ رابطٕچ تفصیلات شیئر۔</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>شروع گژھنہٕ برونٹھ settings.json منٛز دنیاہک ترتیباتچ جانچ۔ Synix چُھ انسٹال شدہ دنیا کیٛن ترتیباتن برقرار تھاوان ییلہٕ تم سرورک نام، پاس ورڈ، پورٹ یا پلیئر کیٛن حدن تبدیل کران۔</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>فراہم کرنہٕ آمت سرور ٹولز استعمال کرِتھ زون ترتیب دِتھ۔ زون تقسیم کرنہٕ برونٹھ رسائی ہنٛز ترتیبات تہٕ نیٹ ورکچ ضروریاتچ جانچ پڑتال۔</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>اکھ بار شروع کرُن، تہٕ پتہٕ رکُن۔ Saved\Config\WindowsServer\Game.ini تیار کرنہٕ خٲطرٕ SNM2020\Content\Docs\Dedicated-Server-README.txt پتہٕ عمل کٔرو۔ مالک Steam ID سیٹ کرٕنۍ تہٕ اکھ اجازت شدہ سرور نام استعمال کرٕنۍ۔</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ہوسٹنگ کرنہٕ برونٹھ dedicated_server_config.json منٛز محفوظ سلاٹ تہٕ نقشہٕ منتخب کٔرِتھ۔ dedicated_server_attributes.txt منٛز بیک اپ تہٕ سیارٕچ ترتیباتچ جانچ کرُن۔</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>گوڑنک آغاز پتہٕ چِھ سرور سیٹنگز تہٕ روٹچ جانچ کران۔ Steam ٹول چُھ TheBus\Binaries\Win64 تحت Windows سرور شروع کران۔</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>ڈیفالٹ بصیرت چِھ LAN۔ گوڑنک لانچ پتہٕ server.cfg چ جانچ کرُن تہٕ انٹرنیٹ پلیئرن ہنٛز اجازت دینہٕ برونٹھ پاس ورڈ ترتیب دوان۔</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows لانچرس منٛز چھ PowerShell ہنز ضرورت۔ ہوسٹنگ برونٹھ README.en.md چ جانچ تہٕ ماحولچ ترتیب۔ example.env فائل چِھ صرف اکھ حوالہٕ۔</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix چُھ Steam سرور تہٕ لاگ آپشنن سۭتۍ وقف سرور شروع کران۔ پننہٕ کنکشنچ تفصیلات خٲطرٕہ چُھ سرور لاگچ جانچ کران۔</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix چُھ کنسول موڈس منٛز بٹنڈ TTT موڈ شروع کران۔ ہوسٹنگ برونٹھ ttt\server.cfg تہٕ نقشہٕچ گردشچ جانچ۔</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ہوسٹنگ کرنہٕ برونٹھ README_server.txt چ جانچ کٔرِتھ۔ سوال پورٹ = گیم پورٹ + 1. پرتھ صورتہٕ خٲطرٕہ دۄشوے آزاد۔</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Steam س پیٹھ سائن ان کرُن اکھ اکاؤنٹ یُس Ultimate Poker چ مالک چُھ۔ UP Server منٛز پننہٕ ٹیبل تہٕ رسائی سیٹنگز ترتیب دوان۔ کھلاڑین دعوت دینہٕ برونٹھ چُھ پننہٕ کھڑکی منٛز کنکشنچ تفصیلات تصدیق کران۔</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>دوبارہ شروع کرنہٕ پتہٕ ہیکو بیک اپ راستہ تہٕ سناریو برقرار تھونہٕ۔ Steam ہٕنٛدۍ دوبارہ تقسیم کرنہٕ خٲطرٕہ فراہم کرنہٕ آمت README ضروریاتچ جانچ پڑتال۔ گیم ٹریفک چُھ Steam ریلے استعمال کران۔</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>گوڑنک لانچ پتہٕ سرور لاگ تہٕ گیم سیٹنگزچ جانچ۔ گیم س سرور فائلن منٛز رسائی ترتیب دیں۔</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>اتھ پروفائلس منٛز چُھ وقف سرور ٹولس پیٹھہٕ Windows Vengeance Reboot ایگزیکٹیبل استعمال گژھان۔ ہوسٹنگ کرنہٕ برونٹھ سرور سیٹنگزچ جانچ۔</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>ہوسٹنگ کرنہٕ برونٹھ playlist.txt ہٕنٛز ترمیم تہٕ manual.txt ہٕنٛز نظر ثانی۔ ڈیفالٹ Steam لانچ پری سیٹ چُھ بوٹس فعال کران۔</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>انسٹال serverprefs فائلن ہٕنٛز نظر ثانی کرُن تہٕ سرور کنسولس منٛز دنیاہک انتخاب کرُن۔ پتہٕ شروع کرنہٕ خٲطرٕہ ہیکو بیک وقت سرور ترجیحات استعمال کٔرتھ۔</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix منٛز شروع کرنہٕ برونٹھ وقف سرور ترتیب دینہٕ خٲطرٕہ فراہم کردہ WildOmissionServerConfigurator.exe استعمال کٔرِتھ۔</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>کُنہٕ دنیاہٕ ہنز انتخاب تہٕ ترتیب دِنہٕ خٲطرٕہ وقف سرور ونڈو استعمال کٔرِتھ۔ شٲمل کرنہٕ برونٹھ چُھ منتخب دنیاہک نیٹ ورک سیٹنگز تصدیق کران۔</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>پننہٕ کنکشنچ تفصیلات شٲمل کرنہٕ برونٹھ Zector7Server ہس منٛز فراہم کرنہٕ آمت ترتیبات تہٕ رسائی ہنٛد اختیاراتچ جانچ پڑتال۔</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>یہٕ چُھ GoldSrc ایڈیشن۔ zp\maps تحت نصب کرنہٕ آمت نقشہٕ استعمال کرنہٕ تہٕ شروع کرنہٕ برونٹھ zp\server.cfg چ جانچ کرُن۔</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ریویو ZSGO\Content\DedicatedServer\ServerConfig.json گیم تہٕ Steam سوال پورٹس خٲطرٕ مختلف اقدار استعمال کٔرِتھ۔</value></data>
 </root>

@@ -6034,6 +6034,7 @@ Vabastage ruum või valige teine salvestamiskoht, seejärel proovige uuesti.</va
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam sisselogimine tühistati, lükati tagasi või autenditud installi ei õnnestunud kontrollida.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Logige Steami sisse kontoga, millel on {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Viga: AppID ei leitud, tellimus puudub või SteamCMD teatas rikkest.</value>
   </data>
@@ -12334,15 +12335,13 @@ Kontrollige väljaannet, mängu/laaduri versioone, vajalikke mode ja valitud ver
   <data name="Content.1927986C553E58025303" xml:space="preserve">
     <value>Game.mods GUID kirjete kasutamine serveris JSON. Kohalik -addons/-addonsDir testimine on eraldi hostimisrežiim, mitte Steam Workshop ID installatsioon.</value>
   </data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve">
-    <value>NÕUTAV KRIITILINE KOOSSEIS:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>NÕUTAV KRIITILINE KOOSSEIS:
 
 1. Käivita server täielikult esialgseks käivitamiseks, lülita see välja ja seadista seejärel serveri seadistused!
 
-2. Muuda 'serverConfig_Core.txt', et kohandada režiimi võtmeid, mängurežiime ja administraatori ID- d.
+2. Muuda 'serverconfig_default.txt', et kohandada režiimi võtmeid, mängurežiime ja administraatori ID- d.
 
-3. Ametlik dokumentatsioon: https://holdfastgame.com/</value>
-  </data>
+3. Ametlik dokumentatsioon: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve">
     <value>Synix ei suutnud leida teemat, mis sisaldaks "{0}".
 
@@ -12360,15 +12359,13 @@ Proovige lühemat fraasi või otsige seotud terminit, nagu Satisfactory, token, 
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve">
     <value>Ei ole nõutav</value>
   </data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve">
-    <value>NÕUTAV KRIITILINE KOOSSEIS:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>NÕUTAV KRIITILINE KOOSSEIS:
 
-1. Initsialiseeri server üks kord väljundiks 'Settings.xml' ja lülita see välja.
+1. Installeeri 64-bit .NET 6 jooksjaeg CryoFall, käivita server üks kord, siis lülita see välja.
 
-2. Muuda XML dokumenti mänguserveri reeglite ja kaitseväärtuste kohandamiseks.
+2. "Data\SettingsServer.xml" kohandada server ja selle operaatorid.
 
-3. Ametlik dokumentatsioon: https://cryofall.wiki.gg/wiki/Dedicated_Server</value>
-  </data>
+3. Ametlik dokumentatsioon: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve">
     <value>Synix mootori esitatud praegune olek</value>
   </data>
@@ -12695,15 +12692,13 @@ Diagnostika loeb hiljutiste logide ja krahhiaruannete lõppe, otsides tavalisi J
 
 Ajakavad avab Synixi olemasolevad taaskäivituse ja hoolduse seaded. Vali soovitud päevad, kellaaeg, mängijate ootamise käitumine ning varundamise ja uuendamise valikud, seejärel vaata need üle ja salvesta. Tööruum ei loo teist ajastajat ega muuda ajakava automaatselt.</value>
   </data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve">
-    <value>NÕUTAV KRIITILINE KOOSSEIS:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>NÕUTAV KRIITILINE KOOSSEIS:
 
-1. Käivita server üks kord 'ServerConfig.json' genereerimiseks, seejärel lülita see välja.
+1. Kontrollige punktid TCP ja UDP "SFS2X\config\server.xml".
 
-2. Uuenda JSON faili, et määrata klanni reeglid ja saaretüübid.
+2. Synix alustab pakendatud Java-serveri läbi "SFS2X\oor-server.bat".
 
-3. Ametlik dokumentatsioon: https://outreachgame.com/</value>
-  </data>
+3. Ametlik dokumentatsioon: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve">
     <value>RCON</value>
   </data>
@@ -13641,15 +13636,13 @@ Hoidke kõik võrgutestid kitsalt mängu tegelikule pordile ja protokollile. Är
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve">
     <value>Arendaja dokumenteerib multiplayer mod toetust ja mod manager. Ehita 41 ja Ehita 42 Mods ei ole vahetatavad; Mod identifikaatorid, sõltuvused, koormusjärjestus ja spetsiaalne-server seadistamine peavad vastama paigaldatud ehitusele. Vaadake üle ebastabiilselt ehitatud hoiatused ja varundage maailm enne muutusi.</value>
   </data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve">
-    <value>NÕUTAV KRIITILINE KOOSSEIS:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>NÕUTAV KRIITILINE KOOSSEIS:
 
 1. Käivita server täielikult esialgseks käivitamiseks, lülita see välja ja seadista seejärel serveri seadistused!
 
-2. Muuta 'Game.ini' sektorireeglite ja turvaliste juurdepääsukontrollide seadistamiseks.
+2. Vaatame "DedicatedServerConfig.cfg" ja muutke enne hostimist eelmine parool.
 
-3. Ametlik dokumentatsioon: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value>
-  </data>
+3. Ametlik dokumentatsioon: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve">
     <value>Serverimod paketid</value>
   </data>
@@ -16021,4 +16014,92 @@ Kinnita ainult siis, kui see on sinu kasutajanimi.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Kaugjuurdepääsu sidumist ei kanta üle. Kui kasutate kaugjuurdepääsu, siduge uus arvuti pärast Synixi taastamist oma kontoga aadressil manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Selle versiooni jaoks ei ole serverimodide toetust kinnitatud. Kontrollige mod autor s pühendatud server juhiseid enne lahti valimist.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod pakendid Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Pane sobivad .pak failid otse pühendatud serveri mods kaudisse. Kasutage ainulaadseid failinimiid ja hoidke server ja mängijad ühilduvates versioonides.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installeerima Metamod ja CounterStrikeSharp kompatibilsed konstruktsioonid game/csgo/addons alla. Järgige plugin'i autori juhiseid sõltuvusteks ja serverit uuesti alustada.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Serveri muutmise pakendid</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Võtke --mods-dir-ga pakendipakendi põhiline direktorium ja ületage pakendi manifesti ID-d --enable-mods-le. Enne pakendamise aktiveerimist vaadake kokkuhoiu kokkusobivuse üle.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam tööriist algab otse AceSquaredDedicated.exe. Kontrollige enne ühendust jagamist server de enda seadmeid.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Esimene laskmine loob Server Config.ini. Peata server, et ta saaks sinna ligi pääseda. Vaata konsolist, kas sa saad koodi.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Vaatame enne alustamist pakutud StartServer.bat ja teie serveri seadistusi. Launcher laadib väljaandja online-teenuse seadistused.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Assetto Corsa EVO. Kasutage pakutud serverilõpetaja, et valida rööv, autod, võrgu seadistused ja istungireeglid. Alustage ja lõpetage istungid launcheris.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ülevaade AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigureerida parool, võimekuse ja administratori Steam IDd enne hooldamist.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Loe enne alustamist serverid failidega kaasatud vastutustundetulekut. Vaatame serveri seadistused ja salvestame asukoht enne mängijate kutsumist.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Kasutage pühendatud serverite seadistusi juurdepääsu ja võrgu reguleerimiseks. Kontrollige konsooli ühenduse üksikasju.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Kontrollige Birthright\Saved\Config\WindowsServer\Game.ini serverit nime ja kirjelduse kohta. Server haldab oma võrgustiku seadistusi.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Pärast esimest algust peatage server ja konfigureerige administratoreid ja maailma seadistusi BRICK_2\Saved\BrickServer.json. Vaadake SERVER_SETTINGS.txt sama juhendis.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Tootada oma Brickadia kontole pühendatud serveride hooldus. Hoia see privaatselt ja kasuta iga juhtumi jaoks eraldi märgist.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Koopia ServerSettingsExample.ini kuni CURE2\Saved\Config\WindowsServer\ServerSettings.ini kui see juba ei ole olemas. Vaadake kaardi pöördumist, robotte ja automaatseid uuendusi.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Selles profiil on avalik CS2 server. Andke ruumi täieliku App 730 alla laadimiseks ja looge selle eseme jaoks eraldi Steam Game Server Login Token. Hoia tunnus privaatselt.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installeerime 64-bit .NET 6 jooksjaeg, mida CryoFall nõuab. Konfigureerige Data\SettingsServer.xml pärast esimest läbitust.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installeerige Node.js ja vaadake enne laekumist tarnitud start.bat läbi. See töötab npm install ja seejärel npm start ja jätab väljapääsu ajal käskuavend lahti. Konfigureerida settings.json enne hooldust.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Kontrollige pühendatud serverite konfiguratsiooni enne mängijate kutsumist. Eeldatud ühendus kasutab UDP 7777 ja 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Vaatame prioriteetide hostingu eest serveritunnistuse, piirkonna ja salvestatud seadmeid. Muuda server ID, kui sa külalised mitmed juhtumid.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Kontrollige tarnitud Start Dedicated Server.bat ja konfigureerige selle startisüsteemid enne kasutamist. Synix algatusargumentidele ei tohi lisada internetiteenuse tunnuseid.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Vaadake duckoleon_content\config\ConfigTemplate.txt ja konfigureerige server esitatud näite abil. Mäng juhib oma võrgustiku seadistusi.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix kasutab Synix maailma ServerData-s. Vaadake ServerData\appsettings.json ja maailma seadistused ServerData\Worlds\Synix enne, kui server avatakse mängijatele.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Vaatame README.md kirjeldatud serveri seadmeid ja sisseehitatud staatust API. Status'i lõpppunkt kasutab standardselt porti 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix alustab pühendatud GrappleServer logging võimaldatud. Kasuta tema serverite seadistusi juurdepääsu ja võrgustiku jaoks.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam eelmääramine algab Dropzone Wetlands-l. Kasutage pakutud serveri dokumentatsiooni, et vaadata mängu režiimi, bottide arvu ja vastavuse seadistusi.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Enne alustamist vaadake ServerConfig.ini läbi. Synix käivitab pühendatud ServerMap-i koos pakutud konfiguratsiooniga.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Kasuta Configs\server.example.ini mängu, Steam ja päringuportide jaoks. Editeerida oma serverisettingid enne hooldamist.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Esimene laskmine loob server.yaml. Peata server enne faili redigeerimist. Kasutage server.example.yaml viiteina ja vaadake läbi juurdepääsupiirangud ja võrgu seadistused.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Gang Beasts. Enne hostimist vaadake tarnitud serveri ümbritses nime, porti, parooli ja avalikkuse nähtavust läbi.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>See profiil alustab GoldSrc serverit zamnhlmp modiga. Kontrollige enne hooldamist mod seadistusi ja paigaldatud kaarte.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Industrial Legion. Synix algab Warfare4Server-ga Steam-ga. Kasutage pühendatud serverite seadistusi juurdepääsu ja võrgude konfigureerimiseks.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Alusta üks kord, peatada server, siis muuta InfiniteRails_Data\config.txt. Puhas whitelist.txt võimaldab kõigile ühineda.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>See alustab EpicCity kaardi. Vaatage oma serverit jagada enne, kui kuulate sadama, mängija piirmäära ja serveri nime.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Loe server-config.json pakendatud serverimeneeri või server s --init-config valikuga. Kontrollige konfiguratsiooni enne alustamist. Ära pane direktoriumiteenuse tunnuseid alustamise argumendidesse.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Järgige Setup Instructions all esitatud paigaldusjuhendit ja vaadake JsonData\ServerInfo.json enne vastuvõtmist. Kontrollige .NET nõuetele Windows ehitamiseks.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ülevaade KoA\Saved\Config\WindowsServer\GameExample.ini. Asetage istungi nimi, salvestage nimi ja salasõnad Game.ini enne hostimist.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Legends of Aria Eternal. Konfigureerige oma shard pühendatud server launcher. Kasuta laskja, et alustada ja peatada lõhke.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopeeri server.rp-example.cfg või server.drift-example.cfg server.cfg ja redigeerige seda enne alustamist. Server kasutab Steam rellit.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Pakutud DeathMatch eelmäärus kasutab DM-Mars ja DedicatedServer2 konfiguratsiooni direktoriumi. Vaatame Steam-d ja mänguportid enne alustamist.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>See profiil nõuab interaktiivset moodi. Järgige README_SERVER.txt kohta DirectPlay ja ühekordselt AllSrv registreerimist interaktiivses režiimis. Lõpeta kõigepealt Allegiance Windows teenindamine. Synix ei paigalda ega halda teenust.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>See alustab 4v4 Hunt eelmääratust Mansion-l. Vaadake välja piirkonna ja mängu reeglid tarnitud start_server.bat suhtes, kui muudate laskmise võimalusi.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Peavaba server kasutab standardselt Dedicated Server.bat portit. Vaatame prioriteetide serverisettingud enne hooldamist.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix kasutab Windows serverit alfa alla laadimisel. Vaadake serverite väljund ja täida kõik vajalikud tagumäärade seadistused enne hooldamist.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Operation Valor. Konfigureerige server selle esitatud seadete kaudu. Kontrollige valitud mängu režiim ja võrgustiku seadistused, enne kui lubate mängijatel ühendada.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ülevaade SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Kasutavate seadmete kohta vt Outerstellar_ServerOverrides_Help.txt.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Over The Top: WWI. Vaadake ServerInfo.ini ja ServerConfiguration.ini serverid failides. Konfigureerige võrgu seadistused ja kasutage neid enne alustamist.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Past Fate. Kontrollige prioriteeritud serverite seadistused ja võrgustiku konfiguratsioon enne hooldamist. Windows startkomand tuleb Steam-serveri tööriistist.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix käivitab Windows binäri, mille nimi on StartServer.bat. Vaadake RemSurvival\Saved\Config\WindowsServer pärast esimest jooksmist.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Valmistage Renown_Combat\Saved\Config\WindowsServer\Engine.ini väljaandja pühendatud serveri EpicOnlineServices seadistustega. Hoia need väärtused privaatselt. Vaadake eraldi signaali ja RCON sadamaid.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installeeri x64 .NET 8 jooksjaeg. config.json-s pane AutoStartWorldName olemasolevale maailmale või konfigureeri AutoCreateAndLoadWorld. Hoia varustus enne maailma muutmist.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix alustab peavaba serverit. Vaadake mängu seaded enne, kui jagate selle aadressi.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Kasutage serveritöötaja, et konfigureerida istung ja alustada serverit. Lõpetage istung laeneris enne selle sulgemist.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Enne alustamist muudake server.cfg. Kontrollige Readme-Server.txt serverite piirnormide ja ServerConfig all olevaid failiid mängu seadistuste jaoks.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lugege enne hooldust SERVER_HOSTING_AGREEMENT.txt. Pühitsetud server kasutab algmänge Steam ID, kui see algab.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix algab otse dedicated_server.exe. Kontrollige serverikonsole ja mängu seadmeid enne ühenduse üksikasju jagamist.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Server algab kogukonna režiimis. Vaadake game_server_config JSON failid Bin.Release.Dedicated istungiks, mida kavatsete käivitada.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Vaatame serverite konfiguratsiooni ja salvestame asukoht pärast esimest käivitust. Välisse salvestamise andmeid varustab eraldi, kui need on paigaldamisdirektori väljapoole.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Vaadake serverconfig.txt'i enne vastuvõtmist. Kontrollige mängu, failide üleandmist ja Steam päringuportit selles faelis.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Esimene algus loob Configs\WorldConfig.ini. Oota, et initialization lõpetada, peatada server, siis redigeerida faili enne hostingu.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Starbound. Alustage üks kord, lõpetage ja vaadake storage\starbound_server.config läbi. Seada sinna juurdepääsupiirangud ja mängija kontod enne serverit jagamist.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste loodab esimese alguse alguses oletuspärase maailma. Kasutage serverikonsooli kinnitatud sertifikaadiga ühenduslinkit. Kohalikud kasutajad võivad näha ühenduse parooli, kui see lisatakse alustamise valikute hulka.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Pakkus launch.bat serverimoodi ja mängumodus. Täienda mõlemad juhised serverikindlas. Sulge aken, kui server lahkub.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Vaadake options.ini kohta Community-Server-Build. Pakutud server kuulab TCP-portis 58778. Ühenda ühendust ainult usaldusväärsete mängijatega.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Vaatame enne algust settings.json maailma seadmeid. Synix hoiab paigaldatud maailma seadistused, kui muudate serveri nime, parooli, porti või mängija piirit.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigureerida tsooni tarnitud serveritööriistude abil. Enne tsooni jagamist vaadake läbi juurdepääsu seaded ja võrgustiku nõuded.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Alusta üks kord, siis lõpetage. Järgige SNM2020\Content\Docs\Dedicated-Server-README.txt valmistamiseks Saved\Config\WindowsServer\Game.ini. Seada omanik Steam ID ja kasuta lubatud server nime.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Võtke dedicated_server_config.json-s enne hooldamist salvestusruum ja kaart. Vaadake dedicated_server_attributes.txt varustus ja planeedi seadistused.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Vaadake pärast esimest käivitust serverite seadistused ja marsruut. Steam tööriist käivitab Windows-serveri alla TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Eeldatud nähtavus on LAN. Vaadake server.cfg pärast esimest käivitust ja seadke salasõna enne, kui Internetis mängijaid lubate.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows-rakett vajab PowerShell. Vaadake README.en.md läbi ja konfigureerige keskkonda enne hooldamist. example.env toimik on ainult viite.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix alustab pühendatud server Steam server ja logide valikutega. Vaadake oma ühenduse üksikasju serveris.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix alustab TTT moddi konsooli moodis. Vaatame ttt\server.cfg ja kaardi pöördumist enne hooldamist.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Vaadake README_server.txt enne hooldust. Päringuport = Mänguport + 1. Jäta mõlemad iga juhtumi jaoks vaba.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Kirjuta Steam-sse sisse kontoga, millel on Ultimate Poker. Konfigureeri tabeli ja juurdepääsu seadmeid UP Server-s. Kontrollige selle aknast ühendust enne kui kutsute mängijaid.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Jätkake samad salvestusruumid ja stsenaariumid uuesti käivitamise vahel. Vaatame esitatud README-d Steam ümber jaotatavate nõuete kohta. Mängu liiklus kasutab Steam rellit.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Vaadake esimese käivituse järel serverite log ja mängu seadistused. Konfigureerima juurdepääsu mängu serverid failides.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>See profiil kasutab pühendatud serveri tööriist Windows Vengeance Reboot täitavat. Vaadake prioriteedid enne hooldamist.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Editeerige playlist.txt ja vaadake manual.txt enne hostingit. Eeldatatud Steam-de käivitamise eelmäärus võimaldab robotte.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Vaadake paigaldatud serverprefs failid ja valige serverikonsoolis maailma. Kasuta järgnevatel algatusel samad serveri eelistused.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Kasutage pakutud WildOmissionServerConfigurator.exe selleks, et pühendatud serverit konfigurerida enne selle algust Synix-s.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Kasutage pühendatud serverikindlust, et valida ja konfigureerida maailma. Kontrollige valitud maailma võrgustiku seadistused enne jagamist.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Kontrollige Zector7Server poolt esitatud seadmeid ja juurdepääsuvõimalusi enne ühenduse üksikasju jagamist.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>See on väljaanne GoldSrc. Enne alustamist vaadake zp\server.cfg läbi ja kasutage zp\maps alla paigaldatud kaarte.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ülevaade ZSGO\Content\DedicatedServer\ServerConfig.json. Kasuta erinevaid väärtusi mängu ja Steam päringuportid.</value></data>
 </root>

@@ -6034,6 +6034,7 @@ Yíyẹ̀wò àyè tàbí kó o yan ibi míì tó o lè fi pa mọ́, kó o sì t�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam wọlé ni a fagile, a kọ o, tabi a ko le ṣayẹwo fifi sori ẹrọ ti a ṣe idanimọ.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Àṣìṣe Steam: A kò rí AppID, kò sí ìforúkọsílẹ̀ kankan, tàbí pé SteamCMD ròyìn àṣìṣe.</value>
   </data>
@@ -11896,11 +11897,11 @@ Tí àwọn fáìlì tí o fẹ́ ìṣàfarawé kọ̀ǹpútà. Ko�
 Tó kò bá jẹ́ pé àwọn oṣèlò kò lè pọ̀
 Ṣayẹwo àwọn ìṣàmúlò-ètò, àwọn ìṣàmúlò-ètò ere/loader, àwọn módì tí a fẹ́, àti àwọn ojú-ìwé/protòtìótì àwọn ìṣàmúlò-ètò tí a yàn. Fún píríǹtì ìjánu-ìjánu, ṣayẹwo àtòjọ-ìṣàmúlò-ètò ere náà fún ìyànfẹ́, ìṣàmúlò-ètò, ìrànwọ́, tàbí àwọn àyọkà ìpele.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Lo àwọn àkọsílẹ̀ game.mods GUID nínú olupin JSON. Igbesẹ -addons / -addonsDir agbegbe jẹ ipo alejo gbigba ti o yatọ, kii ṣe fifi sori ẹrọ ID Ile-iṣẹ Steam.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
 
 1. Ṣiṣeto olupin naa patapata fun ibẹrẹ akọkọ rẹ, pa o, ki o si tun ṣatunṣe awọn eto olupin rẹ!
 
-2. Ṣe àtúnṣe sí "serverConfig_Core.txt" láti ṣatunṣe àwọn ìtọ́jú ẹ̀ka, àwọn ìtòlẹ́sẹẹsẹ ìdárayá, àti àwọn orúkọ olùdarí.
+2. Ṣe àtúnṣe sí "serverconfig_default.txt" láti ṣatunṣe àwọn ìtọ́jú ẹ̀ka, àwọn ìtòlẹ́sẹẹsẹ ìdárayá, àti àwọn orúkọ olùdarí.
 
 3. Àkọsílẹ̀ Ìjọba: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix kò rí àkòrí kan tó ní "{0}".
@@ -11910,13 +11911,13 @@ Gbiyanju gbolohun kukuru tabi wa fun ọrọ ti o ni ibatan bii Satisfactory, to
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>Àpilẹ̀kọ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Ṣiṣẹ́ Àwọn Ìpinnu àti Àwọn Àkọsílẹ̀ Láyìíká</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Kò Pọn dandan</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
 
-1. Ṣiṣẹ́ ìsọfúnni kan láti fi "Settings.xml" jáde, kó o sì pa á tì.
+1. Fi ìsọfúnni 64-bit .NET 6 rantime sí CryoFall, kọ́ ọ́ lẹ́ẹ̀kan, kó o sì pa á tì.
 
-2. Ṣatunkọ iwe XML lati ṣe atunto awọn ofin olupin ere ati awọn iye aabo.
+2. Ṣàtúnṣe 'Data\SettingsServer.xml' láti ṣe àtúnṣe àkànṣe àkànlò àti àwọn òṣìṣẹ́ rẹ̀.
 
-3. Àkọsílẹ̀ Ìjọba: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Àkọsílẹ̀ Ìjọba: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Ìwà ìṣẹ̀lẹ̀ tí à ń sọ nípa ẹ̀rọ Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
 
@@ -12133,11 +12134,11 @@ Lẹ́yìn tí wọ́n bá ti ṣe àtúnṣe sí ìdìpọ̀ ìdìpọ̀ náà dá
 Àwọn ìwádìí ń ka àwọn ìsọfúnni tó wà nínú àkọsílẹ̀ àti ìsọfúnni nípa àjálù tí wọ́n ṣe fún Java, àwọn ìṣòro tí wọ́n máa ń ní, irú bí ìrántí, ìdàgbàsókè, òpópónà, ayé àti àkókò tí wọ́n fi ń ṣiṣẹ́. Kò sí àbájáde kankan tó fi hàn pé ọ̀kan lára àwọn ohun ìsọfúnni náà wà ní ìlera. Ipa ti n ṣii ibojuwo orisun; Awọn wiwọn CPU ati RAM ko ni rọpo fun ṣiṣe profaili ti awọn tiiki ere.
 
 Àwọn ìtòlẹ́sẹẹsẹ ń ṣí àwọn ìtọ́jú àtúntò àti ìtọ́jú tó wà fún Synix. Yan awọn ọjọ ti o fẹ, akoko, ihuwasi iṣere ẹrọ orin, afẹyinti, ati awọn aṣayan imudojuiwọn, lẹhinna ṣe atunyẹwo ati fipamọ. Ibi iṣẹ́ kò lè dá ètò ìtòlẹ́sẹẹsẹ kejì sílẹ̀ tàbí kó yí ètò ìtòlẹ́sẹẹsẹ rẹ pa dà ní tààràtà.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
 
-1. Ṣiṣẹ́ ìsọfúnni kan láti mú "ServerConfig.json" jáde, kó o sì pa á.
+1. Ṣayẹwo awọn ibudo TCP ati UDP ni 'SFS2X\config\server.xml'.
 
-2. Ṣe àtúnṣe faili JSON lati ṣalaye awọn ofin ẹbi ati awọn oriṣiriṣi erekusu.
+2. Synix máa ń bẹ̀rẹ̀ sí í lo ìsọfúnni Java tí wọ́n fi ń ṣe ìsọfúnsọ nípasẹ̀ 'SFS2X\oor-server.bat'.
 
 3. Àkọsílẹ̀ Ìjọba: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Fi àwọn ìṣàmúlò-ètò fún àwọn ààyè-iṣẹ́ àti 
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Ó nílò ìdàgbàsókè Metamod:Source àti SourceMod tí ó bára mu fún ìdàgbàsókè olupin yìí. Awọn afikun .smx ti a ṣajọpọ lọ ni synergy/addons/sourcemod/plugins; Àwọn ìtumọ̀, àwọn ìsọfúnni nípa eré ìdárayá àti àwọn ìmúṣẹ tó wà pẹ̀lú wọn máa ń pa àwọn àlàfo tí wọ́n fi ẹ̀rí hàn tì.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader awọn mod ti olupin</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Olùṣẹ̀dá náà kọ́ àwọn ìwé tó ń fi oríṣiríṣi ohun ìṣẹ̀ǹbáyé ṣètìlẹ́yìn àti olùdarí ohun ìṣẹ̀ǹbáyé. Ṣiṣe Mods 41 ati Ṣiṣe Mods 42 ko ni iyipada; Awọn idanimọ mod, awọn igbẹkẹle, aṣẹ ẹrù ati iṣeto olupin ti a fi sii gbọdọ wa ni ibamu pẹlu ikojọpọ ti a fi sori ẹrọ. Ṣàgbéyẹ̀wò àwọn ìkìlọ̀ tí kò bára dé, kó o sì dáàbò bo ayé kí ìyípadà tó dé.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ÀWỌN ÈYÍ TÓ WÒ DÁJÚ:
 
 1. Ṣiṣeto olupin naa patapata fun ibẹrẹ akọkọ rẹ, pa o, ki o si tun ṣatunṣe awọn eto olupin rẹ!
 
-2. Ṣe àtúnṣe sí "Game.ini" láti fi àwọn òfin agbègbè kalẹ̀ àti àwọn ìtọ́jú àfikún.
+2. Wo 'DedicatedServerConfig.cfg' kí o sì yí ọrọ̀ àṣírí àtẹ́lẹ̀ padà kí o tó gbé e.
 
 3. Àkọsílẹ̀ Ìjọba: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Awọn apoti mod ti olupin</value></data>
@@ -14401,4 +14402,92 @@ Gbàṣẹ fún wọn bí èyí bá jẹ́ orúkọ oníṣe rẹ.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>A kò lè fi ìsọfúnni tó wà ní àárín àwọn èèyàn náà sílò. Ti o ba lo wiwọle latọna jijin, so kọǹpútà tuntun pẹlu akọọlẹ rẹ ni manager.synix.info lẹhin ti o ti mu Synix pada.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>A kò ti ṣayẹwo atilẹyin fun awọn mod ti olupin fun ẹya yii. Ṣàyẹ̀wò àwọn ìtọ́ni olùkọ̀ọ́ ìkànnì ìkànnì tó yàtọ̀ síra kó o tó yan àlàfo kan.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Awọn apoti mod fun Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Fi awọn faili .pak ti o baamu lẹsẹkẹsẹ sinu folda mods ti olupin ti a fi kun. Lo àwọn orúkọ faili tí ó yàtọ̀ síra, kó o sì máa pa àwọn ìkànnì àti àwọn ẹrọ orin mọ́ ní àwọn ìdàgbàsókè tó bára mu.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Fi sori ẹrọ awọn ikole ti o baamu ti Metamod ati CounterStrikeSharp labẹ game/csgo/addons. Tẹ̀ lé àwọn ìtọ́ni olùkọ́ plugin fún àwọn àkànṣe àti ṣíṣiṣẹ́ ìsọfúnni padà.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Awọn paaki atunṣe olupin</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Yan àkọọ́kọ́ àkọọ́lẹ̀ òbí ti àwọn àtẹ̀sílẹ̀ tí wọ́n fi kọ --mods-dir kó o sì fi àwọn ìsọfúnni tó wà nínú àkọọ́lé àtẹ̀sẹẹsẹ náà sí --enable-mods. Ṣàgbéyẹ̀wò bá a ṣe lè rí i pé ó ṣeé ṣe fún àpò náà láti wọlé.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Ohun èlò Steam bẹ̀rẹ̀ AceSquaredDedicated.exe ní tààràtà. Ṣàgbéyẹ̀wò àwọn ìtọ́sọ́nà ìkànnì fúnra rẹ̀ kí o tó pín ìkànnì kan.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Àkókò àkọ́kọ́ ni ìfilọ̀ Server Config.ini máa ń wáyé. Má ṣe jẹ́ kí ìkànnì yí ìkànnì náà pa dà kó sì máa wọlé sí i. Ṣàyẹ̀wò kóódù ìdarí rẹ lórí ìkànnì náà.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ṣàgbéyẹ̀wò ìsọfúnni StartServer.bat tí o fún wa àti ìsọfúnsọ rẹ kí o tó bẹ̀rẹ̀. Ètò tó ń fi ìsọfúnni ránṣẹ́ máa ń gbé ìsọfúntó ìsọfùfùfún orí Íńtánẹ́ẹ̀tì ti olùtúmọ̀ náà.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Assetto Corsa EVO. Lo aṣàwákiri olupin ti a pese lati yan awọn ipa, awọn ọkọ ayọkẹlẹ, awọn eto nẹtiwọki ati awọn ofin ipade. Wá ìbẹ̀rẹ̀ àti ìparí ìtòlẹ́sẹẹsẹ nínú ìsọfúnni náà.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Àgbéyẹ̀wò AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Ṣeto ọrọ igbaniwọle, agbara ati awọn ID alakoso Steam ṣaaju gbigba.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Ka ìwé ìfọ̀rọ̀wérọ̀ tó wà nínú àwọn faili oníṣẹ́ kí o tó bẹ̀rẹ̀. Ṣayẹwo àwọn ìtọ́jú olupin kí o sì fi ibi tó wà pamọ́ kó o tó pe àwọn òṣèré.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Lo àwọn ìtọ́jú ìkànnì ìkànnì ti ara rẹ láti ṣàkóso lílọ àti lílo nẹtiwọọ̀mù. Ṣàyẹ̀wò ìkànnì rẹ̀ fún ìsọfúnni nípa ìdè.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Ṣayẹwo Birthright\Saved\Config\WindowsServer\Game.ini fun orukọ olupin ati apejuwe. Olùpèsè ń ṣakoso àwọn àkànṣe ìkànnì rẹ̀.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Lẹ́yìn ìbẹ̀rẹ̀ àkọ́kọ́, dídákẹ́ ìsọfúnni náà dúró, kó o sì ṣètò àwọn olùṣàkóso àti àwọn ìsọfúntó ayé ní BRICK_2\Saved\BrickServer.json. Ṣàgbéyẹ̀wò SERVER_SETTINGS.txt nínú àlàfo kan náà.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Gbé ìsọfúnni ìkànnì ìkànnì tó ń ṣètìlẹ́yìn sínú àkọọ́lẹ̀ Brickadia rẹ. Má ṣe jẹ́ kí ẹnikẹ́ni mọ̀ nípa rẹ, kó o sì lo àmì àkànṣe fún ìṣẹ̀lẹ̀ kọ̀ọ̀kan.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Àdàkọ ServerSettingsExample.ini sí CURE2\Saved\Config\WindowsServer\ServerSettings.ini tí kò bá sí. Ṣàgbéyẹ̀wò ìyípadà àwòrán, àwọn bots àti àwọn ìmúṣẹ àkànṣe níbẹ̀.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Àkọsílẹ̀ yìí ní ìkànnì ìkànnì CS2 tó jẹ́ ti gbogbo ènìyàn. Fún àyè fún àfikún ìmúṣẹ App 730 kí o sì dá àfikún àfikún Steam Game Server Login Token sílẹ̀ fún àpèjúwe yìí. Má ṣe jẹ́ káwọn èèyàn mọ ohun tó wà nínú àmì náà.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Gbigbe akoko ṣiṣe 64-bit .NET 6 ti a nilo nipasẹ CryoFall. Ṣeto Data\SettingsServer.xml lẹ́yìn ìfilọ̀ àkọ́kọ́.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Fi Node.js sori ẹrọ ki o si ṣe atunyẹwo start.bat ti a pese ṣaaju ki o to fi sii. Ó máa ń sáré ní npm install lẹ́yìn náà ní npm start ó sì máa ń jẹ́ kí ojú fèrèsé àṣẹ ṣí sílẹ̀ nígbà tí wọ́n bá jáde. Ṣeto settings.json kí o tó gbé e.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ṣayẹwo iṣeto olupin ti a fifunni ṣaaju ki o to pe awọn ẹrọ orin. Ìkànnì ìkànnì tí a yàn láàyò ni UDP 7777 àti 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Ṣayẹwo ID olupin, agbegbe ati awọn eto ti a fipamọ ṣaaju gbigba. Yi ID olupin pada ti o ba ti o gbalejo ọpọlọpọ awọn iṣẹlẹ.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Ṣayẹwo Start Dedicated Server.bat ti a pese ati ṣatunṣe awọn eto ifilọlẹ rẹ ṣaaju lilo. Má ṣe fi ẹ̀rí iṣẹ́ orí Íńtánẹ́ẹ̀tì sínú àwọn ẹ̀rí ìbẹ̀rẹ̀ ti Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Ṣàgbéyẹ̀wò duckoleon_content\config\ConfigTemplate.txt kí o sì ṣètò sérvérà náà nípa lílo àpẹẹrẹ tí a fún ọ. Èrò tó wà nínú eré náà ni pé ó máa ń ṣètò àwọn ìkànnì tó wà lórí ìkànnì náà.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix lo ayé Synix ní ServerData. Ṣayẹwo ServerData\appsettings.json ati awọn eto agbaye ni ServerData\Worlds\Synix ṣaaju ki o to ṣii olupin si awọn ẹrọ orin.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Ṣe atunyẹwo awọn eto olupin ati ipo ti a ṣe agbekalẹ API ti a ṣe apejuwe ni README.md. Ìpín ìparí ìdúró ni ìlà 3000 ń lò ní àkànṣe.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix máa ń bẹ̀rẹ̀ sí í lo ìtòlẹ́sẹẹsẹ GrappleServer tí wọ́n bá ti ṣí àwọn ìtòlé́sẹẹsẹ náà. Lo àwọn ìtọ́jú olupin rẹ láti wọlé sí wọn, kó o sì máa bá wọn ṣọ̀kan.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Ìlànà Steam ti ń bẹ̀rẹ̀ sí Dropzone lórí Wetlands. Lo iwe-ẹri olupin ti a pese lati ṣe atunyẹwo ipo ere, iye bot ati awọn eto idije.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Wo ServerConfig.ini kí o tó bẹ̀rẹ̀. Synix máa ń gbé ìsọfúnni ServerMap jáde pẹ̀lú ìṣètò tí a fún un.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Lo Configs\server.example.ini bi a itọkasi fun awọn ere, Steam ati ibeere port. Ṣàtúnṣe àwọn ìtọ́sọ́nà àkànṣe rẹ kí o tó gba àkànṣe.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Àkókò àkọ́kọ́ ni ìfilọ̀ server.yaml máa ń wáyé. Dúró fún ìsọfúnni náà kí o tó ṣe ìsọfúnrú náà. Lo server.example.yaml gẹ́gẹ́ bí ìtumọ̀, kí o sì ṣàyẹ̀wò àwọn ààlà àfikún àti àwọn ààtò nẹ́tìwọ̀n.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Gang Beasts. Ṣayẹwo orukọ, ibudo, ọrọigbaniwọle ati wiwo gbangba ninu apoti olupin ti a pese ṣaaju gbigbalejo.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Àkọsílẹ̀ yìí máa ń bẹ̀rẹ̀ sí í lo ìkànnì GoldSrc tí wọ́n fi mọ́tò zamnhlmp ṣe ìkànnì. Ṣayẹwo awọn eto mod ati awọn maapu ti a fi sori ẹrọ ṣaaju gbigba.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Industrial Legion. Synix ń bẹ̀rẹ̀ sí Warfare4Server pẹ̀lú ìyípadà àkọsílẹ̀ Steam. Lo àwọn ìtọ́sọ́nà ìkànnì ìkànnì láti ṣètò àfikún àti lílo nẹ́tìwọ́n.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Bẹrẹ lẹ́ẹ̀kan, dá iṣẹ́ ìsọfúnni dúró, kó o sì tún InfiniteRails_Data\config.txt ṣe. Àpótí whitelist.txt tó jẹ́ òfìfo máa ń jẹ́ kí gbogbo èèyàn dara pọ̀ mọ́ wa.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Èyí ló máa ń jẹ́ ká rí àwòrán EpicCity. Ṣàyẹ̀wò ibùdó tẹ́tí sílẹ̀, ààlà ẹrọ orin àti orúkọ olupin kó o tó pín olupin rẹ.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Ṣiṣẹ server-config.json pẹlu oluṣakoso olupin ti a fi sinu apoti tabi aṣayan olupin s --init-config. Ṣàgbéyẹ̀wò àkànṣe náà kí o tó bẹ̀rẹ̀. Má ṣe fi àwọn ìsọfúnni nípa iṣẹ ìsọfúnsọ sínú àwọn àlàyé ìfilọ̀.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Tẹ̀ lé ìwé ìtọ́sọ́nà ìkọ́lé tó wà lábẹ́ Setup Instructions kó o sì ṣàyẹ̀wò JsonData\ServerInfo.json kó o tó gbé e. Ṣàyẹ̀wò àwọn ohun tí .NET ń béèrè fún ilé tí wọ́n ń ṣe Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Àgbéyẹ̀wò KoA\Saved\Config\WindowsServer\GameExample.ini. Ṣeto orúkọ ìjíròrò, fi orúkọ àti ìsọfúnni àṣírí pamọ́ sí Game.ini kí o tó gbé ìjíròrò náà.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Legends of Aria Eternal. Ṣètò ìdìpọ̀ rẹ nínú ìsọfúnni tó dá lórí ìsọfúnsọ. Lo ohun tó ń gbé ìsọfúnni jáde láti bẹ̀rẹ̀ àti dènà ìsọfóró náà.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kọ́ server.rp-example.cfg tàbí server.drift-example.cfg sí server.cfg kó o sì ṣe àtúnṣe rẹ kí o tó bẹ̀rẹ̀. Ẹ̀rọ ìsọfúnni Steam la ń lò, kò pọn dandan pé ká máa ránṣẹ́ sí àwọn ẹ̀rọ náà.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>DeathMatch preset ti a pese nlo DM-Mars ati DedicatedServer2 akojọpọ iṣeto. Ṣàgbéyẹ̀wò ìsọfúnni Steam àti àwọn ìsọfúnsọ eré kí o tó bẹ̀rẹ̀.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Àkọsílẹ̀ yìí ní láti ní ìyípadà tó máa ń mú kí ìjùmọ̀sọ̀rọ̀ wáyé. Ẹ̀yìn README_SERVER.txt fún DirectPlay àti ìforúkọsílẹ̀ kan ṣoṣo AllSrv ní àbájáde ìfọ̀kànbalẹ̀. Ẹ kọ́kọ́ dá iṣẹ́ Allegiance Windows dúró. Synix kò fi iṣẹ́ náà sori ẹrọ tàbí kó ṣakoso rẹ̀.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Èyí á bẹ̀rẹ̀ sí í ṣe àtúnṣe sí 4v4 Hunt lórí Mansion. Ṣàgbéyẹ̀wò àwọn ìlànà àgbègbè àti ti eré náà ní ìbámu pẹ̀lú start_server.bat tí wọ́n fúnni nígbà tí wọ́ n yí àwọn àtúnṣe ìfilọ̀ padà.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Ẹ̀rọ ìsọfúnni tí kò ní orí máa ń lo ìsọfún ọ̀nà tó wà nínú ìsọfùfù Dedicated Server.bat tí wọ́n fún un. Ṣàgbéyẹ̀wò àwọn ìtọ́sọ́nà ìkànnì kí o tó gbé ìkànnì náà.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ń lo ìsọfúnni Windows nínú ìmúṣẹ alfábà. Ṣàgbéyẹ̀wò ìsọfúnni ìsọfúnsọ náà kó o sì parí ìsọfùfù àtúnṣe tó yẹ kó o ṣe kí o tó lọ sí ìkànnì ìkànnì náà.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Operation Valor. Ṣeto olupin nipasẹ awọn eto ti o pese. Ṣàyẹ̀wò ìkànnì eré tí a yàn àti ìkànnì ìkànnì kó o tó gba àwọn òṣèré láyè láti bá ara wọn wéra.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Àgbéyẹ̀wò SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Wo Outerstellar_ServerOverrides_Help.txt fún àwọn ìtọ́jú tí wọ́n ń tì í lẹ́yìn.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Over The Top: WWI. Wo ServerInfo.ini àti ServerConfiguration.ini nínú àwọn faili oníṣẹ́. Ṣeto àwọn ìtọ́jú nẹ́tìwọ̀n àti lílọ sí ibẹ̀ kí o tó bẹ̀rẹ̀.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Past Fate. Ṣàgbéyẹ̀wò àwọn àkànṣe ìsọfúnni àti ìsọ̀nà ìkànnì kí o tó gbé ìsọfúnsọ náà. Ìlànà ìfilọ Windows wá látọ̀dọ̀ ọ̀nà ìsọfúnni Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix máa ń gbé ìsọfúnni Windows tó wà nínú StartServer.bat jáde. Ṣe àgbéyẹ̀wò RemSurvival\Saved\Config\WindowsServer lẹ́yìn eré ìje àkọ́kọ́.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Ṣètò Renown_Combat\Saved\Config\WindowsServer\Engine.ini pẹ̀lú àwọn ìtọ́jú ìsọfúnni EpicOnlineServices ti olùtúmọ̀ náà. Má ṣe jẹ́ káwọn èèyàn mọ ohun tó o fẹ́ ṣe. Ṣàyẹ̀wò ìsọfúnni tó yàtọ̀ síra àti ìsọfún RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Fi ìsọfúnni x64 .NET 8 sori ẹrọ. Ní ọdún config.json, fi AutoStartWorldName sí ayé kan tó wà nísinsìnyí tàbí kó o ṣe àtúnṣe sí AutoCreateAndLoadWorld. Máa ṣe àtúnṣe kí ayé tó di tuntun.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix máa ń bẹ̀rẹ̀ sí í lo ìkànnì tí kò ní orí. Ṣàgbéyẹ̀wò àwọn àtúntò eré náà kó o tó sọ àdírẹ́sì rẹ̀ fún wọn.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Lo aṣàwákiri olupin ti a pese lati ṣe agbekalẹ ipade naa ki o bẹrẹ olupin naa. Dúró nínú ilé iṣẹ́ náà kó o tó pa á.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Ṣàtúnṣe server.cfg kí o tó bẹ̀rẹ̀. Ṣayẹwo Readme-Server.txt fun awọn opin olupin ati awọn faili labẹ ServerConfig fun awọn eto ere.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Ka SERVER_HOSTING_AGREEMENT.txt kí o tó gbé. Ẹ̀rọ ìsọfúnni tí wọ́n fi sílò ń lo ìwé ìsọfúnnilẹ́kọ̀ọ́ Steam tá a bá ń ṣe eré náà.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix bẹ̀rẹ̀ dedicated_server.exe ní tààràtà. Ṣàgbéyẹ̀wò ìkànnì ìkànnì àti ìkànnì eré kí o tó pín àwọn ìsọfúnni ìkànnì.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Ìkànnì náà máa ń bẹ̀rẹ̀ sí í ṣiṣẹ́ ní àyíká. Ṣàgbéyẹ̀wò àwọn faili game_server_config JSON ní Bin.Release.Dedicated fún ìjíròrò tó o fẹ́ ṣe.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Ṣàgbéyẹ̀wò àkànṣe olupin náà, kó o sì fi ibi tó o wà pamọ́ lẹ́yìn tí o bá ti ṣe ìfilọ̀ àkọ́kọ́. Ṣe afẹyinti data ita lati fipamọ lọtọ ti o ba wa ni ita itọsọna fifi sori ẹrọ.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Ṣàgbéyẹ̀wò ìkànnì serverconfig.txt tó wà nínú rẹ̀ kó o tó gbé e. Ṣayẹwo ere, gbigbe faili ati awọn ibudo ibeere Steam ninu faili yẹn.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ìbẹ̀rẹ̀ àkọ́kọ́ máa ń dá Configs\WorldConfig.ini sílẹ̀. Ṣẹ́ kí ìfilọ̀ náà parí, kó o sì dẹ́kun ìsọfúnni náà, kó o wá ṣàtúnṣe àfikún náà kó o tó lọ sí ìkànnì ìkànnì.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Starbound. Ẹ̀ẹ̀kan ni ẹ máa bẹ̀rẹ̀, ẹ dúró, lẹ́yìn náà, ẹ tún storage\starbound_server.config yẹ̀ wò. Ṣeto àwọn ààlà ìsọfúnni àti àkọsílẹ̀ àwọn òṣèré níbẹ̀ kí o tó pínṣẹ́ sínú ìkànnì náà.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste máa ń dá ayé kan sílẹ̀ ní ìbẹ̀rẹ̀. Lo asopọ asopọ pẹlu iwe-ẹri ti a fi sii lati ẹrọ olutaja. Àwọn oníṣe tó wà ní àdúgbò lè rí ìsọfúnni nípa ìkànnì ìkànnì náà tó o bá fi sínú àwọn ìsọfún ìkànnì ìṣẹ̀dá.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Àwọn ìsọfúnni launch.bat tí wọ́n pèsè fún ìṣe ìṣẹ́jú àti ìṣe eré. Ṣẹ́ àwọn ìsọfúnni méjèèjì sínú ìrọ̀jú àkànṣe. Fi fèrèsé yẹn pa mọ́ lẹ́yìn tí olùbánisọ̀rọ̀ bá jáde.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Ṣàgbéyẹ̀wò options.ini ní Community-Server-Build. Ètò ìsọfúnni tí wọ́n pèsè ń fetí sí ìsọfúnsọ TCP ní ìsọfónà 58778. Máa sọ àwọn ìsọfúnni nípa ìjápọ̀ náà fún àwọn tó o fọkàn tán nìkan.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Ṣàgbéyẹ̀wò ohun tó ń ṣẹlẹ̀ nínú ayé ní ọdún settings.json kó o tó bẹ̀rẹ̀. Synix máa ń pa àwọn ìtọ́jú ayé tí a fi sori ẹrọ mọ́ nígbà tó o bá yí orúkọ olupin, ọrọigbaniwọle, ibùdó tàbí ààlà ẹrọ orin padà.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ṣètò àgbègbè náà nípa lílo àwọn ohun èlò aṣàmúlò tí a pèsè. Ṣàgbéyẹ̀wò àwọn àtúnṣe ìsọfúnni àti àwọn ohun tó yẹ kí n ṣe lórí ìkànnì kí n tó pín àgbègbè náà.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Ẹ máa bẹ̀rẹ̀ lẹ́ẹ̀kan, kẹ́ ẹ sì jáwọ́. Tẹ̀ lé SNM2020\Content\Docs\Dedicated-Server-README.txt láti múra Saved\Config\WindowsServer\Game.ini. Ṣeto ẹni tó ní orúkọ Steam kó o sì lo orúkọ oníṣẹ́ tí wọ́n fọwọ́ sí.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Yan ibi tó o lè fi àlàfo àti àwòrán sínú dedicated_server_config.json kó o tó gbé e. Wo àfikún ìsọfúnni àti ìtọ́jú àwọn plánẹ́tì ní dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Ṣayẹwo àwọn ìtọ́jú àkànṣe àti ọ̀nà lẹ́yìn ìbẹ̀rẹ̀ àkọ́kọ́. Ohun èlò Steam máa ń mú kí ohun èlò Windows máa ṣiṣẹ́ lábẹ́ TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Àmì àtẹ̀lẹ̀ rèé: LAN. Ṣàgbéyẹ̀wò server.cfg lẹ́yìn ìfilọ̀ àkọ́kọ́, kó o sì yan ọrọ̀ àṣírí kó o tó gba àwọn ẹrọ orin Íńtánẹ́ẹ̀tì láyè.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Àkọsílẹ̀ náà Windows nílò PowerShell. Ṣàgbéyẹ̀wò README.en.md kí o sì ṣètò àyíká rẹ kí o tó gbé e. Àkọsílẹ̀ example.env jẹ́ ìtumọ̀ lásán.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix bẹrẹ olupin ti a fi funni pẹlu olupin Steam ati awọn aṣayan log. Wo àkọsílẹ̀ ìsọfúnni nípa ìkànnì náà.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix máa ń bẹ̀rẹ̀ sí í lo ìkànnì TTT tó wà nínú ìkànnì. Ṣàgbéyẹ̀wò ttt\server.cfg àti ìyípadà àwòrán kí o tó gbé.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Ṣàgbéyẹ̀wò README_server.txt kí o tó gba àlejò. Ibudo ibeere = Ìlà oòrùn + 1. Ẹ jẹ́ kí àwọn méjèèjì wà lómìnira fún ìgbà kọ̀ọ̀kan.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ṣiṣàmú sí Steam pẹ̀lú àkọsílẹ̀ tó ní Ultimate Poker. Ṣeto tabili rẹ àti ìtọ́jú àfikún rẹ ní UP Server. Kó o tó pe àwọn òṣèré, rí i dájú pé o mọ àwọn ìsọfúnni tó wà nínú window náà.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Máa pa ọ̀nà àti ìṣẹ̀lẹ̀ ìgbàlà kan náà mọ́ láàárín ìgbà tó o bá ń tún ìsọfúnni ṣe. Ṣe atunyẹwo awọn ibeere ti a pese fun README fun awọn ibeere ti o tun pin Steam. Ìtòlẹ́sẹẹsẹ eré ìtàgé ń lo ìsọfúnni Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Ṣàyẹ̀wò àkọsílẹ̀ ìkànnì àti ìtọ́jú eré lẹ́yìn ìfilọ̀ àkọ́kọ́. Ṣeto iraye si awọn faili olupin ere.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Àkọsílẹ̀ yìí ń lo ìsọfúnni Windows Vengeance Reboot láti inú ọ̀rọ̀ ìsọfúnsọ tí a yà sí mímọ́. Ṣàgbéyẹ̀wò àwọn àkànṣe olupin kó o tó gbé e.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Ṣàtúnṣe playlist.txt ki o si ṣe atunyẹwo manual.txt ṣaaju ki o to ṣe alejo gbigba. Àpilẹ̀kọ ìmúṣẹ ìmúṣẹ Steam ń jẹ́ kí àwọn bots lè máa ṣiṣẹ́.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Ṣayẹwo awọn faili serverprefs ti a fi sori ẹrọ ki o si yan agbaye ninu ẹrọ olutaja. Lo àwọn àkànṣe ìkànnì kan náà fún ìbẹ̀rẹ̀.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Lo WildOmissionServerConfigurator.exe ti a pese lati ṣe agbekalẹ olupin ti a fi funni ṣaaju ki o to bẹrẹ rẹ ni Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Lo window olupin ti a yà lati yan ati ṣatunṣe agbaye kan. Ṣàlàyé àwọn àkànṣe ìkànnì fún ayé tí o ti yàn kó o tó pín in.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Ṣàgbéyẹ̀wò àwọn ìtọ́jú àti àwọn àfikún tó wà nínú Zector7Server kí o tó pín àwọn ìsọfúnni ìdè rẹ.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Àdàkọ GoldSrc ni èyí. Ṣe atunyẹwo zp\server.cfg ṣaaju ki o to bẹrẹ ati lo awọn maapu ti a fi sori ẹrọ labẹ zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Àgbéyẹ̀wò ZSGO\Content\DedicatedServer\ServerConfig.json. Lo awọn iye ti o yatọ si fun awọn ere ati awọn ibudo ibeere Steam.</value></data>
 </root>

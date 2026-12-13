@@ -704,11 +704,11 @@ Pysähdy ennen uudelleenkäynnistyksen vaativien tiedostojen muuttamista. Älä 
 Jos pelaajat eivät voi liittyä
 Tarkista julkaisu, pelin/lataajan versiot, tarvittavat modit ja valitun julkaisun todellinen portti/protokolla. Jos haluat lopettaa pelin aikaisemmin, tarkista peliloki sopimus-, suorituksenaika-, muisti- tai riippuvuusvirheiden varalta.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Käytä GUID-merkintöjä game.mods palvelimessa JSON. Paikallinen -addons/-addonsDir-testaus on erillinen isännöintitila, ei Steam Workshop ID -asennus.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
 
 1. Käynnistä palvelin kokonaan sen ensimmäistä käynnistystä varten, sammuta se ja määritä sitten palvelimen asetukset!
 
-2. Muokkaa &apos;serverConfig_Core.txt&apos; säätääksesi rykmentin vaihtoehtoja, pelitiloja ja ylläpitäjätunnuksia.
+2. Muokkaa 'serverconfig_default.txt' säätääksesi rykmentin vaihtoehtoja, pelitiloja ja ylläpitäjätunnuksia.
 
 3. Virallinen dokumentaatio: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix ei löytänyt aihetta, joka sisältää &quot;{0}&quot;.
@@ -718,13 +718,13 @@ Kokeile lyhyempää lausetta tai hae aiheeseen liittyvällä termillä, kuten Sa
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKKELI</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Käynnistysvaihtoehdot ja ulkoiset komentosarjat</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Ei vaadita</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
 
-1. Alusta palvelin kerran tulostamaan &apos;Settings.xml&apos; ja sammuta se sitten.
+1. Aseta CryoFall:n käynnistysaika 64-bit .NET 6:lle, käynnistä palvelimen kerran ja sulje se pois.
 
-2. Muokkaa asiakirjaa XML mukauttaaksesi pelipalvelimen sääntöjä ja suojausarvoja.
+2. Muokkaa "Data\SettingsServer.xml" palvelimen ja sen operaattoreiden konfiguraatiota varten.
 
-3. Virallinen dokumentaatio: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Virallinen dokumentaatio: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Moottorin Synix ilmoittama nykyinen tila</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
 
@@ -941,11 +941,11 @@ DIAGNOSTIIKKA JA AIKATAULUT
 Diagnostiikka lukee viimeaikaisten lokien ja kaatumisraporttien jäljet yleisten Java-, muisti-, riippuvuus-, portti-, maailma- ja tick-aikaongelmien varalta. Ei havaittu kuvio ei ole todiste siitä, että palvelin on terve. Suorituskyky avaa resurssienvalvonnan. CPU- ja RAM-mittaukset eivät korvaa pelin tick-profilointia.
 
 Aikataulut avaa Synix:n nykyiset uudelleenkäynnistys- ja ylläpitoasetukset. Valitse haluamasi päivät, aika, pelaajan odotuskäyttäytyminen, varmuuskopiointi ja päivitysvaihtoehdot, tarkista ja tallenna. Työtila ei luo toista ajoittajaa tai muuta aikatauluasi automaattisesti.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
 
-1. Suorita palvelin kerran luodaksesi &apos;ServerConfig.json&apos; ja sammuta se sitten.
+1. Tarkista portit TCP ja UDP "SFS2X\config\server.xml".
 
-2. Päivitä tiedosto JSON määrittämään klaanin säännöt ja saarityypit.
+2. Synix käynnistää pakattu Java-palvelimen "SFS2X\oor-server.bat" kautta.
 
 3. Virallinen dokumentaatio: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -1663,11 +1663,11 @@ Pidä kaikki verkkotestaus kapeana pelin todelliseen porttiin ja protokollaan. �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Vaatii yhteensopivan Metamod:Source- ja SourceMod-koontiversion tätä palvelinversiota varten. Käännetyt.smx-liitännäiset menevät synergy/addons/sourcemod/plugins -kansioon; mukana tulevat käännökset, pelitiedot ja laajennukset säilyttävät dokumentoidut kansiot.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader -palvelinmodit</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Kehittäjä dokumentoi moninpelin modin tuen ja mod managerin. Build 41- ja Build 42 -modit eivät ole keskenään vaihdettavissa; modin tunnisteiden, riippuvuuksien, latausjärjestyksen ja dedikoitujen palvelinten asetusten on vastattava asennettua buildia. Tarkista epävakaan käännöksen varoitukset ja varmuuskopioi maailma ennen muutoksia.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>Kriittinen SETUP vaaditaan:
 
 1. Käynnistä palvelin kokonaan sen ensimmäistä käynnistystä varten, sammuta se ja määritä sitten palvelimen asetukset!
 
-2. Muokkaa &apos;Game.ini&apos; määrittääksesi sektorisääntöjä ja suojataksesi käyttöoikeuksien hallintaa.
+2. Tarkista DedicatedServerConfig.cfg ja vaihda oletus salasana ennen vastaanottamista.
 
 3. Virallinen dokumentaatio: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Palvelinmod-paketit</value></data>
@@ -4079,6 +4079,7 @@ Rakenna Synix uudelleen ja suorita sisäänrakennetut määritystestit ennen jul
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>nro Java asennettu</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>Tämä peli vaatii Steam-tilin nimen.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Kirjaudu Steamiin tilillä, joka omistaa pelin {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Virhe: AppID-tunnusta ei löydy, tilausta ei ole tai SteamCMD ilmoitti virheestä.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam Tilin valtuutus peruutettiin, hylättiin tai sitä ei voitu suorittaa loppuun.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD Failure (koodi: {0})</value></data>
@@ -6924,4 +6925,92 @@ Hyväksy vain, jos tämä on oma käyttäjätunnuksesi.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Etäkäytön pariliitosta ei siirretä. Jos käytät etäkäyttöä, liitä uusi tietokone tiliisi osoitteessa manager.synix.info Synixin palauttamisen jälkeen.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Tämän versioon ei ole tarkistettu palvelimomodsien tukemista. Tarkista mod-autorin omistautuneet palvelimen ohjeet ennen kuin valitset kansion.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod-paketit Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Laita yhteensopivat .pak-tiedostot suoraan omistajan palvelimen mods-tiedostoon. Käytä ainutlaatuisia tiedostonimiä ja pidä palvelimella ja pelaajilla yhteensopivia versioita.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Aseta Metamod ja CounterStrikeSharp:n yhteensopivat rakenteet game/csgo/addons:n alapuolella. Seuraa plugin-autorin ohjeita riippuvuuksien ja palvelimen uudelleenkäynnisteiden osalta.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Palvelimen muutospaketit</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Valitse pakkausluettelon vanhempi luettelo --mods-dir:lla ja siirtä pakkausluettelon tunnukset --enable-mods:lle. Tarkista tallennuksen yhteensopivuus ennen pakkauksen mahdollistamista.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam-työkalu käynnistää AceSquaredDedicated.exe suoraan. Tarkista palvelimen omat asetukset ennen yhteyden jakamista.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Ensimmäinen laukaus luo Server Config.ini. Pysähdy palvelimelle vaihtamaan lähetys- ja pääsyasetuksia. Tarkista konsolista liittymiskoodiasi.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Tarkista toimitettu StartServer.bat ja palvelimen asetukset ennen aloitusta. Launcher lataa kustantajan verkkopalvelun asetukset.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Assetto Corsa EVO. Käytä tarjottua serverin käynnistäjää valikoidaksesi reitit, autot, verkkoasetukset ja istunnon säännöt. Aloita ja lopeta istuntoja laukaisimessa.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Tarkastelu AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfiguroi salasana, kapasiteetti ja hallinnoijan Steam tunnukset ennen vastaanottamista.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lue palvelin tiedostojen kanssa sisältyvä vastuuvelvollisuuslauselma ennen aloitusta. Tarkista palvelin asetukset ja tallenna sijainti ennen pelaajien kutsumista.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Käytä omia serverin asetuksia pääsyn ja verkostoitumisen hallitsemiseksi. Tarkista konsolia.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Tarkista Birthright\Saved\Config\WindowsServer\Game.ini palvelimen nimi ja kuvaus. Palvelija hallinnoi verkkoasetuksiaan.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Aloittamalla, pysäytä palvelimen ja määritä hallinnoijat ja maailmanasetukset BRICK_2\Saved\BrickServer.json:een. Tarkista SERVER_SETTINGS.txt samassa kansiossa.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Tuotetaan omistautunut palvelimen ylläpitö tunnus Brickadia-tilisi. Pidä se yksityisenä ja käytä erillinen tunnus.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopio ServerSettingsExample.ini-CURE2\Saved\Config\WindowsServer\ServerSettings.ini, jos se ei ole jo olemassa. Tarkista kartan kierto, robotteja ja automaattisia päivityksiä.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Tämä profiili on julkinen CS2 -palvelin. Salli tila koko App 730-lähtöille ja luo erillinen Steam Game Server Login Token tähän tapaukseen. Pidä tunnus yksityisenä.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Aseta CryoFall:n vaatimat 64-bit .NET 6-käyttöajat. Säännöt Data\SettingsServer.xml:n jälkeen.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Aseta Node.js ja tarkista toimitettu start.bat ennen laukaisemista. Se kulkee npm install ja npm start ja jättää uloskäynnin käsky ikkuna auki. Säännöt settings.json: n ennen vastaanottamista.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Tarkista omistautunut palvelimen konfiguraatio ennen pelaajien kutsumista. Epätilaallinen yhteys käyttää UDP 7777 ja 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Tarkista palvelimen tunnus, alue ja tallennettuja asetuksia ennen vastaanottamista. Muuta palvelimen tunnus, jos isännöit useat esimerkit.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Tarkista toimitettu Start Dedicated Server.bat ja konfiguraa sen käynnistysasetukset ennen käyttöä. Älä laita verkkopalvelun luetteloita Synix:n käynnistysasiakirjoihin.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Tarkista duckoleon_content\config\ConfigTemplate.txt ja configuroi palvelimen toimitetun esimerkin avulla. Peli hallinnoi omat verkkoasetuksensa.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix käyttää Synix-maailmaa ServerData:ssä. Tarkista ServerData\appsettings.json ja maailman asetukset ServerData\Worlds\Synix:ssa ennen kuin avaat palvelimen pelaajille.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Tarkista palvelin asetukset ja README.md:ssä kuvattu sisäänrakennettu tilaa API. Status-päätepiste käyttää oletusarvoisesti porttia 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix käynnistää GrappleServer:n, kun on mahdollista kirjautua. Käytä sen palvelimen asetuksia pääsyyn ja verkkoon.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam-asetus alkaa Dropzone: lla Wetlands: lla. Käytä toimitettua palvelimen asiakirjaa katsomaan pelitilaa, bottien lukemista ja ottelun asetuksia.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Tarkista ServerConfig.ini ennen aloitusta. Synix käynnistää ServerMap-laitteen.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Käytä Configs\server.example.ini:tä viittauksena pelin, Steam:n ja kyselyporttien osalta. Muokkaa omia palvelimen asetuksia ennen vastaanottamista.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Ensimmäinen laukaus luo server.yaml. Pysäytä palvelimen ennen tiedoston muokkaamista. Käytä server.example.yaml viittauksena ja tarkista pääsyrajoitukset ja verkkoasetukset.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Gang Beasts. Tarkista nimi, portti, salasana ja julkinen näkyvyys toimitetussa palvelimen pakkauksessa ennen vastaanottamista.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Tämä profiili käynnistää pakattu GoldSrc-palvelimen zamnhlmp-modin kanssa. Tarkista mod-asetukset ja asennetut kartat ennen vastaanottamista.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Industrial Legion. Synix alkaa Warfare4Server Steam log-vaihtoehdolla. Käytä omistettujen palvelimen asetuksia pääsyn ja verkoston konfiguraatioon.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Aloita kerran, pysäytä palvelimen ja sitten muokkaa InfiniteRails_Data\config.txt. Tyhjä whitelist.txt antaa kaikille mahdollisuuden liittyä.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Tämä alkaa EpicCity-kartalla. Tarkista kuuntelu- portti, pelaajan raja ja palvelimen nimi ennen palvelimesi jakamista.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Luo server-config.json pakattujen palvelimen haltijan tai palvelimen s --init-config -vaihtoehdon avulla. Tarkista konfiguraatio ennen aloitusta. Älä laita luettelo-palvelun luetteloita käynnistysasiakirjoihin.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Seuraa Setup Instructions kohdassa olevaa asennusohjeen ja tarkista JsonData\ServerInfo.json ennen asennusta. Tarkista .NET Windows rakennuksen vaatimukset.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Tarkastelu KoA\Saved\Config\WindowsServer\GameExample.ini. Aseta istunnon nimi, tallenna nimi ja salasana Game.ini ennen vastaanottamista.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Legends of Aria Eternal. Konfiguroi kappaleesi omistautuneessa palvelimen käynnistäjänä. Käytä laukaisinta käynnistääksesi ja pysäyttäksesi palasen.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopioi server.rp-example.cfg tai server.drift-example.cfg server.cfg:een ja muokkaa se ennen aloitusta. Palvelija käyttää Steam-lähetystä.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Tarjolla olevassa DeathMatch -ajattelussa käytetään DM-Mars- ja DedicatedServer2-konfiguraatiohjelmaa. Tarkista Steam ja pelin portit ennen aloitusta.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Tämä profiili edellyttää vuorovaikutusta. Seuraa README_SERVER.txt DirectPlay- ja yhden kerran tapahtuvan AllSrv-rekisteröinnin yhteydessä vuorovaikutteisessa tilassa. Lopettakaa kaikki Allegiance Windows-palvelut ensin. Synix ei asenna tai hallitse palvelua.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tämä käynnistää 4v4 Hunt-asetuksen Mansion: lla. Tarkistetaan alue- ja pelin säännöt toimitetuista start_server.bat:sta, kun käynnistysvaihtoehtoja muutetaan.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Päättömän palvelimen käytössä on oletusarvoisesti Dedicated Server.bat:n portti. Tarkista palvelin asetukset ennen vastaanottamista.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix käyttää Windows-palvelimen suoritettavaa alfa-lähdössä. Tarkista palvelin tulos ja suorittaa kaikki tarvittavat backend-asetukset ennen vastaanottamista.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Operation Valor. Konfiguroi palvelimen toimitettujen asetusten avulla. Tarkista valittu pelitila ja verkkoasetukset ennen kuin pelaajat voivat yhdistyä.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Tarkastelu SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Katso Outerstellar_ServerOverrides_Help.txt tukevista asetuksista.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Over The Top: WWI. Tarkista ServerInfo.ini ja ServerConfiguration.ini palvelimen tiedostoissa. Konfiguroikaa verkkoasetukset ja pääsy sinne ennen aloitusta.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Past Fate. Tarkista omistautuneet palvelimen asetukset ja verkkokonfiguraatio ennen vastaanottamista. Windows:n käynnistysohje tulee Steam-palvelin työkalusta.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix käynnistää Windows binary nimetty StartServer.bat. Tarkastella RemSurvival\Saved\Config\WindowsServer ensimmäisen kierroksen jälkeen.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Valmista ensin Renown_Combat\Saved\Config\WindowsServer\Engine.ini kustantajan omistautuneiden palvelimen EpicOnlineServices -asetusten avulla. Pidä nämä arvot yksityisiksi. Tarkista erillinen valo ja RCON-portit.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Aseta x64 .NET 8-lähtöaika. config.json:ssä asetetaan AutoStartWorldName olemassa olevaan maailmaan tai asetetaan AutoCreateAndLoadWorld. Pidä varusryhmä ennen maailmanmuutosta.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix käynnistää päättömän palvelimen. Tarkista pelin asetukset ennen osoitteen jakamista.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Käytä toimitettua palvelimen käynnistäjää kokouksen konfiguraatioon ja käynnistämään palvelimen. Pysäytä istunto laukaisimessa ennen sen sulkemista.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Muokkaa server.cfg ennen aloitusta. Tarkista Readme-Server.txt palvelimen rajoituksia varten ja ServerConfig:n alla olevia tiedostoja pelin asetuksia varten.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lue SERVER_HOSTING_AGREEMENT.txt ennen vastaanottamista. Omistettu palvelimena käytetään peruspelin Steam ID:tä, kun se alkaa.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix alkaa suoraan dedicated_server.exe. Tarkista palvelimen konsolin ja pelin asetukset ennen yhteydenottojen jakamista.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Palvelija käynnistyy yhteisötilassa. Tarkista game_server_config JSON -tiedostoja Bin.Release.Dedicated: ssa aiot suorittaa istunnon.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Tarkista palvelimen konfiguraatio ja tallenna sijainti ensimmäisen käynnistyksen jälkeen. Varmuuskopioida ulkoiset tallennustiedot erikseen, jos ne ovat laitoksen ulkopuolella.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Tarkista sisältyvä serverconfig.txt ennen vastaanottamista. Tarkista peli, tiedostojen siirto ja Steam kyselyportti.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Ensimmäinen käynnistys luo Configs\WorldConfig.ini. Odottakaa, että käynnistys päättyy, pysäyttäkää palvelimen ja muokkaa tiedosto ennen vastaanottamista.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Starbound. Aloita kerran, lopeta, sitten tarkista storage\starbound_server.config. Aseta pääsyrajoitukset ja pelaajien tiliä siellä ennen palvelimen jakamista.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste luo oletusarvoisen maailman ensimmäisellä käynnistyksellä. Käytä yhteyslinkkiä serverikonsoolin kiinnitettyä todistusta. Paikalliset käyttäjät voivat nähdä yhteyden salasanan, jos sisällytät sen käynnistysvaihtoehdoihin.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat-ohjeet tarjotaan palvelimen ja pelin tilassa. Täytä molemmat ohjeet palvelimen ikkunassa. Sulje ikkuna, kun palvelimen on lähdetty.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Tarkastella options.ini Community-Server-Build:ssä. Tarjottu palvelimena kuuntelee TCP-porttia 58778. Jaa yhteystiedot vain luotettaville pelaajille.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Kokeile maailmanasetuksia settings.json:ssa ennen aloittamista. Synix säilyttää asennetut maailmanasetukset, kun muutat palvelimen nimen, salasanan, portin tai pelaajan rajoituksen.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfiguroi alue toimitettujen palvelimen työkalujen avulla. Tarkista pääsyasetukset ja verkkovaatimukset ennen alueen jakamista.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Aloita kerran ja lopeta sitten. Seuraa SNM2020\Content\Docs\Dedicated-Server-README.txt valmistaaksesi Saved\Config\WindowsServer\Game.ini. Aseta omistajan Steam tunnus ja käytä sallittua palvelimen nimeä.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Valitse varastointipaikka ja kartta dedicated_server_config.json:ssä ennen vastaanottamista. Tarkista varmuus- ja planeettaasetukset dedicated_server_attributes.txt: ssa.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Tarkista palvelin asetukset ja reitit ensimmäisen käynnistyksen jälkeen. Steam-työkalu käynnistää Windows-palvelimen TheBus\Binaries\Win64:n alapuolella.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Varsinainen näkyvyys on LAN. Tarkista server.cfg ensimmäisen käynnistyksen jälkeen ja aseta salasana ennen Internet-pelaajien sallimista.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows-laukaisi tarvitsee PowerShell. Tarkista README.en.md ja konfiguraa ympäristö ennen vastaanottamista. example.env-tiedosto on vain viittaus.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix käynnistää omistautuneen palvelimen Steam-palvelin ja login vaihtoehdoilla. Tarkista palvelin päiväkirja yhteydenottoasi varten.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix käynnistää pakattu TTT mod konsolin tilassa. Tarkista ttt\server.cfg ja kartan kierto ennen vastaanottamista.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Tarkista README_server.txt ennen vastaanottamista. Kyselyportti = Peliportti + 1. Jätä molemmat vapaiksi.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Kirjoita sisään Steam:een, jolla on tili Ultimate Poker. Konfiguroi pöytäsi ja pääsyasetukset UP Server: ssa. Tarkista yhteyden tiedot ennen kuin kutsut pelaajia.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Pitäkää sama tallennustie ja skenaario uudelleen käynnistyksen välillä. Tarkastetaan toimitettuja README:n ja Steam:n uudelleenjakeluvaatimuksia. Peliliikenne käyttää Steam-lähetystä.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Tarkista palvelin päiväkirja ja pelin asetukset ensimmäisen käynnistyksen jälkeen. Konfiguraa pääsy pelin palvelimatiedostoissa.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Tämä profiili käyttää Windows Vengeance Reboot-käytettävän työkalun omistautuneesta palvelimesta. Tarkista palvelin asetukset ennen vastaanottamista.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Muokkaa playlist.txt ja tarkista manual.txt ennen vastaanottamista. Ennakkoasetus Steam:n käynnistys mahdollistaa robotteja.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Tarkista asennettuja serverprefs-tiedostoja ja valitse maailma palvelimekonsolista. Käytä samoja palvelimen mieltymyksiä seuraaville käynnistyksille.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Käytä tarjottua WildOmissionServerConfigurator.exe:tä määritelläksesi omistautuneen palvelimen, ennen kuin käynnistät sen Synix:ssä.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Käytä omistauttua palvelimen ikkunaa valitsemaan ja konfiguroimaan maailma. Tarkista valitun maailman verkkoasetukset ennen jakamista.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Tarkista Zector7Server: n antamat asetukset ja pääsyvaihtoehdot ennen yhteystietojen jakamista.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Tämä on GoldSrc-lähetys. Tarkista zp\server.cfg ennen käynnistämistä ja käytä zp\maps:n alapuolella asennettuja karttoja.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Tarkastelu ZSGO\Content\DedicatedServer\ServerConfig.json. Käytä erilaisia arvoja peliin ja Steam kyselyportteihin.</value></data>
 </root>

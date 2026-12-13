@@ -6034,6 +6034,7 @@ Synix 𞤩𞤫𞤧𞤲𞥋𞤺𞤵𞥅𞤪𞤫 𞤶𞤫 𞤯𞤮𞤲 𞤶𞤮�
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam 𞤂𞤮𞤺𞤭𞤲 𞤬𞤵𞤯𞥆𞤭𞤼𞤭, 𞤬𞤵𞤯𞥆𞤭𞤼𞤭, 𞤳𞤮 𞤸𞤢𞥄𞤲𞤭 𞤼𞤢𞤦𞥆𞤭𞤼𞤭𞤲𞤳𞤭.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. 𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam 𞤊𞤮𞥅𞤴𞤪𞤫: 𞤀𞤨𞥆𞤋𞤁 𞤱𞤢𞥄𞤱𞤢𞤼𞤢𞥄 𞤸𞤫𞤩𞤵𞤺𞤮, 𞤱𞤢𞤤𞤢𞥄 𞤶𞤢𞥄𞤦𞤢𞤱𞤮𞤤, 𞤳𞤮 SteamCMD 𞤸𞤮𞤳𞥆𞤭 𞤬𞤢𞥄𞤴𞤭𞥅𞤣𞤢.</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix 𞤯𞤮𞤲 𞤶𞤢𞤩𞥆𞤢 𞤯𞤫𞥅𞤲 𞤧𞤫𞤼𞥆𞤭�
 𞤚𞤮 𞤶𞤮𞤳𞥆𞤮𞤲𞥋𞤣𞤭𞤪𞤩𞤫 𞤲𞤦𞤢𞥄𞤱𞤢𞥄 𞤶𞤮𞤳𞥆𞤵𞤣𞤫
 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤫𞤣𞤭𞤼𞤭𞤮𞤲, 𞤺𞤢𞤥𞤫/𞤤𞤮𞤢𞤣𞤫𞤪 𞤾𞤫𞤪𞤧𞤭𞤮𞤲, 𞤥𞤮𞤣 𞤪𞤫𞤹𞤵𞤭𞤪𞤫𞤣, 𞤢𞤲𞥋𞤣 𞤼𞤸𞤫 𞤢𞤷𞤼𞤵𞤢𞤤 𞤨𞤮𞤪𞤼/𞤨𞤪𞤮𞤼𞤮𞤷𞤮𞤤 𞤮𞤬 𞤼𞤸𞤫 𞤧𞤫𞤤𞤫𞤷𞤼𞤫𞤣 𞤫𞤣𞤭𞤼𞤭𞤮𞤲. 𞤐𞤺𞤢𞤥 𞤱𞤵𞤪𞤼𞤭𞤲𞥋𞤺𞤮𞤤 𞤩𞤢𞥄𞤱𞤮, 𞤯𞤢𞤩𞥆𞤭𞤼𞤢 𞤲𞤣𞤫𞤪 𞤳𞤵𞥅𞤺𞤢𞤤 𞤺𞤢𞤥𞤫 𞤬𞤮𞤪 𞤢𞤺𞤪𞤫𞥅𞤥𞤫𞤲𞤼, 𞤪𞤵𞤲𞤼𞤭𞤥𞤫, 𞤥𞤫𞤥𞤮𞤪𞤴, 𞤮𞤪 𞤣𞤫𞤨𞤫𞤲𞥋𞤣𞤫𞤲𞤷𞤴 𞤫𞤪𞥆𞤮𞤪𞤧.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>𞤉 𞤸𞤵𞥅𞤼𞤮𞤪𞤫𞥅 𞤺𞤢𞤥𞤫.𞤥𞤮𞤣𞤧 𞤘𞤓𞤋𞤁 𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 JSON. 𞤊𞤵𞥅𞤯𞤵𞤺𞤮 -addons/-addonsDir 𞤶𞤫 𞤤𞤮𞤷𞤢𞤤 𞤭𞤧 𞤢 𞤧𞤫𞤨𞤢𞤪𞤢𞤼𞤫 𞤸𞤮𞤧𞤼𞤭𞤲𞥋𞤺 𞤥𞤮𞤣𞤫, 𞤲𞤮𞤼 Steam 𞤏𞤮𞤪𞤳𞥃𞤮𞤨 𞤋𞤁 𞤭𞤲𞤧𞤼𞤢𞤤𞥆𞤢𞤼𞤭𞤮𞤲.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
 
 1. 𞤊𞤵𞤤𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤 𞤬𞤵𞤯𞥆𞤢𞤥 𞤬𞤵𞤯𞤵𞤺𞤮, 𞤱𞤵𞤪𞤼𞤭𞤲𞤢 𞤯𞤵𞤥, 𞤲𞤣𞤫𞤲 𞤸𞤢𞤩𞥆𞤭𞤼𞤢 𞤸𞤵𞥅𞤼𞤮𞤪𞤫𞥅𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞥄𞤯𞤢!
 
-2. 𞤃𞤮𞤣𞤭𞤬𞤴𞤭𞤲𞥋𞤺 'serverConfig_Core.txt' 𞤼𞤮 𞤥𞤮𞤣𞤭𞤬𞤴 𞤪𞤫𞤺𞤭𞤥𞤫𞤲𞤼 𞤮𞤨𞤼𞤭𞤮𞤲𞤧, 𞤺𞤢𞤥𞤫 𞤥𞤮𞤣𞤫𞤧, 𞤢𞤲𞥋𞤣 𞤢𞤣𞤥𞤭𞤲 𞤋𞤁𞤧.
+2. 𞤃𞤮𞤣𞤭𞤬𞤴𞤭𞤲𞥋𞤺 'serverconfig_default.txt' 𞤼𞤮 𞤥𞤮𞤣𞤭𞤬𞤴 𞤪𞤫𞤺𞤭𞤥𞤫𞤲𞤼 𞤮𞤨𞤼𞤭𞤮𞤲𞤧, 𞤺𞤢𞤥𞤫 𞤥𞤮𞤣𞤫𞤧, 𞤢𞤲𞥋𞤣 𞤢𞤣𞤥𞤭𞤲 𞤋𞤁𞤧.
 
 3. 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤑𞤫𞤱𞤵𞥅𞤶𞤭 𞤨𞤭𞤲𞤢𞤤: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix 𞤱𞤢𞥄𞤱𞤢𞤼𞤢𞥄 𞤸𞤫𞤩𞤵𞤺𞤮 𞤳𞤮 𞤱𞤮𞥅𞤣𞤭 "{0}".
@@ -11910,13 +11911,13 @@ Synix 𞤯𞤮𞤲 𞤶𞤢𞤩𞥆𞤢 𞤯𞤫𞥅𞤲 𞤧𞤫𞤼𞥆𞤭�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>𞤏𞤀𞤂𞤁𞤉</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>𞤊𞤵𞤯𞤵𞤺𞤮 𞤊𞤭𞤪𞤮𞥅𞤶𞤫 𞤫 𞤍𞤵𞤩𞥆𞤵𞤺𞤮 𞤍𞤵𞤩𞥆𞤵𞤺𞤮</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>𞤏𞤢𞤤𞤢𞥄 𞤳𞤮 𞤸𞤢𞥄𞤲𞤭</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
 
-1. 𞤊𞤵𞤯𞥆𞤭𞤼𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤺𞤮𞤮 𞤲𞤺𞤢𞤥 'Settings.xml', 𞤲𞤣𞤫𞤲 𞤥𞤢𞤩𞥆𞤭𞤼𞤢 𞤯𞤵𞤥.
+1. 𞤸𞤮𞤳𞤳𞤢 𞤳𞤮 64-bit .NET 6 𞤪𞤵𞤲𞤼𞤭𞤥𞤫 𞤲𞤺𞤢𞤥 CryoFall, 𞤬𞤵𞤯𞤯𞤭𞤼𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤺𞤮'𞤮, 𞤲𞤣𞤫𞤲 𞤧𞤢𞤳𞤳𞤭𞤼𞤢 𞤯𞤵𞤥.
 
-2. 𞤃𞤮𞤣𞤭𞤬𞤴𞤭𞤲𞥋𞤺 XML 𞤸𞤵𞥅𞤼𞤮𞤪𞤫 𞤲𞤺𞤢𞤥 𞤣𞤢𞤪𞤲𞤵𞤺𞤮 𞤳𞤵𞥅𞤶𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤺𞤢𞤥𞤫 𞤫 𞤣𞤢𞤪𞤢𞤶𞤢𞤶𞤭 𞤸𞤢𞤳𞥆𞤭𞤤𞤢𞤲𞤼𞤢𞥄𞤳𞤵.
+2. "Data\SettingsServer.xml" 𞤸𞤢𞤩𞤩𞤭𞤼𞤢 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞤩𞤭𞤼𞤢𞤢𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤳𞤵𞤵𞤼𞤮𞤪𞤼𞤮𞤮𞤩𞤫 𞤥𞤵𞤥.
 
-3. 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤑𞤫𞤱𞤵𞥅𞤶𞤭 𞤨𞤭𞤲𞤢𞤤: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤑𞤫𞤱𞤵𞥅𞤶𞤭 𞤨𞤭𞤲𞤢𞤤: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>𞤇𞤢𞤥𞤼𞤢𞥄𞤪𞤫 𞤩𞤢𞤥𞤼𞤢𞥄𞤪𞤫 𞤲𞤣𞤫 𞤥𞤮𞤼𞤮𞤪𞤫 Synix 𞤢𞤲𞤣𞤭</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
 
@@ -12133,11 +12134,11 @@ Modrinth 𞤣𞤮𞤱𞤲𞤤𞤮𞤢𞤣𞤧 𞤯𞤮𞤲 𞤸𞤢𞥃-𞤷𞤸
 𞤐𞤢𞤬𞤮𞥅𞤪𞤫 𞤲𞤢𞤲𞤮𞤲𞥋𞤣𞤭𞤪𞤢 𞤳𞤮𞤫 𞤶𞤢𞥄𞤴𞤲𞥋𞤣𞤫 𞤫 𞤶𞤢𞥄𞤴𞤲𞥋𞤣𞤫 𞤱𞤢𞤪𞤵𞤺𞤮 𞤣𞤮𞤱 Java, 𞤥𞤫𞤥𞤮𞤪𞤴, 𞤣𞤫𞤨𞤫𞤲𞥋𞤣𞤫𞤲𞤷𞤴, 𞤨𞤮𞤪𞤼, 𞤣𞤵𞤲𞤭𞤴𞤢𞥄𞤪𞤵, 𞤦𞤫 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤭𞤥𞤫 𞤼𞤭𞤷𞤳. 𞤏𞤢𞤤𞤢𞥄 𞤤𞤢𞥄𞤦𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤫𞥅𞤯𞤭 𞤯𞤮𞤲 𞤸𞤮𞤤𞥆𞤢 𞤣𞤢𞤤𞤭𞥅𞤤𞤢 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤦𞤮𞥅𞤯𞤵𞤺𞤮. 𞤑𞤵𞥅𞤺𞤢𞤤 𞤬𞤵𞤯𞥆𞤮𞤪𞤼𞤮𞥅𞤶𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤼𞤮𞥅𞤶𞤭; CPU 𞤫 RAM 𞤬𞤵𞤯𞤲𞤢𞥄𞤳𞤭 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞥆𞤵𞤺𞤮 𞤺𞤢𞤥𞤫 𞤼𞤭𞤷𞤳 𞤨𞤪𞤮𞤬𞤭𞤤𞤫.
 
 𞤑𞤢𞤤𞥆𞤵𞥅𞤶𞤭 𞤥𞤢𞤩𞥆𞤭𞤼𞤭𞤪𞤭 Synix'𞤧 𞤸𞤢𞤱𞤪𞤵𞤳𞤭 𞤬𞤵𞤯𞤵𞤺𞤮 𞤫 𞤶𞤢𞤩𞤵𞤺𞤮 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫. 𞤅𞤵𞤩𞤮 𞤻𞤢𞤤𞤯𞤫 𞤳𞤮 𞤴𞤭𞤯𞤭, 𞤧𞤢𞤸𞤢𞥄, 𞤶𞤮𞤳𞥆𞤮𞤲𞥋𞤣𞤭𞤪𞤮𞤤 𞤩𞤢𞤤𞤫𞥅𞤶𞤮, 𞤦𞤢𞤷𞤳𞤵𞤨, 𞤫 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤬𞤵𞤪𞤧𞤢𞤼𞤵𞥅𞤶𞤭, 𞤲𞤣𞤫𞤲 𞤩𞤫 𞤲𞤣𞤢𞥄𞤪𞤭 𞤫 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮. 𞤍𞤵𞥅𞤥 𞤲𞤮𞤳𞥆𞤵𞥅𞤪𞤫 𞤳𞤵𞥅𞤺𞤢𞤤 𞤲𞤢𞥄' 𞤬𞤮𞥅𞤬𞤼𞤢 𞤳𞤢𞤤𞤬𞤭𞤲𞤢𞥄𞤶𞤮 𞤯𞤭𞤯𞤢𞤩𞤮 𞤳𞤮𞥅 𞤱𞤢𞤴𞤤𞤭𞤼𞤢 𞤳𞤢𞤤𞤬𞤭𞤲𞤢𞥄𞤶𞤭 𞤥𞤢𞥄.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
 
-1. 𞤊𞤵𞤯𞤵𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤺𞤮𞤮 𞤲𞤺𞤢𞤥 𞤱𞤢𞤪𞤵𞤺𞤮 'ServerConfig.json', 𞤲𞤣𞤫𞤲 𞤥𞤢𞤩𞥆𞤭𞤼𞤢 𞤯𞤵𞤥.
+1. 𞤲𞤣𞤢𞤢 𞤳𞤮'𞤫 TCP 𞤫 UDP 𞤲𞤣𞤫𞤪 'SFS2X\config\server.xml'.
 
-2. 𞤇𞤫𞤴𞤣𞤢 𞤬𞤢𞤴𞤤 JSON 𞤲𞤺𞤢𞤥 𞤸𞤮𞤤𞥆𞤢 𞤣𞤮𞥅𞤳𞤢𞥄𞤶𞤭 𞤦𞤫 𞤳𞤮𞥅𞤣𞤫 𞤧𞤢𞥄𞤪𞤫.
+2. Synix 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 Java 𞤸𞤢 𞤲𞤣𞤫𞤪 'SFS2X\oor-server.bat'.
 
 3. 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤑𞤫𞤱𞤵𞥅𞤶𞤭 𞤨𞤭𞤲𞤢𞤤: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>𞤍𞤵𞤯𞤮 𞤴𞤭𞤯𞤭 𞤥𞤫𞤼𞤢𞤥𞤮𞤣:𞤅𞤮𞤵𞤪𞤷𞤫 𞤫 𞤅𞤮𞤵𞤪𞤷𞤫𞤃𞤮𞤣 𞤸𞤢𞤱𞤼𞤢𞥄𞤣𞤫 𞤲𞤺𞤢𞤥 𞤯𞤫𞤥𞤲𞥋𞤺𞤢𞤤 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤. .smx 𞤨𞤤𞤵𞤺𞤭𞤲𞤧 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤱𞤪𞤭𞤼𞤢 𞤲𞤣𞤫𞤪 𞤧𞤴𞤲𞤫𞤪𞤺𞤴/𞤢𞤣𞥆𞤮𞤲𞤧/𞤧𞤮𞤵𞤪𞤷𞤫𞤥𞤮𞤣/𞤨𞤤𞤵𞤺𞤭𞤲𞤧; 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤦𞤢𞤴𞤤𞤭𞤼𞤮𞤤, 𞤺𞤢𞤥𞤫𞤣𞤢𞤼𞤢 𞤫 𞤩𞤫𞤴𞤣𞤭𞥅𞤲𞥋𞤺𞤮𞥅𞤶𞤭 𞤯𞤮𞤲 𞤸𞤢𞤱𞤪𞤭𞤼𞤢 𞤦𞤮𞥅𞤲𞥋𞤣𞤭 𞤥𞤢𞤩𞥆𞤫.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>𞤏𞤢𞤴𞤤𞤭𞤼𞤮𞤤 𞤅𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 Satisfactory 𞤃𞤮𞤣 𞤂𞤮𞤢𞤣𞤫𞤪</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>𞤁𞤫𞤬𞤼𞤵𞤯𞤮 𞤣𞤫𞤬𞤼𞤫 𞤣𞤮𞤱 𞤥𞤮𞤣 𞤧𞤵𞤨𞥆𞤮𞤪𞤼 𞤥𞤵𞤤𞤼𞤭𞤨𞤤𞤢𞤴𞤫𞤪 𞤫 𞤥𞤮𞤣 𞤥𞤢𞤲𞤢𞤺𞤫𞤪. 𞤄𞤵𞤭𞤤𞤣 41 𞤫 𞤄𞤵𞤭𞤤𞤣 42 𞤥𞤮𞤣'𞤫𞤲 𞤯𞤮𞤲 𞤬𞤮𞤼𞤢𞥄𞤳𞤭; 𞤥𞤮𞤣 𞤭𞤣𞤫𞤲𞤼𞤭𞤬𞤭𞤫𞤪𞤧, 𞤣𞤫𞤨𞤫𞤲𞥋𞤣𞤫𞤲𞤷𞤭𞤫𞤧, 𞤤𞤮𞤢𞤣 𞤮𞤪𞤣𞤫𞤪 𞤦𞤫 𞤣𞤫𞤣𞤭𞤷𞤢𞤼𞤫𞤣-𞤧𞤫𞤪𞤾𞤫𞤪 𞤧𞤫𞤼𞤵𞤨 𞤥𞤵𞤧𞤼 𞤥𞤢𞤼𞤷𞤸 𞤼𞤸𞤫 𞤭𞤲𞤧𞤼𞤢𞤤𞥆𞤫𞤣 𞤦𞤵𞤭𞤤𞤣. 𞤐𞤣𞤢𞥄 𞤳𞤮 𞤸𞤢𞤩𞥆𞤢𞥄𞤶𞤭 𞤲𞤦𞤢𞤯𞤫𞤼𞤫𞥅𞤯𞤭 𞤫 𞤸𞤢𞤩𞥆𞤢𞥄𞤶𞤭 𞤣𞤵𞤲𞤭𞤴𞤢𞥄𞤪𞤵 𞤲𞤺𞤢𞤥 𞤱𞤢𞤴𞤤𞤵𞤣𞤫.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>𞤖𞤋𞤐𞥆𞤀𞥄𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉 𞤊𞤓𞤂𞤐𞥋𞤁𞤉:
 
 1. 𞤊𞤵𞤤𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤 𞤬𞤵𞤯𞥆𞤢𞤥 𞤬𞤵𞤯𞤵𞤺𞤮, 𞤱𞤵𞤪𞤼𞤭𞤲𞤢 𞤯𞤵𞤥, 𞤲𞤣𞤫𞤲 𞤸𞤢𞤩𞥆𞤭𞤼𞤢 𞤸𞤵𞥅𞤼𞤮𞤪𞤫𞥅𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞥄𞤯𞤢!
 
-2. "Game.ini" 𞤼𞤢𞤱𞤼𞤮𞤪𞤫 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞥆𞤭𞤼𞤢𞥄𞤣𞤫 𞤣𞤢𞤦𞤢𞤪𞤫𞥅𞤶𞤭 𞤲𞤣𞤫𞤪 𞤬𞤢𞤲𞥆𞤵𞥅𞤶𞤭 𞤫 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤢𞤷𞥆𞤫𞤧𞤭.
+2. 𞤲𞤣𞤢𞤢𞤪𞤫𞤫 'DedicatedServerConfig.cfg' 𞤲𞤣𞤫𞤲 𞤱𞤢𞤴𞤤𞤢 𞤩𞤫𞤧𞤲𞤺𞤵 𞤩𞤫𞤪𞤲𞤣𞤫 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮.
 
 3. 𞤔𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤑𞤫𞤱𞤵𞥅𞤶𞤭 𞤨𞤭𞤲𞤢𞤤: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>𞤅𞤫𞤪𞤾𞤫𞤪 𞤥𞤮𞤣 𞤨𞤢𞤳𞥆𞤭</value></data>
@@ -14401,4 +14402,92 @@ Synix 𞤩𞤫𞤴𞤣𞤭 𞤲𞤢𞤬𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤱𞤢𞤳
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>𞤊𞤵𞥅𞤩𞤢𞤤 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤴𞤢𞤸𞤵𞤺𞤮 𞤲𞤢𞥄 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮. 𞤚𞤮 𞤢 𞤸𞤵𞥅𞤼𞤮𞤪𞤭 𞤶𞤢𞤩𞥆𞤮𞤪𞤺𞤮 𞤴𞤢𞤸𞤵𞤺𞤮, 𞤸𞤢𞤱𞤼𞤢 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞥅𞤪 𞤳𞤫𞤧𞤮 𞤦𞤫𞥅 𞤢𞤷𞥆𞤮𞤵𞤲𞤼 𞤥𞤢 𞤼𞤮 𞤥𞤢𞤲𞤢𞤺𞤫𞤪.synix.𞤭𞤲𞤬𞤮 𞤩𞤢𞥄𞤱𞤮 𞤱𞤢𞤪𞤵𞤺𞤮 Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤬𞤮𞤪 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤮𞤣𞤧 𞤲𞤢𞤢 𞤱𞤮𞤲 𞤱𞤮𞤲 𞤱𞤮𞤲𞤣𞤭 𞤸𞤢𞤩𞤩𞤭𞤭 𞤬𞤮𞤪 𞤼𞤸𞤭𞤧 𞤾𞤫𞤪𞤧𞤭𞤮𞤲. 𞤼𞤢𞤰𞤭 𞤼𞤢𞤰𞤭𞤪𞤺𞤮 𞤥𞤮𞤣 𞤢𞤵𞤼𞤸𞤮𞤪 '𞤧 𞤣𞤫𞤣𞤭𞤷𞤢𞤼𞤫𞤣 𞤧𞤫𞤪𞤾𞤫𞤪'𞤧 𞤭𞤲𞤧𞤼𞤪𞤵𞤷𞤼𞤭𞤮𞤲𞤧 𞤴𞤫𞤫𞤧𞤮 𞤼𞤢𞤰𞤭𞤪𞤺𞤮𞤤 𞤬𞤮𞤤𞤣𞤫𞤪.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>𞤥𞤮𞤣 𞤨𞤢𞤳𞤳𞤭 𞤲𞤺𞤢𞤥 Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 𞤬𞤢𞤴𞤤𞤶𞤭 .pak 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤢𞤲𞤭 𞤲𞤣𞤫𞤪 𞤬𞤮𞤮𞤣𞤢𞤢𞤶𞤫 mods 𞤲𞤣𞤫𞤪 𞤧𞤫𞤪𞤾𞤫𞤪 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤢𞤣𞤭. 𞤲𞤢𞤬𞤼𞤮𞤪𞤮 𞤭𞤲𞤲𞤣𞤫 𞤬𞤢𞤴𞤤 𞤬𞤫𞤫𞤪𞤫-𞤬𞤫𞤫𞤪𞤫 𞤲𞤣𞤫𞤲 𞤸𞤮𞤳𞤳𞤵𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤨𞤤𞤢𞤴𞤫𞤪'𞤫𞤲 𞤣𞤮𞤱 𞤾𞤫𞤪𞤧𞤭𞤮𞤲'𞤫𞤲 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤢𞤲𞤭.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>𞤱𞤮𞤲𞤣𞤭𞤪𞤺𞤮 𞤶𞤢𞤢𞤴𞤲𞤣𞤫𞤫𞤶𞤭 𞤯𞤭 Metamod 𞤫 CounterStrikeSharp 𞤲𞤣𞤫𞤪 𞤶𞤢𞤢𞤴𞤲𞤣𞤫 game/csgo/addons. 𞤼𞤢𞤱𞤭 𞤳𞤮 𞤨𞤤𞤵𞤺𞤭𞤲 𞤥𞤢𞤱𞤯𞤮 𞤼𞤢𞤦𞤭𞤼𞤭𞤲𞤮𞤤 𞤲𞤺𞤢𞤥 𞤣𞤫𞤨𞤫𞤲𞤣𞤫𞤲𞤷𞤫𞤧 𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤪𞤫𞤦𞤮𞤮𞤼𞤧.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>𞤨𞤢𞤳𞤳𞤭 𞤥𞤮𞤣𞤭𞤬𞤭𞤷𞤢𞤼𞤭𞤮𞤲 𞤧𞤫𞤪𞤾𞤫𞤪</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>𞤼𞤢𞤰𞤮 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤣𞤫 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤺𞤭 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤺𞤣𞤭 𞤼𞤢𞤺𞤣𞤭 --mods-dir 𞤦𞤫 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤺𞤢 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤺𞤵 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤺𞤫 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤺𞤪𞤭 --enable-mods. 𞤬𞤵𞤵 𞤲𞤮 𞤸𞤢𞤩𞤩𞤭𞤪𞤭 𞤸𞤢𞤩𞤩𞤭𞤪𞤭 𞤬𞤵𞤯𞤲𞤢𞤢𞤳𞤭 𞤬𞤵𞤯𞤲𞤢𞤢𞤳𞤵.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>𞤳𞤵𞤯𞤮𞤤 Steam 𞤬𞤵𞤯𞤯𞤭𞤭 AceSquaredDedicated.exe 𞤣𞤮𞤱 𞤸𞤮𞤮𞤪𞤫. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 '𞤧 𞤮𞤱𞤲 𞤧𞤫𞤼𞤼𞤭𞤲𞤺𞤧 𞤦𞤫𞤬𞤮𞤪𞤫 𞤧𞤸𞤢𞤪𞤭𞤲𞤺 𞤢 𞤷𞤮𞤲𞤲𞤫𞤷𞤼𞤭𞤮𞤲.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>𞤬𞤵𞤵𞤯𞤵𞤺𞤮 𞤢𞤪𞤢𞤲𞤣𞤫 𞤯𞤮𞤲 𞤱𞤢𞤯𞤭 Server Config.ini. 𞤱𞤫𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤱𞤢𞤴𞤤𞤭𞤼𞤢 𞤪𞤫𞤤𞤢𞤴 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤼𞤢𞤺𞤣𞤭 𞤯𞤮𞤲. 𞤲𞤣𞤢𞤢𞤪𞤫𞤫 𞤲𞤣𞤫𞤪 𞤷𞤮𞤲𞤧𞤮𞤤𞤫 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤵𞤺𞤮 𞤳𞤮𞤮𞤣𞤫 𞤶𞤮𞤳𞤳𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤥𞤮𞤲.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>𞤲𞤣𞤢𞤢𞤪𞤫𞤫 𞤳𞤮 StartServer.bat 𞤸𞤮𞤳𞤳𞤭 𞤫 𞤳𞤮'𞤫 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤯𞤵𞤺𞤮. 𞤤𞤵𞤲𞤷𞤸𞤫𞤪 𞤯𞤮𞤲 𞤯𞤢𞤥𞤯𞤭𞤲𞤢 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤳𞤵𞤵𞤺𞤢𞤤 𞤮𞤲-𞤤𞤭𞤲𞤫.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Assetto Corsa EVO. 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤤𞤢𞤵𞤲𞤷𞤸𞤫𞤪 𞤲𞤺𞤢𞤥 𞤧𞤵𞤩𞤵𞤺𞤮 𞤼𞤪𞤢𞤷𞤳𞤧, 𞤷𞤢𞤪𞤪𞤭𞤫𞤧, 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤧𞤫𞤼𞤼𞤭𞤲𞤺𞤧 𞤫 𞤧𞤫𞤧𞤧𞤭𞤮𞤲 𞤪𞤵𞤤𞤫𞤧. 𞤬𞤵𞤯𞤯𞤵𞤺𞤮 𞤫 𞤸𞤢𞤤𞤳𞤵𞤺𞤮 𞤶𞤢𞤥𞤭𞤪𞤮𞤮𞤶𞤫 𞤲𞤣𞤫𞤪 𞤶𞤢𞤢𞤴𞤲𞤣𞤭𞤴𞤢𞤲𞤳𞤫.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>𞤪𞤫𞤾𞤭𞤫𞤱 AstroColony\Saved\Config\WindowsServer\ServerSettings.ini 𞤸𞤮𞤳𞤳𞤢 𞤨𞤢𞤧𞤧𞤱𞤮𞤪𞤣, 𞤳𞤢𞤪𞤢𞤤𞤤𞤢𞤢𞤺𞤢𞤤 𞤫 𞤭𞤣'𞤫𞤲 𞤶𞤢𞤢𞤶𞤭𞤲𞤮𞤮𞤱𞤮 Steam 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤢𞤶𞤵𞤺𞤮.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>𞤳𞤢𞤽𞤳𞤮 𞤶𞤢𞤽𞤣𞤫 𞤶𞤢𞤽𞤣𞤫 𞤸𞤢𞤱𞤼𞤢𞤢𞤣𞤫 𞤫 𞤣𞤫𞤬𞤼𞤫 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮. 𞤼𞤢𞤱𞤫𞤫𞤳𞤭 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤴𞤫𞤫𞤧𞤮 𞤲𞤮𞤣𞤣𞤵𞤺𞤮 𞤶𞤮𞤳𞤳𞤫𞤪𞤫.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>𞤲𞤢𞤬𞤼𞤮𞤪𞤮𞤮 𞤣𞤢𞤦𞤢𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤲𞤺𞤢𞤥 𞤸𞤵𞤱𞤼𞤮𞤪𞤫𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤶𞤮𞤳𞤳𞤮𞤲𞤣𞤭𞤪𞤢𞤤. 𞤲𞤣𞤢𞤢 𞤳𞤮'𞤫 𞤥𞤢𞤢𞤳𞤮 𞤲𞤺𞤢𞤥 𞤢𞤲𞤲𞤣𞤵𞤺𞤮 𞤳𞤮'𞤫 𞤥𞤢𞤩𞤩𞤫𞤪𞤫.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>𞤱𞤫𞤳𞤭 Birthright\Saved\Config\WindowsServer\Game.ini 𞤲𞤺𞤢𞤥 𞤭𞤲𞤲𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤦𞤢𞤴𞤤𞤭𞤼𞤮𞤤. 𞤧𞤫𞤪𞤾𞤫𞤪 𞤯𞤮𞤲 𞤶𞤢𞤩𞤩𞤢 𞤶𞤮𞤲𞤣𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>𞤷𞤢𞤺𞤺𞤢𞤤 𞤬𞤵𞤯𞤯𞤢𞤥, 𞤶𞤮𞤮𞤯𞤮𞤲𞤣𞤭𞤪𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤. 𞤸𞤢𞤩𞤩𞤭𞤼𞤢 𞤶𞤢𞤢𞤲𞤺𞤮𞤮𞤶𞤭 𞤫 𞤶𞤢𞤢𞤲𞤺𞤮𞤮𞤶𞤭 𞤲𞤣𞤫𞤪 BRICK_2\Saved\BrickServer.json. 𞤴𞤭𞤭𞤤𞤢 SERVER_SETTINGS.txt 𞤲𞤣𞤫𞤪 𞤬𞤮𞤮𞤣𞤢𞤢𞤪𞤫 𞤺𞤮'𞤮.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤺𞤣𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤮𞤧𞤼𞤭𞤲𞤺 𞤲𞤣𞤫𞤪 𞤳𞤮'𞤫 𞤥𞤮𞤲 Brickadia. 𞤸𞤮𞤳𞤳𞤢 𞤯𞤵𞤥 𞤺𞤮'𞤮 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫 𞤼𞤢𞤺𞤣𞤭 𞤬𞤫𞤫𞤪𞤫 𞤲𞤺𞤢𞤥 𞤳𞤢𞤤𞤢 𞤸𞤢𞤢𞤤𞤢.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>𞤳𞤮𞤨𞤨𞤭 ServerSettingsExample.ini 𞤸𞤢𞤢 CURE2\Saved\Config\WindowsServer\ServerSettings.ini 𞤼𞤮 𞤯𞤵𞤥 𞤯𞤮𞤲 𞤱𞤢𞤤𞤢𞤢. 𞤴𞤭𞤭𞤤𞤢 𞤳𞤮'𞤫 𞤥𞤢𞤨 𞤪𞤮𞤼𞤢𞤼𞤭𞤮𞤲, 𞤦𞤮𞤼𞤧 𞤫 𞤶𞤢𞤢𞤴𞤲𞤣𞤫𞤫𞤶𞤭 𞤥𞤢𞤧𞤭𞤲 𞤯𞤮𞤲 𞤼𞤮𞤲.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>𞤯𞤵'𞤵𞤥 𞤼𞤢𞤺𞤣𞤭 𞤯𞤮𞤲 𞤥𞤢𞤪𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 CS2 𞤵𞤥𞤥𞤢𞤢𞤼𞤮𞤮𞤪𞤫. 𞤸𞤮𞤳𞤳𞤢 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤲𞤺𞤢𞤥 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 App 730 𞤬𞤵𞤵 𞤫 𞤱𞤢𞤯𞤵𞤺𞤮 Steam Game Server Login Token 𞤬𞤫𞤫𞤪𞤫 𞤲𞤺𞤢𞤥 𞤸𞤢𞤢𞤤𞤢 𞤯𞤮. 𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤺𞤣𞤭 𞤺𞤮'𞤮.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 𞤱𞤢𞤳𞤳𞤢𞤼𞤭 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 64-bit .NET 6 𞤳𞤮 CryoFall 𞤴𞤭𞤯𞤭. 𞤸𞤮𞤳𞤳𞤢 Data\SettingsServer.xml 𞤩𞤢𞤢𞤱𞤮 𞤬𞤵𞤯𞤵𞤺𞤮 𞤬𞤵𞤯𞤵𞤺𞤮.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 Node.js 𞤫 𞤴𞤭'𞤵𞤺𞤮 start.bat 𞤸𞤢𞤩𞤩𞤢𞤢𞤯𞤮 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮. 𞤯𞤵𞤥 𞤸𞤵𞤱𞤭𞤪𞤢𞤴 npm install 𞤼𞤮𞤳𞤳𞤭 npm start 𞤲𞤣𞤫𞤲 𞤮 𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤧𞤳𞤢 𞤳𞤮 𞤥𞤮𞤰𞤰𞤭𞤲𞤢𞤼𞤢 𞤼𞤮 𞤥𞤮𞤰𞤭𞤲𞤢𞤼𞤢. 𞤸𞤮𞤳𞤳𞤢 settings.json 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>𞤲𞤣𞤢𞤢 𞤳𞤮 𞤸𞤢𞤩𞤩𞤭𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤢𞤩𞤩𞤭𞤭𞤯𞤮 𞤴𞤫𞤫𞤧𞤮 𞤲𞤮𞤣𞤣𞤵𞤺𞤮 𞤶𞤮𞤳𞤳𞤫𞤪𞤫. 𞤱𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤣𞤫𞤬𞤢𞤵𞤤𞤼 𞤯𞤮𞤲 𞤲𞤢𞤬𞤼𞤭𞤪𞤢 UDP 7777 𞤫 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>𞤴𞤭𞤭𞤤𞤢 𞤼𞤢𞤺𞤣𞤭 𞤧𞤫𞤪𞤾𞤫𞤪, 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤼𞤢𞤺𞤣𞤭 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤. 𞤷𞤫𞤫𞤪𞤲𞤮 𞤭𞤣 𞤧𞤫𞤪𞤾𞤫𞤪 𞤼𞤮 𞤮𞤲 𞤶𞤢𞤩𞤭𞤭 𞤸𞤢𞤢𞤤𞤢𞤢𞤶𞤭 𞤯𞤵𞤵𞤯𞤯𞤭.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>𞤴𞤭'𞤭 Start Dedicated Server.bat 𞤶𞤫 𞤸𞤮𞤳𞤳𞤭 𞤫 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤯𞤵𞤥 𞤴𞤫𞤫𞤧𞤮 𞤸𞤵𞤵𞤼𞤮𞤪𞤫. 𞤱𞤢𞤲𞤢𞤢 𞤱𞤢𞤯𞤵𞤺𞤮 𞤳𞤵𞤦𞤢𞤪𞤵𞤵𞤶𞤭 𞤳𞤵𞤦𞤢𞤪𞤵𞤵𞤶𞤭 𞤲𞤣𞤫𞤪 𞤭𞤲𞤼𞤫𞤪𞤲𞤫𞤼 𞤲𞤣𞤫𞤪 𞤳𞤵𞤦𞤢𞤪𞤵𞤵𞤶𞤭 𞤬𞤵𞤯𞤵𞤺𞤮 𞤲𞤣𞤫𞤪 Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>𞤴𞤭'𞤢 duckoleon_content\config\ConfigTemplate.txt 𞤲𞤣𞤫𞤲 𞤸𞤢𞤩𞤩𞤭𞤼𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 𞤥𞤭𞤧𞤢𞤢𞤤𞤵 𞤸𞤮𞤳𞤳𞤭. 𞤷𞤭𞤱𞤺𞤢𞤤 𞤲𞤺𞤢𞤤 𞤯𞤮𞤲 𞤶𞤢𞤩𞤩𞤢 𞤶𞤮𞤲𞤣𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤥𞤵𞤥.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix 𞤸𞤵𞤵𞤼𞤮𞤪𞤭 𞤣𞤵𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 Synix 𞤲𞤣𞤫𞤪 ServerData. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 ServerData\appsettings.json 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤣𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 𞤲𞤣𞤫𞤪 ServerData\Worlds\Synix 𞤲𞤺𞤢𞤥 𞤵𞤣𞤣𞤵𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞤳𞤫𞤪𞤫.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>𞤴𞤭𞤯𞤵𞤺𞤮 𞤣𞤢𞤦𞤢𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤸𞤢𞤢𞤤𞤢 𞤩𞤫𞤧𞤲𞤺𞤵 API 𞤸𞤢𞤱𞤼𞤢𞤢𞤥𞤢 𞤲𞤣𞤫𞤪 README.md. 𞤬𞤵𞤵𞤯𞤢𞤤 𞤼𞤢𞤺𞤣𞤭 𞤯𞤮𞤲 𞤲𞤢𞤬𞤼𞤭𞤪𞤢 𞤨𞤮𞤪𞤼 3000 𞤦𞤢𞤲𞤢 𞤣𞤫𞤬𞤢𞤵𞤤𞤼.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 GrappleServer 𞤸𞤢𞤩𞤩𞤭𞤭𞤯𞤵𞤥 𞤦𞤫𞤫 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤤𞤮𞤺𞤺𞤭𞤲𞤺. 𞤲𞤢𞤬𞤼𞤮𞤪𞤮𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤵𞤺𞤮 𞤫 𞤶𞤮𞤳𞤳𞤮𞤲𞤣𞤭𞤪𞤣𞤫.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>𞤳𞤮 Steam 𞤬𞤢𞤢𞤲𞤣𞤢𞤢𞤪𞤫 𞤬𞤵𞤯𞤯𞤭𞤭 Dropzone 𞤣𞤮𞤱 Wetlands. 𞤲𞤢𞤬𞤼𞤮𞤪𞤢𞤢𞤳𞤭 𞤣𞤫𞤬𞤼𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤶𞤫 𞤸𞤮𞤳𞤳𞤭 𞤲𞤺𞤢𞤥 𞤴𞤭'𞤵𞤺𞤮 𞤸𞤢𞤢𞤤𞤢 𞤷𞤭𞤴𞤢, 𞤤𞤭𞤥𞤺𞤢𞤤 𞤦𞤮𞤼 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤥𞤢𞤼𞤷𞤸.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>𞤱𞤮𞤲𞤣𞤭𞤪𞤢 ServerConfig.ini 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮. Synix 𞤱𞤵𞤪𞤼𞤭𞤲𞤭 ServerMap 𞤸𞤢𞤩𞤩𞤭𞤭𞤯𞤮 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤 𞤲𞤺𞤢𞤤.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>𞤲𞤢𞤬𞤼𞤭𞤪𞤢 Configs\server.example.ini 𞤦𞤢𞤲𞤢 𞤼𞤢𞤺𞤣𞤭 𞤲𞤺𞤢𞤥 𞤬𞤭𞤶𞤭𞤪𞤣𞤫, Steam 𞤫 𞤰𞤫𞤤𞤤𞤭𞤼𞤢𞤢𞤪𞤫 𞤨𞤮𞤪𞤼. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤢𞤪𞤯𞤭𞤭𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞤢𞤯𞤢 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>𞤬𞤵𞤵𞤯𞤵𞤺𞤮 𞤢𞤪𞤢𞤲𞤣𞤫 𞤯𞤮𞤲 𞤱𞤢𞤯𞤭 server.yaml. 𞤧𞤢𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤴𞤫𞤫𞤧𞤮 𞤸𞤢𞤱𞤪𞤵𞤺𞤮 𞤬𞤢𞤴𞤤. 𞤯𞤵𞤵𞤪𞤵𞤳𞤭 server.example.yaml 𞤦𞤢𞤲𞤢 𞤼𞤢𞤺𞤣𞤭 𞤫 𞤴𞤭'𞤵𞤺𞤮 𞤸𞤢𞤳𞤳𞤭𞤤𞤤𞤢𞤢𞤶𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤 𞤲𞤫𞤼𞤱𞤮𞤪𞤳.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Gang Beasts. 𞤴𞤭𞤴𞤢 𞤭𞤲𞤲𞤣𞤫, 𞤨𞤮𞤪𞤼, 𞤨𞤢𞤧𞤧𞤱𞤮𞤪𞤣 𞤫 𞤴𞤭𞤴𞤢𞤢𞤺𞤮 𞤵𞤥𞤥𞤢𞤢𞤼𞤮𞤮𞤪𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤪𞤾𞤫𞤪 𞤱𞤪𞤢𞤨𞤨𞤫𞤪 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤧𞤼𞤭𞤲𞤺.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>𞤯𞤵𞤵𞤥 𞤼𞤢𞤺𞤣𞤭 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 GoldSrc 𞤦𞤫𞤫 𞤥𞤮𞤣 zamnhlmp. 𞤲𞤣𞤢𞤢 𞤳𞤮 𞤥𞤮𞤣 𞤸𞤢𞤩𞤩𞤭𞤭 𞤫 𞤥𞤢𞤨𞤶𞤭 𞤸𞤢𞤩𞤩𞤭𞤭𞤯𞤭 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Industrial Legion. Synix 𞤬𞤵𞤯𞤯𞤭𞤭 Warfare4Server 𞤦𞤫𞤫 𞤤𞤢𞤢𞤱𞤮𞤤 𞤤𞤮𞤺 Steam. 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤣𞤢𞤪𞤲𞤣𞤫 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳𞤭𞤲𞤺.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>𞤬𞤵𞤯𞤯𞤵𞤺𞤮 𞤺𞤮'𞤮, 𞤶𞤮𞤮𞤯𞤵𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪, 𞤩𞤢𞤢𞤱𞤮 𞤯𞤮𞤲 𞤼𞤢𞤰𞤵𞤺𞤮 InfiniteRails_Data\config.txt. whitelist.txt 𞤺𞤮'𞤮 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤴𞤭𞤥𞤩𞤫 𞤬𞤵𞤵 𞤤𞤢𞤢𞤱𞤮𞤤.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>𞤯𞤵𞤵𞤥 𞤬𞤵𞤯𞤯𞤭𞤼𞤮𞤼𞤮 𞤥𞤢𞤨𞤮𞤤 EpicCity. 𞤴𞤭'𞤢 𞤦𞤮𞤮𞤣𞤫 𞤲𞤢𞤲𞤵𞤺𞤮, 𞤳𞤮'𞤫 𞤥𞤢𞤲𞤲𞤺𞤮𞤮𞤶𞤭 𞤫 𞤭𞤲𞤲𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤴𞤫𞤫𞤧𞤮 𞤼𞤮'𞤮 𞤥𞤢𞤩𞤩𞤭𞤼𞤭𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 server-config.json 𞤦𞤫𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤢𞤩𞤩𞤮𞤮𞤱𞤮 𞤥𞤢𞤤𞤤𞤢 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤 𞤧𞤫𞤪𞤾𞤫𞤪 𞤧 --init-config. 𞤴𞤭'𞤭 𞤸𞤢𞤱𞤪𞤵𞤳𞤭 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮. 𞤼𞤢𞤢 𞤢𞤣𞤣𞤢𞤲𞤢 𞤳𞤮'𞤫 𞤳𞤵𞤵𞤺𞤢𞤤 𞤳𞤵𞤵𞤺𞤢𞤤 𞤲𞤣𞤫𞤪 𞤳𞤵𞤵𞤺𞤢𞤤 𞤬𞤵𞤯𞤵𞤺𞤮.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>𞤯𞤮'𞤮'𞤮 𞤯𞤮𞤲 𞤯𞤮𞤲 𞤸𞤢𞤢𞤲𞤣𞤭 𞤣𞤮𞤱 𞤳𞤮'𞤫 𞤥𞤮'𞤮 𞤯𞤮𞤲 𞤲𞤣𞤫𞤪 Setup Instructions 𞤲𞤣𞤫𞤲 𞤯𞤮𞤲 𞤸𞤢𞤢𞤲𞤭 JsonData\ServerInfo.json 𞤸𞤢𞤢 𞤩𞤢𞤢𞤱𞤮 𞤸𞤮𞤯𞤵𞤺𞤮. 𞤲𞤣𞤢𞤢𞤪𞤫𞤫 𞤳𞤮 .NET 𞤴𞤭𞤯𞤭 𞤲𞤺𞤢𞤥 Windows 𞤥𞤢𞤩𞤩𞤵𞤺𞤮.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>𞤪𞤫𞤾𞤭𞤫𞤱 KoA\Saved\Config\WindowsServer\GameExample.ini 𞤧𞤫𞤼𞤼𞤭𞤲𞤢 𞤭𞤲𞤲𞤣𞤫 𞤧𞤫𞤧𞤧𞤭𞤮𞤲, 𞤪𞤮𞤳𞤳𞤫 𞤭𞤲𞤲𞤣𞤫 𞤫 𞤩𞤫𞤧𞤲𞤺𞤵 𞤩𞤫𞤧𞤲𞤺𞤵 𞤲𞤣𞤫𞤪 Game.ini 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤧𞤼𞤭𞤲𞤺.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Legends of Aria Eternal. 𞤱𞤮𞤲𞤣𞤭𞤪𞤢 𞤩𞤫𞤧𞤲𞤺𞤵 𞤥𞤢𞤢𞤯𞤢 𞤲𞤣𞤫𞤪 𞤧𞤫𞤪𞤾𞤫𞤪 𞤤𞤢𞤲𞤷𞤫𞤪. 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮𞤯𞤮 𞤲𞤺𞤢𞤥 𞤬𞤵𞤯𞤯𞤵𞤺𞤮 𞤫 𞤸𞤢𞤤𞤳𞤭 𞤩𞤫𞤧𞤲𞤺𞤵.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>𞤳𞤮𞤨𞤨𞤭 server.rp-example.cfg 𞤳𞤮 server.drift-example.cfg 𞤼𞤮 server.cfg 𞤫 𞤸𞤢𞤱𞤪𞤭𞤼𞤢 𞤯𞤵𞤥 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤯𞤢𞤥. 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮 𞤪𞤫𞤤𞤢𞤴 Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>𞤳𞤮 DeathMatch 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤬𞤢𞤸𞤭𞤲 𞤯𞤮𞤲 𞤲𞤢𞤬𞤼𞤭𞤪𞤢 DM-Mars 𞤫 𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 DedicatedServer2. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 Steam 𞤫 𞤨𞤮𞤪𞤼𞤵𞤵𞤶𞤭 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤯𞤢𞤥.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>𞤨𞤪𞤮𞤬𞤭𞤭𞤤𞤭 𞤯𞤭𞤭 𞤭𞤲𞤢 𞤯𞤢𞤩𞤩𞤢 𞤤𞤢𞤢𞤱𞤮𞤤 𞤸𞤢𞤱𞤼𞤭. 𞤼𞤢𞤱𞤭 README_SERVER.txt 𞤲𞤺𞤢𞤥 DirectPlay 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 AllSrv 𞤺𞤮'𞤮𞤼𞤮 𞤲𞤣𞤫𞤪 𞤤𞤢𞤢𞤱𞤮𞤤 𞤸𞤢𞤱𞤼𞤢𞤢𞤣𞤫. 𞤱𞤮𞤲𞤣𞤭𞤪𞤼𞤢𞤢 𞤳𞤮'𞤫 𞤳𞤵𞤵𞤺𞤢𞤤 Allegiance Windows 𞤢𞤪𞤢𞤲𞤣𞤫. Synix 𞤲𞤢𞤢 𞤯𞤮𞤲 𞤸𞤢𞤩𞤩𞤭𞤼𞤢 𞤱𞤢𞤤𞤢 𞤯𞤮𞤲 𞤶𞤢𞤩𞤩𞤢 𞤳𞤵𞤵𞤺𞤢𞤤 𞤲𞤺𞤢𞤤.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>𞤯𞤵𞤵𞤥 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 4v4 Hunt 𞤬𞤢𞤢𞤲𞤣𞤢𞤢𞤪𞤫 𞤣𞤮𞤱 Mansion. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤤𞤫𞤴𞤣𞤭 𞤫 𞤶𞤮𞤳𞤳𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤶𞤮𞤳𞤳𞤮𞤲𞤣𞤭𞤪𞤯𞤫 𞤣𞤮𞤱 start_server.bat 𞤶𞤫 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤼𞤮 𞤮 𞤱𞤢𞤴𞤤𞤭 𞤤𞤢𞤢𞤦𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞤱𞤯𞤮 𞤥𞤢𞤱𞤯𞤮 𞤲𞤢𞤬𞤼𞤭𞤪𞤼𞤢 𞤨𞤮𞤪𞤼 𞤣𞤭𞤺𞤢 Dedicated Server.bat 𞤶𞤫 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤣𞤮𞤱 𞤣𞤫𞤬𞤢𞤵𞤤𞤼. 𞤴𞤭'𞤢 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤧𞤼𞤭𞤲𞤺.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix 𞤸𞤵𞤵𞤼𞤮𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 Windows 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 𞤲𞤣𞤫𞤪 𞤢𞤤𞤨𞤸𞤢 𞤣𞤮𞤱𞤲𞤤𞤮𞤢𞤣. 𞤴𞤭'𞤢 𞤳𞤮'𞤫 𞤱𞤢𞤪𞤵𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤣𞤫𞤲 𞤼𞤭𞤥𞤥𞤭𞤲𞤢 𞤳𞤮'𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤩𞤢𞤢𞤱𞤮 𞤩𞤢𞤢𞤱𞤮 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Operation Valor. 𞤸𞤮𞤳𞤳𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤 𞤫 𞤲𞤣𞤫𞤪 𞤤𞤢𞤢𞤩𞤢𞤤 𞤲𞤺𞤢𞤤 𞤸𞤮𞤳𞤳𞤢𞤼𞤢. 𞤴𞤭𞤴𞤢 𞤤𞤢𞤢𞤱𞤮𞤤 𞤷𞤭𞤴𞤢 𞤫 𞤧𞤫𞤼𞤼𞤭𞤲𞤺𞤮𞤤 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤯𞤭 𞤩𞤫 𞤷𞤵𞤩𞤭𞤭 𞤲𞤺𞤢𞤥 𞤸𞤮𞤳𞤳𞤵𞤺𞤮 𞤷𞤭𞤴𞤢𞤢𞤪𞤵𞤩𞤫 𞤤𞤢𞤢𞤱𞤮𞤤.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>𞤪𞤫𞤾𞤭𞤫𞤱 SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini 𞤲𞤣𞤢𞤢 Outerstellar_ServerOverrides_Help.txt 𞤲𞤺𞤢𞤥 𞤼𞤢𞤦𞤦𞤭𞤼𞤭𞤲𞤮𞤤 𞤼𞤢𞤺𞤣𞤭.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Over The Top: WWI. 𞤴𞤭𞤭𞤤𞤢 ServerInfo.ini 𞤫 ServerConfiguration.ini 𞤲𞤣𞤫𞤪 𞤣𞤫𞤬𞤼𞤫 𞤧𞤫𞤪𞤾𞤫𞤪. 𞤸𞤮𞤳𞤳𞤢 𞤣𞤢𞤦𞤢𞤪𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤫 𞤸𞤢𞤱𞤼𞤢𞤢𞤣𞤫 𞤼𞤮𞤲 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Past Fate. 𞤴𞤭'𞤢 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤢𞤩𞤩𞤮𞤮𞤩𞤫 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤧𞤼𞤭𞤲𞤺. 𞤤𞤢𞤥𞤢𞤪𞤺𞤢𞤤 𞤬𞤵𞤯𞤯𞤵𞤺𞤮 Windows 𞤯𞤮𞤲 𞤰𞤭𞤱𞤮 𞤣𞤭𞤺𞤢 𞤳𞤵𞤵𞤺𞤢𞤤 𞤧𞤫𞤪𞤾𞤫𞤪 Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix 𞤱𞤵𞤪𞤼𞤭𞤲𞤭 𞤦𞤭𞤲𞤢𞤪𞤴 Windows 𞤭𞤲𞤲𞤣𞤫 𞤲𞤣𞤫𞤪 StartServer.bat. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 RemSurvival\Saved\Config\WindowsServer 𞤷𞤢𞤺𞤺𞤢𞤤 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤢𞤪𞤢𞤲𞤣𞤫.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>𞤱𞤮𞤲𞤣𞤭𞤪𞤢 Renown_Combat\Saved\Config\WindowsServer\Engine.ini 𞤦𞤫𞤫 𞤼𞤢𞤺𞤣𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 EpicOnlineServices 𞤣𞤢𞤪𞤲𞤣𞤫 𞤨𞤵𞤦𞤤𞤭𞤧𞤸𞤫𞤪'𞤧. 𞤸𞤮𞤳𞤳𞤢 𞤳𞤮'𞤫 𞤳𞤮'𞤫 𞤥𞤢𞤢𞤳𞤭. 𞤲𞤣𞤢𞤢 𞤤𞤢𞤢𞤩𞤢𞤤 𞤤𞤢𞤢𞤩𞤢𞤤 𞤦𞤫𞤢𞤷𞤮𞤲 𞤫 𞤨𞤮𞤪𞤼 RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤱𞤢𞤳𞤳𞤢𞤼𞤭 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 x64 .NET 8. 𞤲𞤣𞤫𞤪 config.json, 𞤧𞤫𞤼 AutoStartWorldName 𞤼𞤮 𞤣𞤵𞤲𞤭𞤴𞤢𞤪𞤵 𞤲𞤣𞤵 𞤱𞤮𞤮𞤣𞤭, 𞤥𞤢𞤤𞤤𞤢 𞤧𞤫𞤼 AutoCreateAndLoadWorld. 𞤸𞤮𞤳𞤳𞤢 𞤳𞤮'𞤫 𞤥𞤢𞤩𞤩𞤫 𞤲𞤺𞤢𞤥 𞤩𞤫 𞤥𞤦𞤢𞤤𞤼𞤭𞤲𞤢 𞤢𞤣𞤵𞤲𞤢𞤢𞤪𞤵.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞤱𞤯𞤮. 𞤴𞤭'𞤢 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤲𞤣𞤫𞤲 𞤴𞤫𞤫𞤧𞤮 𞤩𞤫𞤴𞤣𞤢𞤢𞤣𞤫 𞤢𞤣𞤣𞤪𞤫𞤧𞤧 𞤥𞤢𞤢𞤳𞤮.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>𞤲𞤢𞤬𞤼𞤮𞤪𞤮𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤢𞤩𞤩𞤢𞤢𞤯𞤮 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤧𞤫𞤧𞤧𞤭𞤮𞤲 𞤲𞤣𞤫𞤲 𞤬𞤵𞤯𞤯𞤮𞤪𞤵𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪. 𞤱𞤮𞤲𞤣𞤮𞤲𞤣𞤮𞤲𞤣𞤭𞤪𞤭 𞤫 𞤶𞤢𞤢𞤴𞤲𞤣𞤫𞤫𞤪𞤫 𞤲𞤣𞤫 𞤩𞤫𞤴𞤣𞤢𞤢𞤳𞤭.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 server.cfg 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮. 𞤴𞤭𞤴𞤢 Readme-Server.txt 𞤬𞤮𞤪 𞤧𞤫𞤪𞤾𞤫𞤪 𞤤𞤭𞤥𞤭𞤼𞤧 𞤢𞤲𞤣 𞤼𞤸𞤫 𞤬𞤭𞤤𞤫𞤧 𞤵𞤲𞤣𞤫𞤪 ServerConfig 𞤬𞤮𞤪 𞤺𞤢𞤥𞤫 𞤧𞤫𞤼𞤼𞤭𞤲𞤺𞤧.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>𞤱𞤢𞤲𞤮 SERVER_HOSTING_AGREEMENT.txt 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮. 𞤧𞤫𞤪𞤾𞤫𞤪 𞤩𞤮𞤮𞤴𞤯𞤮 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮𞤱𞤮 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮 Steam 𞤭𞤣 𞤲𞤣𞤫 𞤮 𞤬𞤵𞤯𞤯𞤭𞤭.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix 𞤬𞤵𞤯𞤯𞤭𞤼𞤮𞤼𞤮 dedicated_server.exe 𞤣𞤮𞤱 𞤸𞤮𞤮𞤪𞤫. 𞤴𞤭'𞤢 𞤤𞤢𞤢𞤦𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤷𞤮𞤲𞤧𞤮𞤤𞤫 𞤫 𞤺𞤢𞤥𞤫 𞤦𞤫𞤬𞤮𞤪𞤫 𞤧𞤸𞤢𞤪𞤭𞤲𞤺 𞤷𞤮𞤲𞤲𞤫𞤷𞤼𞤭𞤮𞤲 𞤣𞤫𞤼𞤢𞤭𞤤𞤧.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤤 𞤬𞤵𞤯𞤯𞤭𞤼𞤮𞤼𞤮 𞤲𞤣𞤫𞤪 𞤤𞤢𞤢𞤱𞤮𞤤 𞤵𞤥𞤥𞤢𞤢𞤼𞤮𞤮𞤪𞤫. 𞤴𞤭𞤭𞤤𞤢 𞤬𞤢𞤴𞤤𞤶𞤭 game_server_config JSON 𞤲𞤣𞤫𞤪 Bin.Release.Dedicated 𞤲𞤺𞤢𞤥 𞤳𞤵𞤵𞤺𞤢𞤤 𞤲𞤺𞤢𞤤 𞤲𞤺𞤢𞤯𞤢𞤼𞤢.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>𞤴𞤭'𞤭 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤶𞤢𞤩𞤩𞤵𞤺𞤮 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤷𞤢𞤺𞤺𞤢𞤤 𞤬𞤵𞤯𞤵𞤺𞤮 𞤢𞤪𞤢𞤲𞤣𞤫. 𞤸𞤢𞤲𞤣𞤫𞤫𞤶𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤴𞤢𞤸𞤵𞤺𞤮 𞤴𞤢𞤸𞤵𞤵𞤺𞤮 𞤬𞤫𞤫𞤪𞤫 𞤬𞤫𞤫𞤪𞤫 𞤼𞤮 𞤯𞤵𞤥 𞤯𞤮𞤲 𞤴𞤢𞤸𞤵𞤺𞤮 𞤲𞤣𞤫𞤪 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮𞤤.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>𞤴𞤭'𞤢 𞤳𞤮 𞤸𞤢𞤱𞤼𞤭 𞤫 serverconfig.txt 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮. 𞤲𞤣𞤢𞤢 𞤳𞤮'𞤫 𞤲𞤺𞤮𞤲𞤳𞤢, 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤬𞤢𞤴𞤤 𞤫 Steam 𞤰𞤢𞤥𞤯𞤫 𞤲𞤣𞤫𞤪 𞤬𞤢𞤴𞤤 𞤲𞤺𞤢𞤤.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>𞤳𞤮 𞤬𞤵𞤯𞤯𞤢𞤥 𞤬𞤵𞤯𞤯𞤢𞤥 𞤱𞤢𞤯𞤭 Configs\WorldConfig.ini. 𞤼𞤢𞤱𞤢 𞤬𞤵𞤯𞤯𞤭𞤼𞤮𞤤 𞤲𞤺𞤢𞤥 𞤼𞤭𞤥𞤥𞤵𞤺𞤮, 𞤶𞤮𞤮𞤯𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪, 𞤲𞤣𞤫𞤲 𞤸𞤢𞤱𞤪𞤭𞤼𞤢 𞤬𞤢𞤴𞤤 𞤲𞤺𞤮𞤤 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤧𞤼𞤭𞤲𞤺.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Starbound. 𞤬𞤵𞤯𞤯𞤵𞤺𞤮 𞤺𞤮'𞤮, 𞤶𞤮𞤮𞤯𞤮𞤪𞤺𞤮, 𞤩𞤢𞤢𞤱𞤮 𞤦𞤮𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 storage\starbound_server.config. 𞤧𞤫𞤼𞤼𞤭𞤪𞤵𞤺𞤮 𞤸𞤢𞤳𞤳𞤭𞤤𞤤𞤢𞤢𞤶𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤳𞤮𞤲𞤼𞤭 𞤬𞤭𞤶𞤭𞤪𞤤𞤮𞤮𞤱𞤮 𞤼𞤮𞤲 𞤴𞤫𞤫𞤧𞤮 𞤣𞤢𞤪𞤲𞤵𞤳𞤭 𞤧𞤫𞤪𞤾𞤫𞤪.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste 𞤯𞤮𞤲 𞤼𞤢𞤺𞤭 𞤣𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 𞤼𞤢𞤺𞤣𞤭 𞤲𞤣𞤫𞤪 𞤬𞤵𞤯𞤯𞤢𞤥. 𞤯𞤵𞤵𞤪𞤵𞤳𞤭 𞤦𞤢𞤲𞤣𞤭𞤪𞤣𞤫 𞤸𞤢𞤱𞤼𞤢𞤢𞤣𞤫 𞤫 𞤳𞤢𞤪𞤢𞤤𞤤𞤢𞤢𞤺𞤢𞤤 𞤩𞤫𞤴𞤣𞤭𞤭𞤲𞤺𞤮 𞤣𞤭𞤺𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤷𞤮𞤲𞤧𞤮𞤤𞤫. 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮𞤩𞤫 𞤲𞤮𞤳𞤳𞤵 𞤭𞤲𞤢 𞤱𞤢𞤢𞤱𞤭 𞤴𞤭'𞤵𞤺𞤮 𞤩𞤫𞤧𞤲𞤺𞤵 𞤩𞤫𞤧𞤲𞤺𞤵 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤼𞤮 𞤢 𞤸𞤢𞤱𞤼𞤭 𞤫 𞤲𞤣𞤫𞤪 𞤧𞤵𞤩𞤢𞤢𞤶𞤭 𞤬𞤵𞤯𞤯𞤢𞤥.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat 𞤯𞤮𞤲 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤳𞤮'𞤫 𞤱𞤭'𞤵𞤺𞤮 𞤲𞤺𞤢𞤥 𞤸𞤢𞤢𞤤𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤸𞤢𞤢𞤤𞤢 𞤷𞤭𞤴𞤢. 𞤬𞤵𞤤𞤥𞤭𞤲𞤭 𞤯𞤭𞤯𞤢𞤱𞤳𞤢 𞤲𞤣𞤫𞤪 𞤬𞤢𞤲𞤲𞤵 𞤧𞤫𞤪𞤾𞤫𞤪. 𞤸𞤢𞤲𞤣𞤫 𞤲𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤱𞤵𞤪𞤼𞤭, 𞤩𞤮𞤮𞤴𞤥𞤢.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 options.ini 𞤲𞤣𞤫𞤪 Community-Server-Build. 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤮 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤯𞤮𞤲 𞤲𞤢𞤲𞤢 𞤣𞤮𞤱 TCP 𞤨𞤮𞤪𞤼 58778. 𞤩𞤫𞤴𞤣𞤢 𞤩𞤫𞤧𞤲𞤺𞤵 𞤩𞤫𞤧𞤲𞤺𞤵 𞤼𞤢𞤲 𞤦𞤫𞤫 𞤴𞤭𞤥𞤩𞤫 𞤩𞤫 𞤥𞤦𞤢𞤯𞤢𞤼𞤢 𞤺𞤮𞤮𞤲𞤯𞤭𞤲𞤳𞤭.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>𞤲𞤣𞤢𞤢𞤪𞤫𞤫 𞤸𞤢𞤢𞤤𞤢 𞤣𞤵𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 𞤲𞤣𞤫𞤪 settings.json 𞤲𞤺𞤢𞤥 𞤬𞤵𞤯𞤯𞤵𞤺𞤮. Synix 𞤯𞤮𞤲 𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤺𞤣𞤭 𞤣𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤱𞤪𞤭𞤼𞤢 𞤼𞤮 𞤮𞤲 𞤱𞤢𞤴𞤤𞤭 𞤭𞤲𞤲𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪, 𞤨𞤢𞤧𞤧𞤱𞤮𞤪𞤣, 𞤨𞤮𞤪𞤼 𞤥𞤢𞤤𞤤𞤢 𞤣𞤢𞤪𞤲𞤣𞤫 𞤨𞤤𞤢𞤴𞤫𞤪.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤯𞤭 𞤲𞤺𞤢𞤥 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤣𞤫 𞤳𞤵𞤵𞤼𞤮𞤪𞤺𞤢𞤤. 𞤴𞤭𞤯𞤵𞤺𞤮 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫𞤶𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤳𞤮 𞤸𞤢𞤢𞤲𞤭 𞤸𞤢 𞤲𞤫𞤼𞤱𞤮𞤪𞤳 𞤴𞤫𞤫𞤧𞤮 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤬𞤢𞤲𞤲𞤵.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>𞤬𞤵𞤯𞤯𞤭𞤼𞤢𞤢𞤪𞤫 𞤺𞤮'𞤮, 𞤲𞤣𞤫𞤲 𞤶𞤮𞤮𞤯𞤮𞤼𞤮. 𞤼𞤢𞤱𞤭 SNM2020\Content\Docs\Dedicated-Server-README.txt 𞤲𞤺𞤢𞤥 𞤸𞤢𞤱𞤪𞤵𞤺𞤮 Saved\Config\WindowsServer\Game.ini. 𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤺𞤺𞤮 𞤼𞤢𞤺𞤺𞤮𞤮𞤱𞤮 Steam 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 𞤭𞤲𞤲𞤣𞤫 𞤧𞤫𞤪𞤾𞤫𞤪.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>𞤧𞤵𞤩𞤢𞤢 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤳𞤢𞤪𞤢𞤤𞤤𞤢𞤢𞤶𞤭 𞤲𞤣𞤫𞤪 dedicated_server_config.json 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤 𞤳𞤮𞤮𞤣𞤫 𞤲𞤣𞤫𞤪 dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>𞤴𞤭𞤴𞤢 𞤣𞤢𞤦𞤢𞤪𞤫𞤫𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤫 𞤤𞤢𞤢𞤱𞤮𞤤 𞤩𞤢𞤢𞤱𞤮 𞤬𞤵𞤯𞤯𞤢𞤥. 𞤲𞤢𞤢𞤱𞤣𞤫 Steam 𞤯𞤮𞤲 𞤱𞤵𞤪𞤼𞤭𞤲𞤢 𞤧𞤫𞤪𞤾𞤫𞤪 Windows 𞤲𞤣𞤫𞤪 TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>𞤬𞤭𞤪𞤮 𞤤𞤢𞤢𞤩𞤲𞤣𞤫 𞤱𞤮𞤲𞤭 LAN. 𞤱𞤢𞤲𞤮 server.cfg 𞤩𞤢𞤢𞤱𞤮 𞤬𞤵𞤯𞤵𞤺𞤮 𞤬𞤵𞤯𞤵𞤺𞤮 𞤲𞤣𞤫𞤲 𞤸𞤢𞤩𞤩𞤭𞤼𞤢 𞤳𞤮 𞤩𞤫𞤧𞤣𞤢 𞤴𞤫𞤫𞤧𞤮 𞤸𞤮𞤳𞤳𞤭 𞤳𞤮'𞤫 𞤥𞤢𞤩𞤩𞤮𞤮𞤶𞤭 𞤭𞤲𞤼𞤫𞤪𞤲𞤫𞤼.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>𞤬𞤫𞤣𞤣𞤫 Windows 𞤬𞤵𞤯𞤲𞤢𞤢𞤳𞤭 𞤬𞤮𞤮𞤲𞤣𞤭𞤪𞤢𞤢𞤳𞤭 PowerShell. 𞤴𞤭'𞤢 README.en.md 𞤫 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤲𞤮𞤳𞤳𞤵𞤵𞤪𞤫 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤵𞤺𞤮. 𞤣𞤫𞤬𞤼𞤫𞤪𞤫 example.env 𞤳𞤮 𞤼𞤢𞤺𞤣𞤭 𞤼𞤢𞤲.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix 𞤬𞤵𞤯𞤯𞤭𞤼𞤭𞤪𞤭 𞤧𞤫𞤪𞤾𞤫𞤪 𞤴𞤢𞤸𞤵𞤺𞤮 𞤦𞤫𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 Steam 𞤫 𞤤𞤮𞤺 𞤮𞤨𞤼𞤭𞤮𞤲. 𞤴𞤭'𞤢 𞤲𞤣𞤫𞤪 𞤤𞤮𞤺 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤳𞤮'𞤫 𞤥𞤢.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix 𞤬𞤵𞤯𞤯𞤭𞤭 𞤥𞤮𞤣𞤮𞤤 TTT 𞤲𞤣𞤫𞤪 𞤥𞤮𞤣𞤮𞤤 𞤷𞤮𞤲𞤧𞤮𞤤𞤫. 𞤲𞤣𞤢𞤢𞤪𞤫𞤫 ttt\server.cfg 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤥𞤢𞤨𞤨𞤫 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 README_server.txt 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮. 𞤁𞤵𞥅𞤯𞤮𞤪𞤺𞤢𞤤 𞤰𞤢𞤥𞤯𞤫 = 𞤏𞤭𞤲𞤣𞤢𞤲𞤣𞤫 𞤴𞤫𞥅𞤧𞤮 + 1. 𞤸𞤮𞤳𞤳𞤢 𞤯𞤭 𞤯𞤭𞤯𞤮 𞤬𞤵𞤵 𞤲𞤺𞤢𞤥 𞤣𞤢𞤤𞤭𞤭𞤤𞤢 𞤺𞤮'𞤮𞤼𞤮.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>𞤸𞤢𞤲𞤣𞤫𞤫 𞤲𞤣𞤫𞤪 Steam 𞤦𞤫𞤫 𞤳𞤮𞤮𞤣𞤫 𞤯𞤫 𞤥𞤢𞤪𞤯𞤮 Ultimate Poker. 𞤸𞤮𞤳𞤳𞤢 𞤼𞤢𞤦𞤭𞤼𞤢𞤤 𞤥𞤢𞤢𞤯𞤢 𞤫 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤲𞤣𞤫𞤪 UP Server. 𞤼𞤢𞤦𞤭𞤼𞤭𞤲𞤭𞤭 𞤳𞤮'𞤫 𞤳𞤮𞤲𞤲𞤺𞤮𞤤 𞤲𞤣𞤫𞤪 𞤬𞤢𞤲𞤲𞤵 𞤥𞤢𞤳𞤳𞤮 𞤴𞤫𞤫𞤧𞤮 𞤲𞤮𞤣𞤣𞤵𞤺𞤮 𞤴𞤭𞤥𞤩𞤫.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>𞤸𞤮𞤳𞤳𞤢 𞤤𞤢𞤢𞤱𞤮𞤤 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤫 𞤸𞤢𞤢𞤤𞤢 𞤸𞤢𞤳𞤳𞤵𞤲𞤣𞤫 𞤬𞤵𞤯𞤵𞤺𞤮. 𞤴𞤭𞤯𞤣𞤫 𞤳𞤮 README 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤳𞤮 Steam 𞤸𞤢𞤱𞤪𞤢𞤼𞤢. 𞤴𞤭𞤥𞤩𞤫 𞤲𞤣𞤫𞤪 𞤳𞤵𞤵𞤺𞤢𞤤 𞤲𞤺𞤢𞤤 𞤲𞤢𞤬𞤼𞤭𞤪𞤭 𞤫 Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>𞤴𞤭𞤭𞤤𞤢 𞤳𞤮'𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤤𞤮𞤺 𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤺𞤢𞤥𞤫 𞤷𞤢𞤺𞤺𞤢𞤤 𞤲𞤣𞤫 𞤬𞤵𞤯𞤯𞤭𞤭. 𞤱𞤮𞤲𞤣𞤭𞤪𞤺𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤲𞤣𞤫𞤪 𞤬𞤭𞤭𞤤𞤮𞤮𞤶𞤭 𞤧𞤫𞤪𞤾𞤫𞤪'𞤫𞤲 𞤺𞤢𞤥𞤫.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>𞤯𞤵𞤵𞤥 𞤼𞤢𞤺𞤣𞤭 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮 Windows Vengeance Reboot 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮𞤱𞤮 𞤣𞤭𞤺𞤢 𞤳𞤵𞤵𞤼𞤮𞤪𞤺𞤢𞤤 𞤧𞤫𞤪𞤾𞤫𞤪 𞤸𞤢𞤦𞤢𞤪𞤵. 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤢𞤤.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 playlist.txt 𞤫 𞤼𞤢𞤱𞤼𞤮𞤪𞤫𞤫𞤣𞤫 manual.txt 𞤴𞤫𞤫𞤧𞤮 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮. 𞤬𞤫𞤣𞤣𞤫 𞤬𞤵𞤯𞤵𞤺𞤮 Steam 𞤯𞤮𞤲 𞤸𞤮𞤳𞤳𞤢𞤼𞤢 𞤦𞤮𞤼𞤶𞤭.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>𞤴𞤭'𞤢 𞤬𞤢𞤴𞤤𞤶𞤭 serverprefs 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤱𞤪𞤭𞤼𞤭 𞤫 𞤧𞤵𞤩𞤵𞤺𞤮 𞤣𞤵𞤲𞤭𞤴𞤢𞤢𞤪𞤵 𞤲𞤣𞤫𞤪 𞤷𞤮𞤲𞤧𞤮𞤤𞤫 𞤧𞤫𞤪𞤾𞤫𞤪. 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫𞤫 𞤳𞤮'𞤫 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤬𞤵𞤯𞤯𞤭𞤭𞤶𞤭 𞤩𞤢𞤢𞤱𞤮.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>𞤲𞤢𞤬𞤼𞤮𞤪𞤮𞤮 WildOmissionServerConfigurator.exe 𞤸𞤮𞤳𞤳𞤭 𞤲𞤺𞤢𞤥 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤧𞤫𞤪𞤾𞤫𞤪 𞤥𞤢𞤪𞤯𞤮 𞤲𞤺𞤢𞤥 𞤬𞤵𞤯𞤯𞤵𞤺𞤮 𞤲𞤣𞤫𞤪 Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤮𞤮 𞤼𞤢𞤺𞤭𞤪𞤮𞤤 𞤧𞤫𞤪𞤾𞤫𞤪 𞤲𞤺𞤢𞤥 𞤧𞤵𞤩𞤵𞤺𞤮 𞤫 𞤸𞤢𞤩𞤩𞤵𞤺𞤮 𞤢𞤣𞤵𞤲𞤢. 𞤼𞤢𞤦𞤭𞤼𞤭𞤲𞤭𞤭 𞤼𞤢𞤺𞤣𞤭 𞤲𞤫𞤼𞤱𞤮𞤪𞤳𞤭𞤲𞤺 𞤬𞤮𞤪 𞤼𞤸𞤫 𞤱𞤮𞤪𞤤𞤣 𞤧𞤫𞤤𞤫𞤷𞤼𞤫𞤣 𞤦𞤫𞤬𞤮𞤪𞤫 𞤧𞤸𞤢𞤪𞤭𞤲𞤺 𞤭𞤼.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>𞤴𞤭'𞤢 𞤣𞤢𞤦𞤢𞤪𞤫𞤫𞤶𞤭 𞤫 𞤬𞤵𞤪𞤧𞤢𞤼𞤵𞤵𞤶𞤭 𞤶𞤢𞤩𞤩𞤮𞤪𞤺𞤮 𞤯𞤭 Zector7Server 𞤸𞤮𞤳𞤳𞤭 𞤴𞤫𞤫𞤧𞤮 𞤩𞤫𞤴𞤣𞤢𞤢𞤺𞤮 𞤦𞤢𞤼𞤢𞤢𞤶𞤭 𞤸𞤢𞤩𞤩𞤵𞤳𞤭 𞤥𞤢.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>𞤯𞤵𞤵𞤥 𞤱𞤮𞤲𞤭 𞤶𞤢𞤢𞤴𞤲𞤣𞤫 GoldSrc. 𞤴𞤭𞤴𞤢 zp\server.cfg 𞤴𞤫𞤫𞤧𞤮 𞤬𞤵𞤯𞤵𞤺𞤮 𞤫 𞤸𞤵𞤵𞤼𞤮𞤪𞤫 𞤥𞤢𞤨𞤶𞤭 𞤶𞤫 𞤯𞤮𞤲 𞤸𞤢𞤩𞤩𞤭𞤭 𞤸𞤢 𞤲𞤣𞤫𞤪 zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>𞤪𞤫𞤾𞤭𞤫𞤱 ZSGO\Content\DedicatedServer\ServerConfig.json 𞤳𞤵𞤵𞤼𞤮𞤪𞤮𞤮𞤶𞤭 𞤬𞤫𞤫𞤪𞤫-𞤬𞤫𞤫𞤪𞤫 𞤲𞤺𞤢𞤥 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤫 Steam 𞤨𞤮𞤪𞤼𞤶𞤭 𞤱𞤭𞤯𞤼𞤮𞤮𞤶𞤭.</value></data>
 </root>

@@ -45,6 +45,27 @@ public sealed class ServerAssistanceFeatureTests
 		}
 	}
 
+	[Theory]
+	[InlineData("LIMP MODE", 0, 0)]
+	[InlineData("Starwaste", 8765, 0)]
+	public void ExistingServerImportDoesNotReserveUnmanagedPorts(string game, int port, int query)
+	{
+		GameInfo definition = GameDatabase.GetGame(game)!;
+		string folder = CreateTemporaryServerFolder(definition);
+		try
+		{
+			GameServer imported = ExistingServerImport.Create(folder, definition, "Imported server",
+				port, query, [new GameServer { ServerName = "Existing", InstallPath = Path.GetTempPath(), Port = 0, QueryPort = 0 }]);
+			Assert.Equal(port, imported.Port);
+			Assert.Equal(query, imported.QueryPort);
+			Assert.DoesNotContain(Core.GetRequiredServerPorts(imported, definition), pair => pair.Port == 0);
+		}
+		finally
+		{
+			Directory.Delete(folder, recursive: true);
+		}
+	}
+
 	[Fact]
 	public void ExistingServerImportPreservesConfigurationAndRejectsDuplicateFolders()
 	{

@@ -27,16 +27,26 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 		private readonly System.Windows.Forms.Timer _lineTimer = new() { Interval = 150 };
 
 		private bool _sending;
+		private int _closeAfterStop;
 
 		internal MinecraftConsoleDialog(GameServer server, bool embedded = false)
 		{
+			_server = server ?? throw new ArgumentNullException(nameof(server));
 			_lineTimer.Tick += (_, _) =>
 			{
+				// Stop notifications can arrive on a process/worker thread. Close on
+				// this form's UI thread, and ignore a queued stop if a new run began.
+				if (Interlocked.Exchange(ref _closeAfterStop, 0) != 0 &&
+					_server.Status == Core.StatusManager.GetStatus(Core.ServerState.Stopped) &&
+					_server.RunningProcess == null && _server.PID == null)
+				{
+					Close();
+					return;
+				}
 				for (int i = 0; i < 50 && _pendingLines.TryDequeue(out MinecraftConsoleLine? line); i++) AppendLine(line);
 			};
 			Shown += (_, _) => _lineTimer.Start();
 			Disposed += (_, _) => { _lineTimer.Dispose(); _pendingLines.Clear(); };
-			_server = server ?? throw new ArgumentNullException(nameof(server));
 			Text = LocalizationManager.Get("Menu.MinecraftServerConsole");
 			StartPosition = FormStartPosition.CenterParent;
 			ShowInTaskbar = false;
@@ -158,7 +168,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			Controls.Add(_status);
 
 			MinecraftConsoleHub.LineReceived += HandleLineReceived;
-			if (!embedded) ThemeManager.Apply(this);
+			if (!embedded)
+			{
+				MinecraftConsoleHub.ServerStopped += HandleServerStopped;
+				ThemeManager.Apply(this);
+			}
 		}
 
 		protected override void OnShown(EventArgs eventArgs)
@@ -174,6 +188,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			if (disposing)
 			{
 				MinecraftConsoleHub.LineReceived -= HandleLineReceived;
+				MinecraftConsoleHub.ServerStopped -= HandleServerStopped;
 				_quickCommandTips.Dispose();
 			}
 			base.Dispose(disposing);
@@ -307,6 +322,12 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				_sending = false;
 				if (!IsDisposed) { _send.Enabled = true; _command.Focus(); }
 			}
+		}
+
+		private void HandleServerStopped(GameServer server)
+		{
+			if (MinecraftConsoleHub.IsSameServer(_server, server) && !IsDisposed)
+				Interlocked.Exchange(ref _closeAfterStop, 1);
 		}
 
 		private void HandleLineReceived(GameServer server, MinecraftConsoleLine line)

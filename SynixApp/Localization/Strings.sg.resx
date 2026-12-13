@@ -6034,6 +6034,7 @@ Soro mbeni ndo nde ti bata ni, na pekoni kiri mo tara.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam a kanga lege na zo ti lï na yâ ti site ni, a ke ni wala a lingbi pëpe ti bâ wala a yeke tâ zo la.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Faute: AppID a wara ni ape, abonnement ayeke dä ape, wala SteamCMD atene so mbeni ye atambela nzoni ape.</value>
   </data>
@@ -11896,11 +11897,11 @@ Kpe ti changé ni kozo si mo kiri mo to nda ni. Zia pëpe mbeni fini dunia na pl
 Tongana azo ti pikango ndembo alingbi pëpe ti mû mbage
 Tara ti bâ mbeti so a sigigi na ni, aversê ti angia/aversê ti aye so a zia na yâ ni, aversê so a hunda ti changé ni, nga tâ ndo ti lutingo ti aversê ni so a soro ni. Tongana mo ye ti sigigi hio na yâ ni, gi ti bâ wala a yeke wara awokongo na yâ ni.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Sara kua na game.mods GUID na ndo serveur JSON. Gingo nda ti ye na ndo ti -addons/-addonsDir ayeke mbeni kode ti batango ye nde, me a yeke pëpe installation ti Steam Workshop ID.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
 
 1. Leke serveur ni kue, kanga ni, na pekoni leke aye so mo zia na ndo ti lo!
 
-2. Gbian "serverConfig_Core.txt" ti leke aye so mo lingbi ti soro na yâ ti bungbi ti aturugu, kode ti sarango ngia nga na adn.
+2. Gbian "serverconfig_default.txt" ti leke aye so mo lingbi ti soro na yâ ti bungbi ti aturugu, kode ti sarango ngia nga na adn.
 
 3. Nduru mbeti ni: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix awara pëpe mbeni li ti tënë so na yâ ni a yeke wara "{0}".
@@ -11910,13 +11911,13 @@ Tara ti wara mbeni nduru tënë wala gi mbeni tënë so andu ni tongana Satisfac
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>article article</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Akode ti sungo ni nga na a-script ti gigi</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>A hunda ni pëpe</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
 
-1. Sara kua na serveur ni fani oko ti sigigi na tënë "Settings.xml", na pekoni kanga ni.
+1. Zia ngoi ti sarango kua ti 64-bit .NET 6 ti CryoFall, sara kua na serveur ni fani oko, na pekoni zi ni.
 
-2. Gbu li na ndo ti tënë XML ti sara ye alingbi na andia ti serveur ti angia nga na aye so ayeke bata ni.
+2. Ti leke 'Data\SettingsServer.xml' ti fa lege na serveur nga na azo so ayeke sara kua na ni.
 
-3. Nduru mbeti: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Nduru mbeti: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Aye so mo yeke wara na peko ti so mo sara kua na masini Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
 
@@ -12133,11 +12134,11 @@ ANZONI YE SO A HUNDA NA YÂ TI MBENI ZO
 A-diagnostic ayeke diko a-article ti yâ ti mbeti ni so ade ti ninga pëpe nga na atondo ti aye so asi, ndali ti akpale ti Java so azo mingi ayeke na ni, atënë ti gbungo li, tënë ti dutingo na gbe ti mbeni ye, tënë ti port, tënë ti dunia nga na tënë ti ngoi ti pikango ni. Tongana a bâ mbeni ye so ayeke na lege ni pëpe, a fa pëpe so serveur ni ayeke nzoni. Fango ye ayeke zi lege na zo ti bâ aye so lo yeke sara; CPU nga na RAM a yeke pëpe mbeni ye so alingbi ti mû place ti fango yâ ti akete nyama ti ngonda.
 
 A-arrangement ayeke zi aye so a zia ti kiri ti to nda ti kua ni na ti bata ni na yâ ti Synix. Soro alango so mo ye, ngoi ni, sarango ye ti zo ni na ngoi so lo yeke ku ti tene a kiri na lo, aye ti bata ni nga na aye ti kiri na ni, na pekoni kiri mo bâ ni na mo bata ni. Ndo ti kua ni ayeke sara pëpe mbeni use zo ti leke kapa ti kua ni wala ti changé kapa ti kua ni na mo wani.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
 
-1. Sara kua na serveur ni fani oko ti sigigi na "ServerConfig.json", na pekoni kanga ni.
+1. Gbu li ti mo na ndo ti aye so ayeke na yâ ti porte TCP nga na UDP na yâ ti "SFS2X\config\server.xml".
 
-2. Leke fiche JSON ti fa andia ti kete mara ni nga na mara ti azoa ni.
+2. Synix ayeke sara kua na serveur Java so ayeke na yâ ti groupe na lege ti 'SFS2X\oor-server.bat'.
 
 3. Nduru mbeti: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Zia aye kue so mo yeke gi ti hinga na ndo ti réseau ni aluti gi na ndo ti tâ n
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>A hunda ti wara Metamod:Source nga na SourceMod so alingbi na version ti serveur so. A-plugin ti .smx so a leke ni ague na synergy/addons/sourcemod/plugins; Atënë so a kiri na pekoni, adocument ti angia ni nga na aye ti yongo ni ayeke ngbâ lakue na yâ ti agbakuru ti ala.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Agbiango ye ti serveur ndali ti Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Wafango mbeti ni afa so a yeke mû maboko na a-modeur so ayeke sara kua na aye nde nde nga a yeke wara mbeni manager ti a-modeur. Ti leke 41 na ti leke 42 a lingbi ti changé ni pëpe; A lingbi kode ti hinga mod, aye so ayeke na gbe ni, molongo ti yô ni nga na kode ti lekengo serveur ni ague oko na kode ti lekengo ni. Gbu li ti mo na ndo agingo bê na ndo aye so alingbi ti ga na kpale nga sara backups ti aye ni kozoni si aye ni achangé.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>A HUNDA ti leke ni nzoni:
 
 1. Leke serveur ni kue, kanga ni, na pekoni leke aye so mo zia na ndo ti lo!
 
-2. Gbian "Game.ini" ti zia na sese andia so andu ambage ni nga ti sara si azo awara lege ti lï dä nzoni.
+2. Bâ "DedicatedServerConfig.cfg" na changé kode ti pasa so a zia na ndo ni kozo ti tene mo bata ni.
 
 3. Nduru mbeti ni: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>A-package ti mod ti serveur</value></data>
@@ -14401,4 +14402,92 @@ Yeda gi na ni tongana a yeke iri ti mo.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Azo so ayeke na ndo nde alingbi ti bungbi tere pëpe. Tongana mo sara kua na accès so ayeke yongoro, zia fini ordinateur ni ague oko na compte ti mo na manager.synix.info na peko ti so mo kiri na Synix na place ni.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>A bâ so a yeke mû maboko na mod ti serveur pëpe na yâ ti version so. Bâ asango ti serveur so a mû na zo ti sara mod ni kozo si mo soro mbeni carte.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Akungba ti mod ti Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Zia a-fichier .pak so ague oko na ni na yâ ti carte mods ti serveur so a mû na zo ti sara kua ni. Sara kua na iri ti a-fichier so ayeke nde na ti ambeni zo nga sara si serveur nga na azo so ayeke sara kua na a-player ni aduti na yâ ti a-version so alingbi na ni.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>A yeke nzoni ti zia na yâ ti game/csgo/addons a-build so ague oko na Metamod nga na CounterStrikeSharp. Londe afango ye ti zo so asû plugin ni ndali ti so mo yeke na bezoin ni nga mo yeke kiri ti sara kua na mbeni serveur.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Akungba ti gingo ye na ndo ti serveur</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Soro akozo gingo nda ti ambeti so ayeke na yâ ti akungba so ayeke na iri --mods-dir na zia akungba ti mbeti so ayeke na ndo ni na iri --enable-mods. Gi ti bâ tongana a yeke nzoni ti bata ni kozo ti tene mo sara kua na mbeni pakete ni.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Mbeni ye so ayeke sala kusala na ndo Steam ayeke sala kusala direktement na AceSquaredDedicated.exe. Bâ afango ye ti serveur ni kozoni si mo kangbi mbeni tënë.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Kozo lance ni ayeke sala Server Config.ini. Kangbi ni Kangbi ni Ngbâ ti gbian akode ti téléphonie na ti wara lege na ndo ni. Bâ kode ti mo ti bungbi na ndo ti ndo so mo yeke sara kua dä.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Gi ti kiri tënë na ndo ti aye so mo zia na ndo ti StartServer.bat nga na ndo ti adessin ti serveur ti mo kozoni si mo to nda ni. A yeke zia na yâ ti gbagba ni aye so a leke ti sara na ndo ti Internet ti wafango mbeti ni.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Assetto Corsa EVO. Sara kua na lo ti soro lege, oto, aye so a leke na yâ ti réseau nga na andia ti session. Ti to nda ni nga ti zia lege ni na yâ ti gbagba ni.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Bâ ndo na ndo ti tënë AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. A lingbi mo zia kode ti pasa, kapait nga na adviseur Steam kozo ti tene mo bata ni.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Diko tënë so ayeke na yâ ti ambeti ti serveur ni kozo ti tene mo to nda ni. Gi ti bâ aye so ayeke na yâ ti serveur ni nga ti bata ndo ni kozo ti tene mo tisa azo ti sara kua.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Sara kua na aye so serveur so ayeke sara ti bâ lege ti aye so ayeke si na zo nga na ti sara lisoro na azo. Bâ ye so ayeke na yâ ti tele ti lo ti bâ tongana nyen la mo lingbi ti sara lisoro na lo.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Bâ Birthright\Saved\Config\WindowsServer\Game.ini ti hinga iri ti serveur nga na tënë ti lo. Serveur ni ayeke bâ lege ti aye so a leke na yâ ti réseau ti lo.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Na pekoni, a lingbi ti sara kua na a-administrateur nga na a-configuration ti dunia na BRICK_2\Saved\BrickServer.json. Bâ SERVER_SETTINGS.txt na yâ ti même dossier ni.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Mû mbeni ye so ayeke mû maboko na mo ti sara kua na mbeni serveur na yâ ti compte ti mo Brickadia. Zia tënë ni nde nga sara kua na mbeni kode nde ndali ti oko oko ti aye ni.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Na yâ ti article ServerSettingsExample.ini ti si na CURE2\Saved\Config\WindowsServer\ServerSettings.ini, tongana a yeke dä ape. Bâ lege so mapa ni ayeke tourné dä, ti bâ aye so a yeke sara na yâ ni nga na ti sara tënë na ndö ni.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profil so ayeke na mbeni serveur ti azo kue CS2. Zia lege ti téléchargement ti App 730 kue nga sara mbeni Steam Game Server Login Token nde ndali ti ye so. Zia tënë ni na hondengo ni pëpe.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>A lingbi mo zia ngoi ti tambela ti 64-bit .NET 6 so CryoFall ahunda. Na peko ti kozo lance ni, zia na sese Data\SettingsServer.xml.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>A yeke nzoni mo zia Node.js na mo bâ start.bat so mo mû ni kozo ti tene mo zia ni na sese. A yeke sala npm install na pekoni npm start na a yeke zi mbeni fenêtre ti commandement na gigi. Kozo ti bata zo ni, zia settings.json na ndo ni.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Mo bâ configuration ti serveur so mo mû ni kozo ti tene mo tisa azo ti sara ngia. Na lege ti kode so a leke ni na lege ni, a yeke sala kusala na UDP 7777 nga na 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Gi ti bâ ID ti serveur ni, kodro ni nga na aye so a bata ni kozoni si mo bata ni. Gbian iri ti serveur ni tongana mo yeke bata gbâ ti atapande.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Gbu li ti mo na ndo ti ye so a mû na mo na Start Dedicated Server.bat na kozo ti tene mo sara kua na ni. Mo zia pëpe adroit so afa so mo yeke sara kua na ndo ti Internet na yâ ti atënë so a yeke tene na ndo ti tongo nda ti kua ti Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Bâ duckoleon_content\config\ConfigTemplate.txt nga zia na sese serveur ni na lege ti tapande so a mû ni. Game ni la ayeke bata aye so ayeke na yâ ti réseau ti lo wani.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix ayeke sala kusala na dunia ti Synix na yâ ti ngu ServerData. Zia mo bâ ndo na ndo ti ndo ti ServerData\appsettings.json nga na ndo ti dunia ti ServerData\Worlds\Synix kozo ti tene mo zi serveur ni na lê ti azo so ayeke sara kua na ni.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Gingo nda ti aye so ayeke na yâ ti service nga na dutingo so a leke na yâ ni API so a fa ni na README.md. Na lege ti nda ti tënë, ndo so a zia na ndo ni ayeke port 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix ayeke to nda ti GrappleServer na lege so a zia lege na ni ti tene a fâ lege na ni. Sara kua na aye so a zia na yâ ti serveur ti lo ti wara lege na azo nga ti sara lisoro na azo.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam so a zia ni kozo ayeke to nda ti Dropzone na ndo Wetlands. Sara kua na ambeti ti serveur so a mû na mo ti bâ lege ti kode ti sarango ngia, ti diko azo ti bot nga na ti sara ye alingbi na ni.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Bâ ServerConfig.ini kozoni si mo to nda ni. Synix ayeke sara kua na ServerMap so a mû na lo.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Sara kua na Configs\server.example.ini tongana mbeni ye so afa tënë na ndö ti ngia, Steam nga na aporte ti hunda tënë. Lungo na yâ ti aye so mo yeke sara na yâ ti service ni kozo ti tene mo bata ni.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Kozo lance ni ayeke sala server.yaml. Mo kanga mbeni zo ti kua ni kozo ti tene mo sara kua na lo. Sara kua na server.example.yaml ti sara tënë na ndo ni na ti bâ lege ti akatikati ti lege ti gingo na ndo ni nga na aye so a leke na yâ ti réseau ni.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Gang Beasts. Bâ iri ni, yanga ti gingo ye, motere ti pasa nga na lege so azo ayeke bâ ni na yâ ti mbeti ti serveur so a mû ni kozoni si mo bata ni.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>A yeke na yâ ti profile so si mo yeke sara kua na mocteur GoldSrc na mo yeke sara kusala na mod zamnhlmp. Bâ ando so mo yeke zia ni nga na mapa so mo zia ni kozo ti tene mo bata ni.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Industrial Legion. Synix ayeke to nda ni Warfare4Server na lege ti kode ti lango Steam. Sara kua na aye so ayeke na yâ ti adroit ti serveur so a mû ni ti sara kua na ni ti leke lege ti gingo na azo nga ti sara lisoro na azo.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>A to nda ni fani oko, a kanga kusala ti serveur ni, na pekoni a leke InfiniteRails_Data\config.txt. Mbeni kete whitelist.txt amû lege na azo kue ti mû mbage.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ye so ayeke sara si mapa ti EpicCity akomanse. Gi ti bâ kota yanga ti dungo tënë, kota wungo ti azo so ayeke sara kua na ti sara kua nga na iri ti serveur ni kozoni si mo kangbi ni na azo.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Sara server-config.json na lege ti gingo zo ti kua ti batango zo wala na lege ti batango azo ti batango ndo ti batango ye --init-config. Bâ gingo nda ti ye ni kozo ti tene mo to nda ni. A lingbi mo sara kua na adroit so ayeke na yâ ti ambeti so mo yeke sara kua na ni.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Luti na ndo ti tënë Setup Instructions nga bâ JsonData\ServerInfo.json kozo ti tene mo bata ni. Bâ aye so a hunda na .NET ti leke na Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Bâ ndo na ndo ti tënë KoA\Saved\Config\WindowsServer\GameExample.ini. Fa iri ti session ni, bata iri ni nga na asango ti yanga ti yanga ti kodoro ti Game.ini kozo ti tene mo bata ni.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Legends of Aria Eternal. Fa ye so mo yeke sara na yâ ti adiable so ayeke sara kua na adiable. Sara kua na lanceur ni ti to nda ni nga ti kanga lege na ni.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Na peko ti tënë server.rp-example.cfg wala server.drift-example.cfg ti gue na server.cfg, mo sara kua na ni kozo si mo to nda ni. Serveur ni ayeke sara kua na télécopieur Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Na yâ ti code DeathMatch so a zia ni kozo awe, a yeke sara kua na code DM-Mars nga na code DedicatedServer2. Mo bâ lege ti aye so ayeke na yâ ti Steam nga na ti porte ti ngia ni kozo si mo to nda ni.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>A lingbi ti sara kua na mbeni zo so ayeke na kode ti sarango lisoro na zo. Na peko ti README_SERVER.txt ti DirectPlay nga na ti AllSrv ti gingo mbeni ye oko na lege ti sarango lisoro. Kozo ye ni ayeke ti kanga lege na zo ti sala kua ti Allegiance Windows. Synix ayeke zia wala ayeke bata service ni pëpe.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ye so ayeke sara si 4v4 Hunt aga na ndo ti Mansion. Ti kiri tënë na ndo ti aye so ayeke na yâ ti kodoro ni nga na aye so ayeke sara na yâ ti ngia so a mû na mo, bâ ni na lege ti kode ti téléchargement start_server.bat so a mû ni.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Na lege ti nda ni, serveur so ayeke na li ni ape ayeke sara kua na porte so ayeke na yâ ti Dedicated Server.bat so a mû ni. Bâ afango ye ti serveur ni kozo ti tene mo bata ni.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix ayeke sara kua na serveur Windows na yâ ti téléchargement alpha. Bâ ye so ayeke sigigi na yâ ti serveur ni na kozo ti tene mo sara kua na ndo ni.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Operation Valor. Gbu li ti mo na ndö ti aseta so mo zia na ndö ti serveur ni. Gi ti tene a zia lege na azo ti sara lisoro na ndo ti kode ti sarango ngia so a soro ni nga na ndo ti aye so a leke na yâ ti réseau ni.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Bâ ndo na ndo ti tënë SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Bâ Outerstellar_ServerOverrides_Help.txt ti bâ ando so a yeke mû maboko na ala.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Over The Top: WWI. Bâ ServerInfo.ini nga na ServerConfiguration.ini na yâ ti a-fiche ti serveur ni. Hunda ando so a yeke zia na yâ ti réseau nga gi ti wara lege na ni kozo ti tene mo to nda ni.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Past Fate. Gi ti bâ aye so ayeke na yâ ti aserveur so a mû ni na mo nga na ndo ti gingo azo ti gingo nda ti tënë ni kozo ti tene mo bata ni. Commandement ti lance ti Windows alondo na yâ ti tool ti serveur ti Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix ayeke sara si Windows ayeke ga na peko ti StartServer.bat. Bâ RemSurvival\Saved\Config\WindowsServer na peko ti kozo tambela ni.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Kozo ye so mo yeke sara ayeke ti leke Renown_Combat\Saved\Config\WindowsServer\Engine.ini na yâ ti adessin ti serveur EpicOnlineServices. Sara si aye so ayeke na lege ni ape. Gbu li ti mo na ndo ti li ti li ti mo nga na ndo ti porte RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Mû ngoi ti tambela ti x64 .NET 8 ni. Na config.json, zia AutoStartWorldName na yâ ti mbeni dunia so ayeke dä awe wala zia AutoCreateAndLoadWorld na ndo ni. Zia mbeni ye na peko ti mo kozo si mo changé dunia.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix ayeke sara kua na mbeni serveur so ayeke na li ti zo pëpe. Gi ti bâ aye so ayeke na yâ ti game ni kozo si mo fa adresse ti lo.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Sara kua na lanceur ti serveur so a mû na mo ti leke session ni nga ti to nda ti serveur ni. Mo kanga ngoi so mo yeke sara kua na yâ ti lo kozo ti tene mo kanga ni.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Kozo si mo to nda ti sara kua ni, mo gbian server.cfg. Bâ Readme-Server.txt ndali ti akatikati ti serveur nga na yâ ti a-fiche so ayeke na gbe ti ServerConfig ndali ti a-instruction ti ngia.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Mo diko SERVER_HOSTING_AGREEMENT.txt kozo ti tene mo sara kua. Serveur so a mû ni na Jéhovah ayeke sara kua na kode ti kode Steam ti sarango ngia na ngoi so a yeke to nda ni.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix ayeke to nda ni na dedicated_server.exe. Gi ti bâ aye so ayeke na yâ ti konsole ti serveur nga na aye so ayeke si na yâ ti game ni kozoni si mo kangbi anzene nzene tënë ti songo ni.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serveur ni ayeke to nda ni na mode ti bungbi. Bâ a-fichier game_server_config JSON na Bin.Release.Dedicated teti session so mo ye ti sara ni.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Bâ configuration ti serveur ni nga bata ndo ni na peko ti kozo lance ni. A yeke nzoni ti bata data ti gigi na mbeni lege so ayeke nde tongana a yeke na gigi ti directory ti lekengo ni.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Gi ti bâ nda ti aye so ayeke na yâ ti article serverconfig.txt kozo ti tene mo mû ni. Bâ game ni, transfert ti a-file ni nga na angoro ti hundango tënë Steam so ayeke na yâ ti a-fichier ni.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Kozo nda ni ayeke sala Configs\WorldConfig.ini. Gi ti tene a to nda ni, zia ti tene serveur ni ahunzi, na pekoni, zia ti leke faïle ni kozo ti tene a bata ni.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Starbound. A to nda ni fani oko, a zia ni, na pekoni a kiri a bâ storage\starbound_server.config. A lingbi mo zia akatikati ti lege ti gingo na azo nga na asango ti player ni na yâ ni kozo ti tene mo kangbi na azo mbeni serveur.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste ayeke sara si dunia ni aga tongana ti so a leke ni kozo awe. Sara kua na link ti songo na certificat so a zia na ndo ni na ndo ti konsole ti serveur ni. Tongana mo zia kode ni na yâ ti aye so mo yeke sara ti to nda ni, azo ti ndo ni alingbi ti bâ kode ti pasa so ayeke na yâ ni.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>A mû na mbi a-interrogation launch.bat teti mode ti serveur nga na mode ti ngia. Fa atënë use so na yâ ti fenêtre ti serveur ni. Na peko ti so serveur ni asigigi, kanga fenêtre ni so.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Bâ options.ini na Community-Server-Build. Serveur so a mû ni ayeke mä tënë na TCP port 58778. Gi na azo so mo yeke zia bê ti mo na ala la mo yeke sara lisoro na ala.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Zia e bâ aye so asi na yâ ti dunia ti settings.json kozo si e to nda ni. Synix ayeke bata afango ye ti dunia so mo zia ni tongana mo changé iri ti serveur ni, mot clé ti lo, kota yanga ti gbagba ti lo wala kota wungo ti azo so ayeke sara kua na lo.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Ti leke zone ni na lege ti aye ti kua ti serveur so a mû na mo. Gi ti kangbi yâ ti zone ni, bâ aye so a leke na ndo ti accès nga na aye so a hunda na yâ ti réseau ni.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>A to nda ni fani oko, na pekoni mo zia ni. Na peko ti SNM2020\Content\Docs\Dedicated-Server-README.txt ti leke Saved\Config\WindowsServer\Game.ini. Fa iri ti zo so ayeke na ni Steam nga sara kua na mbeni iri ti serveur so a mû lege na lo ti sara ni.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Kozo ti tene mo bata ndo ni, mo soro mbeni place ti bata ni nga na mbeni carte na ndo ti dedicated_server_config.json. Bâ aye so asi na ndo ti sese na yâ ti dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Hunda ando ti gingo ye ti serveur nga na lege ni na peko ti kozo tongo nda ni. Mbeni ye so ayeke Steam ayeke sara si Windows serveur ni aluti na gbe ti TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Na lege ti bango ndo so a zia ni na sese, a yeke LAN. Bâ server.cfg na peko ti kozo lance ni nga zia mbeni mot clé kozo ti tene mo zia lege na azo ti téléchargé na Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>A yeke kota ye ti tene a zia Windows na yâ ti akungba ni PowerShell. Bâ README.en.md nga zia lege na ndo ti ndo ni kozo ti tene mo bata ni. Fango tënë example.env ayeke gi mbeni tënë so a sara tënë na ndo ni.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix ayeke to nda ti sara kua na Steam so ayeke sara kua na lo nga na mbeni zo so ayeke sara kusala na lo. Zia mo bâ yâ ti ambeti ti serveur ti mo ti hinga anzene nzene tënë so ayeke na yâ ni.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix ayeke sara kua na mode TTT na mode ti console. Zia mo bâ ttt\server.cfg nga na Tour ti carte ni kozo ti tene mo bata ni.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Bâ README_server.txt kozo ti tene mo sara vizite. Porte ti hundango tënë = Porte ti nyama + 1. Mo zia aye use kue na place ti ala.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Gi ti kiri na ndo ti Steam na mbeni compte so ayeke na Ultimate Poker. Fa so mo yeke sara kua na table ti mo nga na ti accès ti mo na UP Server. Kozo ti tene mo tisa azo ti sara ngia, mo yeke bâ tënë ti songo ni na yâ ti fenêtre ni.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Gbâ ti bata lege nga na ye so asi na peko ti so mo kiri mo sara kua na ni. Gingo nda ti aye so a mû README ndali ti aye so alingbi ti kiri ti kangbi ni Steam. Na yâ ti kapa ti poroso ni, a yeke sala kusala na tele ti tele ti Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Gbu li ti mo na ndo ti aye so ayeke na yâ ni na peko ti so mo to nda ni ti sara kua. Fa so mo yeke wara lege na yâ ti adessin ti poroso ti game ni.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Na yâ ti article so, a yeke wara mbeni kode so a lingbi ti sara kua na ni so ayeke Windows Vengeance Reboot na yâ ti tool ti serveur so a mû na zo ti sara kua ni. Bâ afango ye ti serveur ni kozo ti tene mo bata ni.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Lungo playlist.txt nga bâ manual.txt kozo ti tene mo bata ni. Na lege so a leke ni kozo, a yeke mû lege na a-bot ti lance Steam.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Gbu li ti mo na ndo ti a-file serverprefs so a zia ni na ndo ni nga soro dunia so ayeke na yâ ti konsole ti serveur ni. Sara kua na gango ti serveur ni oko ndali ti ambeni gango ti peko.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Sara kua na WildOmissionServerConfigurator.exe so mo mû ni ti leke mbeni serveur so a mû na mo kozoni si mo to nda ni na Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Sara kua na fenêtre ti serveur so a mû ni ti soro na ti leke mbeni dunia. Kozo ti kangbi ni, hinga aye so ayeke na yâ ti réseau ti dunia so mo soro ni.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Gi ti bâ aye so Zector7Server afa na mo nga na aye so mo lingbi ti sara ti wara lege na ni kozo ti tene mo fa tënë ti songo ti mo na azo.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ye so ayeke édition GoldSrc. Bâ zp\server.cfg kozoni si mo to nda ti sara kua na ni nga sala kua na afoto so a zia ni na gbe ti zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Bâ ndo na ndo ti tënë ZSGO\Content\DedicatedServer\ServerConfig.json. Sara kua na aye nde nde ndali ti game ni nga na porte ti hundango tënë Steam.</value></data>
 </root>

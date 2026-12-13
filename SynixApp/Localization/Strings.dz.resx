@@ -6034,6 +6034,7 @@ Synixགིས་ འཛིན་སྐྱོང་འབད་མི་ Passwor
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam གི་འཛུལ་སྒོ་དེ་ ཆ་མེད་བཏང་ཡོདཔ་དང་ ཆ་མེད་བཏང་ཡོདཔ་དང་ ཡང་ན་ ངོ་རྟགས་ཅན་གྱི་གཞི་བཙུགས་འདི་ བརྟག་ཞིབ་འབད་མ་ཚུགསཔ་ཨིན་མས།</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས།</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steamའཛོལ་བ་: AppID ཐོབ་མ་ཚུགས། ཐོ་བཀོད་མེད་ ཡང་ན་ SteamCMD གིས་འཛོལ་བ་ཅིག་ སྙན་ཞུ་འབད་ཡོདཔ་ཨིན།</value>
   </data>
@@ -11896,11 +11897,11 @@ Synix གིས་ འ་ནི་གཞི་བཀོད་ཚུ་ ཐོ་
 རྩེདམོ་རྩེ་མི་ཚུ་མཉམ་འཛོམས་འབད་མ་ཚུགས་པ་ཅིན་
 ཐོན་རིམ་བརྟག་དཔྱད་འབད་ རྩེདམོ་/ལཱོ་ཌར་ ཐོན་རིམ་ མོཌི་དགོཔ་དང་ གདམ་ཁ་རྐྱབ་ཡོད་མི་ཐོན་རིམ་གི་ ངོ་མ་གི་ཕོརཊ་/པོརོ་ཀོ་ལེཊ། མགྱོགས་དྲག་སྦེ་མཇུག་བསྡུ་ནི་གི་དོན་ལས་ རྩེདམོ་གི་ཐོ་བཀོད་འདི་ བལྟ་བརྟོག་འབད་དེ་ ཆ་འཇོག་གྲུབ་ནི་དང་ འགོ་འདྲེན་དུས་ཚོད་ དྲན་བཞག་ ཡང་ན་ རེ་བ་སྐྱེད་དེ་ཡོད་པའི་འཛོལ་བ་ཚུ་ཨིན་མས།</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>game.mods གི་ GUID ཨེབ་ཐོར་ཚུ་  JSON ཞབས་ཏོག་ནང་ལག་ལེན་འཐབ་དགོ། ས་གནས་ཀྱི་ -addons/-addonsDir བརྟག་དཔྱད་འདི་ ཁྱད་པར་ཅན་ཅིག་ཨིན་ འདི་ Steam Workshop ID གཞི་བཙུགས་མེདཔ།</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
 
 1. འགོ་དང་པ་འགོ་བཙུགས་ནིའི་དོན་ལུ་ སེར་ཝར་འདི་ ཐད་ཀར་དུ་འགོ་བཙུགསཔ་ད། འདི་སེལ་འཐུ་འབད་ཞིནམ་ལས་ ཁྱོད་ཀྱི་ སེར་ཝར་གི་སྒྲིག་གཞི་ཚུ་ སེལ་འཐུ་འབད།
 
-2. "serverConfig_Core.txt" བསྒྱུར་བཅོས་འབད་ནིའི་དོན་ལས་ ཁྱུང་གི་གདམ་ཁ་དང་ རྩེད་འགྲན་གྱི་གནས་སྟངས་ དེ་ལས་ འཛིན་སྐྱོང་འཛིན་སྐྱོང་ ID ཚུ་ སེལ་འཐུ་འབད།
+2. "serverconfig_default.txt" བསྒྱུར་བཅོས་འབད་ནིའི་དོན་ལས་ ཁྱུང་གི་གདམ་ཁ་དང་ རྩེད་འགྲན་གྱི་གནས་སྟངས་ དེ་ལས་ འཛིན་སྐྱོང་འཛིན་སྐྱོང་ ID ཚུ་ སེལ་འཐུ་འབད།
 
 3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix གིས་ "{0}" ནང་ཡོད་པའི་གནད་དོན་འཚོལ་མ་ཚུགས།
@@ -11910,13 +11911,13 @@ Synix གིས་ འ་ནི་གཞི་བཀོད་ཚུ་ ཐོ་
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>གནད་དོན་འདི་</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>གདམ་ཁ་དང་ ཕྱི་ཁའི་ཡིག་འབྲུ་ཚུ་ འགོ་བཙུགས་ནི།</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>དགོས་མཁོ་མེདཔ།</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
 
-1. ཌོག་ཊར་འདི་ "Settings.xml" ཕྱིར་བཏོན་འབད་ནིའི་དོན་ལུ་ འགོ་འདྲེན་འཐབ་ཞིནམ་ལས་ སེལ་འཐུ་འབད།
+1. CryoFall གི་དོན་ལུ་ 64-bit .NET 6 རྒྱུན་འགྲུལ་དུས་ཚོད་འདི་བཙུགས་ཏེ་ ཞབས་ཏོག་འདི་ཚར་གཅིག་འགོ་བཙུགསཔ་ད་ འདི་བཏོག་གཏང་དགོ།
 
-2. རྩེད་འགྲན་བརྡ་སྟོན་ཁྲིམས་ལུགས་དང་ སྲུང་སྐྱོབ་གོང་ཚད་ཚུ་བཟོ་ནིའི་དོན་ལུ་ XML ཡིག་ཆ་འདི་ བསྒྱུར་བཅོས་འབད།
+2. ཞབས་ཏོག་དང་ འདི་གི་ལག་ལེན་པ་ཚུ་ གཞི་སྒྲིག་འབད་ནིའི་དོན་ལུ་ 'Data\SettingsServer.xml' བསྒྱུར་བཅོས་འབད།
 
-3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>ད་ལྟོ་ Synix གློག་ཤུགས་གིས་ སྙན་ཞུ་འབད་མིའི་གནས་གོང་</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
 
@@ -12133,11 +12134,11 @@ Modrinth ཌ་ལོཌ་ཚུ་ ཧེཤ་གིས་བརྟག་ཞ�
 ནད་བརྟག་དཔྱད་འདི་གིས་ Java, དྲན་ཐོ། ཡན་ལག་གི་དཀའ་ངལ་དང་ གྲུ་གཟིང་། འཛམ་གླིང་དང་ ཐིག་དུས་ཀྱི་ དཀའ་ངལ་ཚུ་གི་དོན་ལུ་ འདས་པའི་ལོ་ཚུ་ནང་ ཐོ་བཀོད་དང་ རྐྱེན་ངན་གྱི་ སྙན་ཞུ་ཚུ་ བསྐྱར་ཞིབ་འབདཝ་ཨིན། ཐད་ཀར་དུ་བརྟག་དཔྱད་འབད་མ་ཚུགསཔ་ལས་ ཌེཊ་བི་དེ་ གསལ་ཏོག་ཏོ་ཨིན་ཟེར་ཁུངས་བཀལཝ་མེདཔ། གྲུབ་འབྲས་འདི་གིས་ ཐོན་ཁུངས་ཀྱི་ ལྟ་རྟོག་འདི་ཁ་ཕྱེ། CPUདང་ RAM བཚད་ཐིག་ཚུ་ རྩེད་འགྲན་གི་རྟགས་མཚན་བཟོ་ནི་གི་ཚབ་མེདཔ།
 
 Schedules གིས་ Synix ཀྱི་ གཞི་སྒྲིག་ཚུ་ སེལ་འཐུ་འབདཝ་ཨིན། དགོས་པའི་ཉིན་གྲངས་དང་ དུས་ཡུན་ཚུ་ གདམ་ཁ་རྐྱབས་ དེ་ལས་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ཐོ་བཀོད་འབདཝ་ཨིན། ལས་སྡེའི་ས་སྒོ་འདི་ དུས་ཡུན་སྒྲིག་རིམ་གཉིས་པ་བཟོ་མི་ཚུགས། ཡང་ན་དུས་ཡུན་སྒྲིག་རིམ་འདི་ རང་བཞིན་འགྱུར་མི་ཚུགས།</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
 
-1. ཞབས་ཏོག་འདི་ཚར་གཅིག་ བཏོན་ཞིནམ་ལས་ 'ServerConfig.json' ཐོན་སྐྱེད་འབད་ཞིནམ་ལས་ དེ་སེལ་འཐུ་འབད།
+1. ཤོག་གྲངས་ TCP དང་ UDP གི་སྒོ་ར་སྒོ་ཚུ་ནང་ 'SFS2X\config\server.xml' བལྟ་དགོ།
 
-2. JSON ཡིག་སྣོད་འདི་ ད་ལྟོའི་གནས་སྟངས་ལུ་ བསྒྱུར་བཅོས་འབད་ཞིནམ་ལས་ clan rules དང་ island type ཚུ་ ངེས་གཏན་བཟོཝ་ཨིན།
+2. Synix གིས་ བསྒམ་བསྡུམས་ཡོད་མི་ Java ཌོག་ཊར་འདི་ 'SFS2X\oor-server.bat' ལུ་འགོ་བཙུགས་འབདཝ་ཨིན།
 
 3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Hyper-V ཡང་ན་ Hardware ཝི་ཅརཊི་ཡཱན་འབད�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>འདི་གི་དོན་ལུ་ Metamod:Source དང་ SourceMod བཟོ་སྐྲུན་མཐུན་རྐྱེན་ཅིག་ དགོཔ་ཨིན། ཨེབ་གཏང་འབད་ཡོད་པའི་ .smx སྦྲེལ་མཐུད་ཚུ་ synergy/addons/source mod/plugins ལུ་འགྱོ་དོ་ཡོདཔ་ཨིན། བསྒྱུར་བཅོས་དང་ gamedata དེ་ལས་ extensionཚུ་དང་གཅིག་ཁར་ཡོད་པའི་ཡིག་སྣོད་ཚུ་བཞག་དགོ།</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader ཞབས་ཏོག་གི་ mod</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>བཟོ་སྐྲུན་འབད་མི་ཚུ་གིས་ མང་ཤོས་ཀྱི་ mod རྒྱབ་སྐྱོར་དང་ mod འཛིན་སྐྱོང་པ་ཅིག་ལུ་ ཡིག་སྣོད་འབདཝ་ཨིན། Build 41དང་ Build 42 modཚུ་ བརྗེ་སོར་འབད་མ་ཚུགསཔ་ཨིན། mod identifier དང་ dependencies དང་ load order དེ་ལས་ dedicated-server setup འདི་གཞི་བཙུགས་འབད་ཡོད་པའི་ build དང་མཐུན་དགོ། འགྱུར་བ་མ་འབྱུང་བའི་ཧེ་མ་ དྲན་བསྐུལ་ཚུ་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ འཛམ་གླིང་ལུ་ རྒྱབ་སྐྱོར་འབད།</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>critical setup དགོཔ་ཨིན།
 
 1. འགོ་དང་པ་འགོ་བཙུགས་ནིའི་དོན་ལུ་ སེར་ཝར་འདི་ ཐད་ཀར་དུ་འགོ་བཙུགསཔ་ད། འདི་སེལ་འཐུ་འབད་ཞིནམ་ལས་ ཁྱོད་ཀྱི་ སེར་ཝར་གི་སྒྲིག་གཞི་ཚུ་ སེལ་འཐུ་འབད།
 
-2. "Game.ini" བསྒྱུར་བཅོས་འབད་ནིའི་དོན་ལས་ ས་ཁོངས་ཀྱི་ཁྲིམས་ལུགས་ཚུ་ གཞི་བཙུགས་འབད་ནི་དང་ ཉེན་སྲུང་ཅན་གྱི་འཛུལ་སྒོ་ཚུ་ བཏོན་གཏང་འོང་།
+2. 'DedicatedServerConfig.cfg' བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ཌེ་པཱོལ་ལྡེ་མིག་འདི་ host མ་འབད་བའི་ཧེ་མ་ བསྒྱུར་བཅོས་འབད།
 
 3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod པ་ལག་ལེནཌ་ཚུ་</value></data>
@@ -14401,4 +14402,92 @@ Synixའདི་ཁ་ཕྱེཝ་ ཡང་ན་ ཆུང་བ་བཟ�
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>རྒྱང་རིང་གི་སྣེ་ལེན་བསྡོམ་ནི་དེ་ བཏང་མི་ཚུགས། ཁྱོད་ཀྱིས་ ཐག་རིང་གི་ཁ་ཐུག་ལུ་འཛུལ་ནི་ལག་ལེན་འཐབ་པ་ཅིན་, Synix སླར་ལོག་འབད་བའི་ཤུལ་ལས་ manager.synix.info གི་ཁ་བྱང་ལུ་ཡོད་པའི་ཁྱོད་ཀྱི་རྩིས་ཁྲ་དང་གཅིག་ཁར་ གློག་རིག་གསར་པ་དེ་བསྡམ་འབད།</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>འདི་གི་དོན་ལུ་ ཌའི་ལོག་ཌའི་ལོག་གི་ རྒྱབ་སྐྱོར་ཚུ་ བརྟག་དཔྱད་འབད་མ་ཚུགསཔ་ཨིན། གློག་ཐིག་སེལ་འཐུ་མ་འབད་བའི་ཧེ་མ་ mod author གྱི་དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་བསླབ་བྱ་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound གི་དོན་ལུ་ Mod སྦ་སྒོ།</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>གྲ་སྒྲིག་འབད་ཚུགས་པའི་ .pak ཌའི་ལོག་ཚུ་དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་གི་ mods ཌའི་ཀར་ནང་བཙུགས་དགོ། ཡིག་སྣོད་མིང་མ་འདྲཝ་ལག་ལེན་འཐབ་སྟེ་ ཞབས་ཏོག་དང་གློག་བརྙན་ཚུ་ འདྲ་མཉམ་སྦེ་བཞག་དགོ།</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod དང་ CounterStrikeSharp གི་མཐུན་རྐྱེན་བཟོ་སྐྲུན་ཚུ་ game/csgo/addons གི་འོག་ལུ་བཙུགས་དགོ། གཞི་བསྟུན་དང་ ཞབས་ཏོག་སླར་ལོག་འབད་ནི་གི་དོན་ལུ་ འབུམ་སྒྲིག་གི་བཀོད་རྒྱ་ཚུ་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>ཞབས་ཏོག་འགྱུར་བཅོས་པིག་ཚུ་</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>སྦ་སྒོར་གྱི་ ཕོལཌར་གི་ཨའི་ཌའི་ལོག་འདི་ --mods-dir ལུ་སེལ་འཐུ་འབད། དེ་ལས་སྦ་སྒོའི་ཌའི་ལོག་ IDs འདི་ --enable-mods ལུ་གཏང་འབད། གྲུབ་ཆས་འདི་མ་བཙུགས་པའི་ཧེ་མ་ གྲུབ་ཆས་དེ་ གྲུབ་ཆས་དང་མཐུན་ཚུགསཔ་སྦེ་ བལྟ་དགོ།</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>ལག་ཆས་ Steam འདི་ཐད་ཀར་དུ་ AceSquaredDedicated.exe ལས་འགོ་བཙུགས་འབདཝ་ཨིན། འབྲེལ་མཐུད་མ་སྤེལ་བའི་ཧེ་མ་ ཌའི་ལོག་གི་སྒྲིག་གཞི་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>འགོ་དང་པ་བཏང་མི་གིས་ Server Config.ini བཟོ་སྐྲུན་འབདཝ་ཨིན། རྒྱང་བསྒྲགས་དང་འབྲེལ་བའི་ གཞི་སྒྲིག་ཚུ་ བསྒྱུར་བཅོས་འབད་ནིའི་དོན་ལུ་ ཞབས་ཏོག་དེ་ བཀག་གཏང་དགོ། ཁྱོད་ཀྱི་འཛུལ་ཞུགས་ཀྱི་ལྡེ་མིག་འཚོལ་བའི་དོན་ལུ་ ཌོག་ཊར་དེ་ནང་ལུ་ བརྟག་ཞིབ་འབད་གནང་།</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>འགོ་བཙུགས་པའི་ཧེ་མ་ གྲོས་འདེབས་འབད་ཡོད་པའི་ StartServer.bat དང་ ཁྱོད་ཀྱི་ ཞབས་ཏོག་གི་སྒྲིག་གཞི་ཚུ་ བལྟ་དགོ། གློག་མེ་འདི་ དཔར་སྐྲུན་པའི་དྲ་ལམ་ཞབས་ཏོག་གི་ གཞི་སྒྲིག་ཚུ་ སྤེལ་འབདཝ་ཨིན།</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། རྒྱུན་འགྲུལ་འཐབ་ཐངས་ཚུ་དང་ སྣུམ་འཁོར་ཚུ་ དེ་ལས་ གྲོག་ཐིག་སྒྲིག་ཐངས་དང་ གྲོས་འཛོམས་ཀྱི་སྒྲིག་གཞི་ཚུ་ གདམ་ཁ་རྐྱབ་ནིའི་དོན་ལུ་ གྲོས་འདེབས་འབད་མི་ སེར་ཝང་འགོ་བཙུགས་ཐངས་འདི་ལག་ལེན་འཐབ་དགོ། འགོ་བཙུགས་ནི་དང་ བཀག་གཏང་ནིའི་བརྡ་སྟོན་ཚུ་ འགོ་བཙུགས་ནི་</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>བསྐྱར་ཞིབ་ AstroColony\Saved\Config\WindowsServer\ServerSettings.ini གནས་སྡུད་མ་བཙུགས་པའི་ཧེ་མ་ Password, Capacity དང་ Administrator IDs Steam འདི་སེལ་འཐུ་འབད།</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>ལས་འགོ་བཙུགས་མ་ཚར་བའི་ཧེ་མ་ ཌའི་ལོག་ཡིག་སྣོད་ཚུ་དང་གཅིག་ཁར་ཡོད་པའི་ འགན་འཁྲི་འབག་མ་ཆོག་པའི་ བརྡ་དོན་ཚུ་ ཀློག་ཐེངས། རྩེདམོ་རྩེདམོ་ཚུ་འབོ་པའི་ཧེ་མ་ ཞབས་ཏོག་གི་གནས་སྟངས་ཚུ་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ས་གནས་སླར་ལོག་འབདཝ་ཨིན།</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>ཌེ་གེཌི་ཨེཕ་ཌི་ཌི་ཨེཊི་ ཌའི་ལོག་ ཌའི་ཀོར་ཚུ་ ལག་ལེན་འཐབ་སྟེ་ ཌེ་ཀེཌི་ཌིཨེཕ་ཌིཨེཊི་ཌི་ ཌི་ལོག་ ཌི་ཀོར་ཚུ་ལག་ལེན་འཐབ་ནི་ མཐུད་སྦྲེལ་གྱི་གསལ་བྱེ་ཚུ་གི་དོན་ལུ་ ཁོ་གི་ལག་ལེན་འཕྲུལ་ཆས་དེ་ བརྟག་ཞིབ་འབད་གནང་།</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>ཞབས་ཏོག་གི་མིང་དང་འགྲེལ་བཤད་གི་དོན་ལུ་ Birthright\Saved\Config\WindowsServer\Game.ini བསྐྱར་ཞིབ་འབད་ ཞབས་ཏོག་འདི་གིས་ གྲོག་ཐིག་ཚུ་ འཛིན་སྐྱོང་འབདཝ་ཨིན།</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>འགོ་དང་པ་འགོ་བཙུགསཔ་ཚརཝ་ད་ ཞབས་ཏོག་འདི་ བཀག་གཏང་། ཞབས་ཏོག་འཛིན་སྐྱོང་པ་དང་ འཛམ་གླིང་གི་གནས་སྟངས་ཚུ་ BRICK_2\Saved\BrickServer.json ལུ་ གཞི་སྒྲིག་འབད། གློག་སྒྲོམ་དེ་ནང་ SERVER_SETTINGS.txt བལྟ་དགོ།</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>ཁྱོད་ཀྱིས་ Brickadia རྩིས་ཁྲ་ནང་ལུ་ dedicated server hosting token བཟོ་ཚུགས། གསང་བ་སྦེ་བཞག་ནི་དང་ ཐད་ཀར་དུ་ ཐད་ཀར་གྱི་དོན་ལུ་ ཐད་ཀར་ཅིག་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ཨང་གྲངས་ ServerSettingsExample.ini ལས་ CURE2\Saved\Config\WindowsServer\ServerSettings.ini ལུ་ ཨང་གྲངས་འདི་མེད་པ་ཅིན་ ཨང་གྲངས་དེ་ ཨང་གྲངས་ཨིན། ས་ཁྲའི་འཁོར་ལོ་བཏབ་ཚུ་ བཱོཊ་དང་ རང་བཞིན་གནས་གོང་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>འ་ནི་ཡིག་གཟུགས་འདི་ མི་མང་གི་ CS2 ཞབས་ཏོག་ཅིག་ནང་བཞག་ཡོདཔ་ཨིན། App 730 ཡོངས་ཁྱབ་ཌ་ལོཌ་གི་དོན་ལུ་ས་སྟོང་བཟོ། དེ་ལས་འདི་གི་དོན་ལུ་སོ་སོ་སྦེ་ Steam Game Server Login Token བཟོ། གསང་བའི་རྟགས་མཚན་འདི་ གསང་བ་སྦེ་བཞག་གནང་།</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall ལུ་ དགོས་མཁོ་ཅན་གྱི་ 64-bit .NET 6 རྒྱུན་འགྲུལ་དུས་ཚོད་འདི་བཙུགས་དགོ། འགོ་དང་པ་བཏང་བའི་ཤུལ་ལས་ Data\SettingsServer.xml གཞི་སྒྲིག་འབད་</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js གཞི་བཙུགས་འབད་ཞིནམ་ལས་ གློག་མེ་གཏང་ནི་མ་ལྷོད་པའི་ཧེ་མ་ བཏང་མི་ start.bat བལྟ་དགོ། npm install འདི་ npm start གིས་རྟིང་བདའ་སྟེ་འཐོན་ཏེ་ ཕྱི་ཐུག་ལུ་བཀའ་ཤོག་གི་ སྒོ་སྒྲིག་ཅིག་ཕྱེ་བཞག་ཡོདཔ་ཨིན། གྲྭ་ཚང་མ་བཙུགས་པའི་ཧེ་མ་ settings.json གཞི་སྒྲིག་རྐྱབས།</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>རྩེདམོ་རྩེདམོ་ཚུ་འབོ་པའི་ཧེ་མར་ ཌེ་གེཌེ་ཀཱོལ་ སཱቨར་ གཞི་སྒྲིག་འདི་ བརྟག་ཞིབ་འབད་དགོ། གཞི་སྒྲིག་གི་འབྲེལ་མཐུད་དེ་ UDP 7777 དང་ 7778 ལག་ལེན་འཐབ་ཨིན།</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ཞབས་ཏོག་གི་ ID དང་ ས་ཁོངས་དང་ བསྡུ་སྒྲིག་ཚུ་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ བསྡུ་ལེན་འབད་ཚུགས། ཁྱོད་ཀྱིས་ ལས་རིམ་མང་རབས་ཅིག་ འགོ་འདྲེན་འཐབ་པ་ཅིན་ ཞབས་ཏོག་གི་ངོ་རྟགས་འདི་ བསྒྱུར་བཅོས་འབད།</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>བཏང་མི་ Start Dedicated Server.bat བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ལག་ལེན་འཐབ་པའི་ཧེ་མར་ འགོ་བཙུགས་ནིའི་སྒྲིག་གཞི་ཚུ་ བསྡུ་སྒྲིག་འབད་དགོ། གློག་འཕྲིན་ཞབས་ཏོག་གི་ཆ་རྐྱེན་ཚུ་ Synix གི་འགོ་འདྲེན་འཐབ་ནིའི་རྩོད་བཤེར་ནང་བཙུགས་མ་གཏང་།</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ དཔེ་སྟོན་འདི་ལག་ལེན་འཐབ་ཐོག་ལས་ ཞབས་ཏོག་འདི་ གཞི་སྒྲིག་རྐྱབས། རྩེད་འགྲན་འདི་གིས་ རང་སོའི་དྲ་ལམ་སྒྲིག་གཞི་ཚུ་ འཛིན་སྐྱོང་འབདཝ་ཨིན།</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix གིས་ ServerData ལུ་ Synix འཛམ་གླིང་འདི་ལག་ལེན་འཐབ་ཡོདཔ་ཨིན། ཌའི་བི་དེ་ འགོ་ཁྲིདཔ་ཚུ་ལུ་ཕྱེ་བའི་ཧེ་མ་ ServerData\appsettings.json དང་ ServerData\Worlds\Synix གི་འཛམ་གླིང་གི་གནས་སྟངས་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>ཌའི་བི་གི་གནས་སྟངས་དང་ ནང་འཁོད་གནས་སྟངས་ API འདི་ README.md ལུ་བཤད་དེ་ བལྟ་དགོ། གནས་སྟངས་མཐའ་མཇུག་གི་སྒོ་སྒྲིག་གིས་ port 3000 འདི་ default སྦེ་ལག་ལེན་འཐབ་ཨིན།</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix གིས་ དམིགས་གཏད་ཅན་གྱི་ GrappleServer ལུ་ འགོ་བཙུགས་ཏེ་ ཐོ་བཀོད་འབད་ཚུགསཔ་ཨིན། འབྲེལ་མཐུད་དང་འབྲེལ་བའི་དོན་ལུ་ ཞབས་ཏོག་གི་སྒྲིག་གཞི་ཚུ་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam སྔོན་སྒྲིག་འདི་ Dropzone ལུ་ Wetlands ལུ་འགོ་བཙུགས་འབདཝ་ཨིན། རྩེད་འགྲན་གི་གནས་སྟངས་དང་ བཱོཊ་གི་གྲངས་རྩིས་ དེ་ལས་ རྩེད་འགྲན་གྱི་སྒྲིག་གཞི་ཚུ་ བལྟ་ནིའི་དོན་ལུ་ གྲུབ་འབྲས་ཐོན་མི་ ཞབས་ཏོག་ཡིག་ཆ་ཚུ་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>འགོ་བཙུགས་པའི་ཧེ་མ་ ServerConfig.ini བལྟ་དགོ། Synix གིས་ གྲོས་འདེབས་འབད་ཡོད་པའི་བཟོ་རྣམ་དང་གཅིག་ཁར་ དམིགས་གཏད་ཅན་གྱི་ ServerMap འགོ་བཙུགས་འབདཝ་ཨིན།</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>རྩེད་འགྲན་དང་ Steam དང་དྲི་བའི་སྒོ་ར་ཚུ་གི་དོན་ལུ་ Configs\server.example.ini གྱི་ཁ་བྱང་སྦེ་ལག་ལེན་འཐབ་དགོ། ཁྱོད་ཀྱིས་ host གི་སྔོན་ལུ་ རང་གི་ server settings འདི་ edit འབད།</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>འགོ་དང་པ་བཏང་མི་གིས་ server.yaml བཟོ་སྐྲུན་འབདཝ་ཨིན། ཡིག་སྣོད་འདི་ བསྒྱུར་བཅོས་མ་འབད་བའི་ཧེ་མར་ ཞབས་ཏོག་འདི་ བཀག་ཚུགས། server.example.yaml འདི་ཁ་བྱང་སྦེ་ལག་ལེན་འཐབ་སྟེ་ ཐབས་ལམ་བཀག་དམ་དང་ གྲོག་ཐིག་སྒྲིག་ཚུ་ བསྐྱར་ཞིབ་འབད།</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། མཆིས་ཆུའི་ཨེབ་ཐོར་ནང་ མིང་དང་སྒོ་ར་སྒོ་དང་ལྡི་ཡིག་དང་ མི་མང་གི་མཐོང་ཚུགསཔ་སྦེ་ བལྟ་བ་མ་འོང་པའི་ཧེ་མ་ བལྟ་དགོ།</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>འ་ནི་ཡིག་གཟུགས་འདི་གིས་ zamnhlmp mod དང་གཅིག་ཁར་མཐུན་རྐྱེན་ GoldSrc ཌའི་བི་འདི་འགོ་བཙུགས་འབདཝ་ཨིན། Mod གཞི་སྒྲིག་དང་ གཞི་བཙུགས་འབད་ཡོད་པའི་ ས་ཁྲ་ཚུ་ host མ་འབད་གོང་ལུ་བརྟག་དཔྱད་འབད།</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། Synix གིས་ Warfare4Server གིས་ Steam གི་ཐོ་ཡིག་གི་གདམ་ཁ་ལས་འགོ་བཙུགས་འབདཝ་ཨིན། ཌེ་གེཌི་ཨེཕ་ཌི་ཨེསི་ཌི་ཨེགསཌི་ཨེཨེསི་ཌིཨེགསཌིཨེཕ་ཌིཨེསི་ཌཱིཨེསི་ (Dedicated Server Settings) ཚུ་ ལག་ལེན་འཐབ་སྟེ་ འབྲེལ་མཐུད་དང་འབྲེལ་མཐུད་ཚུ་ གཞི་སྒྲིག་འབད་ཚུགས།</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>ཚར་གཅིག་འགོ་འབྱེད་འབད་ཞིནམ་ལས་ ཞབས་ཏོག་འདི་ བཀག་གཏང་ཞིནམ་ལས་ InfiniteRails_Data\config.txt འདི་ བསྒྱུར་བཅོས་འབད་ཚུགས། སྟོང་སྟོང་ whitelist.txt གིས་ མི་ག་ར་གིས་ འཛུལ་ཞུགས་འབད་ཚུགསཔ་བཟོཝ་ཨིན།</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>འདི་ལས་ EpicCity གི་ ས་ཁྲ་འདི་ འགོ་བཙུགས་ཡོདཔ་ཨིན། ཁྱོད་ཀྱིས་བརྡ་སྟོན་འབད་ནིའི་སྒོ་ར་སྒོ་དང་ རྩེདམོ་རྩེདམོ་དང་ ཞབས་ཏོག་གི་མིང་ཚུ་ བརྗེ་སོར་མ་འབད་བའི་ཧེ་མར་ བལྟ་དགོ།</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json སྒྲིག་གཞི་མཐུན་སྒྲིག་འབད་མི་ ཞབས་ཏོག་འཛིན་སྐྱོང་ ཡང་ན་ ཞབས་ཏོག་ s --init-config གདམ་ཁ་དང་གཅིག་ཁར་བཟོ་ནི། འགོ་བཙུགས་པའི་ཧེ་མར་ སྒྲིག་གཞི་འདི་ བསྐྱར་ཞིབ་འབད་གནང་། གློ་བུར་འགོ་འདྲེན་འཐབ་ནིའི་ གནད་དོན་ཚུ་ནང་ ཐོ་བཀོད་ཡིག་ཚང་གི་ ཞབས་ཏོག་གི་ཆ་རྐྱེན་ཚུ་མ་བཙུགས་པར་སྡོད་དགོ།</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>གཞི་བཙུགས་ལམ་སྟོན་དེ་ Setup Instructions གི་འོག་ལས་འབད་ཞིནམ་ལས་ བལྟ་ཞིནམ་ལས་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ JsonData\ServerInfo.json ཚུ་ བལྟ་དགོ། Windows བཟོ་སྐྲུན་གྱི་དོན་ལུ་ .NET གི་ དགོས་མཁོ་ཚུ་ བརྟག་ཞིབ་འབད་ད།</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>བསྐྱར་ཞིབ་ KoA\Saved\Config\WindowsServer\GameExample.ini གྲོས་འཛོམས་གི་མིང་འདི་ གཞི་སྒྲིག་རྐྱབས། མིང་དང་གསང་བཤེར་ཚུ་ Game.ini ལུ་བཞག་ནི།</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། ཁྱོད་ཀྱིས་ཁྱོད་ཀྱི་ སྦྲག་འདི་ དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་འགོ་བཙུག་སྣུམ་ནང་ལུ་ གཞི་སྒྲིག་རྐྱབས། འཕུར་སྣོད་འདི་ ལག་ལེན་འཐབ་སྟེ་ འཕུར་རྫས་འདི་ འགོ་བཙུགས་ནི་དང་ བཀག་གཏང་དགོ།</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg ཡང་ན་ server.drift-example.cfg ལས་ server.cfg ལུ་ ཨེབ་གཏང་འབད་ཞིནམ་ལས་ འགོ་བཙུགས་པའི་ཧེ་མ་ བསྒྱུར་བཅོས་རྐྱབས། ཞབས་ཏོག་འདི་ Steam གྱི་ བརྒྱུད་འཕྲིན་ལག་ལེན་འཐབ་ཨིན། བརྒྱུད་འཕྲིན་གཏང་ནི་དེ་ དགོས་མཁོ་མེདཔ།</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>གཞི་སྒྲིག་འབད་ཡོད་པའི་ DeathMatch གིས་ DM-Mars དང་ DedicatedServer2 གི་སྒྲིག་གཞི་ཚུ་ལག་ལེན་འཐབ་ཨིན། འགོ་བཙུགས་པའི་ཧེ་མ་ Steam དང་ རྩེད་སྒོ་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>འ་ནི་ཡིག་གཟུགས་འདི་གིས་ དབྱེ་དཔྱད་འབད་ནིའི་གནས་སྟངས་འདི་ དགོཔ་ཨིན། README_SERVER.txt གིས་ DirectPlay དང་ ཐོ་བཀོད་ཐེངས་གཅིག་འབད་མི་ AllSrv གི་དོན་ལུ་ འབྲེལ་བ་འཐབ་ནིའི་གནས་སྟངས་ནང་འབད་དགོཔ་ཨིན། འགོ་དང་པ་རང་ Allegiance Windows གྱི་ཞབས་ཏོག་ཚུ་ བཀག་གཏང་དགོ། Synix གིས་ ཞབས་ཏོག་འདི་བཙུགས་ནི་དང་ འཛིན་སྐྱོང་འབད་མི་ཚུགས།</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>འདི་གིས་ Mansion ལུ་ 4v4 Hunt སྔོན་སྒྲིག་འབད་ནི་འགོ་བཙུགས་འབདཝ་ཨིན། ས་ཁོངས་དང་ རྩེད་འགྲན་ཀྱི་ཁྲིམས་ལུགས་ཚུ་ བསྒྱུར་བཅོས་འབད་བའི་སྐབས་ གཞི་བཙུགས་འབད་ཡོད་པའི་ start_server.bat གྱི་ཐད་ཁར་ བསྐྱར་ཞིབ་འབད་ནི།</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>མགོ་མེད་པའི་ ཞབས་ཏོག་འདི་ གཞི་སྒྲིག་འབད་ཐོག་ལས་ བྱིན་མི་ Dedicated Server.bat གི་སྒོ་ར་སྒོ་འདི་ལག་ལེན་འཐབ་ཨིན། གྲུབ་སྤྱོད་འབད་ནིའི་ཧེ་མ་ ཞབས་ཏོག་གི་སྒྲིག་གཞི་ཚུ་ བསྐྱར་ཞིབ་འབད།</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix གིས་ ཨཱལ་ཕ་ཌ་ལེན་ཌ་ལུ་ Windows ཌའི་ལོག་ལག་ལེན་འཐབ་ཨིན། ཞབས་ཏོག་ཐོན་ཐངས་ཚུ་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ བསྣེ་ལེན་མ་འབད་བའི་ཧེ་མ་ དགོས་མཁོ་ཅན་གྱི་ རྒྱབ་སྐྱོར་ གཞི་སྒྲིག་ཚུ་ མཇུག་བསྡུ་ཚུགས།</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། ཞབས་ཏོག་འདི་ གཞི་སྒྲིག་འབད་ཡོད་པའི་ཐོག་ལས་ གཞི་སྒྲིག་འབདཝ་ཨིན། རྩེད་འགྲན་བསྡུར་འབད་མི་ཚུ་ལུ་ འབྲེལ་མཐུད་འབད་ནིའི་ གོ་སྐབས་མ་བྱིན་པའི་ཧེ་མ་ གདམ་ཁ་རྐྱབ་མི་ རྩེད་འགྲན་གྱི་གནས་སྟངས་དང་ གྲོག་ཐིག་ཚུ་ བསྐྱར་ཞིབ་འབད་དགོ།</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>བསྐྱར་ཞིབ་ SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini རྒྱབ་སྐྱོར་འབད་མི་ གཞི་སྒྲིག་ཚུ་གི་དོན་ལུ་ Outerstellar_ServerOverrides_Help.txt ལུ་བལྟ་དགོ།</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། ཞབས་ཏོག་གི་ཡིག་སྣོད་ཚུ་ནང་ ServerInfo.ini དང་ ServerConfiguration.ini བལྟ་དགོ། འགོ་བཙུགས་པའི་ཧེ་མར་ འབྲེལ་མཐུད་སྒྲིག་གཞི་ཚུ་ གཞི་སྒྲིག་འབད་ཞིནམ་ལས་ དེ་ནང་ལུ་འཛུལ་ཚུགས།</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། ཌེ་བི་ཌེ་ཀིཌ་གི་ གཞི་སྒྲིག་དང་ གྲོག་ཐིག་བཟོ་སྒྲིག་ཚུ་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ཧོསི་ཊོནའབད་ཚུགས། Windows གི་བཏང་ཐོ་བཀོད་བཀའ་རྒྱ་འདི་ Steam གྱི་ ཞབས་ཏོག་ལས་ཨིན།</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix གིས་ StartServer.bat ལུ་མིང་བཏགས་མི་ Windows ཌའི་ལོག་འདི་འགོ་བཙུགས་འབདཝ་ཨིན། དབྱེ་ཞིབ་ RemSurvival\Saved\Config\WindowsServer འགོ་དང་པ་མཇུག་བསྡུ་བའི་ཤུལ་ལས་</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>འགོ་དང་པ་ དཔར་སྐྲུན་འབད་མི་ཚུ་གི་དོན་ལུ་ དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་ EpicOnlineServices གཞི་སྒྲིག་ཚུ་དང་གཅིག་ཁར་ Renown_Combat\Saved\Config\WindowsServer\Engine.ini གྲ་སྒྲིག་རྐྱབས། འ་ནི་རྩ་ཆེ་ཤོས་ཚུ་ གསང་བ་སྦེ་བཞག་ནི། གློག་ཐག་ར་བ་དང་ RCON གྱི་སྒོ་ར་སྒོ་ཚུ་ བརྟག་ཞིབ་འབད་དགོ།</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 རྒྱུན་འགྲུལ་དུས་ཚོད་འདི་བཙུགས་དགོ། སྤྱི་ལོ་ config.json ལུ་ AutoStartWorldName འདི་ཡོད་པའི་འཛམ་གླིང་ལུ་ གཞི་སྒྲིག་འབད་ ཡང་ན་ AutoCreateAndLoadWorld འདི་ གཞི་སྒྲིག་འབད་ འཛམ་གླིང་འདི་མ་འགྱུར་བའི་ཧེ་མ་ རྒྱབ་སྐྱོར་བཞག་དགོ།</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix གིས་ མགོ་མེད་པའི་ ཞབས་ཏོག་འདི་འགོ་བཙུགསཔ་ཨིན། ཤོག་ལེབ་འདི་མ་བགོ་བཀྲམ་འབད་བའི་ཧེ་མར་ རྩེད་འགྲན་གྱི་སྒྲིག་གཞི་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>གྲོས་འཛོམས་འདི་སེལ་འཐུ་འབད་ཞིནམ་ལས་ ཞབས་ཏོག་འདི་འགོ་བཙུགས་ནིའི་དོན་ལུ་ གཞི་བཙུགས་འབད་ཡོད་པའི་ ཞབས་ཏོག་འགོ་བཙུགསཔ་འདི་ལག་ལེན་འཐབ་དགོ། འཕུར་སྣོད་དེ་མ་བསྡམ་པའི་ཧེ་མར་ འཕུར་གློག་ནང་ལུ་ བརྟག་ཞིབ་འདི་ བཀག་གཏང་དགོ།</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>འགོ་བཙུགས་པའི་ཧེ་མ་ server.cfg བསྒྱུར་བཅོས་འབད་ ཞབས་ཏོག་གི་ཚད་འཛིན་ཚུ་གི་དོན་ལུ་ Readme-Server.txt དང་ རྩེད་འགྲན་གི་སྒྲིག་གཞི་ཚུ་གི་དོན་ལུ་ ServerConfig གི་འོག་ལུ་ཡོད་པའི་ཡིག་སྣོད་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>གྲྭ་སྟོན་མ་རྐྱབ་པའི་ཧེ་མ་ SERVER_HOSTING_AGREEMENT.txt ཀློག་ཐེངས། དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་འདི་གིས་ གཞི་རྟེན་རྩེད་འགྲན་ Steam ID འདི་འགོ་བཙུགས་པའི་སྐབས་ལུ་ ལག་ལེན་འཐབ་ཨིན།</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix གིས་ dedicated_server.exe ལུ་ ཐད་ཀར་དུ་འགོ་འདྲེན་འཐབ་ཨིན། འབྲེལ་མཐུད་ཀྱི་གསལ་བཤད་ཚུ་ བརྗེ་སོར་མ་འབད་བའི་ཧེ་མར་ ཌའི་བི་ཊི་དང་ རྩེད་འགྲན་གི་སྒྲིག་གཞི་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>ཞབས་ཏོག་འདི་ མི་སྡེ་གནས་སྟངས་ནང་ལུ་ འགོ་བཙུགས་ཡོདཔ་ཨིན། ཁྱོད་ཀྱིས་འཆར་གཞི་བཀོད་མི་དུས་སྟོན་གི་དོན་ལུ་ game_server_config JSON གྱི་ཡིག་སྣོད་ཚུ་ Bin.Release.Dedicated ལུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>འགོ་དང་པ་འགོ་བཟུང་པའི་ཤུལ་ལས་ ཞབས་ཏོག་གི་གནས་སྟངས་འདི་ བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ གནས་སྟངས་འདི་སླར་ལོག་འབདཝ་ཨིན། གཞི་བཙུགས་ཐོ་ཡིག་གི་ཕྱི་ཁར་ཡོད་པ་ཅིན་ ཕྱི་ཁའི་གནས་སྡུད་ཚུ་སོ་སོར་སྦེ་ རྒྱབ་སྐྱོར་འབད།</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>གྲྭ་ཚང་མ་བཙུགས་པའི་ཧེ་མར་ ནང་འཁོད་ལུ་ཡོད་པའི་ serverconfig.txt བལྟ་དགོ། རྩེད་འགྲན་དང་ ཡིག་སྣོད་སྤེལ་ དེ་ལས་ Steam འདྲི་དཔྱད་སྒོ་ར་ཚུ་ འདི་ནང་ཡིག་སྣོད་ནང་བརྟག་དཔྱད་འབད་</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>འགོ་དང་པ་ལས་ འགོ་བཙུགས་མི་དེ་གིས་ Configs\WorldConfig.ini བཟོཝ་ཨིན། འགོ་འདྲེན་འཐབ་ནི་མཇུག་བསྡུ་བར་སྒུག་སྟེ་ ཞབས་ཏོག་དེ་ བཀག་བཞག་ཞིནམ་ལས་ host མ་འབད་པའི་ཧེ་མ་ འདི་ཡིག་སྣོད་འདི་ edit འབད།</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། དང་པ་ཚར་གཅིག་འགོ་བཙུགས་ཞིནམ་ལས་ བསྐྱར་ཞིབ་འབདཝ་ཨིན། storage\starbound_server.config ཌའི་ལོག་ལག་ལེན་མ་སྤེལ་བའི་ཧེ་མར་ རྒྱུན་འགྲུལ་བཀག་དམ་དང་ རྩེད་དཔོན་རྩིས་ཚུ་ གཞི་སྒྲིག་རྐྱབས།</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste གིས་འགོ་དང་པ་འགོ་འདྲེན་འཐབ་པའི་སྐབས་ རང་བཞིན་གྱི་འཛམ་གླིང་བཟོ་ཡོདཔ་ཨིན། ཌའི་ལོག་གི་ ཌའི་པར་འདི་ ཌའི་བི་གི་ ཌེ་བི་ལས་ ཌེ་པི་གི་ ཌི་བི་གི་ ཤོག་ལེབ་ཚུ་དང་གཅིག་ཁར་ འབྲེལ་བ་འཐབ་ནིའི་ འབྲེལ་མཐུད་ལག་ལེན་འཐབ་དགོ། ས་གནས་ཀྱི་ལག་ལེན་འཐབ་མི་ཚུ་གིས་ འབྲེལ་མཐུད་ཀྱི་ལྡེ་ཡིག་འདི་ མཐོང་ཚུགས་པ་ཅིན་ ཁྱོད་ཀྱིས་འགོ་འདྲེན་འཐབ་ནིའི་ གདམ་ཁ་ཚུ་ནང་བཙུགས་འོང་།</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>ཞབས་ཏོག་གི་གནས་སྟངས་དང་ རྩེད་ཀྱི་གནས་སྟངས་གི་དོན་ལུ་ བརྒྱུད་འཕྲིན་ launch.bat བྱིན་ཡོདཔ་ཨིན། ཞབས་ཏོག་གི་ སྒོ་སྒྲིག་ནང་ལུ་ བརྡ་བཀོད་གཉིས་ཆ་ར་ མཇུག་བསྡུ་དགོ། ཞབས་ཏོག་དེ་ཐོན་པའི་ཤུལ་ལས་ སྒོ་སྒྲིག་དེ་བསྡམ་དགོ།</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>བསྐྱར་ཞིབ་ options.ini ལུ་ Community-Server-Build ལུ་ བཏང་མི་ ཞབས་ཏོག་འདི་ TCP port 58778 ལུ་ཉན་འོང་། མཐུད་སྦྲེལ་གྱི་གསལ་སྒྲགས་ཚུ་ བློ་གཏད་ཚུགས་མི་ རྩེད་འགྲན་པ་ཚུ་དང་གཅིག་ཁར་རྐྱངམ་ཅིག་བགོ་བཤའ་རྐྱབས།</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>འགོ་བཙུགས་པའི་ཧེ་མར་ settings.json ལུ་ འཛམ་གླིང་གི་གནས་སྟངས་ཚུ་ བལྟ་དགོ། Synix གིས་ གཞི་བཙུགས་འབད་ཡོད་པའི་འཛམ་གླིང་གི་སྒྲིག་གཞི་ཚུ་ བསྒྱུར་བཅོས་འབད་ཞིནམ་ལས་ ཁྱོད་ཀྱིས་ སེར་ཝར་གི་མིང་དང་ལྡེ་ཡིག་དང་ བརྒྱུད་འཕྲིན་ ཡང་ན་ རྩེད་ཁྲབ་ཀྱི་མཐའ་མཚམས་འདི་ བསྒྱུར་བཅོས་འབདཝ་ཨིན།</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>ས་ཁོངས་འདི་ གཞི་བཙུགས་འབད་ཡོད་པའི་ ཞབས་ཏོག་གི་ལག་ཆས་ཚུ་ལག་ལེན་འཐབ་སྟེ་ རྩ་སྒྲིག་འབད་དགོ། ས་ཁོངས་བགོ་བཤའ་མ་འབད་བའི་ཧེ་མར་ འགྲུལ་སྒོ་སྒྲིག་དང་ དགོས་མཁོ་ཚུ་ བསྐྱར་ཞིབ་འབདཝ་ཨིན།</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ཚར་གཅིག་འགོ་བཙུགས་ཞིནམ་ལས་ ཚར་གཅིག་མཚམས་བཞག་དགོ། Saved\Config\WindowsServer\Game.ini གྲ་སྒྲིག་འབད་ནིའི་དོན་ལུ་ SNM2020\Content\Docs\Dedicated-Server-README.txt གྱི་རྗེས་སུ་འབྲངས་དགོ། སྦྱིན་བདག་ Steam ID གཞི་སྒྲིག་འབད་ཞིནམ་ལས་ ཞབས་ཏོག་གི་མིང་ཅིག་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>སྦྲགས་ཡོད་པའི་ས་སྒོ་དང་ ས་ཁྲ་འདི་ dedicated_server_config.json ལུ་སེལ་འཐུ་འབད། dedicated_server_attributes.txt ལུ་ རྒྱབ་སྐྱོར་དང་ ས་གཞི་ གཞི་སྒྲིག་ཚུ་ བསྐྱར་ཞིབ་འབདཝ་ཨིན།</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>འགོ་དང་པ་འགོ་འདྲེན་འཐབ་པའི་ཤུལ་ལས་ ཞབས་ཏོག་གི་གནས་སྟངས་དང་ལམ་སྟོན་ཚུ་ བསྐྱར་ཞིབ་འབད། Steam ལག་ཆས་འདི་གིས་ TheBus\Binaries\Win64 གི་འོག་ལས་ Windows ཌའི་བི་འདི་འགོ་བཙུགས་འབདཝ་ཨིན།</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>མཐོང་གསལ་ཚད་ངོ་མ་འདི་ LAN ཨིན། གློག་འཕྲིན་འགོ་དང་པ་འགོ་བཙུགས་པའི་ཤུལ་ལས་ server.cfg བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ ཨེན་ཊར་ནེཊ་གློག་བརྙན་ཚུ་མ་བཟོ་བར་ གནས་སྡུད་འདི་ གཞི་སྒྲིག་རྐྱབས།</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>གློག་མེ་ Windows གྱི་དོན་ལུ་ PowerShell དགོཔ་ཨིན། README.en.md བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ གནས་སྟངས་འདི་ host མ་འབད་བའི་ཧེ་མ་ བསྐྱར་ཞིབ་འབདཝ་ཨིན། example.env ཡིག་སྣོད་འདི་ གྲུབ་འབྲས་རྐྱངམ་གཅིག་ཨིན།</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix གིས་ Steam གྱི་ ཌའི་ལོག་ ཌའི་ཀར་དང་ ཌ་ཀར་གི་ གདམ་ཁ་ཚུ་དང་གཅིག་ཁར་ ཌེ་གཱསི་ ཌའི་པར་འདི་འགོ་བཙུགས་འབདཝ་ཨིན། ཁྱོད་ཀྱི་འབྲེལ་མཐུད་ཀྱི་དོན་ལས་ བརྡ་སྤྲོད་འཕྲུལ་ཆས་ཀྱི་ཐོ་ཡིག་འདི་ བལྟ་དགོ།</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix གིས་ གློག་ཐག་བསྡུམས་མི་ TTT mod འདི་ console mode ལུ་འགོ་བཙུགས་འབདཝ་ཨིན། ttt\server.cfg དང་ host གི་སྔོན་ལུ་ ས་ཁྲ་གྱི་འཁོར་ལོ་བལྟ་དགོ།</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>གྲྭ་ཚང་མ་བཙུགས་པའི་ཧེ་མ་ README_server.txt བསྐྱར་ཞིབ་འབད་གནང་། བརྒྱུད་འཕྲིན་ཨེབ་གནང། = རྩེད་འགྲན་སྒོ་ར་སྒོ་ + 1. གཉིས་ཆ་ར་ལུ་རང་ ཐབས་ཤེས་དང་འཁྲིལ་ཏེ་བཞག་དགོ།</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker གི་བདག་འཛིན་འཐབ་མི་རྩིས་དེ་དང་གཅིག་ཁར་ Steam ལུ་འཛུལ་ཞུགས་འབད་ཚུགས། ཁྱོད་ཀྱིས་ UP Server ལུ་ ཁྱོད་ཀྱི་ལྕོག་དང་འཛུལ་སྒོ་སྒྲིག་ཚུ་ གཞི་སྒྲིག་རྐྱབས། རྩེདམོ་རྩེད་པ་ཚུ་འབོ་པའི་ཧེ་མར་ འབྲེལ་མཐུད་ཀྱི་གསལ་སྒྲགས་ཚུ་ འདི་ནང་ལུ་ བཏོན་གཏང་དགོ།</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>སླར་ལོག་འགོ་བཙུགས་པའི་བར་ན་ ཐབས་ལམ་དང་ གནས་སྟངས་འདི་རང་བཞག་དགོ། README ཕྱིར་བགོ་བཤའ་འབད་ཚུགས་པའི་ དགོས་མཁོ་ཚུ་ Steam ཕྱིར་བགོ་བཀྲམ་འབད་ནིའི་དོན་ལུ་ བསྐྱར་ཞིབ་འབདཝ་ཨིན། རྩེད་འགྲན་རྒྱུན་འགྲུལ་འཐབ་མི་གིས་ Steam རྒྱུན་འགྲུལ་འཐབ་ཨིན།</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>འགོ་དང་པ་བཏང་བའི་ཤུལ་ལས་ ཞབས་ཏོག་གི་ཐོ་ཡིག་དང་ རྩེད་འགྲན་གྱི་སྒྲིག་གཞི་ཚུ་ བསྐྱར་ཞིབ་འབད། རྩེད་འགྲན་གི་ ཌའི་ལོག་གི་ཡིག་སྣོད་ཚུ་ནང་འཛུལ་སྒོ་སྒྲིག་རྐྱབས།</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>འ་ནི་ཡིག་གཟུགས་འདི་ དམིགས་གཏད་ཅན་གྱི་ ཞབས་ཏོག་གི་ལག་ཆས་ནང་ལས་ Windows Vengeance Reboot ལག་ལེན་འཐབ་ཚུགསཔ་ཨིན། གྲྭ་ཚང་མ་བཞག་པའི་ཧེ་མ་ ཞབས་ཏོག་གི་སྒྲིག་གཞི་ཚུ་ བསྐྱར་ཞིབ་འབད་</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt བསྒྱུར་བཅོས་འབད་ཞིནམ་ལས་ བསྐྱར་ཞིབ་འབད་ manual.txt ཚུ་ host མ་འབད་གོང་ལུ་ སྔོན་སྒྲིག་ Steam འགོ་བཙུགས་ནི་དེ་ བཱོཊ་ཚུ་བཟོ་བཅོས་འབདཝ་ཨིན།</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>གཞི་བཙུགས་འབད་ཡོད་མི་ serverprefs ཌའི་ལོག་ཚུ་ བལྟ་ཞིནམ་ལས་ འཛམ་གླིང་འདི་ ཌའི་ཀར་ཌོ་གི་ནང་བཙུགས། ཤུལ་མའི་འགོ་འདྲེན་འཐབ་པའི་དོན་ལུ་ ཞབས་ཏོག་གི་གནས་གོང་འདི་རང་ ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix ལུ་ འགོ་བཙུགས་པའི་ཧེ་མ་ ཌེ་བི་ཊཱནཌ་ཌེ་བི་ཚུ་ གཞི་སྒྲིག་འབད་ནིའི་དོན་ལུ་ གྲོང་སྒྲིག་འབད་ཡོད་པའི་ WildOmissionServerConfigurator.exe ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>འཛམ་གླིང་འདི་སེལ་འཐུ་ནི་དང་ རྩ་སྒྲིག་འབད་ནིའི་དོན་ལུ་ dedicated server window ལག་ལེན་འཐབ་དགོ། ཁྱོད་ཀྱིས་བགོ་བཤའ་རྐྱབ་པའི་ཧེ་མར་ ཁྱོད་ཀྱིས་གདམ་ཁ་འབད་ཡོད་པའི་འཛམ་གླིང་གི་དོན་ལུ་ འབྲེལ་བ་འཐབ་ནིའི་ གཞི་སྒྲིག་ཚུ་ ངེས་གཏན་འབད་དགོ།</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>ཁྱོད་ཀྱིས་འབྲེལ་བ་འཐབ་ནིའི་དོན་ལས་ བརྡ་དོན་ཚུ་ བརྗེ་སོར་མ་འབད་བའི་ཧེ་མ་ Zector7Server གིས་བྱིན་མི་ གཞི་སྒྲིག་དང་ ཁ་ཕྱེ་ནིའི་ གདམ་ཁ་ཚུ་ བལྟ་དགོ།</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>འདི་ GoldSrc གྱི་ཨང་གྲངས་ཨིན། གློག་ཤུགས་འགོ་བཙུགས་པའི་ཧེ་མ་ zp\server.cfg བསྐྱར་ཞིབ་འབད་ཞིནམ་ལས་ zp\maps གི་འོག་ལུ་ གཞི་བཙུགས་འབད་མི་ ས་ཁྲ་ཚུ་ལག་ལེན་འཐབ་དགོ།</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>བསྐྱར་ཞིབ་ ZSGO\Content\DedicatedServer\ServerConfig.json རྩེད་འགྲན་དང་ Steam འདྲི་དཔྱད་སྒོ་ར་ཚུ་གི་དོན་ལུ་ ཚད་གཞི་སོ་སོ་ལག་ལེན་འཐབ་དགོ།</value></data>
 </root>

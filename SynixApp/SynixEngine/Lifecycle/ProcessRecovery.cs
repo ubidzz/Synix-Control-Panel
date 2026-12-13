@@ -101,13 +101,14 @@ namespace Synix_Control_Panel.SynixEngine
 					return false;
 				string actualPath = Path.GetFullPath(imagePath);
 				string executableName = MinecraftControlProfile.ResolveExecutableName(server, game);
-				if (executableName.EndsWith(".bat", StringComparison.OrdinalIgnoreCase) ||
-					executableName.EndsWith(".cmd", StringComparison.OrdinalIgnoreCase))
+				if (GameLaunchCommandBuilder.TryGetLauncherKind(executableName, out GameLauncherKind kind) &&
+					kind != GameLauncherKind.NativeExecutable)
 				{
-					// A Windows command interpreter lives outside the server folder.
-					// Recover only the exact launcher Synix previously recorded, never
-					// an arbitrary cmd.exe that has reused the saved process ID.
-					if (!Path.GetFileName(actualPath).Equals("cmd.exe", StringComparison.OrdinalIgnoreCase))
+					// External hosts can run unrelated applications. Recover only the
+					// exact launcher and start time that Synix recorded.
+					if (kind == GameLauncherKind.CryoFallServer
+						? !actualPath.Equals(GameLaunchCommandBuilder.DotNetHostPath, StringComparison.OrdinalIgnoreCase)
+						: !Path.GetFileName(actualPath).Equals("cmd.exe", StringComparison.OrdinalIgnoreCase))
 						return false;
 					DateTime startTime = process.StartTime.ToUniversalTime();
 					return Servers.GetServerProcessSnapshot(server).Any(identity =>

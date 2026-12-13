@@ -6034,6 +6034,7 @@
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>تم إلغاء تسجيل الدخول إلى Steam أو رفضها، أو لم يتم التحقق من التثبيت الموثق.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. سجّل الدخول إلى Steam باستخدام حساب يملك {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>خطأ Steam: AppID لم يتم العثور عليه ، لا اشتراك ، أو SteamCMD أبلغ عن فشل.</value>
   </data>
@@ -11896,11 +11897,11 @@ Java: {2} • حد RAM: {3} GB
 إذا لا يستطيع اللاعبون الانضمام
 تحقق من الإصدار، وإصدارات اللعبة/حمولة، والإصدارات المطلوبة، والنسخة/البروتوكول الفعلي للإصدار المختار. من أجل الخروج المبكر، تحقق من سجل الألعاب لموافقة، وقت تشغيل، الذاكرة، أو تعتمد الأخطاء.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>استخدم إدخالات game.mods GUID في خادم JSON. اختبار -addons / -addonsDir المحلي هو وضع استضافة منفصل ، وليس تثبيت Steam ID ورشة العمل.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
 
 1. تشغيل الخادم بالكامل لتشغيله الأولي، وإيقافه، ومن ثم تشكيل إعدادات الخادم الخاص بك!
 
-2. تعديل "serverConfig_Core.txt" لتعديل خيارات الفوج وأوضاع اللعبة وتعرفات الإدارة.
+2. تعديل "serverconfig_default.txt" لتعديل خيارات الفوج وأوضاع اللعبة وتعرفات الإدارة.
 
 3. الوثائق الرسمية: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>لم يتمكن Synix من العثور على موضوع يحتوي على "{0}".
@@ -11910,13 +11911,13 @@ Java: {2} • حد RAM: {3} GB
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>المقالة</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>إطلاق الخيارات والنصوص الخارجية</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>غير مطلوب</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
 
-1. إبدأ الخادم مرة واحدة لإخراج "Settings.xml"، ثم أغلقها.
+1. قم بتثبيت وقت تشغيل 64-bit .NET 6 لـ CryoFall، تشغيل الخادم مرة واحدة، ثم إيقافه.
 
-2. قم بتحرير وثيقة XML لتخصيص قواعد خادم اللعبة وقيم الحماية.
+2. قم بتحرير "Data\SettingsServer.xml" لتشغيل الخادم ومشغله.
 
-3. الوثائق الرسمية: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. الوثائق الرسمية: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>الحالة الحالية التي أفادتها محرك Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
 
@@ -12133,11 +12134,11 @@ Java: {2} • حد RAM: {3} GB
 التشخيص يقرأ التسجيلات الأخيرة وتقارير الإصطدام ل Java الشائعة، والذاكرة، والاعتماد، والميناء، والعالم، ومشاكل وقت التوقيت. لا يوجد نمط تم اكتشافه ليس دليل على صحة الخادم الأداء يفتح جهاز مراقبة الموارد قياسات CPU و RAM ليست بديلاً عن تعريف علامات اللعبة.
 
 الجدول الزمني يفتح إعدادات إعادة تشغيل وصيانة Synix الحالية. اختر الأيام والوقت المطلوب، سلوك انتظار اللاعب، خيارات النسخ الاحتياطية، وتحديث، ثم مراجعة وحفظ. لا يخلق مساحة العمل المخطط الثاني أو تغيير جدولك تلقائيًا.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
 
-1. تشغيل الخادم مرة واحدة لتوليد "ServerConfig.json"، ثم إيقافه.
+1. تحقق من الموانئ TCP و UDP في "SFS2X\config\server.xml".
 
-2. قم بتحديث ملف JSON لتحديد قواعد العشائر وأنواع الجزر.
+2. Synix يبدأ الخادم Java المجمّع عبر "SFS2X\oor-server.bat".
 
 3. الوثائق الرسمية: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>يتطلب بناء متوافق Metamod:Source و SourceMod لهذا النسخة الخادم. إضافات .smx المجمعة تذهب في التزامن / الإضافات / طريقة المصدر / إضافات؛ وتحتفظ المجلدات الموثقة للترجمات والبيانات اللعبة والإضافات المرافقة بها.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader مود الخادم</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>يقوم المطور بتوثيق دعم الوسائط المتعددة اللاعبين ومدير الوسائط. لا يمكن استبدال تعديلات Build 41 و Build 42. يجب أن تتطابق تحديدات mod، والاعتمادات، وترتيب الحمولة وتثبيت الخادم المخصص مع البناء المثبت. فكر في التحذيرات غير المستقرة و دعم العالم قبل التغييرات</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>المجموعة الحرجة مطلوبة:
 
 1. تشغيل الخادم بالكامل لتشغيله الأولي، وإيقافه، ومن ثم تشكيل إعدادات الخادم الخاص بك!
 
-2. تعديل "Game.ini" لإنشاء قواعد القطاع وتأمين سيطرة الوصول.
+2. مراجعة "DedicatedServerConfig.cfg" وتغيير كلمة المرور الافتراضية قبل الاستضافة.
 
 3. الوثائق الرسمية: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>أجهزة تعديل الخادم</value></data>
@@ -14401,4 +14402,92 @@ RUST+
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>التزاوج بالوصول عن بعد لا ينقل إذا كنت تستخدم إمكانية الوصول عن بعد، قم بتزامن الكمبيوتر الجديد مع حسابك على manager.synix.info بعد استعادة Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>لم يتم التحقق من دعم تعديلات الخادم لهذا الإصدار. تحقق من إرشادات الخادم المخصص لمؤلف المود قبل اختيار المجلد.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>حزمات مود لـ Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>ضع ملفات .pak متوافقة مباشرة في المجلد mods من الخادم المخصص. استخدم أسماء الملفات الفريدة والحفاظ على الخادم واللاعبين على إصدارات متوافقة.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>قم بتثبيت المكونات المتوافقة من Metamod و CounterStrikeSharp تحت game/csgo/addons. اتبع تعليمات مؤلف المكونات الإضافية للتبعيات وإعادة تشغيل الخادم.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>حزم تعديل الخادم</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>حدد الإداري الأساسي للمجلدات المكونة من الملفات المكونة عن --mods-dir وإرسال هويات إشارة الملفات إلى --enable-mods. مراجعة ملاءمة الحفظ قبل تشغيل الحزمة.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>أداة Steam تبدأ AceSquaredDedicated.exe مباشرة. مراجعة إعدادات الخادم قبل مشاركة اتصال.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>أول إطلاق يخلق Server Config.ini. أوقف الخادم لتغيير إعدادات الإرسال والوصول هناك. تحقق من جهاز التحكم من أجل رمز الانضمام</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>راجع إعدادات StartServer.bat المقدمة وإعدادات الخادم قبل البدء. يقوم القاذف بتحميل إعدادات خدمة الناشر عبر الإنترنت.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Assetto Corsa EVO. استخدم جهاز إطلاق الخادم المقدم لتحديد المسارات والسيارات وإعدادات الشبكة وقواعد الجلسة. بدء و توقف جلسات في القاذف.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>مراجعة AstroColony\Saved\Config\WindowsServer\ServerSettings.ini إعداد كلمة المرور والقدرة والمدير Steam IDs قبل استضافة.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>اقرأ إعلان الإفراج عن المسؤولية مع ملفات الخادم قبل البدء. مراجعة إعدادات الخادم و حفظ الموقع قبل دعوة اللاعبين.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>استخدم إعدادات الخادم المخصصة الخاصة للسيطرة على الوصول والشبكة. تحقق من جهاز التحكم لتفاصيل الاتصال</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>مراجعة Birthright\Saved\Config\WindowsServer\Game.ini لإيجاد اسم الخادم ووصفه. الخادم يدير إعدادات الشبكة.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>بعد البدء الأول، أوقف الخادم، حدد الإدارة وإعدادات العالم في BRICK_2\Saved\BrickServer.json. استعرض SERVER_SETTINGS.txt في نفس المجلد.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>إنشاء رمز استضافة خادم مخصص في حسابك Brickadia. أبقيها سرية واستخدام رمز منفصل لكل حالة.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>نسخة ServerSettingsExample.ini إلى CURE2\Saved\Config\WindowsServer\ServerSettings.ini إذا لم تكن موجودة بالفعل. مراجعة دوران الخرائط والروبوتات والتحديثات الآلية هناك.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>هذا الملف يحتوي على خادم عام CS2. تسمح مساحة لتنزيل App 730 الكامل وخلق Steam Game Server Login Token منفصل لهذا الحالة. أبقي الرمز سريًا</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>قم بتثبيت وقت تشغيل 64-bit .NET 6 المطلوب من CryoFall. إعداد Data\SettingsServer.xml بعد الإطلاق الأول.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>قم بتثبيت Node.js ومراجعة start.bat الموردة قبل الإطلاق. إنه يعمل npm install يليه npm start ويترك نافذة قيادة مفتوحة عند الخروج. إعداد settings.json قبل الاستضافة.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>تحقق من تكوين الخادم المخصص قبل دعوة اللاعبين. الاتصال الافتراضي يستخدم UDP 7777 و 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>استعرض هوية الخادم والمناطق والإعدادات المحفوظة قبل الاستضافة. تغيير هوية الخادم إذا كنت تستضيف حالات متعددة.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>مراجعة Start Dedicated Server.bat المقدمة وتهيئة إعدادات إطلاقها قبل الاستخدام. لا تضع بيانات اعتماد الخدمة عبر الإنترنت في حجج البدء في Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>مراجعة duckoleon_content\config\ConfigTemplate.txt وتشغيل الخادم باستخدام المثال المقدم. اللعبة تدير إعدادات الشبكة الخاصة بها.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix يستخدم عالم Synix في ServerData. مراجعة ServerData\appsettings.json وإعدادات العالم في ServerData\Worlds\Synix قبل فتح الخادم للاعبين.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>مراجعة إعدادات الخادم والحالة المدمجة API الموصوفة في README.md. نقطة نهاية الحالة تستخدم منفذ 3000 حسب الافتراض.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix يبدأ GrappleServer المخصص مع تمكين التسجيل. استخدم إعدادات خادمها للوصول والشبكة.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>الإعداد المسبق Steam يبدأ Dropzone على Wetlands. استخدم وثائق الخادم المقدمة لمراجعة وضع اللعبة ، وعدد الروبوتات وإعدادات المقابلة.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>استعرض ServerConfig.ini قبل البدء. Synix يطلق ServerMap المخصصة مع التكوين المقدم.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>استخدم Configs\server.example.ini كإشارة للعبة و Steam و منفذ الاستفسار. قم بتعديل إعدادات الخادم الخاصة بك قبل الاستضافة.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>أول إطلاق يخلق server.yaml. أوقف الخادم قبل تحرير الملف استخدم server.example.yaml كإشارة ومراجعة قيود الوصول وإعدادات الشبكة.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Gang Beasts. مراجعة الاسم والميناء والكلمة المرور والرؤية العامة في غلاف الخادم المقدم قبل الاستضافة.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>هذا الملف يبدأ خادم GoldSrc المجمّع مع مود zamnhlmp. تحقق من إعدادات المود والخرائط المثبتة قبل الاستضافة.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Industrial Legion. Synix يبدأ Warfare4Server مع خيار Steam السجل. استخدم إعدادات الخادم المخصص لتهيئة الوصول والشبكة.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>أبدأ مرة واحدة، وأوقف الخادم، ثم تحرير InfiniteRails_Data\config.txt. whitelist.txt فارغة تسمح للجميع بالانضمام</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>هذا يبدأ خريطة EpicCity. تحقق من منفذ الاستماع، حد اللاعب والاسم الخادم قبل مشاركة الخادم الخاص بك.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>قم بإنشاء server-config.json باستخدام مدير الخادم المجمّع أو خيار الخادم s --init-config. مراجعة التكوين قبل البدء. لا تضع إثباتات خدمة المجلة في حجج البدء.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>اتبع دليل التثبيت تحت Setup Instructions واستعرض JsonData\ServerInfo.json قبل الاستضافة. تحقق من متطلبات .NET لبناء Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>مراجعة KoA\Saved\Config\WindowsServer\GameExample.ini حدد اسم الجلسة، حفظ اسم وكلمات المرور الخاصة في Game.ini قبل استضافة.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Legends of Aria Eternal. قم بتشغيل الشظيفة الخاصة بك في جهاز إطلاق الخادم المخصص. استخدم القاذفة لبدء ووقف الشظيفة</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>نسخ server.rp-example.cfg أو server.drift-example.cfg إلى server.cfg وتحريرها قبل البدء. الخادم يستخدم إرسال Steam لا يتطلب إرسال الميناء</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>يستخدم التعيين المسبق DeathMatch المقدمة DM-Mars وديريكتور التكوين DedicatedServer2. استعرضوا المواقع Steam ومنافذ اللعبة قبل البدء</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>هذا الملف يتطلب وضع تفاعلي. اتبع README_SERVER.txt لـ DirectPlay و تسجيل AllSrv لمرة واحدة في الوضع التفاعلي. أوقف أي خدمة Allegiance Windows أولاً Synix لا يقوم بتثبيت الخدمة أو إدارتها.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>هذا يبدأ التعيين المسبق 4v4 Hunt على Mansion. مراجعة قواعد المنطقة واللعبة ضد start_server.bat المقدمة عند تغيير خيارات الإطلاق.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>الخادم بدون رأس يستخدم منفذ من Dedicated Server.bat المقدمة بشكل افتراضي. مراجعة إعدادات الخادم قبل استضافة.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix يستخدم الخادم التنفيذي Windows في تنزيل ألفا. مراجعة خروج الخادم وإكمال أي إعدادات الخلفية المطلوبة قبل الاستضافة.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Operation Valor. إعداد الخادم من خلال إعداداتها المقدمة. مراجعة وضع اللعبة المحدد وإعدادات الشبكة قبل السماح للاعبين بالاتصال.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>مراجعة SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini انظر Outerstellar_ServerOverrides_Help.txt للإعدادات المدعومة.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Over The Top: WWI. مراجعة ServerInfo.ini و ServerConfiguration.ini في ملفات الخادم. إعداد إعدادات الشبكة والوصول إليها قبل البدء.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Past Fate. مراجعة إعدادات الخادم المخصص وتكوين الشبكة قبل الاستضافة. أمر إطلاق Windows يأتي من أداة خادم Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix يطلق الثنائي Windows المسمى في StartServer.bat. مراجعة RemSurvival\Saved\Config\WindowsServer بعد الركض الأول.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>إعداد Renown_Combat\Saved\Config\WindowsServer\Engine.ini مع إعدادات الخادم المخصص للمصدر EpicOnlineServices أولاً. أبقي هذه القيم سرية تحقق من المصباح الخاص و الموانئ RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>قم بتثبيت وقت تشغيل x64 .NET 8. في config.json، قم بتعيين AutoStartWorldName إلى عالم موجود أو تشكيل AutoCreateAndLoadWorld. إحتفظوا بمساعدة قبل تغيير العالم</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix يبدأ الخادم بدون رأس. راجع إعدادات اللعبة قبل مشاركة عنوانها</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>استخدم إطلاق الخادم المقدمة لتشغيل الجلسة وبدء الخادم. أوقف الجلسة في القاذفة قبل إغلاقها</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>قم بتحرير server.cfg قبل البدء مراجعة Readme-Server.txt للحصول على حدود الخادم والملفات تحت ServerConfig لإعدادات اللعبة.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>اقرأ SERVER_HOSTING_AGREEMENT.txt قبل الاستضافة الخادم المخصص يستخدم رمز اللعبة الأساسية Steam عندما يبدأ</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix يبدأ dedicated_server.exe مباشرة. راجع إعدادات جهاز الكونسول واللعبة قبل مشاركة تفاصيل الاتصال.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>الخادم يبدأ في وضع المجتمع. استعرض ملفات game_server_config JSON في Bin.Release.Dedicated للجلسة التي تخطط لإجراءها.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>استعرض تكوين الخادم و حفظ الموقع بعد الإطلاق الأول. نسخة احتياطية خارجية تحفظ البيانات بشكل منفصل إذا كان خارج دليل التثبيت.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>راجع المجموعة المدرجة serverconfig.txt قبل الاستضافة. تحقق من اللعبة ونقل الملف و Steam محطة استفسار في ذلك الملف.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>البداية الأولى تخلق Configs\WorldConfig.ini. انتظر حتى تنتهي التبديل، أوقف الخادم، ثم قم بتحرير الملف قبل الاستضافة.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Starbound. ابدأ مرة واحدة، توقف، ثم مراجعة storage\starbound_server.config. حدد قيود الوصول وحسابات اللاعبين هناك قبل مشاركة الخادم.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste يخلق عالم افتراضي عند البدء الأول. استخدم رابط الاتصال مع الشهادة من جهاز الكونسول. قد يرى المستخدمون المحليون كلمة المرور إذا قمت بإدراجها في خيارات البدء.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>لقد تم توفير طلبات launch.bat لنظام الخادم ونظام اللعب إكمال كلتا الطلبين في نافذة الخادم. أغلق تلك النافذة بعد خروج الخادم</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>مراجعة options.ini في Community-Server-Build. الخادم المزود يستمع إلى TCP على منفذ 58778. شارك تفاصيل الاتصال فقط مع اللاعبين الموثوقين.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>استعرض إعدادات العالم في settings.json قبل البدء Synix يحافظ على إعدادات العالم المثبتة عند تغيير اسم الخادم أو كلمة مرور أو ميناء أو حد اللاعب.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>إعداد المنطقة باستخدام أدوات الخادم المقدمة. مراجعة إعدادات الوصول ومتطلبات الشبكة قبل مشاركة المنطقة.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>ابدأ مرة واحدة ثم توقف اتبع SNM2020\Content\Docs\Dedicated-Server-README.txt لإعداد Saved\Config\WindowsServer\Game.ini. حدد رقم المالك Steam واستخدم اسم الخادم المسموح به</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>اختر فتحة حفظ وخريطة في dedicated_server_config.json قبل الاستضافة. استعرض إعدادات الاحتياطي والكوكب في dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>مراجعة إعدادات الخادم والمسار بعد البدء الأول. أداة Steam تطلق خادم Windows تحت TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>المرئية الافتراضية هي LAN. مراجعة server.cfg بعد الإطلاق الأول وتعيين كلمة المرور قبل السماح لاعبين الإنترنت.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>المطلق المجمّع Windows يحتاج إلى PowerShell. مراجعة README.en.md وتهيئة البيئة قبل استضافة. الملف example.env هو مرجع فقط.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix يبدأ الخادم المخصص مع الخادم Steam وخيارات السجل. راجع سجل الخادم لتفاصيل الاتصال</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix يبدأ الموديل TTT المجمّع في وضع الكونسول استعرض ttt\server.cfg وتدوير الخريطة قبل الاستضافة.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>استعرض README_server.txt قبل الاستضافة. الميناء المطلوب = ميناء اللعب + 1. اترك كليهما مجاناً لكل حالة</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>تسجيل الدخول إلى Steam مع حساب يمتلك Ultimate Poker. إعداد جدولك وإعدادات الوصول في UP Server. تأكد من تفاصيل الاتصال في نافذته قبل دعوة اللاعبين.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>حافظ على نفس مسار الاحتفاظ والسيناريو بين إعادة التشغيل. مراجعة المتطلبات المقدمة README لـ Steam إعادة التوزيع. حركة المرور تستخدم Steam إرسال.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>مراجعة سجل الخادم وإعدادات اللعبة بعد الإطلاق الأول. إعداد الوصول في ملفات خادم اللعبة.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>هذا الملف يستخدم Windows Vengeance Reboot التنفيذية من أداة الخادم المخصص. مراجعة إعدادات الخادم قبل استضافة.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>إصلاح playlist.txt ومراجعة manual.txt قبل استضافة. الإعداد الافتراضي لإطلاق Steam يعمل على الروبوتات.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>استعرض الملفات المثبتة serverprefs واختيار العالم في جهاز الكونسول. استخدم نفس تفضيلات الخادم في البدء.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>استخدم WildOmissionServerConfigurator.exe المقدمة لتهيئة الخادم المخصص قبل تشغيله في Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>استخدم نافذة الخادم المخصص لتحديد وتكوين العالم. تأكد من إعدادات الشبكة للعالم المختار قبل مشاركتها.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>راجع إعدادات وخيارات الوصول المقدمة من Zector7Server قبل مشاركة تفاصيل الاتصال الخاصة بك.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>هذا هو النسخة GoldSrc. مراجعة zp\server.cfg قبل البدء واستخدام خرائط مثبتة تحت zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>مراجعة ZSGO\Content\DedicatedServer\ServerConfig.json استخدم القيم المختلفة لعبة و Steam محطات استفسار.</value></data>
 </root>

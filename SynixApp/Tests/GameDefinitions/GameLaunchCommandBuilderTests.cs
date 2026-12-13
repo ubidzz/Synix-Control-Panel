@@ -66,7 +66,7 @@ public sealed class GameLaunchCommandBuilderTests
 			}
 
 			string executablePath = Path.Combine(server.InstallPath, definition.ExeName);
-			string workingDirectory = Path.GetDirectoryName(executablePath)!;
+			string workingDirectory = GameLaunchCommandBuilder.ResolveWorkingDirectory(server, definition, executablePath);
 			bool redirectInput = GameDatabase.IsMinecraft(definition.Game);
 			var startInfo = GameLaunchCommandBuilder.CreateProcessStartInfo(
 				executablePath,
@@ -84,6 +84,15 @@ public sealed class GameLaunchCommandBuilderTests
 				Assert.Empty(startInfo.Arguments);
 				Assert.Equal(WindowsLaunchArguments.Parse(arguments), startInfo.ArgumentList);
 			}
+			else if (launcherKind == GameLauncherKind.CryoFallServer)
+			{
+				Assert.Equal("cryofall", definition.DefinitionId);
+				Assert.Equal(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),
+					"dotnet", "dotnet.exe"), startInfo.FileName);
+				Assert.Equal(executablePath, startInfo.ArgumentList[0]);
+				Assert.Equal("loadOrNew", startInfo.ArgumentList[1]);
+				Assert.Equal(WindowsLaunchArguments.Parse(arguments), startInfo.ArgumentList.Skip(1));
+			}
 			else
 			{
 				Assert.Equal("cmd.exe", Path.GetFileName(startInfo.FileName), ignoreCase: true);
@@ -94,10 +103,82 @@ public sealed class GameLaunchCommandBuilderTests
 		}
 	}
 
-	[Fact]
-	public void EcoLaunchUsesTheSavedTokenAndRedactsItFromPreviews()
+	[Theory]
+	[InlineData("server.dll")]
+	[InlineData("CryoFall_Server.dll")]
+	[InlineData(@"Binaries\Server\Other.dll")]
+	[InlineData(@"OtherBinaries\Server\CryoFall_Server.dll")]
+	public void CryoFallRuntimeDoesNotEnableGeneralDllLaunching(string path) =>
+		Assert.False(GameLaunchCommandBuilder.TryGetLauncherKind(path, out _));
+
+	[Theory]
+	[InlineData("Sphere Shootout", true)]
+	[InlineData("Avorion", true)]
+	[InlineData("Blade Symphony", false)]
+	[InlineData("The Bus", true)]
+	[InlineData("Starbound", false)]
+	[InlineData("Assetto Corsa Competizione", false)]
+	public void NestedLaunchersUseTheirExpectedWorkingDirectory(string game, bool fromRoot)
 	{
-		GameInfo definition = GameDatabase.GetGame("Eco")!;
+		GameInfo definition = GameDatabase.GetGame(game)!;
+		GameServer server = CreateServer(game);
+		string path = GameLaunchCommandBuilder.ResolveExecutablePath(server, definition);
+		Assert.NotEqual(server.InstallPath, Path.GetDirectoryName(path));
+		Assert.Equal(fromRoot ? server.InstallPath : Path.GetDirectoryName(path),
+			GameLaunchCommandBuilder.ResolveWorkingDirectory(server, definition, path));
+	}
+
+	[Fact]
+	public void BlackwakeRunsTheHeadlessServerWithPortsAndPasswordInServerCfg()
+	{
+		GameServer server = CreateServer("Blackwake");
+		server.ExtraArgs = string.Empty;
+		GameInfo game = GameDatabase.GetGame(server.Game)!;
+		Assert.Equal("423410", game.AppID);
+		Assert.Equal("BlackwakeServer.exe", game.ExeName);
+		string path = GameLaunchCommandBuilder.ResolveExecutablePath(server, game);
+		string appId = GameLaunchCommandBuilder.ResolveInvokedAppId(server, game, path);
+		Assert.Equal("420290", appId);
+		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(server, game, appId,
+			new SynixServerPasswords("join-secret", "", ""), out string arguments, out string error), error);
+		Assert.Equal(["-batchmode", "-nographics", "-logFile", "BlackwakeServer.log"],
+			WindowsLaunchArguments.Parse(arguments).ToArray());
+	}
+
+	[Fact]
+	public void AvorionUsesSupportedOptionsAndKeepsThePasswordOffTheCommandLine()
+	{
+		GameServer server = CreateServer("Avorion");
+		server.WorldName = "My Galaxy";
+		server.ExtraArgs = string.Empty;
+		GameInfo game = GameDatabase.GetGame(server.Game)!;
+		string path = GameLaunchCommandBuilder.ResolveExecutablePath(server, game);
+		string appId = GameLaunchCommandBuilder.ResolveInvokedAppId(server, game, path);
+		Assert.Equal("565060", game.AppID);
+		Assert.Equal("445220", appId);
+		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(server, game, appId,
+			new SynixServerPasswords("join-secret", "", ""), out string arguments, out string error), error);
+		Assert.Equal(new[]
+		{
+			"--datapath", Path.Combine(server.InstallPath, "galaxies"),
+			"--galaxy-name", "My Galaxy", "--seed", server.WorldSeed,
+			"--server-name", server.ServerName, "--port", "28015", "--query-port", "28016",
+			"--max-players", "24", "--use-steam-networking", "1"
+		}, WindowsLaunchArguments.Parse(arguments).ToArray());
+
+		server.WorldName = @"..\outside";
+		Assert.False(GameLaunchCommandBuilder.TryBuildArguments(server, game, appId,
+			new SynixServerPasswords("", "", ""), out _, out _));
+	}
+
+	[Theory]
+	[InlineData("Eco", "-userToken=")]
+	[InlineData("Brickadia", "-token=")]
+	[InlineData("Counter-Strike 2", "")]
+	public void LaunchUsesTheSavedTokenAndRedactsItFromPreviews(string game, string prefix)
+	{
+		GameInfo definition = GameDatabase.GetGame(game)!;
+		Assert.True(definition.RequiresAuthenticationToken);
 		GameServer server = CreateServer(definition.Game);
 		const string authenticationToken = "eco-user-token_123.test";
 		SynixServerPasswords passwords = new(
@@ -113,7 +194,7 @@ public sealed class GameLaunchCommandBuilderTests
 			passwords,
 			out string launchArguments,
 			out string launchError), launchError);
-		Assert.Contains($"-userToken={authenticationToken}", WindowsLaunchArguments.Parse(launchArguments));
+		Assert.Contains(prefix + authenticationToken, WindowsLaunchArguments.Parse(launchArguments));
 
 		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(
 			server,
@@ -123,7 +204,7 @@ public sealed class GameLaunchCommandBuilderTests
 			out string redactedArguments,
 			out string redactionError), redactionError);
 		Assert.DoesNotContain(authenticationToken, redactedArguments);
-		Assert.Contains("-userToken=********", WindowsLaunchArguments.Parse(redactedArguments));
+		Assert.Contains(prefix + "********", WindowsLaunchArguments.Parse(redactedArguments));
 	}
 
 	[Fact]

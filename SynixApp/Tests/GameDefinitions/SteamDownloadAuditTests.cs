@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.SteamCMDHandler;
@@ -17,7 +18,7 @@ public sealed class SteamDownloadAuditTests
 			.GetManifestResourceStream("Synix.Tests.SteamDownloadAudit.json")!;
 		using JsonDocument document = JsonDocument.Parse(stream);
 		JsonElement[] entries = document.RootElement.GetProperty("entries").EnumerateArray().ToArray();
-		Assert.Equal(227, entries.Length);
+		Assert.Equal(307, entries.Length);
 		Assert.Equal(entries.Length, entries.Select(entry => entry.GetProperty("id").GetString()).Distinct().Count());
 		JsonElement[] active = entries.Where(entry => entry.GetProperty("disposition").GetString() != "Removed").ToArray();
 		Assert.Equal(GameDatabase.GetGames.Select(game => game.DefinitionId).Order(),
@@ -39,6 +40,8 @@ public sealed class SteamDownloadAuditTests
 			Assert.Equal(entry.GetProperty("steamBranch").GetString(), game.SteamBranch);
 			Assert.Equal(entry.GetProperty("steamAppConfig").GetString(), game.SteamAppConfig);
 			Assert.Equal(entry.GetProperty("requiresSteamLogin").GetBoolean(), game.RequiresSteamLogin);
+			if (entry.TryGetProperty("executable", out JsonElement executable))
+				Assert.Equal(executable.GetString(), game.ExeName);
 			if (game.AppID == "0") continue;
 
 			var args = ServerInstaller.CreateSteamProcessStartInfo(new GameServer
@@ -56,6 +59,113 @@ public sealed class SteamDownloadAuditTests
 				Assert.Equal(game.SteamAppConfig, args[config + 1]);
 			}
 		}
+	}
+
+	[Fact]
+	public void EveryNewServerHasAReviewedWindowsEntryAndDownloadRoute()
+	{
+		using Stream stream = typeof(SteamDownloadAuditTests).Assembly
+			.GetManifestResourceStream("Synix.Tests.SteamDownloadAudit.json")!;
+		using JsonDocument document = JsonDocument.Parse(stream);
+		var added = document.RootElement.GetProperty("entries").EnumerateArray()
+			.Where(entry => entry.GetProperty("disposition").GetString() == "Added").ToArray();
+		Assert.Equal(80, added.Length);
+		Assert.Equal(9, added.Count(entry => entry.GetProperty("requiresSteamLogin").GetBoolean()));
+		foreach (var entry in added)
+		{
+			bool login = entry.GetProperty("requiresSteamLogin").GetBoolean();
+			Assert.False(string.IsNullOrWhiteSpace(entry.GetProperty("executable").GetString()));
+			Assert.True(ulong.TryParse(entry.GetProperty(login ? "ownerPackage" : "manifest").GetString(), out ulong id) && id > 0);
+		}
+	}
+
+	[Theory]
+	[InlineData("Bellwright", "4664430", "BellwrightServer.exe")]
+	[InlineData("Everlast: Undying Tale", "4268160", "Raptor.Game.exe")]
+	[InlineData("Kaironia", "5077800", "Kaironia Dedicated Server.exe")]
+	[InlineData("LIMP MODE", "5602990", "server-start.bat")]
+	[InlineData("Counter-Strike 2", "730", @"game\bin\win64\cs2.exe")]
+	[InlineData("Starbound", "533830", @"win64\starbound_server.exe")]
+	public void ServerLaunchersMatchTheWindowsPackage(string game, string id, string executable)
+	{
+		var definition = GameDatabase.GetGame(game)!;
+		Assert.Equal(id, definition.AppID);
+		Assert.Equal(executable, definition.ExeName);
+	}
+
+	[Fact]
+	public void Cure2RepairsMissingPortsWithoutCollidingWithOtherServersOrChangingCustomPorts()
+	{
+		const string name = "Codename CURE II";
+		GameServer[] saved =
+		[
+			new() { Game = name },
+			new() { Game = "Chivalry: Deadliest Warrior", Port = 7778, QueryPort = 7779 },
+			new() { Game = "Chivalry: Medieval Warfare", Port = 7780, QueryPort = 27021 },
+			new() { Game = name, Port = 9000, QueryPort = 27017 },
+			new() { Game = name, Port = 9001 },
+			new() { Game = name, QueryPort = 27019 },
+			new() { Game = "BRICK 2 - Rags 2 Riches", Port = 7777 }
+		];
+		foreach (GameServer server in saved)
+			server.DataSchemaVersion = ServerDataMigrator.CurrentVersion;
+		var servers = Core.DeserializeServersAndMigrate(JsonSerializer.Serialize(saved), out ServerDataMigrationSummary summary);
+		Assert.Equal(3, summary.MigratedServerCount);
+		Assert.Equal((7781, 27016), (servers[0].Port, servers[0].QueryPort));
+		Assert.Equal((9000, 27017), (servers[3].Port, servers[3].QueryPort));
+		Assert.Equal((9001, 27018), (servers[4].Port, servers[4].QueryPort));
+		Assert.Equal((7782, 27019), (servers[5].Port, servers[5].QueryPort));
+		Assert.Equal(0, servers[6].QueryPort);
+		Core.DeserializeServersAndMigrate(Core.SerializeServersForStorage(servers), out ServerDataMigrationSummary next);
+		Assert.Equal(0, next.MigratedServerCount);
+	}
+
+	[Fact]
+	public void Cure2ExposesBothEditablePortsAndPassesThemToTheDedicatedServer() => WorkflowUiTest.Run(() =>
+	{
+		GameInfo game = GameDatabase.GetGame("Codename CURE II")!;
+		Assert.Equal((7778, 27016), (game.Port, game.QueryPort));
+		GameServer server = new() { Game = game.Game, Port = 7781, QueryPort = 27016 };
+		using var page = new SynixApp.UI.ServerSetup.ServerSettingsNetworkPage();
+		page.ConfigureForGame(game, isMinecraftBedrock: false, editMode: true);
+		page.LoadServer(server, game);
+		page.ApplyAvailability(hasGame: true);
+		Assert.True(page.GamePortEnabled);
+		Assert.True(page.QueryPortEnabled);
+		Assert.Equal((7781, 27016), (page.GamePort, page.QueryPort));
+		Assert.True(GameLaunchCommandBuilder.TryBuildArguments(server, game, game.LaunchBehavior.SteamAppId,
+			new SynixServerPasswords("", "", ""), out string arguments, out string error), error);
+		Assert.Equal(["-log", "-port=7781", "-QueryPort=27016"], WindowsLaunchArguments.Parse(arguments).ToArray());
+	});
+
+	[Fact]
+	public void UnspecifiedPortsAreNeverManagedOrProbed()
+	{
+		foreach (var game in GameDatabase.GetGames.Where(g => g.Port == 0 || g.QueryPort == 0))
+		{
+			Assert.False(game.IsQueryable);
+			Assert.False(game.SupportsManualConnectionTesting);
+			var capabilities = GameFix.GetManagementCapabilities(game);
+			if (game.Port == 0)
+				Assert.False(capabilities.HasFlag(GameManagementCapability.Port));
+			if (game.QueryPort == 0)
+				Assert.False(capabilities.HasFlag(GameManagementCapability.QueryPort));
+		}
+	}
+
+	[Theory]
+	[InlineData("-port {port}", false)]
+	[InlineData("-query {query}", false)]
+	[InlineData("", true)]
+	public void ManagedEndpointsStillRequirePositivePorts(string arguments, bool probe)
+	{
+		string json = JsonSerializer.Serialize(new
+		{
+			id = "port-test", game = "Port Test", appId = "1234", executable = "Server.exe",
+			catalogOrder = 0, port = 0, queryPort = 0, arguments, isQueryable = probe,
+			supportsManualConnectionTesting = false
+		});
+		Assert.Throws<InvalidDataException>(() => TrustedGameDefinitionCatalog.ParsePackage(json, "port-test.game.json"));
 	}
 
 	[Fact]
