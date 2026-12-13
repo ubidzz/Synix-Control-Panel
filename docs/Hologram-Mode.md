@@ -70,9 +70,3 @@ The November 27 live-server checks used the initial version of the compact view.
 Added a persisted folder/miniature-server choice to the existing Hologram settings card. Switching replaces only the scene geometry, preserving identities, positions, selection, and pending actions. Miniature servers use the existing confirmed-online flag for their power and activity lights; offline or unconfirmed servers cannot light their indicators. Reduced motion keeps online lights steady.
 
 The Release build passed **52 focused checks**, including both visual choices, restored settings and invalid-value fallback, online/offline/reduced-motion indicators, unchanged selection/positions and hit targets at 100%, 200%, and 300% scale, existing hologram behavior, resource/settings rendering guards, and Minecraft console-stop regressions. Off-screen PNGs and an animated preview were generated from mock server data.
-
-## v1.0.28 publish verification — 2026-12-12
-
-The Visual Studio 2026 Release publish included both visual styles and continuous motion. The standalone EXE passed its hidden startup check. The full suite recorded **5,636 passes, 1 skip and 0 failures**. The optional Satisfactory check requires a live server. The EXE and MSI matched the SHA-256 hashes in both release manifests.
-
-Manual checks still include opening both designers and using F5 in Visual Studio, switching between the dashboard and hologram, confirming actions, clicking through transparent areas, moving between physical displays with different scaling, locking the session, and launching Synix after an MSI installation.
