@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "the-haunted-hell-s-reach",
   "catalogOrder": 126,
   "game": "The Haunted: Hell's Reach",
   "aliases": [],
   "appId": "43210",
   "requiresSteamLogin": true,
-  "executable": "UDKGame\\Binaries\\Win64\\HauntedServer.exe",
+  "executable": "Binaries\\Win32\\HauntedGame.exe",
   "downloadUrl": "",
-  "arguments": "-port {port} -SteamAppId={steamAppID}",
+  "arguments": "server -port={port}",
   "rconSyntax": "",
   "port": 7777,
   "queryPort": 27015,
@@ -33,11 +33,4 @@
   "supportsManualConnectionTesting": true,
   "probePath": "",
   "eosDeploymentId": ""
-,
-  "postInstallActions": [
-    {
-      "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "UDKGame\\Binaries\\Win64"
-    }
-  ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "red-orchestra-2-heroes-of-stalingrad",
   "catalogOrder": 87,
   "game": "Red Orchestra 2: Heroes of Stalingrad",
   "aliases": [],
   "appId": "212542",
   "requiresSteamLogin": true,
-  "executable": "Binaries\\Win64\\ROGame.exe",
+  "executable": "Binaries\\Win32\\ROGame.exe",
   "downloadUrl": "",
   "arguments": "{map}?MaxPlayers={MaxPlayers} -Port={port} -QueryPort={query} -SteamAppId={steamAppID}",
   "rconSyntax": "",
@@ -36,11 +36,4 @@
   "supportsManualConnectionTesting": true,
   "probePath": "",
   "eosDeploymentId": ""
-,
-  "postInstallActions": [
-    {
-      "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "Binaries\\Win64"
-    }
-  ]
 }

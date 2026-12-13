@@ -150,7 +150,9 @@ namespace Synix_Control_Panel.SynixEngine
 
 			return LocalizationManager.Get("Validator.GameFilesMissing") + " " +
 				LocalizationManager.Get("Installer.SteamError.AccountRequired") +
-				" https://store.steampowered.com/app/225600/";
+				(game.BaseServerAppId != null
+					? " https://github.com/Darklight-Games/DarkestHour/wiki/Dedicated-Server-Installation"
+					: " https://store.steampowered.com/app/225600/");
 		}
 
 		internal static string[] GetMissingLaunchFiles(GameServer server, GameInfo game)

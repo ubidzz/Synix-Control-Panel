@@ -148,7 +148,9 @@ public class GameDefinition
 	[JsonIgnore]
 	public string[] RequiredLaunchFiles { get; init; } = [];
 	// These files come from a shared Steam depot, not a manual export from the client.
-	internal bool RequiresSharedSteamContent => DefinitionId == "blade-symphony";
+	// Darkest Hour is a mod for the Windows Red Orchestra dedicated server.
+	internal string? BaseServerAppId => DefinitionId == "darkest-hour-europe-44-45" ? "223240" : null;
+	internal bool RequiresSharedSteamContent => DefinitionId == "blade-symphony" || BaseServerAppId != null;
 	internal bool RequiresManualLaunchFiles => RequiredLaunchFiles.Length > 0 && !RequiresSharedSteamContent;
 	[JsonIgnore]
 	public string[] OptionalLaunchFiles { get; init; } = [];

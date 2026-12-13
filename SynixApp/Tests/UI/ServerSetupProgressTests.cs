@@ -71,6 +71,29 @@ public sealed class ServerSetupProgressTests
 		});
 	}
 
+	[Theory]
+	[InlineData("Counter-Strike 2", "730", @"game\bin\win64\cs2.exe -dedicated")]
+	[InlineData("Stormworks: Build and Rescue", "573090", "server64.exe")]
+	public void SharedDownloadReviewIdentifiesTheContentsAndOnlyShowsTheServerCommand(string game, string appId, string program)
+	{
+		RunOnSta(() =>
+		{
+			using ServerSettingsGUI setup = new(new GameServer
+			{
+				Game = game, ServerName = "Review Test", InstallPath = Path.GetTempPath()
+			});
+			ShowOffscreen(setup);
+			typeof(ServerSettingsGUI).GetMethod("RefreshSetupReview", BindingFlags.Instance | BindingFlags.NonPublic)!
+				.Invoke(setup, null);
+			var values = Find<DataGridView>(setup, "gridSummary").Rows.Cast<DataGridViewRow>()
+				.Select(row => row.Cells[1].Value?.ToString()).ToArray();
+			Assert.Contains($"SteamCMD {appId} · ⚠ {LocalizationManager.Get("ServerSetup.Review.Game")} + " +
+				LocalizationManager.Get("Diagnostics.Health.Area.ServerFiles"), values);
+			Assert.Contains(program, values);
+			Assert.DoesNotContain(values, value => value?.Contains("sv_setsteamaccount") == true);
+		});
+	}
+
 	[Fact]
 	public void RequiredCheckpointFindsEcoTokenAndReviewNeverExposesSecretsOrSaves()
 	{

@@ -23,6 +23,7 @@ public sealed class SteamDownloadAuditTests
 		JsonElement[] active = entries.Where(entry => entry.GetProperty("disposition").GetString() != "Removed").ToArray();
 		Assert.Equal(GameDatabase.GetGames.Select(game => game.DefinitionId).Order(),
 			active.Select(entry => entry.GetProperty("id").GetString()).Order());
+		Assert.Equal(295, active.Count(entry => entry.GetProperty("downloadType").GetString() == "server-package"));
 
 		foreach (JsonElement entry in entries)
 		{
@@ -40,18 +41,38 @@ public sealed class SteamDownloadAuditTests
 			Assert.Equal(entry.GetProperty("steamBranch").GetString(), game.SteamBranch);
 			Assert.Equal(entry.GetProperty("steamAppConfig").GetString(), game.SteamAppConfig);
 			Assert.Equal(entry.GetProperty("requiresSteamLogin").GetBoolean(), game.RequiresSteamLogin);
-			if (entry.TryGetProperty("executable", out JsonElement executable))
-				Assert.Equal(executable.GetString(), game.ExeName);
-			if (game.AppID == "0") continue;
+			Assert.Equal(entry.GetProperty("id").GetString(), game.DefinitionId);
+			Assert.Equal(entry.GetProperty("executable").GetString(), game.ExeName);
+			string? download = entry.GetProperty("downloadType").GetString();
+			if (game.AppID == "0")
+			{
+				Assert.Contains(game.DefinitionId, new[] { "minecraft", "beammp", "terraria" });
+				Assert.Equal("direct-server", download);
+				Assert.Equal(entry.GetProperty("downloadUrl").GetString(), game.DownloadUrl);
+				Assert.False(game.RequiresSteamLogin);
+				continue;
+			}
+			if (BundledServerDownload.For(game) is { } bundled)
+			{
+				Assert.Equal("shared-download", download);
+				Assert.Contains(game.AppID, new[] { "573090", "730" });
+				Assert.True(bundled.Matches(game, game.RequiredArgs), name);
+			}
+			else
+			{
+				Assert.Equal("server-package", download);
+				Assert.Contains("server", entry.GetProperty("steamName").GetString()!, StringComparison.OrdinalIgnoreCase);
+			}
 
 			var args = ServerInstaller.CreateSteamProcessStartInfo(new GameServer
 			{
 				InstallPath = @"C:\Synix\Test server",
 				SteamAccountName = "test-account"
 			}, game, null).ArgumentList.ToList();
-			int update = args.IndexOf("+app_update");
-			Assert.True(update >= 0);
-			Assert.Equal(game.AppID, args[update + 1]);
+			var downloads = args.Select((arg, i) => arg == "+app_update" ? args[i + 1] : null).OfType<string>();
+			Assert.Equal(game.DefinitionId == "darkest-hour-europe-44-45"
+				? new[] { "223240", "1290" } : new[] { game.AppID }, downloads);
+			int update = args.LastIndexOf("+app_update");
 			if (game.SteamAppConfig.Length > 0)
 			{
 				int config = args.IndexOf("+app_set_config");

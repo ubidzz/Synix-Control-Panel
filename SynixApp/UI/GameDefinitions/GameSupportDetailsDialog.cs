@@ -196,6 +196,7 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 
 		private void BuildDetails(GameInfo game)
 		{
+			var bundled = BundledServerDownload.For(game);
 			GameCompatibilitySummary compatibility = Core.GetGameCompatibilitySummary(game.Game);
 			ConfigurationSupportPresentation configuration = UserGuidance.GetConfigurationSupport(game);
 			GameManagementCapability capabilities = GameFix.GetManagementCapabilities(game);
@@ -227,8 +228,11 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 							"Catalog.Details.MinecraftPrograms",
 							"Start.bat",
 							"bedrock_server.exe")
-						: game.ExeName),
-					(LocalizationManager.Get("Catalog.Details.SteamAppId"), string.IsNullOrWhiteSpace(game.AppID) ? LocalizationManager.Get("Catalog.Details.NotUsed") : game.AppID),
+						: bundled?.ServerCommand ?? game.ExeName),
+					(LocalizationManager.Get("Catalog.Details.SteamAppId"), bundled != null
+						? $"{game.AppID} · {bundled.DownloadContents}"
+						: game.BaseServerAppId != null ? $"{game.BaseServerAppId} + {game.AppID}"
+						: string.IsNullOrWhiteSpace(game.AppID) || game.AppID == "0" ? LocalizationManager.Get("Catalog.Details.NotUsed") : game.AppID),
 					(LocalizationManager.Get("Catalog.Details.DefaultPorts"), FormatPorts(game)),
 					(LocalizationManager.Get("Catalog.Column.PlayerDetails"), GetPlayerDetails(game)),
 					(LocalizationManager.Get("Catalog.Details.CrossplayOption"), GameDatabase.IsMinecraft(game.Game)
