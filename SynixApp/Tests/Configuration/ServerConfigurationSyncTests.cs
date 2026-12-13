@@ -8,6 +8,7 @@ using Synix_Control_Panel.SynixEngine;
 using Synix_Control_Panel.SynixEngine.Minecraft;
 using Synix_Control_Panel.SynixEngine.ModManagement;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Xunit;
 
@@ -48,6 +49,32 @@ public sealed class ServerConfigurationSyncTests : IDisposable
 
 	private const string ArkPath = "ShooterGame/Saved/Config/WindowsServer/GameUserSettings.ini";
 
+	// Use only synthetic values for captured defaults, independent of the selected server.
+	private static string RenderCapturedFixture(string template) =>
+		Regex.Replace(template, @"\{[A-Za-z]+\}", field => field.Value switch
+		{
+			"{Password}" or "{AdminPassword}" or "{RCONPassword}" => string.Empty,
+			"{ServerName}" => "Original",
+			"{MaxPlayers}" => "4",
+			"{Port}" => "44001",
+			"{QueryPort}" => "44002",
+			"{RCONPort}" => "44003",
+			"{WorldName}" => "world",
+			"{IsPve}" => "true",
+			"{PublicIP}" => "203.0.113.8",
+			"{WorldSeed}" => "12345",
+			"{WorldSize}" => "4000",
+			_ => throw new InvalidDataException($"Unknown fixture field {field.Value}")
+		}, RegexOptions.CultureInvariant | RegexOptions.NonBacktracking);
+
+	[Fact]
+	public void CapturedFixturesLeaveCredentialsEmptyAndPreserveGameIdentifiers()
+	{
+		Assert.Equal("Original||||{ECC61978EDCC2B5A}", RenderCapturedFixture(
+			"{ServerName}|{Password}|{AdminPassword}|{RCONPassword}|{ECC61978EDCC2B5A}"));
+		Assert.Throws<InvalidDataException>(() => RenderCapturedFixture("{UnknownField}"));
+	}
+
 	[Theory]
 	[InlineData("Abiotic Factor", @"AbioticFactor\Saved\Config\WindowsServer", "GameUserSettings.ini")]
 	[InlineData("American Truck Simulator", @"", "server_config.sii")]
@@ -83,11 +110,7 @@ public sealed class ServerConfigurationSyncTests : IDisposable
 		foreach (string name in names.Split('|'))
 		{
 			string path = FixturePath(Path.Combine(folder, name));
-			string original = examples[name].Replace("{ServerName}", "Original").Replace("{MaxPlayers}", "4")
-				.Replace("{Password}", "").Replace("{AdminPassword}", "").Replace("{RCONPassword}", "")
-				.Replace("{Port}", "44001").Replace("{QueryPort}", "44002").Replace("{RCONPort}", "44003")
-				.Replace("{WorldName}", "world").Replace("{IsPve}", "true").Replace("{PublicIP}", "203.0.113.8")
-				.Replace("{WorldSeed}", "12345").Replace("{WorldSize}", "4000");
+			string original = RenderCapturedFixture(examples[name]);
 			WriteFixture(path, original);
 			var file = Assert.Single(Core.ResolveConfigurationEditorFiles(_server),
 				f => f.Path.Equals(path, StringComparison.OrdinalIgnoreCase));
