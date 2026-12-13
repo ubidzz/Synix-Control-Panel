@@ -18,12 +18,20 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Synix Control Panel.csproj" />
-		<ProjectReference Include="ConsoleFixture\ConsoleFixture.csproj" ReferenceOutputAssembly="false" />
+		<!-- Build the helper executables without also copying their apphosts as transitive content. -->
+		<ProjectReference Include="ConsoleFixture\ConsoleFixture.csproj" ReferenceOutputAssembly="false" Private="false" OutputItemType="ConsoleFixtureTarget" />
+		<ProjectReference Include="ConsoleLifecycleFixture\ConsoleLifecycleFixture.csproj" ReferenceOutputAssembly="false" Private="false" OutputItemType="ConsoleLifecycleFixtureTarget" />
 		<Compile Remove="ConsoleFixture\**\*.cs" />
+		<Compile Remove="ConsoleLifecycleFixture\**\*.cs" />
 		<EmbeddedResource Include="..\Database\GameDefinitions\steam-download-audit.json" LogicalName="Synix.Tests.SteamDownloadAudit.json" />
 	</ItemGroup>
-	<Target Name="CopyConsoleFixture" AfterTargets="Build">
-		<ItemGroup><ConsoleFixtureFiles Include="$(MSBuildProjectDirectory)\ConsoleFixture\bin\$(Configuration)\net11.0\bedrock_server.*" /></ItemGroup>
-		<Copy SourceFiles="@(ConsoleFixtureFiles)" DestinationFolder="$(TargetDir)ConsoleFixture" />
+	<Target Name="IncludeConsoleFixtures" AfterTargets="ResolveProjectReferences" Condition="'$(DesignTimeBuild)' != 'true'">
+		<!-- Use the resolved build directories, including for custom output paths. -->
+		<ItemGroup>
+			<_ConsoleFixtureFiles Include="%(ConsoleFixtureTarget.RootDir)%(ConsoleFixtureTarget.Directory)%(ConsoleFixtureTarget.Filename).*" />
+			<_ConsoleLifecycleFiles Include="%(ConsoleLifecycleFixtureTarget.RootDir)%(ConsoleLifecycleFixtureTarget.Directory)%(ConsoleLifecycleFixtureTarget.Filename).*" />
+			<ContentWithTargetPath Include="@(_ConsoleFixtureFiles)" TargetPath="ConsoleFixture\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+			<ContentWithTargetPath Include="@(_ConsoleLifecycleFiles)" TargetPath="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+		</ItemGroup>
 	</Target>
 </Project>

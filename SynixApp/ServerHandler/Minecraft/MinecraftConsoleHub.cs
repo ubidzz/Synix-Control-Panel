@@ -25,6 +25,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			new(StringComparer.OrdinalIgnoreCase);
 
 		internal static event Action<GameServer, MinecraftConsoleLine>? LineReceived;
+		internal static event Action<GameServer>? ServerStopped;
 
 		internal static void Attach(GameServer server, Process process)
 		{
@@ -51,7 +52,10 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		internal static void NotifyStopped(GameServer server)
 		{
 			if (GameCapabilityResolver.UsesMinecraftConsole(server))
+			{
 				Publish(server, LocalizationManager.Get("Minecraft.Console.Stopped"), false);
+				ServerStopped?.Invoke(server);
+			}
 		}
 
 		internal static IReadOnlyList<MinecraftConsoleLine> GetSnapshot(GameServer server)

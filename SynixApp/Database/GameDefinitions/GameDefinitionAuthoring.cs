@@ -158,6 +158,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameDefinitions
 				["launchBehavior"] = new JsonObject
 				{
 					["steamAppId"] = draft.LaunchBehavior.SteamAppId,
+					["useInstallDirectory"] = draft.LaunchBehavior.UseInstallDirectory,
 					["runElevated"] = draft.LaunchBehavior.RunElevated,
 					["requiresVisibleWindow"] =
 						draft.LaunchBehavior.RequiresVisibleWindow,

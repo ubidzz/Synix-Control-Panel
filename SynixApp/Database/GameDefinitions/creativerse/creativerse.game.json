@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "creativerse",
   "catalogOrder": 94,
   "game": "Creativerse",
@@ -9,17 +9,17 @@
   "requiresSteamLogin": false,
   "executable": "CreativerseServer.exe",
   "downloadUrl": "",
-  "arguments": "-port {port} -SteamAppId={steamAppID}",
+  "arguments": "-worldId=synix -worldRoot=worlddata/worlds -worldBackup=worlddata/backups -adminPopup=false",
   "rconSyntax": "",
-  "port": 27015,
-  "queryPort": 27016,
-  "appPort": null,
+  "port": 26900,
+  "queryPort": 26901,
+  "appPort": 26902,
   "worldSize": 0,
   "worldSeed": "12345",
   "maps": [],
   "gameModes": [],
-  "configFileCreation": "Unknown",
-  "relativeConfigPath": "",
+  "configFileCreation": "GameGenerated",
+  "relativeConfigPath": "worlddata\\worlds\\synix\\config_world.json",
   "format": "JSON",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
@@ -32,5 +32,14 @@
   "probeProtocol": "Auto",
   "supportsManualConnectionTesting": true,
   "probePath": "",
-  "eosDeploymentId": ""
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "steamAppId": "280790",
+    "useInstallDirectory": true,
+    "readyLogText": "Server [READYFORLOGIN]"
+  },
+  "logPaths": [
+    "logs\\synix\\synix server.log",
+    "logs\\server start failure.log"
+  ]
 }

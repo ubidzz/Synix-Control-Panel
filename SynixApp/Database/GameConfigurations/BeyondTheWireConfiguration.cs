@@ -16,7 +16,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 	{
 		private static readonly ConfigurationTemplate[] Files =
 		[
-			new(@"BeyondTheWire\ServerConfig\Server.cfg",
+			new(@"WireGame\ServerConfig\Server.cfg",
 				"""
 				ServerName="{ServerName}"
 				ServerPassword="{Password}"
@@ -26,6 +26,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 				ShouldAdvertise=true
 				NumPlayersDiffForTeamChanges=3
 				AllowTeamChanges=true
+				PreserveTeam=false
 				PreventTeamChangeIfUnbalanced=true
 				EnforceTeamBalance=true
 				RejoinSquadDelayAfterKick=180
@@ -35,11 +36,16 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 				AllowCommunityAdminAccess=false
 				AllowDevProfiling=false
 				PublicQueueLimit=10
-				""")
+				EnableProgression=true
+				BotsLimit=40
+				BotAccuracy_cmDispersionAt10000cm=50
+				BotForwardDetectionRange_cm=15000
+				BotCloseDetectionRange_cm=500
+				""", 3)
 		];
 
 		public override string GameName => "Beyond the Wire";
-		public override int SchemaVersion => 2;
+		public override int SchemaVersion => 3;
 		protected override IReadOnlyList<ConfigurationTemplate> Templates => Files;
 	}
 }

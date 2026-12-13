@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "uptime-a-cloud-provider-sim",
+  "catalogOrder": 263,
+  "game": "Uptime: A Cloud Provider Sim",
+  "aliases": [],
+  "appId": "5053430",
+  "requiresSteamLogin": false,
+  "executable": "uptime-server.exe",
+  "downloadUrl": "",
+  "arguments": "--server --steam --world ./worlds/main.save --scenario garage-to-glory --name \"{ServerName}\" --password \"{pass}\"",
+  "rconSyntax": "",
+  "port": 0,
+  "queryPort": 0,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "LaunchArgumentsOnly",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "",
+  "needsConfigWarning": true,
+  "warningMessage": "Keep the same save path and scenario between restarts. Review the supplied README for Steam redistributable requirements. Game traffic uses Steam relay.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "steamAppId": "4813880"
+  },
+  "postInstallActions": [
+    {
+      "type": "CopySteamRuntimeFiles",
+      "targetDirectory": ""
+    }
+  ]
+}

@@ -1570,6 +1570,7 @@
     'Installer.SteamError.AuthorizationFailed' = "Die Steam-Kontoautorisierung wurde abgebrochen, abgelehnt oder konnte nicht abgeschlossen werden."
     'Installer.SteamError.AccountRequired' = "Für dieses Spiel ist ein Steam-Kontoname erforderlich."
     'Installer.SteamError.LoginFailed' = "Die Steam-Anmeldung wurde abgebrochen oder abgelehnt oder die authentifizierte Installation konnte nicht geprüft werden."
+    'Installer.SteamError.NoSubscription' = "SteamCMD (AppID {1}) — No subscription. Melden Sie sich bei Steam mit einem Konto an, das {0} besitzt."
     'Installer.SteamError.AppFailure' = "Steam-Fehler: AppID nicht gefunden, kein Abonnement oder SteamCMD hat einen Fehler gemeldet."
     'Installer.SteamError.InvalidArguments' = "Ungültige Argumente"
     'Installer.SteamError.DiskFull' = "Datenträger voll"

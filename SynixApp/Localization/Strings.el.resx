@@ -704,11 +704,11 @@ Synix διαβάζει ξανά αυτές τις ρυθμίσεις πριν α
 ΑΝ ΟΙ ΠΑΙΚΤΕΣ ΔΕΝ ΜΠΟΡΟΥΝ ΝΑ ΣΥΜΜΕΤΑΣΧΟΥΝ
 Ελέγξτε την έκδοση, τις εκδόσεις του παιχνιδιού/φορτωτή, τα απαιτούμενα και την πραγματική θύρα/πρωτόκολλο της επιλεγμένης έκδοσης. Για πρόωρη έξοδο, ελέγξτε το αρχείο καταγραφής παιχνιδιού για σφάλματα συμφωνίας, χρόνου εκτέλεσης, μνήμης ή εξαρτήσεων.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Χρησιμοποιήστε game.mods καταχωρήσεις στο διακομιστή JSON. Η τοπική δοκιμή -addons/-addonsDir είναι μια ξεχωριστή λειτουργία φιλοξενίας, όχι εγκατάσταση αναγνωριστικού Steam Workshop.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
 
 1. Ξεκινήστε τον διακομιστή εντελώς για την αρχική εκκίνηση, κλείστε τον και στη συνέχεια διαμορφώστε τις ρυθμίσεις του διακομιστή σας!
 
-2. Τροποποίηση &apos;serverConfig_Core.txt&apos; για να προσαρμόσετε τις επιλογές του συντάγματος, τους τρόπους παιχνιδιού και τα αναγνωριστικά διαχειριστή.
+2. Τροποποίηση 'serverconfig_default.txt' για να προσαρμόσετε τις επιλογές του συντάγματος, τους τρόπους παιχνιδιού και τα αναγνωριστικά διαχειριστή.
 
 3. Επίσημη τεκμηρίωση: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix Δεν μπορέσαμε να βρούμε ένα θέμα που να περιέχει &quot;{0}&quot;.
@@ -718,13 +718,13 @@ Synix διαβάζει ξανά αυτές τις ρυθμίσεις πριν α
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ΑΡΘΡΟ</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Επιλογές εκκίνησης και εξωτερικά σενάρια</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Δεν απαιτείται</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
 
-1. Αρχικοποιήστε το διακομιστή μία φορά για να παράγετε &quot;Settings.xml&quot; και, στη συνέχεια, απενεργοποιήστε το.
+1. Εγκαταστήστε το 64-bit .NET 6 runtime για το CryoFall, ξεκινήστε τον διακομιστή μια φορά, και μετά κλείστε το.
 
-2. Επεξεργαστείτε το έγγραφο XML για να προσαρμόσετε τους κανόνες διακομιστή παιχνιδιών και τις τιμές προστασίας.
+2. Τροποποιήστε το "Data\SettingsServer.xml" για να ρυθμίσετε τον διακομιστή και τους χειριστές του.
 
-3. Επίσημη τεκμηρίωση: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Επίσημη τεκμηρίωση: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Τρέχουσα κατάσταση που αναφέρεται από τη μηχανή Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
 
@@ -941,11 +941,11 @@ Modrinth Οι λήψεις ελέγχονται με κατακερματισμ�
 Τα διαγνωστικά διαβάζουν πρόσφατα αρχεία καταγραφής και ουρές αναφορών σφαλμάτων για κοινά προβλήματα Java, μνήμης, εξάρτησης, θύρας, κόσμου και χρόνου. Κανένα ανιχνευμένο μοτίβο δεν αποτελεί απόδειξη ότι ο διακομιστής είναι υγιής. Οι μετρήσεις CPU και RAM δεν αποτελούν υποκατάστατο για τη δημιουργία προφίλ ετικετών παιχνιδιού.
 
 Τα χρονοδιαγράμματα ανοίγουν τις υπάρχουσες ρυθμίσεις επανεκκίνησης και συντήρησης του Synix. Επιλέξτε τις επιθυμητές ημέρες, την ώρα, τη συμπεριφορά αναμονής παίκτη, τις επιλογές δημιουργίας αντιγράφων ασφαλείας και ενημέρωσης και, στη συνέχεια, αναθεωρήστε και αποθηκεύστε. Ο χώρος εργασίας δεν δημιουργεί ένα δεύτερο χρονοδιάγραμμα ούτε αλλάζει αυτόματα το χρονοδιάγραμμά σας.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
 
-1. Εκτελέστε το διακομιστή μία φορά για να δημιουργήσετε το &apos;ServerConfig.json&apos; και, στη συνέχεια, κλείστε το.
+1. Ελέγξτε τις θύρες TCP και UDP στο "SFS2X\config\server.xml".
 
-2. Ενημερώστε το αρχείο JSON για να ορίσετε κανόνες φυλής και τύπους νησιών.
+2. Το Synix ξεκινά το δέσμιο Java server μέσω του 'SFS2X\oor-server.bat'.
 
 3. Επίσημη τεκμηρίωση: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -1663,11 +1663,11 @@ https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Απαιτεί μια συμβατή κατασκευή Metamod:Source και SourceMod για αυτήν την έκδοση διακομιστή. Τα μεταγλωττισμένα πρόσθετα.πηγαίνουν σε συνέργεια /addons/sourcemod/pluginsΟι συνοδευτικές μεταφράσεις, τα δεδομένα παιχνιδιών και οι επεκτάσεις διατηρούν τους τεκμηριωμένους φακέλους τους.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Διακομιστές φορτωτών τροποποιήσεων</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Ο προγραμματιστής τεκμηριώνει την υποστήριξη πολλαπλών παικτών και έναν διαχειριστή τροποποιήσεων. Τα αναγνωριστικά των τροποποιήσεων, οι εξαρτήσεις, η σειρά φόρτωσης και η ρύθμιση του αποκλειστικού διακομιστή πρέπει να ταιριάζουν με την εγκατεστημένη κατασκευή. Αναθεωρήστε τις προειδοποιήσεις και δημιουργήστε αντίγραφα ασφαλείας του κόσμου πριν από τις αλλαγές.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>ΚΡΙΤΙΚΗ ΟΡΓΑΝΩΣΗ ΠΟΥ ΑΠΑΙΤΕΙΤΑΙ:
 
 1. Ξεκινήστε τον διακομιστή εντελώς για την αρχική εκκίνηση, κλείστε τον και στη συνέχεια διαμορφώστε τις ρυθμίσεις του διακομιστή σας!
 
-2. Τροποποιήστε το &apos;Game.ini&apos; για να ρυθμίσετε κανόνες τομέα και να εξασφαλίσετε ελέγχους πρόσβασης.
+2. Ελέγξτε το "DedicatedServerConfig.cfg" και αλλάξτε το προεπιλεγμένο κωδικό πρόσβασης πριν την φιλοξενία.
 
 3. Επίσημη τεκμηρίωση: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Πακέτα τροποποίησης διακομιστή</value></data>
@@ -4079,6 +4079,7 @@ RCON Συνταγή
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>αριθ. Java εγκατεστημένο</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>Ένα όνομα λογαριασμού Steam απαιτείται για αυτό το παιχνίδι.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Συνδεθείτε στο Steam με λογαριασμό που διαθέτει το {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Σφάλμα: Δεν βρέθηκε αναγνωριστικό εφαρμογής, δεν υπάρχει συνδρομή ή SteamCMD ανέφερε μια αποτυχία.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam Η εξουσιοδότηση λογαριασμού ακυρώθηκε, απορρίφθηκε ή δεν ήταν δυνατή η ολοκλήρωσή της.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD Αποτυχία (κωδικός: {0})</value></data>
@@ -6924,4 +6925,92 @@ Windows Η άδεια τείχους προστασίας και η προώθη
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Η σύζευξη για απομακρυσμένη πρόσβαση δεν μεταφέρεται. Αν χρησιμοποιείτε απομακρυσμένη πρόσβαση, μετά την επαναφορά του Synix συνδέστε τον νέο υπολογιστή με τον λογαριασμό σας στο manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Η υποστήριξη για τα mods του server δεν έχει επαληθευτεί για αυτή την έκδοση. Ελέγξτε τις οδηγίες του αφιερωμένου διακομιστή του δημιουργού του mod πριν επιλέξετε ένα φάκελο.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Συσκευές mod για Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Βάλτε τα συμβατά αρχεία .pak απευθείας στο φάκελο mods του αφιερωμένου διακομιστή. Χρησιμοποιήστε μοναδικά ονόματα αρχείων και κρατήστε τον διακομιστή και τους παίκτες σε συμβατές εκδόσεις.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Εγκαταστήστε συμβατές κατασκευές Metamod και CounterStrikeSharp κάτω από το game/csgo/addons. Ακολουθήστε τις οδηγίες του δημιουργού του plugin για τις εξαρτήσεις και τις επανεκκίνησεις του διακομιστή.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Τα πακέτα τροποποιήσεων διακομιστή</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Επιλέξτε τον μητρικό κατάλογο των φακέλων συσκευασίας με το --mods-dir και περάστε τα αναγνωριστικά του φάκελου συσκευασίας στο --enable-mods. Εξετάστε τη συμβατότητα των αποθηκευμένων πριν ενεργοποιήσετε τη συσκευασία.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Το εργαλείο Steam ξεκινά με το AceSquaredDedicated.exe. Εξετάστε τις δικές σας ρυθμίσεις του διακομιστή πριν μοιραστείτε μια σύνδεση.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Η πρώτη εκτόξευση δημιουργεί το Server Config.ini. Σταματήστε τον διακομιστή να αλλάξει τις ρυθμίσεις αναμετακόμισης και πρόσβασης εκεί. Ελέγξτε την κονσόλα για τον κωδικό σύνδεσης.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Ελέγξτε τις προμηθευμένες StartServer.bat και τις ρυθμίσεις του διακομιστή σας πριν ξεκινήσετε. Η συσκευή εκτόξευσης φορτώνει τις ρυθμίσεις της διαδικτυακής υπηρεσίας του εκδότη.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Assetto Corsa EVO. Χρησιμοποιήστε τον προμηθευμένο αρχηγό διακομιστή για να επιλέξετε διαδρομές, αυτοκίνητα, ρυθμίσεις δικτύου και κανόνες συνεδρίασης. Ξεκινήστε και σταματήστε τις συνεδρίες στον εκτοξευτή.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Επισκόπηση AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Προετοιμάστε το κωδικό πρόσβασης, την ικανότητα και τα αναγνωριστικά του διαχειριστή Steam πριν από την φιλοξενία.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Διαβάστε την απαλλαγή από την ευθύνη που περιλαμβάνεται στα αρχεία του διακομιστή πριν ξεκινήσετε. Ελέγξτε τις ρυθμίσεις του διακομιστή και αποθηκεύστε τοποθεσία πριν καλέσετε τους παίκτες.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Χρησιμοποιήστε τις δικές σας ρυθμίσεις του αφιερωμένου διακομιστή για τον έλεγχο της πρόσβασης και της δικτύωσης. Ελέγξτε την κονσόλα για λεπτομέρειες σύνδεσης.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Εξετάστε το Birthright\Saved\Config\WindowsServer\Game.ini για όνομα και περιγραφή του διακομιστή. Ο διακομιστής διαχειρίζεται τις ρυθμίσεις του δικτύου.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Μετά την πρώτη εκκίνηση, σταματήστε το Διαμορφώστε τους διαχειριστές και τις ρυθμίσεις του κόσμου στο BRICK_2\Saved\BrickServer.json. Εξετάστε το SERVER_SETTINGS.txt στον ίδιο φάκελο.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Δημιουργήστε ένα dedicated server hosting token στο λογαριασμό σας Brickadia. Κρατήστε το ιδιωτικό και χρησιμοποιήστε ένα ξεχωριστό σήμα για κάθε περίπτωση.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Αντίγραφο ServerSettingsExample.ini έως CURE2\Saved\Config\WindowsServer\ServerSettings.ini αν δεν υπάρχει ήδη. Εξετάστε την περιστροφή χαρτών, τα bots και τις αυτόματες ενημερώσεις εκεί.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Αυτό το προφίλ φιλοξενεί έναν δημόσιο διακομιστή CS2. Επιτρέψτε χώρο για την πλήρη λήψη App 730 και δημιουργήστε μια ξεχωριστή Steam Game Server Login Token για αυτή την περίπτωση. Κρατήστε το σήμα ιδιωτικό.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Εγκαταστήστε τον χρόνο λειτουργίας 64-bit .NET 6 που απαιτείται από το CryoFall. Προγραμματήστε το Data\SettingsServer.xml μετά την πρώτη εκτόξευση.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Εγκαταστήστε το Node.js και ελέγξτε το προμηθευμένο start.bat πριν από την εκτόξευση. Διακινεί npm install ακολουθούμενη από npm start και αφήνει ένα παράθυρο εντολής ανοιχτό στην έξοδο. Προετοιμάστε το settings.json πριν την φιλοξενία.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Ελέγξτε τη διαμόρφωση του αφιερωμένου διακομιστή πριν καλέσετε παίκτες. Η προεπιλεγμένη σύνδεση χρησιμοποιεί UDP 7777 και 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Ελέγξτε το ID του διακομιστή, την περιοχή και τις ρυθμίσεις που έχουν αποθηκευτεί πριν την φιλοξενία. Αλλάξτε το αναγνωριστικό του διακομιστή εάν φιλοξενείτε πολλές περιπτώσεις.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Εξετάστε το προμηθευμένο Start Dedicated Server.bat και ρυθμίστε τις ρυθμίσεις εκτόξευσης πριν από τη χρήση. Μην βάζετε τα στοιχεία πιστωτικής ικανότητας για την ηλεκτρονική υπηρεσία στα επιχειρήματα εκκίνησης του Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Εξετάστε το duckoleon_content\config\ConfigTemplate.txt και ρυθμίστε τον διακομιστή χρησιμοποιώντας το παραδεσμένο παράδειγμα. Το παιχνίδι διαχειρίζεται τις δικτυακές του ρυθμίσεις.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Το Synix χρησιμοποιεί τον κόσμο Synix στο ServerData. Εξετάστε το ServerData\appsettings.json και τις ρυθμίσεις του κόσμου στο ServerData\Worlds\Synix πριν ανοίξετε τον διακομιστή στους παίκτες.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Εξετάστε τις ρυθμίσεις του διακομιστή και την ενσωματωμένη κατάσταση API που περιγράφεται στο README.md. Το τελικό σημείο κατάστασης χρησιμοποιεί την πύλη 3000 κατά προεπιλογή.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Το Synix ξεκινά το ειδικό GrappleServer με ενεργοποιημένη καταγραφή. Χρησιμοποιήστε τις ρυθμίσεις του διακομιστή για πρόσβαση και δικτύωση.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Η προκαθορισμένη Steam ξεκινά Dropzone στην Wetlands. Χρησιμοποιήστε την προωθημένη τεκμηρίωση του διακομιστή για να ελέγξετε τη λειτουργία παιχνιδιού, τον αριθμό των μποτ και τις ρυθμίσεις αντιστοίχισης.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Εξετάστε το ServerConfig.ini πριν ξεκινήσετε. Το Synix εκτοξεύει το ειδικό ServerMap με την προμηθευμένη διαμόρφωση.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Χρησιμοποιήστε το Configs\server.example.ini ως αναφορά για το παιχνίδι, το Steam και τις πόρτες αναζήτησης. Τροποποιήστε τις ρυθμίσεις του δικού σας διακομιστή πριν την φιλοξενία.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Η πρώτη εκτόξευση δημιουργεί το server.yaml. Σταματήστε τον διακομιστή πριν επεξεργαστείτε το αρχείο. Χρησιμοποιήστε το server.example.yaml ως αναφορά και αναθεωρήστε τους περιορισμούς πρόσβασης και τις ρυθμίσεις δικτύου.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Gang Beasts. Ελέγξτε το όνομα, την θύρα, το κωδικό πρόσβασης και τη δημόσια ορατότητα στο προμηθευμένο περιεχόμενο του διακομιστή πριν από την φιλοξενία.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Αυτό το προφίλ ξεκινά το πακέτο GoldSrc server με το zamnhlmp mod. Ελέγξτε τις ρυθμίσεις mod και τα εγκατεστημένα χάρτη πριν την φιλοξενία.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Industrial Legion. Το Synix ξεκινά το Warfare4Server με την επιλογή Steam log. Χρησιμοποιήστε τις ρυθμίσεις του εξειδικευμένου διακομιστή για να ρυθμίσετε την πρόσβαση και τη δικτύωση.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Ξεκινήστε μια φορά, σταματήστε τον διακομιστή, και μετά επεξεργαστείτε το InfiniteRails_Data\config.txt. Ένα άδειο whitelist.txt επιτρέπει σε όλους να συμμετάσχουν.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Εδώ ξεκινάει ο χάρτης EpicCity. Ελέγξτε την πύλη ακρόασης, το όριο παίκτη και το όνομα του διακομιστή πριν μοιραστείτε το διακομιστικό σας.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Δημιουργήστε το server-config.json με τη διαχειριστή διακομιστή ή την επιλογή διακομιστής --init-config. Εξετάστε τη διαμόρφωση πριν ξεκινήσετε. Μην βάζετε τα στοιχεία πιστωτικής αξίας για την υπηρεσία καταλόγου στα επιχειρήματα εκκίνησης.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Ακολουθήστε τον οδηγό εγκατάστασης του σημείου Setup Instructions και αναθεωρήστε το JsonData\ServerInfo.json πριν από την υποδοχή. Ελέγξτε τις απαιτήσεις .NET για την κατασκευή Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Επισκόπηση KoA\Saved\Config\WindowsServer\GameExample.ini. Ρυθμίστε το όνομα της συνεδρίασης, αποθηκεύστε το όνομα και το προσωπικό κωδικό πρόσβασης στο Game.ini πριν την φιλοξενία.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Legends of Aria Eternal. Προγραμματήστε το shard σας στο αφιερωμένο server launcher. Χρησιμοποιήστε την εκτόξευση για να ξεκινήσετε και να σταματήσετε το κομμάτι.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Αντιγράψτε server.rp-example.cfg ή server.drift-example.cfg σε server.cfg και επεξεργαστείτε πριν ξεκινήσετε. Ο διακομιστής χρησιμοποιεί το Steam αναμετακόμιση.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Το προεπιλεγμένο DeathMatch χρησιμοποιεί το DM-Mars και το κατάλογο διαμόρφωσης DedicatedServer2. Ελέγξτε τα Steam και τα θύρα παιχνιδιού πριν ξεκινήσετε.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Αυτό το προφίλ απαιτεί διαδραστική λειτουργία. Ακολουθήστε το README_SERVER.txt για την εγγραφή DirectPlay και AllSrv ενιαία εγγραφή σε διαδραστική λειτουργία. Σταματήστε την υπηρεσία Allegiance Windows πρώτα. Το Synix δεν εγκαθιστά ή διαχειρίζεται την υπηρεσία.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Αυτό ξεκινά το 4v4 Hunt προετοιμασμένο στο Mansion. Εξετάστε τους κανόνες της περιοχής και του παιχνιδιού σε σχέση με το προμηθευμένο start_server.bat κατά την αλλαγή των επιλογών εκτόξευσης.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Ο server χωρίς κεφαλή χρησιμοποιεί την πύλη από την προμηθευμένη Dedicated Server.bat κατά προεπιλογή. Ελέγξτε τις ρυθμίσεις του διακομιστή πριν την φιλοξενία.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Το Synix χρησιμοποιεί την εκτελέσιμη συσκευή Windows σελβερ στην αλφα λήψη. Ελέγξτε την έξοδο του διακομιστή και ολοκληρώστε οποιαδήποτε απαιτούμενη εγκατάσταση backend πριν την φιλοξενία.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Operation Valor. Προγραμματήστε τον διακομιστή μέσω των προμηθευμένων ρυθμίσεων. Ελέγξτε την επιλεγμένη λειτουργία παιχνιδιού και τις ρυθμίσεις δικτύου πριν επιτρέψετε στους παίκτες να συνδεθούν.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Επισκόπηση SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Βλέπε Outerstellar_ServerOverrides_Help.txt για τις υποστηριζόμενες ρυθμίσεις.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Over The Top: WWI. Εξετάστε τα αρχεία ServerInfo.ini και ServerConfiguration.ini στα αρχεία του διακομιστή. Προετοιμάστε τις ρυθμίσεις δικτύου και πρόσβαση πριν ξεκινήσετε.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Past Fate. Εξετάστε τις ρυθμίσεις του εξειδικευμένου διακομιστή και τη διαμόρφωση του δικτύου πριν από την φιλοξενία. Η εντολή εκτόξευσης Windows προέρχεται από το εργαλείο διακομιστή Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Το Synix εκτοξεύει το δυαδικό Windows που ονομάζεται στο StartServer.bat. Επισκόπηση RemSurvival\Saved\Config\WindowsServer μετά την πρώτη κίνηση.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Προετοιμάστε πρώτα το Renown_Combat\Saved\Config\WindowsServer\Engine.ini με τις ρυθμίσεις του εξειδικευμένου διακομιστή EpicOnlineServices. Κρατήστε αυτές τις αξίες ιδιωτικές. Ελέγξτε το ξεχωριστό σήραγμα και τις θύρες RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Εγκαταστήστε το x64 .NET 8 runtime. Στο config.json, ρυθμίστε το AutoStartWorldName σε έναν υπάρχον κόσμο ή ρυθμίσετε το AutoCreateAndLoadWorld. Κρατήστε υποστήριξη πριν αλλάξουν κόσμους.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Ο Synix ξεκινά τον κεντρικό διακομιστή. Ελέγξτε τις ρυθμίσεις του παιχνιδιού πριν μοιραστείτε τη διεύθυνσή του.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Χρησιμοποιήστε τον προμηθευμένο εκτοξευτή διακομιστή για να ρυθμίσετε τη συνεδρίαση και να ξεκινήσετε τον διακομιστη. Σταματήστε την εκτόξευση πριν την κλείσετε.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Τροποποιήστε το server.cfg πριν ξεκινήσετε. Εξετάστε το Readme-Server.txt για τα όρια του διακομιστή και τα αρχεία κάτω από το ServerConfig για τις ρυθμίσεις παιχνιδιού.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Διαβάστε το SERVER_HOSTING_AGREEMENT.txt πριν την φιλοξενία. Ο αφιερωμένος διακομιστής χρησιμοποιεί το βασικό παιχνίδι Steam ID όταν ξεκινά.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Το Synix ξεκινά με το dedicated_server.exe. Εξετάστε τις ρυθμίσεις της κονσόλας του διακομιστή και του παιχνιδιού πριν μοιραστείτε λεπτομέρειες σύνδεσης.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Ο διακομιστής ξεκινά στην κοινοτική λειτουργία. Εξετάστε τα αρχεία game_server_config JSON στο Bin.Release.Dedicated για τη συνεδρία που σκοπεύετε να εκτελέσετε.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Εξετάστε τη διαμόρφωση του διακομιστή και αποθηκεύστε τοποθεσία μετά την πρώτη εκτόξευση. Κάντε αντίγραφο ασφαλείας των εξωτερικών δεδομένων αποθήκευσης χωριστά εάν είναι εκτός του καταλόγου εγκατάστασης.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Ελέγξτε το serverconfig.txt πριν την φιλοξενία. Ελέγξτε το παιχνίδι, τη μεταφορά αρχείων και τις πόρτες αναζήτησης Steam σε αυτό το αρχείο.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Η πρώτη εκκίνηση δημιουργεί το Configs\WorldConfig.ini. Περιμένετε να τελειώσει η εκκίνηση, σταματήστε τον διακομιστή, και στη συνέχεια επεξεργαστείτε αυτό το αρχείο πριν την φιλοξενία.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Starbound. Ξεκινήστε μια φορά, σταματήστε, και μετά αναθεωρήστε το storage\starbound_server.config. Εγκαταστήστε περιορισμούς πρόσβασης και λογαριασμούς παίκτη πριν μοιραστείτε τον διακομιστή.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Το Starwaste δημιουργεί έναν προεπιλεγμένο κόσμο στην πρώτη εκκίνηση. Χρησιμοποιήστε το σύνδεσμο με το καρφωμένο πιστοποιητικό από την κονσόλα διακομιστή. Οι τοπικοί χρήστες μπορεί να δουν τον κωδικό πρόσβασης αν τον συμπεριλάβετε στις επιλογές εκκίνησης.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Οι προμηθεύσεις launch.bat για τη λειτουργία του διακομιστή και τη λειτουργία παιχνιδιού. Συμπληρώστε και τις δύο εντολές στο παράθυρο του διακομιστή. Κλείστε το παράθυρο όταν βγει ο διακομιστής.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Επισκόπηση options.ini στο Community-Server-Build. Ο προμηθευμένος εξυπηρετητής ακούν στην πύλη TCP 58778. Μοιραστείτε τα στοιχεία σύνδεσης μόνο με αξιόπιστους παίκτες.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Εξετάστε τις ρυθμίσεις του κόσμου στο settings.json πριν ξεκινήσετε. Το Synix διατηρεί τις εγκατεστημένες ρυθμίσεις κόσμου όταν αλλάξετε το όνομα του διακομιστή, το κωδικό πρόσβασης, το λιμάνι ή το όριο παίκτη.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Προσαρμόστε τη ζώνη χρησιμοποιώντας τα εργαλεία του διακομιστή που παρέχονται. Εξετάστε τις ρυθμίσεις πρόσβασης και τις απαιτήσεις δικτύου πριν μοιραστείτε τη ζώνη.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Ξεκινήστε μια φορά, και μετά σταματήστε. Ακολουθήστε το SNM2020\Content\Docs\Dedicated-Server-README.txt για να προετοιμάσετε το Saved\Config\WindowsServer\Game.ini. Εγκαταστήστε τον ιδιοκτήτη Steam ID και χρησιμοποιήστε ένα επιτρεπόμενο όνομα διακομιστή.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Επιλέξτε ένα χώρο αποθήκευσης και χάρτη στο dedicated_server_config.json πριν την φιλοξενία. Ελέγξτε τις ρυθμίσεις ασφαλείας και πλανητών στο dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Εξετάστε τις ρυθμίσεις του διακομιστή και τη διαδρομή μετά την πρώτη εκκίνηση. Το εργαλείο Steam ξεκινά τον διακομιστή Windows κάτω από TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Η προεπιλεγμένη ορατότητα είναι LAN. Ελέγξτε το server.cfg μετά την πρώτη εκτόξευση και ορίστε ένα κωδικό πρόσβασης πριν επιτρέψετε τα παίκτες διαδικτύου.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Ο εκτοξευτής Windows απαιτεί PowerShell. Εξετάστε το README.en.md και ρυθμίστε το περιβάλλον πριν την φιλοξενία. Το αρχείο example.env είναι μόνο αναφορά.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Το Synix ξεκινά τον αφιερωμένο διακομιστή με τον διακομιστη Steam και τις επιλογές καταγραφής. Ελέγξτε το ημερολόγιο του διακομιστή για τις λεπτομέρειες σύνδεσής σας.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Το Synix ξεκινά την συσκευή TTT στη λειτουργία κονσόλας. Εξετάστε το ttt\server.cfg και την περιστροφή του χάρτη πριν την φιλοξενία.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Εξετάστε το README_server.txt πριν την φιλοξενία. Θύρα ερωτήματος = Λιμένας παιχνιδιών + 1. Αφήστε και τα δύο ελεύθερα για κάθε περίπτωση.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Συμπληρώστε στο Steam με λογαριασμό που κατέχει το Ultimate Poker. Προσδιορίστε τις ρυθμίσεις πίνακα και πρόσβασης στο UP Server. Επιβεβαιώστε τις λεπτομέρειες σύνδεσης στο παράθυρό του πριν καλέσετε τους παίκτες.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Διατηρήστε την ίδια διαδρομή αποθήκευσης και το σενάριο μεταξύ των επαναλειτουργιών. Επισκόπηση των προμηθευμένων απαιτήσεων README για τις αναδιανεμησιμότητες απαιτήσεις Steam. Η κυκλοφορία των παιχνιδιών χρησιμοποιεί αναμετακόμιση Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Ελέγξτε το ημερολόγιο του διακομιστή και τις ρυθμίσεις του παιχνιδιού μετά την πρώτη εκτόξευση. Προσαρμόστε την πρόσβαση στα αρχεία διακομιστή του παιχνιδιού.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Αυτό το προφίλ χρησιμοποιεί το εκτελέσιμο Windows Vengeance Reboot από το εργαλείο ειδικού διακομιστή. Ελέγξτε τις ρυθμίσεις του διακομιστή πριν την φιλοξενία.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Τροποποιήστε το playlist.txt και αναθεωρήστε το manual.txt πριν την φιλοξενία. Η προεπιβολή εκτόξευσης Steam ενεργοποιεί bots.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Ελέγξτε τα εγκατεστημένα αρχεία serverprefs και επιλέξτε τον κόσμο στην κονσόλα διακομιστή. Χρησιμοποιήστε τις ίδιες προτιμήσεις διακομιστή για τις επόμενες εκκίνησεις.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Χρησιμοποιήστε το προμηθευμένο WildOmissionServerConfigurator.exe για να ρυθμίσετε τον αφιερωμένο διακομιστή πριν το ξεκινήσει στο Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Χρησιμοποιήστε το παράθυρο αφιερωμένου διακομιστή για να επιλέξετε και να ρυθμίσετε έναν κόσμο. Επιβεβαιώστε τις ρυθμίσεις δικτύου για τον επιλεγμένο κόσμο πριν το μοιραστείτε.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Εξετάστε τις ρυθμίσεις και τις επιλογές πρόσβασης που παρέχονται από το Zector7Server πριν μοιραστείτε τα στοιχεία σύνδεσής σας.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Αυτή είναι η έκδοση GoldSrc. Εξετάστε το zp\server.cfg πριν από την έναρξη και χρησιμοποιήστε χάρτες που έχουν εγκατασταθεί κάτω από το zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Επισκόπηση ZSGO\Content\DedicatedServer\ServerConfig.json. Χρησιμοποιήστε διαφορετικές τιμές για το παιχνίδι και τις πόρτες αναζήτησης Steam.</value></data>
 </root>

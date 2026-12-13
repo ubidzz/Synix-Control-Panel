@@ -2076,11 +2076,11 @@ Synix は、エントリを編集する前、エントリを開始する前、�
 プレイヤーが参加できない場合
 チェックエディション、game/loaderバージョン、必要なモッド、選択したエディションの実際のport/protocol。 早期終了のためには、ゲームログを調べて、合意、ランタイム、メモリ、依存関係のエラーを確認します。</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>サーバ JSON で game.mods GUID エントリを使用します。 ローカル-addons/-addonsDirテストは別のホスティングモードであり、Steam Workshop IDインストールではない。</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>必要なクリティカル設定:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>必要なクリティカル設定:
 
 1. 最初の起動時にサーバを完全に起動し、シャットダウンし、サーバの設定を設定します。
 
-2. &apos;serverConfig_Core.txt&apos; を修正して連隊のオプション、ゲームモード、管理者IDを調整します。
+2. 'serverconfig_default.txt' を修正して連隊のオプション、ゲームモード、管理者IDを調整します。
 
 3. 官報https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix は「{0}」を含むトピックを見つけられませんでした。
@@ -2090,13 +2090,13 @@ Synix は、エントリを編集する前、エントリを開始する前、�
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>記事</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>起動オプションと外部スクリプト</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>不要</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>必要なクリティカル設定:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>必要なクリティカル設定:
 
-1. サーバを一度初期化し、出力は &apos;Settings.xml&apos; となり、それからサーバを停止します。
+1. CryoFall に必要な 64-bit .NET 6 ランタイムをインストールし、サーバーを一度起動してから停止してください。
 
-2. ゲームサーバのルールと保護値をカスタマイズするには、XML 文書を編集してください。
+2. サーバーとそのオペレーターを設定するために"Data\SettingsServer.xml"を編集する.
 
-3. 官報https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. 官報https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synixエンジンが報告した現状</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>必要なクリティカル設定:
 
@@ -2313,11 +2313,11 @@ Modrinthのダウンロードは ハッシュチェックされています。 �
 診断は、Java、メモリ、依存関係、ポート、ワールド、ティックタイム問題に対する最近のログとクラッシュレポートのテールを読み込む。 パターンが検出されないのは サーバが健康な証拠ではない パフォーマンスはリソースモニタを開きます。 CPU そして RAM 測定は ゲームティックプロファイルの代わりにはなりません
 
 スケジュールはSynixの既存の再起動とメンテナンス設定を開きます。 日付、時間、プレイヤー待ち行動、バックアップ、更新オプションを選択し、検証して保存します。 ワークスペースは二番目のスケジューラを作成せず、自動的にスケジュールを変更しません。</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>必要なクリティカル設定:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>必要なクリティカル設定:
 
-1. サーバを一度起動して &apos;ServerConfig.json&apos; を生成し、それから終了します。
+1. "SFS2X\config\server.xml"の TCP と UDP ポートをチェックする.
 
-2. ファイルJSONを更新し、氏族ルールと島の種類を定義します。
+2. Synix は SFS2X\oor-server.bat を経由して Java サーバを起動します.
 
 3. 官報https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -3035,11 +3035,11 @@ NATループバックをサポートしないルーターもある。 家庭内�
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>このサーババージョンには互換性のある Metamod:Source と SourceMod のビルドが必要です。 コンパイルされた.smx プラグインは synergy/addons/sourcemod/plugins に移動します。 翻訳、ゲームデータ、拡張は文書フォルダを保持します。</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory Mod Loader サーバモッド</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>開発者はマルチプレイヤーモッドサポートとモッドマネージャを文書化している。 Build 41とBuild 42のmodは互換性がない。mod識別子、依存関係、ロード順序、専用サーバの設定はインストールされたビルドと一致しなければならない。 不安定なビルドの警告を確認し、変更する前に世界をバックアップします。</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>必要なクリティカル設定:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>必要なクリティカル設定:
 
 1. 最初の起動時にサーバを完全に起動し、シャットダウンし、サーバの設定を設定します。
 
-2. セクタルールとアクセス制御を設定するには、 &apos;Game.ini&apos; を修正してください。
+2. "DedicatedServerConfig.cfg"をチェックし,ホスト前にデフォルトパスワードを変更する.
 
 3. 官報https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>サーバモッドパッケージ</value></data>
@@ -5415,6 +5415,7 @@ Synixを再構築し、リリース前に内蔵定義テストを実行します
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>Java 設置しました</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>このゲームには Steam アカウント名が必要です。</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} を所有するアカウントで Steam にサインインしてください。</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam エラー: AppID が見つかりません、サブスクリプションがありません、または SteamCMD が失敗を報告しました。</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam アカウントの認証がキャンセル、拒否、または完了できませんでした。</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD 失敗 (コード:{0})</value></data>
@@ -7847,5 +7848,93 @@ Synixを開いたまま、または最小化したままにしてください。
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>リモートアクセスのペアリングは転送されません。リモートアクセスを使用する場合は、Synix の復元後に manager.synix.info で新しいコンピューターをアカウントとペアリングしてください。</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>このバージョンではサーバーモッドのサポートが確認されていない. フォルダーを選択する前に,モッド作者の専用サーバーの指示を確認してください.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound 用のモッドパッケージ</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>.pak ファイルを専用サーバーの mods フォルダに直接入れます 独自のファイル名を使用し,サーバーとプレーヤーを互換性のあるバージョンで保持します.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod と CounterStrikeSharp の対応型ビルドを game/csgo/addons に設置する. 依存関係やサーバーのリセットアップについては,プラグインの作成者の指示に従ってください.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>サーバー修正パック</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>パッケージフォルダのマザーディレクトリを --mods-dir で選択し,パックマニストIDを --enable-mods にパスします. パッケージを有効にする前に保存の互換性を検証する.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam ツールは直接 AceSquaredDedicated.exe を開始します. 接続を共有する前にサーバーの設定をチェックします.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>最初の打ち上げは Server Config.ini を作ります サーバーのリレー変更とアクセス設定を停止します コンソールで 加入コードをチェックする</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>開始前に提供された StartServer.bat とサーバーの設定を確認してください. ロンサーは,出版社のオンラインサービス設定を読み込みます.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO を所有するアカウントで Steam にサインインしてください。 提供されたサーバーランチャーを使用してトラック,車,ネットワーク設定,セッションルールを選択します. 打ち上げ機で 開始と停止のセッション</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>レビュー AstroColony\Saved\Config\WindowsServer\ServerSettings.ini ホスティング前にパスワード,容量,管理者 Steam IDを設定する.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>開始する前にサーバーファイルに付いた免責声明を読み取ってください. プレイヤーを招待する前にサーバーの設定を確認し,位置を保存します.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>アクセスとネットワークを制御するために,専用サーバーの設定を使用します. 接続の詳細を確認する</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>サーバー名と説明については Birthright\Saved\Config\WindowsServer\Game.ini を確認してください. サーバーはネットワーク設定を管理します.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>最初の起動後,サーバーを停止します. BRICK_2\Saved\BrickServer.json の管理者と世界設定を設定します. 同じフォルダーで SERVER_SETTINGS.txt をチェックする</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia アカウントで専用サーバーホストトークンを生成します 秘密にして それぞれのトークンを別々に使う</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>すでに存在していない場合,ServerSettingsExample.ini から CURE2\Saved\Config\WindowsServer\ServerSettings.ini のコピー. 地図の回転,ボット,自動更新をチェックします</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>このプロフィールには公共の CS2 サーバーがホストされています このインスタンスのために完全な App 730 ダウンロードにスペースを与え,別の Steam Game Server Login Token を作成します. トークンを秘密にして</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall で要求される 64-bit .NET 6 実行時間を設置する. 最初の打ち上げ後,Data\SettingsServer.xml を設定する</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js を設置し,打ち上げ前に供給された start.bat をチェックする. npm install で npm start が続きます そして出口時にコマンドウィンドウが開いています ホスティング前に settings.json を設定する</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>プレイヤーを招待する前に専用サーバーの設定を確認する. デフォルト接続は UDP 7777 と 7778 を使用します.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>ホスト前にサーバーID,地域,保存された設定を確認します. 複数のインスタンスをホストする場合は,サーバーIDを変更します.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>供給された Start Dedicated Server.bat をレビューし,使用前に発射設定を設定する. Synix のスタートアップの議論にオンラインサービス認証を入れないでください.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt を見直し,提供された例を使用してサーバーを構成します. ゲームは独自のネットワーク設定を管理します.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix は ServerData で Synix の世界を使っています サーバーをプレイヤーに開く前に ServerData\appsettings.json と ServerData\Worlds\Synix の世界設定をレビューする.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md に記述されたサーバー設定と内蔵状態 API をレビューする. ステータスエンドポイントは,デフォルトとしてポート 3000 を使用します.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix は ログインが有効になった GrappleServer を起動します. アクセスとネットワークの設定を使用します.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam のプリセットは Dropzone で Wetlands で開始します 提供されたサーバードキュメントを使用してゲームモード,ボットカウント,マッチ設定をレビューします.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>開始前に ServerConfig.ini をチェックする Synix は提供された構成で専用 ServerMap を起動します</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>ゲーム,Steam とクエリポートの参照として Configs\server.example.ini を使用します. ホスト前にサーバーの設定を編集する.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>最初の打ち上げは server.yaml を作ります ファイルを編集する前にサーバーを停止します. server.example.yaml を参照として使用し,アクセス制限とネットワーク設定をレビューする.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts を所有するアカウントで Steam にサインインしてください。 ホスティング前に,提供されたサーバーラッパーの名前,ポート,パスワードおよび公開可視性を確認します.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>このプロフィールは zamnhlmp モッドで GoldSrc サーバを起動します ホスト前にモッド設定とインストールされたマップを確認します.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion を所有するアカウントで Steam にサインインしてください。 Synix は Warfare4Server を Steam ログオプションで開始します. アクセスとネットワークを設定するには,専用サーバー設定を使用します.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>サーバを停止して InfiniteRails_Data\config.txt を編集する 空っぽの whitelist.txt は 誰でも参加できます</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>EpicCity の地図が始まる サーバーを共有する前に リスニングポート,プレイヤー制限,サーバー名をチェックしてください.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>バンデッドサーバーマネージャーまたはサーバー s --init-config オプションで server-config.json を作成します. 開始前に設定をチェックする. スタートアップの議論にディレクトリサービス認証を入れないでください.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions の設置ガイドに従い,ホストする前に JsonData\ServerInfo.json を確認してください. Windows ビルドの .NET の要求を確認する</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>レビュー KoA\Saved\Config\WindowsServer\GameExample.ini Game.ini にセッション名,名前,プライベートパスワードを保存する.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal を所有するアカウントで Steam にサインインしてください。 専用サーバーランチャーで シェードを設定します 打ち上げ機を使って 打ち上げを止めろ</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg または server.drift-example.cfg を server.cfg にコピーし,開始する前に編集する. サーバーは Steam リレーを使っています ポート転送は不要です</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>提供された DeathMatch プリセットは DM-Mars と DedicatedServer2 構成ディレクトリを使用します. 開始前に Steam とゲームポートをチェックする</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>このプロフィールにはインタラクティブモードが必要です README_SERVER.txt に従い、対話モードで DirectPlay の設定と AllSrv の初回登録を行ってください。 Allegiance Windows サービスをまず止めてください Synix はサービスをインストールしたり管理したりしません.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Mansion で 4v4 Hunt のプリセットを起動します 打ち上げオプションを変更する際,供給された start_server.bat に対する地域とゲームルールをレビューする.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>ヘッドレスサーバーは,デフォルトで供給された Dedicated Server.bat からのポートを使用します. ホスト前にサーバーの設定を確認します.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix はアルファダウンロードで Windows サーバー実行可能を使用しています. サーバー出力を確認し,ホスト前に必要なバックエンド設定を完了します.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor を所有するアカウントで Steam にサインインしてください。 提供された設定でサーバーを設定します. プレイヤーの接続を許可する前に選択したゲームモードとネットワーク設定をチェックします.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>レビュー SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini サポートされている設定については,Outerstellar_ServerOverrides_Help.txt を参照してください.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI を所有するアカウントで Steam にサインインしてください。 サーバーファイルで ServerInfo.ini と ServerConfiguration.ini をチェックする. 開始前にネットワーク設定を設定してアクセスしてください.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate を所有するアカウントで Steam にサインインしてください。 ホスティングする前に,専用サーバーの設定とネットワークの設定を確認します. Windows 発射命令は Steam サーバーツールから来ています</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix は StartServer.bat で名付けられた Windows バイナリーを起動します 初回起動後に RemSurvival\Saved\Config\WindowsServer を確認してください。</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>編集者専用サーバー EpicOnlineServices の設定で最初に Renown_Combat\Saved\Config\WindowsServer\Engine.ini を準備してください. その価値観を秘密にしておく 別々の信号と RCON ポートをチェック</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 ランタイムを設置する config.json では AutoStartWorldName を現存する世界に設定するか AutoCreateAndLoadWorld を設定する 世界を変える前に 備蓄を用意する</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix はヘッドレスサーバーを起動します アドレスを共有する前に ゲームの設定を確認してください.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>セッションを設定してサーバーを起動するには,提供されたサーバーランチャーを使用します. 打ち上げ機のセッションを閉じる前に止めて</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>開始前に server.cfg を編集する. サーバー制限の Readme-Server.txt およびゲーム設定の ServerConfig のファイルをチェックする.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>SERVER_HOSTING_AGREEMENT.txt を読み取ってください. 専用サーバーは Steam IDを起動時に使用します</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix は直接 dedicated_server.exe から始まります 接続の詳細を共有する前に,サーバーコンソールとゲーム設定を確認してください.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>サーバーはコミュニティモードで起動します Bin.Release.Dedicated の game_server_config JSON ファイルを,実行する予定のセッションのために見直す.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>サーバーの設定をチェックし,最初の起動後に位置を保存します. インストールディレクトリの外にある場合,外部保存データを別々にバックアップします.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>ホストの前に serverconfig.txt をチェックする ゲーム,ファイル転送とそのファイル内の Steam のクエリポートをチェックします</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>最初のスタートは Configs\WorldConfig.ini になります 初期化が終わるまで待って サーバーを停止して ファイルをホストする前に編集します</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound を所有するアカウントで Steam にサインインしてください。 一度起動してからサーバーを停止し、storage\starbound_server.config を確認してください。 サーバーを共有する前にアクセス制限とプレイヤーアカウントを設定します.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste は最初のスタートでデフォルトの世界を作成します サーバーコンソールから 固定された証明書との接続リンクを使用します. 接続パスワードを起動オプションに追加した場合,ローカルユーザは接続パスワードを表示する可能性があります.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>サーバーモードとゲームモードの launch.bat プロンプトが提供されました サーバーのウィンドウで両方のプロンプトを完了します. サーバーが出てきた後,その窓を閉じる.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build で options.ini を再検討する 提供されたサーバーは TCP ポート 58778 で聴きます. 接続の詳細は信頼されるプレイヤーにのみ共有します</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>開始前に settings.json の世界設定を振り返る Synix は,サーバー名,パスワード,ポートまたはプレーヤーの制限を変更すると,インストールされた世界設定を保持します.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>提供されたサーバーツールを使用してゾーンを設定します. ゾーンを共有する前にアクセス設定とネットワーク要件をチェックする.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>一回スタートして 止めて Saved\Config\WindowsServer\Game.ini を準備するために SNM2020\Content\Docs\Dedicated-Server-README.txt をフォローする. Steam のオーナー ID を設定し,許可されたサーバー名を使用します.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>ホスティング前に dedicated_server_config.json でセーブスロットとマップを選択します. バックアップと惑星設定を dedicated_server_attributes.txt に確認する</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>最初の起動後,サーバーの設定と経路をチェックします. Steam ツールでは TheBus\Binaries\Win64 の Windows サーバを起動します</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>デフォルトの可視度は LAN です 最初の起動後 server.cfg をチェックし,インターネットプレーヤーを許可する前にパスワードを設定します.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows 発射機には PowerShell が必要です README.en.md をレビューし,ホストする前に環境を設定する. example.env ファイルは参照のみです</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix は Steam サーバとログオプションで専用サーバーを起動します. 接続の詳細を伺服器ログで確認してください.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix はコンソールモードで TTT モッドを起動します ttt\server.cfg とマップの回転を ホスト前に見直す</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>ホスト前に README_server.txt をチェックする クエリポート = ゲームポート + 1. 両方とも自由にしてください</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker を所有するアカウントで Steam にサインインしてください。 UP Server でテーブルとアクセス設定を設定します. プレイヤーを招待する前に 窓の接続情報を確認してください.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>再起動の間には同じ保存経路とシナリオを保持します. 提供された README の Steam の再分配要件をレビューする. ゲームトラフィックは Steam リレーを使っています</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>最初の起動後,サーバーログとゲーム設定をチェックします. ゲームのサーバーファイルでアクセスを設定します.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>このプロフィールでは,専用サーバーツールから実行可能な Windows Vengeance Reboot を使用します. ホスト前にサーバー設定をチェックします.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt を編集し,ホストする前に manual.txt をレビューする. Steam のデフォルト起動プリセットはボットを有効にする.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>インストールされた serverprefs ファイルを閲覧し,サーバーコンソールで世界を選択します. 次の起動では同じサーバーの設定を使用します.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Synix に起動する前に,提供された WildOmissionServerConfigurator.exe を使用して専用サーバーを設定します.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>世界を選択して設定するには,専用サーバーウィンドウを使用します. 共有する前に,選択された世界のネットワーク設定を確認してください.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Zector7Server で提供された設定とアクセスオプションを,接続詳細を共有する前に確認してください.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>これは GoldSrc 版です zp\maps 号に設置された地図を使用し,開始前に zp\server.cfg をレビューする.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>レビュー ZSGO\Content\DedicatedServer\ServerConfig.json ゲームと Steam クエリポートの異なる値を使用します.</value></data>
 </root>
 

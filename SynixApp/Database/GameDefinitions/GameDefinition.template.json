@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "definitionRevision": 1,
   "id": "game-id",
-  "catalogOrder": 220,
+  "catalogOrder": 308,
   "game": "Game Name",
   "aliases": [],
   "appId": "000000",
@@ -61,6 +61,7 @@
     "visualCppRedistributables": []
   },
   "launchBehavior": {
+    "useInstallDirectory": false,
     "runElevated": false,
     "requiresVisibleWindow": false,
     "lifecycleTracking": "Process",

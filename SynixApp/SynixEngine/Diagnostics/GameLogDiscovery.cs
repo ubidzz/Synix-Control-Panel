@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using System.Diagnostics;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -70,7 +71,7 @@ namespace Synix_Control_Panel.SynixEngine
 			{
 				try
 				{
-					FindMatches(root, ExpandPattern(declaredPattern, server), matches);
+					FindMatches(root, ExpandPattern(declaredPattern, server, game), matches);
 				}
 				catch (Exception exception) when (exception is IOException or
 					UnauthorizedAccessException or InvalidDataException)
@@ -139,16 +140,19 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		private static string ExpandPattern(string pattern, GameServer server)
+		private static string ExpandPattern(string pattern, GameServer server, GameInfo game)
 		{
 			string identity = Core.GetServerIdentity(server);
-			string worldName = Core.Instance.GetSafeName(server.WorldName ?? string.Empty);
+			// Avorion uses the literal galaxy name, including any spaces, as its directory.
+			string worldName = game.DefinitionId == "avorion" && AvorionConfiguration.IsValidGalaxyName(server.WorldName)
+				? server.WorldName
+				: Core.Instance.GetSafeName(server.WorldName ?? string.Empty);
 			return pattern
 				.Replace("{Identity}", identity, StringComparison.Ordinal)
 				.Replace("{ServerName}", identity, StringComparison.Ordinal)
-				.Replace("{WorldName}", worldName, StringComparison.Ordinal)
 				.Replace("{Port}", server.Port.ToString(), StringComparison.Ordinal)
 				.Replace("{QueryPort}", server.QueryPort.ToString(), StringComparison.Ordinal)
+				.Replace("{WorldName}", worldName, StringComparison.Ordinal)
 				.Replace('\\', '/');
 		}
 
@@ -184,11 +188,13 @@ namespace Synix_Control_Panel.SynixEngine
 				return;
 
 			Regex matcher = CreateMatcher(relativePattern);
+			// A filename wildcard cannot match nested files. Avoid traversing large world saves.
+			SearchOption scope = relativePattern.IndexOf('/', wildcardIndex) >= 0 ||
+				relativePattern.Contains("**", StringComparison.Ordinal)
+				? SearchOption.AllDirectories
+				: SearchOption.TopDirectoryOnly;
 			int examined = 0;
-			foreach (string file in Directory.EnumerateFiles(
-				searchRoot,
-				"*",
-				SearchOption.AllDirectories))
+			foreach (string file in Directory.EnumerateFiles(searchRoot, "*", scope))
 			{
 				if (++examined > MaximumFilesExamined)
 					throw new InvalidDataException(LocalizationManager.Get(

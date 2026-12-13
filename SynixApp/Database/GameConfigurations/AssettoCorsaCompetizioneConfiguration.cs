@@ -32,7 +32,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			ManagedConfigurationInput.ServerPassword |
 			ManagedConfigurationInput.AdminPassword |
 			ManagedConfigurationInput.MaxPlayers;
-		public override string RelativePath => @"cfg\settings.json";
+		public override string RelativePath => @"server\cfg\settings.json";
 		public override ConfigFormat Format => ConfigFormat.JSON;
 		public override IReadOnlyList<ConfigurationBinding> Bindings => ManagedBindings;
 	}

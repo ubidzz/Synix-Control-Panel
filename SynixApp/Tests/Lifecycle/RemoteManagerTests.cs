@@ -114,6 +114,27 @@ public sealed class RemoteManagerTests
     [Fact]
     public void LanguageSwitchTranslatesRemoteControlsAndStatusWithoutChangingPairingData()
     {
+        // A cold load of every satellite assembly can outlast the UI watchdog.
+        // Verify all catalogs first so the timed STA only exercises the dialogs.
+        var languages = LocalizationManager.SupportedLanguages;
+        ResourceManager resources = new("Synix_Control_Panel.Localization.Strings", typeof(LocalizationManager).Assembly);
+        try
+        {
+            ResourceSet english = resources.GetResourceSet(CultureInfo.InvariantCulture, true, false)!;
+            string[] keys = english.Cast<DictionaryEntry>().Select(entry => (string)entry.Key)
+                .Where(key => key.StartsWith("RemoteManager.", StringComparison.Ordinal)).ToArray();
+            Assert.NotEmpty(keys);
+            foreach (var language in languages)
+            {
+                ResourceSet catalog = language.Code == LocalizationManager.DefaultLanguageCode ? english : resources.GetResourceSet(
+                    CultureInfo.GetCultureInfo(language.ResourceCultureName), true, false)!;
+                Assert.NotNull(catalog);
+                foreach (string key in keys)
+                    Assert.False(string.IsNullOrWhiteSpace(catalog.GetString(key)), $"{language.Code} is missing {key}.");
+            }
+        }
+        finally { resources.ReleaseAllResources(); }
+
         WorkflowUiTest.Run(() =>
         {
             try
@@ -130,20 +151,10 @@ public sealed class RemoteManagerTests
                 LocalizationManager.SetDataText(code, pairingCode);
                 LocalizationManager.BindText(claim, "RemoteManager.ClaimFormat", username);
                 string englishStatus = RemoteManagerService.Shared.ConnectionStatus;
-                ResourceManager resources = new("Synix_Control_Panel.Localization.Strings", typeof(LocalizationManager).Assembly);
-                ResourceSet english = resources.GetResourceSet(CultureInfo.InvariantCulture, true, false)!;
-                string[] keys = english.Cast<DictionaryEntry>().Select(entry => (string)entry.Key)
-                    .Where(key => key.StartsWith("RemoteManager.", StringComparison.Ordinal)).ToArray();
-                Assert.NotEmpty(keys);
 
-                foreach (var language in LocalizationManager.SupportedLanguages)
+                foreach (var language in languages)
                 {
                     bool isEnglish = language.Code == LocalizationManager.DefaultLanguageCode;
-                    ResourceSet catalog = isEnglish ? english : resources.GetResourceSet(
-                        CultureInfo.GetCultureInfo(language.ResourceCultureName), true, false)!;
-                    Assert.NotNull(catalog);
-                    foreach (string key in keys)
-                        Assert.False(string.IsNullOrWhiteSpace(catalog.GetString(key)), $"{language.Code} is missing {key}.");
                     LocalizationManager.SetLanguage(language.Code);
                     LocalizationManager.Apply(dialog);
                     LocalizationManager.Apply(recovery);

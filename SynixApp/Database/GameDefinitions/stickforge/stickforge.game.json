@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "stickforge",
+  "catalogOrder": 296,
+  "game": "Stickforge",
+  "aliases": [],
+  "appId": "3846870",
+  "requiresSteamLogin": false,
+  "executable": "launch.bat",
+  "downloadUrl": "",
+  "arguments": "",
+  "rconSyntax": "",
+  "port": 0,
+  "queryPort": 0,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "Unknown",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [
+    "node\\node.exe",
+    "dist\\bootstrap.js"
+  ],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "The supplied launch.bat prompts for server mode and game mode. Complete both prompts in the server window. Close that window after the server exits.",
+  "needsConfigWarning": true,
+  "warningMessage": "The supplied launch.bat prompts for server mode and game mode. Complete both prompts in the server window. Close that window after the server exits.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "requiresVisibleWindow": true
+  }
+}

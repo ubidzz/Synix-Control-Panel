@@ -26,7 +26,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			new("RconServerPort", context => context.Server.RconPort.ToString(), serverField: ConfigurationServerField.RconPort),
 			new("RconPassword", context =>
 				context.Server.EnableRcon ? context.Passwords.RconPassword : string.Empty, serverField: ConfigurationServerField.RconPassword),
-			new("DefaultSlots", context => context.Server.MaxPlayers.ToString(), serverField: ConfigurationServerField.MaxPlayers)
+			new("DefaultSlots", context => context.Server.MaxPlayers.ToString(), serverField: ConfigurationServerField.MaxPlayers, unsetValue: "-1")
 		];
 
 		public override string GameName => "Eco";

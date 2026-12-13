@@ -2076,11 +2076,11 @@ Synix 항목을 편집하거나 시작하기 전에 이러한 설정을 다시 �
 플레이어가 가입할 수 없는 경우
 에디션, 게임/로더 버전, 필요한 모드, 선택한 에디션의 실제 포트/프로토콜을 확인합니다. 조기 종료를 위해 게임 로그에서 합의, 런타임, 메모리 또는 종속성 오류를 검사합니다.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>서버 JSON에서 game.mods GUID 항목을 사용합니다. 로컬 -addons/-addonsDir 테스트는 Steam Workshop ID 설치가 아닌 별도의 호스팅 모드입니다.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>필요한 중요한 설정:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>필요한 중요한 설정:
 
 1. 초기 시작을 위해 서버를 완전히 시작하고, 종료하고, 서버 설정을 구성하십시오!
 
-2. &apos;serverConfig_Core.txt&apos;를 수정하여 연대 옵션, 게임 모드 및 관리자 ID를 조정합니다.
+2. 'serverconfig_default.txt'를 수정하여 연대 옵션, 게임 모드 및 관리자 ID를 조정합니다.
 
 3. 공식 문서: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix 검색 결과를 찾을 수 없습니다.{0}&quot;.
@@ -2090,13 +2090,13 @@ Synix 항목을 편집하거나 시작하기 전에 이러한 설정을 다시 �
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>기사</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>실행 옵션 및 외부 스크립트</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>필요 없음</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>필요한 중요한 설정:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>필요한 중요한 설정:
 
-1. 서버를 한 번 초기화하여 &apos;Settings.xml&apos;을 출력한 다음 종료합니다.
+1. CryoFall 에 대한 64-bit .NET 6 런타임을 설치하고, 서버를 한번 시작해서 끄세요.
 
-2. 게임 서버 규칙 및 보호 값을 사용자 정의하려면 XML 문서를 편집합니다.
+2. 서버와 운영자를 구성하기 위해 'Data\SettingsServer.xml'를 편집합니다.
 
-3. 공식 문서: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. 공식 문서: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Synix 엔진에 의해 보고된 현재 상태</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>필요한 중요한 설정:
 
@@ -2313,11 +2313,11 @@ Modrinth 다운로드는 해시 검사됩니다. 지원되는 JAR 메타데이�
 진단은 일반적인 Java, 메모리, 종속성, 포트, 월드 및 틱타임 문제에 대한 최근 로그 및 충돌 보고서 꼬리를 읽습니다. 감지된 패턴이 없다는 것은 서버가 건강하다는 증거가 아닙니다. 성능은 리소스 모니터를 엽니다. CPU 및 RAM 측정값은 게임 틱 프로파일링을 대체하지 않습니다.
 
 스케줄은 Synix의 기존 재시동 및 유지 관리 설정을 엽니다. 원하는 날짜, 시간, 플레이어 대기 동작, 백업 및 업데이트 옵션을 선택한 다음 검토하고 저장합니다. 작업 공간은 두 번째 스케줄러를 만들거나 스케줄을 자동으로 변경하지 않습니다.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>필요한 중요한 설정:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>필요한 중요한 설정:
 
-1. 서버를 한 번 실행하여 &apos;ServerConfig.json&apos;을 생성한 다음 종료합니다.
+1. 'SFS2X\config\server.xml'에 있는 TCP 및 UDP 포트를 확인하세요.
 
-2. JSON 파일을 업데이트하여 부족 규칙과 섬 유형을 정의합니다.
+2. Synix 는 'SFS2X\oor-server.bat'로 묶인 Java 서버를 시작합니다.
 
 3. 공식 문서: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -3035,11 +3035,11 @@ Hyper-V 또는 하드웨어 가상화가 필요한 배포의 경우 게임별 �
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>이 서버 버전에는 호환 가능한 Metamod:Source 및 SourceMod 빌드가 필요합니다. 컴파일된.smx 플러그인은 synergy/addons/sourcemod/plugins로 이동합니다; 번역, 게임 데이터, 확장 프로그램은 문서화된 폴더를 유지합니다.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory 모드로더 서버 모드</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>개발자는 멀티플레이어 모드 지원과 모드 관리자를 문서화합니다. 빌드 41과 빌드 42 모드는 서로 교환할 수 없습니다. 모드 식별자, 종속성, 로드 순서 및 전용 서버 설정은 설치된 빌드와 일치해야 합니다. 불안정한 빌드 경고를 검토하고 변경 전에 세계를 백업하십시오.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>필요한 중요한 설정:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>필요한 중요한 설정:
 
 1. 초기 시작을 위해 서버를 완전히 시작하고, 종료하고, 서버 설정을 구성하십시오!
 
-2. &apos;Game.ini&apos;을 수정하여 섹터 규칙을 설정하고 보안 액세스 제어를 설정합니다.
+2. 'DedicatedServerConfig.cfg'를 검토하고 호스팅 전에 기본 암호를 변경하십시오.
 
 3. 공식 문서: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>서버 모드 패키지</value></data>
@@ -5415,6 +5415,7 @@ Synix을 다시 빌드하고 릴리스하기 전에 내장된 정의 테스트�
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>없음 Java 설치됨</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>이 게임을 위해 Steam 계정 이름이 필요합니다.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. {0} 게임을 보유한 계정으로 Steam에 로그인하세요.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam 오류: AppID를 찾을 수 없거나 구독이 없거나 SteamCMD가 실패를 보고했습니다.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam 계정 인증이 취소되었거나 거부되었거나 완료할 수 없습니다.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD 실패 (코드: {0})</value></data>
@@ -7847,5 +7848,93 @@ Synix를 열어 두거나 최소화해 두세요. 대기 중인 연결이 로그
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>원격 액세스 페어링은 이전되지 않습니다. 원격 액세스를 사용하는 경우 Synix를 복원한 후 manager.synix.info에서 새 컴퓨터를 계정과 페어링하세요.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>서버 모드의 지원은 이 버전에서 확인되지 않았습니다. 폴더를 선택하기 전에 모드 작성자의 전용 서버 지침을 확인하십시오.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Starbound 용 모드 패키지</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>맞춤형 서버의 mods 폴더에 바로 호환된 .pak 파일을 넣습니다. 고유의 파일 이름을 사용하여 서버와 플레이어를 호환되는 버전으로 유지하십시오.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Metamod 및 CounterStrikeSharp 의 호환형 빌드를 game/csgo/addons 에 설치합니다. 플러그인 작성자의 지침을 따라 의존성 및 서버 리셋을 수행하십시오.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>서버 수정 패키지</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>--mods-dir 로 패키지 폴더의 메인 디렉토리를 선택하고 패키지 매니스트 ID를 --enable-mods 로 통과하십시오. 패키지를 활성화하기 전에 저장된 호환성을 검토하십시오.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam 도구는 AceSquaredDedicated.exe 을 직접 시작합니다. 연결을 공유하기 전에 서버의 설정을 검토하십시오.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>첫 발사는 Server Config.ini 을 만들어 냅니다. 서버를 중지하여 리레레를 변경하고 액세스 설정을 변경합니다. 콘솔에서 접속 코드를 확인해 보세요.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>시작하기 전에 제공된 StartServer.bat 및 서버 설정을 검토하십시오. 발사기는 출판사의 온라인 서비스 설정을 로드합니다.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Assetto Corsa EVO 의 계정을 가지고 Steam 에 로그인하세요. 제공된 서버 런처를 사용하여 트랙, 자동차, 네트워크 설정 및 세션 규칙을 선택하십시오. 발사체에서 시작과 종료 세션.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini 검토 호스팅 전에 비밀번호, 용량 및 관리자 Steam ID를 설정하십시오.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>시작하기 전에 서버 파일에 포함된 면책서를 읽어보십시오. 플레이어를 초대하기 전에 서버 설정을 검토하고 위치를 저장하십시오.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>액세스 및 네트워킹을 제어하기 위해 전용 서버의 자체 설정을 사용하십시오. 연결 세부사항을 위해 콘솔을 확인해 보세요.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>서버 이름과 설명에 대해 Birthright\Saved\Config\WindowsServer\Game.ini 을 검토하십시오. 서버는 네트워크 설정을 관리합니다.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>첫 시작 후 서버를 중지하고 관리자 및 세계 설정을 BRICK_2\Saved\BrickServer.json 로 설정합니다. 같은 폴더에서 SERVER_SETTINGS.txt 을 검토하세요.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Brickadia 계정에서 전용 서버 호스팅 토큰을 생성하십시오. 비밀로 보관하고 각 사례에 별도의 토큰을 사용하세요.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>이미 존재하지 않는 경우 ServerSettingsExample.ini~CURE2\Saved\Config\WindowsServer\ServerSettings.ini 의 복사본 지도 회전, 로봇 및 자동 업데이트를 검토하십시오.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>이 프로파일은 공공 CS2 서버를 호스팅합니다. 전체 App 730 다운로드를 위한 공간을 허용하고 이 경우 별도의 Steam Game Server Login Token 를 생성합니다. 토큰을 비밀로 보관해</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>CryoFall 에서 요구되는 64-bit .NET 6 실행 시간을 설치합니다. 첫 발사 후 Data\SettingsServer.xml 를 구성하세요.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Node.js 를 설치하고 발사하기 전에 제공된 start.bat 을 검토하십시오. npm install 을 따라 npm start 를 따라가며 출구에서 명령 창을 열어 놓습니다. 호스팅하기 전에 settings.json 를 설정하세요.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>플레이어를 초청하기 전에 전용 서버 구성을 확인하십시오. 기본 연결은 UDP 7777 및 7778 을 사용합니다.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>호스팅 전에 서버 ID, 지역 및 저장된 설정을 확인합니다. 복수의 인스턴스를 호스팅하는 경우 서버 ID를 변경하십시오.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>제공된 Start Dedicated Server.bat 을 검토하고 사용 전에 발사 설정을 구성하십시오. Synix 의 시작 주장에 온라인 서비스 자격증을 넣지 마십시오.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>duckoleon_content\config\ConfigTemplate.txt 을 검토하고 제공된 예제를 사용하여 서버를 구성하십시오. 게임은 자체 네트워크 설정을 관리합니다.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix 은 ServerData 에서 Synix 세계를 사용합니다. 서버를 플레이어에게 열기 전에 ServerData\appsettings.json 및 ServerData\Worlds\Synix 의 세계 설정을 검토하십시오.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>README.md 에 설명된 서버 설정 및 내장된 상태 API 을 검토합니다. 상태 엔드포인트는 기본적으로 포트 3000 를 사용합니다.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix 는 로그닝이 활성화된 전용 GrappleServer 을 시작합니다. 접속 및 네트워킹을 위해 서버 설정을 사용하세요.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam 미리 설정은 Dropzone 에서 Wetlands 에서 시작됩니다. 제공된 서버 문서를 사용하여 게임 모드, 봇 카운트 및 경기 설정을 검토하십시오.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>시작하기 전에 ServerConfig.ini 을 검토하세요. Synix 는 제공된 구성으로 전용 ServerMap 을 출시합니다.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Configs\server.example.ini 을 게임, Steam 및 쿼리 포트에 참조로 사용하십시오. 호스팅하기 전에 자신의 서버 설정을 편집하십시오.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>첫 발사는 server.yaml 을 만들어 냅니다. 파일을 편집하기 전에 서버를 중지하십시오. 참고로 server.example.yaml 을 사용하고 액세스 제한 및 네트워크 설정을 검토하십시오.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Gang Beasts 의 계정을 가지고 Steam 에 로그인하세요. 호스팅하기 전에 제공된 서버 포장지에 이름, 포트, 비밀번호 및 공개 가시성을 검토하십시오.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>이 프로파일은 zamnhlmp 모드와 함께 묶인 GoldSrc 서버를 시작합니다. 호스팅 전에 모드 설정과 설치된 지도를 확인하십시오.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Industrial Legion 의 계정을 가지고 Steam 에 로그인하세요. Synix 는 Warfare4Server 에서 Steam 로그 옵션으로 시작합니다. 액세스 및 네트워킹을 구성하기 위해 전용 서버 설정을 사용하십시오.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>한번 시작해서 서버를 멈추고 InfiniteRails_Data\config.txt 를 편집합니다. 공허한 whitelist.txt 는 모든 사람이 가입할 수 있게 해줍니다.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>EpicCity 지도가 시작됩니다. 서버를 공유하기 전에 듣기 포트, 플레이어 제한 및 서버 이름을 검토하십시오.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>server-config.json 를 뭉친 서버 관리자 또는 서버 s --init-config 옵션으로 생성합니다. 시작하기 전에 구성을 검토하십시오. 디렉토리 서비스 자격증을 시작 논증에 넣지 마십시오.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Setup Instructions 의 설치 가이드를 따르고 숙소를 하기 전에 JsonData\ServerInfo.json 을 검토하십시오. Windows 빌딩에 대한 .NET 요구사항을 확인하세요.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini 검토 세션 이름, 이름 및 개인 암호를 Game.ini 에 저장하여 호스팅하기 전에 설정하십시오.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Legends of Aria Eternal 의 계정을 가지고 Steam 에 로그인하세요. 전용 서버 런처에서 셔드를 구성하세요. 발사기를 이용해 셔드를 시작시키고 멈추게 해</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>server.rp-example.cfg 또는 server.drift-example.cfg 을 server.cfg 로 복사하고 시작하기 전에 편집하십시오. 서버는 Steam 리레이를 사용합니다. 포트 전송이 필요하지 않습니다.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>제공된 DeathMatch 사전 설정은 DM-Mars 및 DedicatedServer2 구성 디렉토리를 사용합니다. 시작하기 전에 Steam 및 게임 포트를 검토하십시오.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>이 프로파일은 인터랙티브 모드가 필요합니다. 인터랙티브 모드로 DirectPlay 및 일회성 AllSrv 등록을 위해 README_SERVER.txt 을 따르십시오. 먼저 Allegiance Windows 서비스를 중지하세요. Synix 는 서비스를 설치하거나 관리하지 않습니다.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Mansion 에서 4v4 Hunt 미리 설정이 시작됩니다. 출시 옵션을 변경할 때 제공된 start_server.bat 에 대한 지역 및 게임 규칙을 검토하십시오.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>헤드리스 서버는 기본적으로 제공된 Dedicated Server.bat 에서 포트를 사용합니다. 호스팅 전에 서버 설정을 검토하십시오.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix 는 Windows 서버 실행 기능을 알파 다운로드에서 사용합니다. 서버 출력을 검토하고 호스팅 전에 필요한 백엔드 설정을 완료하십시오.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Operation Valor 의 계정을 가지고 Steam 에 로그인하세요. 제공된 설정을 통해 서버를 구성합니다. 플레이어가 연결을 허용하기 전에 선택한 게임 모드와 네트워크 설정을 검토하십시오.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini 검토 지원된 설정을 위해 Outerstellar_ServerOverrides_Help.txt 참조하십시오.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Over The Top: WWI 의 계정을 가지고 Steam 에 로그인하세요. 서버 파일에서 ServerInfo.ini 및 ServerConfiguration.ini 을 검토하십시오. 시작하기 전에 네트워크 설정을 설정하고 액세스하십시오.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Past Fate 의 계정을 가지고 Steam 에 로그인하세요. 호스팅 전에 전용 서버 설정 및 네트워크 구성을 검토하십시오. Windows 발사 명령은 Steam 서버 도구에서 나온다.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix 은 StartServer.bat 에서 지명된 Windows 바이너리를 발사합니다. 첫 번째 실행 후 RemSurvival\Saved\Config\WindowsServer 를 검토하십시오.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>먼저 퍼블리셔의 전용 서버 EpicOnlineServices 설정으로 Renown_Combat\Saved\Config\WindowsServer\Engine.ini 를 준비하세요. 그 가치관을 비밀로 유지하세요. 별도의 신호등과 RCON 포트를 확인하세요.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>x64 .NET 8 런타임을 설치하세요. config.json 에서 AutoStartWorldName 을 기존 세계로 설정하거나 AutoCreateAndLoadWorld 을 구성합니다. 세상을 바꾸기 전에 백업을 유지하세요.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix 는 헤드리스 서버를 시작합니다. 주소를 공유하기 전에 게임 설정을 검토하십시오.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>제공된 서버 런치를 사용하여 세션을 구성하고 서버를 시작하십시오. 발사기를 닫기 전에 세션을 중지하십시오.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>시작하기 전에 server.cfg 을 편집하세요. 서버 제한을 위해 Readme-Server.txt 및 게임 설정을 위해 ServerConfig 이하의 파일을 검토하십시오.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>호스팅하기 전에 SERVER_HOSTING_AGREEMENT.txt 을 읽어보세요. 전용 서버는 기본 게임 Steam ID를 시작하면 사용합니다.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix 는 dedicated_server.exe 을 바로 시작합니다. 연결 세부사항을 공유하기 전에 서버 콘솔 및 게임 설정을 검토하십시오.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>서버는 커뮤니티 모드에서 시작됩니다. 당신이 실행할 예정인 세션에 game_server_config JSON 파일들을 Bin.Release.Dedicated 에서 검토하십시오.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>서버 구성을 검토하고 첫 시작 후 위치를 저장합니다. 설치 디렉토리 밖의 경우 외부 저장 데이터를 별도로 백업하십시오.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>호스팅하기 전에 포함된 serverconfig.txt 을 검토하십시오. 게임, 파일 전송 및 그 파일의 Steam 쿼리 포트를 확인하십시오.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>첫 시작은 Configs\WorldConfig.ini 을 만듭니다. 초기화가 끝나고 서버를 중지하고 호스팅 전에 파일을 편집하십시오.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Starbound 의 계정을 가지고 Steam 에 로그인하세요. 한 번 시작해, 멈추고, storage\starbound_server.config 을 다시 검토해 서버를 공유하기 전에 액세스 제한 및 플레이어 계정을 설정하십시오.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste 는 첫 시작에서 기본 세계를 만듭니다. 서버 콘솔에서 연결된 인증서와 연결 링크를 사용하십시오. 로컬 사용자는 연결 암호를 시작 옵션에 포함하면 볼 수 있습니다.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>서버 모드와 게임 모드에서 launch.bat 명령어를 제공했습니다. 서버 창에서 두 개의 명령어를 모두 완료하십시오. 서버가 나오면 그 창을 닫아요</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Community-Server-Build 에서 options.ini 을 검토합니다. 제공된 서버는 TCP 포트 58778 에서 듣습니다. 연결 세부사항을 신뢰할 수 있는 플레이어만 공유하세요.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>시작하기 전에 settings.json 의 세계 설정을 검토하십시오. Synix 는 서버 이름, 비밀번호, 포트 또는 플레이어 제한을 변경할 때 설치된 세계 설정을 유지합니다.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>제공된 서버 도구를 사용하여 영역을 구성하십시오. 영역을 공유하기 전에 액세스 설정과 네트워크 요구 사항을 검토하십시오.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>한 번 시작해서 그만해 Saved\Config\WindowsServer\Game.ini 을 준비하기 위해 SNM2020\Content\Docs\Dedicated-Server-README.txt 을 따르십시오. 소유자 Steam ID를 설정하고 허용된 서버 이름을 사용하십시오.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>호스팅 전에 dedicated_server_config.json 에서 저장 슬롯과 지도를 선택하십시오. dedicated_server_attributes.txt 에서 백업 및 행성 설정을 검토하십시오.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>첫 시작 후 서버 설정 및 라우트를 검토하십시오. Steam 도구는 TheBus\Binaries\Win64 아래의 Windows 서버를 실행합니다.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>기본 시야는 LAN. server.cfg 을 처음 시작 후 검토하고 인터넷 플레이어를 허용하기 전에 암호를 설정하십시오.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows 발사기는 PowerShell 이 필요합니다. README.en.md 을 검토하고 호스팅하기 전에 환경을 구성하십시오. example.env 파일은 참고 자료일 뿐입니다.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix 는 Steam 서버와 로그 옵션으로 전용 서버를 시작합니다. 연결 세부사항을 위해 서버 로그를 확인하세요.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix 는 콘솔 모드에서 묶인 TTT 모드를 시작합니다. 호스팅 전에 ttt\server.cfg 및 지도 회전을 검토하십시오.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>호스팅하기 전에 README_server.txt 을 검토하세요. 조회 포트 = 게임 포트 + 1. 두 가지 모두 자유로울 수 있습니다.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Ultimate Poker 의 계정을 가지고 Steam 에 로그인하세요. UP Server 에서 테이블 및 액세스 설정을 구성하십시오. 플레이어를 초대하기 전에 그 창에서 연결 세부 사항을 확인하십시오.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>다시 시작하는 동안 동일한 저장 경로와 시나리오를 유지하십시오. 제공된 README 의 Steam 재분배 요구사항을 검토합니다. 게임 트래픽은 Steam 릴레이를 사용합니다.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>첫 발사 후 서버 로그 및 게임 설정을 검토하십시오. 게임 서버 파일에서 액세스 권한을 구성합니다.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>이 프로파일은 전용 서버 도구에서 실행 가능한 Windows Vengeance Reboot 을 사용합니다. 호스팅 전에 서버 설정을 검토하십시오.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>playlist.txt 을 편집하고 호스팅하기 전에 manual.txt 을 검토하십시오. 기본 Steam 발사 사전 설정으로 로봇이 활성화됩니다.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>설치된 serverprefs 파일을 검토하고 서버 콘솔에서 세계를 선택하십시오. 다음 시작을 위해 동일한 서버 선호도를 사용하십시오.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>제공된 WildOmissionServerConfigurator.exe 을 사용하여 Synix 에서 시작하기 전에 전용 서버를 구성합니다.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>전용 서버 창을 사용하여 세계를 선택하고 구성하십시오. 공유하기 전에 선택한 세계의 네트워크 설정을 확인하십시오.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>연결 세부사항을 공유하기 전에 Zector7Server 에서 제공하는 설정 및 액세스 옵션을 검토하십시오.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>이건 GoldSrc 판입니다. 시작하기 전에 zp\server.cfg 을 검토하고 zp\maps 에 설치된 지도를 사용하십시오.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json 검토 게임 및 Steam 쿼리 포트를 위해 다른 값을 사용하십시오.</value></data>
 </root>
 

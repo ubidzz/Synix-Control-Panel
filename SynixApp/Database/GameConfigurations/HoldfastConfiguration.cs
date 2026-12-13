@@ -37,7 +37,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			ManagedConfigurationInput.QueryPort |
 			ManagedConfigurationInput.Port;
 		public override string RelativePath =>
-			@"Holdfast NaW_Data\StreamingAssets\Config\serverConfig_Core.txt";
+			@"serverconfig_default.txt";
 		public override ConfigFormat Format => ConfigFormat.Space;
 		public override IReadOnlyList<ConfigurationBinding> Bindings => ManagedBindings;
 	}

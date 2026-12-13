@@ -1,4 +1,4 @@
-﻿// ============================================================================
+// ============================================================================
 // PROJECT: Synix Game Server Control Panel
 // AUTHOR: Jason Turner (ubidzz)
 // COPYRIGHT: © 2026 All Rights Reserved.
@@ -245,5 +245,17 @@ namespace Synix_Control_Panel.Properties {
                 this["UiLanguage"] = value;
             }
         }
+
+    [global::System.Configuration.UserScopedSetting, global::System.Configuration.DefaultSettingValue("False")]
+    public bool HologramAlwaysOnTop { get => (bool)this[nameof(HologramAlwaysOnTop)]; set => this[nameof(HologramAlwaysOnTop)] = value; }
+    [global::System.Configuration.UserScopedSetting, global::System.Configuration.DefaultSettingValue("False")]
+    public bool HologramReducedMotion { get => (bool)this[nameof(HologramReducedMotion)]; set => this[nameof(HologramReducedMotion)] = value; }
+    [global::System.Configuration.UserScopedSetting, global::System.Configuration.DefaultSettingValue("False")]
+    public bool HologramDarkBackground { get => (bool)this[nameof(HologramDarkBackground)]; set => this[nameof(HologramDarkBackground)] = value; }
+    // Screen coordinates are stored in physical pixels, separately from scene DIPs.
+    [global::System.Configuration.UserScopedSetting, global::System.Configuration.DefaultSettingValue("")]
+    public string HologramPosition { get => (string)this[nameof(HologramPosition)]; set => this[nameof(HologramPosition)] = value; }
+    [global::System.Configuration.UserScopedSetting, global::System.Configuration.DefaultSettingValue("Folders")]
+    public string HologramObjectStyle { get => (string)this[nameof(HologramObjectStyle)]; set => this[nameof(HologramObjectStyle)] = value; }
     }
 }

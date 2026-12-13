@@ -24,6 +24,11 @@ namespace Synix_Control_Panel.SynixEngine
 {
 	public partial class Core
 	{
+		private static readonly TimeSpan StartupVerificationLimit = TimeSpan.FromMinutes(2);
+
+		internal static bool StartupLimitReached(DateTime? started, DateTime now) =>
+			started.HasValue && now - started.Value >= StartupVerificationLimit;
+
 		private static readonly HttpClient _probeHttpClient = new(new SocketsHttpHandler
 		{
 			AllowAutoRedirect = false
@@ -53,6 +58,7 @@ namespace Synix_Control_Panel.SynixEngine
 
 		public async Task<bool> TestServerConnectivity(string ip, int port, int timeoutMs = 2500)
 		{
+			if (port is <= 0 or > 65535) return false;
 			using var udpClient = new UdpClient();
 			try
 			{
@@ -121,26 +127,26 @@ namespace Synix_Control_Panel.SynixEngine
 
 		public async Task<bool> ExecuteDynamicProbes(GameServer server, string ip)
 		{
+			if (!await ProbeAddressAsync(server, ip, manualCheck: true)) return false;
+			RecordSuccessfulProbe(server, server.Status == StatusManager.GetStatus(ServerState.Starting));
+			return true;
+		}
+
+		// The watchdog accepts a probe result only while the same launch is still active.
+		private async Task<bool> ProbeAddressAsync(GameServer server, string ip, bool manualCheck = false)
+		{
 			using var historyScope = ServerDiagnosticScope.Begin(server);
 			GameInfo? gameData = GameDatabase.GetGame(server.Game);
 			ServerProbeProtocol probeProtocol = GameDatabase.GetProbeProtocol(gameData);
 			bool supportsA2S = probeProtocol == ServerProbeProtocol.A2S;
 			bool isLocalAddress = await IsLocalAddressAsync(ip);
 
-			if (isLocalAddress &&
-				!string.IsNullOrWhiteSpace(gameData?.LaunchBehavior.ReadyLogText) &&
-				GameLogDiscovery.ContainsCurrentStartupText(
-					server,
-					gameData.LaunchBehavior.ReadyLogText))
-			{
-				LogLocalized("Probe.Activity.LogReadiness", arguments: [server.Game]);
-				return RecordSuccessfulProbe(server);
-			}
+			if (isLocalAddress && HasReadyLog(server, gameData)) return true;
 
 			if (supportsA2S && await TestServerConnectivity(ip, server.QueryPort))
 			{
 				LogLocalized("Probe.Activity.A2S", arguments: [server.Game, server.QueryPort]);
-				return RecordSuccessfulProbe(server);
+				return true;
 			}
 
 			if (!supportsA2S)
@@ -149,12 +155,12 @@ namespace Synix_Control_Panel.SynixEngine
 				{
 					case ServerProbeProtocol.RestApi:
 						if (await TestRestApiConnectivity(server, ip, gameData?.ProbePath))
-							return RecordSuccessfulProbe(server);
+							return true;
 						break;
 
 					case ServerProbeProtocol.EpicOnlineServices:
 						if (await TestEOSWebAPI(server, ip))
-							return RecordSuccessfulProbe(server);
+							return true;
 						break;
 				}
 			}
@@ -163,7 +169,7 @@ namespace Synix_Control_Panel.SynixEngine
 				await TestTcpConnectivity(ip, server.Port))
 			{
 				LogLocalized("Probe.Activity.Tcp", arguments: [server.Game, server.Port]);
-				return RecordSuccessfulProbe(server);
+				return true;
 			}
 
 			if (probeProtocol != ServerProbeProtocol.RestApi &&
@@ -171,49 +177,56 @@ namespace Synix_Control_Panel.SynixEngine
 				await TestTcpConnectivity(ip, server.QueryPort))
 			{
 				LogLocalized("Probe.Activity.Tcp", arguments: [server.Game, server.QueryPort]);
-				return RecordSuccessfulProbe(server);
+				return true;
 			}
 
 			if (supportsA2S && await TestServerConnectivity(ip, server.Port))
 			{
 				LogLocalized("Probe.Activity.Udp", arguments: [server.Game, server.Port]);
-				return RecordSuccessfulProbe(server);
+				return true;
 			}
 
-			if (server.StartTime.HasValue &&
-				(DateTime.Now - server.StartTime.Value).TotalSeconds >= 120 &&
-				isLocalAddress)
-			{
-				if (IsPortInUseLocally(server.Port))
-				{
-					LogLocalized("Probe.Activity.GamePortBinding", arguments: [server.Game, server.Port]);
-					return RecordSuccessfulProbe(server);
-				}
+			// The watchdog handles its own deadline independently of outstanding network requests.
+			if (!manualCheck || !isLocalAddress || !StartupLimitReached(server.StartTime, DateTime.Now))
+				return false;
 
-				if (IsPortInUseLocally(server.QueryPort))
-				{
-					LogLocalized("Probe.Activity.QueryPortBinding", arguments: [server.Game, server.QueryPort]);
-					return RecordSuccessfulProbe(server);
-				}
+			if (HasLocalPortBinding(server)) return true;
+			if (probeProtocol != ServerProbeProtocol.EpicOnlineServices ||
+				!Servers.ReconcileActiveServerProcesses(server))
+				return false;
 
-				if (probeProtocol == ServerProbeProtocol.EpicOnlineServices &&
-					Servers.ReconcileActiveServerProcesses(server))
-				{
-					LogLocalized("Probe.Activity.EosProcess", arguments: [server.Game]);
-					return RecordSuccessfulProbe(server);
-				}
-			}
-
-			return false;
+			LogLocalized("Probe.Activity.EosProcess", arguments: [server.Game]);
+			return true;
 		}
 
-		private static bool RecordSuccessfulProbe(GameServer server)
+		private bool HasReadyLog(GameServer server, GameInfo? game)
+		{
+			if (string.IsNullOrWhiteSpace(game?.LaunchBehavior.ReadyLogText) ||
+				!GameLogDiscovery.ContainsCurrentStartupText(server, game.LaunchBehavior.ReadyLogText))
+				return false;
+
+			LogLocalized("Probe.Activity.LogReadiness", arguments: [server.Game]);
+			return true;
+		}
+
+		private bool HasLocalPortBinding(GameServer server)
+		{
+			if (server.Port > 0 && IsPortInUseLocally(server.Port))
+			{
+				LogLocalized("Probe.Activity.GamePortBinding", arguments: [server.Game, server.Port]);
+				return true;
+			}
+
+			if (server.QueryPort <= 0 || !IsPortInUseLocally(server.QueryPort)) return false;
+			LogLocalized("Probe.Activity.QueryPortBinding", arguments: [server.Game, server.QueryPort]);
+			return true;
+		}
+
+		private static void RecordSuccessfulProbe(GameServer server, bool duringStartup)
 		{
 			RecordGameVerification(server.Game, GameVerificationKind.Monitoring);
-			if (server.Status == StatusManager.GetStatus(ServerState.Starting))
+			if (duringStartup)
 				RecordGameVerification(server.Game, GameVerificationKind.Start);
-
-			return true;
 		}
 
 		public async Task<bool> TestRestApiConnectivity(
@@ -260,6 +273,7 @@ namespace Synix_Control_Panel.SynixEngine
 
 		public async Task<bool> TestTcpConnectivity(string ip, int port, int timeoutMs = 2000)
 		{
+			if (port is <= 0 or > 65535) return false;
 			try
 			{
 				if (!IPAddress.TryParse(ip, out IPAddress? address))

@@ -33,7 +33,7 @@ public sealed class DynamicGameDefinitionTests
 		Assert.True(beamMp.IsEmbeddedDefinition);
 		Assert.Equal("3809400", starRupture.AppID);
 		Assert.Equal(ServerProbeProtocol.Tcp, beamMp.ProbeProtocol);
-		Assert.Equal(220, games.Count);
+		Assert.Equal(300, games.Count);
 		Assert.Equal(games.Count, TrustedGameDefinitionCatalog.Packages.Count);
 		Assert.All(games, game => Assert.True(game.IsEmbeddedDefinition));
 		Assert.All(games, game => Assert.True(game.CatalogOrder >= 0));
@@ -87,7 +87,7 @@ public sealed class DynamicGameDefinitionTests
 	[InlineData("Reign of Kings", "Server.exe", 2)]
 	[InlineData("Return to Moria", "MoriaServer.exe", 2)]
 	[InlineData("rFactor 2", "Bin64\\rFactor2 Dedicated.exe", 2)]
-	[InlineData("Squad", "SquadServer.exe", 2)]
+	[InlineData("Squad", "SquadGameServer.exe", 3)]
 	[InlineData("The Front", "ProjectWar\\Binaries\\Win64\\TheFrontServer.exe", 2)]
 	[InlineData("The Isle", "TheIsleServer.exe", 2)]
 	public void OfficialWindowsServerLaunchTargetsRemainIntact(
@@ -899,9 +899,9 @@ public sealed class DynamicGameDefinitionTests
 			GameDefinitionValidator.ValidateSourceDirectory(projectDirectory!);
 
 		Assert.True(report.IsValid, report.ToPlainText());
-		Assert.Equal(220, report.DefinitionCount);
+		Assert.Equal(300, report.DefinitionCount);
 		Assert.True(report.TemplateCount >= 4);
-		Assert.Equal(61, report.PostInstallActionCount);
+		Assert.Equal(63, report.PostInstallActionCount);
 		Assert.True(report.ManagedSettingBindingCount >= 8);
 		Assert.True(
 			report.DefinitionTestCount >= report.DefinitionCount + 4);

@@ -21,7 +21,7 @@ internal static class SecretRedactor
 	internal const string Removed = "[secret removed]";
 	internal const string Omitted = "[Content omitted because the privacy check could not finish safely.]";
 	private const int MaximumTextLength = 256 * 1024;
-	private const string Key = @"(?:[a-z][a-z0-9_-]*\.)*(?:(?:server|admin|rcon|user|authentication|access|refresh)[._ -]?)?(?:password|passwd|pwd|token|secret|api[._-]?key|webhook(?:url)?|authorization)";
+	private const string Key = @"(?:[a-z][a-z0-9_-]*\.)*(?:(?:server|admin|rcon|user|authentication|access|refresh)[._ -]?)?(?:password|passwd|pwd|token|secret|api[._-]?key|lobby[._ -]?key|webhook(?:url)?|authorization)";
 	private const string Value = """
 		(?:(?:Bearer|Basic)[ \t]+(?:\[secret removed\]|\S+)|\[secret removed\]|\[Discord webhook removed\]|"(?:\\[^\r\n]|[^"\\\r\n])*(?:"|(?=\r?\n|$))|'(?:\\[^\r\n]|[^'\\\r\n])*(?:'|(?=\r?\n|$))|[^\s,;&\r\n]+)
 		""";

@@ -47,6 +47,7 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 
 			string missingFiles = string.Join(", ", result.MissingFiles);
+			string instructions = GetLaunchFileInstructions(game);
 			string destinations = string.Join(
 				Environment.NewLine,
 				result.MissingFiles.Select(relativeFile =>
@@ -55,7 +56,7 @@ namespace Synix_Control_Panel.SynixEngine
 				"RequiredFiles.Message",
 				server.Game,
 				missingFiles,
-				LocalizationManager.TranslateRuntimeText(game.LaunchFileSetupInstructions),
+				instructions,
 				destinations);
 
 			LogLocalized(
@@ -63,7 +64,7 @@ namespace Synix_Control_Panel.SynixEngine
 				Color.Orange,
 				true,
 				missingFiles,
-				LocalizationManager.TranslateRuntimeText(game.LaunchFileSetupInstructions));
+				instructions);
 			server.Status = StatusManager.GetStatus(ServerState.Stopped);
 			FileHandler.SaveServers();
 			UpdateGridStatus();
@@ -139,13 +140,29 @@ namespace Synix_Control_Panel.SynixEngine
 				}
 			}
 
-			string[] missingFiles = game.RequiredLaunchFiles
-				.Where(relativeFile =>
-					!TryResolveInside(server.InstallPath, relativeFile, out string destination) ||
-					!File.Exists(destination))
-				.ToArray();
+			return new RequiredLaunchFileResult(copiedFiles, GetMissingLaunchFiles(server, game));
+		}
 
-			return new RequiredLaunchFileResult(copiedFiles, missingFiles);
+		internal static string GetLaunchFileInstructions(GameInfo game)
+		{
+			if (!game.RequiresSharedSteamContent)
+				return LocalizationManager.TranslateRuntimeText(game.LaunchFileSetupInstructions);
+
+			return LocalizationManager.Get("Validator.GameFilesMissing") + " " +
+				LocalizationManager.Get("Installer.SteamError.AccountRequired") +
+				" https://store.steampowered.com/app/225600/";
+		}
+
+		internal static string[] GetMissingLaunchFiles(GameServer server, GameInfo game)
+		{
+			return game.RequiredLaunchFiles.Where(relativeFile =>
+			{
+				if (!TryResolveInside(server.InstallPath, relativeFile, out string destination))
+					return true;
+
+				var file = new FileInfo(destination);
+				return !file.Exists || (game.RequiresSharedSteamContent && file.Length == 0);
+			}).ToArray();
 		}
 
 		private static IEnumerable<string> FindExternalDataFolders(string folderName)

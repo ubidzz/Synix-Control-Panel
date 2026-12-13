@@ -33,6 +33,7 @@ public sealed class SecretRedactorTests
 			"access_token: SecretAlphaSecretBeta",
 			"refresh-token=SecretAlphaSecretBeta",
 			"--api-key SecretAlphaSecretBeta",
+			" Lobby Key: DS-SecretAlphaSecretBeta ",
 			"-userToken=\"SecretAlpha SecretBeta\"",
 			"Authorization: Bearer SecretAlphaSecretBeta",
 			"Proxy-Authorization: Basic SecretAlphaSecretBeta",

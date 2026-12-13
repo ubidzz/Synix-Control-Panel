@@ -21,6 +21,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 		private static readonly int[] SupportedWorldSizes = [6144, 8192, 10240];
 		private static readonly Lazy<string> DefaultTemplate =
 			new(LoadDefaultTemplate, LazyThreadSafetyMode.ExecutionAndPublication);
+		internal static string BuiltInTemplate => DefaultTemplate.Value;
 
 		private static readonly ConfigurationBinding[] ManagedBindings =
 		[

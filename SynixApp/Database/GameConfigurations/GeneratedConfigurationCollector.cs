@@ -88,7 +88,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 		internal static GeneratedConfigurationCaptureResult CollectServer(
 			GameServer server,
 			string? destinationRoot = null,
-			bool includeAllGeneratedFiles = false)
+			bool includeAllGeneratedFiles = false,
+			bool skipManagedFiles = false)
 		{
 			ArgumentNullException.ThrowIfNull(server);
 
@@ -118,7 +119,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			{
 				candidates = GetCandidateFiles(
 					server,
-					includeAllGeneratedFiles);
+					includeAllGeneratedFiles,
+					skipManagedFiles);
 			}
 			catch (Exception exception)
 			{
@@ -157,6 +159,10 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 								"GeneratedConfig.Error.OutsideInstall"));
 					}
 
+					string capturedText = CreateRedactedTemplate(sourcePath, format);
+					if (string.IsNullOrWhiteSpace(capturedText))
+						continue;
+
 					string destinationFileName = GetFlatDestinationFileName(
 						sourcePath,
 						usedFileNames);
@@ -165,7 +171,6 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 						gameFolder,
 						destinationFileName));
 					EnsureInsideDestination(captureRoot, destinationPath);
-					string capturedText = CreateRedactedTemplate(sourcePath, format);
 					string? destinationDirectory = Path.GetDirectoryName(destinationPath);
 					if (string.IsNullOrWhiteSpace(destinationDirectory))
 					{
@@ -205,7 +210,8 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 
 		private static IReadOnlyList<(string Path, ConfigFormat Format)> GetCandidateFiles(
 			GameServer server,
-			bool discoverAdditionalGeneratedFiles)
+			bool discoverAdditionalGeneratedFiles,
+			bool skipManagedFiles)
 		{
 			Dictionary<string, ConfigFormat> files =
 				new(StringComparer.OrdinalIgnoreCase);
@@ -227,16 +233,21 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 				files[ResolveDatabasePath(server, game.RelativeConfigPath)] = game.Format;
 			}
 
+			// Exclude known managed paths from discovery too, even if the filename matches.
+			var candidates = skipManagedFiles
+				? new Dictionary<string, ConfigFormat>(StringComparer.OrdinalIgnoreCase)
+				: files;
 			if (discoverAdditionalGeneratedFiles)
 			{
 				foreach ((string path, ConfigFormat format) in
 					DiscoverGeneratedConfigurationFiles(server.InstallPath))
 				{
-					files.TryAdd(path, format);
+					if (!files.ContainsKey(path))
+						candidates.TryAdd(path, format);
 				}
 			}
 
-			return files
+			return candidates
 				.Select(file => (file.Key, file.Value))
 				.ToArray();
 		}
@@ -245,48 +256,68 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 			DiscoverGeneratedConfigurationFiles(string installPath)
 		{
 			string installRoot = Path.GetFullPath(installPath);
-			List<string> savedConfigRoots = [];
-			AddSavedConfigRoot(installRoot, savedConfigRoots);
-
-			foreach (string topLevelDirectory in Directory.EnumerateDirectories(installRoot))
+			EnumerationOptions shallow = new() { AttributesToSkip = FileAttributes.ReparsePoint };
+			EnumerationOptions recursive = new() { AttributesToSkip = FileAttributes.ReparsePoint, RecurseSubdirectories = true };
+			foreach (string parent in Directory.EnumerateDirectories(installRoot, "*", shallow).Prepend(installRoot))
 			{
-				AddSavedConfigRoot(topLevelDirectory, savedConfigRoots);
-			}
+				if (IsExcludedGeneratedConfigurationPath(installRoot, parent))
+					continue;
 
-			foreach (string configRoot in savedConfigRoots.Distinct(
-				StringComparer.OrdinalIgnoreCase))
-			{
-				foreach (string path in Directory.EnumerateFiles(
-					configRoot,
-					"*",
-					SearchOption.AllDirectories))
+				// Source uses <game>/cfg/server_*.cfg. Some Unreal servers also write
+				// a separate <game>/Saved/<game>Server.json outside Saved/Config.
+				string saved = Path.Combine(parent, "Saved");
+				foreach (string directory in new[] { parent, saved, Path.Combine(parent, "cfg"), Path.Combine(parent, "config") })
 				{
-					if (IsExcludedGeneratedConfigurationPath(configRoot, path) ||
-						!ConfigHandler.TryGetFormatFromPath(path, out ConfigFormat format))
-					{
+					if (!IsPlainDirectory(directory))
 						continue;
+					foreach (string path in Directory.EnumerateFiles(directory, "*server*", shallow))
+					{
+						if (IsServerSettingsFile(path) && ConfigHandler.TryGetFormatFromPath(path, out ConfigFormat format))
+							yield return (path, format);
 					}
+				}
 
-					yield return (path, format);
+				string configRoot = Path.Combine(saved, "Config");
+				if (!IsPlainDirectory(saved) || !IsPlainDirectory(configRoot))
+					continue;
+				foreach (string path in Directory.EnumerateFiles(configRoot, "*", recursive))
+				{
+					if (!IsExcludedGeneratedConfigurationPath(configRoot, path) &&
+						ConfigHandler.TryGetFormatFromPath(path, out ConfigFormat format))
+						yield return (path, format);
 				}
 			}
 		}
 
-		private static void AddSavedConfigRoot(
-			string parentPath,
-			ICollection<string> roots)
+		private static bool IsPlainDirectory(string path) =>
+			Directory.Exists(path) && (File.GetAttributes(path) & FileAttributes.ReparsePoint) == 0;
+
+		private static bool IsServerSettingsFile(string path)
 		{
-			string candidate = Path.Combine(parentPath, "Saved", "Config");
-			if (Directory.Exists(candidate))
-			{
-				roots.Add(candidate);
-			}
+			string name = Path.GetFileNameWithoutExtension(path);
+			if (name.Equals("listenserver", StringComparison.OrdinalIgnoreCase))
+				return false;
+			return (name.StartsWith("PCServer-", StringComparison.OrdinalIgnoreCase) &&
+				 path.EndsWith(".ini", StringComparison.OrdinalIgnoreCase)) ||
+				name.EndsWith("server", StringComparison.OrdinalIgnoreCase) ||
+				name.EndsWith("serverconfig", StringComparison.OrdinalIgnoreCase) ||
+				name.EndsWith("serversettings", StringComparison.OrdinalIgnoreCase) ||
+				(name.StartsWith("server_", StringComparison.OrdinalIgnoreCase) &&
+				 path.EndsWith(".cfg", StringComparison.OrdinalIgnoreCase));
 		}
+
+		internal static bool IsMetadataOrHistory(string fileName) =>
+			fileName.ToLowerInvariant() is "consolehistory.ini" or "debugconsole.ini"
+				or "manifest.ini" or "windowsserver_manifest.ini";
 
 		private static bool IsExcludedGeneratedConfigurationPath(
 			string configRoot,
 			string path)
 		{
+			// Unreal writes command history and build metadata alongside its INI settings.
+			if (IsMetadataOrHistory(Path.GetFileName(path)))
+				return true;
+
 			string relativePath = Path.GetRelativePath(configRoot, path);
 			string[] parts = relativePath.Split(
 				[Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar],
@@ -337,14 +368,55 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 					LocalizationManager.Get("GeneratedConfig.Error.BinaryFile"));
 			}
 
-			List<ConfigLine> values = ConfigHandler.LoadConfig(sourcePath, format);
-			foreach (ConfigLine value in values.Where(value =>
-				value.Type == ConfigValueType.Secret))
+			// Work on one snapshot so the values being redacted and written always match.
+			string text = ConfigurationTextSnapshot.Read(sourcePath).Text;
+			if (string.IsNullOrWhiteSpace(text))
+				return string.Empty;
+			if (sourcePath.EndsWith(".cfg", StringComparison.OrdinalIgnoreCase))
 			{
-				value.Value = GetSecretPlaceholder(value);
+				// Both key=value and Source-style commands use the same extension.
+				text = RedactValues(text, ConfigFormat.Space);
+				return RedactValues(text, ConfigFormat.StandardINI);
 			}
+			return RedactValues(text, format);
+		}
 
-			return ConfigHandler.CreatePreview(sourcePath, values, format);
+		private static string RedactValues(string text, ConfigFormat format)
+		{
+			List<ConfigLine> values = ConfigHandler.LoadConfigText(text, format);
+			foreach (ConfigLine value in values)
+			{
+				// Creativerse rewrites this identifier as a JSON number on first start.
+				if (format == ConfigFormat.JSON && value.Key.Equals("WorldOwnerSteamId", StringComparison.OrdinalIgnoreCase))
+				{
+					value.Value = "0";
+					continue;
+				}
+				// Installation identities and world access codes belong only to the original host.
+				if (value.Key.ToLowerInvariant() is "server_private_guid" or "server_public_guid" or
+					"serverguid" or "ownerguid" or "sharecode" or "worldkey" or "templatekey" or "passport" or
+					"encryptedproductkey")
+				{
+					value.Value = value.Type switch
+					{
+						ConfigValueType.Number => "0",
+						ConfigValueType.Boolean => "False",
+						_ => string.Empty
+					};
+					continue;
+				}
+				if (format == ConfigFormat.Space && value.Key.Contains('='))
+					continue;
+				if (value.Type == ConfigValueType.Secret ||
+					value.Key.ToLowerInvariant() is "appkey" or "appcertificate" or "privatekey" or "sv_setsteamaccount")
+				{
+					// A space-delimited pass can also see INI lines such as "password = value".
+					// Keep their separator and always redact quoted values starting with '='.
+					string prefix = format == ConfigFormat.Space && value.Value.StartsWith('=') ? "= " : "";
+					value.Value = prefix + GetSecretPlaceholder(value);
+				}
+			}
+			return ConfigHandler.BuildUpdatedText(text, values, format);
 		}
 
 		private static string GetSecretPlaceholder(ConfigLine value)

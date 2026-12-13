@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "renown",
+  "catalogOrder": 293,
+  "game": "Renown",
+  "aliases": [],
+  "appId": "1512690",
+  "requiresSteamLogin": false,
+  "executable": "Renown_CombatServer.exe",
+  "downloadUrl": "",
+  "arguments": "-stat -log -newconsole -PORT={port} -QUERYPORT={query} \"-ENGINEINI={InstallPath}\\Renown_Combat\\Saved\\Config\\WindowsServer\\Engine.ini\"",
+  "rconSyntax": "",
+  "port": 7777,
+  "queryPort": 27015,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "LaunchArgumentsOnly",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [
+    "Renown_Combat\\Saved\\Config\\WindowsServer\\Engine.ini"
+  ],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "Prepare Renown_Combat\\Saved\\Config\\WindowsServer\\Engine.ini with the publisher’s dedicated server EpicOnlineServices settings first. Keep those values private. Check the separate beacon and RCON ports.",
+  "needsConfigWarning": true,
+  "warningMessage": "Prepare Renown_Combat\\Saved\\Config\\WindowsServer\\Engine.ini with the publisher’s dedicated server EpicOnlineServices settings first. Keep those values private. Check the separate beacon and RCON ports.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "allowLaunchFileExport": false
+  }
+}

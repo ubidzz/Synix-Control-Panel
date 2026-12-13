@@ -5,6 +5,7 @@
 		<RootNamespace>Synix_Control_Panel</RootNamespace>
 		<Nullable>enable</Nullable>
 		<UseWindowsForms>true</UseWindowsForms>
+		<UseWPF>true</UseWPF>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<ApplicationIcon>Images\Synix_logo_Icon.ico</ApplicationIcon>
 		<AssemblyName>Synix Control Panel</AssemblyName>
@@ -15,7 +16,7 @@
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/ubidzz/Synix-Control-Panel</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
-		<Version>1.0.27</Version>
+		<Version>1.0.28</Version>
 		<AssemblyVersion>$(Version).0</AssemblyVersion>
 		<FileVersion>$(Version).0</FileVersion>
 		<InformationalVersion>$(Version)</InformationalVersion>
@@ -27,6 +28,8 @@
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<PublishSingleFile>true</PublishSingleFile>
+		<!-- WPF's mixed-mode DirectWriteForwarder must load from disk. Keep the MSI/portable payload one EXE. -->
+		<IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
 		<PublishReadyToRun>false</PublishReadyToRun>
 		<DebugType Condition="'$(Configuration)' != 'Debug'">none</DebugType>
 		<DebugSymbols Condition="'$(Configuration)' != 'Debug'">false</DebugSymbols>
@@ -36,6 +39,11 @@
 		<!-- MSI build files appear and disappear during publishing; they are not app project items. -->
 		<DefaultItemExcludes>$(DefaultItemExcludes);Packaging\MSI\bin\**;Packaging\MSI\obj\**</DefaultItemExcludes>
 	</PropertyGroup>
+	<ItemGroup>
+	  <!-- WPF removes these SDK implicit imports; retain the existing WinForms imports. -->
+	  <Using Include="System.IO" />
+	  <Using Include="System.Net.Http" />
+	</ItemGroup>
 	<ItemGroup>
 	  <Compile Remove="SynixApp\**" />
 	  <Compile Remove="Tests\**" />
@@ -55,6 +63,7 @@
 	  <EmbeddedResource Include="SynixEngine\version.txt" />
 	  <EmbeddedResource Include="Database\GameDefinitions\**\*.game.json" />
 	  <EmbeddedResource Include="Database\GameDefinitions\**\Templates\**\*" />
+	  <EmbeddedResource Include="Database\GameDefinitions\**\Defaults\*" />
 	  <EmbeddedResource Update="Database\GameDefinitions\7-days-to-die\Templates\serverconfig.xml">
 	    <LogicalName>Synix.GameDefinitions.SevenDaysToDie.serverconfig.xml</LogicalName>
 	  </EmbeddedResource>
@@ -299,6 +308,7 @@
 			<_SynixMsiBuildOutput>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', 'Packaging', 'MSI', 'bin', 'Release', 'en-US', 'SynixSetup.msi'))</_SynixMsiBuildOutput>
 			<_SynixMsiOutput>$([System.IO.Path]::Combine('$(PublishDir)', 'SynixSetup.msi'))</_SynixMsiOutput>
 			<_SynixTestsProject>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', 'Tests', 'Synix.Tests.csproj'))</_SynixTestsProject>
+			<_SynixTestResults>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', 'Tests', 'TestResults', 'Publish'))</_SynixTestResults>
 			<_SynixDotNetHost Condition="'$(DotNetHostPath)' != ''">$(DotNetHostPath)</_SynixDotNetHost>
 			<_SynixDotNetHost Condition="'$(_SynixDotNetHost)' == '' and '$(ProgramW6432)' != ''">$([System.IO.Path]::Combine('$(ProgramW6432)', 'dotnet', 'dotnet.exe'))</_SynixDotNetHost>
 			<_SynixDotNetHost Condition="'$(_SynixDotNetHost)' == ''">$([System.IO.Path]::Combine('$(ProgramFiles)', 'dotnet', 'dotnet.exe'))</_SynixDotNetHost>
@@ -316,7 +326,8 @@
 		<Message Text="Building the Synix automated tests before packaging..." Importance="high" />
 		<Exec Command="&quot;$(_SynixDotNetHost)&quot; build &quot;$(_SynixTestsProject)&quot; --configuration Release --nologo" WorkingDirectory="$(MSBuildProjectDirectory)" />
 		<Message Text="Running the complete Synix automated test suite before packaging..." Importance="high" />
-		<Exec Command="&quot;$(_SynixDotNetHost)&quot; test &quot;$(_SynixTestsProject)&quot; --configuration Release --no-build --logger &quot;console;verbosity=minimal&quot;" WorkingDirectory="$(MSBuildProjectDirectory)" />
+		<Message Text="Publish test reports are saved in $(_SynixTestResults)." Importance="high" />
+		<Exec Command="&quot;$(_SynixDotNetHost)&quot; test &quot;$(_SynixTestsProject)&quot; --configuration Release --no-build --logger &quot;console;verbosity=minimal&quot; --logger trx --results-directory &quot;$(_SynixTestResults)&quot;" WorkingDirectory="$(MSBuildProjectDirectory)" />
 		<PropertyGroup>
 			<_SynixAutomatedTestsUtc>$([System.DateTime]::UtcNow.ToString('O'))</_SynixAutomatedTestsUtc>
 		</PropertyGroup>

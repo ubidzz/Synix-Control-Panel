@@ -25,6 +25,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 	internal abstract class TemplateConfigurationDefinition : ConfigurationDefinition
 	{
 		protected abstract IReadOnlyList<ConfigurationTemplate> Templates { get; }
+		internal IReadOnlyList<ConfigurationTemplate> BuiltInTemplates => Templates;
 		public override bool SupportsFullReset => true;
 		public override ConfigFormat Format =>
 			GameDatabase.GetGame(GameName)?.Format ?? ConfigFormat.StandardINI;
@@ -372,7 +373,7 @@ namespace Synix_Control_Panel.SynixApp.Database.GameConfigurations
 				RegexOptions.CultureInvariant | RegexOptions.NonBacktracking);
 		}
 
-		private (bool Changed, IReadOnlyList<string> Missing) UpdateManagedValues(
+		protected virtual (bool Changed, IReadOnlyList<string> Missing) UpdateManagedValues(
 			string path,
 			string template,
 			string expandedTemplate,

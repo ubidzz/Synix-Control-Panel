@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "scp-5k",
   "catalogOrder": 109,
   "game": "SCP: 5K",
   "aliases": [],
   "appId": "884110",
   "requiresSteamLogin": false,
-  "executable": "Pandemic\\Binaries\\Win64\\PandemicServer-Win64-Shipping.exe",
+  "executable": "WindowsServer\\PandemicServer.exe",
   "downloadUrl": "",
   "arguments": "-log -port={port} -queryport={query} -SteamAppId={steamAppID}",
   "rconSyntax": "",
@@ -37,7 +37,7 @@
   "postInstallActions": [
     {
       "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "Pandemic\\Binaries\\Win64"
+      "targetDirectory": "WindowsServer\\Pandemic\\Binaries\\Win64"
     }
   ]
 }

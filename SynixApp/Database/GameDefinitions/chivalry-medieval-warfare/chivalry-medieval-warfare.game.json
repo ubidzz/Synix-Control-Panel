@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "chivalry-medieval-warfare",
   "catalogOrder": 170,
   "game": "Chivalry: Medieval Warfare",
@@ -23,15 +23,15 @@
     "AOCLTS-Hillside_P"
   ],
   "gameModes": [],
-  "configFileCreation": "Unknown",
+  "configFileCreation": "GameGenerated",
   "relativeConfigPath": "UDKGame\\Config\\PCServer-UDKGame.ini",
   "format": "StandardINI",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
   "optionalLaunchFiles": [],
   "launchFileSetupInstructions": "",
-  "needsConfigWarning": true,
-  "warningMessage": "This game requires configuration before it can boot properly.",
+  "needsConfigWarning": false,
+  "warningMessage": "",
   "iconUrl": "",
   "isQueryable": true,
   "probeProtocol": "Auto",
@@ -44,5 +44,27 @@
       "type": "CopySteamRuntimeFiles",
       "targetDirectory": "UDKGame\\Binaries\\Win64"
     }
-  ]
+  ],
+  "configuration": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "managedInputs": [
+      "ServerName",
+      "MaxPlayers",
+      "Port",
+      "QueryPort"
+    ],
+    "templates": [
+      {
+        "revision": 1,
+        "relativePath": "UDKGame\\Config\\PCServer-UDKGame.ini",
+        "templateFile": "PCServer-UDKGame.ini"
+      },
+      {
+        "revision": 1,
+        "relativePath": "UDKGame\\Config\\PCServer-UDKEngine.ini",
+        "templateFile": "PCServer-UDKEngine.ini"
+      }
+    ]
+  }
 }

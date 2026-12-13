@@ -42,14 +42,26 @@ namespace Synix_Control_Panel.SynixEngine
 		private static readonly object _syncRoot = new();
 		private static WeakReference<Form>? _mainWindow;
 		private static Func<bool, Task>? _privacyModeUpdater;
+		private static IWin32Window? _compactDialogOwner;
 
 		public static event EventHandler<ApplicationLogEventArgs>? LogRequested;
 		public static event EventHandler? GridRefreshRequested;
 
 		public static bool IsAvailable => TryGetMainWindow(out _);
 
-		public static IWin32Window? DialogOwner =>
-			TryGetMainWindow(out Form window) ? window : null;
+		public static IWin32Window? DialogOwner
+		{
+			get
+			{
+				lock (_syncRoot)
+					return _compactDialogOwner ?? (TryGetMainWindow(out Form window) ? window : null);
+			}
+		}
+
+		internal static void SetCompactDialogOwner(IWin32Window? owner)
+		{
+			lock (_syncRoot) _compactDialogOwner = owner;
+		}
 
 		public static void RegisterMainWindow(
 			Form window,
@@ -72,6 +84,7 @@ namespace Synix_Control_Panel.SynixEngine
 					ReferenceEquals(current, window))
 				{
 					_mainWindow = null;
+					_compactDialogOwner = null;
 					_privacyModeUpdater = null;
 				}
 			}

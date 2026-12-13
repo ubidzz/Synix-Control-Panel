@@ -1,12 +1,34 @@
 # Steam dedicated-server download audit
 
-Reviewed: 2026-09-29. Scope: all 227 original built-in profiles and 217 distinct positive Steam AppIDs. The corrected catalog contains **220 profiles** (218 Steam-based and two non-Steam definitions).
+## December 12, 2026
 
-This is a download-metadata audit, not a claim that every game has been installed and played. SteamDB app identity was checked for each Steam entry, with public depot/branch contents inspected where available. Some pages expose incomplete or cached metadata. Steam login, ownership, discontinued services and runtime compatibility still require installation testing. Existing historical verification records have not been relabeled as current verification.
+The [catalog](../../../docs/Game-List.md) has **300 profiles**, including 298 SteamCMD profiles and two independent installers. Synix now uses Steam sign-in for 29 profiles. An account must have access to the requested server tool.
 
-The machine-readable [complete audit](steam-download-audit.json) records every original profile, old/current ID, decision and evidence links. Regression tests require an audit entry for every active profile and check that removed IDs do not reappear accidentally.
+The first pass repaired 19 existing profiles. Windows depot file lists identified 17 launcher changes. These include CryoFall's .NET entry point and Out of Reach's Java launcher. Anonymous access failed for [Assetto Corsa Competizione](https://steamdb.info/sub/245453/apps/) and [Serious Sam HD: The Second Encounter](https://steamdb.info/app/41015/subs/). Both now use the Steam sign-in flow.
 
-## Corrected downloads and selectors
+| Batch | Catalog order | Profiles | Download route |
+| --- | --- | ---: | --- |
+| Recent releases and new server tools | 228–241 | 14 | 13 anonymous and Past Fate with Steam sign-in |
+| Additional owner packages | 242–249 | 8 | Steam sign-in |
+| Dedicated launch options and game settings | 250–267 | 18 | Anonymous |
+| Packaged launchers and server configuration | 268–287 | 20 | Anonymous |
+| Remaining Windows tools | 288–307 | 20 | Anonymous |
+
+The [download audit](steam-download-audit.json) records the Windows launch path and the reviewed manifest or Steam package for each addition. The 71 anonymous additions had readable Windows file lists. The other nine had a Windows launch entry and a Steam package containing the game and tool. Download access, first startup, saved settings and multiplayer connections still need live testing. Historical verification results are unchanged.
+
+### First-start considerations
+
+- Counter-Strike 2 and Brickadia use separate server tokens. Their SteamCMD downloads are anonymous. Synix masks tokens in previews and disables launch-file export for these profiles.
+- LIMP MODE and Kaironia require local settings before starting. Renown needs the publisher's service settings in its local Engine.ini. Synix does not distribute those values.
+- Assetto Corsa EVO, Legends of Aria Eternal and SCP: Containment Breach 2 open their dedicated launchers. Start and stop the session there.
+- Deadswitch 3 needs Node.js. Its supplied script installs npm dependencies. Microsoft Allegiance needs manual DirectPlay setup and interactive registration. Review the game-specific instructions before using either launcher.
+- The review set aside 37 tools with unresolved access and seven entries with outstanding release, Windows compatibility or service availability questions. A calendar listing alone does not establish that a dedicated server is available.
+
+## September 29, 2026
+
+The original review covered 227 built-in profiles and 217 distinct positive Steam AppIDs. Removing seven entries left 220 profiles, including 218 Steam downloads.
+
+### Corrected downloads and selectors
 
 - **Terraria:** 105610 → **105600**. The old server Tool is a 2012 package. The current dedicated executable, `TerrariaServer.exe`, is bundled with the owned game download. Steam login/ownership is required. [Old package](https://steamdb.info/app/105610/depots/), [current package](https://steamdb.info/app/105600/depots/), [official server guide](https://terraria.wiki.gg/wiki/Guide:Setting_up_a_Terraria_server).
 - **Stormworks:** 1247090 → **573090**, requiring Steam login/ownership. The separate Tool's public content consists of two 13 KiB launchers; the developer documents running `server64.exe` from the game installation. [Tool content](https://steamdb.info/depot/1247091/), [current game package](https://steamdb.info/app/573090/depots/), [developer guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1995371855).
@@ -15,7 +37,7 @@ The machine-readable [complete audit](steam-download-audit.json) records every o
 
 A Steam AppID identifies the download package, not a unique Synix game. Do not replace a shared server ID with a retail client ID simply to make the column unique. Bundled dedicated executables are an explicitly documented exception.
 
-## Removed from the Windows installer catalog
+### Removed from the Windows installer catalog
 
 These removals do **not** mean the games have no dedicated servers on any platform. They mean the configured public download does not provide the Windows dedicated-server installation offered by this profile. Restricted provider downloads and Linux-only servers are not supported by this Windows installer. No installed folders, saved servers, worlds or backups are deleted. Removed source definitions remain recoverable in Git history.
 
@@ -35,4 +57,4 @@ These removals do **not** mean the games have no dedicated servers on any platfo
 - A `Tool` label alone is insufficient evidence; a `Game` label alone does not rule out a bundled dedicated server.
 - No historical manifest is pinned and no private branch or entitlement is bypassed.
 - Catalog removals preserve saved server records, but a removed profile is no longer available for creating/installing a server and its previous built-in management behavior is not guaranteed.
-- These changes require a newly built Synix executable. The already-published v1.0.25 installer is not changed by editing the source or wiki.
+- These changes take effect in a newly built Synix executable. Published installers retain their original catalogs.

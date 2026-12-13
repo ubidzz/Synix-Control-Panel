@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "definitionRevision": 1,
+  "id": "tidewrack",
+  "catalogOrder": 299,
+  "game": "Tidewrack",
+  "aliases": [],
+  "appId": "5243500",
+  "requiresSteamLogin": false,
+  "executable": "start-server.bat",
+  "downloadUrl": "",
+  "arguments": "",
+  "rconSyntax": "",
+  "port": 0,
+  "queryPort": 0,
+  "appPort": null,
+  "worldSize": 0,
+  "worldSeed": "12345",
+  "maps": [],
+  "gameModes": [],
+  "configFileCreation": "Unknown",
+  "relativeConfigPath": "",
+  "format": "StandardINI",
+  "externalDataFolderName": "",
+  "requiredLaunchFiles": [
+    "start-server.ps1",
+    "bin\\TidewrackServer.exe"
+  ],
+  "optionalLaunchFiles": [],
+  "launchFileSetupInstructions": "The bundled Windows launcher requires PowerShell. Review README.en.md and configure the environment before hosting. The example.env file is a reference only.",
+  "needsConfigWarning": true,
+  "warningMessage": "The bundled Windows launcher requires PowerShell. Review README.en.md and configure the environment before hosting. The example.env file is a reference only.",
+  "iconUrl": "",
+  "isQueryable": false,
+  "probeProtocol": "Auto",
+  "supportsManualConnectionTesting": false,
+  "probePath": "",
+  "eosDeploymentId": "",
+  "launchBehavior": {
+    "steamAppId": "5035340"
+  }
+}

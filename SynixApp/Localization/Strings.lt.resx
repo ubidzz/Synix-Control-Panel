@@ -6034,6 +6034,7 @@ Atlaisvinkite vietą arba pasirinkite kitą išsaugojimo vietą, tada bandykite 
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Steam prisijungimas buvo atšauktas, atmestas arba autentifikuotas diegimas negali būti patikrintas.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Pasirašyk prie Steam su sąskaita, kuriai priklauso {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Klaida: AppID nerasta, nėra prenumeratos arba SteamCMD pranešė apie klaidą.</value>
   </data>
@@ -12334,15 +12335,13 @@ Patikrinkite leidimą, žaidimo / įkėlimo versijas, reikalingus modus ir pasir
   <data name="Content.1927986C553E58025303" xml:space="preserve">
     <value>Naudokite game.mods GUID įrašus serveryje JSON. Vietinis -addons/-addonsDir testavimas yra atskiras talpinimo režimas, o ne Steam dirbtuvių ID diegimas.</value>
   </data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve">
-    <value>PRIVALOMAS KRITINIS NUSTATYMAS:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>PRIVALOMAS KRITINIS NUSTATYMAS:
 
 1. Paleiskite serverį visiškai pradiniam paleidimui, išjunkite jį ir sukonfigūruokite serverio nustatymus!
 
-2. Modifikuoti "serverConfig_Core.txt" reguliuoti pulko parinktis, žaidimo režimai, ir administratoriaus ID.
+2. Modifikuoti "serverconfig_default.txt" reguliuoti pulko parinktis, žaidimo režimai, ir administratoriaus ID.
 
-3. Oficiali dokumentacija: https://holdfastgame.com/</value>
-  </data>
+3. Oficiali dokumentacija: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve">
     <value>Synix nerado temos su "{0}".
 
@@ -12360,15 +12359,13 @@ Išbandykite trumpesnę frazę arba ieškokite susijusio termino, pvz., Satisfac
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve">
     <value>Nereikalaujama</value>
   </data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve">
-    <value>PRIVALOMAS KRITINIS NUSTATYMAS:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>PRIVALOMAS KRITINIS NUSTATYMAS:
 
-1. Inicijuokite serverį vieną kartą išvesti 'Settings.xml', tada jį išjunkite.
+1. Įdėkite 64-bit .NET 6 paleido laiką CryoFall, pradėkite vieną kartą serverią, tada uždarykite jį.
 
-2. Redaguoti XML dokumentą tinkinti žaidimo serverio taisykles ir apsaugos vertybes.
+2. Iš dalies keičiant "Data\SettingsServer.xml", konfiguruoti serverį ir jo operatorius.
 
-3. Oficiali dokumentacija: https://cryofall.wiki.gg/wiki/Dedicated_Server</value>
-  </data>
+3. Oficiali dokumentacija: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve">
     <value>Dabartinė būsena, apie kurią pranešė Synix variklis</value>
   </data>
@@ -12695,15 +12692,13 @@ Diagnostika nuskaito naujausius žurnalo ir avarijos ataskaitų uodegas, skirtas
 
 Tvarkaraščiai atveria esamus Synix paleidimo ir techninės priežiūros nustatymus. Pasirinkite norimas dienas, laiką, žaidėjo laukimo elgesį, atsarginę kopiją ir atnaujinimo parinktis, tada peržiūrėkite ir išsaugokite. Darbo sritis nesukuria antrojo planuotojo ir automatiškai nekeičia tvarkaraščio.</value>
   </data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve">
-    <value>PRIVALOMAS KRITINIS NUSTATYMAS:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>PRIVALOMAS KRITINIS NUSTATYMAS:
 
-1. Paleisti serverį vieną kartą generuoti "ServerConfig.json", tada jį išjungti.
+1. Patikrinkite "SFS2X\config\server.xml" TCP ir UDP uostus.
 
-2. Atnaujinkite JSON failą, kad nustatytumėte klano taisykles ir salų tipus.
+2. Synix pradeda jungtinį Java serverį per "SFS2X\oor-server.bat".
 
-3. Oficiali dokumentacija: https://outreachgame.com/</value>
-  </data>
+3. Oficiali dokumentacija: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve">
     <value>RCON</value>
   </data>
@@ -13641,15 +13636,13 @@ Laikykite bet kokį tinklo bandymą siaurai, kad atitiktų žaidimo tikrąjį pr
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve">
     <value>Kūrėjas dokumentus multiplayer mod paramą ir mod vadybininkas. Sukurkite 41 ir sukurkite 42 modifikacijos nėra keičiamos; modų identifikatoriai, priklausomybės, apkrovos tvarka ir dedikuoto serverio sąranka turi atitikti įdiegtą komponavimą. Peržiūrėti nestabilų statyti įspėjimus ir atsargines kopijas pasaulyje prieš pokyčius.</value>
   </data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve">
-    <value>PRIVALOMAS KRITINIS NUSTATYMAS:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>PRIVALOMAS KRITINIS NUSTATYMAS:
 
 1. Paleiskite serverį visiškai pradiniam paleidimui, išjunkite jį ir sukonfigūruokite serverio nustatymus!
 
-2. Pakeiskite 'Game.ini', kad būtų nustatytos sektoriaus taisyklės ir užtikrinta prieigos kontrolė.
+2. Peržiūrėkite "DedicatedServerConfig.cfg" ir pakeiskite privalomą slaptažodį prieš pristatymo.
 
-3. Oficiali dokumentacija: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value>
-  </data>
+3. Oficiali dokumentacija: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve">
     <value>Serverio mod paketai</value>
   </data>
@@ -16021,4 +16014,92 @@ Patvirtinkite tik jei tai jūsų naudotojo vardas.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Nuotolinės prieigos susiejimas neperkeliamas. Jei naudojate nuotolinę prieigą, atkūrę Synix susiekite naują kompiuterį su savo paskyra svetainėje manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Šio versijos serverio modų palaikymas nebuvo patvirtintas. Prieš pasirinkdami lentelę, patikrinkite atsidavusio serverio instrukcijas.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod paketai Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Įdiegtumėte suderinamus .pak failus tiesiogiai į mods lapelio specialiojo serverio. Naudokite unikalius failų pavadinimus ir laikykite serverį ir žaidėjus suderinamuose versijose.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Įmontuoti Metamod ir CounterStrikeSharp sub game/csgo/addons suderinamus versijas. Sekite pluginų autorių instrukcijas priklausomybėms ir serveriui atkurti.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Serverių modifikavimo paketai</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Pasirinkite --mods-dir pakuotinių lapelių pagrindinį adresą ir perduokite pakuotinių manifesto ID į --enable-mods. Prieš įjungdami pakuotę, persvarstykite saugojimo suderinamumą.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Steam įrankis pradeda AceSquaredDedicated.exe tiesiogiai. Peržiūrėkite savo serverio nustatymus prieš dalintis ryšiu.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Pirmoji paleista sukuria Server Config.ini. Sustoti serveriui pakeisti relėje ir pasiekti nustatymus ten. Patikrinkite konsolę, ar turite prisijungimo kodą.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Prieš pradėdami, persvarstykite pateiktus StartServer.bat ir jūsų serverių nustatymus. Prasidėlytuvas įkrenta leidėjo internetinės paslaugos nustatymus.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Assetto Corsa EVO. Naudokite pateiktus serverio starterius, kad pasirinktumėte traukus, automobilius, tinklo nustatymus ir sesijos taisykles. Pradėkite ir sustabdykite sesijas.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>AstroColony\Saved\Config\WindowsServer\ServerSettings.ini peržiūra. Prieš pritvirtinant konfiguruokite slaptažodį, pajėgumą ir administratoriaus Steam ID.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Prieš pradedant, perskaitykite su serverių failų įtrauktą atsiskaitymo pareiškimą. Peržiūrėkite serverio nustatymus ir išsaugokite vietą prieš kviečiant žaidėjus.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Naudokite specialiųjų serverių nustatymus, kad kontroliuotumėte prieigą ir tinklą. Patikrinkite jo konsolę, ar yra ryšio.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Peržiūrėkite Birthright\Saved\Config\WindowsServer\Game.ini serverio pavadinimą ir aprašymą. Paslauginė valdo tinklo nustatymus.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Po pirmojo pradėjimo sustabdykite serverią, konfigūruokite administratorius ir pasaulio nustatymus BRICK_2\Saved\BrickServer.json. Peržiūrėkite SERVER_SETTINGS.txt tą pačią lentelę.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Į savo Brickadia paskyrą sukurtas atsidavęs serverių tinklalapių žetonas. Laikykitės privačių ir naudokite atskirą žetoną kiekvienam atvejui.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>ServerSettingsExample.ini-CURE2\Saved\Config\WindowsServer\ServerSettings.ini kopija, jei jos jau nėra. Peržiūrėkite žemėlapį, botus ir automatinius atnaujinimus.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Šiame profilu yra viešasis CS2 serveris. Leiskite erdvę visą App 730 atsisiųsti ir sukurti atskirą Steam Game Server Login Token šiam atvejui. Laikyk simbolis privačiu.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Įmontuokite 64-bit .NET 6 veikimo laiką, reikalaujamą CryoFall. Data\SettingsServer.xml konfiguruokite po pirmosios paleido.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Įmontuokite Node.js ir peržiūrėkite pristatytą start.bat prieš išleidimą. Jis eina npm install po to npm start ir paleidžia komandos langą atvirą išėjimo metu. Prieš priėmimą konfiguruokite settings.json.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Prieš kviečiant žaidėjus, patikrinkite atsidavinio serwero konfigūraciją. Nustatyta jungtis UDP 7777 ir 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Peržiūrėkite serverio ID, regioną ir išsaugotus nustatymus prieš pristatymo. Pasikeiskite serverio ID, jei prižiūrėsite kelis atvejus.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Peržiūrėkite pristatytą Start Dedicated Server.bat ir prieš naudojimą konfiguruokite jos paleido nustatymus. Synix pradinio argumentuose neįtraukite interneto paslaugų duomenų.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Peržiūrėkite duckoleon_content\config\ConfigTemplate.txt ir konfiguruokite serverį naudodami pateiktą pavyzdį. Žaidimas tvarko savo tinklo nustatymus.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix naudoja Synix pasaulį ServerData metais. Peržiūrėkite ServerData\appsettings.json ir pasaulio nustatymus ServerData\Worlds\Synix prieš atidarydami serverį žaidėjams.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Peržiūrėkite serverių nustatymus ir README.md aprašytą įmontuotą API statusą. Statuso galutinis taškas pagal numatytu atveju naudoja 3000 portuvą.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix pradeda specialių GrappleServer su įjungtas užrašymas. Naudokite savo serverio nustatymus prieigos ir tinklų kūrimui.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam nustatymas pradeda Dropzone Wetlands metu. Naudokite pateiktus serverio dokumentus, kad peržiūrėtumėte žaidimo režimą, botų skaičių ir atitikties nustatymus.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Prieš pradedant, persvarstykite ServerConfig.ini. Synix paleido specialius ServerMap su pateikta konfiguracija.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Naudokite Configs\server.example.ini kaip nuorodą žaidimui, Steam ir užklausos portams. Iš dalies keičiant savo serverio nustatymus prieš prieinamumą.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Pirmoji paleista sukuria server.yaml. Sustoti serverį prieš redaguojant failą. Naudokite server.example.yaml kaip nuorodą ir persvarstykite prieigos apribojimus ir tinklo nustatymus.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Gang Beasts. Peržiūrėkite duotą serverio apvalkę, prieš pristatymo, pavadinimą, uostą, slaptažodį ir viešą matomumą.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Šis profilis pradeda GoldSrc serverį su zamnhlmp mod. Prieš pristatymo patikrinkite mod nustatymus ir įdiegtus žemėlapius.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Industrial Legion. Synix pradeda Warfare4Server su Steam įrašų pasirinkimu. Naudokite atsidavimo ir tinklų konfigūravimo serverio nustatymus.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Pradėk kartą, sustabdyk serverią, tada redaguok InfiniteRails_Data\config.txt. Tuščias whitelist.txt leidžia visiems prisijungti.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Čia prasideda EpicCity žemėlapis. Prieš dalydamiesi savo serveriu persvarstykite klausymo portą, žaidėjo ribą ir serverio pavadinimą.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Sukurti server-config.json su paketiniu serverio valdytoju arba server s --init-config pasirinkimu. Prieš pradedant peržiūrėkite konfigūraciją. Į pradinio argumentus neįtraukite direktoriumo paslaugų duomenų.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Sekite Setup Instructions skyriuje pateiktą įrengimo vadovą ir prieš priėmimą persvarstykite JsonData\ServerInfo.json. Patikrinkite .NET reikalavimus Windows statybai.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>KoA\Saved\Config\WindowsServer\GameExample.ini peržiūra. Įdėkite sesijos pavadinimą, įrašykite vardą ir slaptažodį į Game.ini prieš pristatymo.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Legends of Aria Eternal. Konfiguruokite savo skaldą atsidavusio serverio starterioje. Naudokitės paleidoje ir sustabdykite skraidą.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopiruokite server.rp-example.cfg arba server.drift-example.cfg į server.cfg ir redaguokite jį prieš pradedant. Serveriui reikia Steam relė.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Pateiktoje DeathMatch išankstinio nustatymo sistemoje naudojamas DM-Mars ir DedicatedServer2 konfigūracijos katalogas. Prieš pradėdami persvarstykite Steam ir žaidimo portus.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Šis profilis reikalauja interaktyvio režimo. Sekite README_SERVER.txt DirectPlay ir vienkartinį AllSrv registraciją interaktyviu režimu. Pirmiausia sustabdykite Allegiance Windows paslaugą. Synix neįdiegia ir nevaldo paslaugos.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Tai pradeda 4v4 Hunt nustatymą Mansion. Peržiūrėkite regioną ir žaidimo taisykles prieš pateiktus start_server.bat, kai pakeičiate paleisti galimybes.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Stulbinis serverius naudoja Dedicated Server.bat portą pagal numatytuosius reikalavimus. Peržiūrėkite serverio nustatymus prieš prieinamumą.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix naudoja Windows serverio vykdytiną alfa atsisiųsti. Peržiūrėkite serverių išleidimą ir atlikite visus reikalingus paskutinio paketo nustatymus prieš pristatymo.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Operation Valor. Konfiguruoti serverį pagal jo pateiktus nustatymus. Prieš leidžiant žaidėjams prisijungti, persvarstykite pasirinktą žaidimo režimą ir tinklo nustatymus.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini peržiūra. Outerstellar_ServerOverrides_Help.txt žr. palaikomas nustatymus.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Over The Top: WWI. Peržiūrėkite ServerInfo.ini ir ServerConfiguration.ini serverio failus. Konfigurokite tinklo nustatymus ir prieigą prie jų prieš pradedant.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Past Fate. Peržiūrėkite specialiųjų serverių nustatymus ir tinklo konfigūraciją prieš pritvirtinant. Windows paleidimo komandos yra iš Steam serverio įrankio.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix pradeda Windows binarinį StartServer.bat pavadinimą. Peržiūrėkite RemSurvival\Saved\Config\WindowsServer po pirmojo skrydžio.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Pirmiausia paruoškite Renown_Combat\Saved\Config\WindowsServer\Engine.ini su skelbėjų EpicOnlineServices serverio nustatymais. Laikyk tuos vertybes privačiomis. Patikrinkite atskirą žibintą ir RCON uostą.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Įdėkite x64 .NET 8 bėgimo laiką. config.json metais AutoStartWorldName nustatykite į esamą pasaulį arba konfigūruokite AutoCreateAndLoadWorld. Laikyk atsargų prieš pakeičiant pasaulius.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix pradeda be galvos serverį. Peržiūrėkite žaidimo nustatymus, prieš pasidalindami jo adresą.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Naudokite teiktą serverio starteriuką, kad konfiguruotumėte sesiją ir pradėtumėte serverį. Sustoti sesiją prieš uždarydami.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Prieš pradėdami redaguokite server.cfg. Atkreipkite dėmesį į Readme-Server.txt serverio apribojimus ir failus ServerConfig žaidimo nustatymus.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Prieš priėmimą skaitykite SERVER_HOSTING_AGREEMENT.txt. Pasitelkamas serveris naudoja pagrindinį žaidimą Steam ID, kai jis pradeda.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix pradeda dedicated_server.exe tiesiai. Prieš pasidalindami ryšio detalėmis, persvarstykite serverio konsolą ir žaidimo nustatymus.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Serverius pradeda veikti bendrijos režimu. Peržiūrėkite game_server_config JSON failus Bin.Release.Dedicated sesijoje, kurią planuojate paleisti.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Peržiūrėkite serverio konfigūraciją ir išsaugokite vietą po pirmojo paleido. Išskyrus atsarginį atsarginį įrašą, jei jis yra už įrengimo adresario ribų.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Peržiūrėkite serverconfig.txt įrašą prieš priėmimą. Patikrinkite žaidimą, failų perdavimą ir Steam užklausos portus toje failėje.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Pirmoji pradžia sukuria Configs\WorldConfig.ini. Laukite, kol inicijalizacija baigsis, sustabdykite serverią, o tada redaguokite tą failą prieš pritvirtinant.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Starbound. Pradėk vieną kartą, sustabdyk, tada persvarstyk storage\starbound_server.config. Įdėkite prieigos apribojimus ir žaidėjų paskyras ten prieš dalintis serveriu.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste sukuria privalomą pasaulį pirmą kartą. Naudokite ryšio ryšį su užfiksuotais sertifikatais iš serverio konsolės. Vietiniai vartotojai gali matyti ryšio slaptažodį, jei jį įtraukiate į pradinio variantus.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat-ųjų serverio ir žaidimo režimo paklausa. Užpildykite abu užrašus serverio langelyje. Uždaryk tą langą, kai serverius išleis.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>options.ini peržiūrimas Community-Server-Build Suteiktas serveris klausosi TCP uosto 58778. Pasidalinkite ryšio detalėmis tik su patikimais žaidėjais.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Peržiūrėkite pasaulio nustatymus settings.json prieš pradedant. Synix išlaiko įdiegtus pasaulio nustatymus, kai keičiate serverio pavadinimą, slaptažodį, uostą ar žaidėjo ribą.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfiguruoti zoną naudojant pateiktus serverio įrankius. Prieš pasidalindami zonoje persvarstykite prieigos nustatymus ir tinklo reikalavimus.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Pradėk vieną kartą, tada sustoti. Sekite SNM2020\Content\Docs\Dedicated-Server-README.txt ir paruoškite Saved\Config\WindowsServer\Game.ini. Įdėkite savininko Steam ID ir naudokite leistą serverio pavadinimą.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pasirink save-slotą ir žemėlapį dedicated_server_config.json prieš pristatymo. Peržiūrėkite atsarginę ir planetos nustatymus dedicated_server_attributes.txt metais.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Peržiūrėkite serverio nustatymus ir maršrutą po pirmojo pradžios. Steam įrankis paleido Windows serverį po TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Nustatyta matomumas - LAN. Peržiūrėkite server.cfg po pirmosios paleido ir nustatykite slaptažodį prieš leidžiančią naudoti internetinius žaidėjus.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Windows raketų paleistuviui reikia PowerShell. Peržiūrėkite README.en.md ir konfiguruokite aplinką prieš pristatymo. example.env failas yra tik nuoroda.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix pradeda atsidavintą serverį su Steam serveriu ir žurnalo pasirinkimais. Peržiūrėkite serverio žurnalisą, kad sužinotumėte ryšio duomenis.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix pradeda sujungtą TTT modą konsolės režimu. Peržiūrėkite ttt\server.cfg ir žemėlapį prieš priėmimą.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Prieš priėmimą persvarstykite README_server.txt. Užklausų prievadas = Žaidimo prievadas + 1. Palikite abiems laisvai.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Pasirašyk prie Steam su sąskaita, kuriai priklauso Ultimate Poker. Į UP Server konfiguruokite savo lentelę ir prieigos nustatymus. Prieš kviečiant žaidėjus, patikrinkite ryšio duomenis langelyje.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Laikykite tą pačią išsaugojimo kelią ir scenarijų tarp atnaujinimo. Peržiūrėkite pateiktus README reikalavimus dėl Steam paskirstytinių reikalavimų. Žaidimo eismas naudoja Steam relė.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Peržiūrėkite serverio įrašą ir žaidimo nustatymus po pirmojo paleido. Konfiguruoti prieigą prie žaidimo serverio failų.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Šis profilis naudoja Windows Vengeance Reboot vykdytiną iš specialiojo serverio įrankio. Peržiūrėkite serverio nustatymus prieš tinkamą.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Iš dalies playlist.txt ir peržiūrėti manual.txt prieš pristatymo. Nustatyta Steam pradinio nustatymo sistema leidžia naudoti robotus.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Peržiūrėkite įdiegtus serverprefs failus ir pasirinkite svetainę serverio konsolėje. Naudokite tuos pačius serverių pasirinkimus tolesniems pradžialams.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Naudokite pateiktą WildOmissionServerConfigurator.exe konfigūruoti specialius serverius prieš pradėdami Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Naudokite atsidavę serverio langą, kad pasirinktumėte ir konfigūruotumėte pasaulį. Prieš pasidalindami, patvirtinkite pasirinkto pasaulio tinklų nustatymus.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Peržiūrėkite Zector7Server pateiktus nustatymus ir prieigos galimybes prieš pasidalindami sujungimo detalėmis.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Tai GoldSrc leidimas. Prieš pradedant veikimą persvarstykite zp\server.cfg ir naudokite zp\maps skyriuje įrengtus žemėlapius.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>ZSGO\Content\DedicatedServer\ServerConfig.json peržiūra. Naudokite skirtingus žaidimo ir Steam užklausos portus.</value></data>
 </root>

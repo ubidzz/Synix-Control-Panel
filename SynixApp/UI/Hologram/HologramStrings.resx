@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Title" xml:space="preserve"><value>Hologram mode</value></data>
+  <data name="Brand" xml:space="preserve"><value>SYNIX</value></data>
+  <data name="Restore" xml:space="preserve"><value>Restore panel</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Dismiss" xml:space="preserve"><value>Dismiss details</value></data>
+  <data name="Picker" xml:space="preserve"><value>Select a server</value></data>
+  <data name="Empty" xml:space="preserve"><value>Add a server in the full control panel to see it here.</value></data>
+  <data name="Hint" xml:space="preserve"><value>Select a folder or choose a server below.</value></data>
+  <data name="MiniServerHint" xml:space="preserve"><value>Select a miniature server or choose one below.</value></data>
+  <data name="ObjectStyle" xml:space="preserve"><value>Floating objects</value></data>
+  <data name="ObjectFolders" xml:space="preserve"><value>Folders</value></data>
+  <data name="ObjectMiniServers" xml:space="preserve"><value>Miniature servers</value></data>
+  <data name="ObjectStyleHelp" xml:space="preserve"><value>Online miniature servers have blinking activity lights. Reduce motion keeps the lights steady.</value></data>
+  <data name="Players" xml:space="preserve"><value>Players</value></data>
+  <data name="Uptime" xml:space="preserve"><value>Uptime</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>Unavailable</value></data>
+  <data name="Online" xml:space="preserve"><value>Online</value></data>
+  <data name="Checking" xml:space="preserve"><value>Running · checking readiness</value></data>
+  <data name="Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Restart" xml:space="preserve"><value>Restart</value></data>
+  <data name="Update" xml:space="preserve"><value>Update</value></data>
+  <data name="Backup" xml:space="preserve"><value>Backup</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Busy" xml:space="preserve"><value>An operation is already in progress for this server.</value></data>
+  <data name="Initializing" xml:space="preserve"><value>Synix is still initializing.</value></data>
+  <data name="Removed" xml:space="preserve"><value>This server is no longer available. Choose another server.</value></data>
+  <data name="RequiresStopped" xml:space="preserve"><value>Stop the server before using this action.</value></data>
+  <data name="RequiresRunning" xml:space="preserve"><value>Start the server before using this action.</value></data>
+  <data name="Unsupported" xml:space="preserve"><value>This action is unavailable for this server's current configuration.</value></data>
+  <data name="Incomplete" xml:space="preserve"><value>The action did not complete. Check Server History for details.</value></data>
+  <data name="Completed" xml:space="preserve"><value>{0} finished. Server status is shown above.</value></data>
+  <data name="Cancelled" xml:space="preserve"><value>Action cancelled.</value></data>
+  <data name="Working" xml:space="preserve"><value>{0} in progress…</value></data>
+  <data name="OpenFailed" xml:space="preserve"><value>Hologram mode could not open. Try the dark compact background in Settings.</value></data>
+  <data name="SettingsDescription" xml:space="preserve"><value>Use the Hologram mode button in the title bar for a compact server view. Restore panel returns to this dashboard.</value></data>
+  <data name="AlwaysOnTop" xml:space="preserve"><value>Keep hologram above other windows</value></data>
+  <data name="ReducedMotion" xml:space="preserve"><value>Reduce motion</value></data>
+  <data name="DarkBackground" xml:space="preserve"><value>Use a dark compact background</value></data>
+  <data name="BackgroundHelp" xml:space="preserve"><value>Use the dark background if transparent rendering causes problems. Background changes apply the next time you open Hologram mode.</value></data>
+  <data name="ResetPosition" xml:space="preserve"><value>Reset hologram position</value></data>
+  <data name="Drag" xml:space="preserve"><value>Drag to move the hologram</value></data>
+</root>

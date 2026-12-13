@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 2,
+  "definitionRevision": 3,
   "id": "barotrauma",
   "catalogOrder": 19,
   "game": "Barotrauma",
@@ -37,7 +37,7 @@
   "eosDeploymentId": "",
   "configuration": {
     "schemaVersion": 1,
-    "revision": 1,
+    "revision": 2,
     "managedInputs": [
       "ServerName",
       "ServerPassword",
@@ -47,7 +47,7 @@
     ],
     "templates": [
       {
-        "revision": 1,
+        "revision": 2,
         "relativePath": "serversettings.xml",
         "templateFile": "serversettings.xml"
       }

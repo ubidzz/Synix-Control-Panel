@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 
 namespace Synix_Control_Panel.SynixEngine
@@ -29,7 +30,9 @@ namespace Synix_Control_Panel.SynixEngine
 	{
 		public const int CurrentVersion = 4;
 
-		public static bool Migrate(GameServer server)
+		public static bool Migrate(GameServer server) => Migrate(server, [server]);
+
+		internal static bool Migrate(GameServer server, IReadOnlyList<GameServer> registeredServers)
 		{
 			ArgumentNullException.ThrowIfNull(server);
 			if (server.DataSchemaVersion < 0)
@@ -43,6 +46,7 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 
 			bool changed = false;
+			bool missingQueryPort = server.QueryPort <= 0;
 			bool wasLegacyValheimCrossplay = string.Equals(
 				server.Game?.Trim(),
 				"Valheim (Crossplay)",
@@ -72,6 +76,37 @@ namespace Synix_Control_Panel.SynixEngine
 				changed = true;
 			}
 
+			// The original CURE II definition saved 0/0 even on current-schema installations.
+			// Reserve both ports across the entire list, including other stopped servers.
+			if ((server.Port <= 0 || missingQueryPort) &&
+				GameDatabase.GetGame(server.Game ?? string.Empty) is { DefinitionId: "codename-cure-ii" } game)
+			{
+				if (server.Port <= 0)
+					server.Port = ExistingServerImport.FindAvailablePort(game.Port, registeredServers);
+				if (missingQueryPort)
+				{
+					server.QueryPort = 0;
+					server.QueryPort = ExistingServerImport.FindAvailablePort(game.QueryPort, registeredServers);
+				}
+				changed = true;
+			}
+			// Cubic Odyssey publishes an EOS lobby, without a separate query socket.
+			if (string.Equals(server.Game, "Cubic Odyssey", StringComparison.OrdinalIgnoreCase) &&
+				server.QueryPort != 0)
+			{
+				server.QueryPort = 0;
+				changed = true;
+			}
+			// Creativerse derives both secondary ports from GamePort. Keep the
+			// existing join address when upgrading the old two-port record.
+			if (string.Equals(server.Game, "Creativerse", StringComparison.OrdinalIgnoreCase) &&
+				server.Port is >= 1024 and <= CreativerseConfiguration.MaxGamePort &&
+				(server.QueryPort != server.Port + 1 || server.AppPort != server.Port + 2))
+			{
+				server.QueryPort = server.Port + 1;
+				server.AppPort = server.Port + 2;
+				changed = true;
+			}
 			return changed;
 		}
 

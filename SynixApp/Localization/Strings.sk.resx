@@ -6034,6 +6034,7 @@ Uvoľnite priestor, alebo si zvoľte iné miesto pre uloženie a skúste to znov
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Prihlásenie Steam bolo zrušené, zamietnuté alebo overená inštalácia nemohla byť overená.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Prihláste sa na Steam s účtom, ktorý vlastní {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Steam Chyba: AppID nenájdené, žiadne predplatné, alebo SteamCMD hlásené zlyhanie.</value>
   </data>
@@ -12334,15 +12335,13 @@ Kontrola vydania, verzie game/loader, požadované mody a aktuálne vybrané vyd
   <data name="Content.1927986C553E58025303" xml:space="preserve">
     <value>V JSON servera použite položky GUID v game.mods. Miestne testovanie pomocou -addons/-addonsDir je samostatný režim hostenia, nie inštalácia podľa Steam Workshop ID.</value>
   </data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve">
-    <value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
 
 1. Spustiť server úplne pre jeho počiatočné spustenie, vypnúť ho a potom nastaviť nastavenia servera!
 
-2. Upraviť 'serverConfig_Core.txt' pre nastavenie možností pluku, herných režimov a admin ID.
+2. Upraviť 'serverconfig_default.txt' pre nastavenie možností pluku, herných režimov a admin ID.
 
-3. Oficiálna dokumentácia: https://holdfastgame.com/</value>
-  </data>
+3. Oficiálna dokumentácia: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve">
     <value>Synix nemohol nájsť tému obsahujúcu "{0}."
 
@@ -12360,15 +12359,13 @@ Skúste kratšiu frázu alebo hľadajte súvisiaci výraz ako Satisfactory, toke
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve">
     <value>Nevyžaduje sa</value>
   </data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve">
-    <value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
 
-1. Inicializovať server raz výstup 'Settings.xml', potom ho vypnúť.
+1. Nainstalujte 64-bit .NET 6 runtime pre CryoFall, spusťte server raz, potom ho vypnite.
 
-2. Upraviť dokument XML na prispôsobenie pravidiel a ochranných hodnôt herného servera.
+2. Upravte "Data\SettingsServer.xml" na konfiguráciu servera a jeho prevádzkovateľov.
 
-3. Oficiálna dokumentácia: https://cryofall.wiki.gg/wiki/Dedicated_Server</value>
-  </data>
+3. Oficiálna dokumentácia: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve">
     <value>Aktuálny stav nahlásený motorom Synix</value>
   </data>
@@ -12695,15 +12692,13 @@ Diagnostika číta nedávne záznamy a správy o crash chvosty pre spoločné Ja
 
 Plány otvárajú existujúce nastavenia reštartu a údržby Synix. Vyberte si požadované dni, čas, hráč-počkať správanie, zálohovanie, a možnosti aktualizácie, potom preskúmať a uložiť. Pracovný priestor nevytvára druhý rozvrhovač ani automaticky nemení váš rozvrh.</value>
   </data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve">
-    <value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
 
-1. Spustite server raz generovať 'ServerConfig.json', potom ho vypnúť.
+1. Skontrolujte prístavy TCP a UDP v čísle 'SFS2X\config\server.xml'.
 
-2. Aktualizujte súbor JSON pre definovanie pravidiel klanu a typov ostrovov.
+2. Synix spustí súborový server Java prostredníctvom 'SFS2X\oor-server.bat'.
 
-3. Oficiálna dokumentácia: https://outreachgame.com/</value>
-  </data>
+3. Oficiálna dokumentácia: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve">
     <value>RCON</value>
   </data>
@@ -13641,15 +13636,13 @@ Udržujte akýkoľvek sieťový test úzko ohraničený do skutočného portu hr
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve">
     <value>Vývojár dokumentuje podporu modov pre hru viacerých hráčov a správcu modov. Mody pre Build 41 a Build 42 nie sú zameniteľné; identifikátory modov, závislosti, poradie načítania a nastavenie dedikovaného servera musia zodpovedať nainštalovanému zostaveniu. Skontrolujte upozornenia na nestabilné zostavenia a pred zmenami zálohujte svet.</value>
   </data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve">
-    <value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>VYŽADUJE SA KRITICKÉ NASTAVENIE:
 
 1. Spustiť server úplne pre jeho počiatočné spustenie, vypnúť ho a potom nastaviť nastavenia servera!
 
-2. Upraviť 'Game.ini' tak, aby sa stanovili sektorové pravidlá a zabezpečili kontroly prístupu.
+2. Prečítajte si "DedicatedServerConfig.cfg" a pred hostovaním zmente predvolené heslo.
 
-3. Oficiálna dokumentácia: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value>
-  </data>
+3. Oficiálna dokumentácia: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve">
     <value>Balíky serverových modov</value>
   </data>
@@ -16021,4 +16014,92 @@ Schváľte ho iba vtedy, ak ide o vaše používateľské meno.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Spárovanie pre vzdialený prístup sa neprenáša. Ak používate vzdialený prístup, po obnovení Synix spárujte nový počítač so svojím účtom na manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Podpora serverových modov nebola pre túto verziu overená. Pred výberom priečinka skontrolujte pokyny autora mod pre venovaný server.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Modové balíčky pre Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Vložte kompatibilné súbory .pak priamo do priečinka mods venovaného servera. Použite jedinečné filenamy a udržiavajte server a prehrávače na kompatibilných verziách.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Vložte kompatibilné konštrukcie Metamod a CounterStrikeSharp pod položkou game/csgo/addons. Sledujte pokyny autora plugin pre závislosti a restartovanie servera.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Balíky na úpravu servera</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Vyberte základný adresár súborov balenia s číslom --mods-dir a preberte identifikátory manifestov balenia na číslom --enable-mods. Pred spustením balenia preskúmajte kompatibilitu uloženia.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Naradenie Steam začne priamo AceSquaredDedicated.exe. Pred zdieľaním pripojenia prečítajte si vlastné nastavenia servera.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Prvý výstrel vytvára Server Config.ini. Zastavte server, aby zmenil nastavenia relje a prístup tam. Pozrite sa na konzolu na kód pripojenia.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Pred začatím prečítajte poskytnuté StartServer.bat a nastavenia servera. Spúšťač načíta nastavenia on-line služby vydavateľa.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Assetto Corsa EVO. Používajte dodaný serverový launcher na výber dráhy, vozidiel, nastavení siete a zasadnutí. Začnite a zastavte stretnutia v spúšťači.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Prehľad AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Konfigurujte heslo, kapacitu a ID správcu Steam pred hostovaním.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Pred začiatkom prečítajte si prehlásenie o odkladanosti, ktoré je súčasťou súborov servera. Prečítajte nastavenia servera a uložte polohu pred pozvaním hráčov.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Použite vlastné nastavenia venovaného servera na kontrolu prístupu a sieťovania. Pozrite sa na jeho konzolu na podrobnosti o spojení.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Prečítajte si Birthright\Saved\Config\WindowsServer\Game.ini pre názov a opis servera. Server spravuje nastavenia siete.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Po prvom spustení zastavte server. Nastavte správcov a nastavenia sveta v BRICK_2\Saved\BrickServer.json. Prečítajte si SERVER_SETTINGS.txt v tej istej priečinkách.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Generovať venovaný server hosting token vo vašom Brickadia účte. Udržujte to súkromné a použite samostatný token pre každý prípad.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopie ServerSettingsExample.ini až CURE2\Saved\Config\WindowsServer\ServerSettings.ini, ak už neexistuje. Pozrite sa na rotáciu mapy, boty a automatické aktualizácie.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Tento profil je hostiteľom verejného servera CS2. Udeliť priestor pre úplný App 730 stiahnutie a vytvoriť samostatný Steam Game Server Login Token pre tento prípad. Udržujte symbol súkromný.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Nastaviť 64-bit .NET 6 runtime požadované v CryoFall. Nastaviť Data\SettingsServer.xml po prvom spustení.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Inštalovať Node.js a preskúmať dodané start.bat pred spustením. Prechádza npm install a nasleduje npm start a pri odchode zanecháva otvorené okno príkazov. Konfigurujte settings.json pred hostovaním.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Pred pozvaním hráčov skontrolujte konfiguráciu venovaného servera. V predvolenom pripojení sa používa UDP 7777 a 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Pred hostovaním prečítajte si identifikátor servera, región a uložené nastavenia. Zmeniť identifikáciu servera, ak hostíte viacero prípadov.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Pred použitím preskúmajte dodaný Start Dedicated Server.bat a nakonfigurujte jeho nastavenia spustenia. Nezačítajte údaje o online službách do argumentov o spustení programu Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Prečítajte si duckoleon_content\config\ConfigTemplate.txt a konfigurujte server pomocou poskytnutého príkladu. Hra spravuje vlastné nastavenia siete.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix používa svet Synix v roku ServerData. Prečítajte si ServerData\appsettings.json a nastavenia sveta v ServerData\Worlds\Synix pred otvorením servera pre hráčov.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Prečítajte si nastavenia servera a vstavaný stav API opísaný v bode README.md. Statusový koncový bod používa port 3000 predvolene.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix začína špeciálny GrappleServer s logging povolený. Použite nastavenia serverov pre prístup a sieťové pripojenie.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam nastavenie začína Dropzone na Wetlands. Použite poskytnutú serverovú dokumentáciu na preskúmanie herného režimu, počtu botov a nastavení zápasu.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Pred začatím preskúmajte ServerConfig.ini. Synix spustí špeciálny ServerMap s dodanou konfiguráciou.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Použite Configs\server.example.ini ako odkaz pre hru, Steam a dotazy porty. Pred hostovaním upravte vlastné nastavenia servera.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Prvý výstrel vytvára server.yaml. Zastavte server pred úpravou súboru. Použite server.example.yaml ako referenčnú položku a preskúmajte obmedzenia prístupu a nastavenia siete.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Gang Beasts. Prečítajte si názov, port, heslo a verejnú viditeľnosť v dodávanej obálke servera pred hostovaním.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Tento profil spustí server GoldSrc s modom zamnhlmp. Pred hostovaním skontrolujte nastavenia mod a nainštalované mapy.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Industrial Legion. Synix začína Warfare4Server s možnosťou Steam log. Použite nastavenia venovaného servera na konfiguráciu prístupu a siete.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Začnite raz, zastavte server, potom upravte InfiniteRails_Data\config.txt. Prázdny whitelist.txt umožňuje všetkým pripojiť sa.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Toto začína na mape EpicCity. Pred zdieľaním vášho servera prejdite na prístav počúvať, limit prehrávača a názov servera.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Vytvorte server-config.json pomocou balenia serverového manažéra alebo možnosti server s --init-config. Pred začiatkom prečítajte si konfiguráciu. Nezačítajte údaje o službách zoznamu do argumentov na spustenie.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Dodržujte inštalačné pokyny v položke Setup Instructions a pred hostiteľstvom preskúmajte položku JsonData\ServerInfo.json. Skontrolujte požiadavky .NET pre stavbu Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Prehľad KoA\Saved\Config\WindowsServer\GameExample.ini. Nastavte názov sezóny, uložte meno a súkromné hesla v Game.ini pred hostovaním.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Legends of Aria Eternal. Nastavte svoj fragment v zaslaní serveru. Používajte spúšťač na spustenie a zastavenie striedačky.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopírovať server.rp-example.cfg alebo server.drift-example.cfg na server.cfg a upravovať pred začiatkom. Server používa relé Steam.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>V poskytnutom nastavení DeathMatch sa používa zoznam konfigurácií DM-Mars a DedicatedServer2. Prečítajte si Steam a porty hry pred začiatkom.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Tento profil vyžaduje interaktívny režim. Sledujte README_SERVER.txt pre DirectPlay a jednorazové AllSrv registrácie v interaktívnom režime. Najprv zastavte službu Allegiance Windows. Synix neinstaluje ani neovláda službu.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Toto spustí 4v4 Hunt nastavenie na Mansion. Pri zmene možností spustenia preskúmajte pravidlá regiónu a hry v porovnaní s dodaným start_server.bat.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Bezhlavný server používa port z dodávanej Dedicated Server.bat podľa predvolenia. Prečítajte si nastavenia servera pred hostovaním.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix používa výkonný server Windows v alfa stiahnutí. Preskúmajte výstup servera a dokončte všetky požadované nastavenia backend pred hostovaním.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Operation Valor. Konfigurovať server prostredníctvom jeho poskytnutých nastavení. Pred umožnením pripojenia hráčov preskúmajte vybraný herný režim a nastavenia siete.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Prehľad SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Pozri položku Outerstellar_ServerOverrides_Help.txt pre podporované nastavenia.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Over The Top: WWI. Prečítajte si ServerInfo.ini a ServerConfiguration.ini v súboroch servera. Konfigurovať nastavenia siete a prístup tam pred spustením.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Past Fate. Pred hostovaním prečítajte nastavenia venovaného servera a konfiguráciu siete. Príkaz na spustenie Windows pochádza z serverového nástroja Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix spustí binárny Windows pomenovaný v StartServer.bat. Po prvej skúške preskúmajte RemSurvival\Saved\Config\WindowsServer.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Najprv pripravte Renown_Combat\Saved\Config\WindowsServer\Engine.ini s nastavením vydávajúceho serveru EpicOnlineServices. Zachovajte tieto hodnoty súkromne. Pozrite sa na samostatný sviežok a prístavy RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Nainstalujte x64 .NET 8 runtime. V roku config.json nastaviť AutoStartWorldName na existujúci svet alebo nastaviť AutoCreateAndLoadWorld. Udržujte zálohu pred zmenou svetov.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix spustí server bez hlavy. Prečítajte si nastavenia hry pred zdieľaním adresy.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Použite poskytnutý serverový launcher na konfiguráciu sezóny a spustenie servera. Zastavte sériu v spúšťadle pred zatvorením.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Pred začiatkom upravte server.cfg. Prečítajte si Readme-Server.txt pre limity serverov a súbory pod ServerConfig pre nastavenia hry.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Prečítajte si SERVER_HOSTING_AGREEMENT.txt pred hostovaním. Pri spustení server používa základnú hru Steam ID.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix začína priamo dedicated_server.exe. Pred zdieľaním údajov o pripojení prečítajte si nastavenia konzole serveru a hry.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Server spustí v režimu komunity. Prečítajte si súbory game_server_config JSON v Bin.Release.Dedicated pre séciu, ktorú plánujete spustiť.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Prečítajte si konfiguráciu servera a uložte polohu po prvom spustení. Zálohovanie externých údajov uložiť samostatne, ak je mimo zoznamu inštalácie.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Pred hostovaním prejdite do serverconfig.txt. Skontrolujte hru, prenos súborov a Steam dotazov v tomto súbore.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Prvý štart vytvára Configs\WorldConfig.ini. Počkajte na dokončenie inicializácie, zastavte server, potom tento súbor pred hostovaním upravte.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Starbound. Začnite raz, zastavte, potom prejdite storage\starbound_server.config. Nastavte obmedzenia prístupu a hráčské účty pred zdieľaním servera.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste vytvára predvolený svet pri prvom začiatku. Používajte prepojenie s pripojeným certifikátom z konzole serveru. Lokálni používatelia môžu vidieť heslo pripojenia, ak ho zahrnete do opcií spustenia.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>Dodal launch.bat upozornenia pre serverový režim a herný režim. Vyplňte oba príkazy v okne servera. Zatvorte okno po tom, čo server odíde.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Prehodnotiť options.ini v Community-Server-Build. Poskytnutý server počúva na port TCP 58778. Podieľajte kontaktné údaje len s dôveryhodnými hráčmi.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Prečítajte si svetové nastavenia v settings.json pred začiatkom. Synix uchováva nainštalované nastavenia sveta, keď meníte názov servera, heslo, port alebo limit prehrávača.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Konfigurovať zónu pomocou poskytnutých serverových nástrojov. Pred zdieľaním zóny preskúmajte nastavenia prístupu a požiadavky siete.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Začnite raz a potom prestaňte. Sledujte SNM2020\Content\Docs\Dedicated-Server-README.txt na prípravu Saved\Config\WindowsServer\Game.ini. Nastavte vlastníka Steam ID a použite povolené meno servera.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pred hostovaním vyberte rezerváciu a mapu v čísle dedicated_server_config.json. Preskúmajte zálohovanie a nastavenia planét v dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Prečítajte si nastavenia servera a trasu po prvom spustení. Steam nástroj spúšťa Windows server pod TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Predvolená viditeľnosť je LAN. Prečítajte si server.cfg po prvom spustení a pred povolením internetových prehrávačov nastavte heslo.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Na spúšťku Windows sa vyžaduje PowerShell. Prečítajte README.en.md a nakonfigurujte prostredie pred hostovaním. Súbor example.env je len pre odkaz.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix spustí dedičný server s možnosťami Steam server a log. Prečítajte si protokol servera pre vaše údaje o pripojení.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix spustí modul TTT v konzolnom režime. Prečítajte si ttt\server.cfg a rotáciu mapy pred hostovaním.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Prečítajte si README_server.txt pred hostovaním. Dopytovací port = Herný port + 1. Nechajte oboch voľných pre každý prípad.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Prihláste sa na Steam s účtom, ktorý vlastní Ultimate Poker. Nastavte nastavenie tabuľky a prístupu v UP Server. Pred pozvaním hráčov potvrďte podrobnosti o spojení v okne.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Udržujte rovnakú schvaľovaciu dráhu a scenár medzi restartmi. Prehodnotiť poskytnuté požiadavky README pre Steam redistribuovateľné požiadavky. Hra prevádzka používa Steam relje.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Prečítajte si server log a nastavenia hry po prvom spustení. Nastaviť prístup v serverových súboroch hry.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Tento profil využíva výkonný nástroj Windows Vengeance Reboot z nástroje venovaného serveru. Prečítajte nastavenia servera pred hostovaním.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Pred hostovaním upravte playlist.txt a prečítajte si manual.txt. Predvolené nastavenie spustenia Steam umožňuje boty.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Prečítajte si nainštalované súbory serverprefs a vyberte svet v konzole serveru. Použite rovnaké preferencie servera pre ďalšie spustenie.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Použite poskytnutý WildOmissionServerConfigurator.exe na konfiguráciu dedičného servera pred spustením v Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Použite okno venovaného serveru na výber a konfiguráciu sveta. Potvrďte nastavenia siete pre vybraný svet pred zdieľaním.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Pred zdieľaním údajov o pripojení prejdite do nastavení a možností prístupu, ktoré poskytuje Zector7Server.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Toto je vydanie GoldSrc. Pred začiatkom skúmať zp\server.cfg a používať mapy inštalované pod číslom zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Prehľad ZSGO\Content\DedicatedServer\ServerConfig.json. Použite rôzne hodnoty pre hru a Steam dotazy porty.</value></data>
 </root>

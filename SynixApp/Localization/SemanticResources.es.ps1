@@ -1570,6 +1570,7 @@
     'Installer.SteamError.AuthorizationFailed' = "La autorización de la cuenta de Steam se canceló, se rechazó o no pudo completarse."
     'Installer.SteamError.AccountRequired' = "Este juego requiere un nombre de cuenta de Steam."
     'Installer.SteamError.LoginFailed' = "El inicio de sesión de Steam se canceló o rechazó, o no se pudo verificar la instalación autenticada."
+    'Installer.SteamError.NoSubscription' = "SteamCMD (AppID {1}) — No subscription. Inicie sesión en Steam con una cuenta que posea {0}."
     'Installer.SteamError.AppFailure' = "Error de Steam: AppID no encontrado, sin suscripción o SteamCMD informó de un fallo."
     'Installer.SteamError.InvalidArguments' = "Argumentos no válidos"
     'Installer.SteamError.DiskFull' = "Disco lleno"

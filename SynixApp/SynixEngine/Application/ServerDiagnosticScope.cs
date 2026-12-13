@@ -39,6 +39,7 @@ internal sealed record ServerActivityDiagnostic(string ResourceKey, JsonElement[
 		 key.StartsWith("ServerStart.Maintenance.", StringComparison.Ordinal) ||
 		 key.StartsWith("ServerStop.Activity.", StringComparison.Ordinal) ||
 		 key == "ServerProcess.Activity.Registered" ||
+		 key == "ServerSetup.Verification.Unverified" ||
 		 key.StartsWith("Minecraft.Activity.StopThrough", StringComparison.Ordinal) ||
 		 key == "Minecraft.Activity.ConsoleFallback" ||
 		 key.StartsWith("ServerActions.Activity.", StringComparison.Ordinal) ||

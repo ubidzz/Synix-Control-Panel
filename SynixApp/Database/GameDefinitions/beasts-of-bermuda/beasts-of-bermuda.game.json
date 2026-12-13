@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 1,
+  "definitionRevision": 2,
   "id": "beasts-of-bermuda",
   "catalogOrder": 88,
   "game": "Beasts of Bermuda",
   "aliases": [],
   "appId": "882430",
   "requiresSteamLogin": false,
-  "executable": "BeastsOfBermuda\\Binaries\\Win64\\BeastsOfBermudaServer-Win64-Shipping.exe",
+  "executable": "WindowsServer\\BeastsOfBermuda\\Binaries\\Win64\\BeastsOfBermudaServer.exe",
   "downloadUrl": "",
   "arguments": "-log -port={port} -queryport={query} -SteamAppId={steamAppID}",
   "rconSyntax": "",
@@ -19,7 +19,7 @@
   "maps": [],
   "gameModes": [],
   "configFileCreation": "Unknown",
-  "relativeConfigPath": "BeastsOfBermuda\\Saved\\Config\\WindowsServer\\Game.ini",
+  "relativeConfigPath": "WindowsServer\\BeastsOfBermuda\\Saved\\Config\\WindowsServer\\Game.ini",
   "format": "StandardINI",
   "externalDataFolderName": "",
   "requiredLaunchFiles": [],
@@ -37,7 +37,7 @@
   "postInstallActions": [
     {
       "type": "CopySteamRuntimeFiles",
-      "targetDirectory": "BeastsOfBermuda\\Binaries\\Win64"
+      "targetDirectory": "WindowsServer\\BeastsOfBermuda\\Binaries\\Win64"
     }
   ]
 }

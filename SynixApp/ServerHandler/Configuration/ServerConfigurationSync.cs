@@ -44,7 +44,7 @@ internal static class ServerConfigurationSync
 		byte[] original = File.ReadAllBytes(path);
 		if (Hash(original) != expectedHash || Hash(snapshot.Encode(snapshot.Text)) != expectedHash) throw Error("Changed");
 		_ = ConfigHandler.LoadConfigText(text, format);
-		IReadOnlyList<Change> changes = ReadChanges(server, path, text);
+		IReadOnlyList<Change> changes = ReadChanges(server, path, text, originalText: snapshot.Text);
 		byte[] updated = snapshot.Encode(text);
 		byte[]? priorBackup = File.Exists(backup) ? File.ReadAllBytes(backup) : null;
 		bool wrote = false;
@@ -155,7 +155,8 @@ internal static class ServerConfigurationSync
 	private static InvalidDataException Error(string name, string? key = null) =>
 		new(LocalizationManager.Get("Configuration.Sync." + name, key ?? string.Empty));
 
-	private static IReadOnlyList<Change> ReadChanges(GameServer server, string path, string text, bool includeUnchanged = false)
+	private static IReadOnlyList<Change> ReadChanges(GameServer server, string path, string text,
+		bool includeUnchanged = false, string? originalText = null)
 	{
 		if (!GameFix.TryGetConfiguration(server.Game, out ConfigurationDefinition? definition) || definition == null)
 			return [];
@@ -172,6 +173,12 @@ internal static class ServerConfigurationSync
 			if (matches.Length == 0) continue;
 			if (matches.Length != 1) throw Error("Ambiguous", binding.Key);
 			string value = matches[0].Value;
+			// Some first-run files use a sentinel for an unassigned port or capacity.
+			// Preserve it on unrelated edits without importing it into Synix's numeric fields.
+			if (binding.UnsetValue == value && (includeUnchanged || (originalText != null &&
+				binding.FindValues(definition.ReadServerValues(originalText), comparison)
+					.Select(line => line.Value).SequenceEqual([value]))))
+				continue;
 			if (value.IndexOfAny(['\r', '\n', '\0']) >= 0) throw Error("InvalidValue", binding.Key);
 			ConfigurationServerField field = binding.Field switch
 			{
@@ -183,6 +190,12 @@ internal static class ServerConfigurationSync
 			if (values.TryGetValue(field, out object? existing) && !Equals(existing, parsed))
 				throw Error("Ambiguous", binding.Key);
 			values[field] = parsed;
+		}
+		if (definition is CreativerseConfiguration && values.GetValueOrDefault(ConfigurationServerField.Port) is int port)
+		{
+			if (port is < 1024 or > CreativerseConfiguration.MaxGamePort) throw Error("InvalidValue", "GamePort");
+			values[ConfigurationServerField.QueryPort] = port + 1;
+			values[ConfigurationServerField.AppPort] = port + 2;
 		}
 		List<Change> changes = [];
 		foreach ((ConfigurationServerField field, object? value) in values)

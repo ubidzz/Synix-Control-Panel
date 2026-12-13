@@ -82,9 +82,116 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 			};
 			mods.Click += (_, _) => { using GameModSupportDialog dialog = new(game.Game); dialog.ShowDialog(this); };
 			Controls.Add(mods);
+			var templates = GameConfigurationLibrary.GetFiles(game.Game);
+			if (templates.Count > 0)
+			{
+				ModernSettingsButton preview = new()
+				{
+					Name = "gameConfigurationTemplates",
+					Text = LocalizationManager.Get("GameDefinitions.Report.Templates", templates.Count),
+					Location = new Point(312, 634), Size = new Size(278, 44),
+					Anchor = AnchorStyles.Bottom | AnchorStyles.Left
+				};
+				preview.Click += (_, _) =>
+				{
+					using Form dialog = CreateTemplatesDialog(game, templates, Core.Instance.OpenConfigEditor);
+					dialog.ShowDialog(this);
+				};
+				Controls.Add(preview);
+			}
 			AcceptButton = close;
 			CancelButton = close;
 			ThemeManager.Apply(this);
+		}
+
+		internal static Form CreateTemplatesDialog(GameInfo game, IReadOnlyDictionary<string, string> files,
+			Action<GameServer, string, IWin32Window> openEditor)
+		{
+			Form dialog = new()
+			{
+				Text = $"{game.Game} · {LocalizationManager.Get("GameDefinitions.Queue.Mode.SynixTemplate")}",
+				StartPosition = FormStartPosition.CenterParent, ShowInTaskbar = false,
+				BackColor = SettingsPalette.Window, ForeColor = SettingsPalette.PrimaryText,
+				ClientSize = new Size(780, 570), MinimumSize = new Size(440, 300),
+				Padding = new Padding(16)
+			};
+			var selector = new ModernSettingsComboBox
+			{
+				Name = "configurationTemplate", Dock = DockStyle.Top, DropDownStyle = ComboBoxStyle.DropDownList,
+				AccessibleName = LocalizationManager.Get("Text.F1C216DDF2B88463BCA7")
+			};
+			var preview = new RichTextBox
+			{
+				ReadOnly = true, DetectUrls = false, WordWrap = false, Dock = DockStyle.Fill,
+				BackColor = SettingsPalette.Input, ForeColor = SettingsPalette.PrimaryText,
+				Font = new Font("Consolas", 10F), BorderStyle = BorderStyle.None
+			};
+			var close = new ModernSettingsButton
+			{
+				Text = LocalizationManager.Get("ModManager.Button.Close"), Dock = DockStyle.Fill,
+				Height = 42, DialogResult = DialogResult.OK
+			};
+			var actions = new TableLayoutPanel
+			{
+				Dock = DockStyle.Bottom, Height = 56, ColumnCount = 3, RowCount = 1, Padding = new Padding(0, 8, 0, 0)
+			};
+			actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+			actions.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 150));
+			actions.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 110));
+			actions.Controls.Add(close, 2, 0);
+			var installed = ServerRegistry.Snapshot()
+				.Where(s => GameDatabase.GetCanonicalGameName(s.Game).Equals(game.Game, StringComparison.OrdinalIgnoreCase)
+					&& !string.IsNullOrWhiteSpace(s.InstallPath))
+				.OrderBy(s => s.ServerName, StringComparer.CurrentCultureIgnoreCase).ToArray();
+			if (installed.Length > 0)
+			{
+				var servers = new ModernSettingsComboBox
+				{
+					Name = "configurationServer", Dock = DockStyle.Fill, DropDownStyle = ComboBoxStyle.DropDownList,
+					DropDownWidth = 620, AccessibleName = LocalizationManager.Get("Text.AEF7DE28D52977F1B5CD")
+				};
+				foreach (var server in installed)
+					servers.Items.Add($"{server.ServerName}  ·  {server.InstallPath}");
+				servers.SelectedIndex = 0;
+				var edit = new ModernSettingsButton
+				{
+					Name = "editServerConfiguration", Text = LocalizationManager.Get("Text.464C4FFD019E1E9691DC"),
+					AccessibleName = LocalizationManager.Get("MinecraftWorkspace.EditFile"),
+					Dock = DockStyle.Fill, UseAccentStyle = true
+				};
+				edit.Click += (_, _) =>
+				{
+					if (servers.SelectedIndex >= 0 && selector.SelectedItem is string name)
+						openEditor(installed[servers.SelectedIndex], name, dialog);
+				};
+				actions.Controls.Add(servers, 0, 0);
+				actions.Controls.Add(edit, 1, 0);
+			}
+			else
+			{
+				var hint = new Label
+				{
+					Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft, ForeColor = SettingsPalette.SecondaryText,
+					Text = LocalizationManager.Get("Configuration.Apply.StartOnceToGenerate", game.Game)
+				};
+				actions.Controls.Add(hint, 0, 0);
+				actions.SetColumnSpan(hint, 2);
+			}
+			dialog.Controls.Add(preview);
+			dialog.Controls.Add(selector);
+			dialog.Controls.Add(actions);
+			dialog.CancelButton = close;
+			string primary = Path.GetFileName(game.RelativeConfigPath);
+			foreach (string file in files.Keys.OrderByDescending(name => name.Equals(primary, StringComparison.OrdinalIgnoreCase))
+				.ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
+				selector.Items.Add(file);
+			selector.SelectedIndexChanged += (_, _) =>
+			{
+				if (selector.SelectedItem is string file) preview.Text = files[file];
+			};
+			selector.SelectedIndex = 0;
+			ThemeManager.Apply(dialog);
+			return dialog;
 		}
 
 		private void BuildDetails(GameInfo game)

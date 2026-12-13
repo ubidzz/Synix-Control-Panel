@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using static Synix_Control_Panel.SynixEngine.Core;
 
@@ -124,18 +125,25 @@ namespace Synix_Control_Panel.SynixEngine
 					"Onboarding.Import.Error.NameRegistered"));
 			}
 
-			ValidatePort(
-				gamePort,
-				"gamePort",
-				LocalizationManager.Get("ServerSetup.Port.Game"));
-			ValidatePort(
-				queryPort,
-				"queryPort",
-				LocalizationManager.Get("ServerSetup.Port.Query"));
+			bool creativerse = game.DefinitionId == "creativerse";
+			if (creativerse)
+			{
+				if (gamePort is < 1024 or > CreativerseConfiguration.MaxGamePort)
+					throw new ArgumentOutOfRangeException(nameof(gamePort));
+				queryPort = gamePort + 1;
+				GameServer? appOwner = registeredServers.FirstOrDefault(server => Core.HasConfiguredPort(server, gamePort + 2));
+				if (appOwner != null)
+					throw new InvalidOperationException(LocalizationManager.Get(
+						"ServerSetup.Validation.PortBlocked", LocalizationManager.Get("PortRole.App"), gamePort + 2, appOwner.ServerName));
+			}
+			if (game.Port != 0 || gamePort != 0)
+				ValidatePort(gamePort, "gamePort", LocalizationManager.Get("ServerSetup.Port.Game"));
+			if (game.QueryPort != 0 || queryPort != 0)
+				ValidatePort(queryPort, "queryPort", LocalizationManager.Get("ServerSetup.Port.Query"));
 			if (gamePort == queryPort && gamePort > 0)
 				throw new InvalidOperationException(LocalizationManager.Get(
 					"Onboarding.Import.Error.PortsDifferent"));
-			GameServer? gamePortOwner = registeredServers.FirstOrDefault(server =>
+			GameServer? gamePortOwner = gamePort == 0 ? null : registeredServers.FirstOrDefault(server =>
 				Core.HasConfiguredPort(server, gamePort));
 			if (gamePortOwner != null)
 			{
@@ -145,7 +153,7 @@ namespace Synix_Control_Panel.SynixEngine
 						gamePort,
 						gamePortOwner.ServerName));
 			}
-			GameServer? queryPortOwner = registeredServers.FirstOrDefault(server =>
+			GameServer? queryPortOwner = queryPort == 0 ? null : registeredServers.FirstOrDefault(server =>
 				Core.HasConfiguredPort(server, queryPort));
 			if (queryPortOwner != null)
 			{
@@ -167,7 +175,7 @@ namespace Synix_Control_Panel.SynixEngine
 				InstallPath = normalizedFolder,
 				Port = gamePort,
 				QueryPort = queryPort,
-				AppPort = game.AppPort,
+				AppPort = creativerse ? gamePort + 2 : game.AppPort,
 				WorldSize = game.WorldSize,
 				WorldSeed = game.WorldSeed,
 				WorldName = game.Maps.FirstOrDefault() ?? "NewWorld",
@@ -186,7 +194,8 @@ namespace Synix_Control_Panel.SynixEngine
 
 		internal static int FindAvailablePort(
 			int preferredPort,
-			IEnumerable<GameServer> existingServers)
+			IEnumerable<GameServer> existingServers,
+			int consecutivePorts = 1)
 		{
 			HashSet<int> usedPorts = existingServers
 				.SelectMany(server => new[]
@@ -202,18 +211,20 @@ namespace Synix_Control_Panel.SynixEngine
 				.Where(port => port is >= 1 and <= 65535)
 				.ToHashSet();
 
-			int start = Math.Clamp(preferredPort, 1, 65535);
-			for (int port = start; port <= 65535; port++)
+			ArgumentOutOfRangeException.ThrowIfLessThan(consecutivePorts, 1);
+			ArgumentOutOfRangeException.ThrowIfGreaterThan(consecutivePorts, 65536 - 1024);
+			int minimum = consecutivePorts > 1 ? 1024 : 1;
+			int maximum = 65536 - consecutivePorts;
+			int start = Math.Clamp(preferredPort, minimum, maximum);
+			int port = start;
+			do
 			{
-				if (!usedPorts.Contains(port))
-					return port;
-			}
-
-			for (int port = 1; port < start; port++)
-			{
-				if (!usedPorts.Contains(port))
-					return port;
-			}
+				int offset = 0;
+				while (offset < consecutivePorts && !usedPorts.Contains(port + offset))
+					offset++;
+				if (offset == consecutivePorts) return port;
+				port = port == maximum ? minimum : port + 1;
+			} while (port != start);
 
 			throw new InvalidOperationException(LocalizationManager.Get(
 				"Onboarding.Import.Error.NoPortAvailable"));

@@ -1,0 +1,32 @@
+SiiNunit
+{
+server_config : _nameless.0 {
+ lobby_name: "{ServerName}"
+ description: ""
+ welcome_message: ""
+ password: "{Password}"
+ max_players: {MaxPlayers}
+ max_vehicles_total: 100
+ max_ai_vehicles_player: 50
+ max_ai_vehicles_player_spawn: 50
+ connection_virtual_port: 100
+ query_virtual_port: 101
+ connection_dedicated_port: {Port}
+ query_dedicated_port: {QueryPort}
+ server_logon_token: ""
+ player_damage: true
+ traffic: true
+ hide_in_company: false
+ hide_colliding: true
+ force_speed_limiter: false
+ mods_optioning: false
+ timezones: 0
+ service_no_collision: false
+ in_menu_ghosting: false
+ name_tags: true
+ friends_only: false
+ show_server: true
+ moderator_list: 0
+}
+
+}

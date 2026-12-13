@@ -115,7 +115,7 @@ namespace Synix_Control_Panel.SynixEngine
 		private const long OneGibibyte = 1024L * 1024L * 1024L;
 		private const int MaximumLogBytes = 512 * 1024;
 		private static readonly Regex ErrorLinePattern = new(
-			@"(?im)^.*(?:fatal error|unhandled exception|access violation|couldn['’]?t allocate|cannot bind|address already in use|server packages file not found|missing required|failed to load|redis.*(?:failed|missing|connection)|error\s*:).*$",
+			@"(?im)^.*(?:fatal error|unhandled exception|access violation|couldn['’]?t allocate|cannot bind|address already in use|server packages file not found|missing required|failed to load|save not promoted|slot transfer aborted|redis.*(?:failed|missing|connection)|error\s*:).*$",
 			RegexOptions.Compiled | RegexOptions.CultureInvariant,
 			TimeSpan.FromSeconds(2));
 
@@ -361,18 +361,7 @@ namespace Synix_Control_Panel.SynixEngine
 			List<string> missing = [];
 			if (!File.Exists(executable))
 				missing.Add(Path.GetFileName(executable));
-			foreach (string relativePath in game.RequiredLaunchFiles)
-			{
-				try
-				{
-					if (!File.Exists(Path.GetFullPath(Path.Combine(server.InstallPath, relativePath))))
-						missing.Add(relativePath);
-				}
-				catch
-				{
-					missing.Add(relativePath);
-				}
-			}
+			missing.AddRange(Core.GetMissingLaunchFiles(server, game));
 
 			items.Add(new SynixHealthItem(
 				missing.Count == 0 ? SynixHealthLevel.Passed : SynixHealthLevel.Failed,
@@ -685,7 +674,7 @@ namespace Synix_Control_Panel.SynixEngine
 			Match match = ErrorLinePattern.Matches(logText).Cast<Match>().LastOrDefault()!;
 			if (match == null || !match.Success)
 				return null;
-			string line = Regex.Replace(match.Value.Trim(), @"\s+", " ");
+			string line = Regex.Replace(SecretRedactor.Redact(match.Value.Trim()), @"\s+", " ");
 			if (line.Length > 360)
 				line = line[..360] + "…";
 			return LocalizationManager.Get(

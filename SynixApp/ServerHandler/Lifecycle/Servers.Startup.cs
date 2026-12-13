@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixEngine;
 using System.Diagnostics;
@@ -168,14 +169,16 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 
 				OwnedGameConsole.Invalidate(server);
 				server.HasAnnouncedOnline = false;
-				server.IsProbing = false;
+				server.StartupProbe = null;
 				server.LastProbeTime = null;
+				server.StartTime = DateTime.Now;
 				server.Status = StatusManager.GetStatus(ServerState.Starting);
 				Core.Instance.UpdateGridStatus();
 
 				ProcessStartInfo? psi = null;
 				string finalArgs = "";
 				bool isMinecraft = false;
+				bool cubicOdyssey = selectedDefinition.DefinitionId == "cubic-odyssey";
 				bool ownedConsole = false;
 				bool hideWindow = selectedDefinition != null &&
 					GameLaunchCommandBuilder.ShouldHideServerWindow(
@@ -192,7 +195,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 					}
 
 					string fullExePath = GameLaunchCommandBuilder.ResolveExecutablePath(server, dbEntry);
-					string binDir = Path.GetDirectoryName(fullExePath) ?? "";
+					string binDir = GameLaunchCommandBuilder.ResolveWorkingDirectory(server, dbEntry, fullExePath);
 
 					if (!File.Exists(fullExePath))
 					{
@@ -256,14 +259,16 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 							Color.Cyan);
 					}
 
+					if (cubicOdyssey) CubicOdysseyConfiguration.PrepareSaveSlot(server);
+					bool redirectConsole = cubicOdyssey || (isMinecraft && hideWindow);
 					psi = GameLaunchCommandBuilder.CreateProcessStartInfo(
 						fullExePath,
 						finalArgs,
 						binDir,
 						dbEntry.LaunchBehavior.RunElevated,
-						hideWindow,
-						isMinecraft && hideWindow,
-						isMinecraft && hideWindow);
+						hideWindow || cubicOdyssey,
+						redirectConsole,
+						redirectConsole);
 
 					if (!hideWindow && Properties.Settings.Default.ShowServerWindow &&
 						RemoteManagerService.Shared.State is { Enabled: true, PendingUnpair: false })
@@ -313,7 +318,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 
 				logCallback?.Invoke(LocalizationManager.Get("ServerStart.Activity.Arguments", safeLogArgs), Color.Cyan);
 
-				Process? proc = Process.Start(psi);
+				Process? proc = await StartServerProcessAsync(psi);
 				if (proc != null)
 				{
 					if (isMinecraft && psi.RedirectStandardInput)
@@ -327,6 +332,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 
 					server.RunningProcess = proc;
 					server.PID = proc.Id;
+					if (cubicOdyssey)
+						CubicOdysseySession.Attach(server, proc, !hideWindow && !Core.IsBackgroundServiceMode);
 					if (ownedConsole) { OwnedGameConsole.Attach(server, proc); OwnedGameConsole.ShowWindow(server); }
 					server.LastProcessDiscoveryUtc = DateTime.MinValue;
 					RefreshServerProcessRegistry(server, forceDiscovery: true);
@@ -336,8 +343,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 						_ = HideServerWindowAfterLaunch(proc);
 					}
 
-					server.StartTime = DateTime.Now;
-
 					_ = Core.Instance.SendDiscordNotification(
 						server,
 						DiscordNotificationEvent.ServerStarting,
@@ -345,7 +350,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 						LocalizationManager.Get("ServerStart.Notification.Starting.Body", server.ServerName),
 						Color.Cyan);
 
-					proc.EnableRaisingEvents = true;
 					proc.Exited += async (s, e) =>
 					{
 						OwnedGameConsole.Invalidate(server, proc);
@@ -385,12 +389,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 							FinalizeStoppedState(server);
 						}
 					};
+					// Some first runs exit immediately after writing their configuration.
+					proc.EnableRaisingEvents = true;
 					FileHandler.SaveServers();
 				}
 			}
 			catch (Exception ex)
 			{
-			logCallback?.Invoke(ServerActivityHistory.Describe(server, "ServerStart.Activity.CriticalError", ex.Message), Color.Red);
+				ApplicationLogService.WriteSuppressedException(ex);
+				logCallback?.Invoke(ServerActivityHistory.Describe(server, "ServerStart.Activity.CriticalError", ex.Message), Color.Red);
 				_ = Core.Instance.SendDiscordNotification(
 					server,
 					DiscordNotificationEvent.MonitoringWarning,
@@ -496,11 +503,10 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 
 			await _consoleLock.WaitAsync().ConfigureAwait(false);
-			bool attached = false;
 			try
 			{
-				attached = AttachConsole((uint)process.Id);
-				if (!attached)
+				using ConsoleAttachment? attachment = ConsoleAttachment.TryAttach(process.Id);
+				if (attachment == null)
 					return hidden;
 
 				IntPtr consoleWindow = GetConsoleWindow();
@@ -512,8 +518,6 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 			finally
 			{
-				if (attached)
-					FreeConsole();
 				_consoleLock.Release();
 			}
 		}

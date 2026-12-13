@@ -2077,11 +2077,11 @@ Stop voordat u bestanden wijzigt die een herstart vereisen. Vervang een bestaand
 Als spelers niet kunnen meedoen
 Controleer editie, game/loader versies, vereiste mods, en de geselecteerde editie&apos;s daadwerkelijke poort/protocol. Voor een vroegtijdige beëindiging, controleer het game logboek op overeenkomst, runtime, geheugen of afhankelijkheidsfouten.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Gebruik game.mods GUID-vermeldingen in de server JSON. Lokale -addons/-addonsDir testen is een aparte hosting-modus, niet Steam Workshop ID installatie.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
 
 1. Start de server volledig voor de eerste opstart, sluit hem af en configureer vervolgens uw serverinstellingen!
 
-2. Wijzig &apos;serverConfig_Core.txt&apos; om regimentopties, spelmodi en admin-ID&apos;s aan te passen.
+2. Wijzig 'serverconfig_default.txt' om regimentopties, spelmodi en admin-ID's aan te passen.
 
 3. Officiële documentatie: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix kon geen onderwerp vinden met &quot;{0}&quot;.
@@ -2091,13 +2091,13 @@ Probeer een kortere zin of zoek naar een verwante term, zoals Satisfactory, toke
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKEL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Opstartopties en externe scripts</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Niet vereist</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
 
-1. Initialiseer de server eenmaal om &apos;Settings.xml&apos; uit te voeren en sluit deze vervolgens af.
+1. Installeer de 64-bit .NET 6 runtime voor CryoFall, start de server eenmaal op en sluit deze vervolgens af.
 
-2. Bewerk het document XML om gameserverregels en beveiligingswaarden aan te passen.
+2. Bewerk 'Data\SettingsServer.xml' om de server en zijn operators te configureren.
 
-3. Officiële documentatie: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Officiële documentatie: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Huidige toestand gemeld door de Synix engine</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
 
@@ -2314,11 +2314,11 @@ DIAGNOSE EN SCHEMA&apos;S
 Diagnostiek leest recente logboek- en crashrapportstaarten voor veelvoorkomende problemen met Java, geheugen, afhankelijkheid, poort, wereld en tick-time. Geen gedetecteerd patroon is geen bewijs dat de server gezond is. Prestatie opent de bronmonitor; CPU en RAM metingen zijn geen vervanging voor game tick profilering.
 
 Schema&apos;s opent de bestaande instellingen voor opnieuw opstarten en onderhoud van Synix. Kies de gewenste dagen, tijd, speler-wachtgedrag, back-up en update-opties, bekijk en bewaar. De werkruimte maakt geen tweede planner en wijzigt uw planning niet automatisch.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
 
-1. Voer de server eenmaal uit om &apos;ServerConfig.json&apos; te genereren en sluit deze vervolgens af.
+1. Controleer de poorten TCP en UDP in 'SFS2X\config\server.xml'.
 
-2. Update het bestand JSON om clanregels en eilandtypen te definiëren.
+2. Synix start de gebundelde Java server via 'SFS2X\oor-server.bat'.
 
 3. Officiële documentatie: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -3036,11 +3036,11 @@ Houd elke netwerktest beperkt tot de echte poort en het protocol van de game. Pu
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Vereist een compatibele Metamod:Source en SourceMod build voor deze serverversie. Gecompileerde.smx plugins gaan in synergy/addons/sourcemod/plugins; begeleidende vertalingen, gamedata en extensies behouden hun gedocumenteerde mappen.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Satisfactory mod lader server mods</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>De ontwikkelaar documenteert multiplayer mod ondersteuning en een mod manager. Build 41 en Build 42 mods zijn niet onderling uitwisselbaar; mod identifiers, afhankelijkheden, laad volgorde en de dedicated-server setup moeten overeenkomen met de geïnstalleerde build. Bekijk unstable-build waarschuwingen en maak een back-up van de wereld voor veranderingen.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>KRITIEKE SETUP VERPLICHT:
 
 1. Start de server volledig voor de eerste opstart, sluit hem af en configureer vervolgens uw serverinstellingen!
 
-2. Wijzig &apos;Game.ini&apos; om sectorregels in te stellen en toegangscontrole te beveiligen.
+2. Bekijk 'DedicatedServerConfig.cfg' en wijzig het standaardwachtwoord voordat u gaat hosten.
 
 3. Officiële documentatie: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Server mod pakketten</value></data>
@@ -5416,6 +5416,7 @@ Bouw Synix opnieuw en voer de ingebouwde definitietesten uit voordat u deze vrij
   <data name="Installer.JavaStatus.None" xml:space="preserve"><value>No Java geïnstalleerd</value></data>
   <data name="Installer.JavaStatus.Version" xml:space="preserve"><value>Java {0}</value></data>
   <data name="Installer.SteamError.AccountRequired" xml:space="preserve"><value>Een Steam accountnaam is vereist voor deze game.</value></data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Meld je aan bij Steam met een account dat {0} bezit.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve"><value>Steam Fout: AppID niet gevonden, geen abonnement of SteamCMD heeft een fout gemeld.</value></data>
   <data name="Installer.SteamError.AuthorizationFailed" xml:space="preserve"><value>Steam De accountautorisatie is geannuleerd, geweigerd of kon niet worden voltooid.</value></data>
   <data name="Installer.SteamError.Code" xml:space="preserve"><value>SteamCMD Mislukking (code: {0})</value></data>
@@ -7848,5 +7849,93 @@ Keur dit alleen goed als het jouw gebruikersnaam is.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>De koppeling voor externe toegang wordt niet overgezet. Als u externe toegang gebruikt, koppelt u de nieuwe computer na het herstellen van Synix aan uw account op manager.synix.info.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Ondersteuning voor server mods is niet geverifieerd voor deze versie. Controleer de instructies van de auteur van de mod voordat je een map kiest.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Mod pakketten voor Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Zet compatibele .pak bestanden direct in de mods map van de dedicated server. Gebruik unieke bestandsnamen en houd de server en spelers op compatibele versies.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Installeer compatibele builds van Metamod en CounterStrikeSharp onder game/csgo/addons. Volg de instructies van de auteur van de plugin voor afhankelijkheden en herstart van de server.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Server wijzigingspakketten</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Selecteer de bovenliggende map van de packmappen met --mods-dir en geef pack manifest ID's door aan --enable-mods. Controleer de compatibiliteit van de opslag voordat u een pakket inschakelt.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>De Steam tool start AceSquaredDedicated.exe direct. Controleer de eigen instellingen van de server voordat u een verbinding deelt.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>De eerste lancering creëert Server Config.ini. Stop de server om de relais- en toegangsinstellingen daar te wijzigen. Controleer de console op uw joincode.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Bekijk de meegeleverde StartServer.bat en uw serverinstellingen voordat u begint. De launcher laadt de online service-instellingen van de uitgever.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Assetto Corsa EVO. Gebruik de meegeleverde server launcher om tracks, auto's, netwerkinstellingen en sessieregels te selecteren. Start en stop sessies in de launcher.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Beoordeling AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Configureer het wachtwoord, de capaciteit en de beheerder Steam-ID's voordat u gaat hosten.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Lees de disclaimer bij de serverbestanden voordat u begint. Bekijk de serverinstellingen en sla de locatie op voordat je spelers uitnodigt.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Gebruik de eigen instellingen van de dedicated server om toegang en netwerken te beheren. Controleer de console voor verbindingsgegevens.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Review Birthright\Saved\Config\WindowsServer\Game.ini voor servernaam en beschrijving. De server beheert de netwerkinstellingen.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Na de eerste start stop je de server. Configureer beheerders en wereldinstellingen in BRICK_2\Saved\BrickServer.json. Review SERVER_SETTINGS.txt in dezelfde map.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Genereer een dedicated server hosting token in uw Brickadia account. Houd het privé en gebruik een apart token voor elke instantie.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Kopieer ServerSettingsExample.ini naar CURE2\Saved\Config\WindowsServer\ServerSettings.ini als het nog niet bestaat. Bekijk daar kaartrotatie, bots en automatische updates.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Dit profiel host een openbare CS2-server. Zorg dat er ruimte is voor de volledige App 730-download en maak een afzonderlijke Steam Game Server Login Token voor deze instantie. Houd het token privé.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Installeer de 64-bit .NET 6 runtime vereist door CryoFall. Configureer Data\SettingsServer.xml na de eerste lancering.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Installeer Node.js en bekijk de meegeleverde start.bat voor het opstarten. Het draait npm install gevolgd door npm start en laat een commando venster open bij het afsluiten. Configureer settings.json voordat u gaat hosten.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Controleer de configuratie van de dedicated server voordat je spelers uitnodigt. De standaard verbinding gebruikt UDP 7777 en 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Controleer de server-ID, regio en opgeslagen instellingen voordat u gaat hosten. Wijzig de server-id als u meerdere instanties host.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Bekijk de meegeleverde Start Dedicated Server.bat en configureer de startinstellingen voor gebruik. Zet geen online service referenties in de opstartargumenten van Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Bekijk duckoleon_content\config\ConfigTemplate.txt en configureer de server met behulp van het meegeleverde voorbeeld. De game beheert zijn eigen netwerkinstellingen.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix gebruikt de Synix wereld in ServerData. Bekijk ServerData\appsettings.json en de wereldinstellingen in ServerData\Worlds\Synix voordat je de server opent voor spelers.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Bekijk de serverinstellingen en de ingebouwde status API die in README.md wordt beschreven. Het status-eindpunt gebruikt standaard poort 3000.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix start de speciale GrappleServer met logging ingeschakeld. Gebruik de serverinstellingen voor toegang en netwerken.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>De Steam preset start Dropzone op Wetlands. Gebruik de meegeleverde serverdocumentatie om de spelmodus, bot count en match instellingen te bekijken.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Bekijk ServerConfig.ini voordat u begint. Synix lanceert de speciale ServerMap met de geleverde configuratie.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Gebruik Configs\server.example.ini als referentie voor het spel, Steam en query poorten. Bewerk uw eigen serverinstellingen voordat u gaat hosten.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>De eerste lancering creëert server.yaml. Stop de server voordat u het bestand bewerkt. Gebruik server.example.yaml als referentie en controleer toegangsbeperkingen en netwerkinstellingen.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Gang Beasts. Controleer de naam, poort, wachtwoord en openbare zichtbaarheid in de meegeleverde serverwrapper voordat u gaat hosten.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Dit profiel start de gebundelde GoldSrc server met de zamnhlmp mod. Controleer de mod-instellingen en geïnstalleerde kaarten voor het hosten.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Industrial Legion. Synix start Warfare4Server met de Steam log optie. Gebruik de instellingen van de dedicated server om toegang en netwerken te configureren.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Start één keer, stop de server en bewerk InfiniteRails_Data\config.txt. Met een lege whitelist.txt kan iedereen meedoen.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Dit start de EpicCity kaart. Controleer de luisterpoort, spelerslimiet en servernaam voordat u uw server deelt.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Maak server-config.json met de gebundelde serverbeheerder of de --init-config-optie van de server. Controleer de configuratie voordat u begint. Geef geen referenties voor directoryservices op in de opstartargumenten.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Volg de installatiehandleiding onder Setup Instructions en bekijk JsonData\ServerInfo.json voordat u gaat hosten. Controleer de .NET-vereisten voor de build Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Beoordeling KoA\Saved\Config\WindowsServer\GameExample.ini. Stel de sessienaam in, sla de naam en privéwachtwoorden op in Game.ini voordat u gaat hosten.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Legends of Aria Eternal. Configureer je shard in de dedicated server launcher. Gebruik de launcher om de shard te starten en te stoppen.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Kopieer server.rp-example.cfg of server.drift-example.cfg naar server.cfg en bewerk het voordat je begint. De server gebruikt de Steam relais. Port forwarding is niet vereist.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>De meegeleverde DeathMatch preset gebruikt DM-Mars en de DedicatedServer2 configuratie directory. Bekijk de Steam en game poorten voordat je begint.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Dit profiel vereist interactieve modus. Volg README_SERVER.txt voor DirectPlay en eenmalige AllSrv registratie in interactieve modus. Stop eerst elke Allegiance Windows service. Synix installeert of beheert de service niet.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Dit start de 4v4 Hunt preset op Mansion. Bekijk regio- en spelregels tegen de meegeleverde start_server.bat bij het wijzigen van de lanceeropties.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>De headless server gebruikt standaard de poort van de meegeleverde Dedicated Server.bat. Controleer de serverinstellingen voordat u gaat hosten.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix gebruikt de Windows server uitvoerbare in de alfa download. Bekijk de serveruitvoer en voltooi alle vereiste backend-instellingen voordat u gaat hosten.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Operation Valor. Configureer de server via de meegeleverde instellingen. Controleer de geselecteerde gamemodus en netwerkinstellingen voordat je spelers verbinding laat maken.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Beoordeling SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Zie Outerstellar_ServerOverrides_Help.txt voor de ondersteunde instellingen.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Over The Top: WWI. Bekijk ServerInfo.ini en ServerConfiguration.ini in de serverbestanden. Configureer netwerkinstellingen en toegang daar voordat u begint.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Past Fate. Bekijk de instellingen van de dedicated server en de netwerkconfiguratie voordat u gaat hosten. Het Windows start commando komt van de Steam server tool.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix lanceert de Windows binaire genaamd in StartServer.bat. Review RemSurvival\Saved\Config\WindowsServer na de eerste run.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Bereid eerst Renown_Combat\Saved\Config\WindowsServer\Engine.ini voor met de instellingen van de dedicated server EpicOnlineServices van de uitgever. Houd die waarden privé. Controleer de aparte baken en RCON poorten.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Installeer de x64 .NET 8 runtime. Stel in config.json AutoStartWorldName in op een bestaande wereld of configureer AutoCreateAndLoadWorld. Bewaar een back-up voordat je van wereld verandert.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix start de headless server. Controleer de instellingen van de game voordat u het adres deelt.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Gebruik de meegeleverde serverstarter om de sessie te configureren en de server te starten. Stop de sessie in de launcher voordat u deze sluit.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Bewerk server.cfg voordat je begint. Bekijk Readme-Server.txt voor serverlimieten en de bestanden onder ServerConfig voor spelinstellingen.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Lees SERVER_HOSTING_AGREEMENT.txt voor het hosten. De dedicated server gebruikt het basisspel Steam ID wanneer het start.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix start dedicated_server.exe direct. Controleer de instellingen van de serverconsole en de game voordat u verbindingsgegevens deelt.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>De server start in community mode. Bekijk de bestanden game_server_config JSON in Bin.Release.Dedicated voor de sessie die u wilt uitvoeren.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Bekijk de serverconfiguratie en sla de locatie op na de eerste lancering. Maak een aparte back-up van externe opslaggegevens als deze zich buiten de installatiemap bevinden.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Bekijk de meegeleverde serverconfig.txt voordat u gaat hosten. Controleer de game, bestandsoverdracht en Steam querypoorten in dat bestand.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>De eerste start creëert Configs\WorldConfig.ini. Wacht totdat de initialisatie is voltooid, stop de server en bewerk dat bestand voordat u gaat hosten.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Starbound. Eenmaal beginnen, stoppen, dan storage\starbound_server.config herzien. Stel daar toegangsbeperkingen en spelersaccounts in voordat je de server deelt.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste creëert een standaard wereld bij de eerste start. Gebruik de verbindingskoppeling met het vastgemaakte certificaat van de serverconsole. Lokale gebruikers kunnen het verbindingswachtwoord zien als u dit in de opstartopties opgeeft.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>De meegeleverde launch.bat vraagt voor server mode en game mode. Voltooi beide prompts in het servervenster. Sluit dat venster nadat de server is afgesloten.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Beoordeel options.ini in Community-Server-Build. De meegeleverde server luistert op TCP poort 58778. Deel verbindingsgegevens alleen met vertrouwde spelers.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Bekijk de wereldinstellingen in settings.json voordat je begint. Synix behoudt de geïnstalleerde wereldinstellingen wanneer u de servernaam, wachtwoord, poort of spelerslimiet wijzigt.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Configureer de zone met behulp van de meegeleverde serverhulpprogramma's. Controleer de toegangsinstellingen en netwerkvereisten voordat u de zone deelt.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Begin één keer, stop dan. Volg SNM2020\Content\Docs\Dedicated-Server-README.txt om Saved\Config\WindowsServer\Game.ini voor te bereiden. Stel de ID van de eigenaar in op Steam en gebruik een toegestane servernaam.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Kies een save slot en map in dedicated_server_config.json voordat je gaat hosten. Bekijk de back-up en planeet instellingen in dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Controleer de serverinstellingen en route na de eerste start. De Steam tool start de Windows server onder TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>De standaard zichtbaarheid is LAN. Bekijk server.cfg na de eerste lancering en stel een wachtwoord in voordat internetspelers worden toegestaan.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>De gebundelde Windows launcher vereist PowerShell. Bekijk README.en.md en configureer de omgeving voordat u gaat hosten. Het example.env-bestand is alleen bedoeld als referentie.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix start de dedicated server met de Steam server en log opties. Bekijk het serverlogboek voor uw verbindingsgegevens.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix start de gebundelde TTT mod in console mode. Review ttt\server.cfg en de kaart rotatie voor het hosten.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Beoordeel README_server.txt voordat u gaat hosten. Querypoort = Spelpoort + 1. Laat beide vrij voor elke instantie.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Meld u aan bij Steam met een account dat eigenaar is van Ultimate Poker. Configureer uw tabel- en toegangsinstellingen in UP Server. Bevestig de verbindingsgegevens in het venster voordat je spelers uitnodigt.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Houd hetzelfde opslagpad en scenario tussen herstarten. Bekijk de meegeleverde README voor Steam herdistribueerbare vereisten. Game verkeer gebruikt Steam relais.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Bekijk het serverlogboek en de game-instellingen na de eerste lancering. Configureer toegang in de serverbestanden van de game.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Dit profiel maakt gebruik van het uitvoerbare bestand Windows Vengeance Reboot van het hulpprogramma voor dedicated servers. Bekijk de serverinstellingen voordat je gaat hosten.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Bewerk playlist.txt en bekijk manual.txt voordat je gaat hosten. De standaard Steam startvoorinstelling schakelt bots in.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Bekijk de geïnstalleerde serverprefs bestanden en kies de wereld in de server console. Gebruik dezelfde servervoorkeuren voor volgende starts.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Gebruik de meegeleverde WildOmissionServerConfigurator.exe om de dedicated server te configureren voordat u deze in Synix start.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Gebruik het dedicated server venster om een wereld te selecteren en te configureren. Bevestig de netwerkinstellingen voor de geselecteerde wereld voordat je deze deelt.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Bekijk de instellingen en toegangsopties van Zector7Server voordat u uw verbindingsgegevens deelt.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Dit is de GoldSrc editie. Bekijk zp\server.cfg voordat u begint en gebruik kaarten geïnstalleerd onder zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Beoordeling ZSGO\Content\DedicatedServer\ServerConfig.json. Gebruik verschillende waarden voor de game en Steam query poorten.</value></data>
 </root>
 

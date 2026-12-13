@@ -82,7 +82,7 @@ public sealed class GeneratedConfigurationCollectorTests : IDisposable
 		Directory.CreateDirectory(configFolder);
 		File.WriteAllText(
 			Path.Combine(configFolder, "AstroServerSettings.ini"),
-			"OwnerName=Synix Test\r\nOwnerGuid=0\r\n");
+			"OwnerName=Synix Test\r\nOwnerGuid=987654321\r\nServerGuid=local-server\r\n");
 		File.WriteAllText(
 			Path.Combine(configFolder, "Engine.ini"),
 			"[URL]\r\nPort=8777\r\n");
@@ -97,12 +97,12 @@ public sealed class GeneratedConfigurationCollectorTests : IDisposable
 		GeneratedConfigurationCaptureResult result =
 			GeneratedConfigurationCollector.CollectServer(server, destinationRoot);
 
-		Assert.Equal(2, result.CopiedFiles);
 		Assert.Empty(result.Errors);
-		Assert.True(File.Exists(Path.Combine(
-			destinationRoot,
-			"ASTRONEER",
-			"AstroServerSettings.ini")));
+		Assert.Equal(2, result.CopiedFiles);
+		string captured = File.ReadAllText(Path.Combine(destinationRoot, "ASTRONEER", "AstroServerSettings.ini"));
+		Assert.Contains("OwnerGuid=0", captured);
+		Assert.DoesNotContain("987654321", captured);
+		Assert.DoesNotContain("local-server", captured);
 		Assert.True(File.Exists(Path.Combine(
 			destinationRoot,
 			"ASTRONEER",
@@ -175,6 +175,78 @@ public sealed class GeneratedConfigurationCollectorTests : IDisposable
 	}
 
 	[Fact]
+	public void CollectServer_CapturesServerJsonNextToSavedConfigForLaunchOnlyGames()
+	{
+		string saved = Path.Combine(_testRoot, "brick", "BRICK_2", "Saved");
+		Directory.CreateDirectory(Path.Combine(saved, "Config", "WindowsServer"));
+		string path = Path.Combine(saved, "BrickServer.json");
+		const string original = """{"name":"Example","password":"private","appKey":"private","appCertificate":"private","maxPlayers":16}""";
+		File.WriteAllText(path, original);
+		File.WriteAllText(Path.Combine(saved, "SaveGame.json"), "{}");
+		File.WriteAllText(Path.Combine(saved, "Config", "WindowsServer", "Game.ini"), "MaxPlayers=16");
+		// Use a launch-only profile to prove that discovery works without a registered JSON path.
+		GameServer server = new() { Game = "Astro Colony", InstallPath = Path.Combine(_testRoot, "brick") };
+		string capture = Path.Combine(_testRoot, "capture");
+		var result = GeneratedConfigurationCollector.CollectServer(server, capture, includeAllGeneratedFiles: true);
+		Assert.Empty(result.Errors);
+		Assert.Equal(2, result.CopiedFiles);
+		string text = File.ReadAllText(Path.Combine(capture, server.Game, "BrickServer.json"));
+		Assert.DoesNotContain("private", text);
+		Assert.Contains("{Password}", text);
+		Assert.Contains("{Secret}", text);
+		Assert.Contains("Example", text);
+		Assert.Equal(original, File.ReadAllText(path));
+	}
+
+	[Fact]
+	public void CollectServer_FindsSiblingUnrealServerFilesWithoutCopyingClientOrBetaSettings()
+	{
+		string root = Path.Combine(_testRoot, "chivalry");
+		string config = Path.Combine(root, "UDKGame", "Config");
+		Directory.CreateDirectory(Path.Combine(config, "Beta"));
+		File.WriteAllText(Path.Combine(config, "PCServer-UDKGame.ini"), "GamePassword=private");
+		File.WriteAllText(Path.Combine(config, "PCServer-UDKEngine.ini"), "[URL]\r\nPort=7777");
+		File.WriteAllText(Path.Combine(config, "DefaultGame.ini"), "GamePassword=unused");
+		File.WriteAllText(Path.Combine(config, "Beta", "PCServer-UDKInput.ini"), "Beta=True");
+		GameServer server = new() { Game = "Chivalry: Medieval Warfare", InstallPath = root };
+		string capture = Path.Combine(_testRoot, "capture");
+		var result = GeneratedConfigurationCollector.CollectServer(server, capture, includeAllGeneratedFiles: true);
+		Assert.Empty(result.Errors);
+		Assert.Equal(2, result.CopiedFiles);
+		Assert.True(File.Exists(Path.Combine(capture, "Chivalry- Medieval Warfare", "PCServer-UDKEngine.ini")));
+		Assert.DoesNotContain("private", File.ReadAllText(Path.Combine(capture, "Chivalry- Medieval Warfare", "PCServer-UDKGame.ini")));
+	}
+
+	[Fact]
+	public void CollectServer_KeepsShippedDefaultsAndAddsSourceConfigsAfterStop()
+	{
+		string root = Path.Combine(_testRoot, "source");
+		string cfg = Path.Combine(root, "brainbread2", "cfg");
+		Directory.CreateDirectory(cfg);
+		string path = Path.Combine(cfg, "server.cfg");
+		File.WriteAllText(path, "hostname Original");
+		GameServer server = new() { Game = "BrainBread 2", InstallPath = root };
+		string capture = Path.Combine(_testRoot, "capture");
+		var before = GeneratedConfigurationCollector.CollectServer(server, capture, includeAllGeneratedFiles: true);
+		Assert.Equal(1, before.CopiedFiles);
+		File.WriteAllText(path, "hostname Managed");
+		File.WriteAllText(Path.Combine(cfg, "server_core.cfg"), "sv_password \"private=123\"\r\nsv_setsteamaccount private\r\nrcon_password \"=private\"");
+		File.WriteAllText(Path.Combine(cfg, "server_custom.cfg"), "rcon_password=private\r\npassword = private");
+		File.WriteAllText(Path.Combine(cfg, "config_default.cfg"), "bind x y");
+		File.WriteAllText(Path.Combine(cfg, "listenserver.cfg"), "hostname client");
+		Directory.CreateDirectory(Path.Combine(root, "Backups"));
+		File.WriteAllText(Path.Combine(root, "Backups", "server.ini"), "old=true");
+		var after = GeneratedConfigurationCollector.CollectServer(server, capture, includeAllGeneratedFiles: true, skipManagedFiles: true);
+		Assert.Empty(after.Errors);
+		Assert.Equal(2, after.CopiedFiles);
+		Assert.Equal("hostname Original", File.ReadAllText(Path.Combine(capture, server.Game, "server.cfg")));
+		Assert.Equal("hostname Managed", File.ReadAllText(path));
+		Assert.DoesNotContain("private", File.ReadAllText(Path.Combine(capture, server.Game, "server_core.cfg")));
+		Assert.Contains("{RCONPassword}", File.ReadAllText(Path.Combine(capture, server.Game, "server_custom.cfg")));
+		Assert.Contains("password = {Password}", File.ReadAllText(Path.Combine(capture, server.Game, "server_custom.cfg")));
+	}
+
+	[Fact]
 	public void CollectServer_CollectsAllConanGeneratedFilesWhenRequested()
 	{
 		string installPath = Path.Combine(_testRoot, "conan");
@@ -197,6 +269,9 @@ public sealed class GeneratedConfigurationCollectorTests : IDisposable
 		File.WriteAllText(
 			Path.Combine(configFolder, "GameUserSettings.ini"),
 			"[ServerSettings]\r\nServerRegion=0\r\nbSavePassword=False\r\n");
+		File.WriteAllText(Path.Combine(configFolder, "Blank.ini"), " \r\n");
+		foreach (string file in new[] { "DebugConsole.ini", "ConsoleHistory.ini", "Manifest.ini", "WindowsServer_Manifest.ini" })
+			File.WriteAllText(Path.Combine(configFolder, file), "[History]\r\nCommand=local-only\r\n");
 		string crashFolder = Path.Combine(
 			installPath,
 			"ConanSandbox",

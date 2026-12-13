@@ -6034,6 +6034,7 @@ Bebaskan ruang atau pilih lokasi simpan lain, kemudian cuba lagi.</value>
   <data name="Installer.SteamError.LoginFailed" xml:space="preserve">
     <value>Logmasuk Steam telah dibatalkan, ditolak, atau pemasangan yang disahkan tidak dapat disahkan.</value>
   </data>
+  <data name="Installer.SteamError.NoSubscription" xml:space="preserve"><value>SteamCMD (AppID {1}) — No subscription. Masuk ke Steam dengan akaun yang memiliki {0}.</value></data>
   <data name="Installer.SteamError.AppFailure" xml:space="preserve">
     <value>Ralat Steam: AppID tidak ditemui, tiada langganan, atau SteamCMD melaporkan kegagalan.</value>
   </data>
@@ -11896,11 +11897,11 @@ Berhenti sebelum mengubah fail yang memerlukan permulaan semula. Jangan ganti du
 Jika pemain tidak boleh menyertai
 Semak edisi, versi permainan/pemuat, mod yang diperlukan, dan port/protokol sebenar edisi yang dipilih. Untuk keluar awal, periksa log permainan untuk persetujuan, runtime, memori, atau ralat ketergantungan.</value></data>
   <data name="Content.1927986C553E58025303" xml:space="preserve"><value>Guna masukan GUID game.mods dalam JSON pelayan. Pemeriksaan -addons/-addonsDir setempat adalah mod hos berasingan, bukan pemasangan ID Steam Workshop.</value></data>
-  <data name="Content.199558F4009B6E5C0032" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
+  <data name="Content.64AEA7A9A9851597F94A" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
 
 1. Mulakan pelayan sepenuhnya untuk permulaan awal, tutupnya, dan kemudian konfigurasikan tetapan pelayan anda!
 
-2. Ubahsuai'serverConfig_Core.txt' untuk menyesuaikan pilihan regim, mod permainan, dan ID admin.
+2. Ubahsuai'serverconfig_default.txt' untuk menyesuaikan pilihan regim, mod permainan, dan ID admin.
 
 3. Dokumen Rasmi: https://holdfastgame.com/</value></data>
   <data name="Content.19C39EB1889F97516916" xml:space="preserve"><value>Synix tidak dapat mencari topik yang mengandungi "{0}".
@@ -11910,13 +11911,13 @@ Cuba frasa yang lebih pendek atau cari istilah berkaitan seperti Satisfactory, t
   <data name="Content.1AD810EE226E08BD9889" xml:space="preserve"><value>ARTIKEL</value></data>
   <data name="Content.1AED60475BB037B6B89E" xml:space="preserve"><value>Opsyen Lancar dan Skrip Luar</value></data>
   <data name="Content.1B3F2F7A383F81F4A567" xml:space="preserve"><value>Tidak Diperlukan</value></data>
-  <data name="Content.1B48D5B12F42F6E77EC6" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
+  <data name="Content.B8BAE88FC1C5FB020803" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
 
-1. Mulakan pelayan sekali untuk output 'Settings.xml', kemudian tutupnya.
+1. Instal 64-bit .NET 6 runtime untuk CryoFall, mulakan pelayan sekali, kemudian tutupnya.
 
-2. Sunting dokumen XML untuk menyesuaikan peraturan pelayan permainan dan nilai perlindungan.
+2. Mengedit 'Data\SettingsServer.xml' untuk mengkonfigurasi pelayan dan pengendaliannya.
 
-3. Dokumen rasmi: https://cryofall.wiki.gg/wiki/Dedicated_Server</value></data>
+3. Dokumen rasmi: https://wiki.atomictorch.com/CryoFall/Server/Setup</value></data>
   <data name="Content.1B96BBB49F73081D9DD4" xml:space="preserve"><value>Status semasa dilaporkan oleh enjin Synix</value></data>
   <data name="Content.1BFA1B0B72E482DDEAF1" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
 
@@ -12133,11 +12134,11 @@ Diagnostik dan jadual
 Diagnostik membaca log terkini dan ekor laporan crash untuk masalah Java biasa, memori, ketergantungan, port, dunia, dan tick-time. Tiada corak dikesan bukanlah bukti pelayan adalah sihat. Prestasi membuka pemantau sumber; pengukuran CPU dan RAM bukanlah pengganti bagi profil tick permainan.
 
 Jadual membuka tetapan reboot dan penyelenggaraan Synix yang sedia ada. Pilih hari yang dikehendaki, masa, perilaku pemain-tunggu, sandaran, dan pilihan kemaskini, kemudian semak dan simpan. Ruangkerja tidak mencipta penyelaras kedua atau mengubah jadual anda secara automatik.</value></data>
-  <data name="Content.3151560A94C68B0AFC7E" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
+  <data name="Content.F7289E40319AFB68CD61" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
 
-1. Jalankan pelayan sekali untuk menghasilkan 'ServerConfig.json', kemudian tutupnya.
+1. Periksa port TCP dan UDP dalam 'SFS2X\config\server.xml'.
 
-2. Kemas kini fail JSON untuk mentakrifkan peraturan suku dan jenis pulau.
+2. Synix memulakan pelayan Java bersama melalui 'SFS2X\oor-server.bat'.
 
 3. Dokumen Rasmi: https://outreachgame.com/</value></data>
   <data name="Content.31A60BEB2B996DC31CCC" xml:space="preserve"><value>RCON</value></data>
@@ -12855,11 +12856,11 @@ Kekalkan sebarang ujian rangkaian yang terhad kepada port dan protokol sebenar p
   <data name="Content.62113748120EB1BCD5E6" xml:space="preserve"><value>Memerlukan binaan Metamod:Source dan SourceMod yang serasi untuk versi pelayan ini. Pemalam.smx terkompil pergi ke synergy/addons/sourcemod/plugins; terjemahan disertakan, gamedata dan sambungan menyimpan folder dokumentasi mereka.</value></data>
   <data name="Content.6276F280EF0D48D0BCCA" xml:space="preserve"><value>Mod pelayan Satisfactory Mod Loader</value></data>
   <data name="Content.62BEAAB46EF9EED8316A" xml:space="preserve"><value>Pemaju mendokumentasikan sokongan mod pemain berbilang dan pengurus mod. Mod binaan 41 dan binaan 42 tidak boleh ditukar ganti; pengenalpasti mod, ketergantungan, urutan muat dan tetapan pelayan khusus mesti sepadan dengan binaan yang dipasang. Lihat amaran binaan tidak stabil dan sandar dunia sebelum perubahan.</value></data>
-  <data name="Content.6356158C633BA82D955E" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
+  <data name="Content.6BCF85D121841DB03D2B" xml:space="preserve"><value>PENYEDIAAN PENTING DIPERLUKAN:
 
 1. Mulakan pelayan sepenuhnya untuk permulaan awal, tutupnya, dan kemudian konfigurasikan tetapan pelayan anda!
 
-2. Ubahsuai 'Game.ini' untuk tetapkan peraturan sektor dan kawalan akses selamat.
+2. Periksa 'DedicatedServerConfig.cfg' dan ubah kata laluan lalai sebelum hosting.
 
 3. Dokumen rasmi: https://memoriesofmars.wiki.gg/wiki/Server_Hosting</value></data>
   <data name="Content.637D0E9A605C14607284" xml:space="preserve"><value>Pakej mod pelayan</value></data>
@@ -14401,4 +14402,92 @@ Luluskan hanya jika ini nama pengguna anda.</value></data>
   <data name="Settings.Backup.Transfer.RemoteAccessNotice" xml:space="preserve">
     <value>Pemadanan akses jauh tidak dipindahkan. Jika anda menggunakan akses jauh, padankan komputer baharu dengan akaun anda di manager.synix.info selepas memulihkan Synix.</value>
   </data>
+  <data name="Content.648E0C864D3F036CF8D1" xml:space="preserve"><value>Sokongan untuk mod pelayan tidak disahkan untuk versi ini. Periksa arahan pelayan khusus pengarang mod sebelum memilih folder.</value></data>
+  <data name="Content.D039FCCFE8BDB883EB56" xml:space="preserve"><value>Paket mod untuk Starbound</value></data>
+  <data name="Content.C8DD94F7EAD0376C32A4" xml:space="preserve"><value>Letakkan fail yang serasi .pak secara langsung ke dalam folder mods pelayan khusus. Gunakan nama fail yang unik dan simpan pelayan dan pemain pada versi yang serasi.</value></data>
+  <data name="Content.60D14BDC85627BBA193A" xml:space="preserve"><value>CounterStrikeSharp + Metamod:Source</value></data>
+  <data name="Content.F999D5DB58B27D835E68" xml:space="preserve"><value>Pasang pembinaan yang serasi Metamod dan CounterStrikeSharp di bawah game/csgo/addons. Ikuti arahan penulis plugin untuk ketergantungan dan pelayan bermula semula.</value></data>
+  <data name="Content.6B09D391FECA11BA076A" xml:space="preserve"><value>Paket pengubahsuaian pelayan</value></data>
+  <data name="Content.62FF479F8F2A4623E6A5" xml:space="preserve"><value>Pilih direktori induk folder pakej dengan --mods-dir dan letakkan ID manifest pakej ke --enable-mods. Periksa keserasian simpan sebelum mengaktifkan pakej.</value></data>
+  <data name="Content.B82F4E65812909FC564F" xml:space="preserve"><value>Alat Steam mula AceSquaredDedicated.exe secara langsung. Semak tetapan pelayan sendiri sebelum berkongsi sambungan.</value></data>
+  <data name="Content.FC76F1A9F2783C9E254E" xml:space="preserve"><value>Peluncuran pertama mencipta Server Config.ini. Hentikan pelayan untuk menukar seting rel dan akses di sana. Periksa konsol untuk kod menyertai anda.</value></data>
+  <data name="Content.3135E8F0121463275D5F" xml:space="preserve"><value>Periksa StartServer.bat yang disediakan dan tetapan pelayan anda sebelum memulakan. Peluncuran memuatkan tetapan perkhidmatan dalam talian penerbit.</value></data>
+  <data name="Content.46F29F6311628E0BDE28" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Assetto Corsa EVO. Gunakan peluncur pelayan yang disediakan untuk memilih trek, kereta, tetapan rangkaian dan peraturan sesi. Mulakan dan hentikan sesi di peluncur.</value></data>
+  <data name="Content.B7121C12CECEFFFA39FA" xml:space="preserve"><value>Ulasan AstroColony\Saved\Config\WindowsServer\ServerSettings.ini. Mengkonfigurasi kata laluan, kapasiti dan ID pentadbir Steam sebelum hosting.</value></data>
+  <data name="Content.4227D22920F9FB98CA07" xml:space="preserve"><value>Baca pemberitahuan yang termasuk dengan fail pelayan sebelum memulakan. Semak tetapan pelayan dan simpan lokasi sebelum menjemput pemain.</value></data>
+  <data name="Content.8F7FF9D2D4ECC98D979E" xml:space="preserve"><value>Gunakan tetapan pelayan khusus untuk mengawal akses dan rangkaian. Periksa konsolnya untuk maklumat sambungan.</value></data>
+  <data name="Content.82451F0343892840E783" xml:space="preserve"><value>Periksa Birthright\Saved\Config\WindowsServer\Game.ini untuk nama pelayan dan penerangan. Pelayan menguruskan tetapan rangkaian.</value></data>
+  <data name="Content.5902D729DA404D01527B" xml:space="preserve"><value>Selepas permulaan pertama, hentikan pelayan. Mengatur pentadbir dan tetapan dunia di BRICK_2\Saved\BrickServer.json. Periksa SERVER_SETTINGS.txt dalam folder yang sama.</value></data>
+  <data name="Content.C5B33955992C9954CE4E" xml:space="preserve"><value>Menjana token hosting pelayan khusus dalam akaun Brickadia anda. Simpan rahsia dan gunakan token berasingan untuk setiap contoh.</value></data>
+  <data name="Content.6642B4D49E731E29D289" xml:space="preserve"><value>Salin ServerSettingsExample.ini ke CURE2\Saved\Config\WindowsServer\ServerSettings.ini jika ia tidak ada. Periksa putaran peta, bot dan kemas kini automatik di sana.</value></data>
+  <data name="Content.88D4E0704F572067087B" xml:space="preserve"><value>Profil ini menjadi tuan rumah pelayan CS2 awam. Beri ruang untuk memuat turun App 730 penuh dan buat Steam Game Server Login Token berasingan untuk contoh ini. Jaga token itu rahsia.</value></data>
+  <data name="Content.D3A679918E35F7E036F8" xml:space="preserve"><value>Masukkan masa berjalan 64-bit .NET 6 yang diperlukan oleh CryoFall. Mengkonfigurasi Data\SettingsServer.xml selepas pelancaran pertama.</value></data>
+  <data name="Content.C8DC83A56C1CD7E0F1AB" xml:space="preserve"><value>Masukkan Node.js dan periksa start.bat yang disediakan sebelum pelancaran. Ia berjalan npm install diikuti oleh npm start dan meninggalkan tetingkap arahan terbuka pada keluar. Siapkan settings.json sebelum hosting.</value></data>
+  <data name="Content.2EC18CF1BDA3AFC970F0" xml:space="preserve"><value>Periksa konfigurasi pelayan khusus sebelum menjemput pemain. Sambungan lalai menggunakan UDP 7777 dan 7778.</value></data>
+  <data name="Content.4369D79477AB59514ED5" xml:space="preserve"><value>Semak ID pelayan, rantau dan tetapan disimpan sebelum hosting. Mengubah ID pelayan jika anda tuan rumah beberapa contoh.</value></data>
+  <data name="Content.D13BA6403410112EF3C1" xml:space="preserve"><value>Periksa Start Dedicated Server.bat yang disediakan dan konfigurasi tetapan peluncuran sebelum digunakan. Jangan masukkan kelayakan perkhidmatan dalam talian ke dalam argumen permulaan Synix.</value></data>
+  <data name="Content.6B61DFF2A62423E5A60F" xml:space="preserve"><value>Periksa duckoleon_content\config\ConfigTemplate.txt dan konfigurasi pelayan menggunakan contoh yang diberikan. Permainan ini menguruskan tetapan rangkaian sendiri.</value></data>
+  <data name="Content.E9F781067768AB804510" xml:space="preserve"><value>Synix menggunakan dunia Synix dalam ServerData. Periksa ServerData\appsettings.json dan seting dunia di ServerData\Worlds\Synix sebelum membuka pelayan kepada pemain.</value></data>
+  <data name="Content.6C54B16B91DD167969C4" xml:space="preserve"><value>Periksa tetapan pelayan dan status terbina dalam API yang diterangkan dalam README.md. Titik akhir status menggunakan port 3000 secara lalai.</value></data>
+  <data name="Content.0902C28012A35AAAF42D" xml:space="preserve"><value>Synix memulakan GrappleServer khusus dengan logging diaktifkan. Gunakan tetapan pelayan untuk akses dan rangkaian.</value></data>
+  <data name="Content.DA3CD7EAAB2D7BFDEDF2" xml:space="preserve"><value>Steam preset bermula Dropzone pada Wetlands. Gunakan dokumentasi pelayan yang disediakan untuk mengkaji mod permainan, bilangan bot dan tetapan pertandingan.</value></data>
+  <data name="Content.80886495BA8AF9BD1EF7" xml:space="preserve"><value>Periksa ServerConfig.ini sebelum memulakan. Synix melancarkan ServerMap khusus dengan konfigurasi yang disediakan.</value></data>
+  <data name="Content.707FBCFABCC46AFDD2D3" xml:space="preserve"><value>Gunakan Configs\server.example.ini sebagai rujukan untuk permainan, Steam dan port kueri. Mengedit tetapan pelayan anda sendiri sebelum hosting.</value></data>
+  <data name="Content.8145CEF7AA3E53962EA6" xml:space="preserve"><value>Peluncuran pertama mencipta server.yaml. Hentikan pelayan sebelum mengedit fail. Gunakan server.example.yaml sebagai rujukan dan periksa sekatan akses dan tetapan rangkaian.</value></data>
+  <data name="Content.81AD33A872DF1C99C5DC" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Gang Beasts. Periksa nama, port, kata laluan dan visibiliti awam dalam pembungkus pelayan yang disediakan sebelum hosting.</value></data>
+  <data name="Content.83CF47CCB4AABC6D2839" xml:space="preserve"><value>Profil ini memulakan pelayan GoldSrc bersama dengan mod zamnhlmp. Periksa tetapan mod dan peta yang dipasang sebelum hosting.</value></data>
+  <data name="Content.25840776AD90E9F7A372" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Industrial Legion. Synix bermula Warfare4Server dengan pilihan log Steam. Gunakan tetapan pelayan khusus untuk menyesuaikan akses dan rangkaian.</value></data>
+  <data name="Content.67F531A8B5FF720EFE63" xml:space="preserve"><value>Mulakan sekali, hentikan pelayan, kemudian edit InfiniteRails_Data\config.txt. whitelist.txt kosong membolehkan semua orang menyertai.</value></data>
+  <data name="Content.B4543D3EFFB6D4CF4371" xml:space="preserve"><value>Ini bermula dengan peta EpicCity. Periksa port dengar, had pemain dan nama pelayan sebelum berkongsi pelayan anda.</value></data>
+  <data name="Content.DE1CF3549ED79BC6C19D" xml:space="preserve"><value>Buat server-config.json dengan pengurus pelayan terbungkus atau pilihan pelayan s --init-config. Periksa konfigurasi sebelum memulakan. Jangan masukkan kelayakan perkhidmatan direktori dalam argumen permulaan.</value></data>
+  <data name="Content.D3E7F699A437FA6A51C5" xml:space="preserve"><value>Ikuti panduan pemasangan di bawah Setup Instructions dan periksa JsonData\ServerInfo.json sebelum hosting. Periksa keperluan .NET untuk pembinaan Windows.</value></data>
+  <data name="Content.F04D7E2967731D5588D6" xml:space="preserve"><value>Ulasan KoA\Saved\Config\WindowsServer\GameExample.ini. Tentukan nama sesi, simpan nama dan kata laluan peribadi di Game.ini sebelum hosting.</value></data>
+  <data name="Content.4C9D0FAA9473D14C532E" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Legends of Aria Eternal. Mengkonfigurasi shard anda di peluncuran pelayan khusus. Gunakan peluncur untuk memulakan dan menghentikan pecahan.</value></data>
+  <data name="Content.04CBA0170B9A10D54C0A" xml:space="preserve"><value>Salin server.rp-example.cfg atau server.drift-example.cfg ke server.cfg dan edit sebelum memulakan. Pelayan menggunakan relay Steam. Penghantaran port tidak diperlukan.</value></data>
+  <data name="Content.99C5C149B920F1641EF4" xml:space="preserve"><value>Preset DeathMatch yang disediakan menggunakan direktori konfigurasi DM-Mars dan DedicatedServer2. Periksa Steam dan port permainan sebelum bermula.</value></data>
+  <data name="Content.D8CFB97BE5AB421BBC00" xml:space="preserve"><value>Profil ini memerlukan mod interaktif. Ikuti README_SERVER.txt untuk DirectPlay dan satu kali AllSrv pendaftaran dalam mod interaktif. Hentikan sebarang perkhidmatan Allegiance Windows terlebih dahulu. Synix tidak memasang atau menguruskan perkhidmatan.</value></data>
+  <data name="Content.CC25E4F66FDA9A6678B7" xml:space="preserve"><value>Ini memulakan preset 4v4 Hunt pada Mansion. Periksa peraturan kawasan dan permainan terhadap start_server.bat yang disediakan apabila menukar pilihan pelancaran.</value></data>
+  <data name="Content.CEE2FD0A64BD958CF30B" xml:space="preserve"><value>Pelayan tanpa kepala menggunakan port dari Dedicated Server.bat yang disediakan secara lalai. Periksa tetapan pelayan sebelum hosting.</value></data>
+  <data name="Content.F7AACA4A352632D75AE1" xml:space="preserve"><value>Synix menggunakan pelayan Windows yang boleh dijalankan dalam muat turun alpha. Periksa output pelayan dan selesaikan setup backend yang diperlukan sebelum hosting.</value></data>
+  <data name="Content.0D4CF2B8594B2119D38C" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Operation Valor. Mengkonfigurasi pelayan melalui tetapan yang disediakan. Periksa mod permainan dan tetapan rangkaian yang dipilih sebelum membolehkan pemain menyambung.</value></data>
+  <data name="Content.1CCAAF756ED444CDCDCA" xml:space="preserve"><value>Ulasan SpaceBuilder\Saved\ServerOverrides\Outerstellar_ServerOverrides.ini. Lihat Outerstellar_ServerOverrides_Help.txt untuk tetapan yang disokong.</value></data>
+  <data name="Content.848DB146919D1ED5FF5F" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Over The Top: WWI. Periksa ServerInfo.ini dan ServerConfiguration.ini dalam fail pelayan. Siapkan tetapan rangkaian dan akses ke sana sebelum memulakan.</value></data>
+  <data name="Content.92FC63DABBDC8E90C5EC" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Past Fate. Semak tetapan pelayan khusus dan konfigurasi rangkaian sebelum hosting. Perintah pelancaran Windows datang dari alat pelayan Steam.</value></data>
+  <data name="Content.564D77A8D8ACEE6837F5" xml:space="preserve"><value>Synix melancarkan binari Windows yang dinamakan dalam StartServer.bat. Periksa RemSurvival\Saved\Config\WindowsServer selepas jalan pertama.</value></data>
+  <data name="Content.54DC24711B2CDF1732F5" xml:space="preserve"><value>Sediakan Renown_Combat\Saved\Config\WindowsServer\Engine.ini dengan penerbit s server khusus EpicOnlineServices tetapan terlebih dahulu. Jaga nilai-nilai itu secara peribadi. Periksa beacon berasingan dan port RCON.</value></data>
+  <data name="Content.BACDB74D8257994BC1B3" xml:space="preserve"><value>Masukkan x64 .NET 8 runtime. Dalam config.json, tetapkan AutoStartWorldName kepada dunia sedia ada atau konfigurasikan AutoCreateAndLoadWorld. Simpan cadangan sebelum dunia berubah.</value></data>
+  <data name="Content.86724AB6A83D0357121D" xml:space="preserve"><value>Synix memulakan pelayan tanpa kepala. Periksa tetapan permainan sebelum berkongsi alamatnya.</value></data>
+  <data name="Content.4860439A8BCED94729D4" xml:space="preserve"><value>Gunakan peluncuran pelayan yang disediakan untuk mengkonfigurasi sesi dan memulakan pelayan. Hentikan sesi dalam peluncur sebelum menutupnya.</value></data>
+  <data name="Content.85DE09EE9C1979DAF75B" xml:space="preserve"><value>Edit server.cfg sebelum bermula. Periksa Readme-Server.txt untuk had pelayan dan fail di bawah ServerConfig untuk tetapan permainan.</value></data>
+  <data name="Content.6FF6A69F023C27275282" xml:space="preserve"><value>Baca SERVER_HOSTING_AGREEMENT.txt sebelum hosting. Pelayan khusus menggunakan ID permainan asas Steam apabila ia bermula.</value></data>
+  <data name="Content.9ACF5618ACAAE2E1682B" xml:space="preserve"><value>Synix bermula dedicated_server.exe terus. Semak tetapan konsol pelayan dan permainan sebelum berkongsi butiran sambungan.</value></data>
+  <data name="Content.F807C7F2F9639B77E972" xml:space="preserve"><value>Pelayan bermula dalam mod komuniti. Periksa fail game_server_config JSON dalam Bin.Release.Dedicated untuk sesi yang anda rancang untuk dijalankan.</value></data>
+  <data name="Content.C5E31C2CD327AD101DD2" xml:space="preserve"><value>Periksa konfigurasi pelayan dan simpan lokasi selepas pelancaran pertama. Simpan balik data keselamatan luaran secara berasingan jika ia berada di luar direktori pemasangan.</value></data>
+  <data name="Content.7DC1E46D1C56CA3F5E75" xml:space="preserve"><value>Periksa serverconfig.txt termasuk sebelum hosting. Periksa permainan, pemindahan fail dan Steam port pertanyaan dalam fail itu.</value></data>
+  <data name="Content.0C2B5A28E7529A3BF43A" xml:space="preserve"><value>Permulaan pertama mencipta Configs\WorldConfig.ini. Tunggu permulaan selesai, hentikan pelayan, kemudian edit fail itu sebelum hosting.</value></data>
+  <data name="Content.3A1B86117B2D90F75E26" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Starbound. Mulakan sekali, berhenti, kemudian periksa storage\starbound_server.config. Tentukan sekatan akses dan akaun pemain di sana sebelum berkongsi pelayan.</value></data>
+  <data name="Content.BC8545F6DF70BE18A779" xml:space="preserve"><value>Starwaste mencipta dunia lalai pada permulaan pertama. Gunakan pautan sambungan dengan sijil yang disematkan dari konsol pelayan. Pengguna tempatan mungkin melihat kata laluan sambungan jika anda menyertakannya dalam pilihan permulaan.</value></data>
+  <data name="Content.78A884A763F9A2FC28E6" xml:space="preserve"><value>launch.bat dihantar arahan untuk mod pelayan dan mod permainan. Lengkapkan kedua-dua arahan di tetingkap pelayan. Tutup tingkap itu selepas pelayan keluar.</value></data>
+  <data name="Content.A092F3A20E4049AFCFF7" xml:space="preserve"><value>Periksa options.ini dalam Community-Server-Build. Pelayan yang disediakan mendengar di port TCP 58778. Berkongsi maklumat sambungan hanya dengan pemain yang dipercayai.</value></data>
+  <data name="Content.C6752F0963364125E316" xml:space="preserve"><value>Periksa seting dunia di settings.json sebelum bermula. Synix menyimpan tetapan dunia yang dipasang apabila anda menukar nama pelayan, kata laluan, port atau had pemain.</value></data>
+  <data name="Content.B060CA944F4C3A21A587" xml:space="preserve"><value>Mengkonfigurasi zon menggunakan alat pelayan yang disediakan. Periksa tetapan akses dan keperluan rangkaian sebelum berkongsi zon.</value></data>
+  <data name="Content.47F128FF766E23755396" xml:space="preserve"><value>Mulakan sekali, kemudian berhenti. Ikuti SNM2020\Content\Docs\Dedicated-Server-README.txt untuk menyediakan Saved\Config\WindowsServer\Game.ini. Setkan ID pemilik Steam dan gunakan nama pelayan yang dibenarkan.</value></data>
+  <data name="Content.8860BF1E8453FC53760A" xml:space="preserve"><value>Pilih slot simpan dan peta di dedicated_server_config.json sebelum hosting. Periksa cadangan dan tetapan planet di dedicated_server_attributes.txt.</value></data>
+  <data name="Content.F16D51858CD0ABFBEEF7" xml:space="preserve"><value>Periksa tetapan pelayan dan laluan selepas permulaan pertama. Alat Steam melancarkan pelayan Windows di bawah TheBus\Binaries\Win64.</value></data>
+  <data name="Content.0F6C441C900FEB95FAA4" xml:space="preserve"><value>Visibiliti lalai ialah LAN. Periksa server.cfg selepas pelancaran pertama dan tentukan kata laluan sebelum membenarkan pemain Internet.</value></data>
+  <data name="Content.0A8EE178D54DD2A61ECB" xml:space="preserve"><value>Peluncur Windows memerlukan PowerShell. Periksa README.en.md dan konfigurasi persekitaran sebelum hosting. Fail example.env adalah rujukan sahaja.</value></data>
+  <data name="Content.327D63674208FD63D20C" xml:space="preserve"><value>Synix memulakan pelayan berdedikasi dengan Steam pelayan dan log pilihan. Periksa log pelayan untuk maklumat sambungan anda.</value></data>
+  <data name="Content.0ABCA0BDF7EA79C4C93A" xml:space="preserve"><value>Synix memulakan mod TTT dalam mod konsol. Periksa ttt\server.cfg dan putaran peta sebelum hosting.</value></data>
+  <data name="Content.F12DF8A60E6E5E16CAC1" xml:space="preserve"><value>Periksa README_server.txt sebelum hosting. Port pertanyaan = Port permainan + 1. Biarkan kedua-duanya bebas untuk setiap kes.</value></data>
+  <data name="Content.DE4233E3CCCD21AECEAD" xml:space="preserve"><value>Masuk ke Steam dengan akaun yang memiliki Ultimate Poker. Mengkonfigurasi jadual dan tetapan akses anda di UP Server. Pastikan maklumat sambungan di tingkapnya sebelum menjemput pemain.</value></data>
+  <data name="Content.27D9634B419469EBB08A" xml:space="preserve"><value>Pertahankan laluan simpan dan senario yang sama antara permulaan semula. Periksa semula README yang disediakan untuk keperluan Steam yang boleh diedarkan semula. Laluan permainan menggunakan relay Steam.</value></data>
+  <data name="Content.51E0E4EA3D144613DFB5" xml:space="preserve"><value>Periksa log pelayan dan tetapan permainan selepas pelancaran pertama. Mengkonfigurasi akses dalam fail pelayan permainan.</value></data>
+  <data name="Content.947EC64610966BC96E03" xml:space="preserve"><value>Profil ini menggunakan Windows Vengeance Reboot pelaksanaan dari alat pelayan khusus. Semak tetapan pelayan sebelum hosting.</value></data>
+  <data name="Content.798A5EF49D234B24A0D3" xml:space="preserve"><value>Mengedit playlist.txt dan semak manual.txt sebelum hosting. Set prasetron pelancaran Steam membolehkan bot.</value></data>
+  <data name="Content.9CE4EDD0406B9F7C99E3" xml:space="preserve"><value>Lihat fail serverprefs yang dipasang dan pilih dunia di konsol pelayan. Gunakan pilihan pelayan yang sama untuk permulaan seterusnya.</value></data>
+  <data name="Content.CC8783D4F0D68ADC3565" xml:space="preserve"><value>Gunakan WildOmissionServerConfigurator.exe yang disediakan untuk mengkonfigurasi pelayan khusus sebelum memulakannya di Synix.</value></data>
+  <data name="Content.A370F941B268210BBBC3" xml:space="preserve"><value>Gunakan tetingkap pelayan khusus untuk memilih dan menyusun dunia. Pastikan tetapan rangkaian untuk dunia yang dipilih sebelum berkongsi.</value></data>
+  <data name="Content.798000DC29579783A240" xml:space="preserve"><value>Semak semula tetapan dan pilihan akses yang disediakan oleh Zector7Server sebelum berkongsi maklumat sambungan anda.</value></data>
+  <data name="Content.BAB6AE55AB54BA4D237E" xml:space="preserve"><value>Ini edisi GoldSrc. Periksa zp\server.cfg sebelum memulakan dan gunakan peta yang dipasang di bawah zp\maps.</value></data>
+  <data name="Content.C4A84965C44050423F62" xml:space="preserve"><value>Ulasan ZSGO\Content\DedicatedServer\ServerConfig.json. Gunakan nilai yang berbeza untuk permainan dan Steam port pertanyaan.</value></data>
 </root>

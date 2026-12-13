@@ -306,9 +306,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				}
 
 				string launchPath = GameLaunchCommandBuilder.ResolveExecutablePath(server, game);
-				string extension = Path.GetExtension(launchPath);
-				if (!extension.Equals(".bat", StringComparison.OrdinalIgnoreCase) &&
-					!extension.Equals(".cmd", StringComparison.OrdinalIgnoreCase))
+				if (!GameLaunchCommandBuilder.TryGetLauncherKind(launchPath, out GameLauncherKind kind) ||
+					kind == GameLauncherKind.NativeExecutable)
 				{
 					return [];
 				}

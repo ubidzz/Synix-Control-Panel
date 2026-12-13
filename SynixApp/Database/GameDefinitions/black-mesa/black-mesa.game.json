@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "definitionRevision": 3,
+  "definitionRevision": 4,
   "id": "black-mesa",
   "catalogOrder": 68,
   "game": "Black Mesa",
@@ -38,7 +38,7 @@
   "eosDeploymentId": "",
   "configuration": {
     "schemaVersion": 1,
-    "revision": 1,
+    "revision": 2,
     "managedInputs": [
       "ServerName",
       "ServerPassword",
@@ -46,7 +46,7 @@
     ],
     "templates": [
       {
-        "revision": 1,
+        "revision": 2,
         "relativePath": "bms\\cfg\\server.cfg",
         "templateFile": "server.cfg"
       }

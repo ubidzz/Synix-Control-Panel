@@ -12,7 +12,7 @@ internal enum ConfigurationServerField
 }
 
 internal sealed record ConfigurationServerBinding(string Key, ConfigurationServerField Field, string? Path = null,
-	string? ItemIdentityKey = null, string? ItemIdentityValue = null)
+	string? ItemIdentityKey = null, string? ItemIdentityValue = null, string? UnsetValue = null)
 {
 	internal IEnumerable<ConfigLine> FindValues(IReadOnlyList<ConfigLine> lines, StringComparison comparison)
 	{
