@@ -59,7 +59,7 @@ namespace Synix_Control_Panel.SynixEngine
 			if (!expired && !external && !server.PID.HasValue && server.ServerProcesses.Count == 0)
 				return; // The launcher has not returned a process yet.
 
-			// Only the heartbeat changes state. A slow probe cannot extend the deadline or
+			// Only the heartbeat changes state. A slow probe cannot extend the deadline or 
 			// mark a stopped/restarted server online when it eventually completes.
 			Task<bool>? probe = server.StartupProbe;
 			bool ready = probe?.IsCompletedSuccessfully == true && probe.Result;

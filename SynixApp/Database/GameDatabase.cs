@@ -15,6 +15,7 @@ using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
 
 namespace Synix_Control_Panel.SynixApp.Database
 {
+	// AI assisted with building the game database and researching server startup arguments.
 	public static class GameDatabase
 	{
 		public static IReadOnlyList<GameInfo> GetGames => games;

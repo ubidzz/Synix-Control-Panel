@@ -3,12 +3,11 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
-# User-specific files
-# Local assistant attachments, workspace state, and caches are not application files.
-.codex/
-.codex-*
+# Local attachments and caches
+.*-attachments/
 .cache/
 
+# User-specific files
 *.rsuser
 *.suo
 *.user
