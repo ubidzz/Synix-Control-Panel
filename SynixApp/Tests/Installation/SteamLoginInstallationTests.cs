@@ -75,7 +75,6 @@ public sealed class SteamLoginInstallationTests
 			["Starbound"] = "533830",
 			["Stormworks: Build and Rescue"] = "573090",
 			["Takedown: Red Sabre"] = "261020",
-			["Terraria"] = "105600",
 			["The Haunted: Hell's Reach"] = "43210",
 			["Ultimate Poker"] = "1050410"
 		};
@@ -174,6 +173,8 @@ public sealed class SteamLoginInstallationTests
 			string executable = Path.Combine(folder.FullName, game.ExeName);
 			Directory.CreateDirectory(Path.GetDirectoryName(executable)!);
 			File.WriteAllText(executable, "");
+			Assert.True(Core.ShouldConfirmSteamAccountForRetry(server, game, interactive: true));
+			File.WriteAllText(executable, "server");
 			Assert.False(Core.ShouldConfirmSteamAccountForRetry(server, game, interactive: true));
 		}
 		finally

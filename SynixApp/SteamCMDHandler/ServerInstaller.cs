@@ -11,6 +11,7 @@
 // 3. The "Synix" brand and logic remain the property of Jason Turner.
 // ============================================================================
 using Synix_Control_Panel.SynixEngine;
+using Synix_Control_Panel.SynixEngine.ModManagement;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using System.Diagnostics;
@@ -27,12 +28,46 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 		// exit code 8 for unrelated problems, so the exit code alone isn't enough.
 		internal const int MissingSteamLicense = -2;
 		internal const int MissingSharedContent = -3;
+		internal const int MissingServerProgram = -4;
 
 		// SteamCMD can report a complete server tool while its shared game depot is empty.
 		internal static string[] GetMissingSteamInstallFiles(GameServer server, GameInfo game)
 		{
 			string[] missing = game.RequiresSharedSteamContent ? Core.GetMissingLaunchFiles(server, game) : [];
-			return File.Exists(Path.Combine(server.InstallPath, game.ExeName)) ? missing : [game.ExeName, .. missing];
+			var program = new FileInfo(Path.Combine(server.InstallPath, game.ExeName));
+			return program.Exists && program.Length > 0 && !BundledServerDownload.IsRetiredLauncher(game, program)
+				? missing : [game.ExeName, .. missing];
+		}
+
+		internal static int VerifySteamServer(GameServer server, GameInfo game, Action<string> log)
+		{
+			string[] missing = GetMissingSteamInstallFiles(server, game);
+			if (missing.Length > 0)
+			{
+				int code = game.RequiresSharedSteamContent ? MissingSharedContent : MissingServerProgram;
+				log(LocalizationManager.Get("RequiredFiles.Activity.Missing",
+					string.Join(", ", missing), GetSteamError(code, game)));
+				return code;
+			}
+
+			// The Red Orchestra base server supplies UCC. Darkest Hour's runtime
+			// identity belongs in System, never in a SteamCMD app_update command.
+			if (game.BaseServerAppId != null)
+			{
+				string marker = ModPathSafety.Resolve(server.InstallPath, @"System\steam_appid.txt");
+				string id = game.LaunchBehavior.SteamAppId;
+				if (!File.Exists(marker))
+				{
+					using FileStream created = new(marker, FileMode.CreateNew);
+					created.Write(Encoding.ASCII.GetBytes(id));
+				}
+				else if (File.ReadAllText(marker).Trim() != id)
+				{
+					ModPathSafety.EnsureNoLinks(marker + ".synix.bak");
+					ConfigurationFileWriter.WriteAtomically(marker, Encoding.ASCII.GetBytes(id));
+				}
+			}
+			return 0;
 		}
 
 		public static int Install(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
@@ -231,6 +266,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					Volatile.Read(ref hasInternalError) == 1
 						? 99
 						: process.ExitCode;
+				if (resultCode == 0)
+					resultCode = VerifySteamServer(server, blueprint, logCallback!);
 			}
 			catch (Exception ex)
 			{
@@ -297,6 +334,10 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			ArgumentNullException.ThrowIfNull(server);
 			ArgumentNullException.ThrowIfNull(blueprint);
 			TrustedGameDefinitionCatalog.ValidateSteamBranch(blueprint.SteamBranch, blueprint.Game);
+			if (blueprint.DefinitionId == "terraria" || blueprint.AppID is "105600" or "105610" or "1247090")
+				throw new InvalidOperationException(LocalizationManager.Get("Validator.GameFilesMissing"));
+			if (BundledServerDownload.For(blueprint) is { } bundled && !bundled.Matches(blueprint, blueprint.RequiredArgs))
+				throw new InvalidOperationException(bundled.InvalidLaunchMessage(blueprint));
 
 			if (blueprint.RequiresSteamLogin &&
 				string.IsNullOrWhiteSpace(server.SteamAccountName))
@@ -335,6 +376,12 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			{
 				startInfo.ArgumentList.Add("+app_set_config");
 				startInfo.ArgumentList.Add(blueprint.SteamAppConfig);
+			}
+			if (blueprint.BaseServerAppId is string baseServer)
+			{
+				startInfo.ArgumentList.Add("+app_update");
+				startInfo.ArgumentList.Add(baseServer);
+				startInfo.ArgumentList.Add("validate");
 			}
 			startInfo.ArgumentList.Add("+app_update");
 			startInfo.ArgumentList.Add(blueprint.AppID);
@@ -524,27 +571,12 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					consoleLogStart);
 
 				int? logResult = GetAuthenticatedInstallLogResult(newConsoleLog, blueprint.AppID);
+				if (blueprint.BaseServerAppId is string baseServer &&
+					GetAuthenticatedInstallLogResult(newConsoleLog, baseServer) is int baseResult &&
+					baseResult != 0 && logResult != MissingSteamLicense)
+					logResult = baseResult;
 				if (logResult == MissingSteamLicense)
 					return MissingSteamLicense;
-
-				if (blueprint.RequiresSharedSteamContent &&
-					(logResult == 0 || (logResult == null && process.ExitCode == 0)))
-				{
-					string[] missing = GetMissingSteamInstallFiles(server, blueprint);
-					if (missing.Length > 0)
-					{
-						logCallback?.Invoke(LocalizationManager.Get("RequiredFiles.Activity.Missing",
-							string.Join(", ", missing), Core.GetLaunchFileInstructions(blueprint)));
-						return MissingSharedContent;
-					}
-				}
-
-				if (logResult == 0)
-				{
-					logCallback?.Invoke(
-						LocalizationManager.Get("Installer.Activity.AuthenticatedDownloadComplete", blueprint.Game));
-					return 0;
-				}
 
 				if (logResult == 98)
 				{
@@ -553,22 +585,16 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					return 98;
 				}
 
-				if (process.ExitCode != 0)
+				if (logResult == null && process.ExitCode != 0)
 					return process.ExitCode;
 
-				string installedExecutable = Path.Combine(
-					server.InstallPath,
-					blueprint.ExeName);
-				if (File.Exists(installedExecutable))
-				{
-					logCallback?.Invoke(
-						LocalizationManager.Get("Installer.Activity.ExecutablePresentWithoutCompletion"));
-					return 0;
-				}
-
-				logCallback?.Invoke(
-					LocalizationManager.Get("Installer.Activity.InstallationUnverified"));
-				return 98;
+				int verified = VerifySteamServer(server, blueprint, logCallback!);
+				if (verified != 0)
+					return verified;
+				logCallback?.Invoke(logResult == 0
+					? LocalizationManager.Get("Installer.Activity.AuthenticatedDownloadComplete", blueprint.Game)
+					: LocalizationManager.Get("Installer.Activity.ExecutablePresentWithoutCompletion"));
+				return 0;
 			}
 			catch (Exception ex)
 			{
@@ -666,6 +692,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			MinecraftRuntimeArtifact? pluginArtifact = null;
 			MinecraftMetadataService.MinecraftVersionMetadata? minecraftMetadata = null;
 			bool isBedrock = MinecraftControlProfile.IsBedrock(server);
+			bool isTerraria = blueprint.DefinitionId == "terraria";
 
 			if (blueprint.Game.Equals("Minecraft", StringComparison.OrdinalIgnoreCase))
 			{
@@ -781,6 +808,22 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					return -1;
 				}
 			}
+			else if (isTerraria)
+			{
+				try
+				{
+					if (blueprint.DownloadUrl != TerrariaServerPackage.IndexUrl || blueprint.ExeName != "TerrariaServer.exe")
+						throw new InvalidDataException(LocalizationManager.Get("Validator.GameFilesMissing"));
+					string index = await TerrariaServerPackage.Client.GetStringAsync(TerrariaServerPackage.IndexUrl);
+					downloadUrl = TerrariaServerPackage.ResolveArchive(index);
+					fileName = Path.GetFileName(new Uri(downloadUrl).AbsolutePath);
+				}
+				catch (Exception ex)
+				{
+					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.MetadataResolutionFailed", ex.Message));
+					return -1;
+				}
+			}
 			else if (!string.IsNullOrWhiteSpace(blueprint.DownloadUrl))
 			{
 				downloadUrl = blueprint.DownloadUrl;
@@ -810,18 +853,18 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				using (HttpRequestMessage request = new(HttpMethod.Get, downloadUrl))
 				{
 					request.Version = new Version(1, 1);
-					using HttpResponseMessage response = await _httpClient.SendAsync(
+					HttpClient client = isTerraria ? TerrariaServerPackage.Client : _httpClient;
+					using HttpResponseMessage response = await client.SendAsync(
 						request,
 						HttpCompletionOption.ResponseHeadersRead);
 					response.EnsureSuccessStatusCode();
 					long? totalBytes = response.Content.Headers.ContentLength;
 
 					await using Stream contentStream = await response.Content.ReadAsStreamAsync();
-					await using FileStream fileStream = new(
-						fullFilePath,
-						FileMode.Create,
-						FileAccess.Write,
-						FileShare.None);
+					await using FileStream fileStream = isTerraria
+						? new(Path.Combine(Path.GetTempPath(), Path.GetRandomFileName()), FileMode.CreateNew,
+							FileAccess.ReadWrite, FileShare.None, 81920, FileOptions.DeleteOnClose)
+						: new(fullFilePath, FileMode.Create, FileAccess.Write, FileShare.None);
 					byte[] buffer = new byte[8192];
 					long totalRead = 0;
 					int bytesRead;
@@ -829,6 +872,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 
 					while ((bytesRead = await contentStream.ReadAsync(buffer, 0, buffer.Length)) > 0)
 					{
+						if (isTerraria && totalRead + bytesRead > TerrariaServerPackage.MaxArchiveSize)
+							throw new InvalidDataException(LocalizationManager.Get("Validator.GameFilesMissing"));
 						await fileStream.WriteAsync(buffer, 0, bytesRead);
 						totalRead += bytesRead;
 
@@ -841,6 +886,14 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 								lastReportedPercent = percent;
 							}
 						}
+					}
+					if (isTerraria)
+					{
+						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.Extracting", fileName));
+						fileStream.Position = 0;
+						TerrariaServerPackage.ExtractWindows(fileStream, fileName, server.InstallPath);
+						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ExtractionComplete"));
+						return 0;
 					}
 				}
 
@@ -1381,6 +1434,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				MissingSteamLicense when game != null => LocalizationManager.Get(
 					"Installer.SteamError.NoSubscription", game.Game, game.AppID),
 				MissingSharedContent when game != null => Core.GetLaunchFileInstructions(game),
+				MissingServerProgram => LocalizationManager.Get("Validator.GameFilesMissing"),
 				96 => LocalizationManager.Get("Installer.SteamError.AuthorizationFailed"),
 				97 => LocalizationManager.Get("Installer.SteamError.AccountRequired"),
 				98 => LocalizationManager.Get("Installer.SteamError.LoginFailed"),

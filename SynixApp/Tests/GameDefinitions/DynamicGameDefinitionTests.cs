@@ -901,7 +901,7 @@ public sealed class DynamicGameDefinitionTests
 		Assert.True(report.IsValid, report.ToPlainText());
 		Assert.Equal(300, report.DefinitionCount);
 		Assert.True(report.TemplateCount >= 4);
-		Assert.Equal(63, report.PostInstallActionCount);
+		Assert.Equal(60, report.PostInstallActionCount);
 		Assert.True(report.ManagedSettingBindingCount >= 8);
 		Assert.True(
 			report.DefinitionTestCount >= report.DefinitionCount + 4);

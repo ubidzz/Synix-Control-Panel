@@ -20,6 +20,7 @@ using Synix_Control_Panel.SynixApp.Localization;
 
 namespace Synix_Control_Panel.SynixApp.UI.Help
 {
+	// The original HelpGUI.cs file, including its built-in help topics, was generated with AI.
 	public partial class HelpGUI : Form
 	{
 		private const uint WdaExcludeFromCapture = 0x00000011;

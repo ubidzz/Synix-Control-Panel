@@ -337,6 +337,8 @@ Synix is an independently developed application and does not currently have a pa
 
 Synix includes automated tests and release-readiness checks, but one developer cannot test every supported server after every game update.
 
+The Synix developer used AI to help build the game database, research server startup arguments, and generate the original built-in Help file (`HelpGUI.cs`).
+
 If a server fails to install, start, stop, update, or report its status correctly:
 
 1. Open **Settings → Report a Problem** in Synix.

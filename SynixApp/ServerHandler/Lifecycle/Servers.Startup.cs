@@ -197,7 +197,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 					string fullExePath = GameLaunchCommandBuilder.ResolveExecutablePath(server, dbEntry);
 					string binDir = GameLaunchCommandBuilder.ResolveWorkingDirectory(server, dbEntry, fullExePath);
 
-					if (!File.Exists(fullExePath))
+					if (!File.Exists(fullExePath) || BundledServerDownload.IsRetiredLauncher(dbEntry, new FileInfo(fullExePath)))
 					{
 						logCallback?.Invoke(ServerActivityHistory.Describe(server, "ServerStart.Activity.ExecutableMissing", fullExePath), Color.Red);
 						_ = Core.Instance.SendDiscordNotification(

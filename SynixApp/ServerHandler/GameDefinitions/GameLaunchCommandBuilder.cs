@@ -292,6 +292,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				arguments = AppendExtraArguments(arguments, server.ExtraArgs);
 
 			arguments = arguments.Trim();
+			// Verify the actual first argument. A server name, password or later
+			// extra argument containing "-dedicated" must not select server mode.
+			if (BundledServerDownload.For(definition) is { } bundled &&
+				!bundled.Matches(definition, arguments))
+			{
+				arguments = string.Empty;
+				errorMessage = bundled.InvalidLaunchMessage(definition);
+				return false;
+			}
 			if (commandScript && !TryValidateCommandScriptArguments(arguments, out errorMessage))
 			{
 				arguments = string.Empty;

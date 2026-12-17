@@ -470,6 +470,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				if (!string.IsNullOrWhiteSpace(value))
 					summary.Add((key, value));
 			}
+			if (definition != null && BundledServerDownload.For(definition) is { } bundled)
+			{
+				Add("VerificationStep.Install", $"SteamCMD {bundled.AppId} · {bundled.DownloadContents}");
+				Add("VerificationStep.Start", bundled.ServerCommand);
+			}
 			Add("ServerSetup.Review.Version", pnlPageGeneral.GameVersion);
 			if (pnlPageGeneral.IsMinecraftSelected)
 			{

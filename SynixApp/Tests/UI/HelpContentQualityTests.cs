@@ -96,18 +96,14 @@ public sealed class HelpContentQualityTests
 	[Fact]
 	public void SupportAndDownloadLinks_AreActionableAndNotVersionPinned()
 	{
+		static string[] ExtractUrls(string text) =>
+			Regex.Matches(text, @"https?://[^\s]+").Select(match => match.Value).ToArray();
+
+		using var license = new StreamReader(typeof(HelpGUI).Assembly.GetManifestResourceStream("Synix.License.md")!);
 		string[] expectedUrls =
 		[
+			.. ExtractUrls(license.ReadToEnd()),
 			"https://github.com/ubidzz/Synix-Control-Panel/releases/latest",
-			"https://github.com/ubidzz/Synix-Control-Panel/releases",
-			"https://synix.info",
-			"https://synix.info.",
-			"https://synix.info/api/presence",
-			"https://manager.synix.info",
-			"https://openai.com/policies/privacy-policy/",
-			"https://www.cloudflare.com/privacypolicy/.",
-			"https://synix.info/license/",
-			"https://synix.info/support/.",
 			"https://github.com/ubidzz/Synix-Control-Panel/issues",
 			"https://github.com/ubidzz/Synix-Control-Panel",
 			"https://discord.gg/WduKEU3j8s",
@@ -115,7 +111,7 @@ public sealed class HelpContentQualityTests
 			"https://account.duneawakening.com/"
 		];
 		string text = string.Join("\n", HelpGUI.CreateHelpArticles().Values.Select(article => article.Answer));
-		string[] urls = Regex.Matches(text, @"https?://[^\s]+").Select(match => match.Value).ToArray();
+		string[] urls = ExtractUrls(text);
 
 		Assert.Equal(expectedUrls.Order(StringComparer.Ordinal), urls.Order(StringComparer.Ordinal));
 		Assert.All(urls, url => Assert.Equal(Uri.UriSchemeHttps, new Uri(url).Scheme));
