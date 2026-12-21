@@ -1023,13 +1023,12 @@ Hold valgfrie RCON eller administrationsslutpunkter lokale, medmindre du har en 
 
 3. Officiel dokumentation: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Kræver en kompatibel Metamod:Source og SourceMod build til denne serverversion. Kompilerede.smx plugins går i ageofchivalry/addons/sourcemod/plugins; ledsagende oversættelser, spildata og udvidelser bevarer deres dokumenterede mapper.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – BEGRÆNSET PROPRIETÆR KILDETILGÆNGELIG LICENS
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – BEGRÆNSET PROPRIETÆR KILDETILGÆNGELIG LICENS
 
-Licensrevision 1.4 — 11. november 2026
+Licensrevision 1.5 — 2026-12-21
 
 Dette er licensens revision, ikke Synix-appens version.
 Ophavsret © 2026 Jason Turner. Alle rettigheder forbeholdes.
-U.S. Ansøgning om registrering af ophavsret: Afventende
 
 Denne licens gælder for Synix Kontrolpanel til fjernsyn-softwaren, herunder dens kildekode, kompilerede binære filer, brugergrænseflade, dokumentation, illustrationer, logoer og andre medfølgende materialer (samlet kaldet &quot;Softwaren&quot;).
 

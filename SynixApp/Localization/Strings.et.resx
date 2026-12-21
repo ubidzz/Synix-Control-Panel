@@ -12812,13 +12812,12 @@ Hoidke valikulised RCON või administreerimise lõpp-punktid lokaalsed, välja a
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Selle serveri versiooni jaoks on vaja ühilduvat Metamod:Source ja SourceMod ehitamist. Kompileeritud .smx pluginad lähevad ageofchivalry/addons/sourcemod/plugins; kaasasolevad tõlked, gamedata ja laiendused säilitavad oma dokumenteeritud kaustad.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROLLIPANEEL – PIIRATUD VARAGA LÄBIVAATAV LITSENTS
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROLLIPANEEL – PIIRATUD VARAGA LÄBIVAATAV LITSENTS
 
-Litsentsi versioon 1.4 – 11. november 2026
+Litsentsi versioon 1.5 — 2026-12-21
 
 See on litsentsi redaktsioon, mitte Synixi rakenduse versioon.
 Autoriõigus © 2026 Jason Turner. Kõik õigused kaitstud.
-USA autoriõiguse registreerimise taotlus: ootel
 
 See litsents kehtib Synix juhtpaneeli tarkvarale, sealhulgas selle lähtekoodile, kompileeritud binaaridele, kasutajaliidesele, dokumentatsioonile, kunstiteostele, logodele ja muudele kaasasolevatele materjalidele (ühiselt &quot;tarkvara&quot;).
 

@@ -1,5 +1,7 @@
-// PROJECT: Synix Game Server Control Panel
-// COPYRIGHT: © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.Design.Controls;
 

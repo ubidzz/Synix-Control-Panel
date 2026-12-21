@@ -12216,13 +12216,12 @@ Uża l-azzjoni Stop jew Restart tad-dashboard għall-bidliet taċ-ċiklu tal-ħa
 
 3. Dokumentazzjoni uffiċjali: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Teħtieġ build kompatibbli ta' Metamod:Source u SourceMod għal din il-verżjoni tas-server. Il-plugins .smx kompiljati jmorru fl-età ta' ċivalenza/addons/modalità tas-sors/plugins; it-traduzzjonijiet, id-dejta tal-logħob u l-estensjonijiet li jakkumpanjaw iżommu l-folders dokumentati tagħhom.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL
 
-Ir-reviżjoni tal-liċenzja 1.4  ?? Novembru 11, 2026
+Ir-reviżjoni tal-liċenzja 1.5 — 2026-12-21
 
 Din hija r-reviżjoni tal-liċenzja, mhux il-verżjoni tal-applikazzjoni Synix.
 Copyright © 2026 Jason Turner. Id-drittijiet kollha riżervati.
-Stati Uniti Applikazzjoni għar-reġistrazzjoni tad-drittijiet tal-awtur: Inżamma
 
 Din il-liċenzja tapplika għas-softwer tal-Panel ta' Kontroll Synix, inkluż il-kodiċi tas-sors tiegħu, il-binarji kkumpilati, l-interface tal-utent, id-dokumentazzjoni, l-arti, il-logo, u materjali oħra inklużi (kollettivament, is-Software)
 

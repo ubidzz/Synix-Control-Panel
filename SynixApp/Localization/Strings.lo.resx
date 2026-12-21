@@ -12216,13 +12216,12 @@ Schedules ເປີດການຕັ້ງຄ່າ restart ແລະການ�
 
 3. ເອກະສານທາງການ: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>ຮຽກຮ້ອງໃຫ້ Metamod:Source ແລະ SourceMod ສ້າງເຂົ້າກັນໄດ້ ສໍາ ລັບເວີຊັນເຄື່ອງແມ່ຂ່າຍນີ້. Plugins .smx ທີ່ຖືກຄອມພິວເຕີ້ເຂົ້າໄປໃນອາຍຸຂອງ chivalry/addons/sourcemod/plugins; ການແປພາສາ, ຂໍ້ມູນເກມແລະການຂະຫຍາຍທີ່ຕິດຕາມຮັກສາເອກະສານຂອງພວກມັນ.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>PANEL CONTROL SYNIX  ?? LICENSE PROPERTY LIMITED SOURCE-available
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>PANEL CONTROL SYNIX  ?? LICENSE PROPERTY LIMITED SOURCE-available
 
-ການປັບປຸງໃບອະນຸຍາດ 1.4  ?? ພະຈິກ 11, 2026
+ການປັບປຸງໃບອະນຸຍາດ 1.5 — 2026-12-21
 
 ນີ້ແມ່ນການປັບປຸງໃບອະນຸຍາດ, ບໍ່ແມ່ນສະບັບຂອງ Synix app.
 Copyright © 2026 Jason Turner ສິດທິທັງ ຫມົດ ແມ່ນຄຸ້ມຄອງ.
-ສະຫະລັດ ຄໍາຮ້ອງສະຫມັກ ສໍາ ລັບການລົງທະບຽນສິດທິບັດ: ກໍາ ລັງລໍຖ້າ
 
 ໃບອະນຸຍາດນີ້ ນໍາ ໃຊ້ ສໍາ ລັບຊອບແວ Synix Control Panel, ລວມທັງລະຫັດແຫຼ່ງຂອງມັນ, binaries ທີ່ຖືກສະກັດສົມ, ຫນ້າ ກາກຜູ້ໃຊ້, ເອກະສານ, ຜົນງານສິລະປະ, ໂລໂກ້ແລະວັດສະດຸອື່ນໆທີ່ລວມເຂົ້າ (ລວມກັນ,  ?? ຊອບແວ ??).
 

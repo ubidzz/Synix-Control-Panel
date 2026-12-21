@@ -12216,13 +12216,12 @@ Maacht opziell RCON oder Administratioun Endpunkte lokal, ausser Dir hutt eng s�
 
 3. Offiziell Dokumentatioun: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Erfuerdert eng kompatibel Metamod:Source an SourceMod Build fir dës Serverversioun. Kompiliéiert .smx Plugins ginn am Alter vun Chivalry/Addons/Sourcemod/Plugins; déi begleitend iwwersetzungen, gamedaten an extensiounen halen hir dokumentéiert folders.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
 
-Lizenzrevisioun 1.4  ?? November 11, 2026
+Lizenzrevisioun 1.5 — 2026-12-21
 
 Dëst ass d'Lizenzrevisioun, net d'Synix Appversioun.
 Copyright © 2026 Jason Turner All Rechter reservéiert.
-D'USA Copyright Registratioun Uwendung: Ausgesat
 
 Dës Lizenz gëllt fir d'Synix Control Panel Software, inklusiv säin Quellcode, kompiliéiert Binären, Benotzerinterface, Dokumentatioun, Kunstwerk, Logos an aner enthalen Materialien (kollektiv, d'  ??Software ??).
 

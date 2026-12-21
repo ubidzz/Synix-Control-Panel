@@ -12216,13 +12216,12 @@ Mbani RCON opsional ose pika të fundit të administrimit lokale, përveç nëse
 
 3. Dokumentacioni zyrtar: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Kërkon një ndërtim të pajtueshëm Metamod:Source dhe SourceMod për këtë version server. Plug-ins .smx të kompiliuar shkojnë në epokën e pikturës / shtojcave / modit burim/plug-ins; Përkthimet e shoqëruara, të dhënat e lojërave dhe zgjatjet mbajnë dosjet e tyre të dokumentuara.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL
 
-Revision i licencës 1.4 ?? Nëntor 11, 2026
+Revision i licencës 1.5 — 2026-12-21
 
 Ky është rishikimi i licencës, jo versioni i aplikacionit Synix.
 Copyright © 2026 Jason Turner. Të gjitha të drejtat e rezervuara.
-Shtetet e Bashkuara Aplikacioni i regjistrimit të të drejtave të autorit: Në pritje
 
 Kjo licencë zbatohet për softuerin Synix Control Panel, duke përfshirë kodin e tij burim, binaritë e kompilituar, ndërfaqen e përdoruesit, dokumentimin, artwork, logot dhe materialet e tjera të përfshira (kolektivisht,  ?? Software ??).
 

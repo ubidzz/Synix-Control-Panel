@@ -12216,13 +12216,12 @@ Legg valfrie RCON- eller administrasjonsendpunktar lokale, med mindre du har ein
 
 3. Officiell dokumentasjon: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Trenger ein kompatibel Metamod:Source og SourceMod build for denne serverversjonen. Kompilierte .smx-plugins går inn i ageofchivalry/addons/sourcemod/plugins; omsetningar, gamedata og utvidingar som følgjer dei, beholdar dei dokumenterte mappa.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVIABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVIABLE LICENSE
 
-Lisenseversjon 1.4  ?? november 11, 2026
+Lisenseversjon 1.5 — 2026-12-21
 
 Dette er lisensrevisa, ikkje Synix-versjonen.
 Copyright © 2026 Jason Turner Alle rettar reserverte.
-USA Registrering av opphavsrett: Ventar
 
 Denne lisensen gjeld for Synix Control Panel-programvaren, inkludert kildekoden, kompilate binære, brukergrensesnitt, dokumentasjon, kunstverk, logo og andre inkluderte materiale (kollektivt,  ??Software ??).
 

@@ -1,3 +1,7 @@
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.ComponentModel;
 using Synix_Control_Panel.SynixApp.Design.Controls;
 using Synix_Control_Panel.SynixApp.Localization;

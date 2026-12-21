@@ -2396,13 +2396,12 @@ Pokud nemáte zabezpečené uspořádání vzdálené správy, ponechte koncové
 
 3. Oficiální dokumentace: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Vyžaduje kompatibilní Metamod:Source a SourceMod sestavení pro tuto verzi serveru. Kompilované.smx pluginy jdou do ageofchivalry/addons/sourcemod/plugins; doprovodné překlady, herní data a rozšíření si zachovávají své dokumentované složky.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – LIMITOVANÁ PROPRIETÁRNÍ ZDROJOVÁ LICENCE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – LIMITOVANÁ PROPRIETÁRNÍ ZDROJOVÁ LICENCE
 
-Revize licence 1.4 — 11. listopadu 2026
+Revize licence 1.5 — 2026-12-21
 
 Toto je revize licence, nikoli verze aplikace Synix.
 Autorská práva © 2026 Jason Turner. Všechna práva vyhrazena.
-U.S. Žádost o registraci autorských práv: Čekající
 
 Tato licence se vztahuje na software Synix Ovládací panel, včetně jeho zdrojového kódu, kompilovaných binárních souborů, uživatelského rozhraní, dokumentace, grafiky, log a dalších zahrnutých materiálů (souhrnně „Software“).
 

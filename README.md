@@ -409,9 +409,11 @@ Synix is developed independently and made available for personal use without a s
 
 ## 📄 License
 
-Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md), revision 1.3 (November 7, 2026), including the public activity-counter and remote-access privacy notices.
+Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md). The license includes the privacy notices for the activity counter and remote access.
 
 You may view the source and make private personal modifications. Redistribution, public modified releases, rebranding, and commercial use require written permission from the copyright holder.
+
+The U.S. Copyright Office approved the amended claim for the original, human-authored code in the submitted version of Synix. The claim excludes AI-generated code and does not extend to later additions.
 
 ---
 

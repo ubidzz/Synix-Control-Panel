@@ -2395,13 +2395,12 @@ Güvenli bir uzaktan yönetim düzenlemesine sahip olmadıkça RCON veya yöneti
 
 3. Resmi Belge: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Bu sunucu sürümü için uyumlu bir Metamod:Source ve SourceMod yapı gerektirir. Derlenmiş.smx eklentileri ageofchivalry/addons/sourcemod/plugins&apos;e gider; eşlik eden çeviriler, gamedata ve eklentiler belgelenmiş klasörlerini korurlar.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROL PANELİ - Kısıtlı Özel Kaynak Lisansı
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROL PANELİ - Kısıtlı Özel Kaynak Lisansı
 
-Lisans revizyonu 1.4 — 11 Kasım 2026
+Lisans revizyonu 1.5 — 2026-12-21
 
 Bu, Synix uygulamasının sürümü değil, lisansın revizyonudur.
 Telif hakkı © 2026 Jason Turner. Tüm hakları saklıdır.
-U.S. Telif Hakları Kayıt Başvurusu: Bekleniyor
 
 Bu lisans, kaynak kodu, derlenmiş ikililer, kullanıcı arayüzü, belgeler, sanat eserleri, logolar ve diğer dahili materyaller (toplumsal olarak &quot;Software&quot;) dahil olmak üzere Synix Kontrol Paneli yazılımı için geçerlidir.
 

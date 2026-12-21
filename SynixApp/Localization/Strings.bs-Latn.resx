@@ -12216,13 +12216,12 @@ Držite opcionalne RCON ili administracione krajnje tačke lokalne, osim ako nem
 
 3. Zvanična dokumentacija: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Potrebna je kompatibilna Metamod:Source i SourceMod build za ovu verziju servera. Kompilirani .smx plugini idu u Ageofchivalry/addons/sourcemod/plugins; prateći prevodove, datoteke za igru i proširenja zadržavaju svoje dokumentovane mape.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
 
-Revizija licence 1.4 November 11, 2026
+Revizija licence 1.5 — 2026-12-21
 
 Ovo je licencna revizija, a ne Synix verzija aplikacije.
 Copyright © 2026 Jason Turner. Sva prava pridržana.
-US Copyright Registration Application: Pending
 
 Ova licenca se odnosi na Synix Control Panel softver, uključujući njegov izvorni kod, kompilirane binarne datoteke, korisnički interfejs, dokumentaciju, umjetnička djela, logotipe i druge uključene materijale (zajedno, "Softver").
 

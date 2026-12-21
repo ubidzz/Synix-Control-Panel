@@ -12216,13 +12216,12 @@ Manté opcional RCON o els punts finals d’administració locals a menys que ti
 
 3. Documentació oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requereix un metamod compatible:Font i SourceMod construir per a aquesta versió del servidor. Compilat els connectors .smx van en ageofchivalry/addons/sourcemod/plugins; acompanyat de traduccions, jocdata i extensions mantinguen les seves carpetes documentades.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LLICÈNCIA PROPIETÀRIA LIMITADA AMB CODI FONT DISPONIBLE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LLICÈNCIA PROPIETÀRIA LIMITADA AMB CODI FONT DISPONIBLE
 
-Revisió de la llicència 1.4 — 11 de novembre de 2026
+Revisió de la llicència 1.5 — 2026-12-21
 
 Aquesta és la revisió de la llicència, no la versió de l’aplicació Synix.
 Copyright © 2026 Jason Turner. Tots els drets reservats.
-Sol·licitud de registre de drets d’autor als EUA: pendent
 
 Aquesta llicència s’aplica al programari Synix Control Panel, inclosos el codi font, els binaris compilats, la interfície d’usuari, la documentació, les il·lustracions, els logotips i la resta de materials inclosos (conjuntament, el &quot;Programari&quot;).
 

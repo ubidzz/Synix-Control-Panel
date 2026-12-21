@@ -1023,13 +1023,12 @@ Tartsa helyileg az opcionális RCON vagy adminisztrációs végpontokat, hacsak 
 
 3. Hivatalos dokumentáció: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Ehhez a kiszolgálói verzióhoz kompatibilis Metamod:Source és SourceMod build szükséges. A lefordított.smx bővítmények az ageofchivalry/addons/sourcemod/plugins mappába kerülnek; a kísérő fordítások, játékadatok és bővítmények megtartják a dokumentált mappáikat.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – KORLÁTOZOTT, VÁLLALATI FORRÁSÚ, ELÉRHETŐ LICENC
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – KORLÁTOZOTT, VÁLLALATI FORRÁSÚ, ELÉRHETŐ LICENC
 
-Licenc 1.4-es verzió – 2026. november 11.
+Licenc 1.5 — 2026-12-21
 
 Ez a licenc felülvizsgálati száma, nem a Synix alkalmazás verziója.
 Szerzői jog © 2026 Jason Turner. Minden jog fenntartva.
-U.S. Szerzői jogi regisztrációs kérelem: Függőben
 
 Ez a licenc a Synix Vezérlőpult szoftverre vonatkozik, beleértve a forráskódját, a lefordított bináris fájlokat, a felhasználói felületet, a dokumentációt, a grafikát, a logókat és az egyéb mellékelt anyagokat (együttesen a „Szoftver”).
 

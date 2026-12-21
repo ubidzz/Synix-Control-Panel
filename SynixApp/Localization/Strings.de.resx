@@ -12173,13 +12173,12 @@ Halten Sie optionale RCON- oder Verwaltungsendpunkte lokal, es sei denn, Sie ver
 
 3. Offizielle Dokumentation: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Erfordert einen kompatiblen Build Metamod:Source und SourceMod für diese Serverversion. Kompilierte.smx Plugins gehen in ageofchivalry/addons/sourcemod/plugins; begleitende Übersetzungen, Spieldaten und Erweiterungen behalten ihre dokumentierten Ordner.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – EINGEFÄHRTE PROPRIETÄRE QUELLE-VERFÜGBARE LIZENZ
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – EINGEFÄHRTE PROPRIETÄRE QUELLE-VERFÜGBARE LIZENZ
 
-Lizenzrevision 1.4 – 11. November 2026
+Lizenzrevision 1.5 — 2026-12-21
 
 Dies ist die Revision der Lizenz, nicht die Version der Synix-App.
 Urheberrecht © 2026 Jason Turner. Alle Rechte vorbehalten.
-U.S. Antrag auf Urheberrechtsregistrierung: Ausstehend
 
 Diese Lizenz gilt für die Synix-Systemsteuerung-Software, einschließlich des Quellcodes, der kompilierten Binärdateien, der Benutzeroberfläche, der Dokumentation, der Grafiken, der Logos und anderer enthaltener Materialien (zusammen die „Software“).
 

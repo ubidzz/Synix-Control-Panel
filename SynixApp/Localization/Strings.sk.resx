@@ -12812,13 +12812,12 @@ Udržujte voliteľné RCON alebo koncové body správy lokálne, pokiaľ nemáte
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Vyžaduje sa kompatibilné zostavenie Metamod:Source a SourceMod pre túto verziu servera. Skompilované doplnky .smx patria do ageofchivalry/addons/sourcemod/plugins; sprievodné preklady, gamedata a rozšírenia zostávajú v priečinkoch určených dokumentáciou.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIXOVÝ OVLÁDACÍ PANEL - OBMEDZENÁ LICENCIA NA VLASTNÝ ZDROJ
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIXOVÝ OVLÁDACÍ PANEL - OBMEDZENÁ LICENCIA NA VLASTNÝ ZDROJ
 
-Revízia licencie 1.4 – 11. novembra 2026
+Revízia licencie 1.5 — 2026-12-21
 
 Toto je revízia licencie, nie verzia aplikácie Synix.
 Copyright © 2026 Jason Turner. Všetky práva vyhradené.
-U.S. Registrácia autorských práv Aplikácia: Čakanie
 
 Táto licencia sa vzťahuje na softvér Synix Control Panel vrátane jeho zdrojového kódu, zostavených binárnych súborov, užívateľského rozhrania, dokumentácie, umeleckých diel, log a ďalších zahrnutých materiálov (kolektívne &quot;softvér&quot;).
 

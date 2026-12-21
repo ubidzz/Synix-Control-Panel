@@ -12812,13 +12812,12 @@ Neobvezno RCON ali končne točke dajanja shranjujte na lokalni ravni, razen če
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Za to različico strežnika sta potrebni združljivi gradnji Metamod:Source in SourceMod. Prevedeni vtičniki .smx sodijo v ageofchivalry/addons/sourcemod/plugins; spremljajoči prevodi, gamedata in razširitve ostanejo v mapah, določenih v dokumentaciji.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>NADZORNA PLOŠČA SYNIX – OMEJENA LASTNIŠKA LICENCA ZA DOSTOP DO VIROV
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>NADZORNA PLOŠČA SYNIX – OMEJENA LASTNIŠKA LICENCA ZA DOSTOP DO VIROV
 
-Revizija licence 1.4 — 11. november 2026
+Revizija licence 1.5 — 2026-12-21
 
 To je revizija licence, ne različica aplikacije Synix.
 Copyright © 2026 Jason Turner. Vse pravice pridržane.
-Registrska prijava za avtorske pravice ZDA: še čaka.
 
 Ta licenca velja za programsko opremo Synix Control Panel, vključno z izvorno kodo, sestavljenimi binarji, uporabniškim vmesnikom, dokumentacijo, umetniškim delom, logotipi in drugimi vključenimi materiali (kolektivno, &quot;programska oprema&quot;).
 

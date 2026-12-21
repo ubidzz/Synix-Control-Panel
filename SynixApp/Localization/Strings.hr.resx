@@ -12216,13 +12216,12 @@ Zadržite izborne RCON ili administrativne krajnje točke lokalnim osim ako nema
 
 3. Službena dokumentacija: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Za ovu verziju poslužitelja zahtijeva kompatibilnu verziju Metamod:Source i SourceMod. Prevedeni.smx dodaci idu u ageofchivalry/addons/sourcemod/plugins; popratni prijevodi, podaci o igrama i proširenja zadržavaju svoje dokumentirane mape.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX UPRAVLJAČKA PLOČA — OGRANIČENA VLASNIČKA DOSTUPNA LICENCA
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX UPRAVLJAČKA PLOČA — OGRANIČENA VLASNIČKA DOSTUPNA LICENCA
 
-Revizija licence 1.4 — 11. studenog 2026.
+Revizija licence 1.5 — 2026-12-21
 
 Ovo je revizija licence, a ne verzija aplikacije Synix.
 Autorska prava © 2026 Jason Turner. Sva prava pridržana.
-Zahtjev za registraciju autorskih prava u SAD-u: na čekanju
 
 Ova se licenca odnosi na softver Synix Control Panel, uključujući njegov izvorni kod, kompajlirane binarne datoteke, korisničko sučelje, dokumentaciju, umjetnička djela, logotipe i ostale uključene materijale (zajedničkim nazivom &quot;Softver&quot;).
 
