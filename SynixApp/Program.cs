@@ -42,10 +42,23 @@ namespace Synix_Control_Panel.SynixApp
 				return;
 			}
 
-			bool probeHologram = args.Contains(HologramSmokeTestArgument, StringComparer.OrdinalIgnoreCase);
-			if (probeHologram || args.Contains(PublishSmokeTestArgument, StringComparer.OrdinalIgnoreCase))
+			// Run only the explicitly requested UDP observer, without starting another dashboard.
+			if (args is ["--synix-firewall-udp-observer", _, _])
 			{
-				Environment.ExitCode = RunPublishSmokeTest(probeHologram);
+				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.Instance.RunUdpObserver(args); }
+				catch (Exception exception)
+				{
+					ApplicationLogService.WriteSuppressedException(exception);
+					Environment.ExitCode = 1;
+				}
+				return;
+			}
+
+			bool probeFirewall = args.Contains("--synix-firewall-smoke-test", StringComparer.OrdinalIgnoreCase);
+			bool probeHologram = args.Contains(HologramSmokeTestArgument, StringComparer.OrdinalIgnoreCase);
+			if (probeFirewall || probeHologram || args.Contains(PublishSmokeTestArgument, StringComparer.OrdinalIgnoreCase))
+			{
+				Environment.ExitCode = RunPublishSmokeTest(probeHologram, probeFirewall);
 				return;
 			}
 
@@ -82,6 +95,7 @@ namespace Synix_Control_Panel.SynixApp
 				BackgroundServiceManager.WaitForStop(TimeSpan.FromSeconds(5));
 				ServerActivityHistory.Initialize(Path.Combine(Core.DataPath, "ActivityHistory"));
 				UI.Hologram.HologramPluginLoader.FinishPendingRemoval();
+				UI.Firewall.FirewallPluginLoader.FinishPendingRemoval();
 				BackgroundServiceManager.EnsureRegistrationMatchesSetting();
 				RunSynix(updateSuccessMarker, rolledBackVersion);
 			}
@@ -97,7 +111,7 @@ namespace Synix_Control_Panel.SynixApp
 		/// Windows Forms, and user settings without displaying a window. The publish
 		/// target runs this before it creates the MSI and release receipt.
 		/// </summary>
-		private static int RunPublishSmokeTest(bool probeHologram)
+		private static int RunPublishSmokeTest(bool probeHologram, bool probeFirewall)
 		{
 			try
 			{
@@ -111,6 +125,7 @@ namespace Synix_Control_Panel.SynixApp
 				using Control windowsFormsProbe = new();
 				windowsFormsProbe.CreateControl();
 				if (probeHologram) UI.Hologram.HologramPluginLoader.VerifyPublishedPlugin();
+				if (probeFirewall) UI.Firewall.FirewallPluginLoader.VerifyPublishedPlugin();
 				return 0;
 			}
 			catch (Exception exception)

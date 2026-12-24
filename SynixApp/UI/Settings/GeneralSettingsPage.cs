@@ -18,6 +18,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Settings
 			InitializeComponent();
 			InitializeAppearanceCard();
 			InitializeHologramCard();
+			InitializeFirewallCard();
 			InitializeResponsiveCards();
 			PopulateLocalizedOptions();
 			cmbSteamCmdDownloadMode.SelectedIndexChanged +=

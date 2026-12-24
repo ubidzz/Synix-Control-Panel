@@ -13,6 +13,9 @@ internal sealed partial class SynixPluginPackage
 {
     private const int MaxDownload = 48 * 1024 * 1024;
     internal const long MaxExpanded = 96L * 1024 * 1024;
+    // The Firewall bundle includes its offline IP location database.
+    private int DownloadLimit => Id == "firewall" ? 128 * 1024 * 1024 : MaxDownload;
+    private long ExpandedLimit => Id == "firewall" ? 192L * 1024 * 1024 : MaxExpanded;
     private static readonly HttpClient Website = new(new HttpClientHandler
     {
         AllowAutoRedirect = false,
@@ -66,7 +69,7 @@ internal sealed partial class SynixPluginPackage
         if (_expected.Count == 0) throw new InvalidDataException(PluginErrors.Get("EmptyManifest"));
     }
 
-    internal VerifiedPluginFiles OpenVerified(string directory) => VerifiedPluginFiles.Open(directory, _expected);
+    internal VerifiedPluginFiles OpenVerified(string directory) => VerifiedPluginFiles.Open(directory, _expected, ExpandedLimit);
 
     internal void VerifyFiles(string directory)
     {
@@ -85,6 +88,13 @@ internal sealed partial class SynixPluginPackage
             return;
         }
 #endif
+        string published = Path.Combine(AppContext.BaseDirectory, "Website", "plugins", Id, Build + ".zip");
+        if (Id == "firewall" && File.Exists(published))
+        {
+            using var file = File.OpenRead(published);
+            await InstallAsync(file, DirectoryPath, cancellation).ConfigureAwait(false);
+            return;
+        }
         await DownloadAsync(Website, DirectoryPath, cancellation).ConfigureAwait(false);
     }
 
@@ -93,7 +103,7 @@ internal sealed partial class SynixPluginPackage
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellation);
         timeout.CancelAfter(TimeSpan.FromMinutes(3));
         using var response = await client.GetAsync(DownloadUri, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
-        if (response.StatusCode != HttpStatusCode.OK || response.Content.Headers.ContentLength > MaxDownload)
+        if (response.StatusCode != HttpStatusCode.OK || response.Content.Headers.ContentLength > DownloadLimit)
             throw new HttpRequestException(PluginErrors.Get("InvalidResponse"), null, response.StatusCode);
         using var stream = await response.Content.ReadAsStreamAsync(timeout.Token).ConfigureAwait(false);
         await Task.Run(() => InstallAsync(stream, destination, timeout.Token), timeout.Token).ConfigureAwait(false);
@@ -103,12 +113,12 @@ internal sealed partial class SynixPluginPackage
     {
         // Authenticate the exact bytes before parsing a single archive entry. Use a
         // bounded private copy even for a chunked response or a local publish test.
-        using var bytes = new MemoryStream();
+        using var bytes = new MemoryStream(stream is FileStream file && file.Length <= DownloadLimit ? (int)file.Length : 0);
         byte[] buffer = new byte[81920];
         int count;
         while ((count = await stream.ReadAsync(buffer, cancellation).ConfigureAwait(false)) != 0)
         {
-            if (bytes.Length + count > MaxDownload) throw new InvalidDataException(PluginErrors.Get("DownloadTooLarge"));
+            if (bytes.Length + count > DownloadLimit) throw new InvalidDataException(PluginErrors.Get("DownloadTooLarge"));
             bytes.Write(buffer, 0, count);
         }
         bytes.Position = 0;
@@ -122,7 +132,7 @@ internal sealed partial class SynixPluginPackage
         staging.Create();
         try
         {
-            long remaining = MaxExpanded;
+            long remaining = ExpandedLimit;
             VerifiedPluginFiles.CheckLocalPath(staging.FullName);
             // Only embedded names become paths. Never extract a path supplied by the website.
             foreach (string name in _expected.Keys)

@@ -86,6 +86,16 @@ namespace Synix_Control_Panel.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap firewall_icon {
+            get {
+                object obj = ResourceManager.GetObject("firewall_icon", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap gear_icon {
             get {
                 object obj = ResourceManager.GetObject("gear_icon", resourceCulture);

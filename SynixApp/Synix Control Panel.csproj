@@ -39,6 +39,7 @@
 		<DefaultItemExcludes>$(DefaultItemExcludes);Packaging\MSI\bin\**;Packaging\MSI\obj\**</DefaultItemExcludes>
 	</PropertyGroup>
 	<Import Project="Packaging\Hologram.targets" />
+	<Import Project="Packaging\Firewall.targets" />
 	<ItemGroup>
 	  <Compile Remove="SynixApp\**" />
 	  <Compile Remove="Tests\**" />
@@ -267,6 +268,7 @@
 	  <EmbeddedResource Update="Localization\Strings.ckb.resx" Condition="'$(MSBuildRuntimeType)' == 'Full'"
 	                    Culture="ckb" WithCulture="true" ManifestResourceName="$(RootNamespace).Localization.Strings.ckb" />
 	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-hologram.files" LogicalName="Synix.Hologram.files" Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalHologram)' == 'true'" />
+	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-firewall.files" LogicalName="Synix.Firewall.files" Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalFirewall)' == 'true'" />
 	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-supported-languages.txt">
 	    <LogicalName>Synix_Control_Panel.Localization.SupportedLanguages.txt</LogicalName>
 	  </EmbeddedResource>

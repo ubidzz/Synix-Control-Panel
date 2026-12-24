@@ -105,6 +105,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.StyleIconButton(btnHelp, Properties.Resources.help, Color.FromArgb(200, 200, 200));
 			InitializeBusyStatusAnimation();
 			RefreshHologramMode();
+			RefreshFirewallMode();
 			ApplyServerFilter();
 
 			IntPtr roundedRegionHandle = CreateRoundRectRgn(0, 0, Width, Height, 15, 15);
@@ -123,6 +124,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private void MainGUI_Disposed(object? sender, EventArgs eventArgs)
 		{
+			DisposeFirewallMode();
 			DisposeHologramMode();
 			LocalizationManager.LanguageChanged -= InterfaceLanguageChanged;
 			ApplicationUiService.LogRequested -= ApplicationLogRequested;
@@ -1712,7 +1714,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			{
 				SynixSettings.ShowDialog(this);
 			}
-			if (!IsDisposed && !Disposing) RefreshHologramMode();
+			if (!IsDisposed && !Disposing)
+			{
+				RefreshHologramMode();
+				RefreshFirewallMode();
+			}
 		}
 
 		private void btnOpenLatestGameLog_Click(object sender, EventArgs e)

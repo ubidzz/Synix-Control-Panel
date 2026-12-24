@@ -1,0 +1,104 @@
+<Project>
+  <!-- Synix shares a small, WPF-free contract with the optional view. Build the view
+       separately, never as a runtime reference of the dashboard. -->
+  <PropertyGroup>
+    <BuildLocalFirewall Condition="Exists('$(MSBuildProjectDirectory)\..\..\Synix_Firewall\Plugin\Synix.Firewall.csproj')">true</BuildLocalFirewall>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- A source checkout includes the approved website checksums only. -->
+    <EmbeddedResource Include="Packaging\Firewall.files" LogicalName="Synix.Firewall.files" Condition="'$(BuildLocalFirewall)' != 'true'" />
+    <ProjectReference Include="..\..\Synix_Firewall\Plugin\Synix.Firewall.csproj"
+                      Condition="'$(BuildLocalFirewall)' == 'true'" ReferenceOutputAssembly="false" Private="false" OutputItemType="_FirewallBinary" />
+  </ItemGroup>
+
+  <Target Name="PrepareFirewallPlugin" BeforeTargets="PrepareResourceNames"
+          DependsOnTargets="ResolveProjectReferences;ResolveFrameworkReferences"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalFirewall)' == 'true'">
+    <Error Condition="'@(_FirewallBinary)' == ''" Text="Synix.Firewall.dll was not built." />
+    <!-- Use the host SDK's matching Windows Desktop pack, including native graphics
+         components and satellite resources. Never ship a second copy of CoreCLR. -->
+    <ItemGroup>
+      <_FirewallDesktop Include="@(ResolvedRuntimePack)" Condition="'%(FrameworkName)' == 'Microsoft.WindowsDesktop.App'" />
+    </ItemGroup>
+    <PropertyGroup>
+      <_FirewallBin>@(_FirewallBinary->'%(RootDir)%(Directory)')</_FirewallBin>
+      <_FirewallPack>@(_FirewallDesktop->'%(PackageDirectory)')</_FirewallPack>
+    </PropertyGroup>
+    <Error Condition="'$(SelfContained)' == 'true' and '$(_FirewallPack)' == ''"
+           Text="Could not locate the Windows Desktop runtime pack for the Firewall plug-in." />
+    <XmlPeek Condition="'$(SelfContained)' == 'true'" XmlInputPath="$(_FirewallPack)\data\RuntimeList.xml"
+             Query="/FileList/File[@Profile='WPF' or starts-with(@AssemblyName,'WindowsFormsIntegration')]/@Path">
+      <Output TaskParameter="Result" ItemName="_FirewallRuntimePath" />
+    </XmlPeek>
+    <ItemGroup>
+      <_FirewallFile Include="@(_FirewallBinary);@(_FirewallRuntimePath->'$(_FirewallPack)\%(Identity)')" />
+      <!-- Include only the runtime dependencies used by this build. -->
+      <_FirewallFile Include="$(_FirewallBin)MaxMind.Db.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Microsoft.Diagnostics.Tracing.TraceEvent.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Microsoft.Diagnostics.FastSerialization.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Microsoft.Diagnostics.NETCore.Client.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Microsoft.Extensions.DependencyInjection.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Microsoft.Extensions.Logging.dll" />
+      <_FirewallFile Include="$(_FirewallBin)Dia2Lib.dll" />
+      <_FirewallFile Include="$(_FirewallBin)TraceReloggerLib.dll" />
+      <_FirewallFile>
+        <Subpath>%(Filename)%(Extension)</Subpath>
+        <Subpath Condition="$([System.String]::Copy('%(Filename)').EndsWith('.resources'))">$([System.IO.Path]::GetFileName($([System.IO.Path]::GetDirectoryName('%(FullPath)'))))\%(Filename)%(Extension)</Subpath>
+      </_FirewallFile>
+    </ItemGroup>
+
+    <!-- Pin this build's plug-in and dependencies inside the EXE. No editable
+         sidecar manifest or scanning other DLLs in the installation directory. -->
+    <GetFileHash Files="@(_FirewallFile)" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="_FirewallVerified" />
+    </GetFileHash>
+    <!-- Authenticate the complete download before the ZIP reader ever sees it. -->
+    <PropertyGroup>
+      <_FirewallSource>$([System.IO.Path]::GetFullPath('$(IntermediateOutputPath)package-$([System.Guid]::NewGuid())'))</_FirewallSource>
+      <_FirewallZip>$(IntermediateOutputPath)synix-firewall.zip</_FirewallZip>
+    </PropertyGroup>
+    <Copy SourceFiles="@(_FirewallFile)" DestinationFiles="@(_FirewallFile->'$(_FirewallSource)\%(Subpath)')" />
+    <ZipDirectory SourceDirectory="$(_FirewallSource)" DestinationFile="$(_FirewallZip)" Overwrite="true" />
+    <RemoveDir Directories="$(_FirewallSource)" />
+    <GetFileHash Files="$(_FirewallZip)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_FirewallBuild" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(IntermediateOutputPath)synix-firewall.files" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="$(_FirewallBuild);@(_FirewallVerified->'%(FileHash) %(Subpath)')" />
+    <ItemGroup>
+      <ContentWithTargetPath Include="@(_FirewallFile)" Condition="'$(SynixBuildChannel)' != 'Stable'">
+        <TargetPath>Plugins\firewall\$(_FirewallBuild.ToLowerInvariant())\%(_FirewallFile.Subpath)</TargetPath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ContentWithTargetPath>
+      <FileWrites Include="$(IntermediateOutputPath)synix-firewall.files;$(_FirewallZip)" />
+      <ContentWithTargetPath Include="$(_FirewallZip)" Condition="'$(SynixBuildChannel)' != 'Stable'"
+                             TargetPath="PluginPackages\firewall.zip" CopyToOutputDirectory="Always"
+                             CopyToPublishDirectory="Never" ExcludeFromSingleFile="true" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="PublishFirewallPackage" BeforeTargets="BuildMsiAfterPublish" DependsOnTargets="PrepareFirewallPlugin"
+          Condition="'$(BuildLocalFirewall)' == 'true'">
+    <PropertyGroup>
+      <_FirewallArchive>$(_FirewallBuild.ToLowerInvariant()).zip</_FirewallArchive>
+      <_FirewallWebDir>$([System.IO.Path]::Combine('$(PublishDir)', 'Website', 'plugins', 'firewall'))</_FirewallWebDir>
+      <_FirewallProbeId>$([System.Guid]::NewGuid())</_FirewallProbeId>
+      <_FirewallScratch>$([System.IO.Path]::Combine('$([System.IO.Path]::GetTempPath())', 'Synix-Firewall-$(_FirewallProbeId)'))</_FirewallScratch>
+    </PropertyGroup>
+    <Copy SourceFiles="$(_FirewallZip)" DestinationFiles="$(_FirewallWebDir)\$(_FirewallArchive)" />
+    <Message Text="Checking Firewall installation and rendering for https://synix.info/plugins/firewall/$(_FirewallArchive)" Importance="high" />
+    <Exec Command="&quot;$(PublishDir)\$(AssemblyName).exe&quot; --synix-firewall-smoke-test"
+          EnvironmentVariables="SYNIX_FIREWALL_PROBE=$(_FirewallProbeId)" Timeout="60000" />
+    <RemoveDir Directories="$(_FirewallScratch)" />
+  </Target>
+
+  <!-- Keep public builds pinned to the last successfully packaged website ZIP.
+       Only the hashes and relative filenames belong in source control. -->
+  <Target Name="RecordFirewallChecksums" AfterTargets="WriteSynixReleaseManifest"
+          Condition="'$(BuildLocalFirewall)' == 'true'">
+    <Copy SourceFiles="$(IntermediateOutputPath)synix-firewall.files"
+          DestinationFiles="$(MSBuildProjectDirectory)\Packaging\Firewall.files" />
+  </Target>
+</Project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Title" xml:space="preserve"><value>Synix Firewall</value></data>
+  <data name="Button" xml:space="preserve"><value>Firewall</value></data>
+  <data name="Installed" xml:space="preserve"><value>Installed. Choose Firewall on the dashboard or press Ctrl+Shift+F. Back to Synix keeps monitoring. Close the firewall window to end the session.</value></data>
+  <data name="InstallHelp" xml:space="preserve"><value>Monitor connections and bandwidth, view the map and manage Windows Firewall rules from Synix. Install the matching package or choose its ZIP file.</value></data>
+  <data name="OtherBuild" xml:space="preserve"><value>This plug-in was built for a different version of Synix. Install the matching package to use it here.</value></data>
+  <data name="Pending" xml:space="preserve"><value>Close and reopen Synix to finish removing the plug-in.</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>Synix cannot access the plug-in folder. Check its location and permissions.</value></data>
+  <data name="Install" xml:space="preserve"><value>Install Firewall</value></data>
+  <data name="Zip" xml:space="preserve"><value>Install from ZIP</value></data>
+  <data name="ZipFilter" xml:space="preserve"><value>Plug-in package (*.zip)|*.zip</value></data>
+  <data name="Installing" xml:space="preserve"><value>Installing…</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove Firewall</value></data>
+  <data name="Retry" xml:space="preserve"><value>Retry removal</value></data>
+  <data name="Confirm" xml:space="preserve"><value>Remove the Firewall plug-in and end the monitoring session? Your Windows Firewall rules, location preferences and standalone app will stay in place.</value></data>
+  <data name="RemovalFailed" xml:space="preserve"><value>Synix could not remove the plug-in. Close other copies of Synix and try again.</value></data>
+  <data name="OpenFailed" xml:space="preserve"><value>Synix could not open the Firewall plug-in. Remove it in General settings and reinstall the package for this build.</value></data>
+  <data name="InstallFailed" xml:space="preserve"><value>Synix could not install the plug-in. Choose the original Firewall ZIP for this build and check that the plug-in folder is writable.</value></data>
+  <data name="NotPublished" xml:space="preserve"><value>The matching package is unavailable online. Choose Install from ZIP and select the Firewall package from this release.</value></data>
+</root>

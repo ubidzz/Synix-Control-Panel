@@ -197,6 +197,10 @@ Open **Synix Settings → General** to switch between light and dark mode. Choos
 
 The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Hologram-Mode.md), open **Settings → General → Hologram mode** and select **Install Hologram**. Synix downloads the matching plug-in from **synix.info**. Choose folders or miniature servers, then close Settings and click the diamond beside Help or press **Ctrl+Shift+H**. Select **Remove Hologram** in the same settings to uninstall it. Synix keeps your servers and preferences.
 
+### Optional Synix Firewall plug-in
+
+Open **Settings → General → Synix Firewall** and choose **Install Firewall** or **Install from ZIP**. Close Settings, then click **Firewall** or press **Ctrl+Shift+F**. **Back to Synix** returns to the dashboard and keeps the monitor running. Closing the firewall ends the monitoring session. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
+
 ### Interface languages
 
 Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,680 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.

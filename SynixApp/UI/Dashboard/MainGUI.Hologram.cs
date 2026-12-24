@@ -56,12 +56,14 @@ public partial class MainGUI
 
     protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
     {
+        if (_firewallButton != null && keyData == (Keys.Control | Keys.Shift | Keys.F)) { ShowFirewall(); return true; }
         if (_hologramButton != null && keyData == (Keys.Control | Keys.Shift | Keys.H)) { ShowHologram(); return true; }
         return base.ProcessCmdKey(ref msg, keyData);
     }
 
     private void ShowHologram()
     {
+        if (_firewallSession?.Active == true) return;
         if (_hologram != null) { _hologram.Activate(); return; }
         try
         {

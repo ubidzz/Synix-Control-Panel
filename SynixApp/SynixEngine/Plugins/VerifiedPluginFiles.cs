@@ -90,12 +90,13 @@ internal sealed class VerifiedPluginFiles : IDisposable
         }
     }
 
-    internal static VerifiedPluginFiles Open(string directory, IReadOnlyDictionary<string, string> expected)
+    internal static VerifiedPluginFiles Open(string directory, IReadOnlyDictionary<string, string> expected,
+        long expandedLimit = SynixPluginPackage.MaxExpanded)
     {
         var files = InspectLayout(directory, expected.Keys);
         try
         {
-            long remaining = SynixPluginPackage.MaxExpanded;
+            long remaining = expandedLimit;
             foreach (var (name, hash) in expected)
             {
                 if (!files._paths.TryGetValue(name.Replace('/', Path.DirectorySeparatorChar), out var path))
