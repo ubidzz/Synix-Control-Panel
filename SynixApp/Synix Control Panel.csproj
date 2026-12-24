@@ -5,7 +5,6 @@
 		<RootNamespace>Synix_Control_Panel</RootNamespace>
 		<Nullable>enable</Nullable>
 		<UseWindowsForms>true</UseWindowsForms>
-		<UseWPF>true</UseWPF>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<ApplicationIcon>Images\Synix_logo_Icon.ico</ApplicationIcon>
 		<AssemblyName>Synix Control Panel</AssemblyName>
@@ -28,8 +27,8 @@
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<PublishSingleFile>true</PublishSingleFile>
-		<!-- WPF's mixed-mode DirectWriteForwarder must load from disk. Keep the MSI/portable payload one EXE. -->
-		<IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+		<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+		<EnableCompressionInSingleFile Condition="'$(SelfContained)' == 'true'">true</EnableCompressionInSingleFile>
 		<PublishReadyToRun>false</PublishReadyToRun>
 		<DebugType Condition="'$(Configuration)' != 'Debug'">none</DebugType>
 		<DebugSymbols Condition="'$(Configuration)' != 'Debug'">false</DebugSymbols>
@@ -39,11 +38,7 @@
 		<!-- MSI build files appear and disappear during publishing; they are not app project items. -->
 		<DefaultItemExcludes>$(DefaultItemExcludes);Packaging\MSI\bin\**;Packaging\MSI\obj\**</DefaultItemExcludes>
 	</PropertyGroup>
-	<ItemGroup>
-	  <!-- WPF removes these SDK implicit imports; retain the existing WinForms imports. -->
-	  <Using Include="System.IO" />
-	  <Using Include="System.Net.Http" />
-	</ItemGroup>
+	<Import Project="Packaging\Hologram.targets" />
 	<ItemGroup>
 	  <Compile Remove="SynixApp\**" />
 	  <Compile Remove="Tests\**" />
@@ -268,6 +263,10 @@
 	    <DependentUpon>ServerBackupRestoreDialog.cs</DependentUpon>
 	    <SubType>Designer</SubType>
 	  </EmbeddedResource>
+	  <!-- Visual Studio's .NET Framework MSBuild does not infer the ckb culture. -->
+	  <EmbeddedResource Update="Localization\Strings.ckb.resx" Condition="'$(MSBuildRuntimeType)' == 'Full'"
+	                    Culture="ckb" WithCulture="true" ManifestResourceName="$(RootNamespace).Localization.Strings.ckb" />
+	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-hologram.files" LogicalName="Synix.Hologram.files" Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalHologram)' == 'true'" />
 	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-supported-languages.txt">
 	    <LogicalName>Synix_Control_Panel.Localization.SupportedLanguages.txt</LogicalName>
 	  </EmbeddedResource>
@@ -297,6 +296,15 @@
 			<PackagePath>\</PackagePath>
 		</None>
 	</ItemGroup>
+
+	<!-- Settings.Designer.cs already carries the defaults from App.config. Keep
+	     the standalone download identical to the single file the MSI installs. -->
+	<Target Name="OmitDuplicateSettingsFile" AfterTargets="ComputeResolvedFilesToPublishList"
+	        Condition="'$(SelfContained)' == 'true' and '$(PublishSingleFile)' == 'true'">
+		<ItemGroup>
+			<ResolvedFileToPublish Remove="@(AppConfigWithTargetPath)" />
+		</ItemGroup>
+	</Target>
 
 	<Target Name="BuildMsiAfterPublish" AfterTargets="Publish">
 		<PropertyGroup>

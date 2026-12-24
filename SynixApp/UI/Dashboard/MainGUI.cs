@@ -104,7 +104,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.StyleIconButton(btnSettings, Properties.Resources.gear_icon, Color.FromArgb(200, 200, 200));
 			GridStyler.StyleIconButton(btnHelp, Properties.Resources.help, Color.FromArgb(200, 200, 200));
 			InitializeBusyStatusAnimation();
-			InitializeHologramMode();
+			RefreshHologramMode();
 			ApplyServerFilter();
 
 			IntPtr roundedRegionHandle = CreateRoundRectRgn(0, 0, Width, Height, 15, 15);
@@ -1712,6 +1712,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			{
 				SynixSettings.ShowDialog(this);
 			}
+			if (!IsDisposed && !Disposing) RefreshHologramMode();
 		}
 
 		private void btnOpenLatestGameLog_Click(object sender, EventArgs e)

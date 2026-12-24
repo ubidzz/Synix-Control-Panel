@@ -13,6 +13,7 @@ namespace Synix_Control_Panel.SynixApp
 	static class Program
 	{
 		private const string SingleInstanceMutexName = @"Local\SynixControlPanel.SingleInstance";
+		private const string HologramSmokeTestArgument = "--synix-hologram-smoke-test";
 		private const string PublishSmokeTestArgument = "--synix-publish-smoke-test";
 		private static Mutex? _singleInstanceMutex;
 
@@ -41,12 +42,10 @@ namespace Synix_Control_Panel.SynixApp
 				return;
 			}
 
-			if (args.Any(argument => string.Equals(
-				argument,
-				PublishSmokeTestArgument,
-				StringComparison.OrdinalIgnoreCase)))
+			bool probeHologram = args.Contains(HologramSmokeTestArgument, StringComparer.OrdinalIgnoreCase);
+			if (probeHologram || args.Contains(PublishSmokeTestArgument, StringComparer.OrdinalIgnoreCase))
 			{
-				Environment.ExitCode = RunPublishSmokeTest();
+				Environment.ExitCode = RunPublishSmokeTest(probeHologram);
 				return;
 			}
 
@@ -82,6 +81,7 @@ namespace Synix_Control_Panel.SynixApp
 			{
 				BackgroundServiceManager.WaitForStop(TimeSpan.FromSeconds(5));
 				ServerActivityHistory.Initialize(Path.Combine(Core.DataPath, "ActivityHistory"));
+				UI.Hologram.HologramPluginLoader.FinishPendingRemoval();
 				BackgroundServiceManager.EnsureRegistrationMatchesSetting();
 				RunSynix(updateSuccessMarker, rolledBackVersion);
 			}
@@ -97,7 +97,7 @@ namespace Synix_Control_Panel.SynixApp
 		/// Windows Forms, and user settings without displaying a window. The publish
 		/// target runs this before it creates the MSI and release receipt.
 		/// </summary>
-		private static int RunPublishSmokeTest()
+		private static int RunPublishSmokeTest(bool probeHologram)
 		{
 			try
 			{
@@ -110,14 +110,12 @@ namespace Synix_Control_Panel.SynixApp
 
 				using Control windowsFormsProbe = new();
 				windowsFormsProbe.CreateControl();
-				UI.Hologram.HologramWindow compactProbe = new();
-				compactProbe.ArrangeContent(UI.Hologram.HologramPlacement.Calculate(
-					new System.Windows.Point(0, 0), new System.Windows.Rect(0, 0, 1920, 1080), 1, false), 1);
-				compactProbe.Close();
+				if (probeHologram) UI.Hologram.HologramPluginLoader.VerifyPublishedPlugin();
 				return 0;
 			}
-			catch
+			catch (Exception exception)
 			{
+				Console.Error.WriteLine(exception);
 				return 1;
 			}
 		}

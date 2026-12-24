@@ -89,9 +89,6 @@ public sealed class UserInterfaceResourceTests
 				name,
 				"Synix_Control_Panel.Properties.Resources.resources",
 				StringComparison.Ordinal))
-			// WPF markup and the compact view's text catalog are not WinForms designer resources.
-			.Where(name => !string.Equals(name, "Synix Control Panel.g.resources", StringComparison.Ordinal))
-			.Where(name => !string.Equals(name, "Synix_Control_Panel.UI.Hologram.HologramStrings.resources", StringComparison.Ordinal))
 			.ToArray();
 
 		foreach (string resourceName in formResourceNames)

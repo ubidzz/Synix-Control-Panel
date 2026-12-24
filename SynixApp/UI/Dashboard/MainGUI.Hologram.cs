@@ -2,8 +2,6 @@
 // Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
-using System.Windows.Forms.Integration;
-using System.Windows.Interop;
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.UI.Hologram;
 
@@ -11,7 +9,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard;
 
 public partial class MainGUI
 {
-    private HologramWindow? _hologram;
+    private IHologramWindow? _hologram;
     private ServerPanelCommands? _panelCommands;
     private Button? _hologramButton;
     private FormWindowState _fullPanelState;
@@ -20,8 +18,18 @@ public partial class MainGUI
     private ServerPanelCommands PanelCommands => _panelCommands ??= new(
         () => serverList.ToArray(), () => ApplicationUiService.DialogOwner, () => !isInitializing);
 
-    private void InitializeHologramMode()
+    private void RefreshHologramMode()
     {
+        if (!HologramPluginLoader.IsInstalled)
+        {
+            if (_hologramButton == null) return;
+            LocalizationManager.LanguageChanged -= LocalizeHologramButton;
+            toolTip1.SetToolTip(_hologramButton, null);
+            _hologramButton.Dispose();
+            _hologramButton = null;
+            return;
+        }
+        if (_hologramButton != null) return;
         _hologramButton = new Button
         {
             Name = "btnHologram", Text = "◇", Size = btnHelp.Size,
@@ -48,7 +56,7 @@ public partial class MainGUI
 
     protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
     {
-        if (keyData == (Keys.Control | Keys.Shift | Keys.H)) { ShowHologram(); return true; }
+        if (_hologramButton != null && keyData == (Keys.Control | Keys.Shift | Keys.H)) { ShowHologram(); return true; }
         return base.ProcessCmdKey(ref msg, keyData);
     }
 
@@ -58,13 +66,12 @@ public partial class MainGUI
         try
         {
             _fullPanelState = WindowState;
-            HologramWindow window = new(PanelCommands);
+            IHologramWindow window = HologramPluginLoader.Instance.Create(PanelCommands, HologramPreferences.Instance);
             _hologram = window;
-            ElementHost.EnableModelessKeyboardInterop(window);
             window.ContentRendered += (_, _) =>
             {
                 if (_hologram != window || IsDisposed) return;
-                ApplicationUiService.SetCompactDialogOwner(new CompactWindowOwner(new WindowInteropHelper(window).Handle));
+                ApplicationUiService.SetCompactDialogOwner(new CompactWindowOwner(window.Handle));
                 Hide();
             };
             window.RestoreRequested += (_, _) => window.Close();
@@ -84,7 +91,7 @@ public partial class MainGUI
                 Activate();
             };
             // The compact window is deliberately not owned by the form that it hides.
-            window.Show();
+            window.ShowModeless();
         }
         catch (Exception exception)
         {

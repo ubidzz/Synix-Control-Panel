@@ -4,8 +4,6 @@
 
 namespace Synix_Control_Panel.SynixApp.UI.Hologram;
 
-internal enum HologramVisualStyle { Folders, MiniServers }
-
 internal static class HologramAppearance
 {
     internal static HologramVisualStyle SelectedStyle => Parse(Properties.Settings.Default.HologramObjectStyle);

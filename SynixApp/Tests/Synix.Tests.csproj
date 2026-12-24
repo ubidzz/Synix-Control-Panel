@@ -18,12 +18,17 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Synix Control Panel.csproj" />
+
 		<!-- Build the helper executables without also copying their apphosts as transitive content. -->
 		<ProjectReference Include="ConsoleFixture\ConsoleFixture.csproj" ReferenceOutputAssembly="false" Private="false" OutputItemType="ConsoleFixtureTarget" />
 		<ProjectReference Include="ConsoleLifecycleFixture\ConsoleLifecycleFixture.csproj" ReferenceOutputAssembly="false" Private="false" OutputItemType="ConsoleLifecycleFixtureTarget" />
 		<Compile Remove="ConsoleFixture\**\*.cs" />
 		<Compile Remove="ConsoleLifecycleFixture\**\*.cs" />
 		<EmbeddedResource Include="..\Database\GameDefinitions\steam-download-audit.json" LogicalName="Synix.Tests.SteamDownloadAudit.json" />
+	</ItemGroup>
+	<ItemGroup Condition="Exists('..\..\Plugins\Hologram\Synix.Hologram.csproj')">
+		<ProjectReference Include="..\..\Plugins\Hologram\Synix.Hologram.csproj" />
+		<Compile Include="..\..\Plugins\Tests\HologramRendererTests.cs" Link="UI\HologramRendererTests.cs" />
 	</ItemGroup>
 	<Target Name="IncludeConsoleFixtures" AfterTargets="ResolveProjectReferences" Condition="'$(DesignTimeBuild)' != 'true'">
 		<!-- Use the resolved build directories, including for custom output paths. -->

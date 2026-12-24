@@ -193,6 +193,10 @@ See the [generated game list for this branch](docs/Game-List.md), including Stea
 
 Open **Synix Settings → General** to switch between light and dark mode. Choose a **Synix, Graphite, Ocean, Forest, Violet, or Sand** theme, keep its default accent or select **Teal, Blue, Violet, Rose, Amber, or Green**, and choose **Rounded** or **Square** controls. Changes apply immediately to open windows and are remembered when Synix restarts. **Reset theme** restores the original Synix colors and rounded controls without changing your light/dark preference. Appearance settings only affect Synix, not game configuration or server files.
 
+### Optional 3D Hologram plug-in
+
+The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Hologram-Mode.md), open **Settings → General → Hologram mode** and select **Install Hologram**. Synix downloads the matching plug-in from **synix.info**. Choose folders or miniature servers, then close Settings and click the diamond beside Help or press **Ctrl+Shift+H**. Select **Remove Hologram** in the same settings to uninstall it. Synix keeps your servers and preferences.
+
 ### Interface languages
 
 Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,680 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.
