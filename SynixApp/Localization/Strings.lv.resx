@@ -12812,13 +12812,12 @@ Saglabājiet vietējos neobligātos RCON vai administrēšanas galapunktus, ja v
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Šai servera versijai ir nepieciešams saderīgs Metamod:Source un SourceMod. Kompilēti .smx spraudņi iet ageofchivalry/addons/sourcemod/plugins; pievienotie tulkojumi, spēļu dati un paplašinājumi saglabā dokumentētās mapes.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROLES PANELIS LI IEROBEŽOTS PROPRIETĀRAIS AVOTS – PIEEJAMA LICENCE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROLES PANELIS LI IEROBEŽOTS PROPRIETĀRAIS AVOTS – PIEEJAMA LICENCE
 
-Licences versija 1.4 — 2026. gada 11. novembris
+Licences versija 1.5 — 2026-12-21
 
 Šī ir licences redakcija, nevis lietotnes Synix versija.
 Copyright © 2026 Jason Turner. Visas tiesības aizsargātas.
-ASV Autortiesību reģistrācijas pieteikums: Gaida
 
 Šī licence attiecas uz Synix vadības paneļa programmatūru, ieskaitot tās pirmkodu, apkopotus bināros failus, lietotāja interfeisu, dokumentāciju, mākslas darbus, logotipus un citus iekļautos materiālus (kopā "Programmatūra").
 

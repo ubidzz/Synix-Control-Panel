@@ -1,3 +1,7 @@
+# Synix Control Panel
+# Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+# For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 # Exercise Windows Installer against a disposable, uniquely identified fixture.
 # Never install, repair, uninstall, or replace the user's Synix application.
 [CmdletBinding()]

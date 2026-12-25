@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixEngine;
@@ -292,6 +284,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				arguments = AppendExtraArguments(arguments, server.ExtraArgs);
 
 			arguments = arguments.Trim();
+			// Verify the actual first argument. A server name, password or later
+			// extra argument containing "-dedicated" must not select server mode.
+			if (BundledServerDownload.For(definition) is { } bundled &&
+				!bundled.Matches(definition, arguments))
+			{
+				arguments = string.Empty;
+				errorMessage = bundled.InvalidLaunchMessage(definition);
+				return false;
+			}
 			if (commandScript && !TryValidateCommandScriptArguments(arguments, out errorMessage))
 			{
 				arguments = string.Empty;

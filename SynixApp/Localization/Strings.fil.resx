@@ -12216,13 +12216,12 @@ Panatilihing lokal ang mga opsyunal na RCON o administrasyon ng mga endpoint mal
 
 3. Opisyal na Dokumentasyon: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Kinakailangan ang isang katugma na Metamod:Source at SourceMod build para sa bersyon ng server na ito. Ang naka-compile na .smx plugins ay nasa ageofchivalry/addons/sourcemod/plugins; ang kasamang mga pagsasalin, gamedata at extension ay nag-iingat ng kanilang dokumentadong mga folder.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  LIMITED PREPRIETARY SOURCE-ADISPONIBLE LICENSE Ang mga ito ay may mga limitasyong may kinalaman sa pag-andar ng SYNIX
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  LIMITED PREPRIETARY SOURCE-ADISPONIBLE LICENSE Ang mga ito ay may mga limitasyong may kinalaman sa pag-andar ng SYNIX
 
-Pagbabago ng lisensya 1.4 — Nobyembre 11, 2026 Ang
+Pagbabago ng lisensya 1.5 — 2026-12-21
 
 Ito ang rebisyon ng lisensya, hindi ang bersyon ng Synix app.
 Copyright © 2026 Jason Turner. Ang lahat ng mga karapatan ay protektado.
-U.S. Ang Kahilingan sa Pagrehistro ng Copyright: Naghihintay
 
 Ang lisensyang ito ay kumakapit sa software ng Synix Control Panel, kabilang ang source code nito, naka-compile na mga binary, user interface, dokumentasyon, artwork, logo, at iba pang kasama na mga materyales (sa kabuuan, ang &quot;Software&quot;).
 

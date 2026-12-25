@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleFixture", "SynixApp\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleLifecycleFixture", "SynixApp\Tests\ConsoleLifecycleFixture\ConsoleLifecycleFixture.csproj", "{FBE2D0D1-01D9-4F51-B31D-4D7FC2CA39B3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Synix.PluginContracts", "Synix.PluginContracts\Synix.PluginContracts.csproj", "{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -73,6 +75,18 @@ Global
 		{FBE2D0D1-01D9-4F51-B31D-4D7FC2CA39B3}.Release|x64.Build.0 = Release|Any CPU
 		{FBE2D0D1-01D9-4F51-B31D-4D7FC2CA39B3}.Release|x86.ActiveCfg = Release|Any CPU
 		{FBE2D0D1-01D9-4F51-B31D-4D7FC2CA39B3}.Release|x86.Build.0 = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|x64.Build.0 = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Debug|x86.Build.0 = Debug|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|x64.ActiveCfg = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|x64.Build.0 = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|x86.ActiveCfg = Release|Any CPU
+		{6F59F9D9-2BF6-4CC0-89FF-F5BFF2345903}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

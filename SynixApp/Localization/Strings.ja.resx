@@ -2395,13 +2395,12 @@ RAW コマンド
 
 3. 官報https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>このサーババージョンには互換性のある Metamod:Source と SourceMod のビルドが必要です。 コンパイルされた.smx プラグインは ageofchivalry/addons/sourcemod/plugins に移動します。 翻訳、ゲームデータ、拡張は文書フォルダを保持します。</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX コントロールパネル - 限定プロプライエタリソースライセンス
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX コントロールパネル - 限定プロプライエタリソースライセンス
 
-ライセンス改訂 1.4 — 2026 年 11 月 11 日
+ライセンス改訂 1.5 — 2026-12-21
 
 これはライセンスの改訂番号であり、Synix アプリのバージョンではありません。
 著作権 © 2026 Jason Turner. すべての権利を保有します。
-U.S. 著作権登録申請
 
 このライセンスは次のものに適用されます。 Synix ソースコード、コンパイルされたバイナリ、ユーザインタフェース、文書、アートワーク、ロゴ、その他の含まれる資料を含むコントロールパネルソフトウェア（総称して「ソフトウェア」）。
 

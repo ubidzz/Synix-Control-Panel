@@ -12812,13 +12812,12 @@ Neprivalomus RCON arba administravimo galinius taškus laikykite vietinius, nebe
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Šiam serveriui reikalinga suderinama Metamod:Source ir SourceMod versija. Sukompiliuoti .smx įskiepiai patenka į ageofchivalry/addons/sourcemod/plugins; pridedami vertimai, gamedata ir plėtiniai išsaugo savo dokumentuotus aplankus.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – RIBOTAS SANDĖLIAVIMO ŠALTINIS
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – RIBOTAS SANDĖLIAVIMO ŠALTINIS
 
-Licencijos 1.4 versija – 2026 m. lapkričio 11 d.
+Licencijos 1.5 — 2026-12-21
 
 Tai yra licencijos redakcija, o ne programėlės Synix versija.
 Autorinės teisės © 2026 Jason Turner. Visos teisės saugomos.
-JAV autorių teisių registracijos paraiška: Laukiama
 
 Ši licencija taikoma Synix valdymo skydo programinei įrangai, įskaitant jos išeities kodą, sukompiliuotas dvejetaines programas, vartotojo sąsają, dokumentaciją, meno kūrinius, logotipus ir kitas įtrauktas medžiagas (kartu –SoftwarePrograminė įranga“).
 

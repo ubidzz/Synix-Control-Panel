@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <DebugType Condition="'$(Configuration)' == 'Release'">embedded</DebugType>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="HologramStrings.resx" LogicalName="Synix_Control_Panel.UI.Hologram.HologramStrings.resources" />
+    <InternalsVisibleTo Include="Synix Control Panel" />
+    <InternalsVisibleTo Include="Synix.Hologram" />
+    <InternalsVisibleTo Include="Synix.Firewall" />
+    <InternalsVisibleTo Include="Synix.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,3 +1,7 @@
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.Collections;
 using System.Reflection.Metadata;
 using System.Reflection.PortableExecutable;

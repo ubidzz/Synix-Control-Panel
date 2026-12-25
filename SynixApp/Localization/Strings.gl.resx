@@ -12216,13 +12216,12 @@ Manten local os puntos finais opcionais de RCON ou administración, a menos que 
 
 3. Documentación oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requiere unha versión compatible de Metamod:Source e SourceMod para esta versión do servidor. Os plugins .smx compilados están en idade de equivalencia/addons/sourcemod/plugins; As traducións, os datos de xogo e as extensións que as acompañan conservan as súas carpetas documentadas.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>PANEL DE CONTROL DE SYNIX — LICENCIA DE FONTE PROPIETARIA LIMITADA
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>PANEL DE CONTROL DE SYNIX — LICENCIA DE FONTE PROPIETARIA LIMITADA
 
-Revisión da licenza 1.4 — novembro 11, 2026
+Revisión da licenza 1.5 — 2026-12-21
 
 Esta é a revisión da licenza, non a versión do programa Synix.
 Copyright © 2026 Jason Turner. Todos os dereitos reservados.
-Estados Unidos Aplicación de rexistro de dereitos de autor: pendente
 
 Esta licenza aplica-se ao software do Panel de Control Synix, incluíndo o seu código fonte, binarios compilados, interfaz de usuario, documentación, obras de arte, logotipos e outros materiais incluídos (colectivamente, o  ??Software ??).
 

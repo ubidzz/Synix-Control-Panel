@@ -1,0 +1,41 @@
+<Project>
+  <!-- Keep an explicit command-line output directory ahead of the folder profile
+       imported later by the SDK. PublishDir is local so we can stage either one. -->
+  <PropertyGroup>
+    <_SynixRequestedPublishDir>$(PublishDir)</_SynixRequestedPublishDir>
+  </PropertyGroup>
+
+  <!-- Run the single-file host and the installer build away from sync clients
+       that can briefly lock a newly written EXE while the host maps its bundle. -->
+  <Target Name="StageSynixPublish" BeforeTargets="PrepareForPublish">
+    <PropertyGroup>
+      <_SynixRequestedPublishDir Condition="'$(_SynixRequestedPublishDir)' == ''">$(PublishDir)</_SynixRequestedPublishDir>
+      <_SynixDestination>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(_SynixRequestedPublishDir)'))</_SynixDestination>
+      <_SynixStage>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(IntermediateOutputPath)'))SynixPublish\$([System.Guid]::NewGuid())\</_SynixStage>
+      <PublishDir>$(_SynixStage)</PublishDir>
+    </PropertyGroup>
+    <Message Importance="high" Text="Staging Synix for checks before publishing to $(_SynixDestination)" />
+  </Target>
+
+  <!-- Write the release receipts last. Keep earlier plug-in downloads and
+       unrelated files in the destination intact. -->
+  <Target Name="DeliverSynixPublish" AfterTargets="WriteSynixReleaseManifest" Condition="'$(_SynixStage)' != ''">
+    <ItemGroup>
+      <_SynixPayload Include="$(_SynixStage)**\*" Exclude="$(_SynixReleaseManifest);$(_SynixReleaseManifestBackup)" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_SynixPayload)"
+          DestinationFiles="@(_SynixPayload->'$(_SynixDestination)%(RecursiveDir)%(Filename)%(Extension)')"
+          Retries="10" RetryDelayMilliseconds="500" />
+    <Copy SourceFiles="$(_SynixReleaseManifestBackup);$(_SynixReleaseManifest)" DestinationFolder="$(_SynixDestination)"
+          Retries="10" RetryDelayMilliseconds="500" />
+    <PropertyGroup>
+      <PublishDir>$(_SynixDestination)</PublishDir>
+    </PropertyGroup>
+    <Message Importance="high" Text="Synix release published to $(PublishDir)" />
+    <OnError ExecuteTargets="CleanSynixPublishStage" />
+  </Target>
+
+  <Target Name="CleanSynixPublishStage" AfterTargets="DeliverSynixPublish" Condition="'$(_SynixStage)' != ''">
+    <RemoveDir Directories="$(_SynixStage)" ContinueOnError="WarnAndContinue" />
+  </Target>
+</Project>

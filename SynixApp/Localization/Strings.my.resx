@@ -12216,13 +12216,12 @@ Lifecycle အပြောင်းအလဲတွေအတွက် Dashboard �
 
 3. တရားဝင် မှတ်တမ်း: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>ဤ server version အတွက် Compatible Metamod:Source နှင့် SourceMod build ကိုလိုအပ်သည်။ compiled .smx plugins တွေဟာ ageofchivalry/addons/source mode/plugins တွေကို သုံးပါတယ်။ စကားပြန်များ၊ ဂိမ်းဒေတာများနှင့် ဖြန့်ချိချက်များကို အထောက်အထားပြုစုထားသော folder များတွင် သိမ်းဆည်းထားသည်။</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX ထိန်းချုပ်မှု Panel ကို - အဆုံးသတ်ပိုင်ဆိုင်မှုရင်းမြစ်-ရရှိနိုင်လိုင်စင်
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX ထိန်းချုပ်မှု Panel ကို - အဆုံးသတ်ပိုင်ဆိုင်မှုရင်းမြစ်-ရရှိနိုင်လိုင်စင်
 
-လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်း 1.4 — နိုဝင်ဘာလ 11, 2026
+လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်း 1.5 — 2026-12-21
 
 ဤသည်လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်းဖြစ်ပါသည်, Synix app ကိုဗားရှင်းမဟုတ်.
 မူပိုင်ခွင့် © 2026 ဂျက်ဆင် Turner. အားလုံးအခွင့်အရေး Reserved.
-အမေရိကန် မူပိုင်ခွင့်မှတ်ပုံတင်လျှောက်လွှာ: စောင့်ဆိုင်းနေ
 
 ဤလိုင်စင်ကို Synix Control Panel ကိုဆော့ဖ်ဝဲကိုသက်ရောက်, ၎င်း၏အရင်းအမြစ်ကုဒ်အပါအဝင်, binary ကို compiled, user interface ကို, စာရွက်စာတမ်းများ, အနုပညာ, လော့ဂ်အင်, နှင့်အခြားပါဝင်ပစ္စည်းများ (စုပေါင်း, the “Software”).
 

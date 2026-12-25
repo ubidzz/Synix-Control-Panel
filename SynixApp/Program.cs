@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.Localization;
@@ -21,6 +13,7 @@ namespace Synix_Control_Panel.SynixApp
 	static class Program
 	{
 		private const string SingleInstanceMutexName = @"Local\SynixControlPanel.SingleInstance";
+		private const string HologramSmokeTestArgument = "--synix-hologram-smoke-test";
 		private const string PublishSmokeTestArgument = "--synix-publish-smoke-test";
 		private static Mutex? _singleInstanceMutex;
 
@@ -49,12 +42,34 @@ namespace Synix_Control_Panel.SynixApp
 				return;
 			}
 
-			if (args.Any(argument => string.Equals(
-				argument,
-				PublishSmokeTestArgument,
-				StringComparison.OrdinalIgnoreCase)))
+			// The monitor and the optional rule helper have separate lifetimes.
+			// Neither should enter dashboard startup or touch game servers.
+			if (args is ["--synix-firewall-monitor", ..])
 			{
-				Environment.ExitCode = RunPublishSmokeTest();
+				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.RunMonitor(args); }
+				catch (Exception) { Environment.ExitCode = 2; }
+				return;
+			}
+
+			if (args is ["--synix-firewall-session", ..])
+			{
+				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.RunAdminSession(args); }
+				catch (Exception) { Environment.ExitCode = 2; }
+				return;
+			}
+
+			// Retired helper invocations must never start an elevated Control Panel.
+			if (args is ["--synix-firewall-udp-observer" or "--synix-firewall-block-events" or "--synix-firewall-country", ..])
+			{
+				Environment.ExitCode = 1;
+				return;
+			}
+
+			bool probeFirewall = args.Contains("--synix-firewall-smoke-test", StringComparer.OrdinalIgnoreCase);
+			bool probeHologram = args.Contains(HologramSmokeTestArgument, StringComparer.OrdinalIgnoreCase);
+			if (probeFirewall || probeHologram || args.Contains(PublishSmokeTestArgument, StringComparer.OrdinalIgnoreCase))
+			{
+				Environment.ExitCode = RunPublishSmokeTest(probeHologram, probeFirewall);
 				return;
 			}
 
@@ -90,6 +105,8 @@ namespace Synix_Control_Panel.SynixApp
 			{
 				BackgroundServiceManager.WaitForStop(TimeSpan.FromSeconds(5));
 				ServerActivityHistory.Initialize(Path.Combine(Core.DataPath, "ActivityHistory"));
+				UI.Hologram.HologramPluginLoader.FinishPendingRemoval();
+				UI.Firewall.FirewallPluginLoader.FinishPendingRemoval();
 				BackgroundServiceManager.EnsureRegistrationMatchesSetting();
 				RunSynix(updateSuccessMarker, rolledBackVersion);
 			}
@@ -105,7 +122,7 @@ namespace Synix_Control_Panel.SynixApp
 		/// Windows Forms, and user settings without displaying a window. The publish
 		/// target runs this before it creates the MSI and release receipt.
 		/// </summary>
-		private static int RunPublishSmokeTest()
+		private static int RunPublishSmokeTest(bool probeHologram, bool probeFirewall)
 		{
 			try
 			{
@@ -118,14 +135,13 @@ namespace Synix_Control_Panel.SynixApp
 
 				using Control windowsFormsProbe = new();
 				windowsFormsProbe.CreateControl();
-				UI.Hologram.HologramWindow compactProbe = new();
-				compactProbe.ArrangeContent(UI.Hologram.HologramPlacement.Calculate(
-					new System.Windows.Point(0, 0), new System.Windows.Rect(0, 0, 1920, 1080), 1, false), 1);
-				compactProbe.Close();
+				if (probeHologram) UI.Hologram.HologramPluginLoader.VerifyPublishedPlugin();
+				if (probeFirewall) UI.Firewall.FirewallPluginLoader.VerifyPublishedPlugin();
 				return 0;
 			}
-			catch
+			catch (Exception exception)
 			{
+				Console.Error.WriteLine(exception);
 				return 1;
 			}
 		}

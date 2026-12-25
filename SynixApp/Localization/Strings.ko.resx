@@ -2395,13 +2395,12 @@ RAW 명령
 
 3. 공식 문서: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>이 서버 버전에는 호환 가능한 Metamod:Source 및 SourceMod 빌드가 필요합니다. 컴파일된.smx 플러그인은 ageofchivalry/addons/sourcemod/plugins으로 이동합니다; 번역, 게임 데이터, 확장 프로그램은 문서화된 폴더를 유지합니다.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX 컨트롤 패널 — 제한된 독점 소스 사용 가능한 라이센스
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX 컨트롤 패널 — 제한된 독점 소스 사용 가능한 라이센스
 
-라이선스 개정 1.4 — 2026년 11월 11일
+라이선스 개정 1.5 — 2026-12-21
 
 이는 라이선스 개정 번호이며 Synix 앱 버전이 아닙니다.
 저작권 © 2026 제이슨 터너. 모든 권리 보유.
-U.S. 저작권 등록 신청: 보류
 
 본 라이선스는 소스 코드, 컴파일된 이진 파일, 사용자 인터페이스, 문서, 아트워크, 로고 및 기타 포함된 자료(이하 &quot;소프트웨어&quot;)를 포함한 Synix 제어판 소프트웨어에 적용됩니다.
 

@@ -2396,13 +2396,12 @@ Giữ tùy chọn RCON hoặc điểm cuối quản lý cục bộ trừ khi b�
 
 3. Tài liệu chính thức: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Cần một build tương thích Metamod:Source và SourceMod cho phiên bản máy chủ này. Phiên bản.smx plugin được biên dịch vào ageofchivalry/addons/sourcemod/plugins; kèm theo các bản dịch, gamedata và các phần mở rộng giữ lại thư mục tài liệu của họ.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>bảng điều khiển synix — giấy phép mã nguồn có sẵn hạn chế
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>bảng điều khiển synix — giấy phép mã nguồn có sẵn hạn chế
 
-Bản sửa đổi giấy phép 1.4 — ngày 11 tháng 11 năm 2026
+Bản sửa đổi giấy phép 1.5 — 2026-12-21
 
 Đây là bản sửa đổi giấy phép, không phải phiên bản ứng dụng Synix.
 Bản quyền © 2026 Jason Turner. Mọi quyền được bảo vệ.
-U.S. Yêu cầu đăng ký bản quyền: đang chờ
 
 Giấy phép này áp dụng cho phần mềm Control Panel Synix, bao gồm mã nguồn, binary biên dịch, giao diện người dùng, tài liệu, tác phẩm nghệ thuật, logo và các tài liệu khác (tổng hợp, &quot;Phần mềm&quot;).
 

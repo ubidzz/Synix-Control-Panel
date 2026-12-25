@@ -1,3 +1,7 @@
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 // A test-only stdin echo process. It never evaluates or executes received text.
 using System.Text;
 using System.Text.Json;

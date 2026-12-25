@@ -193,6 +193,14 @@ See the [generated game list for this branch](docs/Game-List.md), including Stea
 
 Open **Synix Settings → General** to switch between light and dark mode. Choose a **Synix, Graphite, Ocean, Forest, Violet, or Sand** theme, keep its default accent or select **Teal, Blue, Violet, Rose, Amber, or Green**, and choose **Rounded** or **Square** controls. Changes apply immediately to open windows and are remembered when Synix restarts. **Reset theme** restores the original Synix colors and rounded controls without changing your light/dark preference. Appearance settings only affect Synix, not game configuration or server files.
 
+### Optional 3D Hologram plug-in
+
+The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Hologram-Mode.md), open **Settings → General → Hologram mode** and select **Install Hologram**. Synix downloads the matching plug-in from **synix.info**. Choose folders or miniature servers, then close Settings and click the diamond beside Help or press **Ctrl+Shift+H**. Select **Remove Hologram** in the same settings to uninstall it. Synix keeps your servers and preferences.
+
+### Optional Synix Firewall plug-in
+
+Open **Settings → General → Synix Firewall** and choose **Install Firewall**. The plug-in starts in the system tray with Synix. If you also use standalone Firewall v0.1.12 or later, only the first copy runs. The **Firewall** button and **Ctrl+Shift+F** open that copy. When you exit standalone, the installed plug-in starts automatically. Synix downloads compatible plug-in updates automatically and applies them on restart. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
+
 ### Interface languages
 
 Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,680 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.
@@ -337,6 +345,8 @@ Synix is an independently developed application and does not currently have a pa
 
 Synix includes automated tests and release-readiness checks, but one developer cannot test every supported server after every game update.
 
+The Synix developer used AI to help build the game database, research server startup arguments, and generate the original built-in Help file (`HelpGUI.cs`).
+
 If a server fails to install, start, stop, update, or report its status correctly:
 
 1. Open **Settings → Report a Problem** in Synix.
@@ -407,9 +417,11 @@ Synix is developed independently and made available for personal use without a s
 
 ## 📄 License
 
-Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md), revision 1.3 (November 7, 2026), including the public activity-counter and remote-access privacy notices.
+Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md). The license includes the privacy notices for the activity counter and remote access.
 
 You may view the source and make private personal modifications. Redistribution, public modified releases, rebranding, and commercial use require written permission from the copyright holder.
+
+The U.S. Copyright Office approved the amended claim for the original, human-authored code in the submitted version of Synix. The claim excludes AI-generated code and does not extend to later additions.
 
 ---
 

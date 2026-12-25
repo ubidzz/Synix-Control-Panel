@@ -2395,13 +2395,12 @@ Mantenha opcionais RCON ou endpoints de administração locais, a menos que voc�
 
 3. Documentação oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requer uma compilação compatível Metamod:Source e SourceMod para esta versão do servidor. Plugins.smx compilados vão para ageofchivalry/addons/sourcemod/plugins; traduções acompanhantes, gamedata e extensões mantêm suas pastas documentadas.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LICENÇA PROPRIETÁRIA LIMITADA DISPONÍVEL EM SOURCE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LICENÇA PROPRIETÁRIA LIMITADA DISPONÍVEL EM SOURCE
 
-Revisão da licença 1.4 – 11 de novembro de 2026
+Revisão da licença 1.5 — 2026-12-21
 
 Esta é a revisão da licença, não a versão do aplicativo Synix.
 Direitos autorais © 2026 Jason Turner. Todos os direitos reservados.
-U.S. Pedido de Registro de Direitos Autorais: Pendente
 
 Esta licença aplica-se ao software Synix Painel de controle, incluindo seu código-fonte, binários compilados, interface do usuário, documentação, arte, logotipos e outros materiais incluídos (coletivamente, o &quot;Software&quot;).
 

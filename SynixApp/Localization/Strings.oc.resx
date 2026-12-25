@@ -12216,13 +12216,12 @@ Mantenh los ponts de cap d'administracion opcionals RCON locaus a l'excepcion d'
 
 3. Documentacion oficiala: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requerís una construccion compatibla de Metamod:Source e SourceMod per aquesta version del servidor. Los plugins .smx compilats van dins l'epòca de chivalerie/addons/sourcemod/plugins; Las traduccions, las datas de jòcs e las extensions acompanhadas conservan lors dossièrs documentats.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>PANEL de contraròtle SYNIX  ?? LICENÇA PROPIETARIA LIMITADA DE Fòrça AVAILABLE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>PANEL de contraròtle SYNIX  ?? LICENÇA PROPIETARIA LIMITADA DE Fòrça AVAILABLE
 
-Revision de la licéncia 1.4 Novembre 11, 2026
+Revision de la licéncia 1.5 — 2026-12-21
 
 Es la revision de la licéncia, pas la version de l'aplicacion Synix.
 Drech d'autor © 2026 Jason Turner. Totes los dreches reservats.
-Estats Units Solicitud d'enregistrament de drech d'autor: pendent
 
 Aquesta licéncia s'aplica al logicial del Panèl de contraròtle Synix, inclusent son còdi font, binaris compilats, interfàcia d'utilizaire, documentacion, òbras d'art, logos e autres materials inclusits (collectivament, lo  ??Software ??).
 

@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.Drawing;
 using System.Reflection;
 using System.Runtime.ExceptionServices;
@@ -68,6 +60,29 @@ public sealed class ServerSetupProgressTests
 			Assert.True(strip.Right <= strip.Parent!.ClientSize.Width);
 			Assert.Empty(setup.Controls.Find("lblSetupCompletion", true));
 			Assert.True(Find<ModernSettingsNavButton>(setup, "btnNavInstall").Bottom < Find<Panel>(setup, "pnlSidebarStatus").Top);
+		});
+	}
+
+	[Theory]
+	[InlineData("Counter-Strike 2", "730", @"game\bin\win64\cs2.exe -dedicated")]
+	[InlineData("Stormworks: Build and Rescue", "573090", "server64.exe")]
+	public void SharedDownloadReviewIdentifiesTheContentsAndOnlyShowsTheServerCommand(string game, string appId, string program)
+	{
+		RunOnSta(() =>
+		{
+			using ServerSettingsGUI setup = new(new GameServer
+			{
+				Game = game, ServerName = "Review Test", InstallPath = Path.GetTempPath()
+			});
+			ShowOffscreen(setup);
+			typeof(ServerSettingsGUI).GetMethod("RefreshSetupReview", BindingFlags.Instance | BindingFlags.NonPublic)!
+				.Invoke(setup, null);
+			var values = Find<DataGridView>(setup, "gridSummary").Rows.Cast<DataGridViewRow>()
+				.Select(row => row.Cells[1].Value?.ToString()).ToArray();
+			Assert.Contains($"SteamCMD {appId} · ⚠ {LocalizationManager.Get("ServerSetup.Review.Game")} + " +
+				LocalizationManager.Get("Diagnostics.Health.Area.ServerFiles"), values);
+			Assert.Contains(program, values);
+			Assert.DoesNotContain(values, value => value?.Contains("sv_setsteamaccount") == true);
 		});
 	}
 

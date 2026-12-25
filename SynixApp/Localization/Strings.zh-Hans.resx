@@ -2416,13 +2416,12 @@ Modrinth 下载是哈希检查。 在不运行 JAR 的情况下检查 JAR 元数
 
 3. 正式文件：https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>对于此服务器版本,需要兼容的 Metamod:Source 和 SourceMod 构建。 编译后的.smx 插件放在 ageofchivalry/addons/sourcemod/plugins 中;伴随的翻译、游戏数据和扩展保留其文档文件夹。</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX 控制面板 — 有限的专有源可用许可证
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX 控制面板 — 有限的专有源可用许可证
 
-许可证修订版 1.4 — 2026 年 11 月 11 日
+许可证修订版 1.5 — 2026-12-21
 
 此编号是许可修订版号，不是 Synix 应用版本号。
 版权所有©2026 杰森·特纳. 版权所有 保留所有权利
-U.S. 版权注册申请:待定
 
 本许可适用于 Synix 控制面板 软件,包括其源代码、编译的二进制文件、用户界面、文档、艺术作品、徽标和其他包含的材料(统称为&quot;软件 &quot; ) 。
 

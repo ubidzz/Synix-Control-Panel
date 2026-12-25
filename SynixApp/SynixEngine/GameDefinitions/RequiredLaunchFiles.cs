@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using System.Drawing;
@@ -150,7 +142,9 @@ namespace Synix_Control_Panel.SynixEngine
 
 			return LocalizationManager.Get("Validator.GameFilesMissing") + " " +
 				LocalizationManager.Get("Installer.SteamError.AccountRequired") +
-				" https://store.steampowered.com/app/225600/";
+				(game.BaseServerAppId != null
+					? " https://github.com/Darklight-Games/DarkestHour/wiki/Dedicated-Server-Installation"
+					: " https://store.steampowered.com/app/225600/");
 		}
 
 		internal static string[] GetMissingLaunchFiles(GameServer server, GameInfo game)

@@ -1,11 +1,10 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="PublishDir">
 	<PropertyGroup>
 		<OutputType>WinExe</OutputType>
 		<TargetFramework>net11.0-windows</TargetFramework>
 		<RootNamespace>Synix_Control_Panel</RootNamespace>
 		<Nullable>enable</Nullable>
 		<UseWindowsForms>true</UseWindowsForms>
-		<UseWPF>true</UseWPF>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<ApplicationIcon>Images\Synix_logo_Icon.ico</ApplicationIcon>
 		<AssemblyName>Synix Control Panel</AssemblyName>
@@ -16,7 +15,7 @@
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/ubidzz/Synix-Control-Panel</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
-		<Version>1.0.28</Version>
+		<Version>1.0.29</Version>
 		<AssemblyVersion>$(Version).0</AssemblyVersion>
 		<FileVersion>$(Version).0</FileVersion>
 		<InformationalVersion>$(Version)</InformationalVersion>
@@ -28,22 +27,20 @@
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<PublishSingleFile>true</PublishSingleFile>
-		<!-- WPF's mixed-mode DirectWriteForwarder must load from disk. Keep the MSI/portable payload one EXE. -->
-		<IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+		<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+		<EnableCompressionInSingleFile Condition="'$(SelfContained)' == 'true'">true</EnableCompressionInSingleFile>
 		<PublishReadyToRun>false</PublishReadyToRun>
 		<DebugType Condition="'$(Configuration)' != 'Debug'">none</DebugType>
 		<DebugSymbols Condition="'$(Configuration)' != 'Debug'">false</DebugSymbols>
 		<PackageIcon>SyniX logo with glowing accents.png</PackageIcon>
-		<!-- Keep local assistant files, caches, and generated checks out of the app and publish inputs. -->
-		<DefaultItemExcludes>$(DefaultItemExcludes);**\.codex\**;**\.codex-*;**\.codex-*\**;**\.cache\**;**\artifacts\**;**\TestResults\**</DefaultItemExcludes>
+		<!-- Keep local workspace files and test output out of builds and published packages. -->
+		<DefaultItemExcludes>$(DefaultItemExcludes);**\.*-*;**\.*-attachments\**;**\.cache\**;**\artifacts\**;**\TestResults\**</DefaultItemExcludes>
 		<!-- MSI build files appear and disappear during publishing; they are not app project items. -->
 		<DefaultItemExcludes>$(DefaultItemExcludes);Packaging\MSI\bin\**;Packaging\MSI\obj\**</DefaultItemExcludes>
 	</PropertyGroup>
-	<ItemGroup>
-	  <!-- WPF removes these SDK implicit imports; retain the existing WinForms imports. -->
-	  <Using Include="System.IO" />
-	  <Using Include="System.Net.Http" />
-	</ItemGroup>
+	<Import Project="Packaging\PublishStage.targets" />
+	<Import Project="Packaging\Hologram.targets" />
+	<Import Project="Packaging\Firewall.targets" />
 	<ItemGroup>
 	  <Compile Remove="SynixApp\**" />
 	  <Compile Remove="Tests\**" />
@@ -268,6 +265,11 @@
 	    <DependentUpon>ServerBackupRestoreDialog.cs</DependentUpon>
 	    <SubType>Designer</SubType>
 	  </EmbeddedResource>
+	  <!-- Visual Studio's .NET Framework MSBuild does not infer the ckb culture. -->
+	  <EmbeddedResource Update="Localization\Strings.ckb.resx" Condition="'$(MSBuildRuntimeType)' == 'Full'"
+	                    Culture="ckb" WithCulture="true" ManifestResourceName="$(RootNamespace).Localization.Strings.ckb" />
+	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-hologram.files" LogicalName="Synix.Hologram.files" Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalHologram)' == 'true'" />
+	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-firewall.files" LogicalName="Synix.Firewall.files" Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalFirewall)' == 'true'" />
 	  <EmbeddedResource Include="$(IntermediateOutputPath)synix-supported-languages.txt">
 	    <LogicalName>Synix_Control_Panel.Localization.SupportedLanguages.txt</LogicalName>
 	  </EmbeddedResource>
@@ -297,6 +299,15 @@
 			<PackagePath>\</PackagePath>
 		</None>
 	</ItemGroup>
+
+	<!-- Settings.Designer.cs already carries the defaults from App.config. Keep
+	     the standalone download identical to the single file the MSI installs. -->
+	<Target Name="OmitDuplicateSettingsFile" AfterTargets="ComputeResolvedFilesToPublishList"
+	        Condition="'$(SelfContained)' == 'true' and '$(PublishSingleFile)' == 'true'">
+		<ItemGroup>
+			<ResolvedFileToPublish Remove="@(AppConfigWithTargetPath)" />
+		</ItemGroup>
+	</Target>
 
 	<Target Name="BuildMsiAfterPublish" AfterTargets="Publish">
 		<PropertyGroup>
@@ -339,6 +350,7 @@
 		<Copy SourceFiles="$(_SynixMsiBuildOutput)" DestinationFiles="$(_SynixMsiOutput)" />
 		<Error Condition="!Exists('$(_SynixMsiOutput)')" Text="The Synix MSI was not copied to $(_SynixMsiOutput)." />
 		<Message Text="Synix MSI created at $(_SynixMsiOutput)." Importance="high" />
+		<OnError ExecuteTargets="CleanSynixPublishStage" />
 	</Target>
 
 	<Target Name="WriteSynixReleaseManifest" AfterTargets="BuildMsiAfterPublish">
@@ -385,5 +397,6 @@
 		<Error Condition="!Exists('$(_SynixReleaseManifest)')" Text="The Synix release manifest was not created at $(_SynixReleaseManifest)." />
 		<Error Condition="!Exists('$(_SynixReleaseManifestBackup)')" Text="The backup release manifest was not created at $(_SynixReleaseManifestBackup)." />
 		<Message Text="Synix release manifest created at $(_SynixReleaseManifest)." Importance="high" />
+		<OnError ExecuteTargets="CleanSynixPublishStage" />
 	</Target>
 </Project>

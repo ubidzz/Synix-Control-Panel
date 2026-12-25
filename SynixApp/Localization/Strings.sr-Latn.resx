@@ -12216,13 +12216,12 @@ Držite lokalne izborne RCON ili krajnje tačke administracije, osim ako nemate 
 
 3. Oficijalna dokumentacija: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Potreban je kompatibilan Metamod:Source i SourceMod build za ovu verziju servera. Kompilirani .smx dodaci idu u starost čikvilarije/dodaca/zoračanog oblika/plagina; pridružavajući prevodi, gamedate i proširenja zadržavaju svoje dokumentovane papki.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SINIKS KONTROL PANEL  ?? Ograničena vlasnička licenca
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SINIKS KONTROL PANEL  ?? Ograničena vlasnička licenca
 
-Revizija licence 1.4  ?? Noemvri 11, 2026
+Revizija licence 1.5 — 2026-12-21
 
 Ovo je revizija licence, a ne verzija aplikacije Synix.
 Autorska prava © 2026 Jason Turner. Sva prava zadržana.
-Prijava za registraciju autorskih prava u SAD: u postupku
 
 Ova licenca se primenjuje na softver Kontrolne panele Synix, uključujući izvorni kod, kompilirane binarne, korisnički interfejs, dokumentaciju, umetničko delo, logotipe i druge uključene materijale (kolektivno,  ?? Softver ??).
 

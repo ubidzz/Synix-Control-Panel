@@ -1,15 +1,6 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
 
 using System.Text.RegularExpressions;
 using Synix_Control_Panel.SynixApp.UI.Help;
@@ -96,18 +87,14 @@ public sealed class HelpContentQualityTests
 	[Fact]
 	public void SupportAndDownloadLinks_AreActionableAndNotVersionPinned()
 	{
+		static string[] ExtractUrls(string text) =>
+			Regex.Matches(text, @"https?://[^\s]+").Select(match => match.Value).ToArray();
+
+		using var license = new StreamReader(typeof(HelpGUI).Assembly.GetManifestResourceStream("Synix.License.md")!);
 		string[] expectedUrls =
 		[
+			.. ExtractUrls(license.ReadToEnd()),
 			"https://github.com/ubidzz/Synix-Control-Panel/releases/latest",
-			"https://github.com/ubidzz/Synix-Control-Panel/releases",
-			"https://synix.info",
-			"https://synix.info.",
-			"https://synix.info/api/presence",
-			"https://manager.synix.info",
-			"https://openai.com/policies/privacy-policy/",
-			"https://www.cloudflare.com/privacypolicy/.",
-			"https://synix.info/license/",
-			"https://synix.info/support/.",
 			"https://github.com/ubidzz/Synix-Control-Panel/issues",
 			"https://github.com/ubidzz/Synix-Control-Panel",
 			"https://discord.gg/WduKEU3j8s",
@@ -115,7 +102,7 @@ public sealed class HelpContentQualityTests
 			"https://account.duneawakening.com/"
 		];
 		string text = string.Join("\n", HelpGUI.CreateHelpArticles().Values.Select(article => article.Answer));
-		string[] urls = Regex.Matches(text, @"https?://[^\s]+").Select(match => match.Value).ToArray();
+		string[] urls = ExtractUrls(text);
 
 		Assert.Equal(expectedUrls.Order(StringComparer.Ordinal), urls.Order(StringComparer.Ordinal));
 		Assert.All(urls, url => Assert.Equal(Uri.UriSchemeHttps, new Uri(url).Scheme));

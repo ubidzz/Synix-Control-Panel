@@ -12216,13 +12216,12 @@ Tansah RCON opsional utawa endpoint administrasi lokal kajaba sampeyan duwe peng
 
 3. Dokumen resmi: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Mbutuhake Metamod:Source lan SourceMod sing kompatibel kanggo versi server iki. Plugins .smx sing dikompilasi mlebu ing ageofchivalry/addons/sourcemod/plugins; terjemahan, gamedata lan ekstensi sing diiringi njaga folder sing didokumentasikake.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? Lisensi properti sumber terbatas
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? Lisensi properti sumber terbatas
 
-Pembaharuan lisensi 1.4  ?? November 11, 2026
+Pembaharuan lisensi 1.5 — 2026-12-21
 
 Iki minangka revisi lisensi, dudu versi aplikasi Synix.
 Hak cipta © 2026 Jason Turner. Kabeh hak dilindhungi undhang-undhang.
-Amérika Sarékat Aplikasi Pendaftaran Hak Cipta: Ditunggu
 
 Lisensi iki ditrapake kanggo piranti lunak Panel Kontrol Synix, kalebu kode sumber, binary sing dikompilasi, antarmuka panganggo, dokumentasi, karya seni, logo, lan bahan liyane sing kalebu (sambungan,  ?? Software ??).
 

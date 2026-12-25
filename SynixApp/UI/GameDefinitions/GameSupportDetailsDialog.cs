@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Design;
@@ -196,6 +188,7 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 
 		private void BuildDetails(GameInfo game)
 		{
+			var bundled = BundledServerDownload.For(game);
 			GameCompatibilitySummary compatibility = Core.GetGameCompatibilitySummary(game.Game);
 			ConfigurationSupportPresentation configuration = UserGuidance.GetConfigurationSupport(game);
 			GameManagementCapability capabilities = GameFix.GetManagementCapabilities(game);
@@ -227,8 +220,11 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 							"Catalog.Details.MinecraftPrograms",
 							"Start.bat",
 							"bedrock_server.exe")
-						: game.ExeName),
-					(LocalizationManager.Get("Catalog.Details.SteamAppId"), string.IsNullOrWhiteSpace(game.AppID) ? LocalizationManager.Get("Catalog.Details.NotUsed") : game.AppID),
+						: bundled?.ServerCommand ?? game.ExeName),
+					(LocalizationManager.Get("Catalog.Details.SteamAppId"), bundled != null
+						? $"{game.AppID} · {bundled.DownloadContents}"
+						: game.BaseServerAppId != null ? $"{game.BaseServerAppId} + {game.AppID}"
+						: string.IsNullOrWhiteSpace(game.AppID) || game.AppID == "0" ? LocalizationManager.Get("Catalog.Details.NotUsed") : game.AppID),
 					(LocalizationManager.Get("Catalog.Details.DefaultPorts"), FormatPorts(game)),
 					(LocalizationManager.Get("Catalog.Column.PlayerDetails"), GetPlayerDetails(game)),
 					(LocalizationManager.Get("Catalog.Details.CrossplayOption"), GameDatabase.IsMinecraft(game.Game)

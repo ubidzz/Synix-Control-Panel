@@ -1023,13 +1023,12 @@ Păstrați opțional RCON sau administrarea punctelor finale locale, cu excepți
 
 3. Documentație oficială: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Necesită o construcție compatibilă Metamod:Source și SourceMod pentru această versiune de server. Plugin-urile.smx compilate merg în ageofchivalry/addons/sourcemod/plugins; traducerile însoțitoare, gamedata și extensiile își păstrează folderele documentate.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>Panoul de control SYNIX — licenţă limitată proprietar-sursă disponibilă
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>Panoul de control SYNIX — licenţă limitată proprietar-sursă disponibilă
 
-Revizuirea licenței 1.4 — 11 noiembrie 2026
+Revizuirea licenței 1.5 — 2026-12-21
 
 Aceasta este revizuirea licenței, nu versiunea aplicației Synix.
 Drepturi de autor © 2026 Jason Turner. Toate drepturile rezervate.
-U.S. Cerere de înregistrare a drepturilor de autor: În aşteptare
 
 Această licenţă se aplică software-ului Synix Panou de control, inclusiv codului sursă, fişierelor binare compilate, interfeţei cu utilizatorul, documentaţiei, ilustraţiilor, siglelor şi altor materiale incluse (denumite colectiv „Software”).
 

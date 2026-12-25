@@ -1,3 +1,7 @@
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Design.Controls;
 
 namespace Synix_Control_Panel.SynixApp.UI.Settings;
@@ -13,10 +17,10 @@ public partial class GeneralSettingsPage
 		_responsiveCards = new TableLayoutPanel
 		{
 			Name = "generalSettingsCards", AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink,
-			Dock = DockStyle.Top, ColumnCount = 1, RowCount = 6, Margin = Padding.Empty
+			Dock = DockStyle.Top, ColumnCount = 1, RowCount = 7, Margin = Padding.Empty
 		};
 		_responsiveCards.ColumnStyles.Add(new(SizeType.Percent, 100));
-		ModernSettingsCard[] cards = [settingsCardDarkMode, _appearanceCard, _hologramCard, settingsCard, settingsCardSteamDownloads, settingsCardLanguage];
+		ModernSettingsCard[] cards = [settingsCardDarkMode, _appearanceCard, _hologramCard, _firewallCard, settingsCard, settingsCardSteamDownloads, settingsCardLanguage];
 		for (int index = 0; index < cards.Length; index++)
 		{
 			_responsiveCards.RowStyles.Add(new(SizeType.AutoSize));

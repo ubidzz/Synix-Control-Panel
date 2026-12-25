@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.ServerHandler;
@@ -75,7 +67,6 @@ public sealed class SteamLoginInstallationTests
 			["Starbound"] = "533830",
 			["Stormworks: Build and Rescue"] = "573090",
 			["Takedown: Red Sabre"] = "261020",
-			["Terraria"] = "105600",
 			["The Haunted: Hell's Reach"] = "43210",
 			["Ultimate Poker"] = "1050410"
 		};
@@ -174,6 +165,8 @@ public sealed class SteamLoginInstallationTests
 			string executable = Path.Combine(folder.FullName, game.ExeName);
 			Directory.CreateDirectory(Path.GetDirectoryName(executable)!);
 			File.WriteAllText(executable, "");
+			Assert.True(Core.ShouldConfirmSteamAccountForRetry(server, game, interactive: true));
+			File.WriteAllText(executable, "server");
 			Assert.False(Core.ShouldConfirmSteamAccountForRetry(server, game, interactive: true));
 		}
 		finally

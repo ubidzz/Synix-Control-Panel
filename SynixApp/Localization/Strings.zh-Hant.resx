@@ -2416,13 +2416,12 @@ Modrinth個下載的檔案都經過了雜湊檢查 。 在不執行 JAR 的情�
 
 3. 官方檔案：https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>此伺服器版本需要相容Metamod:Source和SourceMod的構建。 已編譯的.smx外掛放在ageofchivalry/addons/sourcemod/plugins；伴隨的翻譯、遊戲資料和擴充套件保留其資料夾。</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX 控制面板 — 有限的專有源可用許可證
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX 控制面板 — 有限的專有源可用許可證
 
-許可證修訂版 1.4 — 2026 年 11 月 11 日
+許可證修訂版 1.5 — 2026-12-21
 
 此編號是授權條款修訂版號，不是 Synix 應用程式版本號。
 版權所有 © 2026 傑森 · 特納 版權所有
-U.S. 版權登記申請:待審
 
 本許可適用於 Synix 控制面板 軟體,包括其原始碼、編譯的二進位制檔案、使用者介面、文件、藝術作品、徽標和其他包含的材料(統稱為&quot;軟體 &quot; ) 。
 
