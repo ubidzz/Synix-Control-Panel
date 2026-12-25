@@ -2,6 +2,11 @@
 // Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
+using System.Diagnostics;
+using System.Runtime.InteropServices;
+using System.Security.Principal;
+using Microsoft.Win32.SafeHandles;
+
 namespace Synix_Control_Panel.SynixApp.UI.Firewall;
 
 internal static class FirewallPluginLoader
@@ -10,10 +15,68 @@ internal static class FirewallPluginLoader
     private const string EntryPoint = "SynixFirewall.FirewallPlugin";
     internal static readonly SynixPluginPackage Package = new("firewall", "Synix.Firewall.files");
     private static Lazy<IFirewallPlugin> _plugin = new(() => Load(Package.DirectoryPath));
+    internal static event Action? InstallationChanged;
+    internal static void NotifyInstallationChanged() => InstallationChanged?.Invoke();
     internal static PluginInstallState State => Package.GetInstallState(FileName);
     internal static bool IsInstalled => State == PluginInstallState.Installed;
     internal static IFirewallPlugin Instance => IsInstalled
         ? _plugin.Value : throw new InvalidOperationException(PluginErrors.Get("Unavailable"));
+
+    internal static int RunMonitor(string[] args)
+    {
+        if (args is not ["--synix-firewall-monitor", var process, var nonce] ||
+            !int.TryParse(process, out int pid) || pid <= 0 || pid == Environment.ProcessId ||
+            !Guid.TryParseExact(nonce, "N", out _)) return 1;
+        return Instance.RunMonitor(args);
+    }
+
+    internal static int RunAdminSession(string[] args)
+    {
+        if (args is not ["--synix-firewall-session", var process, var nonce] ||
+            !int.TryParse(process, out int pid) || pid <= 0 || !Guid.TryParseExact(nonce, "N", out _)) return 1;
+        using var identity = WindowsIdentity.GetCurrent();
+        if (!new WindowsPrincipal(identity).IsInRole(WindowsBuiltInRole.Administrator)) return 1;
+        using var owner = Process.GetProcessById(pid);
+        using var self = Process.GetCurrentProcess();
+        if (owner.SessionId != self.SessionId || Environment.ProcessPath is not string path ||
+            !path.Equals(owner.MainModule?.FileName, StringComparison.OrdinalIgnoreCase)) return 1;
+#if SYNIX_STABLE_RELEASE
+        // If UAC used a different administrator account, resolve the installation
+        // from the owner. No paths come from the caller. Load verifies every file.
+        if (!IsInstalled) return Load(OwnerDirectory(owner)).RunAdminSession(args);
+#endif
+        return Instance.RunAdminSession(args);
+    }
+
+#if SYNIX_STABLE_RELEASE
+    private static string OwnerDirectory(Process owner)
+    {
+        const uint queryAndImpersonate = 0x0008 | 0x0004 | 0x0002;
+        const uint queryLimitedInformation = 0x1000;
+        using var handle = OpenProcess(queryLimitedInformation, false, owner.Id);
+        if (handle.IsInvalid || !OpenProcessToken(handle, queryAndImpersonate, out var token))
+            throw new UnauthorizedAccessException();
+        using (token)
+        {
+            Guid localAppData = new("F1B32785-6FBA-4FCF-9D55-7B8E7F157091");
+            int result = SHGetKnownFolderPath(ref localAppData, 0, token, out var folder);
+            try
+            {
+                Marshal.ThrowExceptionForHR(result);
+                string root = Marshal.PtrToStringUni(folder) ?? throw new InvalidDataException();
+                return Path.Combine(root, "Synix", "Plugins", Package.Id, Package.Build);
+            }
+            finally { Marshal.FreeCoTaskMem(folder); }
+        }
+    }
+
+    [DllImport("kernel32.dll", ExactSpelling = true)]
+    private static extern SafeProcessHandle OpenProcess(uint access, bool inherit, int pid);
+    [DllImport("advapi32.dll", ExactSpelling = true)]
+    private static extern bool OpenProcessToken(SafeProcessHandle process, uint rights, out SafeAccessTokenHandle token);
+    [DllImport("shell32.dll", ExactSpelling = true)]
+    private static extern int SHGetKnownFolderPath(ref Guid id, uint flags, SafeAccessTokenHandle token, out IntPtr folder);
+#endif
 
     internal static void Remove()
     {

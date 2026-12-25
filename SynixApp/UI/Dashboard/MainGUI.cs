@@ -16,6 +16,7 @@ using static Synix_Control_Panel.SynixEngine.Core;
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.UI.Hologram;
+using Synix_Control_Panel.SynixApp.UI.Firewall;
 
 namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 {
@@ -64,6 +65,12 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 			FileHandler.LoadServers();
 			Shown += (_, _) => RemoteManagerService.Resume();
+			Shown += (_, _) =>
+			{
+				FirewallPluginLoader.InstallationChanged += RefreshFirewallMode;
+				_firewallReady = true;
+				RefreshFirewallMode();
+			};
 			AddGuidanceMenuItems();
 			PopulateStatusFilters();
 			LocalizationManager.LanguageChanged += InterfaceLanguageChanged;
@@ -124,6 +131,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private void MainGUI_Disposed(object? sender, EventArgs eventArgs)
 		{
+			FirewallPluginLoader.InstallationChanged -= RefreshFirewallMode;
 			DisposeFirewallMode();
 			DisposeHologramMode();
 			LocalizationManager.LanguageChanged -= InterfaceLanguageChanged;

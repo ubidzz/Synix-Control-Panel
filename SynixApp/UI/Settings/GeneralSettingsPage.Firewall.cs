@@ -84,6 +84,7 @@ public partial class GeneralSettingsPage
                 {
                     ReportFirewallError(ex, "RemovalFailed");
                 }
+                FirewallPluginLoader.NotifyInstallationChanged();
                 RefreshFirewallCard(layout);
             };
         }
@@ -111,6 +112,7 @@ public partial class GeneralSettingsPage
                     await package.InstallAsync(stream, package.DirectoryPath, token);
                 }
             }, token);
+            FirewallPluginLoader.NotifyInstallationChanged();
         }
         catch (Exception ex)
         {

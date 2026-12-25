@@ -42,15 +42,26 @@ namespace Synix_Control_Panel.SynixApp
 				return;
 			}
 
-			// Run only the explicitly requested UDP observer, without starting another dashboard.
-			if (args is ["--synix-firewall-udp-observer", _, _])
+			// The monitor and the optional rule helper have separate lifetimes.
+			// Neither should enter dashboard startup or touch game servers.
+			if (args is ["--synix-firewall-monitor", ..])
 			{
-				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.Instance.RunUdpObserver(args); }
-				catch (Exception exception)
-				{
-					ApplicationLogService.WriteSuppressedException(exception);
-					Environment.ExitCode = 1;
-				}
+				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.RunMonitor(args); }
+				catch (Exception) { Environment.ExitCode = 2; }
+				return;
+			}
+
+			if (args is ["--synix-firewall-session", ..])
+			{
+				try { Environment.ExitCode = UI.Firewall.FirewallPluginLoader.RunAdminSession(args); }
+				catch (Exception) { Environment.ExitCode = 2; }
+				return;
+			}
+
+			// Retired helper invocations must never start an elevated Control Panel.
+			if (args is ["--synix-firewall-udp-observer" or "--synix-firewall-block-events" or "--synix-firewall-country", ..])
+			{
+				Environment.ExitCode = 1;
 				return;
 			}
 

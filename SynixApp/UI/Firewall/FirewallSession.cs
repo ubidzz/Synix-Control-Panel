@@ -5,27 +5,42 @@
 namespace Synix_Control_Panel.SynixApp.UI.Firewall;
 
 /// <summary>One live monitor per dashboard, including while the user manages servers.</summary>
-internal sealed class FirewallSession(Func<IFirewallWindow> create, Action<IntPtr> hidePanel, Action restorePanel) : IDisposable
+internal sealed class FirewallSession(Func<IFirewallWindow> create, Action<IntPtr> hidePanel, Action restorePanel,
+    Action<FirewallMonitorState, int>? report = null) : IDisposable
 {
     private IFirewallWindow? _window;
     private bool _rendered;
     private bool _panelHidden;
+    // Active means the user switched views. Monitoring alone must never hide the dashboard.
     internal bool Active { get; private set; }
+
+    internal void StartBackground()
+    {
+        if (_window != null) return;
+        _window = create();
+        try
+        {
+            _window.ContentRendered += Rendered;
+            _window.RestoreRequested += ReturnToPanel;
+            _window.Closed += Closed;
+            _window.MonitoringChanged += report;
+            _window.StartMonitoring();
+        }
+        catch
+        {
+            Detach()?.Close();
+            throw;
+        }
+    }
 
     internal void Open()
     {
         if (Active) return;
+        StartBackground();
         Active = true;
         try
         {
-            if (_window == null)
-            {
-                _window = create();
-                _window.ContentRendered += Rendered;
-                _window.RestoreRequested += ReturnToPanel;
-                _window.Closed += Closed;
-            }
-            _window.ShowModeless();
+            _window!.ShowModeless();
             // WPF only guarantees ContentRendered for the initial show.
             if (_rendered) SwitchToFirewall();
         }
@@ -78,6 +93,7 @@ internal sealed class FirewallSession(Func<IFirewallWindow> create, Action<IntPt
         window.ContentRendered -= Rendered;
         window.RestoreRequested -= ReturnToPanel;
         window.Closed -= Closed;
+        window.MonitoringChanged -= report;
         _window = null;
         _rendered = false;
         return window;

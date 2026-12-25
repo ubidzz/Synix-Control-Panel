@@ -17,12 +17,74 @@ namespace Synix_Control_Panel.Tests;
 public sealed class FirewallPluginTests
 {
     [Fact]
+    public void FirewallMonitorRejectsInvalidLaunchesWithoutStartingTheControlPanel()
+    {
+        string nonce = Guid.NewGuid().ToString("N");
+        const string mode = "--synix-firewall-monitor";
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor([mode]));
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor([mode, "0", nonce]));
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor([mode, Environment.ProcessId.ToString(), nonce]));
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor([mode, "1", "invalid"]));
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor([mode, "1", nonce, "extra"]));
+        Assert.Equal(1, FirewallPluginLoader.RunMonitor(["--synix-firewall-session", "1", nonce]));
+    }
+
+    [Fact]
+    public void FirewallSessionRejectsInvalidLaunchesWithoutLoadingPlugins()
+    {
+        string nonce = Guid.NewGuid().ToString("N");
+        const string mode = "--synix-firewall-session";
+        Assert.Equal(1, FirewallPluginLoader.RunAdminSession([mode]));
+        Assert.Equal(1, FirewallPluginLoader.RunAdminSession([mode, "-1", nonce]));
+        Assert.Equal(1, FirewallPluginLoader.RunAdminSession([mode, "1", "invalid"]));
+        Assert.Equal(1, FirewallPluginLoader.RunAdminSession([mode, "1", nonce, "extra"]));
+        Assert.Equal(1, FirewallPluginLoader.RunAdminSession(["--synix-firewall-country", "1", nonce]));
+    }
+
+    [Fact]
+    public void BackgroundMonitorStartsOnceWithoutTakingOverTheDashboard()
+    {
+        var window = new View();
+        var changes = new List<(FirewallMonitorState, int)>();
+        using (var session = new FirewallSession(() => window, _ => Assert.Fail("Dashboard hidden"),
+            () => Assert.Fail("Dashboard restored"), (state, count) => changes.Add((state, count))))
+        {
+            session.StartBackground();
+            session.StartBackground();
+            Assert.Equal(1, window.Starts);
+            Assert.Equal(0, window.Shows);
+            Assert.False(window.IsVisible);
+            Assert.False(session.Active);
+            window.Report(FirewallMonitorState.Live, 2);
+            Assert.Equal((FirewallMonitorState.Live, 2), Assert.Single(changes));
+        }
+        Assert.Equal(1, window.Closes);
+        window.Report(FirewallMonitorState.Paused, 0);
+        Assert.Single(changes);
+    }
+
+    [Fact]
+    public void FailedBackgroundStartCleansUpAndCanBeRetried()
+    {
+        var window = new View { FailMonitor = true };
+        using var session = new FirewallSession(() => window, _ => Assert.Fail(), () => Assert.Fail());
+        Assert.Throws<InvalidOperationException>(session.StartBackground);
+        Assert.False(session.Active);
+        Assert.Equal(1, window.Closes);
+        window.FailMonitor = false;
+        session.Open();
+        Assert.Equal(2, window.Starts);
+        Assert.Equal(1, window.Shows);
+    }
+
+    [Fact]
     public void OnlyRenderedWindowsHideThePanelAndBackReusesTheSession()
     {
         int created = 0, hidden = 0, restored = 0;
         var window = new View();
         using var session = new FirewallSession(() => { created++; return window; },
             handle => { Assert.Equal(window.Handle, handle); hidden++; }, () => restored++);
+        session.StartBackground();
         session.Open();
         session.Open();
         Assert.Equal(1, window.Shows);
@@ -34,6 +96,9 @@ public sealed class FirewallPluginTests
         Assert.False(window.IsVisible);
         Assert.False(session.Active);
         Assert.Equal(1, restored);
+        session.StartBackground();
+        Assert.Equal(1, window.Starts);
+        Assert.Equal(0, window.Closes);
         window.Render();
         Assert.Equal(1, hidden);
         session.Open();
@@ -93,6 +158,14 @@ public sealed class FirewallPluginTests
                     Assert.NotNull(button.Image);
                     Assert.True(button.TabStop);
                     Assert.Equal(0, button.FlatAppearance.BorderSize);
+                    WorkflowUiTest.Invoke(dashboard, "ReportFirewallStatus", FirewallMonitorState.Live, 0);
+                    Assert.EndsWith("●", button.Text);
+                    Assert.Contains("background", button.AccessibleDescription);
+                    WorkflowUiTest.Invoke(dashboard, "ReportFirewallStatus", FirewallMonitorState.Live, 3);
+                    Assert.EndsWith("!", button.Text);
+                    Assert.Contains("3", button.AccessibleDescription);
+                    WorkflowUiTest.Invoke(dashboard, "ReportFirewallStatus", FirewallMonitorState.Paused, 0);
+                    Assert.EndsWith("Ⅱ", button.Text);
                     foreach (var control in button.Parent!.Controls.OfType<Button>().Where(c => c != button))
                         Assert.False(button.Bounds.IntersectsWith(control.Bounds));
                     Assert.Single(page.Controls.Find("removeFirewall", true));
@@ -148,9 +221,18 @@ public sealed class FirewallPluginTests
         public event EventHandler? ContentRendered;
         public event EventHandler? Closed;
         public event EventHandler? RestoreRequested;
+        public event Action<FirewallMonitorState, int>? MonitoringChanged;
         public IntPtr Handle => 123;
         public bool IsVisible { get; private set; }
         public bool Fail { get; set; }
+        public bool FailMonitor { get; set; }
+        public int Starts { get; private set; }
+        public void StartMonitoring()
+        {
+            Starts++;
+            if (FailMonitor) throw new InvalidOperationException();
+        }
+        public void Report(FirewallMonitorState state, int unread) => MonitoringChanged?.Invoke(state, unread);
         public int Shows { get; private set; }
         public int Closes { get; private set; }
         public void ShowModeless()

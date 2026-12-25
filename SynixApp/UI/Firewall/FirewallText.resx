@@ -6,8 +6,13 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
   <data name="Title" xml:space="preserve"><value>Synix Firewall</value></data>
   <data name="Button" xml:space="preserve"><value>Firewall</value></data>
-  <data name="Installed" xml:space="preserve"><value>Installed. Choose Firewall on the dashboard or press Ctrl+Shift+F. Back to Synix keeps monitoring. Close the firewall window to end the session.</value></data>
-  <data name="InstallHelp" xml:space="preserve"><value>Monitor connections and bandwidth, view the map and manage Windows Firewall rules from Synix. Install the matching package or choose its ZIP file.</value></data>
+  <data name="Installed" xml:space="preserve"><value>Monitoring starts with Synix and continues while Firewall is hidden. Open Firewall or press Ctrl+Shift+F to view activity or pause monitoring.</value></data>
+  <data name="InstallHelp" xml:space="preserve"><value>Install to monitor connections and bandwidth in the background while Synix runs. Open Firewall to see the map and manage Windows Firewall rules.</value></data>
+  <data name="MonitorStarting" xml:space="preserve"><value>Starting the monitor…</value></data>
+  <data name="MonitorLive" xml:space="preserve"><value>Monitoring in the background.</value></data>
+  <data name="MonitorPaused" xml:space="preserve"><value>Monitoring paused. Open Firewall to resume.</value></data>
+  <data name="MonitorUnavailable" xml:space="preserve"><value>Monitoring unavailable. Open Firewall for details.</value></data>
+  <data name="Unread" xml:space="preserve"><value>Unread security alerts: {0}</value></data>
   <data name="OtherBuild" xml:space="preserve"><value>This plug-in was built for a different version of Synix. Install the matching package to use it here.</value></data>
   <data name="Pending" xml:space="preserve"><value>Close and reopen Synix to finish removing the plug-in.</value></data>
   <data name="Unavailable" xml:space="preserve"><value>Synix cannot access the plug-in folder. Check its location and permissions.</value></data>
