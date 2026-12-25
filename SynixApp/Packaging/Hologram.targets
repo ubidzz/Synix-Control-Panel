@@ -93,6 +93,7 @@
     <Exec Command="&quot;$(PublishDir)\$(AssemblyName).exe&quot; --synix-hologram-smoke-test"
           EnvironmentVariables="SYNIX_HOLOGRAM_PROBE=$(_HologramProbeId)" Timeout="30000" />
     <RemoveDir Directories="$(_HologramScratch)" />
+    <OnError ExecuteTargets="CleanSynixPublishStage" />
   </Target>
 
   <!-- Keep public builds pinned to the last successfully packaged website ZIP.

@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="PublishDir">
 	<PropertyGroup>
 		<OutputType>WinExe</OutputType>
 		<TargetFramework>net11.0-windows</TargetFramework>
@@ -38,6 +38,7 @@
 		<!-- MSI build files appear and disappear during publishing; they are not app project items. -->
 		<DefaultItemExcludes>$(DefaultItemExcludes);Packaging\MSI\bin\**;Packaging\MSI\obj\**</DefaultItemExcludes>
 	</PropertyGroup>
+	<Import Project="Packaging\PublishStage.targets" />
 	<Import Project="Packaging\Hologram.targets" />
 	<Import Project="Packaging\Firewall.targets" />
 	<ItemGroup>
@@ -349,6 +350,7 @@
 		<Copy SourceFiles="$(_SynixMsiBuildOutput)" DestinationFiles="$(_SynixMsiOutput)" />
 		<Error Condition="!Exists('$(_SynixMsiOutput)')" Text="The Synix MSI was not copied to $(_SynixMsiOutput)." />
 		<Message Text="Synix MSI created at $(_SynixMsiOutput)." Importance="high" />
+		<OnError ExecuteTargets="CleanSynixPublishStage" />
 	</Target>
 
 	<Target Name="WriteSynixReleaseManifest" AfterTargets="BuildMsiAfterPublish">
@@ -395,5 +397,6 @@
 		<Error Condition="!Exists('$(_SynixReleaseManifest)')" Text="The Synix release manifest was not created at $(_SynixReleaseManifest)." />
 		<Error Condition="!Exists('$(_SynixReleaseManifestBackup)')" Text="The backup release manifest was not created at $(_SynixReleaseManifestBackup)." />
 		<Message Text="Synix release manifest created at $(_SynixReleaseManifest)." Importance="high" />
+		<OnError ExecuteTargets="CleanSynixPublishStage" />
 	</Target>
 </Project>

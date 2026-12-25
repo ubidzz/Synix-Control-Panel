@@ -30,19 +30,12 @@ public partial class GeneralSettingsPage
             Text = FirewallText.Get("Title"), AutoSize = true, Dock = DockStyle.Top,
             Font = new Font("Segoe UI", 11, FontStyle.Bold), Margin = new Padding(0, 0, 0, 8)
         }, 0, 0);
-        layout.Controls.Add(new Label
+        var status = new Label
         {
-            Text = FirewallText.Get(state switch
-            {
-                PluginInstallState.Installed => "Installed",
-                PluginInstallState.RemovalPending => "Pending",
-                PluginInstallState.Unavailable => "Unavailable",
-                PluginInstallState.OtherBuild => "OtherBuild",
-                _ => "InstallHelp"
-            }),
             Name = "firewallStatus", AutoSize = true, Dock = DockStyle.Top,
             Font = new Font("Segoe UI", 9), Margin = new Padding(0, 0, 0, 12)
-        }, 0, 1);
+        };
+        layout.Controls.Add(status, 0, 1);
         var actions = new FlowLayoutPanel
         {
             AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Dock = DockStyle.Top,
@@ -60,15 +53,17 @@ public partial class GeneralSettingsPage
             return button;
         }
 
-        if (state is PluginInstallState.NotInstalled or PluginInstallState.OtherBuild)
+        if (state is PluginInstallState.NotInstalled or PluginInstallState.OtherBuild or PluginInstallState.Installed)
         {
-            var install = AddAction("installFirewall", "Install");
-            install.Click += async (_, _) => await InstallFirewallAsync(install, layout, null);
-            var import = AddAction("importFirewall", "Zip");
-            import.Click += async (_, _) =>
+            bool installed = state == PluginInstallState.Installed;
+            var check = installed ? AddAction("checkFirewallUpdates", "CheckUpdates") : AddAction("installFirewall", "Install");
+            check.Click += async (_, _) =>
             {
-                using var dialog = new OpenFileDialog { Filter = FirewallText.Get("ZipFilter"), RestoreDirectory = true };
-                if (dialog.ShowDialog(this) == DialogResult.OK) await InstallFirewallAsync(import, layout, dialog.FileName);
+                using var cancellation = new CancellationTokenSource();
+                void Cancel(object? sender, EventArgs args) => cancellation.Cancel();
+                Disposed += Cancel;
+                try { await FirewallPluginLoader.CheckAsync(!installed, cancellation.Token); }
+                finally { Disposed -= Cancel; }
             };
         }
         if (state is PluginInstallState.Installed or PluginInstallState.OtherBuild or PluginInstallState.RemovalPending)
@@ -88,43 +83,39 @@ public partial class GeneralSettingsPage
                 RefreshFirewallCard(layout);
             };
         }
-        _firewallCard.Controls.Add(layout);
-    }
-
-    private async Task InstallFirewallAsync(Button button, TableLayoutPanel layout, string? archive)
-    {
-        if (!layout.Enabled) return;
-        layout.Enabled = false;
-        button.Text = FirewallText.Get("Installing");
-        using var cancellation = new CancellationTokenSource();
-        void Cancel(object? sender, EventArgs args) => cancellation.Cancel();
-        Disposed += Cancel;
-        try
+        void UpdateStatus()
         {
-            var package = FirewallPluginLoader.Package;
-            var token = cancellation.Token;
-            await Task.Run(async () =>
+            if (IsDisposed || Disposing || layout.IsDisposed) return;
+            if (!FirewallPluginLoader.Checking && state != FirewallPluginLoader.State)
             {
-                if (archive == null) await package.InstallAsync(token);
-                else
+                RefreshFirewallCard(layout);
+                return;
+            }
+
+            bool installed = state == PluginInstallState.Installed;
+            actions.Enabled = !FirewallPluginLoader.Checking;
+            string caption = state switch
+            {
+                PluginInstallState.Installed => string.Format(FirewallText.Get("Installed"), FirewallPluginLoader.Version),
+                PluginInstallState.RemovalPending => FirewallText.Get("Pending"),
+                PluginInstallState.Unavailable => FirewallText.Get("Unavailable"),
+                PluginInstallState.OtherBuild => FirewallText.Get("OtherBuild"),
+                _ => FirewallText.Get("InstallHelp")
+            };
+            string update = FirewallPluginLoader.Checking ? FirewallText.Get(installed ? "Checking" : "Installing")
+                : FirewallPluginLoader.PendingVersion is Version pending ? string.Format(FirewallText.Get("Restart"), pending)
+                : FirewallPluginLoader.Result switch
                 {
-                    using var stream = File.OpenRead(archive);
-                    await package.InstallAsync(stream, package.DirectoryPath, token);
-                }
-            }, token);
-            FirewallPluginLoader.NotifyInstallationChanged();
+                    FirewallUpdateResult.Current => FirewallText.Get("Current"),
+                    FirewallUpdateResult.Failed => FirewallText.Get(installed ? "CheckFailed" : "InstallFailed"),
+                    _ => ""
+                };
+            status.Text = update.Length == 0 ? caption : caption + Environment.NewLine + update;
         }
-        catch (Exception ex)
-        {
-            if (!IsDisposed && !Disposing)
-                ReportFirewallError(ex, ex is HttpRequestException { StatusCode: System.Net.HttpStatusCode.NotFound }
-                    ? "NotPublished" : "InstallFailed");
-        }
-        finally
-        {
-            Disposed -= Cancel;
-            if (!IsDisposed && !Disposing) RefreshFirewallCard(layout);
-        }
+        FirewallPluginLoader.UpdateChanged += UpdateStatus;
+        layout.Disposed += (_, _) => FirewallPluginLoader.UpdateChanged -= UpdateStatus;
+        _firewallCard.Controls.Add(layout);
+        UpdateStatus();
     }
 
     private void ReportFirewallError(Exception exception, string key)

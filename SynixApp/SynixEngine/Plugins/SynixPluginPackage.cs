@@ -27,6 +27,7 @@ internal sealed partial class SynixPluginPackage
     internal string Build { get; }
     internal Uri DownloadUri { get; }
     private readonly string _pluginDirectory;
+    internal string PluginDirectory => _pluginDirectory;
     internal string DirectoryPath => Path.Combine(_pluginDirectory, Build);
 
     internal SynixPluginPackage(string id, string resource)
@@ -58,6 +59,7 @@ internal sealed partial class SynixPluginPackage
         while (reader.ReadLine() is { } line)
         {
             string[] parts = line.Split(' ', 2);
+            if (parts.Length != 2) throw new InvalidDataException(PluginErrors.Get("InvalidFileName"));
             string name = parts[1].Replace('\\', '/');
             string[] segments = name.Split('/');
             if (segments.Length > 2 || !name.EndsWith(".dll", StringComparison.OrdinalIgnoreCase) ||
@@ -67,6 +69,19 @@ internal sealed partial class SynixPluginPackage
             _expected.Add(name, parts[0]);
         }
         if (_expected.Count == 0) throw new InvalidDataException(PluginErrors.Get("EmptyManifest"));
+    }
+
+    // A signed Firewall release can replace file hashes, never the host's list of
+    // loadable paths, its website, or its install root.
+    internal SynixPluginPackage FirewallUpdate(string manifest)
+    {
+        if (Id != "firewall") throw new InvalidDataException(PluginErrors.Get("InvalidId"));
+        var update = new SynixPluginPackage(Id, Path.GetDirectoryName(_pluginDirectory)!,
+            new MemoryStream(System.Text.Encoding.UTF8.GetBytes(manifest)));
+        if (update._expected.Count != _expected.Count || update._expected.Any(pair =>
+            !_expected.ContainsKey(pair.Key) || pair.Value.Length != 64 || !pair.Value.All(char.IsAsciiHexDigit)))
+            throw new InvalidDataException(PluginErrors.Get("UnexpectedCount"));
+        return update;
     }
 
     internal VerifiedPluginFiles OpenVerified(string directory) => VerifiedPluginFiles.Open(directory, _expected, ExpandedLimit);
@@ -88,13 +103,6 @@ internal sealed partial class SynixPluginPackage
             return;
         }
 #endif
-        string published = Path.Combine(AppContext.BaseDirectory, "Website", "plugins", Id, Build + ".zip");
-        if (Id == "firewall" && File.Exists(published))
-        {
-            using var file = File.OpenRead(published);
-            await InstallAsync(file, DirectoryPath, cancellation).ConfigureAwait(false);
-            return;
-        }
         await DownloadAsync(Website, DirectoryPath, cancellation).ConfigureAwait(false);
     }
 

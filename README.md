@@ -199,7 +199,7 @@ The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Holog
 
 ### Optional Synix Firewall plug-in
 
-Open **Settings → General → Synix Firewall** and choose **Install Firewall** or **Install from ZIP**. Close Settings, then click **Firewall** or press **Ctrl+Shift+F**. **Back to Synix** returns to the dashboard and keeps the monitor running. Closing the firewall ends the monitoring session. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
+Open **Settings → General → Synix Firewall** and choose **Install Firewall**. The plug-in starts in the system tray with Synix. If you also use standalone Firewall v0.1.12 or later, only the first copy runs. The **Firewall** button and **Ctrl+Shift+F** open that copy. When you exit standalone, the installed plug-in starts automatically. Synix downloads compatible plug-in updates automatically and applies them on restart. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
 
 ### Interface languages
 

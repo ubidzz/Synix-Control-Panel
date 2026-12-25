@@ -5,11 +5,22 @@ Synix Firewall is an optional Windows connection monitor. It opens inside the ru
 ## Install
 
 1. Open **Settings → General → Synix Firewall**.
-2. Choose **Install Firewall**. Synix looks for the package supplied with the build, then checks synix.info if needed. Keep Settings open until installation finishes.
-3. If you have the matching package separately, choose **Install from ZIP** and select the original ZIP without extracting or editing it.
-4. Monitoring starts as soon as installation finishes and each time you launch Synix. To see activity, close Settings and choose **Firewall** on the dashboard or press **Ctrl+Shift+F**.
+2. Choose **Install Firewall**. Keep Settings open while Synix downloads and verifies the latest compatible release from synix.info.
+3. Monitoring normally starts in the system tray as soon as installation finishes and each time you launch Synix. Close Settings and click the shield in the tray, choose **Firewall** on the dashboard or press **Ctrl+Shift+F**.
 
-An installed plug-in works offline. A new Synix release may require a different package. If a package fails verification, use the matching ZIP from that release. The standalone SynixFirewall.exe is independent of this installation.
+## Using the standalone app
+
+Only one Firewall runs at a time in your Windows session. This also applies when either window is hidden or minimized.
+
+- If standalone Firewall v0.1.12 or later starts first, Synix skips the plug-in and its tray icon. **Firewall** and **Ctrl+Shift+F** bring up the existing standalone window. When you exit standalone from the tray, Synix starts the installed plug-in in the background.
+- If the plug-in starts first, launching the standalone EXE exits quietly, including at Windows sign-in. Open the plug-in from the dashboard or tray. To switch to standalone, exit Synix or remove the plug-in, then run the EXE.
+- Without the plug-in installed, you can run standalone alongside the Control Panel.
+
+## Automatic updates
+
+Synix checks for Firewall updates at startup and every 20 minutes while the plug-in is installed. Choose **Check for updates** on the Firewall card to check immediately. A verified update is ready the next time you open Synix. If the network is unavailable or verification fails, your current version keeps running. You can use it offline.
+
+The first install is optional. Removing Firewall stops automatic checks. The standalone Windows application has separate startup and window settings.
 
 ## Switch views
 
@@ -49,6 +60,8 @@ Choose **Settings → General → Synix Firewall → Remove Firewall**. Monitori
 
 ## Packaging
 
-The dashboard stores the approved package digest and file hashes. It verifies the ZIP before extraction and the installed files before loading. Only the matched plug-in build can be used. The per-user installation is under `%LOCALAPPDATA%\Synix\Plugins\firewall`.
+The dashboard checks the release signature against its embedded public key and restricts the package to its approved filenames. It verifies the ZIP before extraction and the installed files before loading. Incoming updates go to a separate folder under `%LOCALAPPDATA%\Synix\Plugins\firewall`. Only a normal dashboard launch can promote a pending update. The monitor and administrator helper use the active signed version.
 
-When the separate plug-in project is present, publishing Synix generates `Website\plugins\firewall\<sha256>.zip` beside the EXE and MSI. Keep this package with the release. For online installation, the unchanged archive needs to be available at the same relative path under the site root, starting with `plugins/`. A source checkout without the plug-in project uses the packaged file list in `SynixApp\Packaging\Firewall.files`.
+For compatible releases, publish the Firewall project with its Folder profile. It prepares a signed `latest.json` and a ZIP named for its SHA-256 digest. Put the ZIP in site storage first, then publish the matching signed descriptor at `https://synix.info/plugins/firewall/latest.json`. The app checks this address directly. Keep older published ZIPs available to clients that still require an exact archive.
+
+The standalone EXE has a separate public download. The plug-in installer accepts only signed releases from the Synix website. New file paths, incompatible interface changes and key replacement require a new Control Panel build.

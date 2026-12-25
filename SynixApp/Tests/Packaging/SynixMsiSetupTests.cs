@@ -142,6 +142,25 @@ public sealed class SynixMsiSetupTests
 	}
 
 	[Fact]
+	public void PublishChecksRunInStagingAndDeliverOnlyAfterTheReleaseManifest()
+	{
+		XDocument app = XDocument.Load(Path.Combine(ProjectDirectory, "Synix Control Panel.csproj"));
+		Assert.Equal("PublishDir", (string?)app.Root!.Attribute("TreatAsLocalProperty"));
+		const string staging = @"Packaging\PublishStage.targets";
+		Assert.Contains(app.Descendants("Import"), item => (string?)item.Attribute("Project") == staging);
+		XDocument targets = XDocument.Load(Path.Combine(ProjectDirectory, staging));
+		XElement stage = Assert.Single(targets.Descendants("Target"), item => (string?)item.Attribute("BeforeTargets") == "PrepareForPublish");
+		Assert.Contains("$(IntermediateOutputPath)", stage.Descendants("_SynixStage").Single().Value);
+		Assert.Equal("$(_SynixStage)", stage.Descendants("PublishDir").Single().Value);
+
+		XElement delivery = Assert.Single(targets.Descendants("Target"), item => (string?)item.Attribute("AfterTargets") == "WriteSynixReleaseManifest");
+		XElement[] copies = delivery.Elements("Copy").ToArray();
+		Assert.All(copies, copy => Assert.True((int?)copy.Attribute("Retries") > 0));
+		Assert.Contains("$(_SynixReleaseManifest)", (string?)copies.Last().Attribute("SourceFiles"));
+		Assert.Equal("$(_SynixDestination)", delivery.Descendants("PublishDir").Single().Value);
+	}
+
+	[Fact]
 	public void OnlyStrictlyOlderRelatedProductsChangeWelcomeReviewAndButtonToUpdate()
 	{
 		XDocument source = Package;

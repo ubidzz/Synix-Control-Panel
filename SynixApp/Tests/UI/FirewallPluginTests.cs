@@ -4,6 +4,7 @@
 
 using System.ComponentModel;
 using System.ComponentModel.Design;
+using System.Reflection;
 using System.Windows.Forms;
 using Synix_Control_Panel.SynixApp.Design.Controls;
 using Synix_Control_Panel.SynixApp.UI.Dashboard;
@@ -16,6 +17,87 @@ namespace Synix_Control_Panel.Tests;
 
 public sealed class FirewallPluginTests
 {
+    [Fact]
+    public void PluginBlocksStandaloneUntilTheDashboardReleasesTheMonitor()
+    {
+        string name = $@"Local\SynixFirewall.Test.{Guid.NewGuid():N}";
+        using (var plugin = new FirewallInstance(name))
+        {
+            Assert.False(EventWaitHandle.TryOpenExisting(name, out _));
+            Assert.True(plugin.TryAcquire(showStandalone: false));
+            Assert.True(plugin.TryAcquire(showStandalone: true));
+            // Same single-instance check used by the standalone EXE, including tray startup.
+            using var standalone = new EventWaitHandle(false, EventResetMode.AutoReset, name, out bool first);
+            Assert.False(first);
+            Assert.False(standalone.WaitOne(0));
+            standalone.Set();
+            Assert.True(plugin.TryAcquire(showStandalone: false));
+        }
+        using var next = new EventWaitHandle(false, EventResetMode.AutoReset, name, out bool allowed);
+        Assert.True(allowed);
+    }
+
+    [Fact]
+    public async Task SimultaneousFirewallLaunchesHaveOneOwner()
+    {
+        string name = $@"Local\SynixFirewall.Test.{Guid.NewGuid():N}";
+        using var plugin = new FirewallInstance(name);
+        using var start = new ManualResetEventSlim();
+        var acquire = Task.Run(() => { start.Wait(); return plugin.TryAcquire(false); });
+        start.Set();
+        using var standalone = new EventWaitHandle(false, EventResetMode.AutoReset, name, out bool first);
+        Assert.NotEqual(first, await acquire);
+    }
+
+    [Fact]
+    public void StandaloneSuppressesPluginAndTrayUntilExit()
+    {
+        if (!FirewallPluginLoader.IsInstalled) return;
+        WorkflowUiTest.Run(() =>
+        {
+            string name = $@"Local\SynixFirewall.Test.{Guid.NewGuid():N}";
+            using var instance = new FirewallInstance(name);
+            var original = LicenseManager.CurrentContext;
+            try
+            {
+                LicenseManager.CurrentContext = new DesigntimeLicenseContext();
+                using var dashboard = new MainGUI();
+                static FieldInfo Field(string field) => typeof(MainGUI).GetField(field,
+                    BindingFlags.Instance | BindingFlags.NonPublic)!;
+                Field("_firewallInstance").SetValue(dashboard, instance);
+                Field("_firewallReady").SetValue(dashboard, true);
+                try
+                {
+                    using (var standalone = new EventWaitHandle(false, EventResetMode.AutoReset, name))
+                    {
+                        WorkflowUiTest.Invoke(dashboard, "RefreshFirewallMode");
+                        WorkflowUiTest.Invoke(dashboard, "RefreshFirewallMode");
+                        var button = Assert.IsType<SynixButton>(Assert.Single(dashboard.Controls.Find("btnFirewall", true)));
+                        Assert.Contains("Standalone", button.AccessibleDescription);
+                        Assert.False(standalone.WaitOne(0));
+                        WorkflowUiTest.Invoke(dashboard, "ShowFirewall");
+                        Assert.True(standalone.WaitOne(0));
+                        Assert.Null(Field("_firewallLoading").GetValue(dashboard));
+                        Assert.Null(Field("_firewallTray").GetValue(dashboard));
+                        Assert.Null(Field("_firewallSession").GetValue(dashboard));
+                        button.Image = null; // Keep the fixture out of the user's tray.
+                    }
+                    var view = new View();
+                    Field("_firewallLoading").SetValue(dashboard, Task.FromResult<IFirewallPlugin>(new Plugin(view)));
+                    WorkflowUiTest.WaitUntil(() => view.Starts == 1);
+                    Assert.Equal(0, view.Shows);
+                    Assert.Null(Field("_standaloneWatch").GetValue(dashboard));
+                    WorkflowUiTest.Invoke(dashboard, "ShowFirewall");
+                    Assert.Equal(1, view.Shows);
+                    Assert.Equal(1, view.Starts);
+                }
+                finally { WorkflowUiTest.Invoke(dashboard, "DisposeFirewallMode"); }
+                Assert.False(EventWaitHandle.TryOpenExisting(name, out _));
+            }
+            finally { LicenseManager.CurrentContext = original; }
+        });
+    }
+
     [Fact]
     public void FirewallMonitorRejectsInvalidLaunchesWithoutStartingTheControlPanel()
     {
@@ -149,6 +231,7 @@ public sealed class FirewallPluginTests
                 WorkflowUiTest.Invoke(dashboard, "RefreshFirewallMode");
                 using var page = new GeneralSettingsPage();
                 Assert.Single(page.Controls.Find("settingsCardFirewall", true));
+                Assert.Empty(page.Controls.Find("importFirewall", true));
                 var buttons = dashboard.Controls.Find("btnFirewall", true);
                 if (FirewallPluginLoader.IsInstalled)
                 {
@@ -169,12 +252,13 @@ public sealed class FirewallPluginTests
                     foreach (var control in button.Parent!.Controls.OfType<Button>().Where(c => c != button))
                         Assert.False(button.Bounds.IntersectsWith(control.Bounds));
                     Assert.Single(page.Controls.Find("removeFirewall", true));
+                    Assert.Single(page.Controls.Find("checkFirewallUpdates", true));
                 }
                 else
                 {
                     Assert.Empty(buttons);
                     Assert.Single(page.Controls.Find("installFirewall", true));
-                    Assert.Single(page.Controls.Find("importFirewall", true));
+                    Assert.Empty(page.Controls.Find("checkFirewallUpdates", true));
                 }
                 WorkflowUiTest.Invoke(dashboard, "DisposeFirewallMode");
                 WorkflowUiTest.Invoke(dashboard, "DisposeHologramMode");
@@ -214,6 +298,14 @@ public sealed class FirewallPluginTests
             Assert.Equal(PluginInstallState.NotInstalled, package.GetInstallState(FirewallPluginLoader.FileName));
         }
         finally { root.Delete(true); }
+    }
+
+    private sealed class Plugin(View view) : IFirewallPlugin
+    {
+        public IFirewallWindow Create() => view;
+        public int RunMonitor(string[] args) => throw new NotSupportedException();
+        public int RunAdminSession(string[] args) => throw new NotSupportedException();
+        public void VerifyLayout() => throw new NotSupportedException();
     }
 
     private sealed class View : IFirewallWindow

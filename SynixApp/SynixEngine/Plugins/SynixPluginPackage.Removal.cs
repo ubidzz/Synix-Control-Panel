@@ -78,6 +78,15 @@ internal sealed partial class SynixPluginPackage
                 }
             }
             if (locked) return;
+            if (Id == "firewall")
+            {
+                foreach (string name in new[] { ".current.json", ".pending.json" })
+                {
+                    string path = Path.Combine(_pluginDirectory, name);
+                    VerifiedPluginFiles.CheckLocalPath(path);
+                    File.Delete(path);
+                }
+            }
             VerifiedPluginFiles.CheckLocalPath(RemovalMarker);
             File.Delete(RemovalMarker);
         }

@@ -70,6 +70,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 				FirewallPluginLoader.InstallationChanged += RefreshFirewallMode;
 				_firewallReady = true;
 				RefreshFirewallMode();
+				CheckFirewallUpdates();
 			};
 			AddGuidanceMenuItems();
 			PopulateStatusFilters();
@@ -132,6 +133,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 		private void MainGUI_Disposed(object? sender, EventArgs eventArgs)
 		{
 			FirewallPluginLoader.InstallationChanged -= RefreshFirewallMode;
+			_firewallChecks.Cancel();
+			_firewallChecks.Dispose();
 			DisposeFirewallMode();
 			DisposeHologramMode();
 			LocalizationManager.LanguageChanged -= InterfaceLanguageChanged;
@@ -1441,6 +1444,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			versionTimer.Interval = 20 * 60 * 1000;
 			versionTimer.Tick += async (sender, e) =>
 			{
+				CheckFirewallUpdates();
 				await VersionCheck();
 			};
 
