@@ -103,15 +103,39 @@ internal sealed class FirewallUpdates
         finally { File.Delete(temp); }
     }
 
-    // Called on normal dashboard startup only, before loading any plug-in DLL.
-    internal void ActivatePending()
+    internal void PrepareForStartup(CancellationToken token)
     {
+        token.ThrowIfCancellationRequested();
+        try
+        {
+            if (Package.GetInstallState(EntryFile) == PluginInstallState.RemovalPending)
+            {
+                Package.FinishPendingRemoval();
+                Reset();
+            }
+            else ActivatePending(token);
+        }
+        catch (Exception exception) when (exception is IOException or InvalidDataException or UnauthorizedAccessException)
+        {
+            // A damaged or locked update must leave the active release usable.
+            ApplicationLogService.WriteSuppressedException(exception);
+        }
+    }
+
+    // Called on normal dashboard startup only, before loading any plug-in DLL.
+    internal void ActivatePending(CancellationToken token = default)
+    {
+        token.ThrowIfCancellationRequested();
         var next = ReadLocal(Pending);
-        if (next is null || next.Version <= InstalledVersion ||
+        if (next is null || next.Version < InstalledVersion ||
+            (next.Version == InstalledVersion && Package.GetInstallState(EntryFile) == PluginInstallState.Installed) ||
             next.Package.GetInstallState(EntryFile) != PluginInstallState.Installed) return;
-        next.Package.VerifyFiles(next.Package.DirectoryPath);
+        // A newly published host can have the same minimum version as a queued
+        // website build but a different archive. Use the signed local copy.
+        using var verified = next.Package.OpenVerified(next.Package.DirectoryPath, token);
         VerifiedPluginFiles.CheckLocalPath(Current);
         VerifiedPluginFiles.CheckLocalPath(Pending);
+        token.ThrowIfCancellationRequested();
         File.Move(Pending, Current, true);
         Package = next.Package;
         InstalledVersion = next.Version;

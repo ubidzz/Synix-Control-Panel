@@ -9,23 +9,42 @@ using Microsoft.Win32.SafeHandles;
 
 namespace Synix_Control_Panel.SynixApp.UI.Firewall;
 
+// The dashboard starts preparation once on its UI thread. Only the worker
+// reads the installed receipt and verifies a pending update. Helpers only
+// resolve the active release and must never promote or remove a package.
+internal sealed class FirewallStartup(Func<FirewallUpdates> resolve)
+{
+    private readonly Lazy<FirewallUpdates> _updates = new(resolve);
+    private Task? _preparation;
+
+    internal FirewallUpdates Updates => _updates.Value;
+    internal bool Preparing => _preparation is { IsCompleted: false };
+    internal PluginInstallState State => Preparing ? PluginInstallState.Preparing
+        : Updates.Package.GetInstallState(FirewallPluginLoader.FileName);
+
+    internal Task PrepareAsync(CancellationToken token) =>
+        _preparation ??= Task.Run(() => Updates.PrepareForStartup(token), token);
+}
+
 internal static class FirewallPluginLoader
 {
     internal const string FileName = "Synix.Firewall.dll";
     private const string EntryPoint = "SynixFirewall.FirewallPlugin";
     private static readonly SynixPluginPackage Embedded = new("firewall", "Synix.Firewall.files");
-    private static readonly FirewallUpdates Updates = new(Embedded);
+    private static readonly FirewallStartup Startup = new(() => new(Embedded));
+    private static FirewallUpdates Updates => Startup.Updates;
     private static readonly HttpClient Website = new(new HttpClientHandler { AllowAutoRedirect = false, UseCookies = false });
     internal static SynixPluginPackage Package => Updates.Package;
     private static Lazy<IFirewallPlugin> _plugin = new(() => Load(Package, Package.DirectoryPath));
     internal static event Action? InstallationChanged;
     internal static event Action? UpdateChanged;
-    internal static bool Checking { get; private set; }
+    private static bool _checking;
+    internal static bool Checking => Startup.Preparing || _checking;
     internal static FirewallUpdateResult Result { get; private set; }
     internal static Version Version => Updates.InstalledVersion;
     internal static Version? PendingVersion => Updates.PendingVersion;
     internal static void NotifyInstallationChanged() => InstallationChanged?.Invoke();
-    internal static PluginInstallState State => Package.GetInstallState(FileName);
+    internal static PluginInstallState State => Startup.State;
     internal static bool IsInstalled => State == PluginInstallState.Installed;
     internal static IFirewallPlugin Instance => IsInstalled
         ? _plugin.Value : throw new InvalidOperationException(PluginErrors.Get("Unavailable"));
@@ -34,9 +53,11 @@ internal static class FirewallPluginLoader
     // extraction run off that thread. Never race an install with a removal.
     internal static async Task CheckAsync(bool install, CancellationToken token)
     {
-        if (Checking || State is PluginInstallState.RemovalPending or PluginInstallState.Unavailable ||
-            (!install && State == PluginInstallState.NotInstalled)) return;
-        Checking = true;
+        if (Checking) return;
+        var state = State;
+        if (state is PluginInstallState.RemovalPending or PluginInstallState.Unavailable ||
+            (!install && state == PluginInstallState.NotInstalled)) return;
+        _checking = true;
         try
         {
             UpdateChanged?.Invoke();
@@ -50,7 +71,7 @@ internal static class FirewallPluginLoader
         }
         finally
         {
-            Checking = false;
+            _checking = false;
             UpdateChanged?.Invoke();
         }
         if (Result == FirewallUpdateResult.Installed) NotifyInstallationChanged();
@@ -125,21 +146,15 @@ internal static class FirewallPluginLoader
         if (!_plugin.IsValueCreated) _plugin = new(() => Load(Package, Package.DirectoryPath));
     }
 
-    internal static void FinishPendingRemoval()
+    internal static async Task PrepareAsync(CancellationToken token)
     {
+        var preparation = Startup.PrepareAsync(token);
         try
         {
-            if (State == PluginInstallState.RemovalPending)
-            {
-                Package.FinishPendingRemoval();
-                Updates.Reset();
-            }
-            else Updates.ActivatePending();
+            UpdateChanged?.Invoke();
+            await preparation;
         }
-        catch (Exception exception) when (exception is IOException or InvalidDataException or UnauthorizedAccessException)
-        {
-            ApplicationLogService.WriteSuppressedException(exception);
-        }
+        finally { UpdateChanged?.Invoke(); }
     }
 
     internal static void VerifyPublishedPlugin()

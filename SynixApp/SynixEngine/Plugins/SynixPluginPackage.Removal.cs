@@ -4,7 +4,7 @@
 
 namespace Synix_Control_Panel.SynixEngine;
 
-internal enum PluginInstallState { NotInstalled, Installed, OtherBuild, RemovalPending, Unavailable }
+internal enum PluginInstallState { NotInstalled, Installed, OtherBuild, RemovalPending, Unavailable, Preparing }
 
 internal sealed partial class SynixPluginPackage
 {

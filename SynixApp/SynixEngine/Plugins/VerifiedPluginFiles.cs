@@ -91,14 +91,16 @@ internal sealed class VerifiedPluginFiles : IDisposable
     }
 
     internal static VerifiedPluginFiles Open(string directory, IReadOnlyDictionary<string, string> expected,
-        long expandedLimit = SynixPluginPackage.MaxExpanded)
+        long expandedLimit = SynixPluginPackage.MaxExpanded, CancellationToken token = default)
     {
+        token.ThrowIfCancellationRequested();
         var files = InspectLayout(directory, expected.Keys);
         try
         {
             long remaining = expandedLimit;
             foreach (var (name, hash) in expected)
             {
+                token.ThrowIfCancellationRequested();
                 if (!files._paths.TryGetValue(name.Replace('/', Path.DirectorySeparatorChar), out var path))
                     throw new FileNotFoundException(PluginErrors.Format("MissingFile", name));
                 var file = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read);

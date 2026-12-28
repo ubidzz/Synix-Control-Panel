@@ -373,6 +373,7 @@ namespace Synix_Control_Panel.SynixEngine
 			await using Stream input = await response.Content.ReadAsStreamAsync(
 				cancellationToken);
 			long received = 0;
+			int reportedPercent = -1;
 			await using (FileStream output = new(
 				fullDestinationPath,
 				FileMode.CreateNew,
@@ -394,9 +395,12 @@ namespace Synix_Control_Panel.SynixEngine
 							"Updates.Error.DownloadExceededSize"));
 
 					await output.WriteAsync(buffer.AsMemory(0, read), cancellationToken);
-					progress?.Report(new SynixUpdateDownloadProgress(
-						received,
-						asset.Size));
+					var update = new SynixUpdateDownloadProgress(received, asset.Size);
+					if (update.Percent != reportedPercent)
+					{
+						reportedPercent = update.Percent;
+						progress?.Report(update);
+					}
 				}
 
 				await output.FlushAsync(cancellationToken);

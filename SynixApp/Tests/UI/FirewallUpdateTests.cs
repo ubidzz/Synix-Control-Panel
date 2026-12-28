@@ -7,6 +7,7 @@ using System.Net;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
+using Synix_Control_Panel.SynixApp.UI.Firewall;
 using Synix_Control_Panel.SynixEngine;
 using Xunit;
 
@@ -43,6 +44,110 @@ public sealed class FirewallUpdateTests : IDisposable
         var signature = _key.SignData(message, HashAlgorithmName.SHA256);
         _site.Metadata = JsonSerializer.SerializeToUtf8Bytes(new {version, manifest, signature});
         return manifest;
+    }
+
+    [Fact]
+    public async Task SlowStartupKeepsTheDashboardResponsiveAndActivatesOnce()
+    {
+        var installed = Open();
+        await installed.CheckAsync(_client, true, default);
+        Release("0.1.19");
+        await installed.CheckAsync(_client, false, default);
+
+        WorkflowUiTest.Run(() =>
+        {
+            int ui = Environment.CurrentManagedThreadId;
+            using var entered = new ManualResetEventSlim();
+            using var resume = new ManualResetEventSlim();
+            int reads = 0;
+            var startup = new FirewallStartup(() =>
+            {
+                Assert.NotEqual(ui, Environment.CurrentManagedThreadId);
+                Interlocked.Increment(ref reads);
+                entered.Set();
+                if (!resume.Wait(TimeSpan.FromSeconds(5))) throw new TimeoutException();
+                return Open();
+            });
+            var preparing = startup.PrepareAsync(default);
+            try
+            {
+                WorkflowUiTest.WaitUntil(() => entered.IsSet);
+                Assert.Same(preparing, startup.PrepareAsync(default));
+                bool handled = false;
+                SynchronizationContext.Current!.Post(_ => handled = true, null);
+                WorkflowUiTest.WaitUntil(() => handled);
+                Assert.False(preparing.IsCompleted);
+                Assert.Equal(PluginInstallState.Preparing, startup.State);
+                Assert.Equal(_base.Build, Open().Package.Build);
+            }
+            finally { resume.Set(); }
+            WorkflowUiTest.Pump(preparing);
+            Assert.Equal(1, reads);
+            Assert.Equal(PluginInstallState.Installed, startup.State);
+            Assert.Equal(new Version(0, 1, 19), startup.Updates.InstalledVersion);
+            Assert.Equal(startup.Updates.Package.Build, Open().Package.Build);
+        });
+    }
+
+    [Fact]
+    public async Task ClosingDuringStartupKeepsThePendingReleaseForNextLaunch()
+    {
+        var updates = Open();
+        await updates.CheckAsync(_client, true, default);
+        Release("0.1.19");
+        await updates.CheckAsync(_client, false, default);
+        using var stop = new CancellationTokenSource();
+        var startup = new FirewallStartup(() =>
+        {
+            var active = Open();
+            stop.Cancel();
+            return active;
+        });
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => startup.PrepareAsync(stop.Token));
+        Assert.Equal(_base.Build, Open().Package.Build);
+        var retry = new FirewallStartup(Open);
+        await retry.PrepareAsync(default);
+        Assert.Equal(new Version(0, 1, 19), retry.Updates.InstalledVersion);
+    }
+
+    [Fact]
+    public async Task DamagedPendingFilesKeepTheWorkingPluginAndRemovalStillWins()
+    {
+        var updates = Open();
+        await updates.CheckAsync(_client, true, default);
+        string id = Release("0.1.19").Split('\n')[0].ToLowerInvariant();
+        await updates.CheckAsync(_client, false, default);
+        var path = Path.Combine(_base.PluginDirectory, id, Dll);
+        File.WriteAllText(path, "damaged");
+        var startup = new FirewallStartup(Open);
+        await startup.PrepareAsync(default);
+        Assert.Equal(_base.Build, startup.Updates.Package.Build);
+        Assert.Equal(_base.Build, Open().Package.Build);
+        startup.Updates.Package.VerifyFiles(_base.DirectoryPath);
+        startup.Updates.Package.Remove(currentBuildInUse: true);
+        var removal = new FirewallStartup(Open);
+        await removal.PrepareAsync(default);
+        Assert.Equal(PluginInstallState.NotInstalled, removal.State);
+        Assert.False(Directory.Exists(_base.PluginDirectory));
+    }
+
+    [Fact]
+    public async Task UpdatedHostCanActivateAnAlreadyDownloadedReleaseAtItsMinimumVersion()
+    {
+        var updates = Open();
+        await updates.CheckAsync(_client, true, default);
+        string id = Release("0.1.19").Split('\n')[0].ToLowerInvariant();
+        await updates.CheckAsync(_client, false, default);
+        int requests = _site.Requests.Count;
+        var newHost = SynixPluginPackage.FromTestManifest("firewall", _root.FullName,
+            new MemoryStream(Encoding.UTF8.GetBytes(Release("0.1.20"))));
+        var minimum = new Version(0, 1, 19);
+        var startup = new FirewallStartup(() => new(newHost, minimum, _key.ExportSubjectPublicKeyInfo()));
+        await startup.PrepareAsync(default);
+        Assert.Equal(id, startup.Updates.Package.Build);
+        Assert.Equal(minimum, startup.Updates.InstalledVersion);
+        Assert.Equal(requests, _site.Requests.Count);
+        Assert.Equal(id, Open().Package.Build);
     }
 
     [Fact]

@@ -84,7 +84,8 @@ internal sealed partial class SynixPluginPackage
         return update;
     }
 
-    internal VerifiedPluginFiles OpenVerified(string directory) => VerifiedPluginFiles.Open(directory, _expected, ExpandedLimit);
+    internal VerifiedPluginFiles OpenVerified(string directory, CancellationToken token = default) =>
+        VerifiedPluginFiles.Open(directory, _expected, ExpandedLimit, token);
 
     internal void VerifyFiles(string directory)
     {
@@ -121,16 +122,24 @@ internal sealed partial class SynixPluginPackage
     {
         // Authenticate the exact bytes before parsing a single archive entry. Use a
         // bounded private copy even for a chunked response or a local publish test.
-        using var bytes = new MemoryStream(stream is FileStream file && file.Length <= DownloadLimit ? (int)file.Length : 0);
+        // The Firewall includes a large city database. Spool it to a private,
+        // delete-on-close file instead of repeatedly resizing a large UI-process buffer.
+        cancellation.ThrowIfCancellationRequested();
+        using Stream bytes = Id == "firewall"
+            ? new FileStream(Path.Combine(Path.GetTempPath(), Path.GetRandomFileName()),
+                FileMode.CreateNew, FileAccess.ReadWrite, FileShare.None, 81920,
+                FileOptions.DeleteOnClose | FileOptions.Asynchronous)
+            : new MemoryStream(stream is FileStream file && file.Length <= DownloadLimit ? (int)file.Length : 0);
+        using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         byte[] buffer = new byte[81920];
         int count;
         while ((count = await stream.ReadAsync(buffer, cancellation).ConfigureAwait(false)) != 0)
         {
             if (bytes.Length + count > DownloadLimit) throw new InvalidDataException(PluginErrors.Get("DownloadTooLarge"));
-            bytes.Write(buffer, 0, count);
+            hash.AppendData(buffer, 0, count);
+            await bytes.WriteAsync(buffer.AsMemory(0, count), cancellation).ConfigureAwait(false);
         }
-        bytes.Position = 0;
-        if (Convert.ToHexStringLower(SHA256.HashData(bytes)) != Build)
+        if (Convert.ToHexStringLower(hash.GetHashAndReset()) != Build)
             throw new InvalidDataException(PluginErrors.Get("WrongBuild"));
         bytes.Position = 0;
         using var zip = new ZipArchive(bytes, ZipArchiveMode.Read);

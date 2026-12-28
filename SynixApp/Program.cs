@@ -106,7 +106,6 @@ namespace Synix_Control_Panel.SynixApp
 				BackgroundServiceManager.WaitForStop(TimeSpan.FromSeconds(5));
 				ServerActivityHistory.Initialize(Path.Combine(Core.DataPath, "ActivityHistory"));
 				UI.Hologram.HologramPluginLoader.FinishPendingRemoval();
-				UI.Firewall.FirewallPluginLoader.FinishPendingRemoval();
 				BackgroundServiceManager.EnsureRegistrationMatchesSetting();
 				RunSynix(updateSuccessMarker, rolledBackVersion);
 			}

@@ -96,13 +96,15 @@ public partial class GeneralSettingsPage
             actions.Enabled = !FirewallPluginLoader.Checking;
             string caption = state switch
             {
+                PluginInstallState.Preparing => FirewallText.Get("Preparing"),
                 PluginInstallState.Installed => string.Format(FirewallText.Get("Installed"), FirewallPluginLoader.Version),
                 PluginInstallState.RemovalPending => FirewallText.Get("Pending"),
                 PluginInstallState.Unavailable => FirewallText.Get("Unavailable"),
                 PluginInstallState.OtherBuild => FirewallText.Get("OtherBuild"),
                 _ => FirewallText.Get("InstallHelp")
             };
-            string update = FirewallPluginLoader.Checking ? FirewallText.Get(installed ? "Checking" : "Installing")
+            string update = state == PluginInstallState.Preparing ? ""
+                : FirewallPluginLoader.Checking ? FirewallText.Get(installed ? "Checking" : "Installing")
                 : FirewallPluginLoader.PendingVersion is Version pending ? string.Format(FirewallText.Get("Restart"), pending)
                 : FirewallPluginLoader.Result switch
                 {

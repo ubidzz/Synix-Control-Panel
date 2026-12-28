@@ -65,13 +65,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 			FileHandler.LoadServers();
 			Shown += (_, _) => RemoteManagerService.Resume();
-			Shown += (_, _) =>
-			{
-				FirewallPluginLoader.InstallationChanged += RefreshFirewallMode;
-				_firewallReady = true;
-				RefreshFirewallMode();
-				CheckFirewallUpdates();
-			};
+			Shown += InitializeFirewallMode;
 			AddGuidanceMenuItems();
 			PopulateStatusFilters();
 			LocalizationManager.LanguageChanged += InterfaceLanguageChanged;
@@ -113,7 +107,6 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.StyleIconButton(btnHelp, Properties.Resources.help, Color.FromArgb(200, 200, 200));
 			InitializeBusyStatusAnimation();
 			RefreshHologramMode();
-			RefreshFirewallMode();
 			ApplyServerFilter();
 
 			IntPtr roundedRegionHandle = CreateRoundRectRgn(0, 0, Width, Height, 15, 15);
@@ -1468,9 +1461,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			try
 			{
 				using CancellationTokenSource timeout = new(TimeSpan.FromSeconds(25));
-				_updateCheckResult = await Core.CheckForUpdatesAsync(
-					currentVersion,
-					timeout.Token);
+				_updateCheckResult = await Task.Run(() =>
+					Core.CheckForUpdatesAsync(currentVersion, timeout.Token), timeout.Token);
+				if (IsDisposed || Disposing) return;
 
 				if (_updateCheckResult.UpdateAvailable)
 				{
@@ -1504,6 +1497,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			}
 			catch (Exception exception)
 			{
+				if (IsDisposed || Disposing) return;
 				_updateCheckResult = null;
 				LocalizationManager.BindText(
 					lblUpdateStatus,
@@ -1553,6 +1547,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			{
 				Progress<SynixUpdateDownloadProgress> progress = new(download =>
 				{
+					if (IsDisposed || Disposing || _updateShutdownRequested) return;
 					LocalizationManager.BindText(
 						lblUpdateStatus,
 						"Dashboard.Update.Downloading",
@@ -1560,9 +1555,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 					btnDownloadUpdate.Text = $"{download.Percent}%";
 				});
 
-				SynixPreparedUpdate prepared = await Core.PrepareUpdateAsync(
-					_updateCheckResult,
-					progress);
+				// Keep payload verification, disk flushes and the updater copy off
+				// the message loop. Progress<T> posts back to the dashboard.
+				var update = _updateCheckResult;
+				SynixPreparedUpdate prepared = await Task.Run(() =>
+					Core.PrepareUpdateAsync(update, progress));
 
 				LocalizedMessageBox.Show(
 					this,
@@ -1574,8 +1571,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 					MessageBoxIcon.Information);
 
 				await FileHandler.FlushLogsAsync();
+				await Task.Run(() => Core.LaunchPreparedUpdate(prepared));
 				BackgroundServiceManager.SuppressStartForCurrentProcess();
-				Core.LaunchPreparedUpdate(prepared);
 				_updateShutdownRequested = true;
 				Core.Instance.isDownloadActive = false;
 				Application.Exit();

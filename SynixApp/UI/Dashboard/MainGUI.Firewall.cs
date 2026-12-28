@@ -20,6 +20,28 @@ public partial class MainGUI
     private readonly CancellationTokenSource _firewallChecks = new();
     private NotifyIcon? _firewallTray;
 
+    private async void InitializeFirewallMode(object? sender, EventArgs e)
+    {
+        Shown -= InitializeFirewallMode;
+        var token = _firewallChecks.Token;
+        try
+        {
+            // Only the plug-in depends on pending package verification. Let the
+            // dashboard paint and handle server actions while it runs.
+            await FirewallPluginLoader.PrepareAsync(token);
+            if (token.IsCancellationRequested || IsDisposed || Disposing) return;
+            FirewallPluginLoader.InstallationChanged += RefreshFirewallMode;
+            _firewallReady = true;
+            RefreshFirewallMode();
+            CheckFirewallUpdates();
+        }
+        catch (OperationCanceledException) when (token.IsCancellationRequested) { }
+        catch (Exception exception)
+        {
+            ApplicationLogService.WriteSuppressedException(exception);
+        }
+    }
+
     private void CheckFirewallUpdates()
     {
 #if SYNIX_STABLE_RELEASE
