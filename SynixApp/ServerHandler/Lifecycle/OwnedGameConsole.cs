@@ -66,7 +66,7 @@ internal static class OwnedGameConsole
         // arbitrary script, environment expansion, shell chain or fallback command.
         string[] lines = script.ReplaceLineEndings("\n").TrimEnd('\n').Split('\n');
         if (lines.Length != 3 || lines[0] != "@echo off" || lines[2] != "exit /b %errorlevel%") return false;
-        var match = Regex.Match(lines[1], "^(?:\"(?<java>[^\"%\\r\\n]+\\\\java\\.exe)\"|(?<java>java)) %\\*(?<suffix>(?: @\"libraries\\\\(?:net\\\\minecraftforge\\\\forge|net\\\\neoforged\\\\neoforge)\\\\[A-Za-z0-9_.-]+\\\\win_args\\.txt\" nogui| -jar \"forge-[A-Za-z0-9_.-]+\\.jar\" nogui)?)$", RegexOptions.CultureInvariant);
+        var match = Regex.Match(lines[1], "^(?:\"(?<java>[^\"%\\r\\n]+\\\\java\\.exe)\"|(?<java>java)) %\\*(?<suffix>(?: @\"libraries\\\\(?:net\\\\minecraftforge\\\\forge|net\\\\neoforged\\\\(?:neoforge|forge))\\\\[A-Za-z0-9_.-]+\\\\win_args\\.txt\" nogui| -jar \"forge-[A-Za-z0-9_.-]+\\.jar\" nogui)?)$", RegexOptions.CultureInvariant);
         if (!match.Success) return false;
         java = match.Groups["java"].Value; suffix = match.Groups["suffix"].Value;
         return java == "java" || Path.IsPathFullyQualified(java);

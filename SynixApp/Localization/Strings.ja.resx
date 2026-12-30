@@ -2038,7 +2038,7 @@ Synix は、コマンドを実行すると、コマンドを実行すると、�
 2. サーバ設定スクリプトを編集して、マップ選択リスト、ティッカー、パスワードを定義します。
 
 3. 官報https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>モードや接続設定を選択する前に Minecraft 版を選択してください。 JavaとBedrockは別々のサーバタイプであり、BedrockはJavaローダではない。
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>モードや接続設定を選択する前に Minecraft 版を選択してください。 JavaとBedrockは別々のサーバタイプであり、BedrockはJavaローダではない。
 
 サーバを設定
 1. Minecraft エントリを作成し、Java または Bedrock を選択します。
@@ -2050,14 +2050,14 @@ Synix は、コマンドを実行すると、コマンドを実行すると、�
 7. モードを追加する前に作業中の世界をバックアップしてください。
 
 ジャヴァとベッドロック
-Javaの選択肢には、Vanilla、Fabric、Forge、NeoForge、Paper、Purpurがある。 PaperとPurpurはプラグインを使い、Fabric、Forge、NeoForgeはそれぞれのマッチングモードを使います。 Synix は公式プロバイダから選択したランタイムをダウンロードします。
+Javaの選択肢には、Vanilla、Fabric / Quilt、Forge、NeoForge、Paper、Purpurがある。 PaperとPurpurはプラグインを使い、Fabric / Quilt、Forge、NeoForgeはそれぞれのマッチングモードを使います。 Synix は公式プロバイダから選択したランタイムをダウンロードします。
 
 Bedrockは公式のBedrock Dedicated Serverパッケージを使用し、Javaを使用しない。
 
 マッチ・ザ・モッド
 モードに必要なローダを選択します。 Minecraft バージョン、ローダ、依存関係、クライアントサイドの要求事項を一致させます。
 
-Fabric、Forge、NeoForge、plugin-serverパッケージは互換性がありません。 mods または plugin フォルダを作成すると、必要なローダまたはサーバフレームワークはインストールされません。 カタログを参照 は自動的にモッドパックや依存関係をインストールしません。
+Fabric / Quilt、Forge、NeoForge、plugin-serverパッケージは互換性がありません。 mods または plugin フォルダを作成すると、必要なローダまたはサーバフレームワークはインストールされません。 カタログを参照 は自動的にモッドパックや依存関係をインストールしません。
 
 設定
 設定 は server.properties とエディション特有の設定を管理します。 Javaはまた、観察者モードを提供する。 技術的な値と命令は形式を保つ Minecraft 期待してる
@@ -2285,19 +2285,19 @@ Synixは、ローカルエンドポイントが選択したサーバに属して
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>専用サーバがGameUserSettings.iniを作成します。 Synixは生成されたファイルを保存し、サーバの設定を管理します。</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>このサーババージョンには互換性のある Metamod:Source と SourceMod のビルドが必要です。 コンパイルされた.smx プラグインは fortressforever/addons/sourcemod/plugins に移動します。 翻訳、ゲームデータ、拡張は文書フォルダを保持します。</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>接続テストとプレイヤー数</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>サーバモッドパックをインストールまたは更新
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>サーバモッドパックをインストールまたは更新
 1. サーバ全体のバックアップを行い、サーバを停止します。 Synix を通常の Windows の権限で使う。
 2. パッケージの正確な Minecraft バージョン、ローダ、ローダビルドを設定して適用します。
-3. Minecraft コントロールセンター→モッドとプラグインで、サーバパッケージのインポートを選択します。 Modrinth.mrpack または実際の mods/plugins と設定ファイルを含む完全なサーバ ZIP を選択します。
+3. Mod とプラグイン → パックをインポート・更新  ·  JAR / ZIP / MRPACK
 4. オプションサーバモッドは オプションのサーバモッドを含める を選択しない限りスキップされます。 クライアントのみの Modrinth エントリとクライアントのオーバーライドはインポートされません。
 5. スキャン結果、メタデータのチェック、スキップしたコンテンツ、追加、置き換え、削除する全てのファイルを検証します。 ソースと変更が適切な場合のみ確認します。
 6. インストール後に手動で起動し、コンソールを読み、マッチするクライアント接続をテストします。
 
-インポーターはパッケージで提供されたロードスクリプトを実行せず、ワールドを置き換えたり、ルートserver.propertiesを上書きしない。 CurseForge クライアントエクスポートがダウンロードマニフェストのみを含む場合、作者のフルサーバパッケージをダウンロードします。 プライベートダウンロード、サポートされていないホスト、サポートされていないローダーは作者のサポートサーバファイルを必要とします。Synixはプロバイダの制限をバイパスしません。
+インポーターはパッケージで提供されたロードスクリプトを実行せず、ワールドを置き換えたり、ルートserver.propertiesを上書きしない。 CurseForge クライアントエクスポートがダウンロードマニフェストのみを含む場合、作者のフルサーバパッケージをダウンロードします。 プライベートダウンロード、サポートされていないホスト、サポートされていないローダーは作者のサポートサーバファイルを必要とします。Synixはプロバイダの制限をバイパスしません。  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinthのダウンロードは ハッシュチェックされています。 サポートされているＪＡＲメタデータは，ＪＡＲを実行せずにローダ，クライアント専用コンテンツ，重複ＩＤ，宣言依存関係を検査する。 未知のメタデータや複雑なバージョン範囲は検討を要する。 クリーンスキャンまたは衝突が確認されなかったことは、モッドが安全であるか、互換性があるかを保証しない。 欠けている依存関係は静かにダウンロードされません。
 
-同じ名前のパッケージを再インポートすると、それまで管理していたJARがもはや存在しない場合は削除できますが、それらのファイルが記録されたハッシュと一致する場合のみです。 管理されていないJARやワールドファイルは削除されません。 新しいパッケージで提供される設定ファイルは古いファイルを置き換えます。確認する前にプレビューで表示されます。 パッケージを更新するときは、同じパッケージとして認識されるように、同じ server-ZIP ファイル名を保持します。
+アドオン ID  ·  1.0 → 1.1  ·  削除 mod-1.0.jar  ·  追加 mod-1.1.jar  ·  変更の復元 → 変更を取り消す・復元
 
 ワールド・マネジメント
 認識された世界をリストするには Worlds を使用します。 Import World ZIP は一致するエディションの世界を新しい名前のフォルダにコピーします。既存の世界を上書きし、Java と Bedrock の間で変換しません。 レベル名とSynixの世界設定を一緒に変更するには、インストールした世界を選択し、世界をアクティブにします。 次の開始時に選択した世界をロードします。 シードを変更すると，既存の地形ではなく，新しい世界の生成に影響する。
@@ -5764,7 +5764,7 @@ Java: {2} • RAM 限界: {3} ギガバイト
 世界：{7}
 広告名/MOTD：{8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft サーバパッケージ (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>この信頼されたサーバパッケージをインポートしますか？ Modrinthパッケージは、認可されたHTTPSソースから参照ファイルをダウンロードできる。 モッドとゲームスクリプトはゲームサーバ内でコードを実行します。 レイアウト、ハッシュ、互換性、および利用可能なアンチウイルスチェックは安全性を保証しない。 変更を適用する前にすべての変更を確認してください。</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>この信頼されたサーバパッケージをインポートしますか？ Modrinth / CurseForgeパッケージは、認可されたHTTPSソースから参照ファイルをダウンロードできる。 モッドとゲームスクリプトはゲームサーバ内でコードを実行します。 レイアウト、ハッシュ、互換性、および利用可能なアンチウイルスチェックは安全性を保証しない。 変更を適用する前にすべての変更を確認してください。</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>オンライン名と保存されたアクセスリストを表示するには、更新してください。 プレイヤー名を選択または入力し、アクションを見直します。 コマンドはサーバとコンソール接続を必要とします。 Bedrock は Java ban コマンドをサポートしていません。</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>適用する前のレビュー: {0} 新しい • {1} 置き換えた {2} 取り除いた 以前のファイルは復旧のために保持されます。 サーバが起動されていません。</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>準備完了 サーバは自動的に起動されません。</value></data>

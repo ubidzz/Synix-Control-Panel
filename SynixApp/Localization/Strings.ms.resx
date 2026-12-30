@@ -11256,7 +11256,7 @@ Kemas kini sebelum penyelenggaraan: {5}</value>
     <value>Guna dunia yang dipilih pada permulaan seterusnya? Dunia semasa kekal pada cakera. Hanya pilih dunia yang serasi dengan edisi, versi, dan mod pelayan ini.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Import paket pelayan dipercayai ini? Pakej Modrinth boleh muat turun fail rujukan dari sumber HTTPS yang diluluskan. Mod dan skrip permainan jalankan kod dalam pelayan permainan. Bentangan, hash, keserasian, dan semakan antivirus yang ada bukanlah jaminan keselamatan. Tinjau semua perubahan sebelum melaksanakannya.</value>
+    <value>Import paket pelayan dipercayai ini? Pakej Modrinth / CurseForge boleh muat turun fail rujukan dari sumber HTTPS yang diluluskan. Mod dan skrip permainan jalankan kod dalam pelayan permainan. Bentangan, hash, keserasian, dan semakan antivirus yang ada bukanlah jaminan keselamatan. Tinjau semua perubahan sebelum melaksanakannya.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Semak baca metadata tanpa memuatkan kod mod. Julat versi kompleks, ketergantungan bersyarat, dan beberapa metadata terbundel/legenda memerlukan tinjauan manual. Pemeriksaan ini tidak menjamin keserasian atau ketiadaan malware.</value>
@@ -11859,7 +11859,7 @@ Menutup tetingkap perincian atau monitor sumber tidak menghentikan permainan. Gu
 2. Sunting skrip tetapan pelayan untuk mentakrif senarai pemilihan peta, ticker, dan kata laluan.
 
 3. Dokumen Rasmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
 
 Tetapkan Pelayan
 1. Cipta entri Minecraft dan pilih Java atau Bedrock.
@@ -11871,14 +11871,14 @@ Tetapkan Pelayan
 7. Sandarkan dunia kerja sebelum menambah mod.
 
 JAVA DAN BEDROCK
-Pilihan Java termasuk Vanilla, Fabric, Forge, NeoForge, Paper, dan Purpur di mana binaan tersedia. Guna pemilih versi dan binaan; Paper dan Purpur menggunakan pemalam, sementara Fabric, Forge, dan NeoForge menggunakan mod sepadan mereka. Synix memuat turun runtime yang dipilih dari penyedia rasminya.
+Pilihan Java termasuk Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, dan Purpur di mana binaan tersedia. Guna pemilih versi dan binaan; Paper dan Purpur menggunakan pemalam, sementara Fabric / Quilt, Forge, dan NeoForge menggunakan mod sepadan mereka. Synix memuat turun runtime yang dipilih dari penyedia rasminya.
 
 Bedrock menggunakan pakej rasmi Bedrock Dedicated Server dan tidak menggunakan Java.
 
 SAMAKAN MOD
 Pilih pemuat yang diperlukan oleh mod anda. Sepadan dengan versi Minecraft, pemuat, dependensi, dan sebarang keperluan sisi klien.
 
-Pakej Fabric, Forge, NeoForge, dan plugin-server tidak boleh ditukar ganti. Mencipta folder mod atau pemalam tidak memasang pemacu yang diperlukan atau kerangka pelayan. Katalog Layari bukan pemasangan modpack atau dependensi automatik.
+Pakej Fabric / Quilt, Forge, NeoForge, dan plugin-server tidak boleh ditukar ganti. Mencipta folder mod atau pemalam tidak memasang pemacu yang diperlukan atau kerangka pelayan. Katalog Layari bukan pemasangan modpack atau dependensi automatik.
 
 KONFIGURASI
 Konfigur mengurus server.properties dan tetapan khusus edisi. Java juga menawarkan mod Pemerhati. Nilai teknikal dan arahan menyimpan bentuk yang Minecraft jangkakan.
@@ -12106,19 +12106,19 @@ Jika masalah berterusan, rekodkan tindakan, ralat tepat, dan salinan log yang di
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Pelayan khusus mencipta GameUserSettings.ini. Synix menyimpan fail yang dijana dan mengurus tetapan pelayan yang dibekalkan melalui pilihan pelancaran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Memerlukan binaan Metamod:Source dan SourceMod yang serasi untuk versi pelayan ini. Pemalam.smx terkompil pergi ke fortressforever/addons/sourcemod/plugins; terjemahan disertakan, gamedata dan sambungan menyimpan folder dokumentasi mereka.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ujian Sambungan dan Kiraan Pemain</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Pasang atau kemaskini modpack pelayan
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Pasang atau kemaskini modpack pelayan
 1. Buat sandaran penuh pelayan dan hentikan pelayan. Guna Synix dengan keizinan Windows biasa.
 2. Tetapkan dan gunakan versi Minecraft yang tepat bagi pek, pemuat, dan binaan pemuat pertama.
-3. Dalam Pusat Kawalan Minecraft → Mod &amp; Plugin, pilih Import Pelayan Pakej. Pilih Modrinth.mrpack atau ZIP pelayan lengkap yang mengandungi mod/plugin sebenar dan fail konfigurasi.
+3. Mod &amp; Plugin → Import / kemaskini pakej  ·  JAR / ZIP / MRPACK
 4. Mod pelayan pilihan dilangkau melainkan Termasuk mod pelayan pilihan dipilih. Kemasukan Modrinth klien-sahaja dan gantian klien tidak diimport.
 5. Lihat semula hasil imbasan, periksa metadata, kandungan dilangkau, dan setiap fail untuk ditambah, diganti, atau dibuang. Sahkan hanya jika sumber dan perubahan adalah sesuai.
 6. Mulakan secara manual selepas pemasangan, baca konsol, dan uji sambungan klien yang sepadan.
 
-Pengimport tidak menjalankan skrip pelancaran yang dibekalkan oleh pakej, menggantikan dunia, atau tulis ganti root server.properties. Muat turun pakej pelayan penuh penulis jika eksport klien CurseForge hanya mengandungi manifesto muat turun. Muat turun persendirian, hos tidak disokong, atau pemacu tidak disokong memerlukan fail pelayan yang disokong oleh pengarang; Synix tidak melepasi sekatan pembekal.
+Pengimport tidak menjalankan skrip pelancaran yang dibekalkan oleh pakej, menggantikan dunia, atau tulis ganti root server.properties. Muat turun pakej pelayan penuh penulis jika eksport klien CurseForge hanya mengandungi manifesto muat turun. Muat turun persendirian, hos tidak disokong, atau pemacu tidak disokong memerlukan fail pelayan yang disokong oleh pengarang; Synix tidak melepasi sekatan pembekal.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Muat turun Modrinth telah diperiksa. Metadata JAR disokong diperiksa untuk pemacu, kandungan klien sahaja, ID duplikat, dan dependensi diisytiharkan tanpa menjalankan JAR. Data meta tidak diketahui dan julat versi kompleks memerlukan tinjauan. Imbasan bersih atau ketiadaan konflik yang dikenal pasti tidak menjamin mod adalah selamat atau serasi. Dependensi yang hilang tidak dimuat turun secara senyap.
 
-Mengimport semula pakej dengan nama yang sama boleh membuang JAR-nya yang sebelumnya dikendalikan yang tidak lagi wujud, tetapi hanya bila fail-fail itu masih sepadan dengan hash mereka yang direkodkan. JAR tak dikendali dan fail dunia tidak dibuang. Fail konfigurasi yang dibekalkan oleh pakej baru boleh menggantikan yang lama; pratonton memaparkannya sebelum anda mengesahkannya. Kekalkan nama fail pelayan-ZIP yang sama bila mengemaskini pakej itu supaya ia dikenali sebagai pakej yang sama.
+ID Tambahan  ·  1.0 → 1.1  ·  Buang mod-1.0.jar  ·  Tambah mod-1.1.jar  ·  Ubah pemulihan → Nyahcara / pulihkan perubahan
 
 Pengurusan Dunia
 Guna Dunia untuk senaraikan dunia yang dikenali. Import ZIP Dunia menyalin satu edisi-sepadan dunia ke folder bernama baru; ia tidak tulis ganti dunia sedia ada atau tukar antara Java dan Bedrock. Pilih dunia yang dipasang dan Aktifkan Dunia untuk ubah nama aras dan tetapan dunia Synix bersama-sama. Mula seterusnya memuatkan dunia yang dipilih. Mengubah benih mempengaruhi generasi dunia baru, bukan tanah yang ada.

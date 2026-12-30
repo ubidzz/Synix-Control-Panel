@@ -11256,7 +11256,7 @@ Xët yi ci wàll gi: {5}</value>
     <value>Xanaa di jëfandikoo àddina si ñu tànn ci wàll bi? Xeetu àddina sépp nekk na ci disk. Jëfal rekk àddina si ànd ak version yi, version yi ak mod yi.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Jëfandikukat bu ñu ko gëna yaakaar? Jëfandikukat Modrinth mën na jël fayl yu ñu référencé ci yeneen xët yu wóor HTTPS. Mods ak scripts yi di jëfandikoo code ci biir server bi. Layout, hashing, compatibilité ak test antivirus yi nekkul di garantee ci njàqare. Jëfaluleen lépp lu mujj bu ngeen di ko jëfe.</value>
+    <value>Jëfandikukat bu ñu ko gëna yaakaar? Jëfandikukat Modrinth / CurseForge mën na jël fayl yu ñu référencé ci yeneen xët yu wóor HTTPS. Mods ak scripts yi di jëfandikoo code ci biir server bi. Layout, hashing, compatibilité ak test antivirus yi nekkul di garantee ci njàqare. Jëfaluleen lépp lu mujj bu ngeen di ko jëfe.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Jëfandikukat yi jàngal metadata yi, bu ñu bañ a tëral mod code. Jëfandikukat yu komplexe yi, dëppoo yi, ak yeneen metadata yu ñu bind/yërëm soxla a seetlu ci loxo. Yëfandikukat yooyu mënul a garantee coobareel walla ñàkk malware.</value>
@@ -11859,7 +11859,7 @@ Jëfandikoo benn xët walla fànnaaw bu jëm ci jëfandikukat yi, mënul a bàyy
 2. Jëfalu jëfekaay bi ngir sàmm listaan yi ñu tànn ci map yi, xët yi ñuy tekki, ak làquwaay yi.
 
 3. Xët yi ci wàll gi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Jëfalu edition Minecraft bi, bi nga bañ a tànn mod yi walla àddukaay yi. Java ak Bedrock ñooy jëfandikukat yu wuute gi; Bedrock du loader Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Jëfalu edition Minecraft bi, bi nga bañ a tànn mod yi walla àddukaay yi. Java ak Bedrock ñooy jëfandikukat yu wuute gi; Bedrock du loader Java.
 
 Jëfalu Sëriñ
 1. Jëfandikoo njëkk Minecraft te tànn Java walla Bedrock.
@@ -11871,14 +11871,14 @@ Jëfalu Sëriñ
 7. Déglu ci jëfandikukat bi, ba noppi addal mod yi.
 
 Java ak BEDROCK
-Jëfandikukat Java bokk na ci Vanilla, Fabric, Forge, NeoForge, Paper, ak Purpur bi ñu am. jëfandikoo version bi te sàkk sélecteurs yi; Paper ak Purpur di jëfandikoo plugins, te Fabric, Forge, ak NeoForge di jëfandikoo seeni mod yu mat. Synix dafay wàcc jamonoy jëfandikoo gi ñu tànn ci jafe-jafeem bi.
+Jëfandikukat Java bokk na ci Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ak Purpur bi ñu am. jëfandikoo version bi te sàkk sélecteurs yi; Paper ak Purpur di jëfandikoo plugins, te Fabric / Quilt, Forge, ak NeoForge di jëfandikoo seeni mod yu mat. Synix dafay wàcc jamonoy jëfandikoo gi ñu tànn ci jafe-jafeem bi.
 
 Bedrock di jëfandikoo pakkat bi ci Bedrock Serveur dédiéer bi te du jëfandikoo Java.
 
 Jëf-Jëf-Jëf-Jëf
 Sëriñ bi, nanga tànn lu sa mod yi waral. Jëfandikoo ci Minecraft version, loader, dependences, ak yeneen soxla client.
 
-Fabric, Forge, NeoForge, ak plug-in-server paket yi mënul a sos. Jëfandikoo mod yi walla plugins yi, du di jël loader bi ñu waral walla serwer bi. Browse Catalog du nekk ab modpack walla ab taxawaay.
+Fabric / Quilt, Forge, NeoForge, ak plug-in-server paket yi mënul a sos. Jëfandikoo mod yi walla plugins yi, du di jël loader bi ñu waral walla serwer bi. Browse Catalog du nekk ab modpack walla ab taxawaay.
 
 DECKÉÉER
 Configure dafay sàmm server.properties ak àddukaay yu bare. Java am na itam mode Spectator. Yëfandikukat yi ak àll yi sax na ni Minecraft yaakaar.
@@ -12106,19 +12106,19 @@ Su fekkee ne njariñ bi am na sax, daal ci jëfandikoo gi, def lu jub, te sàkku
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveur dédié bi di sàkk GameUserSettings.ini. Synix di sàmm fayl bi ñu génne te di àgg àddukaay yi ñu jox ci jëfandikukat yi ñuy tàmbalee.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Jëfandikukat yi war nañu a jëfandikoo Metamod:Source ak SourceMod. Plugins .smx yi ñu sàkk di dugg ci fortressforever/addons/source mod/plugins; Yëfandikukat yi àndal ak làkk yi, xët yi ñuy jëfandikoo ak àddukaay yi di sàmm seeni fayl yu nekk ci wàll gi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Xët yi ci wàll gi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installeer of update a server modpack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installeer of update a server modpack
 1. Tedd a daawude ci suudu ci suudu yi ak daawude suudu yi. Faa'a Synix ak defal Windows.
 2. Cii daay ak ci metti versiyoon Minecraft, loader, ak loader build.
-3. Ci Minecraft Control Center → Mods &amp; Plugins, tànn Import Server Pack. Tànnal ab Modrinth .mrpack walla ab ZIP bu mat sëkk bu am ay mod/plugins ak ay xët yu jëm ci jëfekaay bi.
+3. Mods &amp; plugins → Import / update pack  ·  JAR / ZIP / MRPACK
 4. Yëngu-yëngu yu ñu mënul a jëfandikoo dañu koy bàyyi, su fekkee ne tànnalul Yëngu-yëngu yu ñu mënul a jëfandikoo. Jëfandikoo yi nekk ci Modrinth yu jëfandikukat bi moom rekk, ak yëgalinu jëfandikukat bi, duñu ko dugal.
 5. Labbi ko waraa, metadata, fillaaji, ak fiilij yiit, waylu, ak tuuti. Njàllute te nga xam ne ci suudu ak waylaaji la mbaaw.
 6. Daab ci waylu caggal fiir, faay konsoli, faay tefaral ci kawtal ci client.
 
-Luutiiɗo teddiiɗon ma teddiiɗon maa teddiiɗon laanaaw-scripts, waylaay-worlds, wala waylaay root server.properties. Faay faay ɓoggi ci suwdaaji ci suwdaaji te xam ne CurseForge ay faay ɓoggi ci suwdaaji Faay-faay, faay-faay, faay-faay, faay-faay Synix ma war a faraas.
+Luutiiɗo teddiiɗon ma teddiiɗon maa teddiiɗon laanaaw-scripts, waylaay-worlds, wala waylaay root server.properties. Faay faay ɓoggi ci suwdaaji ci suwdaaji te xam ne CurseForge ay faay ɓoggi ci suwdaaji Faay-faay, faay-faay, faay-faay, faay-faay Synix ma war a faraas.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads are hash-checked. Metadata JAR la suɓɓaane la yi'aa faa dey laaboore, dey client-only content, duplikate IDs, and declared dependencies without running the JAR. Metadaata jikkee-jikkee ak version ranges jikkee-jikkee doole la sukkee-sukkee. Teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon Diwgal-diwgal manngooɗoo diwgal-diwgal.
 
-Luutiidum fillaaji laatooji ci go'o waawaanoo, waawaanoo fillaaji laatooji ci go'o waawaanoo, laatooji ci go'o waawaanoo JARs ak fayil-fayil ci duniyar gi nga ma daay. Fiil-fiir-konfigurasyon giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit la wartaale la tuuti ci'm te waawni. Labbi fillaaji ZIP-server-filename go'o ndey waawni fakkiiga yi, te waawii ko labbi fakkiiga yi.
+Xët yi ci wàll gi  ·  1.0 → 1.1  ·  Déggal mod-1.0.jar  ·  Jëfekaay mod-1.1.jar  ·  Jëfandikukat bi → Jëfandikukat / jële jëfekaay bi
 
 Mannaaj
 Faay Worlds (Dunyaaji) faay listar dunyaaji yiit. Faay World ZIP dayfa go'o ci go'o-edition-worlds yaago faay yiit; moo di ko wardee ci yoon wi di woon, maa di wardee ci Java ak Bedrock. Suɓale duniyar giir ak Activate World ci ay waylu noom-level ak Synix's world setting. Bitti ci caggal la tuubaay ci duniyaar gi. Waawude waylaare ndey waaway waawude duuniyaaji kesu, naa dey tuubaaku.

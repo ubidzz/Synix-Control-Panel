@@ -666,7 +666,7 @@ Tiedot- tai resurssimonitori-ikkunan sulkeminen ei pysäytä peliä. Käytä hal
 2. Muokkaa palvelimen asetusskriptiä määrittääksesi kartan valintalistoja, tickereitä ja salasanoja.
 
 3. Virallinen dokumentaatio: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
 
 Palvelimen määrittäminen
 1. Luo merkintä Minecraft ja valitse Java tai Bedrock.
@@ -678,14 +678,14 @@ Palvelimen määrittäminen
 7. Varmuuskopioi työskentelevä maailma ennen kuin lisäät modeja.
 
 JAVA JA BEDROCK
-Java-vaihtoehtoja ovat Vanilla, Fabric, Forge, NeoForge, Paper ja Purpur, kun koontiversiot ovat saatavilla. Käytä versio- ja rakennusvalitsimia; Paper ja Purpur käyttävät lisäosia, kun taas Fabric, Forge ja NeoForge käyttävät vastaavia modeja. Synix lataa valitun runtime-version viralliselta toimittajalta.
+Java-vaihtoehtoja ovat Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ja Purpur, kun koontiversiot ovat saatavilla. Käytä versio- ja rakennusvalitsimia; Paper ja Purpur käyttävät lisäosia, kun taas Fabric / Quilt, Forge ja NeoForge käyttävät vastaavia modeja. Synix lataa valitun runtime-version viralliselta toimittajalta.
 
 Bedrock käyttää virallista Bedrock Dedicated Server -pakettia eikä käytä Java: tä.
 
 Vastaa MODS
 Valitse modsien vaatimat lataajat. Vastaa Minecraft-versiota, lataajaa, riippuvuuksia ja mahdollisia asiakaspuolen vaatimuksia.
 
-Fabric, Forge, NeoForge ja plugin-server-paketit eivät ole keskenään vaihdettavissa. Mods- tai plugins-kansion luominen ei asenna tarvittavaa lataajaa tai palvelinkehystä. Selaa Catalog ei ole automaattinen modpack tai riippuvuus asennus.
+Fabric / Quilt, Forge, NeoForge ja plugin-server-paketit eivät ole keskenään vaihdettavissa. Mods- tai plugins-kansion luominen ei asenna tarvittavaa lataajaa tai palvelinkehystä. Selaa Catalog ei ole automaattinen modpack tai riippuvuus asennus.
 
 MÄÄRITYS
 Määritä hallinnoi server.properties- ja versiokohtaisia asetuksia. Java tarjoaa myös katselija-tilan. Tekniset arvot ja komennot säilyvät muodossa Minecraft odotetaan.
@@ -913,19 +913,19 @@ Jos ongelma ei ratkea, kirjoita muistiin toiminto, tarkka virhe ja lyhyt muokatt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Omistettu palvelin luo GameUserSettings.ini. Synix säilyttää luodun tiedoston ja hallitsee palvelimen asetuksia, jotka on toimitettu käynnistysvaihtoehtojen kautta.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vaatii yhteensopivan Metamod:Source- ja SourceMod-koontiversion tätä palvelinversiota varten. Käännetyt.smx-liitännäiset menevät fortressforever/addons/sourcemod/plugins-kansioon; mukana tulevat käännökset, pelitiedot ja laajennukset säilyttävät dokumentoidut kansiot.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Yhteystestit ja pelaajamäärät</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Asenna tai päivitä palvelin MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Asenna tai päivitä palvelin MODPACK
 1. Tee koko palvelimen varmuuskopio ja pysäytä palvelin. Käytä Synix normaaleilla Windows-oikeuksilla.
 2. Määritä ja käytä ensin paketin tarkkaa Minecraft-versiota, lastaajaa ja lastaajan koontiversiota.
-3. Valitse kohdassa Minecraft Ohjauskeskus → Mods &amp; Plugins Import Server Pack. Valitse Modrinth.mrpack tai täydellinen palvelin ZIP, joka sisältää todelliset modit / laajennukset ja asetustiedostot.
+3. Modit &amp; lisäosat → Tuo / päivitä paketti  ·  JAR / ZIP / MRPACK
 4. Valinnaiset palvelinmodit ohitetaan, ellei Sisällytä valinnaiset palvelinmodit ole valittu. Vain asiakasohjelman Modrinth-merkintöjä ja asiakasohjelman ohituksia ei tuoda.
 5. Tarkista skannaustulos, metatietojen tarkistukset, ohitettu sisältö ja jokainen tiedosto, joka lisätään, korvataan tai poistetaan. Vahvista vain, jos lähde ja muutokset ovat asianmukaisia.
 6. Käynnistä manuaalisesti asennuksen jälkeen, lue konsoli ja testaa vastaava asiakasyhteys.
 
-Tuottaja ei suorita paketin toimittamia käynnistysskriptejä, korvaa maailmoja tai korvaa root server.properties. Lataa tekijän täydellinen palvelinpaketti, jos CurseForge-asiakasvienti sisältää vain latausluettelon. Yksityiset lataukset, ei-tuetut isännät tai ei-tuetut lataajat vaativat tekijän tuetut palvelintiedostot; Synix ei ohittaa palveluntarjoajan rajoituksia.
+Tuottaja ei suorita paketin toimittamia käynnistysskriptejä, korvaa maailmoja tai korvaa root server.properties. Lataa tekijän täydellinen palvelinpaketti, jos CurseForge-asiakasvienti sisältää vain latausluettelon. Yksityiset lataukset, ei-tuetut isännät tai ei-tuetut lataajat vaativat tekijän tuetut palvelintiedostot; Synix ei ohittaa palveluntarjoajan rajoituksia.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth lataukset ovat hajautettuja. Tuetut JAR-metatiedot tarkistetaan lataajan, vain asiakkaan sisällön, päällekkäisten tunnusten ja ilmoitettujen riippuvuuksien varalta suorittamatta JAR-tiedostoa. Tuntemattomat metatiedot ja monimutkaiset versioalueet edellyttävät tarkastelua. Puhdas skannaus tai ristiriitaisuuksien puuttuminen ei takaa, että mod on turvallinen tai yhteensopiva. Puuttuvat riippuvuudet eivät lataudu hiljaa.
 
-Samalla nimellä nimetyn paketin tuominen uudelleen voi poistaa sen aiemmin hallitut JAR-tiedostot, joita ei enää ole, mutta vain silloin, kun kyseiset tiedostot vastaavat edelleen tallennettuja hajautuksiaan. Hallitsemattomia JAR-tiedostoja ja maailmatiedostoja ei poisteta. Uuden paketin tarjoamat asetustiedostot voivat korvata vanhemmat tiedostot; esikatselu näyttää ne ennen kuin vahvistat. Säilytä sama server-ZIP-tiedostonimi päivitettäessä kyseistä pakettia, jotta se tunnistetaan samaksi paketiksi.
+Lisäosan tunnus  ·  1.0 → 1.1  ·  Poista mod-1.0.jar  ·  Lisää mod-1.1.jar  ·  Muuta palautusta → Kumoa / palauta muutos
 
 Maailman johtaminen
 Käytä Maailmoja listaamaan tunnistetut maailmat. Tuo maailma ZIP kopioi yhden vastaavan version maailman uuteen nimettyyn kansioon; se ei korvaa olemassa olevaa maailmaa tai muuntaa Java: n ja Bedrockin välillä. Valitse asennettu maailma ja Aktivoi maailma muuttaaksesi tason nimeä ja Synix:n maailman asetusta yhdessä. Seuraava aloitus lataa valitun maailman. Siemenen muuttaminen vaikuttaa uuden maailman syntymiseen, ei olemassa olevaan maastoon.
@@ -4478,7 +4478,7 @@ Pelaajia: {4} • Pelin portti: {5} • Kysely / IPv6 portti: {6}
 World: {7}
 Mainostettu nimi / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft palvelinpaketti (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Tuota tämä luotettu palvelinpaketti? Paketti Modrinth voi ladata viitattuja tiedostoja hyväksytyistä HTTPS-lähteistä. Modit ja peliskriptit suorittavat koodia pelipalvelimen sisällä. Asettelu, hajautus, yhteensopivuus ja käytettävissä olevat virustorjuntatarkistukset eivät ole turvallisuustakuu. Tarkista kaikki muutokset ennen niiden käyttöä.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Tuota tämä luotettu palvelinpaketti? Paketti Modrinth / CurseForge voi ladata viitattuja tiedostoja hyväksytyistä HTTPS-lähteistä. Modit ja peliskriptit suorittavat koodia pelipalvelimen sisällä. Asettelu, hajautus, yhteensopivuus ja käytettävissä olevat virustorjuntatarkistukset eivät ole turvallisuustakuu. Tarkista kaikki muutokset ennen niiden käyttöä.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>Prosessin resurssit</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>Pelaajan nimi</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Sallittujen luettelo: add</value></data>

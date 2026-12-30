@@ -11256,7 +11256,7 @@ Oppdatering før vedlikehold: {5}</value>
     <value>Bruk den utvalde verda på neste start? Den nåværende verda vert verande på skiva. Velg berre ein verd som er kompatibel med denne serverens utgåve, versjon og mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importar du denne pålitelege serverpakken? Ein Modrinth-pakk kan laste ned referenserte filer frå godkjente HTTPS-kilder. Mods og spel skriptar reknar kode inne i spel serveren. Layout, hash, kompatibilitet og tilgjengelege antiviruskontrollar er ikkje ein tryggleiksgaranti. Legg på alle endringar før du bruker dei.</value>
+    <value>Importar du denne pålitelege serverpakken? Ein Modrinth / CurseForge-pakk kan laste ned referenserte filer frå godkjente HTTPS-kilder. Mods og spel skriptar reknar kode inne i spel serveren. Layout, hash, kompatibilitet og tilgjengelege antiviruskontrollar er ikkje ein tryggleiksgaranti. Legg på alle endringar før du bruker dei.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontroller les metadata utan å laste inn mod-kode. Kompleks versjonsområde, betingde avhengighetar og nokre bundla/ledige metadata krever manuell revisjon. Denne kontrollen garanterer ikkje kompatibilitet eller fravær av malware.</value>
@@ -11859,7 +11859,7 @@ Bruke ressursmonitoren til å inspisere serverens CPU og minnehistorie. Desse m�
 2. Redigera skriptet for serverinnstillingane for å definere kartvalslistar, ticker og passord.
 
 3. Officiell dokumentasjon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Velg Minecraft-utgåva før du veljer mods eller tilslutningsinnstillinger. Java og Bedrock er særskilte servertyper. Bedrock er ikkje ein Java-lastar.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Velg Minecraft-utgåva før du veljer mods eller tilslutningsinnstillinger. Java og Bedrock er særskilte servertyper. Bedrock er ikkje ein Java-lastar.
 
 Sett opp serveren
 1. Skapa ein Minecraft-innlegg og velg Java eller Bedrock.
@@ -11871,14 +11871,14 @@ Sett opp serveren
 7. Legg deg tilbake til arbeidslivet før du legg til modifiseringar.
 
 Java og BEDROCK
-Java utval inkluderer vanilla, Fabric, Forge, NeoForge, Paper og Purpur der bygningar er tilgjengelege. Bruk versjonen og bygg ut selektorar; Paper og Purpur brukar plugins, medan Fabric, Forge og NeoForge brukar sine matchande mods. Synix downloader den utvalde runtimeen frå den offisielle leverandøren.
+Java utval inkluderer vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur der bygningar er tilgjengelege. Bruk versjonen og bygg ut selektorar; Paper og Purpur brukar plugins, medan Fabric / Quilt, Forge og NeoForge brukar sine matchande mods. Synix downloader den utvalde runtimeen frå den offisielle leverandøren.
 
 Bedrock nyttar det offisielle Bedrock Dedicated Server-pakket og nyttar ikkje Java.
 
 MÅT DEN MODEN
 Velg den lastaren som trengs av modulane dine. Matche Minecraft-versjonen, lastaren, avhengigheita og eventuelle krav frå klientsida.
 
-Fabric, Forge, NeoForge og plugin-serverpakka er ikkje skiftbare. Om du oppretter ein mappe med mods eller plugins installerer du ikkje den kravte ladaren eller serverrammen. Browse Catalog er ikkje automatisk modpack eller avhengighetsinstallasjon.
+Fabric / Quilt, Forge, NeoForge og plugin-serverpakka er ikkje skiftbare. Om du oppretter ein mappe med mods eller plugins installerer du ikkje den kravte ladaren eller serverrammen. Browse Catalog er ikkje automatisk modpack eller avhengighetsinstallasjon.
 
 Konfigurasjon
 Konfigurering styrer server.properties og edisjonsspecific innstillingar. Java tilbyr òg Spectator-modus. Tekniske verdiar og kommandoar held på den formen Minecraft forventar.
@@ -12106,19 +12106,19 @@ Dersom problemet helds fram, må du registrera handlingen, den nøyaktige feilen
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Den dedikerte serveren skaper GameUserSettings.ini. Synix held opp den genererte filen og styrer serverinnstillingane som vert leidd gjennom lanseringsalternativ.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Trenger ein kompatibel Metamod:Source og SourceMod build for denne serverversjonen. Kompilierte .smx-plugins går i fortressforever/addons/sourcemod/plugins; omsetningar, gamedata og utvidingar som følgjer dei, beholdar dei dokumenterte mappa.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konneksjonstester og rekning av spelar</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALLER eller oppdaterer ein server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLER eller oppdaterer ein server MODPACK
 1. Ta ein full server backup og stopp serveren. Bruk Synix med normale Windows-tillatingar.
 2. Sett og bruk den eksakte Minecraft versjonen av pakken, lagar og lagar bygginga først.
-3. I Minecraft Control Center → Mods &amp; Plugins, velg Import Server Pack. Velg ein Modrinth .mrpack eller ein komplett server ZIP som inneheld faktiske mods/plugins og konfigurasjonsfiler.
+3. Mods &amp; plugins → Import / oppdateringspakke  ·  JAR / ZIP / MRPACK
 4. Alternative servermoder blir oversett med mindre Inkludere alternativ servermoder er selektert. Modrinth-innføringar og overridingar for klient blir ikkje importerte.
 5. Sjå på skanningsresultatet, metadata-kontrolleringa, innehållet som er hoppa og kvar fil som skal leggjast til, vert erstatta eller fjerna. Bekreft berre om kjelda og endringane er egnerande.
 6. Start manuelt etter installasjon, les konsolen, og prøv ein matchande klientsamband.
 
-Importøren reknar ikkje oppstartskripter som blir leidd i pakket, erstatter ikkje verdar eller overskriver ikkje root server.properties. Ta ned full serverpakka til forfattaren dersom ein CurseForge-klienteksport berre inneber ein download-manifest. Privat nedlasting, ikkje-støttede hostar eller ikkje-støttede lastarar treng opphavsmannens støtta serverfiler; Synix omgir ikkje grensene til leverandørane.
+Importøren reknar ikkje oppstartskripter som blir leidd i pakket, erstatter ikkje verdar eller overskriver ikkje root server.properties. Ta ned full serverpakka til forfattaren dersom ein CurseForge-klienteksport berre inneber ein download-manifest. Privat nedlasting, ikkje-støttede hostar eller ikkje-støttede lastarar treng opphavsmannens støtta serverfiler; Synix omgir ikkje grensene til leverandørane.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth nedlastinga er hash-kontrollerte. Metadata for støttede JAR vert inspektert for lastar, kun kundekontent, duplikerte ID og deklarerte avhengighetar utan å kjøre JAR. Ukenne metadata og komplekse versjonsområde krever endring. Ein rein skanning eller mangel på identifiserte konflikter garanterer ikkje at ein mod er trygg eller kompatibel. Dei manglande avhengigheita sleppar ikkje ned i stil.
 
-Om du endrar å importera den same pakka med namnet kan du fjerne JAR som ikkje lenger er til stede, men berre når desse filane matchar registrerte hashar. Uforvalte JAR og verdsfiler blir ikkje fjerna. Konfigurasjonsfiler som er leidd av den nye pakken kan erstatta dei eldre. Preview viser dei før du bekrefter. Behold det same server-ZIP filenavet når du oppdaterer pakket slik at det blir rekna som det same pakket.
+Add-on ID  ·  1.0 → 1.1  ·  Ta bort mod-1.0.jar  ·  Legg til mod-1.1.jar  ·  Endring i gjenopprettinga → Återvinn endringa
 
 VORLDSKA styring
 Bruke Verder til å lista opp anerkjente verdar. Import World ZIP kopiar ein matchande utgåva verd i ein ny namngiven mappe; det overskriver ikkje ein eksisterende verd eller konverterer mellom Java og Bedrock. Velg ein installert verd og aktivera verd for å endra nivånamnet og verdsettinga til Synix saman. Den neste starten byrjer på den utvalde verda. Om du endrar frøet påverkar det at ein ny verd blir skapt, ikkje eit eksisterende terreng.

@@ -11256,7 +11256,7 @@ Ukucenjesha ilyo tamulabomba: {5}</value>
     <value>Bushe kuti mwabomfya icalo mwasala pa kutendeka ukulonda? Icalo ca nomba caba fye pa cibumba. Saleni fye icifulo icilingene ne ciputulwa, impendwa, na mafya ya pali uyu server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Bushe muletwala ici ciputusha ca ma servers? Modrinth pack kuti yakopolola amafilimu ayali mu cituntulu ukufuma ku ntulo sha HTTPS ishasuminishiwa. Ama-mod na ma-scripts ya pa kompyuta yalebomfya ama-code mukati ka server ya pa kompyuta. Ifyo balemba, ifyo bapanga, ifyo bapanga, ne fintu fimbi ifyo bacita pa kuti bacingililwe, te kuti fyalenga umuntu aba no bumi ubusuma. Ilyo mushilacita ifyo mwacitile, mufwile ukutontonkanyapo sana pa fyo mwacitile.</value>
+    <value>Bushe muletwala ici ciputusha ca ma servers? Modrinth / CurseForge pack kuti yakopolola amafilimu ayali mu cituntulu ukufuma ku ntulo sha HTTPS ishasuminishiwa. Ama-mod na ma-scripts ya pa kompyuta yalebomfya ama-code mukati ka server ya pa kompyuta. Ifyo balemba, ifyo bapanga, ifyo bapanga, ne fintu fimbi ifyo bacita pa kuti bacingililwe, te kuti fyalenga umuntu aba no bumi ubusuma. Ilyo mushilacita ifyo mwacitile, mufwile ukutontonkanyapo sana pa fyo mwacitile.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ama-check alabelenga metadata ukwabula ukulemba code ya mod. Ifyebo ifyalekanalekana ifyo balemba, ifyo balemba pa mulandu wa kuti fyalicindama, e lyo na fimo ifyo balemba pa mulandu wa kuti fyali fye bwino, filafwaikwa ukubikako sana amano. Ukubebeta kwa musango yu takushininkishe ukuti kuli malware.</value>
@@ -11859,7 +11859,7 @@ Nga ca kuti umuntu afula ifyebo nelyo ifyebo, te kuti acimfye ukuteya. Mulebomfy
 2. Mufwile ukwalula ifyebo mu ciputulwa ca server pa kuti mulondolole amaluba, ama-tickers, na ma-password.
 
 3. Ifyebo fya pa lupili: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Saleni Minecraft ilyo mushilasala ifyo mwingabomfya nelyo ifyo mwingabomfya pa kulanshanya na bantu. Java na Bedrock ni misango ya server iyalekanalekana; Bedrock te Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Saleni Minecraft ilyo mushilasala ifyo mwingabomfya nelyo ifyo mwingabomfya pa kulanshanya na bantu. Java na Bedrock ni misango ya server iyalekanalekana; Bedrock te Java loader.
 
 SET UP THE SERVER
 1. Pangeni inshila ya Minecraft no kusalapo Java nelyo Bedrock.
@@ -11871,14 +11871,14 @@ SET UP THE SERVER
 7. Mufwile ukutendeka ukubombesha ilyo mushilabomfya amaprogramu.
 
 Java NA BEDROCK
-Pali Java pali Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur apo ifilundwa fyabapo. Bomfyeni ifyebo na fimbi pa fyo mwingabomfya; Paper na Purpur balebomfya plugins, ilyo Fabric, Forge, na NeoForge balebomfya ifyo bapanga. Ba Synix balalanda pa nshita ya kubomfya iyo basalapo ukufuma ku kabasa wabo.
+Pali Java pali Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur apo ifilundwa fyabapo. Bomfyeni ifyebo na fimbi pa fyo mwingabomfya; Paper na Purpur balebomfya plugins, ilyo Fabric / Quilt, Forge, na NeoForge balebomfya ifyo bapanga. Ba Synix balalanda pa nshita ya kubomfya iyo basalapo ukufuma ku kabasa wabo.
 
 Ba Bedrock balabomfya iciputusha ca Bedrock Dedicated Server kabili tababomfya ba Java.
 
 LINGANISHA Ifintu
 Saleni inshila ya kukopolwelamo ifyebo ifyo mulefwaya. Fyenka filya ilembo lya Minecraft, loader, dependencies, e lyo na fyonse ifyo ababomfi bafwaya.
 
-Fabric, Forge, NeoForge, na plug-server packages te kuti bashinkanyepo. Nga ca kuti umuntu apanga ifikope nelyo amafolda ya plugins te kuti afike pa ciputulwa ca loader nelyo ca server. Ifyebo fya mu Baibolo te fya pa kompyuta nelyo ifya pa kompyuta.
+Fabric / Quilt, Forge, NeoForge, na plug-server packages te kuti bashinkanyepo. Nga ca kuti umuntu apanga ifikope nelyo amafolda ya plugins te kuti afike pa ciputulwa ca loader nelyo ca server. Ifyebo fya mu Baibolo te fya pa kompyuta nelyo ifya pa kompyuta.
 
 IFYO BAIBOLO ILANDA
 Configure manages server.properties and edition-specific settings. Java na kabili yalikwata inshila ya kutamba. Ifishinka na mafunde ya pa kompyuta fyaba fye ifyo Minecraft aleenekela.
@@ -12106,19 +12106,19 @@ Nga ca kuti ubu ubwafya bwalitwalilila, mufwile ukulemba ifyo mwacitile, ifyo mw
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Icipempu ca pa kompyuta icitungulula GameUserSettings.ini. Ba Synix balacingilila ifyebo ifyo balemba no kutendeka ukubomfya ifipempu fya kutendeka.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ilakabila ukupangwa kwa Metamod:Source ne SourceMod ukwapalana kuli iyi server. .smx plugins baipangila mu fortressforever/addons/sourcemod/plugins; Amafilimu, ifyebo fya pa kompyuta e lyo ne fipepala fya kubomfya ifyo bapilibula fyaba mu fitabo fyabo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ifyangalo Fya Kulonganinamo ne Fyangalo</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>IFYO MWINGASHILA INTANTE NA FYO MWINGASHILA
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>IFYO MWINGASHILA INTANTE NA FYO MWINGASHILA
 1. Kopololeni ifyebo fya pa server yonse no kufimfya server. Mulebomfya Synix nga mulefwaya ukubomfya ama- permissions ya Windows.
 2. Mufwile ukutendeka ukubika no kulabomfya ifyaba mu ciputulwa ca Minecraft, e lyo ne fyaba mu ciputulwa ca loader.
-3. Mu Minecraft Control Center → Mods &amp; Plugins, saleni Import Server Pack. Saleni .mrpack ya Modrinth nelyo ZIP ya server iyapwililika umwaba ama mods/plugins e lyo ne fipepala fya kutendekelapo.
+3. Mods &amp; plugins → Iciputusha ca Import / Update  ·  JAR / ZIP / MRPACK
 4. Tacilingile ukubomfya ba-mods ba server nga ca kuti tabalefwaya ukubomfya ba-mods ba-Include. Ifyebo fya Modrinth ifilanda fye pali kasitomala e lyo ne fipepala fya kushitikapo ifya kasitomala te kuti fyashitwe.
 5. Moneni ifyafuminemo mu kutamba, ifyo bashasunga metadata, ifyebo ifyo bashalembapo, na mafayilo yonse ayo mulefwaya ukubikako, ukwalula, nelyo ukufumyapo. Mufwile fye ukushininkisha nga ca kuti e lyo no kwaluka kwalicindama.
 6. Mufwile ukutendeka ukubelenga ilyo mwapwisha ukubikako kompyuta, e lyo mulebelenga no kushininkisha ukuti paliba icilonganino ico mwingabomfya.
 
-Umupashishi te kuti abombe ama-scripts ya kutendeka ayaba mu pakiti, nelyo ukufumyapo amaparagrafu ya calo, nelyo ukulemba pa ciputulwa ca server.properties. Kopololeni iciputulwa conse ica server ca mulembi nga CurseForge ba client export bali fye na download manifest. Ifikope fya pa lwalala, abakupitisha abashasuminishiwa, nelyo abalekusha abashasuminishiwa balakabila ifyebo fya kwa kalemba ifyaba pa server; Synix tailanda pa fyo abapeele bakapepa balemba.
+Umupashishi te kuti abombe ama-scripts ya kutendeka ayaba mu pakiti, nelyo ukufumyapo amaparagrafu ya calo, nelyo ukulemba pa ciputulwa ca server.properties. Kopololeni iciputulwa conse ica server ca mulembi nga CurseForge ba client export bali fye na download manifest. Ifikope fya pa lwalala, abakupitisha abashasuminishiwa, nelyo abalekusha abashasuminishiwa balakabila ifyebo fya kwa kalemba ifyaba pa server; Synix tailanda pa fyo abapeele bakapepa balemba.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ifyebo ifyo balemba pa Modrinth fyaba fye bwino. Ifyebo fyaba mu JAR ifilanda pali ba loader, ifyaba mu client-only content, IDs kabili ifilanda pali dependencies ukwabula ukubomfya JAR. Ama metadata ayashiishibikwa e lyo ne fiputulwa ifyalekanalekana ifilingile ukubwelelako. Nga ca kuti umuntu atendeka ukufwailisha bwino nelyo nga tabamwene ifyapusana, te kuti cibe icishinka ca kuti mod yalicingililwa nelyo yalicindama. Ifilonganino ifipulumukila te kuti ficitike ukwabula ukulandapo nangu cimo.
 
-Nga ca kuti umuntu atendeka ukwingila mu fikuulwa fimo fine, kuti afumyapo amaJAR ayo alebomfya pa kutungulula ifikope. AmaJAR na mafayili ya mu calo ayabula ukuyatungulula tayabomfiwa. Ifikope ifya kupangapanga ifyo bapanga mu muputule uupya kuti fyafumyapo ifikope fya kale; Mulemona ifi fintu ilyo mushilatendeka ukuficindika. Mulebomfya ishina limo line ilya file-server-ZIP ilyo mulepanga updates pa cikwishi ico, e lyo na pa cikwishi cimo cine.
+Ukwishibilapo na fimbi  ·  1.0 → 1.1  ·  Ukufumyapo mod-1.0.jar  ·  Ukwika mod-1.1.jar  ·  Mufwile ukwaluka → Ukufumyapo / ukufumyapo ifyo bapanga
 
 ILYASHI LYA CALUPWA
 Sebenseshani mapulaneti kwambeti mubone mapulaneti ashibikilwe. "Import World ZIP" yakopolola icalo cimo ica ciputulwa icilingene mu katabo akapya akali ne shina; Cene tacipyanika icalo icilipo nangu ukupilibula pakati ka Java na Bedrock. Salululeni icalo e lyo na Activate World pa kwalula level-name and Synix's world setting. Iciputulwa cikonkelepo cilasenda icalo ico mwasalapo. Ukupilibula imbuto kwalenga icalo cipya ukupangwa, te mpanga iyo.

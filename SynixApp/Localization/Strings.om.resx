@@ -11256,7 +11256,7 @@ Sirna eegumsaa dura ammayyaa: {5}</value>
     <value>Yeroo itti aanutti addunyaan filatame kanatti fayyadamaa? Addunyaan amma jiru diskiirratti kan jiraatu dha. Addunyaa maxxansa, maxxansa, fi moddii servera kanaa wajjin wal simu qofa filadhu.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Paakkii hojjetaa amanamaa kana ni gurgurtaa? Paakkiin Modrinth faayiloota ragaa qabatan madda HTTPS irraa buufachuu danda'a. Mods fi game scripts game server keessa code run godhu. Qajeelfamni, haashin, walta'iinsi, fi sakatta'iinsi antivayirasii jiru nageenya hin mirkaneessu. Jijjiirama hunda hojiirra oolchuu keessan dura qoradhaa.</value>
+    <value>Paakkii hojjetaa amanamaa kana ni gurgurtaa? Paakkiin Modrinth / CurseForge faayiloota ragaa qabatan madda HTTPS irraa buufachuu danda'a. Mods fi game scripts game server keessa code run godhu. Qajeelfamni, haashin, walta'iinsi, fi sakatta'iinsi antivayirasii jiru nageenya hin mirkaneessu. Jijjiirama hunda hojiirra oolchuu keessan dura qoradhaa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Koodii Mod utuu hin fe'in metadaata dubbisuu sakatta'a. Daangaan maxxansaa walxaxaa, walabummaa haala qabatamaa fi metadaataawwan walitti hidhaman/durii tokko tokko gamaaggamni harkaa ni barbaachisa. Qorannoowwan kunneen walta'iinsa ykn malware akka hin jirre hin mirkaneessan.</value>
@@ -11859,7 +11859,7 @@ Odeeffannoo ykn daawwachiiftuu qabeenya cufuun tapha hin dhaabsisu. Yaadni kee k
 2. Seenaa filattootaa kaartaa, tickers, fi password adda baasuuf barreefama sirreessaa sirreessuu.
 
 3. Ragaa Olaanaa: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Mods ykn connection setting filachuu dura Minecraft edition filadhu. Java fi Bedrock gosa servera adda addaa dha; Bedrock loader Java miti.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mods ykn connection setting filachuu dura Minecraft edition filadhu. Java fi Bedrock gosa servera adda addaa dha; Bedrock loader Java miti.
 
 Tajaajiltoota Qophaaʼaa
 1. Galmee Minecraft uumuudhaan Java ykn Bedrock filadhu.
@@ -11871,14 +11871,14 @@ Tajaajiltoota Qophaaʼaa
 7. Jijjirama addatti fayyadamuu dura, addatti fayyadamaa.
 
 JAVA fi BEDROCK
-Filannoowwan Java kan akka Vaaniilaa, Fabric, Forge, NeoForge, Paper, fi Purpur bakka bu'oonni jiranitti ni argamu. Fooyya'iinsa fayyadamuu fi filattootaa ijaaruu; Paper fi Purpur plugins kan fayyadaman yoo ta'u, Fabric, Forge, fi NeoForge ammoo mods walfakkaatan fayyadamu. Synix yeroo hojii filatame kan dhiyeessituu isaa irraa download godha.
+Filannoowwan Java kan akka Vaaniilaa, Fabric / Quilt, Forge, NeoForge, Paper, fi Purpur bakka bu'oonni jiranitti ni argamu. Fooyya'iinsa fayyadamuu fi filattootaa ijaaruu; Paper fi Purpur plugins kan fayyadaman yoo ta'u, Fabric / Quilt, Forge, fi NeoForge ammoo mods walfakkaatan fayyadamu. Synix yeroo hojii filatame kan dhiyeessituu isaa irraa download godha.
 
 Bedrock paakeejii Bedrock Dedicated Server fayyadama malee Java hin fayyadamu.
 
 Haalawwan Walitti Buʼan
 Meeshaa waraanaa moodeliiwwan keessan itti fayyadaman filadhaa. Raawwii Minecraft, shaarjeerichaa, waaltaalee fi ulaagaalee gama maamiltootaa waliin wal bira qabii ilaalaa.
 
-Fabric, Forge, NeoForge, fi paakeejii plug-in-server wal jijjiiruu hin danda'an. Mods ykn plugins folder uumuun loader ykn server framework hin fe'u. Browse Catalog kan modpack yookaan dependence install ta'e miti.
+Fabric / Quilt, Forge, NeoForge, fi paakeejii plug-in-server wal jijjiiruu hin danda'an. Mods ykn plugins folder uumuun loader ykn server framework hin fe'u. Browse Catalog kan modpack yookaan dependence install ta'e miti.
 
 QOPHAASINA
 Configure server.properties fi qophiiwwan maxxansaaf adda ta'an ni to'ata. Java'n akkaataa daawwattootaas ni kenna. Qabeenyi teeknikaa fi ajajni bifa Minecraft irraa eegamu qaba.
@@ -12106,19 +12106,19 @@ Rakkoon kun yoo itti fufe, jijjiiramni hin barbaachifne kan biraan osoo hin godh
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seervariin addaa GameUserSettings.ini ni uuma. Synix fayilii uumame kana ni eega, akkasumas sirreeffama serverichaa karaa filannoowwan jalqabsiisaatiin ni to'ata.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Garaa garummaa Metamod:Source fi SourceMod kan barbaachiisa ta'e buufata servera kanaaf. Plugins .smx walitti qindeeffaman fortressforever/addons/sourcemod/plugins; hiikkaawwan, odeeffannoowwan taphaa fi babal'inoonni walqabatan foordiiwwan isaanii kan waraqaa qaban ni qabaatu.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Qormaata Walitti Bu'iinsiifi Lakkoofsa Gamtoomtootaa</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SEERVER MODPACK kan installate ykn update godhu
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SEERVER MODPACK kan installate ykn update godhu
 1. Guutummaa serverichaa of eeggannoodhaan qopheessiitii servericha dhaabi. Synix aangoo Windows adda addaa waliin fayyadami.
 2. Duraan dursee, maxxansa Minecraft, looder, fi looder buildii paakichaa sirritti kaa'i fi itti fayyadami.
-3. Minecraft Control Center → Mods &amp; Plugins keessatti, Import Server Pack filadhu. Modrinth .mrpack ykn ZIP Server guutuu mod/plugins fi faayiloota konfigureeshinii qabate filadhu.
+3. Mods &amp; Plugins → Paakkii Importii / Update  ·  JAR / ZIP / MRPACK
 4. Yoo 'Include optional server mods' ta'e filatame malee, moodeeliin serveraa filatamaa hin jiru. Galmeewwan Modrinth 'client-only' fi 'client overrides' hin fudhataman.
 5. Bu'aa qorannoo, sakkata'iinsa metadaata, qabiyyee darbatame, fi fayiloota itti dabalamuu, bakka buusuu ykn baasuu qaban hunda ilaali. Maddaa fi jijjiiramni sirrii yoo ta'e qofa mirkaneessi.
 6. Erga dhaabbattanii booda harkaan jalqabuu, konsoolii dubbisuu fi walitti dhufeenya maamiltootaa walfakkaataa ta'e qorachuu.
 
-Importaantichi waraqaa jalqabbii (launch scripts) qabatee dhufe hin hojjatu, addunyaan bakka hin bu'u, ykn server.properties hundee irra hin barre. Ergamni CurseForge 'client export' kan qabate 'download manifest' qofa yoo ta'e, paakkii serverii guutuu barreessaa kanaa download godhi. Downloads dhuunfaa, hosts hin deeggaramne, ykn loaders hin deeggaramne fayiloota server barreessaa deggeraman barbaadu; Synix dhorkaa dhiyeessitootaa hin bira darbuu.
+Importaantichi waraqaa jalqabbii (launch scripts) qabatee dhufe hin hojjatu, addunyaan bakka hin bu'u, ykn server.properties hundee irra hin barre. Ergamni CurseForge 'client export' kan qabate 'download manifest' qofa yoo ta'e, paakkii serverii guutuu barreessaa kanaa download godhi. Downloads dhuunfaa, hosts hin deeggaramne, ykn loaders hin deeggaramne fayiloota server barreessaa deggeraman barbaadu; Synix dhorkaa dhiyeessitootaa hin bira darbuu.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Downloads Modrinth hash-checked. Metadata JAR deeggarame kan loaderiif, qabiyyee klayentiif qofa ta'eef, IDs dachaa ta'aniif, fi dependensiiwwan himataman JAR utuu hin hojjifatin ni sakatta'ama. Metadaata hin beekamnee fi daangaa maxxansa walxaxaa irra deebiin ilaaluun barbaachisaadha. Saaniin qulqulluu ta'e ykn walitti bu'iinsi hin argamne ta'uunsaa moodiin tokko nageenya ykn walta'iinsa akka qabaatu hin mirkaneessu. Wantoonni bu'uura hin qabne callisanii hin kaafaman.
 
-Paakkii maqaa walfakkaataa qabu deebisanii erguun JAR's duraan to'ataman kan amma hin jirre kaasuu danda'a, garuu yeroo fayiloonni kun haash'ii isaanii galmaa'e waliin walfakkaatan qofa. JARs hin to'atamne fi fayiloonni addunyaa hin kaafaman. Faayiliin konfigureeshinii paakkii haaraa kennamu kan durii bakka bu'uu danda'a; Preewwiin isaanii mirkaneessuu keessan dura ni mul'ata. Maqaa fayilaa server-ZIP walfakkaatu yeroo paakkii kana haaromsitan akka inni paakkii walfakkaatuutti beekamu godhaa.
+Add-on ID  ·  1.0 → 1.1  ·  Baasu mod-1.0.jar  ·  Dabalata mod-1.1.jar  ·  Jijjiiramni deebi'uu → Jijjiiramni ni fayyadu
 
 DHUGAA GARGANNA
 Addunyaa beekamu galmeessuuf Addunyaa fayyadami. Import World ZIP addunyaan wal-fakkaatu tokko gara fooldarii haaraa moggaafameetti koppii godha; Addunyaa jiru irra hin caalu ykn Java fi Bedrock gidduutti hin jijjiiru. Synix's level-name and world setting together to change, select an installed world and Activate World. Jalqaba itti aanutti addunyaan filatame ni cufama. Sanyii jijjiiruun, lafa amma jiru utuu hin ta'in, addunyaa haaraa uumuu kan dabalatudha.

@@ -11256,7 +11256,7 @@ Atualizatzione prima de su mantenimentu: {5}</value>
     <value>Usare su mundu ispetadu in su pròpiu cumintzu? Su mundu atuale restat in disco. S'ùnicu chi si podet fàghere est de iscollire unu mundu cumpatibile cun s'editzione, sa versione e sos mod de custu serbidore.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importa custu pacchettu de servìtzios cunfidadu? Unu pacchettu Modrinth podet iscarrigare archivos de riferimentu dae fontes aprovadas HTTPS. Mods e script de giogu currant su còdighe in intro de su serbidore de giogu. Sa dispositzione, s'hash, sa cumpatibilidade e sas chircas antivirus disponìbiles non sunt una garanzia de seguresa. In antis de aplicare totu sos càmbios.</value>
+    <value>Importa custu pacchettu de servìtzios cunfidadu? Unu pacchettu Modrinth / CurseForge podet iscarrigare archivos de riferimentu dae fontes aprovadas HTTPS. Mods e script de giogu currant su còdighe in intro de su serbidore de giogu. Sa dispositzione, s'hash, sa cumpatibilidade e sas chircas antivirus disponìbiles non sunt una garanzia de seguresa. In antis de aplicare totu sos càmbios.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Sos assegos leant metadados sena carrigare su còdighe mod. Sos intervalos de versiones cumplessos, sas dipendèntzias condizionales e carchi metadàtu bundled/legacy rechen revisione manuale. Custas verificatziones non garantint sa cumpatibilidade o s'assenza de malware.</value>
@@ -11859,7 +11859,7 @@ Ferrende una finestra de detàllios o de monitoru de sas risorsas no fermat su g
 2. Editat su script de sas imposturas de su serbidore pro definire listas de seletzione de sa mapa, tickers e paràulas.
 
 3. Documentatzione ufitziale: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Iscolhe s'editzione Minecraft prima de bogare mod o impostaziones de connessione. Java e Bedrock sunt tipos de serbidore separados; Bedrock no est unu cargadore Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Iscolhe s'editzione Minecraft prima de bogare mod o impostaziones de connessione. Java e Bedrock sunt tipos de serbidore separados; Bedrock no est unu cargadore Java.
 
 Installare su servìtziu
 1. Creare una iscritzione Minecraft e selezionare Java o Bedrock.
@@ -11871,14 +11871,14 @@ Installare su servìtziu
 7. Torra a su mundu de su traballu prima de agiunghere mod.
 
 Java e BEDROCK
-Sas opziones de Java includent Vanilla, Fabric, Forge, NeoForge, Paper e Purpur in ue sunt disponìbiles sas costrutziones. Utilizare sa versione e costrùere seletores; Paper e Purpur impreant plugins, mentras Fabric, Forge e NeoForge impreant sas modas issoro. Synix iscarrat su tempus de funtzionamentu seletzionadu dae su providore ufitziale suo.
+Sas opziones de Java includent Vanilla, Fabric / Quilt, Forge, NeoForge, Paper e Purpur in ue sunt disponìbiles sas costrutziones. Utilizare sa versione e costrùere seletores; Paper e Purpur impreant plugins, mentras Fabric / Quilt, Forge e NeoForge impreant sas modas issoro. Synix iscarrat su tempus de funtzionamentu seletzionadu dae su providore ufitziale suo.
 
 Bedrock impreat su pacchettu ufitziale Bedrock Server dedicadu e non impreat Java.
 
 Cumpare cun sas modalidades
 Iscolhi su carregadore chi cherent sos mod tuos. Compare sa versione Minecraft, su cargadore, sas dipendèntzias, e eventuales rechisitos de parte de su cliente.
 
-Sos pachetes Fabric, Forge, NeoForge e plugin-server non sunt intercambiàbiles. Creare una carpeta de mod o plugins non installa su càrrigu o su servìtziu netzessàriu. Browse Catalog no est un'installazione automàtica de modpack o dipendèntzia.
+Sos pachetes Fabric / Quilt, Forge, NeoForge e plugin-server non sunt intercambiàbiles. Creare una carpeta de mod o plugins non installa su càrrigu o su servìtziu netzessàriu. Browse Catalog no est un'installazione automàtica de modpack o dipendèntzia.
 
 Cunfigurazione
 Configure gestit server.properties e impostaziones ispetzificas de sa editzione. Sa Java at fintzas su modu Spectator. Sos balores tècnicos e sos cumandos sighint sa forma chi Minecraft at a pretènnere.
@@ -12106,19 +12106,19 @@ Si su problema continuat, registrare s'atividade, s'errore esattu e unu breve is
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Su serbidore dedicadu creat GameUserSettings.ini. Synix conservat su documentu generadu e gestit sas impostaziones de su serbidore fornidas pro mèdiu de s'opzione de cumintzare.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requerit una costruzione cumpatibile de Metamod:Source e SourceMod pro custa versione de servìtziu. Sos plugins .smx compilados funt in fortressforever/addons/sourcemod/plugins; Sas tradutziones, sos datos de giogu e sas estensiones chi sighint mantent sas carpetas documentadas issoro.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tests de connessione e contos de su giogadore</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installare o aggiornare unu MODPACK de su serbidore
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installare o aggiornare unu MODPACK de su serbidore
 1. Faghe unu backup de su servìtziu cumpletu e arresta su servìtziu. Utilizzare Synix cun permissos normales Windows.
 2. Impostare e aplicare sa versione esatta de su pacchettu Minecraft, cargadore, e cargadore costruire prima.
-3. In su Minecraft Control Center → Mods &amp; Plugins, sceti Import Server Pack. Select a Modrinth .mrpack o a unu servidore cumpletu ZIP chi cuntenet mod/plugins reales e archìvios de cunfigurazione.
+3. Mods &amp; plugins → Importu / pacchettu de aggiornamentu  ·  JAR / ZIP / MRPACK
 4. Sas modes opcionales de su serbidore sunt saltadas a meno chi includere modes opcionales de su serbidore non siat selezionadu. S'importatzione de sas iscritziones e de sos overrides Modrinth pro su cliente solu non est fata.
 5. Revisare su resurtadu de sa scansione, sas verificatziones de sos metadados, su cuntenutu saltadu, e totu sos archìvios a agiunghere, sostituire o eliminare. Confirmat solu si sa fonte e sas mudas sunt apropriadas.
 6. Comintzare manualmente a pustis de s'installazione, leare sa console, e testare una connessione client correspondente.
 
-S'importadore non esecutat script de lanciamentu fornidos in su pacchettu, no sostituit mundos o non iscriet subra su root server.properties. Iscarrigare su pacchettu servìtziu cumpletu de s'autore si un'esportatzione de cliente CurseForge cuntenet solu unu manifestu de iscarrigamentu. Is descargas privadas, hosts non suportados o cargadores non suportados tenent bisòngiu de sos archìvios servire suportados dae s'autore; Sa Synix non at a bìdere sas restritziones de su prestadore.
+S'importadore non esecutat script de lanciamentu fornidos in su pacchettu, no sostituit mundos o non iscriet subra su root server.properties. Iscarrigare su pacchettu servìtziu cumpletu de s'autore si un'esportatzione de cliente CurseForge cuntenet solu unu manifestu de iscarrigamentu. Is descargas privadas, hosts non suportados o cargadores non suportados tenent bisòngiu de sos archìvios servire suportados dae s'autore; Sa Synix non at a bìdere sas restritziones de su prestadore.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Sos downloads de Modrinth sunt verificados cun hash. Sos metadados JAR suportados sunt ispezionados pro su carregadore, su cuntenutu solu pro su cliente, sos identificadores duplicados e sas dipendèntzias declaradas sena esecutare su JAR. Sos metadados non connoschidos e sos intervalos de versione cumplessos depent èssere revistos. Una scansione pulita o s'assenza de cunflitos identificados non garantit chi unu mod siat seguru o cumpatibile. Sas dipendèntzias mancantes non sunt iscarrigadas in silèntzia.
 
-Importare su matessi pacchettu cun su matessi nùmene podet rimuovere sos JAR gestidos in antis chi non sunt prus presentes, ma solu cando custos archìvios sighiant coincidende cun sos hash registrados issoro. Sas JAR e sos archìvios mundiales non sunt manigados. Sos archìvios de cunfiguratzione fornidos dae su pacchettu nou podent sostituire sos antigos; sa previsu los ammustrat prima de cunfirmare. Mantent su matessi nùmene de archivu server-ZIP cando actualitzat su pacchettu pro èssere reconnotu comente su matessi pacchetu.
+Identificatzione add-on  ·  1.0 → 1.1  ·  Iscarrigare mod-1.0.jar  ·  Aghidare mod-1.1.jar  ·  Cambiare sa recuperatzione → Annullare / recuperare su cambiamentu
 
 GANAGEMENTU de su mundu
 Utilizende mundos pro annotare mundos reconnoschidos. Importa World ZIP còpiat unu mundu de editatzione abbinada in una carpeta cun nùmene nou; non iscriet unu mundu esistente o cunvertit intre Java e Bedrock. Selezionare unu mundu installadu e ativare su mundu pro cambiare su nùmene de livellu e SynixSu mundu si ponet paris. Su prossimu cumintzu cargat su mundu ispetadu. Su cambiamentu de sa semina influentzat sa generatzione de unu mundu nou, non su terrenu esistentziale.

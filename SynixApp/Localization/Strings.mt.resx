@@ -11256,7 +11256,7 @@ Aġġornament qabel il-manutenzjoni: {5}</value>
     <value>Uża d-dinja magħżula fil-bidu li jmiss? Id- dinja attwali tibqa' fuq id- disk. Agħżel biss dinja kompatibbli ma 'din l-edizzjoni tas-server, verżjoni, u mod.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importar dan il-pakket tas-server ta 'fiduċja? Pakkett Modrinth jista' jniżżel fajls referenzjati minn sorsi approvati HTTPS. Mods u skripts tal-logħba jitħaddmu l-kodiċi ġewwa s-server tal-logħba. Il- layout, il- hash, il- kompatibbiltà, u l- verifiki antivirali disponibbli mhumiex garanzija tas- sigurtà. Irrevedi t- tibdiliet kollha qabel ma tapplikahom.</value>
+    <value>Importar dan il-pakket tas-server ta 'fiduċja? Pakkett Modrinth / CurseForge jista' jniżżel fajls referenzjati minn sorsi approvati HTTPS. Mods u skripts tal-logħba jitħaddmu l-kodiċi ġewwa s-server tal-logħba. Il- layout, il- hash, il- kompatibbiltà, u l- verifiki antivirali disponibbli mhumiex garanzija tas- sigurtà. Irrevedi t- tibdiliet kollha qabel ma tapplikahom.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Il-verifiki jaqraw il-metadata mingħajr ma tagħżel il-kodiċi mod. Il-firxa ta' verżjoni kumplessa, id-dipendenza kondizzjonali, u xi metadata magħmulin/mexxejja teħtieġ reviżjoni manwali. Dawn il-verifiki ma jiggarantixxux il-kompatibbiltà jew in-nuqqas ta' malware.</value>
@@ -11859,7 +11859,7 @@ Il-għeluq tad-dettalji jew tal-fenestra ta' monitoraġġ tar-riżorsi ma jwaqqa
 2. Edita l- iskript tas- settings tas- server biex tiddefinixxi listi ta ' għażla tal- mappa, tikers, u password.
 
 3. Dokumentazzjoni uffiċjali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
 
 Ippostja s-server
 1. Agħmel entrata Minecraft u agħżel Java jew Bedrock.
@@ -11871,14 +11871,14 @@ Ippostja s-server
 7. Żomm lura d-dinja tax-xogħol qabel ma żżid mods.
 
 Java U BEDROCK
-Java għażliet jinkludu Vanilla, Fabric, Forge, NeoForge, Paper, u Purpur fejn il-bini huma disponibbli. Uża l-verżjoni u tibni seleturi; Paper u Purpur jużaw plugins, filwaqt li Fabric, Forge, u NeoForge jużaw il-modi tagħhom li jaqblu. Synix tniżżel il-ħin tat-tħaddim magħżul mill-fornitur uffiċjali tiegħu.
+Java għażliet jinkludu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, u Purpur fejn il-bini huma disponibbli. Uża l-verżjoni u tibni seleturi; Paper u Purpur jużaw plugins, filwaqt li Fabric / Quilt, Forge, u NeoForge jużaw il-modi tagħhom li jaqblu. Synix tniżżel il-ħin tat-tħaddim magħżul mill-fornitur uffiċjali tiegħu.
 
 Bedrock juża l-pakkett uffiċjali ta' Bedrock Servers Dedikati u ma jużax Java.
 
 QABBILLI L- MODS
 Agħżel il- loader meħtieġ mill- mod tiegħek. Jqabbel mal-verżjoni Minecraft, il-karriera, id-dipendenze, u kwalunkwe rekwiżiti mill-parti tal-klijent.
 
-Il-pakketti Fabric, Forge, NeoForge, u plugin-server mhumiex skambjabbli. Il-ħolqien ta' folder ta' mods jew plugins ma jinstallax il-qafas tal-loader jew is-server meħtieġ. Browse Catalog mhuwiex installazzjoni awtomatika ta ' modpack jew dipendenza.
+Il-pakketti Fabric / Quilt, Forge, NeoForge, u plugin-server mhumiex skambjabbli. Il-ħolqien ta' folder ta' mods jew plugins ma jinstallax il-qafas tal-loader jew is-server meħtieġ. Browse Catalog mhuwiex installazzjoni awtomatika ta ' modpack jew dipendenza.
 
 KONFIGURAzzjoni
 Konfigure jimmaniġġja server.properties u settings speċifiċi għall-edizzjoni. Java joffri wkoll il-modalità Spectator. Il-valuri tekniċi u l-kummenti jżommu l-forma li Minecraft jistenna.
@@ -12106,19 +12106,19 @@ Jekk il- problema tibqa', irreġistra l- azzjoni, l- żball eżatt, u stqarrija 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Is-server dedikat joħloq GameUserSettings.ini. Synix jippreserva dak il-fajl iġġenerat u jimmaniġġja s-settings tas-server ipprovduti permezz tal-għażliet tat-tnedija.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Teħtieġ build kompatibbli ta' Metamod:Source u SourceMod għal din il-verżjoni tas-server. Il-plugins .smx kompiljati jmorru fi fortressforever/addons/sourcemod/plugins; it-traduzzjonijiet, id-dejta tal-logħob u l-estensjonijiet li jakkumpanjaw iżommu l-folders dokumentati tagħhom.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>It-testijiet tal-konnessjoni u l-għadd tal-plejers</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALL jew Aġġorna MODPACK Server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL jew Aġġorna MODPACK Server
 1. Agħmel backup tas-server sħiħ u twaqqaf is-server. Uża Synix b'permessi normali ta' Windows.
 2. Agħżel u tapplika l- verżjoni eżatta ta ' Minecraft tal- pakkett, ħaddis, u build ħaddis l- ewwel.
-3. F' Minecraft Control Center → Mods &amp; Plugins, agħżel Import Server Pack. Agħżel Modrinth .mrpack jew server komplet ZIP li jkun fih modi/plugins attwali u fajls ta' konfigurazzjoni.
+3. Mods &amp; plugins → Pakkett ta ' importazzjoni / aġġornament  ·  JAR / ZIP / MRPACK
 4. Mods tal-server fakultattivi huma maqbuda sakemm ma jintgħażelx Mods tal-server fakultattiv Inkludi. L-entrati ta' Modrinth għall-klijent biss u l-overrides tal-klijent mhumiex importati.
 5. Irrevedi r- riżultat tal- skanning, il- verifiki tal- metadata, il- kontenut misaltat, u kull fajl li għandu jiżdied, jinbidel jew jitneħħa. Ikkonferma biss jekk is-sors u t-tibdiliet huma xierqa.
 6. Ibda manwalment wara l- installazzjoni, taqra l- console, u ttestja konnessjoni tal- klijent li taqbel.
 
-L-importatur ma jħaddemx skripti tat-tnedija provduti fil-pakk, jissostitwixxi d-dinja, jew jikteb fuq il-bażi server.properties. Tniżżel il-pakkett sħiħ tas-server tal-awtur jekk l-esportazzjoni tal-klijent CurseForge fiha biss manifest tat-tniżżil. In-downloads privati, hosts mhux appoġġjati, jew loaders mhux appoġġjati jeħtieġu l-fajls tas-server appoġġjati mill-awtur; Synix ma jaqbiżx ir-restrizzjonijiet tal-fornitur.
+L-importatur ma jħaddemx skripti tat-tnedija provduti fil-pakk, jissostitwixxi d-dinja, jew jikteb fuq il-bażi server.properties. Tniżżel il-pakkett sħiħ tas-server tal-awtur jekk l-esportazzjoni tal-klijent CurseForge fiha biss manifest tat-tniżżil. In-downloads privati, hosts mhux appoġġjati, jew loaders mhux appoġġjati jeħtieġu l-fajls tas-server appoġġjati mill-awtur; Synix ma jaqbiżx ir-restrizzjonijiet tal-fornitur.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 It-tniżżil ta' Modrinth huma hash-checked. Il-metadata tal-JAR appoġġjata tiġi spezzjonata għal loader, kontenut għall-klijent biss, IDs duplikat, u dipendenze ddikjarati mingħajr ma jitħaddem il-JAR. Meta-data mhux magħrufa u firxa ta' verżjonijiet kumplessi jeħtieġu reviżjoni. Scanning nadif jew nuqqas ta' kunflitti identifikati ma jiggarantixxux li mod ikun sikur jew kompatibbli. Id-dipendenza nieqsa ma titniżżelx bil-ħeffa.
 
-L-import mill-ġdid tal-istess pakkett bl-isem jista 'jneħħi l-JARs immaniġġjati qabel li m'għadhomx preżenti, iżda biss meta dawk il-fajls għadhom jaqblu mal-hashes reġistrati tagħhom. JARs mhux immaniġġjati u fajls tad-dinja ma jitneħħewx. Il-fajls tal-konfigurazzjoni pprovduti mill-pakkett il-ġdid jistgħu jissostitwixxu dawk l-eqdem; il- preview jurihom qabel ma tikkonferma. Żomm l-istess isem tal-fajl server-ZIP meta taġġorna dak il-pakkett sabiex jiġi rikonoxxut bħala l-istess pakkett.
+ID addizzjonali  ·  1.0 → 1.1  ·  Tneħħi mod-1.0.jar  ·  Żid mod-1.1.jar  ·  Ibiddel ir- rkupru → Tneħħija / rkupru ta ' bidla
 
 MANAGEMENT tad- DUNJAL
 Uża d-Dinja biex tirreġistra d-dinja rikonoxxuta. Ipporta d-dinja ZIP tikkopja din id-dinja ta ' edizzjoni li taqbel f' folda ġdida bl-isem; ma jiktebx fuq dinja eżistenti jew jikkonverti bejn Java u Bedrock. Agħżel dinja installata u Aġġorna d-dinja biex tibdel l-isem tal-livell u l-impostazzjoni tad-dinja ta 'Synix flimkien. Il-bidu li jmiss jimla d-dinja magħżula. It- tibdil fil- żerriegħa jaffettwa l- ġenerazzjoni taʼ dinja ġdida, mhux terreni eżistenti.

@@ -17,7 +17,7 @@ using Xunit;
 
 namespace Synix_Control_Panel.Tests;
 
-public sealed class MinecraftWorkspaceTests : IDisposable
+public sealed partial class MinecraftWorkspaceTests : IDisposable
 {
 	private readonly string _root = Path.Combine(Path.GetTempPath(), "SynixMinecraftWorkspace-" + Guid.NewGuid().ToString("N"));
 	private readonly string? _previousData = ModPackageManager.DataRootOverride;
@@ -399,8 +399,8 @@ public sealed class MinecraftWorkspaceTests : IDisposable
 	[InlineData("2.0", "[1.2,2)", false)]
 	[InlineData("1.2.3", "1.2.*", true)]
 	[InlineData("1.2.3", "1.3.*", false)]
-	[InlineData("1.2.3", "^1.2", null)]
-	[InlineData("1.2.3+build", ">=1.2", null)]
+	[InlineData("1.2.3", "^1.2", true)]
+	[InlineData("1.2.3+build", ">=1.2", true)]
 	public void UnknownVersionRangesAreNotMarkedCompatible(string version, string range, bool? expected) =>
 		Assert.Equal(expected, MinecraftCompatibility.MatchesVersion(version, range));
 

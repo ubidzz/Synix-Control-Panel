@@ -11256,7 +11256,7 @@ Whakahoutia i mua i te tiaki: {5}</value>
     <value>Whakamahia te ao kua tohua i te tīmatanga e whai ake nei? Ko te ao o nāianei e noho ana i runga i te kōpae. Tīpakohia anake he ao hototahi ki te putanga o tenei tūmau, putanga, me mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Te kawemai i tēnei kōpaki tūmau pono? Ka taea e te pakete Modrinth te tango i nga kōnae tohutoro mai i nga puna HTTPS whakaaetia. Ko nga mods me nga tuhinga kēmu e whakahaere ana i te waehere i roto i te kaituku kēmu. Ko te whakatakotoranga, ko te hash, ko te hototahi, me nga tirotiro anti-virus e wātea ana ehara i te tiakitanga haumaru. Tirohia ngā huringa katoa i mua i te whakamahi.</value>
+    <value>Te kawemai i tēnei kōpaki tūmau pono? Ka taea e te pakete Modrinth / CurseForge te tango i nga kōnae tohutoro mai i nga puna HTTPS whakaaetia. Ko nga mods me nga tuhinga kēmu e whakahaere ana i te waehere i roto i te kaituku kēmu. Ko te whakatakotoranga, ko te hash, ko te hototahi, me nga tirotiro anti-virus e wātea ana ehara i te tiakitanga haumaru. Tirohia ngā huringa katoa i mua i te whakamahi.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ka pānuihia e ngā tātaritanga te metadata me te kore e utaina te waehere mod. E hiahiatia ana te arotake ā-ringa i ngā whānuitanga putanga matatini, i ngā whakawhirinaki e whai tikanga ana, me ētahi metadata kohikohi/whakahoki. Kāore ēnei whakamātautau e whakamana i te hototahi, i te kore hoki o te pūmanawa kino.</value>
@@ -11859,7 +11859,7 @@ Kaore te kati i tetahi matapihi taipitopito, matapihi aroturuki rauemi ranei e m
 2. Whakatika i te tuhinga tautuhinga tūmau ki te tautuhi rārangi tīpako mahere, tickers, me kupuhipa.
 
 3. Tuhinga o mua: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Whiriwhiria te putanga Minecraft i mua i te whiriwhiri i nga mods, i nga tautuhinga hononga ranei. Ko te Java me te Bedrock he momo tūmau motuhake; Ko te Bedrock ehara i te kawenga Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Whiriwhiria te putanga Minecraft i mua i te whiriwhiri i nga mods, i nga tautuhinga hononga ranei. Ko te Java me te Bedrock he momo tūmau motuhake; Ko te Bedrock ehara i te kawenga Java.
 
 Whakaritehia te Kaiwhakahaere
 1. Waihangahia he tomokanga Minecraft me te tīpako Java ranei Bedrock.
@@ -11871,14 +11871,14 @@ Whakaritehia te Kaiwhakahaere
 7. Whakahoki i te ao mahi i mua i te tāpiri i mods.
 
 Java me te BEDROCK
-Kei roto i nga kōwhiringa Java ko te Vanilla, Fabric, Forge, NeoForge, Paper, me Purpur e waatea ana nga hanga. Whakamahia te putanga me te hanga tīpako; Ko Paper me Purpur e whakamahi ana i nga taapiri, ko Fabric, Forge, me NeoForge e whakamahi ana i a raatau mods e hototahi ana. Ka tango a Synix i te wa whakahaere kua tohua mai i tana kaiwhakarato mana.
+Kei roto i nga kōwhiringa Java ko te Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, me Purpur e waatea ana nga hanga. Whakamahia te putanga me te hanga tīpako; Ko Paper me Purpur e whakamahi ana i nga taapiri, ko Fabric / Quilt, Forge, me NeoForge e whakamahi ana i a raatau mods e hototahi ana. Ka tango a Synix i te wa whakahaere kua tohua mai i tana kaiwhakarato mana.
 
 Kei te whakamahi a Bedrock i te kohinga tūmau whakatapua a Bedrock me te kore e whakamahi i a Java.
 
 KAWHAPAI ki ngā āhuatanga
 Whiriwhiria te kaikawe e hiahiatia ana e o mods. Whakataurite ki te putanga Minecraft, kawenga, whakawhirinaki, me nga whakaritenga a te kaihoko.
 
-Ko te Fabric, Forge, NeoForge, me nga kohinga tūmau taapiri kaore e taea te whakawhiti. Kaore te hanga i tetahi kōpaki mods, plugins ranei e whakauru i te kaikawe kawenga me te anga tūmau e hiahiatia ana. Ko te Pūkete Kātuaka ehara i te modpack aunoa, i te tāuta whakawhirinaki ranei.
+Ko te Fabric / Quilt, Forge, NeoForge, me nga kohinga tūmau taapiri kaore e taea te whakawhiti. Kaore te hanga i tetahi kōpaki mods, plugins ranei e whakauru i te kaikawe kawenga me te anga tūmau e hiahiatia ana. Ko te Pūkete Kātuaka ehara i te modpack aunoa, i te tāuta whakawhirinaki ranei.
 
 Te whakatakotoranga
 Whakahaerehia te whirihora server.properties me nga tautuhinga motuhake o te putanga. Ka whakaratohia hoki e Java te aratau Spectator. Ko nga uara hangarau me nga whakahau ka mau tonu ki te ahua e tumanakohia ana e Minecraft.
@@ -12106,19 +12106,19 @@ Mena kei te haere tonu te raru, tuhi i te mahi, i te hapa tika, me tetahi waahan
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ka hangaia e te tūmau motuhake a GameUserSettings.ini. Ko te Synix e tiaki ana i taua konae i hangaia, me te whakahaere i nga tautuhinga tūmau e whakaratohia ana ma nga waahanga whakarewa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E hiahiatia ana he hanganga hototahi a Metamod:Source me SourceMod mo tenei putanga tūmau. E haere ana ngā tāpiri .smx i whakahaeretia ki roto i te fortressforever/addons/sourcemod/plugins; kei te pupuri i ngā kōpaki tuhinga o ngā whakamāoritanga, ngā raraunga kēmu me ngā whakawhānui e haere tahi ana.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Nga Whakamātautau Hononga me nga Kaute Kaiwhakahaere</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>WHAKAMAHI, WHAKAMAHI rānei i tētahi MODPACK Tūmau
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>WHAKAMAHI, WHAKAMAHI rānei i tētahi MODPACK Tūmau
 1. Hangaia he pūrua tūmau tonu, ka mutu te tūmau. Whakamahia te Synix me nga whakaaetanga Windows noa.
 2. Whakaritehia me te tono i te putanga Minecraft tika o te kohinga, loader, me te hanga loader tuatahi.
-3. I roto i te Minecraft Control Center → Mods &amp; Plugins, tīpakohia te Pakete Tūmau Import. Tīpakohia he Modrinth .mrpack ranei he tūmau ZIP katoa e ngā mods / tāuru me ngā kōnae whirihoranga tūturu.
+3. Mods &amp; tāpiri → Te kohinga kawemai / whakahou  ·  JAR / ZIP / MRPACK
 4. Ka mahue nga mods tūmau kōwhiringa, ki te kore e tīpakohia te whakauru i nga mods tūmau kōwhiringa. Kaore e kawemaihia nga tohu Modrinth mo te kiritaki anake me nga whakawhitinga kiritaki.
 5. Tirohia te hua o te tātari, te tirotiro i nga metadata, te ihirangi kua mahue, me nga konae katoa hei taapiri, hei whakakapi, hei tango ranei. Me whakapumautia anake mēnā he tika te pūtake me ngā huringa.
 6. Tīmata ā-ringa i muri i te tāutanga, pānuihia te papapātuhi, me te whakamātautau i te hononga kiritaki ōrite.
 
-E kore te kawemai e whakahaere i nga tuhinga whakarewatanga e whakaratohia ana i roto i te kohinga, ka whakakapi i nga ao, ka overwrite i te pakiaka server.properties. Tikiake i te pūmanawa tūmau katoa o te kaituhi, ki te mea kei roto anake i te putanga Kaiwhakarato CurseForge he tohu tikiake anake. Ko nga tikiake tūmataiti, ngā kaihautū kore e tautokohia ana, ngā kawenga kore e tautokohia ana rānei e hiahia ana ki ngā kōnae tūmau tautoko a te kaituhi; Ko te Synix e kore e whakarereke i nga here a te kaiwhakarato.
+E kore te kawemai e whakahaere i nga tuhinga whakarewatanga e whakaratohia ana i roto i te kohinga, ka whakakapi i nga ao, ka overwrite i te pakiaka server.properties. Tikiake i te pūmanawa tūmau katoa o te kaituhi, ki te mea kei roto anake i te putanga Kaiwhakarato CurseForge he tohu tikiake anake. Ko nga tikiake tūmataiti, ngā kaihautū kore e tautokohia ana, ngā kawenga kore e tautokohia ana rānei e hiahia ana ki ngā kōnae tūmau tautoko a te kaituhi; Ko te Synix e kore e whakarereke i nga here a te kaiwhakarato.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ko nga tikiake Modrinth he hash-whakatau. Ka tirohia nga metadata JAR e tautokohia ana mo te kawenga, te ihirangi o te kiritaki anake, nga ID takirua, me nga whakawhirinaki i kiia kaore e whakahaerehia te JAR. E hiahiatia ana te arotake i ngā metadata kāore e mōhiotia, me ngā whānuitanga putanga matatini. Kāore he tātaritanga mātao, kāore rānei i kitea ngā tautohetohe e kī ana he haumaru, he hototahi rānei tētahi mod. E kore e whakairihia nga whakawhirinaki ngaro i roto i te puku.
 
-Ka taea e te kawemai anō i te mōkihi ingoa kotahi te tango i ona JAR whakahaere i mua e kore e tae atu, engari anake ina ōrite tonu aua kōnae ki o ratou hash tuhi. Kaore e tangohia nga JAR kaore i whakahaerehia me nga konae o te ao. Ka taea te whakakapi i ngā kōnae whirihoranga e whakaratohia ana e te kōpaki hou nga kōpaki tawhito; ka whakaatuhia e te tirohanga tuatahi i mua i to whakapumautanga. Kia mau tonu te ingoa kōnae tūmau-ZIP i te wa e whakahoutia ai taua mōkihi kia mohio ai ko te mōkihi kotahi.
+Taapiri ID  ·  1.0 → 1.1  ·  Whakakorea mod-1.0.jar  ·  Taapirihia mod-1.1.jar  ·  Te whakarereke i te whakaora → Whakakorea / Whakaorahia te huringa
 
 KAUPAPAGA o te Ao
 Whakamahia nga Ao hei whakarārangi i nga ao kua mohiotia. Ka kawemai i te ao ZIP tetahi ao putanga ōrite ki te kōpaki ingoa hou; e kore te reira overwriting i te ao o mua ranei tahuri i waenganui i Java me Bedrock. Tīpakohia he ao tāuta me Whakahohe Ao ki te huri i te ingoa taumata me te tautuhinga ao o Synix tahi. Ko te tīmatanga e whai ake nei ka utaina te ao kua tohua. Ko te whakarereke i te purapura e pā ana ki te whakatupuranga o te ao hou, ehara i te whenua o mua.

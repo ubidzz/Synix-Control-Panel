@@ -90,7 +90,7 @@ internal static class ModImportDiscovery
 			if (jar.GetEntry("plugin.yml") != null || jar.GetEntry("paper-plugin.yml") != null) result.Add("Plugin");
 			if (jar.GetEntry("fabric.mod.json") != null) result.Add("Fabric");
 			if (jar.GetEntry("quilt.mod.json") != null) result.Add("Quilt");
-			if (jar.GetEntry("META-INF/mods.toml") != null) result.Add("Forge");
+			if (jar.GetEntry("META-INF/mods.toml") != null || jar.GetEntry("mcmod.info") != null) result.Add("Forge");
 			if (jar.GetEntry("META-INF/neoforge.mods.toml") != null) result.Add("NeoForge");
 		}
 		if (Path.GetExtension(source).Equals(".jar", StringComparison.OrdinalIgnoreCase))

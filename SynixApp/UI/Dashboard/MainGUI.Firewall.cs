@@ -16,6 +16,7 @@ public partial class MainGUI
     private System.Windows.Forms.Timer? _standaloneWatch;
     private FirewallSession? _firewallSession;
     private bool _firewallReady;
+    private bool _firewallExited;
     private Task<IFirewallPlugin>? _firewallLoading;
     private readonly CancellationTokenSource _firewallChecks = new();
     private NotifyIcon? _firewallTray;
@@ -54,6 +55,32 @@ public partial class MainGUI
     [DefaultDllImportSearchPaths(DllImportSearchPath.System32)]
     private static extern bool DestroyIcon(IntPtr icon);
 
+    private bool CanOpenFirewallFromTray =>
+        !IsDisposed && !Disposing && Enabled && _hologram == null && _firewallSession?.Active != true;
+
+    private ContextMenuStrip CreateFirewallTrayMenu()
+    {
+        var menu = new ContextMenuStrip();
+        var open = menu.Items.Add(FirewallText.Get("TrayOpen"), null, (_, _) =>
+        {
+            if (CanOpenFirewallFromTray) ShowFirewall();
+        });
+        menu.Items.Add(new ToolStripSeparator());
+        menu.Items.Add(FirewallText.Get("TrayExit"), null, (_, _) => ExitFirewallFromTray());
+        SynixMenuStyler.Apply(menu);
+        menu.Opening += (_, _) => open.Enabled = CanOpenFirewallFromTray;
+        return menu;
+    }
+
+    private void ExitFirewallFromTray()
+    {
+        if (IsDisposed || Disposing || _firewallSession?.Active == true) return;
+        // Keep the installed button available, but don't restart on a Settings refresh.
+        _firewallExited = true;
+        ReleaseFirewallMonitor();
+        SetFirewallStatus(FirewallText.Get("MonitorStopped"), "");
+    }
+
     private void CreateFirewallTray()
     {
         if (_firewallTray != null || _firewallButton?.Image is not Bitmap image) return;
@@ -64,11 +91,12 @@ public partial class MainGUI
             {
                 Icon = (Icon)Icon.FromHandle(handle).Clone(),
                 Text = FirewallText.Get("Title"),
+                ContextMenuStrip = CreateFirewallTrayMenu(),
                 Visible = true
             };
             _firewallTray.MouseClick += (_, e) =>
             {
-                if (e.Button == MouseButtons.Left && Enabled && _firewallSession?.Active != true)
+                if (e.Button == MouseButtons.Left && CanOpenFirewallFromTray)
                     ShowFirewall();
             };
         }
@@ -132,6 +160,8 @@ public partial class MainGUI
     {
         var button = _firewallButton;
         if (button == null || IsDisposed || Disposing || (open && _hologram != null)) return;
+        if (open) _firewallExited = false;
+        else if (_firewallExited) return;
         Task<IFirewallPlugin>? loading = null;
         try
         {
@@ -226,21 +256,29 @@ public partial class MainGUI
     {
         StopStandaloneWatch();
         _firewallLoading = null;
-        try { _firewallSession?.Dispose(); }
-        finally { _firewallInstance.Dispose(); }
+        var session = _firewallSession;
         _firewallSession = null;
-        if (_firewallTray != null)
+        try { session?.Dispose(); }
+        catch (Exception exception) { ApplicationLogService.WriteSuppressedException(exception); }
+        finally
         {
-            _firewallTray.Visible = false;
-            var icon = _firewallTray.Icon;
-            _firewallTray.Dispose();
-            _firewallTray = null;
-            icon?.Dispose();
+            _firewallInstance.Dispose();
+            if (_firewallTray != null)
+            {
+                _firewallTray.Visible = false;
+                var icon = _firewallTray.Icon;
+                var menu = _firewallTray.ContextMenuStrip;
+                _firewallTray.Dispose();
+                _firewallTray = null;
+                menu?.Dispose();
+                icon?.Dispose();
+            }
         }
     }
 
     private void DisposeFirewallMode()
     {
+        _firewallExited = false;
         ReleaseFirewallMonitor();
         if (_firewallButton == null) return;
         toolTip1.SetToolTip(_firewallButton, null);

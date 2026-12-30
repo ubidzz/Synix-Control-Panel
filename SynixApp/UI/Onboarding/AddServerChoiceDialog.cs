@@ -11,6 +11,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 	{
 		None,
 		CreateNew,
+		Minecraft,
 		ImportExisting,
 		BrowseCatalog
 	}
@@ -27,7 +28,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 			MinimizeBox = false;
 			MaximizeBox = false;
 			FormBorderStyle = FormBorderStyle.FixedDialog;
-			ClientSize = new Size(720, 430);
+			ClientSize = new Size(720, 524);
 			BackColor = SettingsPalette.Window;
 			ForeColor = SettingsPalette.PrimaryText;
 			Font = new Font("Segoe UI", 9.5F);
@@ -56,16 +57,23 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 				AddServerChoice.CreateNew,
 				true);
 			AddChoiceCard(
+				ServerManagement.MinecraftAddOnText.Get("CreateTitle"),
+				ServerManagement.MinecraftAddOnText.Get("CreateInfo"),
+				208,
+				ServerManagement.MinecraftAddOnText.Get("ChooseRuntime"),
+				AddServerChoice.Minecraft,
+				false);
+			AddChoiceCard(
 				LocalizationManager.Get("AddServer.Import.Title"),
 				LocalizationManager.Get("AddServer.Import.Description"),
-				208,
+				304,
 				LocalizationManager.Get("AddServer.Import.Button"),
 				AddServerChoice.ImportExisting,
 				false);
 			AddChoiceCard(
 				LocalizationManager.Get("AddServer.Catalog.Title"),
 				LocalizationManager.Get("AddServer.Catalog.Description"),
-				304,
+				400,
 				LocalizationManager.Get("AddServer.Catalog.Button"),
 				AddServerChoice.BrowseCatalog,
 				false);

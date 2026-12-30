@@ -11256,7 +11256,7 @@ Gushira ahabona imbere yo kubungabunga: {5}</value>
     <value>Gukoresha isi yatowe mu ntango ikurikira? Isi ya none iguma kuri disiki. Nuhitemwo gusa isi ihuye n'igisohokayandikiro, impinduro be n'amahinduka y'iyi serveri.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Kwinjiza uru rupapuro rw'ibanga rwizewe? Umupaki wa Modrinth urashobora gukuramo amadosiye yatanzwe mu masoko yemewe ya HTTPS. Mods n'ivyandikano vy'urukino birasohora kode iri muri serveri y'urukino. Imigero, hash, guhuza, n'ibipimo vya antivirus biriho ntibitanga icemezo c'umutekano. Nusuzume amahinduka yose imbere yo kuyashira mu ngiro.</value>
+    <value>Kwinjiza uru rupapuro rw'ibanga rwizewe? Umupaki wa Modrinth / CurseForge urashobora gukuramo amadosiye yatanzwe mu masoko yemewe ya HTTPS. Mods n'ivyandikano vy'urukino birasohora kode iri muri serveri y'urukino. Imigero, hash, guhuza, n'ibipimo vya antivirus biriho ntibitanga icemezo c'umutekano. Nusuzume amahinduka yose imbere yo kuyashira mu ngiro.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Amasheke asoma metadata atarinze kwinjiza kode ya mod. Uturimbi tw'indimburo, ukwisunga ibintu bimwe bimwe, hamwe na metadata zimwe zimwe zashizwe hamwe/zikiriho zisaba gusuzumwa n'umuntu. Ivyo bigeragezo ntibitanga icemeza c'uko ivyo bikoresho bihuye n'ubuhinga bwa none canke ko ata bubisha burimwo.</value>
@@ -11859,7 +11859,7 @@ Gufunga idirishya ryerekana ido n'ido canke iryerekana uburyo bwo gucungera ibin
 2. Hindura inyandiko y'ibikoresho vyo kuri serveri kugira ushobore kwerekana urutonde rw'ama karata, ibiharuro, n'amajambo y'ibanga.
 
 3. Inyandiko yemewe: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Nuhitemwo impinduro ya Minecraft imbere y'uko uhitamwo uburyo bwo guhanahana amakuru canke uburyo bwo guhanahana amakuru. Java na Bedrock ni ubwoko bw'abakozi butandukanye; Bedrock si imashini yo gupakira Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Nuhitemwo impinduro ya Minecraft imbere y'uko uhitamwo uburyo bwo guhanahana amakuru canke uburyo bwo guhanahana amakuru. Java na Bedrock ni ubwoko bw'abakozi butandukanye; Bedrock si imashini yo gupakira Java.
 
 Gushiraho SERVER
 1. Gushiraho inyandiko Minecraft hanyuma uhitemwo Java canke Bedrock.
@@ -11871,14 +11871,14 @@ Gushiraho SERVER
 7. Gira isubirwamwo ry'isi ikora imbere yo kwongerako ama mods.
 
 JAVA NA BEDROCK
-Amahitamwo ya Java arimwo Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur aho inyubako ziboneka. Koresha verisiyo n'amahitamwo yo kwubaka; Paper na Purpur bakoresha plugins, mu gihe Fabric, Forge na NeoForge bakoresha mods zabo zihuye. Synix ikura igihe c'uguhitamwo mu gisata cayo gisanzwe.
+Amahitamwo ya Java arimwo Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur aho inyubako ziboneka. Koresha verisiyo n'amahitamwo yo kwubaka; Paper na Purpur bakoresha plugins, mu gihe Fabric / Quilt, Forge na NeoForge bakoresha mods zabo zihuye. Synix ikura igihe c'uguhitamwo mu gisata cayo gisanzwe.
 
 Bedrock ikoresha pakete ya seriveri yihariye ya Bedrock kandi ntikoresha Java.
 
 NIWISUZUME
 Nuhitemwo igikoresho co gupakira gikenewe n'imashini yawe. Gereranya verisiyo ya Minecraft, uwupakira ibintu, ibikenewe, n'ibikenewe ku ruhande rw'umukiriya.
 
-Fabric, Forge, NeoForge, na plugin-server packages ntizishobora guhinduranya. Kurema agapapuro k'ama mods canke ama plugins ntibisigura gushiraho ico gikoresho canke ico gisata gisabwa. Browse Catalog si uburyo bwo gushiraho modpack canke ivyisunga.
+Fabric / Quilt, Forge, NeoForge, na plugin-server packages ntizishobora guhinduranya. Kurema agapapuro k'ama mods canke ama plugins ntibisigura gushiraho ico gikoresho canke ico gisata gisabwa. Browse Catalog si uburyo bwo gushiraho modpack canke ivyisunga.
 
 IBIKORWA
 Configure icungera server.properties hamwe n'ibikoresho bihanitse. Java kandi itanga uburyo bwa Spectator. Ibiciro vy'ubuhinga n'amabwirizwa biguma mu buryo Minecraft yiteze.
@@ -12106,19 +12106,19 @@ Mu gihe iyo ngorane ibandanije, niwandike ico wakoze, ikosa ry'ukuri, hamwe n'ag
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveur yihariye irema GameUserSettings.ini. Synix irazigama iyo dosiye ikorwa kandi igatunganya impagararo za seriveri zitangwa biciye mu mahitamwo yo gutanguza.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bisaba Metamod ihuye: Source na SourceMod yubaka kuri iyi seriveri. Ama plugins ya .smx yateguwe aja muri fortressforever/addons/sourcemod/plugins; impinduro zijanye, amakuru y'urukino n'inyongera bigumana amakarata ndangamakuru yazo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ibizamini vy'ubuhuza n'igitigiri c'abakinyi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Gushiraho canke guhinyanyura MODPACK ya SERVER
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Gushiraho canke guhinyanyura MODPACK ya SERVER
 1. Nimuze mugire isubiramwo rya seriveri yose maze muhagarike iyo seriveri. Koresha Synix ufise uburenganzira busanzwe bwa Windows.
 2. Gushiraho no gushiraho impapuro z'impapuro z'impapuro Minecraft, uwutwara ibintu n'uwutwara ibintu ubwa mbere.
-3. Muri Minecraft Control Center → Mods &amp; Plugins, hitamwo Import Server Pack. Hitamwo Modrinth .mrpack canke ZIP ya seriveri yuzuye irimwo mods/plugins n'amadosiye y'ibikoresho.
+3. Mods &amp; plugins → Kwinjiza/guhindura impapuro  ·  JAR / ZIP / MRPACK
 4. Ama mods y'amaserveri y'amahitamwo arirengagizwa kiretse habanje guharurwa ama mods y'amaserveri y'amahitamwo. Inyandiko z'abakiriya gusa Modrinth n'izirengagiza abakiriya ntizijanwa.
 5. Nusuzume ivyavuye mu gusuzuma, ibiharuro vya metadata, ibintu vyirengagijwe, n'amafayili yose yokwongerwa, agasubirizwa canke akurwaho. Wemeze gusa nimba isoko n'amahinduka bibereye.
 6. Uhejeje kwinjiza, nuce utangura ku ntoke, usome ico gisomwa, hanyuma ugerageze ikoranabuhanga rihuye n'iry'uwo ukoresha.
 
-Umudandaza w'ibidandazwa ntakorera ivyandikano vyo gutanguza bitangwa mu mugwi, gusubiriza isi, canke gusubiriza umuzi server.properties. Nimuvome impapuro zose z'umwanditsi mu gihe CurseForge ikoreshwa n'umukiriya irimwo gusa urutonde rw'ibikoresho vyo kuvoma. Kwimura ku giti cawe, ama hosts adashigikiwe, canke ivyimura bidashigikiwe bisaba ko umwanditsi ashigikira amadosiye ya seriveri; Synix ntiyirengagiza ibibujijwe n'abatanga serivisi.
+Umudandaza w'ibidandazwa ntakorera ivyandikano vyo gutanguza bitangwa mu mugwi, gusubiriza isi, canke gusubiriza umuzi server.properties. Nimuvome impapuro zose z'umwanditsi mu gihe CurseForge ikoreshwa n'umukiriya irimwo gusa urutonde rw'ibikoresho vyo kuvoma. Kwimura ku giti cawe, ama hosts adashigikiwe, canke ivyimura bidashigikiwe bisaba ko umwanditsi ashigikira amadosiye ya seriveri; Synix ntiyirengagiza ibibujijwe n'abatanga serivisi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth ibishirwa kuri internet birasuzumwa. Ametadata ya JAR ashigikiwe aragenzurwa kugira ngo haboneke uwupakira, ibirimwo umukiriya gusa, ID z'inyongera, hamwe n'ibimenyeshejwe ko bikurikirana ata JAR iriko irakorwa. Ibiharuro bitamenyekana hamwe n'ubwoko butandukanye bw'ibisomwa bisaba ko bisubirwamwo. Gusuzuma neza canke kutabona ibintu bivuguruzanya ntibitanga icemeza c'uko iyo moderi ata co itwaye canke ko idahuza n'izindi. Ivyandikano bitagira aho biherereye ntibikururwa mu gacerere.
 
-Kwongera kwinjiza icupa ry'amazina amwe birashobora gukuraho JARs zayo zari zaratunganijwe kera zitakiriho, ariko igihe gusa ayo madosiye agendana na hashes zabo zanditswe. JARs n'amadosiye y'isi idatunganijwe ntizikurwaho. Amadosiye y'ibikoresho yatanzwe n'akagwi gashasha arashobora gusubirira aya kera; imbere y'uko wemeza. Gumana izina rya dosiye ya ZIP ya seriveri igihe uriko uravugurura ako gakaye kugira ngo kamenyekane ko ari ako gakaye.
+ID y'inyongera  ·  1.0 → 1.1  ·  Gukuraho mod-1.0.jar  ·  Ongera mod-1.1.jar  ·  Gusubiza inyuma impinduka → Gusiba / kugarura impinduka
 
 UMUGAMBI W'ISI
 Koresha Isi kugira utange urutonde rw'isi zizwi. Import World ZIP ikora kopi y'isi imwe yo mu gisomwa gihuye n'ikindi mw isandugu nshasha ifise izina; Ntigisubiramwo isi iriho canke ngo gihindure hagati ya Java na Bedrock. Nuhitemwo isi yashizwe hamwe na Activate World kugira uhindure izina ry'urwego hamwe n'ibikoresho vy'isi ya Synix. Intango ikurikira iratwara isi yatowe. Guhindura nya mbuto biragira ico bikoze ku kuremwa kw'isi nshasha, ntibigira ico bikoze ku kibanza kiriho ubu.

@@ -1,0 +1,64 @@
+# Minecraft Control Center
+
+For an existing server, select it on the Synix dashboard and click **Minecraft panel**. For a new server, click **Add Server → Minecraft server → Choose server type**.
+
+## 1. Pick the server that fits your players
+
+![The Synix server picker groups nine choices by edition and type of add-on.](images/minecraft-server-types.png)
+
+| What you want | Choose | What to check |
+| --- | --- | --- |
+| Classic Java survival or creative play | Vanilla | World data packs are available from Java 1.13. |
+| A particular mod or modpack | Fabric, Quilt, Forge or NeoForge | Match the project's Minecraft version and loader. Some packs also specify an exact loader build. |
+| Java plugins | Paper or Purpur | Read the plugin's supported server and Minecraft versions. |
+| A server with parallel regions | Folia | Use plugins that [declare Folia support](https://docs.papermc.io/paper/dev/folia-support/). |
+| Players using Bedrock Edition | Bedrock | Choose Bedrock behavior and resource packs. |
+
+Set **Game Version** under **Server identity**. Check **Minecraft Runtime** for the loader build and required Java version. The new-server picker can suggest an earlier release when the latest one has no usable build. Check the displayed version against your pack before you save. Vanilla and Bedrock need no loader selection.
+
+Choose an install folder, finish the review and save. **Activity & Diagnostics** shows the loader, elapsed time and current step. If Synix asks to install a compatible Java runtime, review the prompt. If setup fails, check the last installer message before retrying.
+
+The Minecraft panel opens after a successful installation. You can add content before starting the server.
+
+## 2. Check the server
+
+![Pine Valley, an example Fabric server, showing the selected build, port, memory limit and controls.](images/minecraft-overview.png)
+
+- **Server setup** lets you change the game's settings. To change versions, back up the server, save the new version in setup and use **Install / update**.
+- **Settings & files** lets you edit `server.properties` and supported configuration files.
+- **Worlds** shows the active world. Check this before importing content that changes a world.
+- **Console** shows output as the server starts. **Connection details** shows players' connection information.
+
+## 3. Install content
+
+Stop the server before making server changes. For an existing world, make a full backup first. Run Synix as a standard Windows user for imports.
+
+![The Fabric content library with category tabs, file import, catalog search and version checks.](images/minecraft-content-library.png)
+
+1. Open **Add content** in the Minecraft panel. From the main dashboard, **Server Options → Mod & Plugin Manager** goes straight to the same content library. The categories follow your selected server type.
+2. Choose a category. **Browse Modrinth** loads projects for your Minecraft version and loader. Search by name or select a result and choose a matching release. The search box on the main library page filters files already installed.
+3. For local downloads, use **Choose files** or drop files on the list. You can select JARs and ZIPs containing add-on JARs together for one review and one undo. **Choose folder** reads JARs from that folder or its matching `mods` or `plugins` subfolder. Import complete modpacks and ZIPs with configuration files individually. Leave the archives zipped.
+4. Check the proposed paths, version changes and dependency warnings. For individual Modrinth mods and plugins you can include required dependencies. Optional server mods are a separate choice for packs.
+5. Apply the changes, then start the server and check **Console**. Some mods also require players to install matching client files.
+
+| Content | Where it goes |
+| --- | --- |
+| Mod or plugin JAR | The selected loader's `mods` or `plugins` folder. Select a JAR and click **Disable** or **Enable** to change whether it loads. |
+| Modrinth `.mrpack` or supported server ZIP | Server files are reviewed together. The library shows the installed mods individually. For a CurseForge manifest that requires restricted downloads, use the author's server ZIP when available. |
+| Java data pack ZIP | The active world's `datapacks` folder. The ZIP needs `pack.mcmeta` and a `data` directory at its root. |
+| Bedrock `.mcpack`, `.mcaddon` or ZIP | Synix registers behavior and resource packs with the active world. Check the dependencies and supported game versions supplied by the author. |
+| Java shader ZIP | Select **Choose profile** and pick the player's `.minecraft` or launcher instance folder on this PC. Activate the pack in a compatible client such as Iris. Each player chooses their own shaders. |
+| Java resource pack ZIP | Install it for this player or offer it on join. For server sharing, use a direct public HTTPS link to the exact ZIP. Synix can use the link from Modrinth. Requiring players to accept is optional. |
+
+### If the category you want is missing
+
+- For a Java mod, match the loader named by the author. For example, select Minecraft **1.21.1** and **NeoForge** for a mod marked “NeoForge 1.21.1”. A Fabric download for the same Minecraft release may require different software.
+- For a plugin, choose a supported plugin server. Existing profiles identified as Spigot, Bukkit or Sponge also get plugin folders and catalog filters. Those three profiles are for existing installations.
+- Vanilla supports data packs on compatible releases. Bedrock uses its own add-ons. Shaders run on each player's PC.
+- If a project appears without a matching file, check the release and loader together. A project may list both while supporting them in different downloads.
+
+## 4. Fix a startup problem
+
+1. Open **Diagnostics** and **Console**. For mods or plugins, select **Check versions** in the library. Check for a missing dependency, a duplicate ID, a client-only mod or the wrong loader.
+2. Stop the server. Disable the newly added JAR or open **Change recovery** to review and undo the server file changes. Synix checks for edits made since the import.
+3. Use **Backups** to restore a complete world if it changed after startup. Server recovery does not touch a player's local shader or resource pack files.

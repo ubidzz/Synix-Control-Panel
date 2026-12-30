@@ -11280,7 +11280,7 @@ Atnaujinimas prieš techninę priežiūrą: {5}</value>
     <value>Naudoti pasirinktą pasaulį kitame starte? Dabartinis pasaulis lieka diske. Pasirinkite tik pasaulį, suderinamą su šio serverio leidimu, versija ir modais.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importuoti šį patikimą serverio paketą? Modrinth paketas gali atsisiųsti nurodytus failus iš patvirtintų HTTPS šaltinių. Modifikacijos ir žaidimo scenarijai paleisti kodą žaidimo serverio viduje. Išdėstymas, maiša, suderinamumas ir galimi antivirusiniai patikrinimai nėra saugos garantija. Peržiūrėkite visus pakeitimus prieš juos pritaikydami.</value>
+    <value>Importuoti šį patikimą serverio paketą? Modrinth / CurseForge paketas gali atsisiųsti nurodytus failus iš patvirtintų HTTPS šaltinių. Modifikacijos ir žaidimo scenarijai paleisti kodą žaidimo serverio viduje. Išdėstymas, maiša, suderinamumas ir galimi antivirusiniai patikrinimai nėra saugos garantija. Peržiūrėkite visus pakeitimus prieš juos pritaikydami.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Patikrina metaduomenų nuskaitymą neįkeliant mod kodo. Sudėtingų versijų diapazonai, sąlyginės priklausomybės ir kai kurie susietieji/legatyviniai metaduomenys reikalauja rankinio peržiūrėjimo. Šie patikrinimai negarantuoja suderinamumo ar kenkėjiškų programų nebuvimo.</value>
@@ -12293,7 +12293,7 @@ Detalės uždarymas ar resursų monitoriaus langas nesustabdo žaidimo. Naudokit
 
 3. Oficiali dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
     <value>Pasirinkite Minecraft leidimą prieš pasirinkdami modus arba ryšio nustatymus. Java ir Bedrock yra atskiri serverių tipai; Bedrock nėra Java krautuvas.
 
 NUSTATYKITE SERVERĮ
@@ -12306,14 +12306,14 @@ NUSTATYKITE SERVERĮ
 7. Prieš pridėdami modų, sukurkite atsarginę darbo pasaulio kopiją.
 
 JAVA IR BEDROCK
-Java pasirinkimai yra Vanilla, Fabric, Forge, NeoForge, Paper ir Purpur, kur yra statomi. Naudokite versiją ir kurti selektorių; Paper ir Purpur naudoti įskiepius, o Fabric, Forge ir NeoForge naudoti jų atitikimo modai. Synix atsisiunčia pasirinktą vykdymo laiką iš savo oficialaus teikėjo.
+Java pasirinkimai yra Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ir Purpur, kur yra statomi. Naudokite versiją ir kurti selektorių; Paper ir Purpur naudoti įskiepius, o Fabric / Quilt, Forge ir NeoForge naudoti jų atitikimo modai. Synix atsisiunčia pasirinktą vykdymo laiką iš savo oficialaus teikėjo.
 
 Bedrock naudoja oficialų Bedrock Dedikuotų serverių paketą ir nenaudoja Java.
 
 SUDERINKITE MODIFIKACIJAS
 Pasirinkite savo modų reikalaujamą krautuvą. Atitinka Minecraft versiją, krautuvą, priklausomybes ir bet kokius kliento pusės reikalavimus.
 
-Fabric, Forge, NeoForge ir plugin-server paketai nėra pakeičiami. Modų arba įskiepių aplanko kūrimas neįdiegia reikiamo įkėlimo arba serverio sistemos. Naršyti katalogą nėra automatinis modpack arba priklausomybių diegimas.
+Fabric / Quilt, Forge, NeoForge ir plugin-server paketai nėra pakeičiami. Modų arba įskiepių aplanko kūrimas neįdiegia reikiamo įkėlimo arba serverio sistemos. Naršyti katalogą nėra automatinis modpack arba priklausomybių diegimas.
 
 KONFIGŪRACIJA
 Konfigūruoti valdo server.properties ir konkretaus leidimo parametrus. Java taip pat siūlo Spectator režimą. Techninės reikšmės ir komandos išlaiko formą, kurios tikisi Minecraft.
@@ -12662,20 +12662,20 @@ Jei problema išlieka, įrašykite veiksmą, tikslią klaidą ir trumpą redaguo
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Ryšio testai ir žaidėjų skaičius</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.038F77202928E0B63633" xml:space="preserve">
     <value>SERVERIO MODIFIKACIJŲ PAKETO DIEGIMAS ARBA ATNAUJINIMAS
 1. Padarykite viso serverio atsarginę kopiją ir sustabdykite serverį. Naudokite Synix su įprastais Windows leidimais.
 2. Pirmiausia nustatykite ir pritaikykite tikslią pakuotės Minecraft versiją, krautuvą ir krautuvo konstrukciją.
-3. Minecraft valdymo centras → Modifikacijos ir įskiepių, pasirinkite Importuoti serverio paketą. Pasirinkite Modrinth .mrpack arba pilną serverį ZIP, kuriame yra faktiniai modai/plugins ir konfigūracijos failai.
+3. Modifikacijos ir papildiniai → Importuoti arba atnaujinti paketą  ·  JAR / ZIP / MRPACK
 4. Pasirinktiniai serverio modai praleidžiami, nebent pasirenkami Įtraukti pasirinktiniai serverio modai. Tik klientas Modrinth įrašai ir kliento nepaisymai nėra importuojami.
 5. Peržiūrėkite nuskaitymo rezultatą, metaduomenų patikrinimus, praleistą turinį ir kiekvieną failą, kurį reikia pridėti, pakeisti arba pašalinti. Patvirtinkite tik tada, jei šaltinis ir pakeitimai yra tinkami.
 6. Pradėkite rankiniu būdu po įdiegimo, perskaitykite konsolę ir išbandykite atitinkantį kliento ryšį.
 
-Importavimo priemonė nepaleidžia pakete pateiktų paleidimo scenarijų, nekeičia pasaulių ir neperrašo šakninio aplanko failo server.properties. Jei CurseForge kliento eksportas apima tik atsisiuntimo manifestą, atsisiųskite visą autoriaus serverio paketą. Privatiems atsisiuntimams, nepalaikomiems serveriams ar įkėlikliams reikia autoriaus palaikomų serverio failų; Synix neapeina paslaugos teikėjo apribojimų.
+Importavimo priemonė nepaleidžia pakete pateiktų paleidimo scenarijų, nekeičia pasaulių ir neperrašo šakninio aplanko failo server.properties. Jei CurseForge kliento eksportas apima tik atsisiuntimo manifestą, atsisiųskite visą autoriaus serverio paketą. Privatiems atsisiuntimams, nepalaikomiems serveriams ar įkėlikliams reikia autoriaus palaikomų serverio failų; Synix neapeina paslaugos teikėjo apribojimų.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth atsisiuntimai yra hash-checked. Palaikomi JAR metaduomenys yra tikrinami dėl krautuvo, tik kliento turinio, dublikatų ID ir deklaruotų priklausomybių, neleidžiant JAR. Nežinomus metaduomenis ir sudėtingų versijų diapazonus reikia peržiūrėti. Švarus skenavimas ar nustatytų konfliktų nebuvimas negarantuoja, kad modas yra saugus ar suderinamas. Trūkstamos priklausomybės neatsisiunčiamos tyliai.
 
-Reimportuojant tą patį pavadintą paketą galima pašalinti anksčiau valdytus JAR, kurių nebėra, bet tik tada, kai šie failai vis dar atitinka jų įrašytus maišus. Nevaldomi JAR ir pasaulio failai nėra pašalinami. Naujo paketo pateikti konfigūracijos failai gali pakeisti senesnius; prieš patvirtindami, peržiūra juos rodo. Atnaujinant šį paketą, laikykite tą patį serverio-ZIP failo pavadinimą, kad jis būtų atpažįstamas kaip tas pats paketas.
+Priedas ID  ·  1.0 → 1.1  ·  Pašalinti mod-1.0.jar  ·  Pridėti mod-1.1.jar  ·  Pakeitimų atkūrimas → Atšaukti / atkurti pakeitimą
 
 PASAULIŲ VALDYMAS
 Atverkite Pasauliai, kad peržiūrėtumėte atpažintus pasaulius. Importuoti pasaulio ZIP nukopijuoja vieną atitinkamo leidimo pasaulį į naują pavadintą aplanką; esamas pasaulis neperrašomas ir Java nepaverčiama į Bedrock ar atvirkščiai. Pasirinkite įdiegtą pasaulį ir Aktyvinti pasaulį, kad kartu pakeistumėte level-name bei Synix pasaulio nustatymą. Kitą kartą paleidus įkeliamas pasirinktas pasaulis. Pradinės reikšmės keitimas veikia naujo pasaulio generavimą, o ne esamą vietovę.

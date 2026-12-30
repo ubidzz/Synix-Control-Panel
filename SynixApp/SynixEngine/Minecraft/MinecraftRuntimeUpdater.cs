@@ -34,7 +34,7 @@ internal static class MinecraftRuntimeUpdater
 		MinecraftInstalledRuntime runtime = JsonSerializer.Deserialize<MinecraftInstalledRuntime>(File.ReadAllText(path))
 			?? throw MinecraftContentTransactions.Error("Runtime");
 		if (runtime.Edition is not ("Java" or "Bedrock") || string.IsNullOrWhiteSpace(runtime.Version) ||
-			runtime.Version.Length > 100 || runtime.Loader is not ("Vanilla" or "Fabric" or "Forge" or "NeoForge" or "Paper" or "Purpur") ||
+			runtime.Version.Length > 100 || !MinecraftMetadataService.JavaLoaders.Contains(runtime.Loader) ||
 			runtime.Build == null || runtime.Build.Length > 100 || runtime.Java is < 0 or > 100)
 			throw MinecraftContentTransactions.Error("Runtime");
 		return runtime;
@@ -55,7 +55,7 @@ internal static class MinecraftRuntimeUpdater
 			throw new InvalidOperationException(LocalizationManager.Get("ModManager.Error.ElevatedProcess"));
 		MinecraftInstalledRuntime before = MinecraftInstalledRuntime.Capture(server);
 		MinecraftInstalledRuntime? previousInstalled = ReadInstalled(server);
-		using MinecraftStaging staging = new();
+		await using MinecraftStaging staging = new();
 		string installation = ModPathSafety.Resolve(staging.Root, "runtime");
 		GameServer draft = new()
 		{
@@ -66,25 +66,34 @@ internal static class MinecraftRuntimeUpdater
 			Status = StatusManager.GetStatus(ServerState.Stopped)
 		};
 		// Only official runtime installers are invoked. No server or pack-supplied launcher is started.
-		int result = await Task.Run(() => ServerInstaller.Install(draft, GameDatabase.GetGame("Minecraft")!,
-			message => progress?.Report(message))).ConfigureAwait(true);
+		int result = await ServerInstaller.InstallAsync(draft, GameDatabase.GetGame("Minecraft")!,
+			message => progress?.Report(message));
 		if (result != 0) throw MinecraftContentTransactions.Error("Runtime");
-		ModPathSafety.EnsureTreeHasNoLinks(installation);
-		foreach (string file in Directory.EnumerateFiles(installation, "*", SearchOption.AllDirectories))
+		MinecraftChangeReceipt receipt = await Task.Run(() =>
 		{
-			string relative = Path.GetRelativePath(installation, file).Replace('\\', '/');
-			if (relative is "server.properties" or "allowlist.json" or "permissions.json" or "eula.txt") continue;
-			using FileStream input = File.OpenRead(file);
-			staging.Add(relative, input, input.Length);
-		}
-		MinecraftChangeReceipt receipt = await Task.Run(() => MinecraftContentTransactions.Apply(server,
-			$"{draft.MinecraftLoader} {draft.GameVersion} / {draft.MinecraftLoaderVersion}", "runtime", staging.Changes(server),
-			previousRuntime: previousInstalled));
+			ModPathSafety.EnsureTreeHasNoLinks(installation);
+			foreach (string file in Directory.EnumerateFiles(installation, "*", SearchOption.AllDirectories))
+			{
+				string relative = Path.GetRelativePath(installation, file).Replace('\\', '/');
+				if (relative is "server.properties" or "allowlist.json" or "permissions.json" or "eula.txt") continue;
+				using FileStream input = File.OpenRead(file);
+				staging.Add(relative, input, input.Length);
+			}
+			if (before != MinecraftInstalledRuntime.Capture(server)) throw MinecraftContentTransactions.Error("RuntimeMismatch");
+			return MinecraftContentTransactions.Apply(server,
+				$"{draft.MinecraftLoader} {draft.GameVersion} / {draft.MinecraftLoaderVersion}", "runtime", staging.Changes(server),
+				previousRuntime: previousInstalled);
+		});
 		try
 		{
 			MinecraftInstalledRuntime.Capture(draft).Apply(server);
 			if (!persist()) throw MinecraftContentTransactions.Error("SaveEntry");
 		}
-		catch { before.Apply(server); MinecraftContentTransactions.Undo(server, receipt.Id, rollback: true); throw; }
+		catch
+		{
+			before.Apply(server);
+			await Task.Run(() => MinecraftContentTransactions.Undo(server, receipt.Id, rollback: true));
+			throw;
+		}
 	}
 }

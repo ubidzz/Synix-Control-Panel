@@ -2039,7 +2039,7 @@ Menutup jendela rincian atau jendela monitor sumber daya tidak menghentikan perm
 2. Sunting skrip pengaturan server untuk mendefinisikan daftar pemilihan peta, ticker, dan sandi.
 
 3. Dokumen resmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
 
 atur server
 1. Buat entri Minecraft dan pilih Java atau Bedrock.
@@ -2051,14 +2051,14 @@ atur server
 7. Back up dunia kerja sebelum menambahkan mod.
 
 JAVA DAN BEDROCK
-Pilihan Java termasuk Vanilla, Fabric, Forge, NeoForge, Paper, dan Purpur di mana build tersedia. Gunakan pemilih versi dan build; Paper dan Purpur menggunakan plugin, sementara Fabric, Forge, dan NeoForge menggunakan mod yang sesuai. Synix mengunduh runtime yang dipilih dari penyedia resminya.
+Pilihan Java termasuk Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, dan Purpur di mana build tersedia. Gunakan pemilih versi dan build; Paper dan Purpur menggunakan plugin, sementara Fabric / Quilt, Forge, dan NeoForge menggunakan mod yang sesuai. Synix mengunduh runtime yang dipilih dari penyedia resminya.
 
 Bedrock menggunakan paket Bedrock Dedicated Server resmi dan tidak menggunakan Java.
 
 sesuaikan mod
 Pilih loader yang dibutuhkan oleh mod Anda. Sesuai dengan versi Minecraft, loader, dependensi, dan semua persyaratan sisi klien.
 
-Fabric, Forge, NeoForge, dan paket plugin-server tidak dapat ditukar. Membuat folder mods atau plugin tidak menginstal loader atau server framework yang diperlukan. Jelajahi katalog bukan modpack atau instalasi dependensi otomatis.
+Fabric / Quilt, Forge, NeoForge, dan paket plugin-server tidak dapat ditukar. Membuat folder mods atau plugin tidak menginstal loader atau server framework yang diperlukan. Jelajahi katalog bukan modpack atau instalasi dependensi otomatis.
 
 KONFIGURASI
 Konfigurasi mengelola server.properties dan pengaturan khusus edisi. Java juga menawarkan mode Spectator. Nilai teknis dan perintah menjaga bentuk Minecraft diharapkan.
@@ -2286,19 +2286,19 @@ Jika masalah tetap ada, rekam aksi, kesalahan yang tepat, dan catatan log yang d
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server khusus menciptakan GameUserSettings.ini. Synix mempertahankan file yang dihasilkan dan mengelola pengaturan server yang disediakan melalui pilihan peluncuran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Memerlukan kompatibel Metamod:Source dan SourceMod build untuk versi server ini. Plugin.smx yang dikompilasi masuk ke fortressforever/addons/sourcemod/plugins; terjemahan yang disertakan, gamedata dan ekstensi mempertahankan folder dokumentasi mereka.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tes Sambungan dan Penghitungan Pemain</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTAL atau UPDATE SERVER MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTAL atau UPDATE SERVER MODPACK
 1. Buat backup server penuh dan hentikan server. Gunakan Synix dengan izin normal Windows.
 2. Tetapkan dan terapkan paket versi Minecraft yang tepat, loader, dan loader build pertama.
-3. Di Pusat kontrol Minecraft → Mods &amp; Plugins, pilih Import Server Pack. Pilih Modrinth.mrpack atau server lengkap ZIP yang berisi mod/plugin dan berkas konfigurasi.
+3. Mod dan plugin → Impor / perbarui paket  ·  JAR / ZIP / MRPACK
 4. Mod server opsional dilewatkan kecuali Termasuk mod server opsional telah dipilih. Klien-hanya Modrinth masukan dan override klien tidak diimpor.
 5. Tinjau hasil scan, periksa metadata, konten yang dilewatkan, dan setiap berkas yang akan ditambahkan, diganti, atau dihapus. Konfirmasi hanya jika sumber dan perubahannya sesuai.
 6. Mulai secara manual setelah pemasangan, baca konsol, dan uji sambungan klien yang cocok.
 
-Importer tidak menjalankan skrip peluncuran yang disediakan paket, menggantikan dunia, atau menulis ulang root server.properties. Muat turun paket server lengkap penulis jika ekspor klien CurseForge hanya berisi manifesto unduhan. Unduh pribadi, host yang tidak didukung, atau loaders yang tidak didukung membutuhkan file server yang didukung oleh penulis; Synix tidak melewati pembatasan penyedia.
+Importer tidak menjalankan skrip peluncuran yang disediakan paket, menggantikan dunia, atau menulis ulang root server.properties. Muat turun paket server lengkap penulis jika ekspor klien CurseForge hanya berisi manifesto unduhan. Unduh pribadi, host yang tidak didukung, atau loaders yang tidak didukung membutuhkan file server yang didukung oleh penulis; Synix tidak melewati pembatasan penyedia.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth download telah dicek hashnya. Metadata JAR yang didukung diperiksa untuk loader, konten klien-hanya, ID duplikat, dan dependensi yang dinyatakan tanpa menjalankan JAR. Metadata yang tidak diketahui dan rentang versi kompleks memerlukan tinjauan. Sebuah scan bersih atau kurangnya konflik yang diidentifikasi tidak menjamin mod adalah aman atau kompatibel. Dependensi yang hilang tidak diunduh secara diam-diam.
 
-Mengimpor ulang paket dengan nama yang sama dapat menghilangkan JAR yang sebelumnya dikelola yang tidak lagi ada, tetapi hanya ketika berkas-berkas itu masih cocok dengan hash yang mereka rekam. JAR dan berkas dunia yang tidak dikelola tidak dihilangkan. Berkas konfigurasi yang disediakan oleh paket baru dapat menggantikan yang lebih tua; pratinjau menunjukkannya sebelum Anda mengkonfirmasi. Pertahankan nama berkas server-ZIP yang sama saat memperbarui paket tersebut sehingga diakui sebagai paket yang sama.
+ID add-on  ·  1.0 → 1.1  ·  Hapus mod-1.0.jar  ·  Tambah mod-1.1.jar  ·  Pemulihan perubahan → Urungkan / pulihkan perubahan
 
 Manajemen Dunia
 Gunakan Dunia untuk daftar dunia yang diakui. Import World ZIP menyalin satu edisi-cocok dunia ke dalam folder bernama baru; itu tidak menulis ulang dunia yang ada atau mengkonversi antara Java dan Bedrock. Pilih dunia yang terpasang dan Aktifkan Dunia untuk mengubah nama level dan pengaturan dunia Synix bersama-sama. Pembukaan berikutnya memuat dunia yang dipilih. Mengubah benih mempengaruhi generasi dari dunia baru, bukan tanah yang ada.
@@ -5765,7 +5765,7 @@ Pemain: {4} • Port permainan: {5} • Query / IPv6 port: {6}
 Dunia: {7}
 Nama yang diiklankan / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft server pack (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Impor paket server dipercaya ini? Paket Modrinth dapat mengunduh berkas referensi dari sumber HTTPS yang disetujui. Mods dan skrip permainan menjalankan kode di dalam server permainan. Layout, hash, kompatibilitas, dan periksa antivirus yang tersedia bukanlah jaminan keamanan. Tinjau semua perubahan sebelum menerapkannya.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Impor paket server dipercaya ini? Paket Modrinth / CurseForge dapat mengunduh berkas referensi dari sumber HTTPS yang disetujui. Mods dan skrip permainan menjalankan kode di dalam server permainan. Layout, hash, kompatibilitas, dan periksa antivirus yang tersedia bukanlah jaminan keamanan. Tinjau semua perubahan sebelum menerapkannya.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Segarkan untuk melihat nama online dan daftar akses yang disimpan. Pilih atau ketik nama pemain, lalu periksa aksinya. Perintah memerlukan server yang berjalan dan koneksi konsol yang bekerja. Bedrock tidak mendukung perintah ban Java.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Periksa sebelum mengajukan: {0} baru • {1} diganti • {2} dihapus. Berkas sebelumnya dipelihara untuk pemulihan. Tidak ada server yang dimulai.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Siap. Tidak ada server yang dimulai secara otomatis.</value></data>

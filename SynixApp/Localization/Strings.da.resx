@@ -666,7 +666,7 @@ Lukning af et detaljer eller ressource-monitor vindue stopper ikke spillet. Brug
 2. Rediger scriptet til serverindstillinger for at definere kortvalgslister, tickers og adgangskoder.
 
 3. Officiel dokumentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Vælg Minecraft-udgaven, før du vælger mods eller forbindelsesindstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-indlæser.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Vælg Minecraft-udgaven, før du vælger mods eller forbindelsesindstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-indlæser.
 
 Opsætning af serveren
 1. Opret en Minecraft-post, og vælg Java eller Bedrock.
@@ -678,14 +678,14 @@ Opsætning af serveren
 7. Sikkerhedskopier arbejdsverdenen, før du tilføjer mods.
 
 Java og Bedrock
-Java valg omfatter Vanilla, Fabric, Forge, NeoForge, Paper og Purpur hvor builds er tilgængelige. Brug version og bygge vælgere; Paper og Purpur bruger plugins, mens Fabric, Forge og NeoForge bruger deres matchende mods. Synix henter den valgte runtime fra den officielle udbyder.
+Java valg omfatter Vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur hvor builds er tilgængelige. Brug version og bygge vælgere; Paper og Purpur bruger plugins, mens Fabric / Quilt, Forge og NeoForge bruger deres matchende mods. Synix henter den valgte runtime fra den officielle udbyder.
 
 Bedrock bruger den officielle Bedrock Dedicated Server-pakke og bruger ikke Java.
 
 Match moderne
 Vælg den loader, der kræves af dine mods. Match Minecraft version, loader, afhængigheder og eventuelle klient-side krav.
 
-Fabric, Forge, NeoForge og plugin-server-pakker er ikke udskiftelige. Oprettelse af en mods eller plugins mappe installerer ikke den nødvendige loader eller server framework. Gennemse Katalog er ikke automatisk modpack eller afhængighed installation.
+Fabric / Quilt, Forge, NeoForge og plugin-server-pakker er ikke udskiftelige. Oprettelse af en mods eller plugins mappe installerer ikke den nødvendige loader eller server framework. Gennemse Katalog er ikke automatisk modpack eller afhængighed installation.
 
 KONFIGURATION
 Konfigurér administrerer server.properties og udgavespecifikke indstillinger. Java tilbyder også Spectator mode. Tekniske værdier og kommandoer holder formen Minecraft forventer.
@@ -913,19 +913,19 @@ Hvis problemet fortsætter, skal du notere handlingen, den nøjagtige fejl og et
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Den dedikerede server opretter GameUserSettings.ini. Synix bevarer den genererede fil og administrerer de serverindstillinger, der leveres via startindstillinger.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kræver en kompatibel Metamod:Source og SourceMod build til denne serverversion. Kompilerede.smx plugins går i fortressforever/addons/sourcemod/plugins; ledsagende oversættelser, spildata og udvidelser bevarer deres dokumenterede mapper.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Forbindelsestest og spillertællinger</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installere eller opdatere en server modpack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installere eller opdatere en server modpack
 1. Lav en sikkerhedskopi af hele serveren, og stop serveren. Brug Synix med normale Windows tilladelser.
 2. Indstil og anvend pakkens nøjagtige Minecraft-version, loader og loader build først.
-3. I Minecraft Kontrolcenter → Mods &amp; Plugins, skal du vælge Import Server Pack. Vælg en Modrinth.mrpack eller en komplet server ZIP indeholdende faktiske mods / plugins og konfigurationsfiler.
+3. Mods &amp; plugins → Import / opdatering pakke  ·  JAR / ZIP / MRPACK
 4. Valgfri servermods springes over, medmindre Inkluder valgfri server mods er valgt. Kun klientposter Modrinth og klienttilsidesættelser importeres ikke.
 5. Gennemgå scanningsresultatet, metadatakontroller, springet over indhold og hver fil, der skal tilføjes, erstattes eller fjernes. Bekræft kun, hvis kilden og ændringerne er passende.
 6. Start manuelt efter installationen, læs konsollen, og test en matchende klientforbindelse.
 
-Importøren kører ikke pakkeleverede startscripts, erstatter verdener eller overskriver rod server.properties. Hent forfatterens fulde serverpakke, hvis en CurseForge klienteksport kun indeholder et overførselsmanifest. Private downloads, ikke-understøttede værter eller ikke-understøttede indlæsere kræver forfatterens understøttede serverfiler; Synix omgår ikke udbyderbegrænsninger.
+Importøren kører ikke pakkeleverede startscripts, erstatter verdener eller overskriver rod server.properties. Hent forfatterens fulde serverpakke, hvis en CurseForge klienteksport kun indeholder et overførselsmanifest. Private downloads, ikke-understøttede værter eller ikke-understøttede indlæsere kræver forfatterens understøttede serverfiler; Synix omgår ikke udbyderbegrænsninger.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads er hash-tjekket. Understøttede JAR-metadata inspiceres for loader, klient-kun indhold, dublerede id&apos;er og erklærede afhængigheder uden at køre JAR. Ukendte metadata og komplekse versionsområder kræver gennemgang. En ren scanning eller mangel på identificerede konflikter garanterer ikke, at en modifikation er sikker eller kompatibel. Manglende afhængigheder downloades ikke lydløst.
 
-Genimportering af den samme navngivne pakke kan fjerne dens tidligere administrerede JAR&apos;er, der ikke længere er til stede, men kun når disse filer stadig svarer til deres registrerede hashes. Uadministrerede JAR&apos;er og verdensfiler fjernes ikke. Konfigurationsfiler, der leveres af den nye pakke, kan erstatte ældre filer; forhåndsvisningen viser dem, før du bekræfter. Behold det samme server-ZIP-filnavn, når du opdaterer den pakke, så den genkendes som den samme pakke.
+Tilføjelses-ID  ·  1.0 → 1.1  ·  Fjern mod-1.0.jar  ·  Tilføj mod-1.1.jar  ·  Ændring af gendannelse → Fortryd / gendan ændring
 
 Verdensledelse og ledelse
 Brug Verdener til at liste genkendte verdener. Import World ZIP kopierer en matchende udgave verden til en ny navngivet mappe; det overskriver ikke en eksisterende verden eller konvertere mellem Java og Bedrock. Vælg en installeret verden og Aktivér verden for at ændre niveau-navn og Synix&apos;s verdensindstilling sammen. Den næste start indlæser den valgte verden. Ændring af frøet påvirker skabelsen af en ny verden, ikke eksisterende terræn.
@@ -4478,7 +4478,7 @@ Spillere: {4} • Spilport: {5} • Forespørgsel / IPv6 port: {6}
 World: {7}
 Annonceret navn / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft serverpakke (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importere denne pålidelige serverpakke? En Modrinth pakke kan hente refererede filer fra godkendte HTTPS kilder. Mods og spilscripts kører kode inde i spilserveren. Layout, hash, kompatibilitet og tilgængelige antiviruskontroller er ikke en sikkerhedsgaranti. Gennemgå alle ændringer, før du anvender dem.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importere denne pålidelige serverpakke? En Modrinth / CurseForge pakke kan hente refererede filer fra godkendte HTTPS kilder. Mods og spilscripts kører kode inde i spilserveren. Layout, hash, kompatibilitet og tilgængelige antiviruskontroller er ikke en sikkerhedsgaranti. Gennemgå alle ændringer, før du anvender dem.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>Procesressourcer</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>Spillernavn</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Tilladt liste: tilføj</value></data>

@@ -249,6 +249,13 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				template = $"-Xmx{ramToUse}M -Xms{ramToUse}M";
 			}
 
+			else if (MinecraftControlProfile.IsJava(server) &&
+				MinecraftMetadataService.NeedsFullInstaller(minecraftLoader, server.MinecraftLoaderVersion))
+			{
+				string jar = MinecraftLoaderInstaller.Launcher(minecraftLoader);
+				template = $"-Xmx{ramToUse}M -Xms{ramToUse}M -jar {jar} nogui";
+			}
+
 			bool nativeArguments = !commandScript && !forBatchFile;
 			if (nativeArguments)
 			{

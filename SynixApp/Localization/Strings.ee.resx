@@ -11256,7 +11256,7 @@ Nyanyui do ŋgɔ na beléle: {5}</value>
     <value>Ðe nàzã xexe si nètia la le gɔmedzedzea me? Xexea si me míele fifia la nɔa te ɖe nuŋɔŋlɔdzesi dzi. Ti xexe si sɔ kple server sia ƒe tata, version, kple mods dzi ko.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ðe nàtsɔ dɔwɔɖui xɔasi sia vɛ? Modrinth afi aɖe ate ŋu atrɔ asi le nyatakakadzraɖoƒe siwo ŋu woƒo nu tsoe la ŋu tso HTTPS mɔ̃wo dzi. Mods kple game scriptwo wɔa ɖoɖowɔɖi le game server la me. Menye ɖoɖowɔɖi, hash, ɖekawɔwɔ, kple dɔlékuiŋusẽkpɔɖeamedzi siwo li la dzie woate ŋu ato akpɔ dedienɔnɔ ta o. Bu tɔtrɔ ɖe sia ɖe ŋu kpɔ hafi nàtsɔ wo awɔ dɔe.</value>
+    <value>Ðe nàtsɔ dɔwɔɖui xɔasi sia vɛ? Modrinth / CurseForge afi aɖe ate ŋu atrɔ asi le nyatakakadzraɖoƒe siwo ŋu woƒo nu tsoe la ŋu tso HTTPS mɔ̃wo dzi. Mods kple game scriptwo wɔa ɖoɖowɔɖi le game server la me. Menye ɖoɖowɔɖi, hash, ɖekawɔwɔ, kple dɔlékuiŋusẽkpɔɖeamedzi siwo li la dzie woate ŋu ato akpɔ dedienɔnɔ ta o. Bu tɔtrɔ ɖe sia ɖe ŋu kpɔ hafi nàtsɔ wo awɔ dɔe.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ŋutitotoŋkekenyui le metadata me o. Ŋutitotoŋkekenyuia ƒe akpa gãtɔ, konditional dependencies, kple ame aɖewo ƒe metadata ate ŋu ahiã be woatrɔ asi le wo ŋu. Nu sia nu si míekpɔna la meɖea mɔ be woaɖoe kplikpaa be yewoawɔ ɖeka alo be mavɔmavɔmavɔmavɔwo maganɔ anyi o.</value>
@@ -11859,7 +11859,7 @@ Ne ètsyɔ nyatakakawo alo nuŋɔŋlɔdzesiwo dzi kpɔlawo ƒe aɖabaƒoƒo la, 
 2. Wɔ asitelefonŋusẽfianu ƒe ɖoɖowɔɖi ŋɔŋlɔa dzi be nàɖe anyigbatatawo, dzesiwo kple nyagbɔgblɔwo me.
 
 3. Dɔwɔgbalẽvi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Tia Minecraft ƒe tata hafi nàtia mod alo nu siwo nèɖo be wòade ha kplii la. Java kple Bedrock nye server ƒomevi vovovoawo; Bedrock menye Java agbaɖodzinu o.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Tia Minecraft ƒe tata hafi nàtia mod alo nu siwo nèɖo be wòade ha kplii la. Java kple Bedrock nye server ƒomevi vovovoawo; Bedrock menye Java agbaɖodzinu o.
 
 Ɖoe Ɖe Amewo Ɖoe Ɖe Amewo
 1. Wɔ Minecraft ƒe nuŋlɔɖia eye nàtia Java alo Bedrock.
@@ -11871,14 +11871,14 @@ Ne ètsyɔ nyatakakawo alo nuŋɔŋlɔdzesiwo dzi kpɔlawo ƒe aɖabaƒoƒo la, 
 7. Na dɔwɔɖui ƒe nɔnɔmewo nanɔ te ɖe edzi hafi nàte ŋu atsɔ nu yeyewo akpe ɖe eŋu.
 
 JAVA Kple BEDROCK
-Java ƒe tiatiawo dometɔ aɖewoe nye Vanilla, Fabric, Forge, NeoForge, Paper, kple Purpur afisi wowɔna ɖo. Zã nuŋɔŋlɔa eye nàtu nuŋɔŋlɔlawo; Paper kple Purpur zãa pluginwo, eye Fabric, Forge, kple NeoForge zãa woƒe mod siwo sɔ. Synix ƒoa ɣeyiɣi si wòtia la ɖi tso eƒe asitsala la gbɔ.
+Java ƒe tiatiawo dometɔ aɖewoe nye Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, kple Purpur afisi wowɔna ɖo. Zã nuŋɔŋlɔa eye nàtu nuŋɔŋlɔlawo; Paper kple Purpur zãa pluginwo, eye Fabric / Quilt, Forge, kple NeoForge zãa woƒe mod siwo sɔ. Synix ƒoa ɣeyiɣi si wòtia la ɖi tso eƒe asitsala la gbɔ.
 
 Bedrock zãa agbalẽ si nye Bedrock Dedicated Server ƒe ɖoɖo si dze le dukɔa me eye medzɔa Java o.
 
 DZƆ ƑE NƆNƆWO ME
 Tia nu si nèdi be yeatsɔ atsɔe. Wɔ ɖeka kple Minecraft-gɔmeɖeɖea, loader, nu siwo dzi wòto le, kple nuɖola ƒe nudidi ɖe sia ɖe.
 
-Fabric, Forge, NeoForge, kple plugin-server ƒe ɖoɖowo menyo o. Ne èwɔ mod alo plugin gadzraɖoƒe la, màte ŋu aɖo loader alo asitsala ƒe ɖoɖowɔɖi si nèdi o. Browse Catalog menye modpack alo dependence installation automatike o.
+Fabric / Quilt, Forge, NeoForge, kple plugin-server ƒe ɖoɖowo menyo o. Ne èwɔ mod alo plugin gadzraɖoƒe la, màte ŋu aɖo loader alo asitsala ƒe ɖoɖowɔɖi si nèdi o. Browse Catalog menye modpack alo dependence installation automatike o.
 
 NU SI WÒWƆ
 Ðoɖo kpɔa server.properties kple tatawo ƒe ɖoɖowo dzi. Java hã wɔa dɔ le Spectator mode me. Mɔ̃ɖaŋununya ƒe dzidzenuwo kple mɔfiamewo anɔ abe ale si Minecraft le mɔ kpɔm na ene.
@@ -12106,19 +12106,19 @@ Ne kuxi la gakpɔtɔ le edzi yim la, ŋlɔ afɔɖeɖe si nèwɔ, vodada si nèw�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Asitsala si tsɔ ɖe adzɔgbe la wɔa GameUserSettings.ini. Synix léa nyatakaka si wodzra ɖo la ɖe asi eye wòdrɔ̃a nyatakakadzraɖoɖoawo to ɖoɖowɔwɔ ƒe tiatiawo dzi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ehiã be Metamod:Source kple SourceMod ƒe asitɔtrɔ si sɔ na asitsala sia ƒe asitɔtrɔ. .smx plugin siwo woƒo nu tsoe la wɔa dɔ le fortressforever/addons/source mod/plugins me; Biblia gɔmeɖeɖe siwo kpe ɖe wo ŋu, gamedatawo kple nuŋɔŋlɔdzesi siwo kpe ɖe wo ŋu la léa woƒe agbalẽwo ɖe asi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Asitelefon Sɔsrɔ̃ Kple Ʋɔnudrɔ̃lawo Ƒe Xexlẽ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>ATSƆ AÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐE
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>ATSƆ AÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐE
 1. Wòle be nàwɔ akpa gãtɔ si le sesĩe eye nàɖe sesĩe. Woazã Synix kple normal Windows permissions.
 2. Dzra ɖo eye nàtsɔ nubabla la ƒe Minecraft version, loader, kple loader build gbãtɔa ade dɔwɔwɔ me.
-3. Le Minecraft Control Center → Mods &amp; Plugins me la, zã Import Server Pack. Wòle Modrinth.mrpack alo server ZIP si me mods/plugins kple configuration files le la.
+3. Mods &amp; Plugins → Ŋgɔdonya / Ŋgɔdonya Takpekpe  ·  JAR / ZIP / MRPACK
 4. Ŋutitotoŋkekenyui server mods adze ƒã ne menye Include optional server mods ye woɖo. Modrinth enɔme siwo nye klienti-tɔxɛwo kple klienti ƒe nuɖusiwo megblẽa wo ɖi o.
 5. Xɔsenu ƒe nuwuwu, metadata ƒe kɔpiwɔwɔ, nu siwo doa goe, kple ɖesiaɖe si woatsɔ aɖo, agblẽ, alo agblẽ nu le la kpɔ. Ŋutitotoŋkekenyui.
 6. Woaɖe mɔ manɔmee le esi woɖoe ɖo megbe, xlẽ konsole la, eye nàte ŋu asrɔ̃ nu tso nu si dzea agbagba be yeawɔ la ŋu.
 
-Importer mewɔa paketi-ɖoƒe launch scripts o, metrɔa xexeame o, alo meŋlɔa root server.properties. Wòle agbalẽŋlɔla ƒe akpa gãtɔ si le server la me ɖe asi ne CurseForge-klienti aɖe gblẽ nu le wo ŋu o. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix megblẽa nu le mɔɖela ƒe ŋutetewo ŋu o.
+Importer mewɔa paketi-ɖoƒe launch scripts o, metrɔa xexeame o, alo meŋlɔa root server.properties. Wòle agbalẽŋlɔla ƒe akpa gãtɔ si le server la me ɖe asi ne CurseForge-klienti aɖe gblẽ nu le wo ŋu o. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix megblẽa nu le mɔɖela ƒe ŋutetewo ŋu o.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads are hash-checked. Ŋutitotoŋkekenyui JAR metadatae woxlẽna ɖe loader, client-only content, duplicate IDs, kple declared dependencies dzi o le JAR me. Metadata siwo mesɔ o kple kɔpiwɔwɔ ƒe akpa siwo mesɔ la ahiã be woakpe ɖe wo ŋu. Womeɖea mɔ be mod aɖe nanɔ tegbee o, ke boŋ ele be woaɖea mɔ be mod aɖe nanɔ tegbee. Ŋutitotoŋkekenyui siwo menɔ o la metsɔna ɖe eme.
 
-Ne ètsɔ pake aɖe si ŋkɔe le ɖeka la yia edzi la, àte ŋu agblẽ nu le eƒe JAR-wo ŋu siwo menɔ anyi o, ke boŋ ne efia be woawo ŋutɔwo ƒe hash-wo le ɖekae. JAR siwo menɔ tetem o kple world files megblẽa nu le wo ŋu. Ŋutitotoŋkekenyuifile siwo le pakea me la ate ŋu agblẽ nu le evelia ŋu; nukpɔsusua ɖee fia wo ale be nàte ŋu aɖoe kplikpaa. Gblɔ nu si le ZIP-faili si le server-la me la le esi nètsɔa paketi sia yia edzi la be wòanyae be enye ɖeka.
+Ŋutinya si wotsɔ kpe ɖe eŋu  ·  1.0 → 1.1  ·  Tsɔe Ðe Asi mod-1.0.jar  ·  Tsɔ kpe ɖe eŋu mod-1.1.jar  ·  Tɔtrɔ ɖe nɔnɔmea ŋu → Ðe asi le tɔtrɔ si wowɔ la ŋu
 
 WORLD MANAGEMENT
 Wòate ŋu azã Worlds be nàɖe list si dea dzesii la. Import World ZIP kɔpia nu ɖeka si dzea agbagba be yeaɖo egɔme la ɖe nyati aɖe si ŋkɔe nye folder me; womate ŋu aŋlɔ nu siwo le xexea me la ɖe edzi o, alo atrɔ wo va Java kple Bedrock dome. Ŋutitotoŋkekenyui Synix's world setting together. Esi woɖoe ɖo la, woaʋu anyigba si woɖoe ɖi la. Ŋutitotoŋkekenyuia me gblẽa nu le xexeame godoo, ke menye le anyigba dzi o.

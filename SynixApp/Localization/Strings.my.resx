@@ -11256,7 +11256,7 @@ Java: {2} • RAM ကန့်သတ်ချက်: {3} GB
     <value>နောက်တစ်ကြိမ်မှာ ရွေးချယ်ထားတဲ့ ကမ္ဘာကို သုံးလား။ လက်ရှိကမ္ဘာက စကေးပေါ်မှာပဲ ကျန်နေတာပါ။ ဒီ server ရဲ့ edition, version နဲ့ mods တွေနဲ့ ကိုက်ညီတဲ့ world တစ်ခုကိုပဲ ရွေးပါ။</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>ဒီ ယုံကြည်ရတဲ့ ဆာဗာအိတ်ကို တင်သွင်းလား။ Modrinth pack တစ်ခုက HTTPS အရင်းအမြစ်များမှ ရည်ညွှန်းသော ဖိုင်များကို Download လုပ်နိုင်သည်။ Mods နဲ့ game script တွေက game server ထဲမှာ code ကို run လုပ်တယ်။ အသွင်အပြင်၊ ဟက်ရှ်၊ ကိုက်ညီမှုနဲ့ ရှိနိုင်တဲ့ အန်တီဗိုင်းရပ်စ် စစ်ဆေးမှုဟာ လုံခြုံရေး အာမခံချက် မဟုတ်ပါ။ အပြောင်းအလဲအားလုံးကို အသုံးမပြုခင် ပြန်လည်သုံးသပ်ပါ။</value>
+    <value>ဒီ ယုံကြည်ရတဲ့ ဆာဗာအိတ်ကို တင်သွင်းလား။ Modrinth / CurseForge pack တစ်ခုက HTTPS အရင်းအမြစ်များမှ ရည်ညွှန်းသော ဖိုင်များကို Download လုပ်နိုင်သည်။ Mods နဲ့ game script တွေက game server ထဲမှာ code ကို run လုပ်တယ်။ အသွင်အပြင်၊ ဟက်ရှ်၊ ကိုက်ညီမှုနဲ့ ရှိနိုင်တဲ့ အန်တီဗိုင်းရပ်စ် စစ်ဆေးမှုဟာ လုံခြုံရေး အာမခံချက် မဟုတ်ပါ။ အပြောင်းအလဲအားလုံးကို အသုံးမပြုခင် ပြန်လည်သုံးသပ်ပါ။</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>စစ်ဆေးမှုတွေက မော်ဒယ်ကုဒ်ကို မထည့်ဘဲ metadata ကိုဖတ်တယ်။ ရှုပ်ထွေးတဲ့ ဗားရှင်းအကွာအဝေးများ၊ အခြေအနေဆိုင်ရာ မှီခိုချက်များနှင့် ဘက်ဒရယ်/အမွေအနှစ် metadata အချို့သည် လက်နဲ့ စစ်ဆေးရန်လိုအပ်သည်။ ဒီစစ်ဆေးမှုတွေက malware တွေရဲ့ ကိုက်ညီမှု (သို့) မရှိမှုကို အာမခံမပေးပါဘူး။</value>
@@ -11859,7 +11859,7 @@ Connection Information သည်လိပ်စာများ၊ဆိပ်က
 2. မြေပုံရွေးချယ်မှုစာရင်းများ၊ ticker များနှင့် စကားဝှက်များကို သတ်မှတ်ရန် Server Settings Script ကို တည်းဖြတ်ပါ။
 
 3. တရားဝင် မှတ်တမ်း: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Mods (သို့) Connection Settings များကို ရွေးရန်မတိုင်မီ Minecraft Edition ကိုရွေးပါ။ Java နှင့် Bedrock တို့သည် သီးခြား server အမျိုးအစားများဖြစ်ပါသည်။ Bedrock သည် Java Loader မဟုတ်ပါ။
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mods (သို့) Connection Settings များကို ရွေးရန်မတိုင်မီ Minecraft Edition ကိုရွေးပါ။ Java နှင့် Bedrock တို့သည် သီးခြား server အမျိုးအစားများဖြစ်ပါသည်။ Bedrock သည် Java Loader မဟုတ်ပါ။
 
 SERVER ကို SET UP လုပ်ပါ။
 1. Minecraft entry ကို ဖန်တီးပြီး Java သို့မဟုတ် Bedrock ကိုရွေးပါ။
@@ -11871,14 +11871,14 @@ SERVER ကို SET UP လုပ်ပါ။
 7. Mods မဖြည့်ခင် အလုပ်လောကကို back up လုပ်ပါ။
 
 JAVA နဲ့ BEDROCK
-Java ရွေးချယ်မှုများတွင် Vanilla, Fabric, Forge, NeoForge, Paper နှင့် Purpur တို့ပါဝင်သည်။ Version ကိုသုံးပြီး Selector တွေကို တည်ဆောက်ပါ။ Paper နှင့် Purpur တို့သည် plugins များကိုအသုံးပြုကြပြီး Fabric, Forge နှင့် NeoForge တို့သည်၎င်းတို့၏အဆင်တူသော mods များကိုသုံးသည်။ Synix က ၎င်း၏ တရားဝင်ပေးသွင်းသူမှ ရွေးချယ်သော runtime ကို download လုပ်သည်။
+Java ရွေးချယ်မှုများတွင် Vanilla, Fabric / Quilt, Forge, NeoForge, Paper နှင့် Purpur တို့ပါဝင်သည်။ Version ကိုသုံးပြီး Selector တွေကို တည်ဆောက်ပါ။ Paper နှင့် Purpur တို့သည် plugins များကိုအသုံးပြုကြပြီး Fabric / Quilt, Forge နှင့် NeoForge တို့သည်၎င်းတို့၏အဆင်တူသော mods များကိုသုံးသည်။ Synix က ၎င်း၏ တရားဝင်ပေးသွင်းသူမှ ရွေးချယ်သော runtime ကို download လုပ်သည်။
 
 Bedrock သည် တရားဝင် Bedrock Dedicated Server package ကိုအသုံးပြုပြီး Java ကိုမသုံးပါ။
 
 MOD တွေကို လိုက်ဖက်အောင်လုပ်ပါ။
 သင့်ရဲ့ mods တွေလိုတဲ့ Loader ကို ရွေးပါ။ Minecraft ဗားရှင်း၊ Loader၊ မှီခိုချက်များနှင့် Client ဘက်မှ လိုအပ်ချက်များနှင့် ကိုက်ညီပါ။
 
-Fabric, Forge, NeoForge နှင့် Plugin-server packages တို့ကို လဲလှယ်လို့မရပါ။ Mods (သို့) plugins folder ကိုဖန်တီးခြင်းသည်လိုအပ်သော loader သို့မဟုတ် server framework ကိုမတပ်ပါ။ Browse Catalog သည် အလိုအလျောက် Modpack သို့မဟုတ် မှီခိုမှု တပ်ဆင်ခြင်းမဟုတ်ပါ။
+Fabric / Quilt, Forge, NeoForge နှင့် Plugin-server packages တို့ကို လဲလှယ်လို့မရပါ။ Mods (သို့) plugins folder ကိုဖန်တီးခြင်းသည်လိုအပ်သော loader သို့မဟုတ် server framework ကိုမတပ်ပါ။ Browse Catalog သည် အလိုအလျောက် Modpack သို့မဟုတ် မှီခိုမှု တပ်ဆင်ခြင်းမဟုတ်ပါ။
 
 ဖွဲ့စည်းပုံ
 Configure က server.properties နဲ့ Edition-specific setting တွေကို စီမံပေးပါတယ်။ Java ဟာ Spectator mode ကိုလည်း ပေးထားပါတယ်။ Technical values နဲ့ commands တွေက Minecraft မျှော်လင့်ထားတဲ့အတိုင်းပဲ ရှိပါသေးတယ်။
@@ -12106,19 +12106,19 @@ Profile ရဲ့ အရည်အသွေးနဲ့ လက်ရှိအခ�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>ရည်စူးထားတဲ့ ဆာဗာက GameUserSettings.ini ကို ဖန်တီးတယ်။ Synix သည်ထုတ်လုပ်သောဖိုင်ကိုသိမ်းဆည်းထားပြီး အစပျိုးရေးရွေးချယ်မှုများမှတစ်ဆင့်ပေးပို့ထားသော ဆာဗာသတ်မှတ်ချက်များကို စီမံခန့်ခွဲသည်။</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>ဤ server version အတွက် Compatible Metamod:Source နှင့် SourceMod build ကိုလိုအပ်သည်။ compiled .smx plugins တွေကို fortressforever/addons/sourcemod/plugins ထဲမှာ ထည့်သွင်းထားပါတယ်။ စကားပြန်များ၊ ဂိမ်းဒေတာများနှင့် ဖြန့်ချိချက်များကို အထောက်အထားပြုစုထားသော folder များတွင် သိမ်းဆည်းထားသည်။</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>ချိတ်ဆက်မှု စမ်းသပ်မှုများနှင့် ကစားသမားအရေအတွက်များ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Server MODPACK ကို Install သို့မဟုတ် Update လုပ်ပါ
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Server MODPACK ကို Install သို့မဟုတ် Update လုပ်ပါ
 1. Server တစ်ခုလုံးကို backup လုပ်ပြီး server ကို ရပ်လိုက်ပါ ပုံမှန် Windows ခွင့်ပြုချက်တွေနဲ့ Synix ကိုအသုံးပြုပါ။
 2. pack ရဲ့ တိကျတဲ့ Minecraft ဗားရှင်း၊ loader နဲ့ loader build ကို စပြီး သတ်မှတ်ပြီး apply လုပ်ပါ။
-3. Minecraft Control Center → Mods &amp; Plugins တွင် Import Server Pack ကိုရွေးပါ။ Modrinth .mrpack (သို့မဟုတ်) စစ်မှန်သော mods/plugins နှင့် configuration files များပါဝင်သော server ZIP ကိုရွေးပါ။
+3. Mods &amp; plugins များ → တင်သွင်း / update pack ကို  ·  JAR / ZIP / MRPACK
 4. ရွေးချယ်စရာ Server Mods ကို Include ရွေးချယ်စရာ Server Mods ကို ရွေးချယ်မထားဘူးဆိုရင် skip လုပ်ပါ။ Client-only Modrinth entry များနှင့် client overrides များကို တင်သွင်းခြင်းမရှိပါ။
 5. Scan ရလဒ်၊ metadata စစ်ဆေးမှု၊ ရှောင်ရှားထားတဲ့ အကြောင်းအရာနဲ့ ထပ်ဖြည့်ဖို့၊ အစားထိုးဖို့ ဒါမှမဟုတ် ဖယ်ရှားဖို့ ရှိတဲ့ ဖိုင်တိုင်းကို ပြန်ကြည့်ပါ။ အရင်းအမြစ်နဲ့ အပြောင်းအလဲတွေ မှန်ကန်ရင်သာ အတည်ပြုပါ။
 6. တပ်ဆင်ပြီးနောက် လက်နဲ့စတင်ပါ၊ ကွန်စောကိုဖတ်ပြီး ကိုက်ညီတဲ့ ဖောက်သည် ချိတ်ဆက်မှုကို စမ်းသပ်ပါ။
 
-တင်သွင်းသူသည် pack-supplied launch scripts များကို run မလုပ်၊ worlds များကို အစားထိုးမလုပ်၊ root server.properties ကို overwrite မလုပ်ပါ။ CurseForge Client Export တွင် Download Manifesto တစ်ခုတည်းသာ ပါရှိပါက စာရေးသူ၏ Server Pack ကို Download လုပ်ပါ။ ပုဂ္ဂလိကဒေါင်းလုဒ်များ၊ မထောက်ပံ့သော host များ သို့မဟုတ် မထောက်ပံ့သော loaders များအတွက် စာရေးသူ၏ ထောက်ပံ့သော server ဖိုင်များလိုအပ်သည်။ Synix သည် ပေးသွင်းသူ၏ ကန့်သတ်ချက်များကို ကျော်လွှားခြင်းမရှိပါ။
+တင်သွင်းသူသည် pack-supplied launch scripts များကို run မလုပ်၊ worlds များကို အစားထိုးမလုပ်၊ root server.properties ကို overwrite မလုပ်ပါ။ CurseForge Client Export တွင် Download Manifesto တစ်ခုတည်းသာ ပါရှိပါက စာရေးသူ၏ Server Pack ကို Download လုပ်ပါ။ ပုဂ္ဂလိကဒေါင်းလုဒ်များ၊ မထောက်ပံ့သော host များ သို့မဟုတ် မထောက်ပံ့သော loaders များအတွက် စာရေးသူ၏ ထောက်ပံ့သော server ဖိုင်များလိုအပ်သည်။ Synix သည် ပေးသွင်းသူ၏ ကန့်သတ်ချက်များကို ကျော်လွှားခြင်းမရှိပါ။  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads တွေဟာ hash-check လုပ်ထားတာပါ။ ထောက်ပံ့ထားတဲ့ JAR metadata တွေကို JAR ကို run မလုပ်ဘဲ loader, client content, duplicate IDs နဲ့ declared dependencies တွေအတွက် စစ်ဆေးပါတယ်။ မသိရသေးတဲ့ metadata နဲ့ ရှုပ်ထွေးတဲ့ version range တွေကို review လုပ်ဖို့လိုပါတယ်။ သန့်ရှင်းတဲ့ စကင်တစ်ခု (သို့) ဖော်ထုတ်ထားတဲ့ ပဋိပက္ခတွေမရှိတာဟာ mod တစ်ခုရဲ့ လုံခြုံမှု (သို့) ကိုက်ညီမှုကို အာမခံမပေးပါဘူး။ ပျောက်ဆုံးနေတဲ့ အမှီအခိုမှုတွေဟာ တိတ်ဆိတ်စွာ ဒေါင်းလုဒ်မလုပ်ဘူး။
 
-အလားတူအမည်တပ်ထားတဲ့ pack ကိုပြန်သွင်းခြင်းအားဖြင့် အရင်က မတည်ရှိတော့တဲ့ JAR တွေကို ဖယ်ရှားနိုင်ပေမဲ့ ဒီဖိုင်တွေဟာ မှတ်တမ်းတင်ထားတဲ့ hash တွေနဲ့ ဆက်စပ်နေတုန်းပါ။ စီမံခန့်ခွဲမှုမရှိတဲ့ JAR တွေနဲ့ ကမ္ဘာ့ဖိုင်တွေကို ဖယ်ရှားမထားဘူး။ Pack အသစ်က ပေးသွင်းတဲ့ Configuration File တွေဟာ ပိုကြီးတဲ့ Pack တွေကို အစားထိုးနိုင်ပါတယ်။ အတည်ပြုမပေးခင် ကြိုတင်ကြည့်ပါ။ အဲဒီ pack ကို update လုပ်နေချိန်မှာ server-ZIP ဖိုင်နာမည်ကိုပဲ သိမ်းထားပါ။ ဒီတော့ pack တစ်ခုတည်းလို့ မှတ်မိသွားမှာပါ။
+Add-on ID  ·  1.0 → 1.1  ·  ဖယ်ရှားပါ mod-1.0.jar  ·  ပေါင်းထည့်ခြင်း mod-1.1.jar  ·  ပြန်လည်ထူထောင်ရေးကို ပြောင်းလဲပါ။ → အပြောင်းအလဲကို ဖျက်သိမ်း / ပြန်လည်ထူထောင်
 
 ကမ္ဘာ့စီမံခန့်ခွဲမှု
 အသိအမှတ်ပြုထားတဲ့ ကမ္ဘာတွေကို Worlds ကိုသုံးပြီး စာရင်းပေးပါ။ World ZIP ကို အသစ်အမည်ပေးထားတဲ့ folder တစ်ခုထဲသို့ match edition world တစ်ခုကို ကူးယူပါ။ Java နဲ့ Bedrock အကြားမှာ ရှိနေတဲ့ ကမ္ဘာကို overwritten မလုပ်ဘူး။ Installed world ကိုရွေးပြီး Level-name နဲ့ Synix ရဲ့ world setting ကို အတူတူပြောင်းဖို့ Activate World ကို Activate လုပ်ပါ။ နောက်စတင်မှုက ရွေးချယ်ထားတဲ့ ကမ္ဘာကို ထိုးသွင်းတယ်။ မျိုးစေ့ကို ပြောင်းလဲခြင်းဟာ တည်ဆဲမြေပြင်မဟုတ်ဘဲ ကမ္ဘာသစ်တစ်ခု ဖန်တီးမှုကို သက်ရောက်ပါတယ်။

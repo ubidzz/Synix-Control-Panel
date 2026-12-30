@@ -11256,7 +11256,7 @@ Aktualisá promé ku mantenshon: {5}</value>
     <value>Usa e mundu selektá na e siguiente start? E mundu aktual ta keda riba disk. Solamente skohe un mundu kompatibel ku e edishon, vershon i modnan di e server aki.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importá e pakete di server konfiabel aki? Un pakete Modrinth por download file referenciá for di fuentenan HTTPS aprobá. Mods i scriptnan di wega ta ehekutá kodigo den e server di wega. Layout, hash, kompatibilidat i kontrol di antivirus disponibel no ta un garantia di seguridat. Revisá tur kambio promé ku bo apliká nan.</value>
+    <value>Importá e pakete di server konfiabel aki? Un pakete Modrinth / CurseForge por download file referenciá for di fuentenan HTTPS aprobá. Mods i scriptnan di wega ta ehekutá kodigo den e server di wega. Layout, hash, kompatibilidat i kontrol di antivirus disponibel no ta un garantia di seguridat. Revisá tur kambio promé ku bo apliká nan.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Verifikashon di lesa metadatenan sin karga kodé mod. E rangonan di versionnan kompleho, dependensianan kondishoná i algun metadatenan heredá ta rekerí un revision manual. E kontrolnan aki no ta garantisá kompatibilidat òf ausensia di malware.</value>
@@ -11859,7 +11859,7 @@ Serka un detaye òf un bentana di monitor di rekurso no ta stòp e wega. Usa e a
 2. Edita e script di setting di server pa defini lista di seleccion di mapa, ticker y password.
 
 3. Documentacion Oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
 
 SET UP E SERVER
 1. Krea un entrada Minecraft i skohe Java òf Bedrock.
@@ -11871,14 +11871,14 @@ SET UP E SERVER
 7. Hasi un back-up di e mundu di trabou promé ku añadí modnan.
 
 JAVA I BEDROCK
-E opcionnan di Java ta inclui Vanilla, Fabric, Forge, NeoForge, Paper, y Purpur unda cu builds ta disponibel. Usa e selektornan di version i konstrukshon; Paper i Purpur ta usa plugins, miéntras Fabric, Forge, i NeoForge ta usa nan modonan ku ta korespondé. Synix ta download e runtime selektá for di su proveedor ofisial.
+E opcionnan di Java ta inclui Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, y Purpur unda cu builds ta disponibel. Usa e selektornan di version i konstrukshon; Paper i Purpur ta usa plugins, miéntras Fabric / Quilt, Forge, i NeoForge ta usa nan modonan ku ta korespondé. Synix ta download e runtime selektá for di su proveedor ofisial.
 
 Bedrock ta usa e pakete ofisial di Bedrock Dedicated Server i no ta uza Java.
 
 Kòrda ku e situashon
 Skohe e karga ku bo modonan ta rekerí. Kòrda ku e vershon di Minecraft, kargadó, dependensia i kualke rekisitonan di e kliente.
 
-E paketenan Fabric, Forge, NeoForge, i plugin-server no ta interkambiabel. Krea un carpeta di modnan of plugins no ta instala e loader of framework di server rekeri. Browse Catalog no ta un instalashon automátiko di modpack òf dependensia.
+E paketenan Fabric / Quilt, Forge, NeoForge, i plugin-server no ta interkambiabel. Krea un carpeta di modnan of plugins no ta instala e loader of framework di server rekeri. Browse Catalog no ta un instalashon automátiko di modpack òf dependensia.
 
 Konfigurashon
 Configure ta maneha server.properties i edishon spesífiko di e settings. Java tambe ta ofresé modalidat Spectator. E balornan tékniko i e mandamentunan ta keda den e forma ku Minecraft ta spera.
@@ -12106,19 +12106,19 @@ Si e problema ta persistí, registrá e akshon, e eror eksakto, i un kòrtiku re
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>E server dediká ta krea GameUserSettings.ini. Synix ta preserva e file generá i ta manehá e settings di e server ku ta ser duná via e opshonnan di lansamentu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ta rekeri un Metamod:Source i SourceMod kompatibel pa e vershon di e server aki. Plugin .smx kompilá ta bai den fortressforever/addons/sourcemod/plugins; e tradukshonnan, datonan di wega i ekstenshonnan ku ta akompañá ta keda den nan karchi dokumentá.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Test di konekshon i kuenta di hungadó</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instala òf Atualisá un ModPack di Servisio
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instala òf Atualisá un ModPack di Servisio
 1. Hasi un backup kompleto di e server i para e server. Usa Synix ku pèrmitnan normal di Windows.
 2. Establece y aplica e version exacto di e pakete Minecraft, loader y loader build prome.
-3. Den Minecraft Control Center → Mods &amp; Plugins, skohe Import Server Pack. Seleccioná un Modrinth .mrpack òf un ZIP kompleto di e server ku ta kontené modnan/plugins aktual i file di konfigurashon.
+3. Mods &amp; Plugins → Pakete di Importacion/Actualizacion  ·  JAR / ZIP / MRPACK
 4. Modonan opshonal di servisio ta skòp si no skohe Include optional server mods. No ta importá entrada Modrinth i overrides di kliente so.
 5. Revisá e resultado di e scan, kontrol di metadatenan, kontenido saltá, i tur file ku mester wòrdu añadí, remplasá òf eliminá. Konfirmá solamente si e fuente i e kambionan ta apropiá.
 6. Kuminsá manualmente despues di e instalashon, lesa e konsol i tèst un konekshon di kliente ku ta korespondé.
 
-E importadó no ta ehekutá skripto di lansamentu suministrá den e pakete, no ta remplasá mundu, ni no ta sobreskribí root server.properties. Descargá e pakete kompletu di server di e autor si un CurseForge cliente di exportacion ta kontené solamente un manifiesto di deskarga. Download privá, hosts no suportá, òf loadernan no suportá mester di e archivo di e outor ku ta suportá; Synix no ta pasa e restrikshonnan di e proveedor.
+E importadó no ta ehekutá skripto di lansamentu suministrá den e pakete, no ta remplasá mundu, ni no ta sobreskribí root server.properties. Descargá e pakete kompletu di server di e autor si un CurseForge cliente di exportacion ta kontené solamente un manifiesto di deskarga. Download privá, hosts no suportá, òf loadernan no suportá mester di e archivo di e outor ku ta suportá; Synix no ta pasa e restrikshonnan di e proveedor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads ta hash-checked. E metadatenan di JAR ku ta ser suportá ta wòrdu inspektá pa loader, kontenido solamente pa kliente, ID dupliká i dependensia deklará sin eksigí e JAR. Metadatenan no konosí i rangonan di version kompleho ta rekerí revizashon. Un scan limpi of falta di conflicto identifica no ta garantisa cu un mod ta sigur of compatible. E dependensianan ku no ta eksistí, no ta ser downloada den silensio.
 
-Reimportá e mesun pakete di nòmber por kita su JARnan ku a ser manehá anteriormente i ku no ta presente mas, pero solamente ora e filenan aki ta kumpli ainda ku nan hash registrá. No ta kita JAR i file di mundu ku no ta wòrdu manehá. E datonan di konfiguracion suministrá pa e pakete nobo por remplasá esnan di mas bieu; e preview ta mustra nan promé ku bo konfirmá. Keda ku e mesun nòmber di file ZIP di e server ora bo ta aktualisá e pakete pa asina rekonosé komo e mes un pakete.
+Identifikashon di add-on  ·  1.0 → 1.1  ·  Eliminá mod-1.0.jar  ·  Agregá mod-1.1.jar  ·  Recuperacion di cambio → Desfasá / rekuperá kambio
 
 GESTURA DI MUNDO
 Usa Worlds pa e lista di mundu rekonosé. Import World ZIP ta kopiá un di e edishonnan di e mundu den un carpeta nobo ku nòmber; E no ta sobrescribi un mundo existente of converti entre Java y Bedrock. Selektá un mundu instalá i Aktivá Mundu pa kambia nivel-nòmber i Synix su setting di mundu huntu. E siguiente start ta karga e mundu selektá. E kambio di e simia ta afektá generashon di un mundu nobo, no tera eksistente.

@@ -11256,7 +11256,7 @@ Mba'éichapa ojeporu: {4}
     <value>Eipuru hag̃ua pe mundo ojeporavóva ambue ñepyrũmbýpe? Ko'ãga yvy opyta disco-pe. Eiporavo añónte peteĩ mundo compatible ko servidor edición, versión ha mods ndive.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Eimporta ko pa'ũ servidor ojeroviáva? Peteĩ pack Modrinth ikatu oguenohẽ archivo referenciado fuente HTTPS omoneĩva guive. Mods ha guión de juego omotenonde código servidor-pe. Layout, hash, compatibilidad, ha umi antivirus ojejuhúva ndojejeruréi seguridad. Ehechajey opaite mba'e oñemoambueva'ekue eipuru mboyve.</value>
+    <value>Eimporta ko pa'ũ servidor ojeroviáva? Peteĩ pack Modrinth / CurseForge ikatu oguenohẽ archivo referenciado fuente HTTPS omoneĩva guive. Mods ha guión de juego omotenonde código servidor-pe. Layout, hash, compatibilidad, ha umi antivirus ojejuhúva ndojejeruréi seguridad. Ehechajey opaite mba'e oñemoambueva'ekue eipuru mboyve.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Umi cheque omoñe'ẽ metadatos ndohupytýi'ỹre código mod. Umi variante de versión compleja, dependencia condicional ha heta metadata oñembyatyva'ekue / heredado ojeruréva revisión manual. Ko'ã control ndoguerekói garantía compatibilidad térã ndaipóriha malware.</value>
@@ -11859,7 +11859,7 @@ Ojepe'a hag̃ua peteĩ ventana detalle térã monitoreo recurso-pegua ndopytái 
 2. Emoambue script configuración servidor-pe ojehecha hag̃ua lista de selección mapa, ticker ha contraseña.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Eiporavo edición Minecraft eiporavo mboyve mods térã configuración de conexión. Java ha Bedrock ha'e umi tipo de servidor ojoavýva; Bedrock ndaha'éi peteĩ cargador Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Eiporavo edición Minecraft eiporavo mboyve mods térã configuración de conexión. Java ha Bedrock ha'e umi tipo de servidor ojoavýva; Bedrock ndaha'éi peteĩ cargador Java.
 
 Emoĩ pe SERVIDOR
 1. Emoheñói kuatiarogue Minecraft ha eiporavo Java térã Bedrock.
@@ -11871,14 +11871,14 @@ Emoĩ pe SERVIDOR
 7. Eipytyvõ umi mba'apoharakuéra rembiapokue añete mboyve.
 
 JAVA ha BEDROCK
-Java jeporavo apytépe oĩ Vanilla, Fabric, Forge, NeoForge, Paper, ha Purpur oĩhápe construcción. Eipuru pe versión ha emopu'ã selector; Paper ha Purpur oipurúva plug-in, Fabric, Forge, ha NeoForge oipurúva umi mod ojoajúva. Synix omboguejy pe tiempo de ejecución ojeporavóva omotenondéva oficial-gui.
+Java jeporavo apytépe oĩ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ha Purpur oĩhápe construcción. Eipuru pe versión ha emopu'ã selector; Paper ha Purpur oipurúva plug-in, Fabric / Quilt, Forge, ha NeoForge oipurúva umi mod ojoajúva. Synix omboguejy pe tiempo de ejecución ojeporavóva omotenondéva oficial-gui.
 
 Bedrock oiporu pa'ũ oficial Bedrock Server Dedicated ha ndoipurúi Java.
 
 PEKOMBOʼE umi mbaʼe
 Eiporavo pe cargador oikotevêva umi mod-pe. Oñembojoajúva Minecraft versión, cargador, dependencias, ha oimeraẽ requisito cliente-pegua.
 
-Fabric, Forge, NeoForge, ha plug-server pakete ndaha'éi ñamboykéva. Oñemoheñói hag̃ua peteĩ mod térã plug-in pukarã ndojapóiva umi cargador térã servidor framework oñeikotevẽva. Browse Catalog ndaha'éi modpack automático térã instalación de dependencia.
+Fabric / Quilt, Forge, NeoForge, ha plug-server pakete ndaha'éi ñamboykéva. Oñemoheñói hag̃ua peteĩ mod térã plug-in pukarã ndojapóiva umi cargador térã servidor framework oñeikotevẽva. Browse Catalog ndaha'éi modpack automático térã instalación de dependencia.
 
 Ñemohenda
 Configure oisãmbyhýva server.properties ha apopyrã-pe guarã. Java oikuave'ẽ avei modo espectador. Umi valor técnico ha mandamiénto opyta forma Minecraft oha'arõva.
@@ -12106,19 +12106,19 @@ Oiméramo ko provléma ndojokói gueteri, ehai mbaʼépa ojejapo vaʼekue, mbaʼ
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server dedicado omoheñói GameUserSettings.ini. Synix omomba'eguasu upe kuatiarogue oñemoambuéva ha ojesarekokuaa umi servidor jehepyme'ẽ oñeme'ẽva opciones de lanzamiento rupive.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Oikotevẽ peteĩ Metamod:Source ha SourceMod ñemopu'ã ojoajúva ko servidor-pe guarã. Umi plug-in .smx oñemohendava'ekue oike fortressforever/addons/sourcemod/plugins-pe; Traducción, gamedata ha extensión omoirũva'erã umi carpeta documentado.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Prueba de conexión ha cuenta de jugador-kuéra</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALAJE OÑEANALISA MODPACK SERVER rehegua
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALAJE OÑEANALISA MODPACK SERVER rehegua
 1. Ejapo peteĩ copia de seguridad servidor-pe ha emboty pe servidor. Eipuru Synix oguerekóva jeikove Windows.
 2. Eiporavo ha emohenda kuatiañe'ẽ Minecraft versión, cargador, ha cargador ñemohenda tenondegua.
-3. Minecraft Control Center → Mods &amp; Plugins-pe, eiporavo Import Server Pack. Eiporavo peteĩ Modrinth .mrpack térã peteĩ servidor completo ZIP orekóva mods/plugins ha archivo de configuración.
+3. Mods &amp; plugins → Pakete importación / actualización  ·  JAR / ZIP / MRPACK
 4. Mods servidor opcional ojeheja'o ojeporavo'ỹre Inclure mods servidor opcional. Umi entrada Modrinth cliente-pe añónte ha overrides cliente-pe ndojeimportái.
 5. Ehecha pe resultado de escaneo, metadatos jeheka, contenido omomýiva'ekue, ha entero archivo oñemoĩva'erã, oñemyatyrõva'erã térã oñemboguejyva'erã. Ehechaukákena añónte fuente ha umi ñemoambue oĩ porãramo.
 6. Emoñepyrũ manualmente instalación rire, emoñe'ẽ consola-pe, ha ehecha peteĩ conexión cliente ojokupytýva.
 
-Umi importador ndojapói script de lanzamiento suministrado paquete-pe, omyengovia mundos, térã omoherakuã overwriting root server.properties. Emoherakuã kuatiarogue kuatiarogue mongetaha pa'ũ, peteĩ client export CurseForge-pe oguereko hag̃ua peteĩ descarga manifestón añónte. Umi descarga privada, host no soportava'ekue, térã cargadores no soportava'ekue oikotevê archivo de servidor oipytyvõva autor-pe; Synix ndojapóiva restricción de proveedor.
+Umi importador ndojapói script de lanzamiento suministrado paquete-pe, omyengovia mundos, térã omoherakuã overwriting root server.properties. Emoherakuã kuatiarogue kuatiarogue mongetaha pa'ũ, peteĩ client export CurseForge-pe oguereko hag̃ua peteĩ descarga manifestón añónte. Umi descarga privada, host no soportava'ekue, térã cargadores no soportava'ekue oikotevê archivo de servidor oipytyvõva autor-pe; Synix ndojapóiva restricción de proveedor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth jehupytyrakuéra ojehecha hash-pe. Umi metadatos JAR oipytyvõva ojejesareko cargador, contenido cliente-pe añónte, identificación duplicada ha dependencias declaradas-pe ojeipuru'ỹre JAR. Metadatos ojekuaáva ha versión compleja ryepýpe oikotevê revisión. Peteĩ escaneo ipotĩva térã ndaipóriha conflicto ojekuaa'ỹva ndoguerekói garantía mod ha'eha seguro térã compatible. Umi dependencia okañyva'ekue ndojehupytýiva'erã ñemiháme.
 
-Importa jey hag̃ua upe pa'i hérava ikatu oipe'a JAR-kuéra ymaite guive, ndaha'éiva gueteri presente, ha'e rã umi kuatiarogue ojoajúva gueteri umi hash ojehaíva rehe. JAR ha archivo mundo ndojehecháiva ndojapói. Umi archivo de configuración ome'ẽva paquete pyahu ikatu omoambue umi archivo ymaguare; pe jehechaukáva ohechaukáta hikuái confirma mboyve. Toñepysyrõ pe archivo-servidor-ZIP-pe oñemoambue jave upe pa'ũ ikatu hag̃uáicha ojehechakuaa ha'eha pa'ũ peteĩcha.
+Identificación adicional  ·  1.0 → 1.1  ·  Ñamboyke mod-1.0.jar  ·  Oñembojoapy mod-1.1.jar  ·  Ñemoambue ñemyatyrõ → Ñemoambue / ñemoambue
 
 MBO'E ÑE'ẼME
 Eipurukuaa Mundo-kuéra jehaipyrépe umi mundo ojehecháva. Importa mundo ZIP copia peteĩ mundo edición ojokupytýva peteĩ carpeta pyahu hérava; ndojapói peteĩ mundo existente térã ndojevy Java ha Bedrock-pe. Eiporavo peteĩ mundo instalado ha Activar Mundo-pe ikatu hag̃uáicha emoambue nivel-kuéra réra ha Synix ñemohenda. Ñepyrũmby ohasáva omoinge mundo ojeporavo va'ekue. Ñemoambue mbeguekatúpe omoheñói peteĩ mundo pyahu, ndaha'éi yvy oĩ va'ekue.

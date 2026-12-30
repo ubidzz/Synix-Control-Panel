@@ -715,16 +715,13 @@ namespace Synix_Control_Panel.SynixEngine
 					}
 				}
 
-				int exitCode = await Task.Run(() =>
-				{
-					return ServerInstaller.Install(server, gameData,
-						msg => Log(msg),
-						pid =>
-						{
-							server.SteamPID = pid;
-							FileHandler.SaveServers();
-						});
-				});
+				int exitCode = await ServerInstaller.InstallAsync(server, gameData,
+					msg => Log(msg),
+					pid =>
+					{
+						server.SteamPID = pid;
+						FileHandler.SaveServers();
+					});
 
 				if (exitCode != 0)
 				{
@@ -824,10 +821,13 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		public async Task AddServerAndReport()
+		public async Task AddServerAndReport(string? minecraftRuntime = null, Action<string?>? showMinecraftProgress = null)
 		{
+			GameServer? installedMinecraft = null;
 			using (ServerSettingsGUI settingsForm = new())
 			{
+				if (minecraftRuntime != null)
+					settingsForm.Shown += (_, _) => settingsForm.BeginMinecraftSetup(minecraftRuntime);
 				if (settingsForm.ShowDialog() == DialogResult.OK && settingsForm.NewServer != null)
 				{
 					GameServer newServer = settingsForm.NewServer;
@@ -866,16 +866,19 @@ namespace Synix_Control_Panel.SynixEngine
 							LocalizationManager.Get("ServerActions.Notification.InstallStarted.Body", newServer.Game),
 							Color.Cyan);
 
-						int exitCode = await Task.Run(() =>
-						{
-							return ServerInstaller.Install(newServer, gameData,
-								msg => Log(msg),
-								pid =>
-								{
-									newServer.SteamPID = pid;
-									FileHandler.SaveServers();
-								});
-						});
+						using var progress = showMinecraftProgress != null && GameDatabase.IsMinecraft(newServer.Game)
+							? new MinecraftInstallProgress(newServer, showMinecraftProgress) : null;
+						int exitCode = await ServerInstaller.InstallAsync(newServer, gameData,
+							msg =>
+							{
+								progress?.Report(msg);
+								Log(msg);
+							},
+							pid =>
+							{
+								newServer.SteamPID = pid;
+								FileHandler.SaveServers();
+							});
 
 						if (exitCode != 0)
 						{
@@ -892,6 +895,7 @@ namespace Synix_Control_Panel.SynixEngine
 						}
 
 						// Capture files supplied by the download before applying Synix settings.
+						progress?.Report(MinecraftAddOnText.Get("WritingServerSettings"));
 						await CollectGeneratedConfiguration(newServer, beforeSetup: true);
 						bool fixApplied = await GameFix.PostInstall(newServer);
 						if (fixApplied)
@@ -930,6 +934,7 @@ namespace Synix_Control_Panel.SynixEngine
 							fixApplied ||
 							gameData.NeedsConfigWarning ||
 							gameData.RequiresManualLaunchFiles;
+						progress?.Report(MinecraftAddOnText.Get("FinishingInstall"));
 						if (await RefreshServerIconAsync(newServer))
 						{
 							Core.Instance.UpdateGridStatus();
@@ -943,6 +948,7 @@ namespace Synix_Control_Panel.SynixEngine
 							LocalizationManager.Get("ServerActions.Notification.InstallCompleted.Body", newServer.Game),
 							Color.LimeGreen);
 						RecordGameVerification(newServer.Game, GameVerificationKind.Install);
+						if (GameDatabase.IsMinecraft(newServer.Game)) installedMinecraft = newServer;
 					}
 					catch (Exception ex)
 					{
@@ -964,6 +970,11 @@ namespace Synix_Control_Panel.SynixEngine
 						LogLocalized("SteamCmd.Activity.CloseEnabled", Color.Orange, true);
 					}
 				}
+			}
+			if (installedMinecraft != null)
+			{
+				using MinecraftControlCenter panel = new(installedMinecraft);
+				panel.ShowDialog();
 			}
 		}
 

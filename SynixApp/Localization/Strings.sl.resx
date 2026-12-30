@@ -11280,7 +11280,7 @@ Posodobitev pred vzdrževanjem: {5}</value>
     <value>Uporabite izbrani svet ob naslednjem zagonu? Trenutni svet ostane na disku. Izberite le svet, ki je združljiv s to strežnikovo izdajo, različico in modi.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Uvažanje tega zaupanja vrednega paketa strežnikov? Paket Modrinth lahko prenese referenčne datoteke iz odobrenih virov HTTPS. Modi in skripti igre vodijo kodo znotraj strežnika igre. Razporeditev, hašiš, združljivost in razpoložljiva antivirusna preverjanja niso varnostno jamstvo. Pregled vseh sprememb pred njihovo uporabo.</value>
+    <value>Uvažanje tega zaupanja vrednega paketa strežnikov? Paket Modrinth / CurseForge lahko prenese referenčne datoteke iz odobrenih virov HTTPS. Modi in skripti igre vodijo kodo znotraj strežnika igre. Razporeditev, hašiš, združljivost in razpoložljiva antivirusna preverjanja niso varnostno jamstvo. Pregled vseh sprememb pred njihovo uporabo.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Pregledi berejo metapodatke brez nalaganja mod kode. Za kompleksne razpone različic, pogojne odvisnosti in nekatere metapodatke bundled/legacy je potreben ročni pregled. Ti pregledi ne zagotavljajo združljivosti ali odsotnosti zlonamerne programske opreme.</value>
@@ -12293,7 +12293,7 @@ Zapiranje podrobnosti ali okna za nadzor virov ne ustavi igre. Uporabite armatur
 
 3. Uradna dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
     <value>Izberite Minecraft izdajo pred izbiro mods ali nastavitve povezave. Java in Bedrock sta ločeni vrsti strežnikov; Bedrock ni naložitelj Java.
 
 NASTAVI STREŽNIK
@@ -12306,14 +12306,14 @@ NASTAVI STREŽNIK
 7. Okrepiti delavski svet pred dodajanjem modov.
 
 JAVA IN STENA
-Za Java so glede na razpoložljive gradnje na voljo Vanilla, Fabric, Forge, NeoForge, Paper in Purpur. Uporabite izbirnika različice in gradnje; Paper in Purpur uporabljata vtičnike, Fabric, Forge in NeoForge pa ustrezne mode. Synix prenese izbrano izvajalno okolje od njegovega uradnega ponudnika.
+Za Java so glede na razpoložljive gradnje na voljo Vanilla, Fabric / Quilt, Forge, NeoForge, Paper in Purpur. Uporabite izbirnika različice in gradnje; Paper in Purpur uporabljata vtičnike, Fabric / Quilt, Forge in NeoForge pa ustrezne mode. Synix prenese izbrano izvajalno okolje od njegovega uradnega ponudnika.
 
 Bedrock uporablja uradni paket Bedrock Dedicated Server in ne uporablja Java.
 
 UJEMANJE MODOV
 Izberite nakladalnik, ki ga zahtevajo vaši modi. Ujemanje Minecraft različico, nakladalnik, odvisnosti, in vse zahteve na strani odjemalca.
 
-Fabric, Forge, NeoForge, in plugin-server paketi niso zamenljivi. Ustvarjanje mape modov ali vstavkov ne namesti zahtevanega ogrodja nakladalnika ali strežnika. Brskanje Katalog ni avtomatski modpack ali odvisnost namestitev.
+Fabric / Quilt, Forge, NeoForge, in plugin-server paketi niso zamenljivi. Ustvarjanje mape modov ali vstavkov ne namesti zahtevanega ogrodja nakladalnika ali strežnika. Brskanje Katalog ni avtomatski modpack ali odvisnost namestitev.
 
 NASTAVITEV
 Nastavite upravlja server.properties in za izdajo specifične nastavitve. Java ponuja tudi Spectator način. Tehnične vrednosti in ukazi obdržijo obrazec Minecraft pričakuje.
@@ -12662,20 +12662,20 @@ Preverite zmogljivosti profila in trenutno stanje. Nekatere možnosti so onemogo
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Testi povezave in število igralcev</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.038F77202928E0B63633" xml:space="preserve">
     <value>NAMESTITE ALI POSODOBITE MODPACK STREŽNIKA
 1. Naredite polno varnostno kopijo in ustavite strežnik. Uporabite Synix z običajnimi dovoljenji Windows.
 2. Nastavite in uporabite natančno Minecraft različico, nalagalnik, in nakladalnik graditi prvi.
-3. V nadzornem centru Minecraft → Načini in vstavki izberite paket za uvoz strežnika. Izberite Modrinth .mrpack ali celoten strežnik ZIP, ki vsebuje dejanske mods/plugins in nastavitvene datoteke.
+3. Modi in vtičniki → Uvozi / posodobi paket  ·  JAR / ZIP / MRPACK
 4. Neobvezni strežniški moduli se izpustijo, razen če niso izbrani neobvezni strežnikski moduli. Samo odjemalec Modrinth vnosi in odjemalci razveljavitve niso uvoženi.
 5. Pregled rezultatov skeniranja, metapodatkov, preskoči vsebino in vsako datoteko, ki jo je treba dodati, zamenjati ali odstraniti. Potrdite le, če so vir in spremembe ustrezni.
 6. Zaženite ročno po namestitvi, preberite konzolo in preizkusite povezavo z odjemalcem.
 
-Uvoznik ne izvaja s paketom dostavljenih začetnih skript, zamenja svetov ali nadomesti korena server.properties. Prenesi avtorjevo polno paket strežnika, če odjemalec CurseForge izvoz vsebuje samo prenos manifest. Zasebni prenosi, nepodprti gostitelji ali nepodprti nalagalniki potrebujejo avtorjeve podprte datoteke strežnika; Synix ne zaobide omejitev ponudnika.
+Uvoznik ne izvaja s paketom dostavljenih začetnih skript, zamenja svetov ali nadomesti korena server.properties. Prenesi avtorjevo polno paket strežnika, če odjemalec CurseForge izvoz vsebuje samo prenos manifest. Zasebni prenosi, nepodprti gostitelji ali nepodprti nalagalniki potrebujejo avtorjeve podprte datoteke strežnika; Synix ne zaobide omejitev ponudnika.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth prenosi so hash-preverjeni. Podprti metapodatki JAR se pregledujejo glede na nakladalnik, vsebino samo odjemalca, podvojene ID-je in prijavljene odvisnosti brez delovanja JAR. Pregled je potreben zaradi neznanih metapodatkov in kompleksnih različic. Čisto skeniranje ali pomanjkanje ugotovljenih konfliktov ne zagotavlja, da je mod varen ali združljiv. Manjkajoče odvisnosti se ne prenašajo tiho.
 
-Ponovni uvoz istega poimenovanega paketa lahko odstrani svoje predhodno upravljane JAR, ki niso več prisotni, vendar šele, ko se te datoteke še vedno ujemajo z njihovimi zabeleženimi hashes. Neobvladane JAR in svetovne datoteke se ne odstranijo. Nastavitvene datoteke, ki jih zagotavlja novo pakiranje, lahko nadomestijo starejše; predogled jih prikaže, preden potrdite. Obdržite isto ime datoteke strežnika-ZIP pri posodabljanju tega paketa, tako da je prepoznan kot isti paket.
+ID dodatka  ·  1.0 → 1.1  ·  Odstrani mod-1.0.jar  ·  Dodaj mod-1.1.jar  ·  Obnovitev sprememb → Razveljavi/obnovi spremembo
 
 SVETOVNO UPRAVLJANJE
 Uporabite Worlds za seznam priznanih svetov. Uvozi World ZIP kopira en svet ujemanja-edition v novo imenovano mapo; ne nadomesti obstoječega sveta ali pretvori med Java in Bedrock. Izberite instaliran svet in Aktivirajte svet, da spremenite ime stopnje in svetovno nastavitev Synix. Naslednji začetek naloži izbrani svet. Spreminjanje semena vpliva na generacijo novega sveta, ne pa na obstoječi teren.

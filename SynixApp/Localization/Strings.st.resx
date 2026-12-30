@@ -11256,7 +11256,7 @@ Ntlafatso pele ho tlhokomelo: {5}</value>
     <value>Na u ka sebelisa lefatše leo u le khethileng qalong e latelang? Lefatše la hona joale le lula ka har'a disk. Khetha feela lefatše le lumellanang le khatiso, phetolelo, le liphetoho tsa seva sena.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ho kenya sephutheloana sena sa seva se tšeptjoang? Pakete ea Modrinth e ka jarolla lifaele tse ngotsoeng ho tsoa mehloling e lumelletsoeng ea HTTPS. Li-mods le li-script tsa papali li tsamaisa khoutu ka har'a seva sa papali. Ho hlophisoa ha eona, ho se sebetse hantle ha eona, ho lumellana ha eona le ho hlahloba li-antivirus tse teng hase tiiso ea hore e tla sireletseha. Hlahloba liphetoho tsohle pele u li sebelisa.</value>
+    <value>Ho kenya sephutheloana sena sa seva se tšeptjoang? Pakete ea Modrinth / CurseForge e ka jarolla lifaele tse ngotsoeng ho tsoa mehloling e lumelletsoeng ea HTTPS. Li-mods le li-script tsa papali li tsamaisa khoutu ka har'a seva sa papali. Ho hlophisoa ha eona, ho se sebetse hantle ha eona, ho lumellana ha eona le ho hlahloba li-antivirus tse teng hase tiiso ea hore e tla sireletseha. Hlahloba liphetoho tsohle pele u li sebelisa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Litlhahlobo li bala metadata ntle le ho kenya khoutu ea mod. Mefuta e rarahaneng ea liphetolelo, ho itšetleha ka maemo, le metadata e meng e kopantsoeng / ea lefa li hloka tlhahlobo ea matsoho. Litlhahlobo tsena ha li tiise ho lumellana kapa ho ba sieo ha malware.</value>
@@ -11859,7 +11859,7 @@ Ho koala lintlha kapa fensetere ea lisebelisoa ha ho emise papali. Sebelisa kets
 2. Fetola script ea maemo a seva ho hlalosa lethathamo la khetho ea 'mapa, li-ticker le li-password.
 
 3. Litokomane tsa semmuso: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Khetha khatiso ea Minecraft pele u khetha mekhoa kapa litlhophiso tsa khokahano. Java le Bedrock ke mefuta ea seva e arohaneng; Bedrock hase mojaro oa Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Khetha khatiso ea Minecraft pele u khetha mekhoa kapa litlhophiso tsa khokahano. Java le Bedrock ke mefuta ea seva e arohaneng; Bedrock hase mojaro oa Java.
 
 HLOKA SERVER
 1. Etsa tlaleho ea Minecraft 'me u khethe Java kapa Bedrock.
@@ -11871,14 +11871,14 @@ HLOKA SERVER
 7. Etsa backup pele u eketsa li-mods.
 
 JAVA LE BEDROCK
-Likhetho tsa Java li kenyelletsa Vanilla, Fabric, Forge, NeoForge, Paper, le Purpur moo ho hahoang teng. Sebelisa phetolelo le ho haha bakhethoa; Paper le Purpur li sebelisa li-plugins, ha Fabric, Forge, le NeoForge li sebelisa li-mods tsa tsona tse tsamaellanang. Synix e jarolla nako ea ho matha e khethiloeng ho mofani oa eona oa semmuso.
+Likhetho tsa Java li kenyelletsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, le Purpur moo ho hahoang teng. Sebelisa phetolelo le ho haha bakhethoa; Paper le Purpur li sebelisa li-plugins, ha Fabric / Quilt, Forge, le NeoForge li sebelisa li-mods tsa tsona tse tsamaellanang. Synix e jarolla nako ea ho matha e khethiloeng ho mofani oa eona oa semmuso.
 
 Bedrock e sebelisa sephutheloana sa semmuso sa Bedrock Dedicated Server mme ha e sebelise Java.
 
 SEBELISA MODIMO
 Khetha mochine oa ho kenya o hlokahalang ke li-mods tsa hao. Bapisa phetolelo ea Minecraft, mojaro, ho itšetleha, le litlhoko leha e le life tsa lehlakoreng la mofani.
 
-Fabric, Forge, NeoForge, le plugin-server liphutheloana ha li fapanyetsana. Ho theha foldara ea li-mods kapa li-plugins ha ho kenye mojaro o hlokahalang kapa moralo oa seva. Browse Catalog ha e iketsetse modpack kapa ho kenya tse itšetlehileng ka eona.
+Fabric / Quilt, Forge, NeoForge, le plugin-server liphutheloana ha li fapanyetsana. Ho theha foldara ea li-mods kapa li-plugins ha ho kenye mojaro o hlokahalang kapa moralo oa seva. Browse Catalog ha e iketsetse modpack kapa ho kenya tse itšetlehileng ka eona.
 
 TLHOKOMELISO
 Configure e laola server.properties le litlhophiso tse tobileng tsa khatiso. Java e boetse e fana ka Spectator mode. Litekanyetso tsa theknoloji le litaelo li boloka foromo eo Minecraft e e lebelletseng.
@@ -12106,19 +12106,19 @@ Haeba bothata bo ntse bo tsoela pele, ngola ketso eo, phoso e nepahetseng, le ka
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seva e inehetseng e etsa GameUserSettings.ini. Synix e boloka faele e hlahisitsoeng 'me e laola litlhophiso tsa seva tse fanoeng ka likhetho tsa ho qala.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E hloka Metamod e lumellanang: Mohloli le MohloliMod haha bakeng sa mofuta ona oa seva. Li-plugins tsa .smx tse hlophisitsoeng li kena ho fortressforever/addons/sourcemod/plugins; Liphetolelo tse tsamaeang le tsona, gamedata le li-extensions li boloka lifaele tsa tsona tse ngotsoeng.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Liteko tsa Khokahano le Palo ea Libapali</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Kenya kapa Ntlafatsa MODPACK ea Seva
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Kenya kapa Ntlafatsa MODPACK ea Seva
 1. Etsa backup e feletseng ea seva 'me u emise seva. Sebelisa Synix ka litumello tse tloaelehileng tsa Windows.
 2. Beha le ho sebelisa pakete e nepahetseng ea mofuta oa Minecraft, mojaro le mojaro oa pele.
-3. Ho Minecraft Control Center → Mods &amp; Plugins, khetha Import Server Pack. Khetha Modrinth .mrpack kapa seva e feletseng ea ZIP e nang le li-mods/plugins tsa sebele le lifaele tsa tlhophiso.
+3. Li-mods le li-plugins → Ho kenya / ho ntjhafatsa pakete  ·  JAR / ZIP / MRPACK
 4. Li-mods tse ikhethileng tsa seva lia tlosoa ntle le ha ho khethiloe ho kenyelletsa li-mods tsa seva tse ikhethileng. Lintlha tsa Modrinth le li-overrides tsa bareki ha li kenngoe.
 5. Hlahloba sephetho sa ho hlahloba, litlhahlobo tsa metadata, litaba tse tlositsoeng, le faele e 'ngoe le e 'ngoe e lokelang ho eketsoa, ho nkeloa sebaka kapa ho tlosoa. Netefatsa feela haeba mohloli le liphetoho li loketse.
 6. Qala ka letsoho kamora ho kenya, bala console, 'me u leke khokahano e lumellanang ea moreki.
 
-Morekisi ha a tsamaise li-script tsa ho qala tse fanoeng ka pakete, a nkela lefatše sebaka, kapa a ngola motso oa server.properties. Khoasolla sephutheloana se felletseng sa moqapi haeba CurseForge e romelloang kantle ho naha e na le lenane la ho jarolla feela. Li-download tsa poraefete, li-host tse sa tšehetsoeng, kapa li-loaders tse sa tšehetsoeng li hloka lifaele tsa seva tse tšehelitsoeng ke mongoli; Synix ha e fete lithibelo tsa mofani.
+Morekisi ha a tsamaise li-script tsa ho qala tse fanoeng ka pakete, a nkela lefatše sebaka, kapa a ngola motso oa server.properties. Khoasolla sephutheloana se felletseng sa moqapi haeba CurseForge e romelloang kantle ho naha e na le lenane la ho jarolla feela. Li-download tsa poraefete, li-host tse sa tšehetsoeng, kapa li-loaders tse sa tšehetsoeng li hloka lifaele tsa seva tse tšehelitsoeng ke mongoli; Synix ha e fete lithibelo tsa mofani.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Lits'oalo tsa Modrinth li hlahlojoa. Metadata e tšehetsoeng ea JAR e hlahlojoa bakeng sa mojaro, litaba tsa bareki feela, li-ID tse kopitsoang, le ho itšetleha ho phatlalalitsoeng ntle le ho tsamaisa JAR. Metadata e sa tsejoeng le mefuta e rarahaneng ea liphetolelo e hloka ho hlahlojoa. Ho hlahlojoa ka tsela e hloekileng kapa ho se fumanoe mathata ha ho tiise hore mod ke e sireletsehileng kapa e lumellanang le eona. Lintho tse itšetlehileng ka tsona tse sieo ha li jarolloe ka lenyele.
 
-Ho kenya pakete e nang le lebitso le tšoanang ho ka tlosa JARs ea eona e neng e laoloa pele e seng e le teng, empa ha feela lifaele tseo li ntse li tšoana le li-hashes tsa tsona tse tlalehiloeng. JARs le lifaele tsa lefatše tse sa laoloang ha li tlosoe. Lifaele tsa tlhophiso tse fanoeng ke pakete e ncha li ka nka sebaka sa tsa khale; ponelopele e li bontša pele u netefatsa. Boloka lebitso la faele le tšoanang la seva-ZIP ha u ntjhafatsa pakete eo e le hore e tsejoe e le pakete e tšoanang.
+ID ea tlatsetso  ·  1.0 → 1.1  ·  Tlosa mod-1.0.jar  ·  Eketsa mod-1.1.jar  ·  Ho khutlisetsoa ha phetoho → Ho etsolla / ho hlaphoheloa phetoho
 
 TŠEBELETSO EA LEFATŠE
 Sebelisa Lefatše ho thathamisa lefatše le tsejoang. Import World ZIP e kopitsa lefatše le le leng la khatiso e lumellanang foldareng e ncha e nang le lebitso; ha e ngole holim'a lefatše le teng kapa e fetole pakeng tsa Java le Bedrock. Khetha lefatše le kentsoeng 'me u sebelise Lefatše ho fetola lebitso la boemo le Synix's world setting hammoho. Qalo e latelang e kenya lefatše le khethiloeng. Ho fetola peō ho ama ho thehoa ha lefatše le lecha, eseng sebaka se teng.

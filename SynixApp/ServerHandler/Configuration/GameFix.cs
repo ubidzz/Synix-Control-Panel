@@ -667,7 +667,15 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			return result;
 		}
 
-		public static async Task<bool> PostInstall(GameServer server)
+		public static Task<bool> PostInstall(GameServer server)
+		{
+			// The Minecraft path creates configuration backups and applies files synchronously.
+			return GameCapabilityResolver.UsesMinecraftConfiguration(server)
+				? Task.Run(() => PostInstallCore(server))
+				: PostInstallCore(server);
+		}
+
+		private static async Task<bool> PostInstallCore(GameServer server)
 		{
 			if (string.IsNullOrWhiteSpace(server.InstallPath) ||
 				!Directory.Exists(server.InstallPath))

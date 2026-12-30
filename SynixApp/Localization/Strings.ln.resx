@@ -11256,7 +11256,7 @@ Koyebisa liboso ya kobatela: {5}</value>
     <value>Na ebandeli, salelá mokili oyo oponi? Mokili ya lelo ezali kaka na diskɛ. Poná kaka mokili oyo eyokani na libongoli, libongoli, mpe ba mods ya serveur oyo.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Okotinda yango na kompanyi ya ba serveur oyo otyelaka motema? Pakiti Modrinth ekoki kozwa ba fichiers ya référence na ba sources HTTPS endimami. Ba mod mpe ba scripts ya masano esalaka code na kati ya serveur ya masano. Ndenge ya kosala yango, ndenge oyo ebongisami, ndenge oyo ekokani na ba-antivirus, mpe makambo mosusu ezali te mpo na kobatela yango. Talelá makambo nyonso oyo ebongwani liboso ya kosalela yango.</value>
+    <value>Okotinda yango na kompanyi ya ba serveur oyo otyelaka motema? Pakiti Modrinth / CurseForge ekoki kozwa ba fichiers ya référence na ba sources HTTPS endimami. Ba mod mpe ba scripts ya masano esalaka code na kati ya serveur ya masano. Ndenge ya kosala yango, ndenge oyo ebongisami, ndenge oyo ekokani na ba-antivirus, mpe makambo mosusu ezali te mpo na kobatela yango. Talelá makambo nyonso oyo ebongwani liboso ya kosalela yango.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ba chèques batángaka metadata kozanga kobakisa code ya mod. Bandelo ya libongoli oyo ezali na mindɔndɔ te, makambo oyo etondi na mitindá, mpe metadata mosusu oyo ezwami na kati ya mwa biteni to oyo etikali ya kala esɛngaka ete bátalela yango na maniskri. Ba contrôles wana ezali kopesa ndanga te ete malware ezali te to ekokani na yango.</value>
@@ -11859,7 +11859,7 @@ Kofungola fenetre moko ya koyeba makambo mingi to ya kotala biloko oyo ezali na 
 2. Bongisá script ya ba paramètres ya serveur mpo na kolimbola ba liste, ba tickers, mpe ba mots de passe.
 
 3. Mikanda ya Leta: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Poná libongoli ya Minecraft liboso ya kopona ba modus to ba paramètres ya connexion. Java mpe Bedrock ezali ba serveur ya ndenge na ndenge; Bedrock ezali loader ya Java te.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Poná libongoli ya Minecraft liboso ya kopona ba modus to ba paramètres ya connexion. Java mpe Bedrock ezali ba serveur ya ndenge na ndenge; Bedrock ezali loader ya Java te.
 
 TALÁ MOSALA
 1. Kobongisa entrée Minecraft mpe pona Java to Bedrock.
@@ -11871,14 +11871,14 @@ TALÁ MOSALA
 7. Zwá lokasa ya ebandeli liboso okɔtisa ba mod.
 
 Java mpe BEDROCK
-Java ezali Vanille, Fabric, Forge, NeoForge, Paper, mpe Purpur. Salelá libongoli mpe bongisá ba sélecteurs; Paper mpe Purpur basalelaka ba plugins, nzokande Fabric, Forge, mpe NeoForge basalelaka ba mods na bango oyo ekokani. Synix ezwaka ngonga ya kobima oyo baponi na site officiel na yango.
+Java ezali Vanille, Fabric / Quilt, Forge, NeoForge, Paper, mpe Purpur. Salelá libongoli mpe bongisá ba sélecteurs; Paper mpe Purpur basalelaka ba plugins, nzokande Fabric / Quilt, Forge, mpe NeoForge basalelaka ba mods na bango oyo ekokani. Synix ezwaka ngonga ya kobima oyo baponi na site officiel na yango.
 
 Bedrock esaleli package ya Bedrock ya Serveur dédié mpe esaleli Java te.
 
 KOKÓMA na makambo oyo ezali kosalema
 Poná masini ya kotya biloko oyo modɛlɛ na yo esɛngi. Ekokani na Minecraft version, loader, dépendances, mpe nyonso requêtes côté client.
 
-Fabric, Forge, NeoForge, mpe ba plugin-server ezali na esika te. Kobongisa folda ya mods to plugins ekotya te loader to framework ya serveur oyo esengeli. Browse Catalog ezali te modpack to installation ya dépendance.
+Fabric / Quilt, Forge, NeoForge, mpe ba plugin-server ezali na esika te. Kobongisa folda ya mods to plugins ekotya te loader to framework ya serveur oyo esengeli. Browse Catalog ezali te modpack to installation ya dépendance.
 
 MOKOKI
 Configure etambwisaka server.properties mpe ba paramètres oyo etali édition. Java ezali mpe na mode Spectateur. Ba valeur ya tekiniki mpe ba commandes ezali kaka ndenge Minecraft azali kozela.
@@ -12106,19 +12106,19 @@ Soki likambo yango ezali kokoba, kobá kokoma makambo oyo esalemaki, libunga ya 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seva oyo etyami mpo na bato nyonso esali GameUserSettings.ini. Synix ebatelaka fichier yango mpe ebatelaka ba paramètres ya serveur oyo epesami na nzela ya ba options ya lancement.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Esengeli kozala na Metamod:Source mpe SourceMod oyo ebongi mpo na version ya serveur oyo. Ba plugins .smx oyo esalemi ekomi na fortressforever/addons/sourcemod/plugins; Ba traductions, ba gamedata mpe ba extensions oyo ezali na bango elongo ebatelaka ba dossier na yango.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Baekzamɛ ya boyokani mpe motángo ya babɛti</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>KONDIMA to KOZongisa MODPACK ya serveur
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>KONDIMA to KOZongisa MODPACK ya serveur
 1. Salá backup ya kompanyi mobimba mpe kangá yango. Salelá Synix na ndingisa ya Windows.
 2. Bongisá mpe tyelá liboso libongoli ya Minecraft, loader, mpe loader.
-3. Na Minecraft Control Center → Mods &amp; Plugins, poná Import Server Pack. Poná Modrinth .mrpack to ZIP mobimba oyo ezali na ba mods/plugins ya solo mpe ba fichiers de configuration.
+3. Mods &amp; plugins → Pakiti ya import / update  ·  JAR / ZIP / MRPACK
 4. Babwakaka ba modus optionnels ya serveur soki baponi te ba modus optionnels ya serveur inclure. Ba entrées Modrinth ya ba client kaka mpe ba overrides ya ba client ezali te na import.
 5. Talelá makambo nyonso oyo ezali na kati, ata mpe bafiliale nyonso oyo esengeli kobakisama to kolongola. Talelá yango kaka soki esika yango euti mpe soki mbongwana ezali na ntina.
 6. Kobá kosala yango na mabɔkɔ nsima ya kotya yango, tángá console mpe meká koyeba soki ezali na boyokani.
 
-Moyemi-mbongo akosalela te ba script ya lancement oyo epesami na pakiti, azongisaka te ba monde, to mpe atondisi te root server.properties. Zwá kompanyi mobimba ya serveur ya mokomi soki client ya Export ya CurseForge ezali kaka na manifeste ya téléchargement. Ba téléchargements privés, ba hébergeurs oyo basungaka te, to ba chargeurs oyo basungaka te esɛngaka ba fichiers ya serveur ya mokomi; Synix ezangaka te kokata bandelo ya bapesi biloko.
+Moyemi-mbongo akosalela te ba script ya lancement oyo epesami na pakiti, azongisaka te ba monde, to mpe atondisi te root server.properties. Zwá kompanyi mobimba ya serveur ya mokomi soki client ya Export ya CurseForge ezali kaka na manifeste ya téléchargement. Ba téléchargements privés, ba hébergeurs oyo basungaka te, to ba chargeurs oyo basungaka te esɛngaka ba fichiers ya serveur ya mokomi; Synix ezangaka te kokata bandelo ya bapesi biloko.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ba téléchargements ya Modrinth ezali na ba hash. Ba metadata ya JAR oyo esimbami ezali kotunama mpo na ba loader, contenu ya client kaka, ID ya kopemama, mpe dépendances oyo emonisami kozanga ete JAR esalema. Metadata oyo eyebani te mpe bandelo ya libongoli ya mpasi esɛngaka kotalela yango. Soki moto asali scan ya pɛto to soki amoni te ete ezali na makambo oyo eyokani te, yango elingi koloba te ete mod ezali malamu to ebongi. Makambo oyo ebungá ezali kobimisama na nkuku te.
 
-Kozongisa lisusu pakiti ya nkombo moko ekoki kolongola JAR oyo bazalaki kosalela liboso, oyo ezali lisusu te, kasi kaka soki ba fichiers yango ekokani na hash oyo bakomaki. Ba JAR mpe ba fichiers ya mokili oyo ebatelami te ekolongwa te. Ba fichiers ya configuration oyo ezali na paquet ya sika ekoki kolongola ba fichiers ya kala; emonisaka bango liboso ya kondima yango. Kobatela nkombo ya fichier ya serveur-ZIP ndenge moko ntango ozali kobakisa pakiti yango mpo báyeba yango lokola pakiti yango.
+ID ya kobakisa  ·  1.0 → 1.1  ·  Kolongola yango mod-1.0.jar  ·  Kokɔtisa mod-1.1.jar  ·  Kobongola ndenge ya kozonga → Kofuta / kozongisa mbongwana
 
 BOKONZI ya mokili mobimba
 Salelá mokili mpo na kotánga mokili oyo eyebani. Kokɔtisa Mokili ZIP bakopi moko ya mokili oyo ekokani na libongoli na kati ya folda ya nkombo ya sika; ezali kokoma mokili moko te to kobongola yango kati na Java mpe Bedrock te. Poná mokili moko oyo etyami mpe activer Mokili mpo na kobongola nkombo ya nivo mpe mokili ya Synix. Na ebandeli oyo elandi, okomona mokili oyo baponi. Kobongola mboto ekoki kosala ete mokili ya sika ebotama, kasi mabele ya sika te.

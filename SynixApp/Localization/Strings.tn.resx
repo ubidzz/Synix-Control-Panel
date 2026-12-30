@@ -11256,7 +11256,7 @@ Tlhabololo pele ga tlhokomelo: {5}</value>
     <value>A o ka dirisa lefatshe le o le tlhophileng mo tshimologong e e latelang? Lefatshe la gone jaanong le nna mo disiking. Tlhopha lefatshe fela le le tsamaisanang le kgatiso, mofuta, le di-mods tsa seva eno.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Tsenya pakete eno e o e ikanyang ya seva? Sephuthelwana sa Modrinth se ka kgona go tsenya difaele tse di umakilweng go tswa mo metsweding e e amogetsweng ya HTTPS. Di-mods le dikwalelo tsa motshameko di tsamaisa khoutu mo teng ga seva ya motshameko. Thulaganyo, hash, go tsamaisana, le ditlhatlhobo tsa di-antivirus tse di leng teng ga di tlhomamise gore di sireletsegile. Sekaseka diphetogo tsotlhe pele o di dirisa.</value>
+    <value>Tsenya pakete eno e o e ikanyang ya seva? Sephuthelwana sa Modrinth / CurseForge se ka kgona go tsenya difaele tse di umakilweng go tswa mo metsweding e e amogetsweng ya HTTPS. Di-mods le dikwalelo tsa motshameko di tsamaisa khoutu mo teng ga seva ya motshameko. Thulaganyo, hash, go tsamaisana, le ditlhatlhobo tsa di-antivirus tse di leng teng ga di tlhomamise gore di sireletsegile. Sekaseka diphetogo tsotlhe pele o di dirisa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ditshekatsheko di bala metadata kwa ntle ga go laisa khoutu ya mod. Diphatlha tse di raraaneng tsa mefuta, go ikaega ka maemo, le metadata e mengwe e e kopantsweng/ya bogologolo e tlhoka tshekatsheko ya seatla. Ditlhatlhobo tseno ga di tlhomamise gore di a tsamaisana kgotsa gore ga go na di-malware.</value>
@@ -11859,7 +11859,7 @@ Go tswala dintlha kana fensetere ya motlhatlhobi wa didiriswa ga go emise motsha
 2. Fetola script ya di-setting tsa seva go tlhalosa lenaane la go tlhopha dimmapa, di-ticker, le diphasewete.
 
 3. Ditokomane tsa semmuso: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Tlhopha kgatiso ya Minecraft pele ga o tlhopha di-mods kgotsa dithulaganyo tsa kgolagano. Java le Bedrock ke mefuta ya di-server tse di farologaneng; Bedrock ga se mojaro wa Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Tlhopha kgatiso ya Minecraft pele ga o tlhopha di-mods kgotsa dithulaganyo tsa kgolagano. Java le Bedrock ke mefuta ya di-server tse di farologaneng; Bedrock ga se mojaro wa Java.
 
 TSAYA SERVER eno
 1. Tlhopha Minecraft mme o tlhophe Java kgotsa Bedrock.
@@ -11871,14 +11871,14 @@ TSAYA SERVER eno
 7. Boloka lefatshe la tiro pele o tsenya di-mods.
 
 JAVA LE BEDROCK
-Ditlhopho tsa Java di akaretsa Vanilla, Fabric, Forge, NeoForge, Paper, le Purpur fa go na le dikago. Dirisa mofuta le go aga batlhophi; Paper le Purpur di dirisa di-plugins, fa Fabric, Forge le NeoForge di dirisa di-mods tsa tsone tse di tshwanang. Synix e tsaya nako e e tlhophilweng go tswa mo motlameding wa yone wa semmuso.
+Ditlhopho tsa Java di akaretsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, le Purpur fa go na le dikago. Dirisa mofuta le go aga batlhophi; Paper le Purpur di dirisa di-plugins, fa Fabric / Quilt, Forge le NeoForge di dirisa di-mods tsa tsone tse di tshwanang. Synix e tsaya nako e e tlhophilweng go tswa mo motlameding wa yone wa semmuso.
 
 Bedrock e dirisa sephuthelwana sa semmuso sa Bedrock Dedicated Server mme ga e dirise Java.
 
 TSAMAISANA LE MODIMO
 Tlhopha modulasetilo yo o tlhokwang ke di-mods tsa gago. Tshwana le mofuta wa Minecraft, mojaro, ditshegetso, le ditlhokego tsa letlhakore la modirisi.
 
-Fabric, Forge, NeoForge, le diphuthelwana tsa plug-in-server ga di a fetofetoga. Go dira foldara ya di-mods kgotsa di-plugins ga go tsenye loader e e tlhokegang kgotsa thulaganyo ya seva. Browse Catalog ga se modpack e e itirisang kgotsa go tsenngwa ga dilo tse di ikaegileng ka yone.
+Fabric / Quilt, Forge, NeoForge, le diphuthelwana tsa plug-in-server ga di a fetofetoga. Go dira foldara ya di-mods kgotsa di-plugins ga go tsenye loader e e tlhokegang kgotsa thulaganyo ya seva. Browse Catalog ga se modpack e e itirisang kgotsa go tsenngwa ga dilo tse di ikaegileng ka yone.
 
 TSHWANTSHO
 Configure e laola server.properties le thulaganyo e e rileng ya thulaganyo. Java gape e na le mokgwa wa Spectator. Boleng jwa setegeniki le ditaolo di nna mo sebopegong se Minecraft e se lebeletseng.
@@ -12106,19 +12106,19 @@ Fa bothata bo tswelela pele, kwala kgato, phoso e e nepagetseng, le tshobokanyo 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server e e neetsweng e dira GameUserSettings.ini. Synix e boloka faele e e tlhagisitsweng mme e laola di-setting tsa seva tse di tlametsweng ka di-option tsa go simolola.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E tlhoka Metamod:Source le SourceMod e e tsamaelanang le mofuta ono wa seva. Di-plugin tsa .smx tse di rulagantsweng di tsena mo fortressforever/addons/sourcemod/plugins; dithanolo tse di tsamaisanang le tsone, gamedata le dilwana tse di atolositsweng di nna di ntse di na le difoldara tsa tsone tse di kwadilweng.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Diteko tsa Kgolagano le Dipalo tsa Badiri</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Go tsenya kgotsa go tlhabolola MODPACK ya Seva
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Go tsenya kgotsa go tlhabolola MODPACK ya Seva
 1. Dira gore go nne le khopi e e feletseng ya server mme o e emise. Dirisa Synix ka tetla ya Windows e e tlwaelegileng.
 2. Tlhoma mme o dirise mofuta wa pakete ya Minecraft e e nepagetseng, mojaro, le go aga mojaro pele.
-3. Mo Minecraft Control Center → Mods &amp; Plugins, tlhopha Import Server Pack. Tlhopha Modrinth .mrpack kgotsa ZIP e e feletseng ya seva e e nang le di-mods/di-plugins tsa nnete le difaele tsa thulaganyo.
+3. Di-mods le di-plugins → Tsenya / tlhabolola pakete  ·  JAR / ZIP / MRPACK
 4. Di-optional server mods di a tlolwa ntle fela le fa go tlhophilwe gore Include optional server mods. Go tsenngwa ga Modrinth ya modirisi fela le go sutisiwa ga modirisi ga go a tsenngwa.
 5. Sekaseka matswela a go tlhatlhoba, ditlhatlhobo tsa metadata, diteng tse di tloditsweng, le faele nngwe le nngwe e e tshwanetseng go tsenngwa, go emisediwa kgotsa go tlosiwa. Tlhomamisa fela fa motswedi le diphetogo di tshwanela.
 6. Simolola ka seatla fa o sena go e tsenya, bala console, mme o leke kgokagano ya modirisi e e tsamaelanang.
 
-Morekantle ga a dirise di-script tse di tsentsweng mo paketeng, go emisetsa lefatshe, kgotsa go kwala godimo ga modi wa server.properties. Tsenya sephuthelwana sa modiri se se tletseng fa CurseForge ya moreki e na le lenane la ditsenyo fela. Ditshidiso tsa poraefete, di-host tse di sa tshegediweng, kgotsa di-loaders tse di sa tshegediweng di tlhoka gore mokwadi a tshegetse difaele tsa seva; Synix ga e fete dithibelo tsa motlamedi.
+Morekantle ga a dirise di-script tse di tsentsweng mo paketeng, go emisetsa lefatshe, kgotsa go kwala godimo ga modi wa server.properties. Tsenya sephuthelwana sa modiri se se tletseng fa CurseForge ya moreki e na le lenane la ditsenyo fela. Ditshidiso tsa poraefete, di-host tse di sa tshegediweng, kgotsa di-loaders tse di sa tshegediweng di tlhoka gore mokwadi a tshegetse difaele tsa seva; Synix ga e fete dithibelo tsa motlamedi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads di tlhatlhobilwe ke hash. JAR metadata e e tshegetswang e tlhatlhobiwa go bona loader, diteng tsa modirisi fela, di-ID tse di kopantsweng, le ditshegetso tse di begilweng ntle le go tsamaisa JAR. Metadata e e sa itsiweng le mefuta ya dithanolo tse di raraaneng di tlhoka go sekasekwa. Go tlhatlhoba go go phepa kana go tlhoka dikgotlhang tse di lemogilweng ga go tlhomamise gore mod e babalesegile kana e a tsamaisana. Ditlamelo tse di tlhaelang ga di latlhiwe ka tidimalo.
 
-Go tsenya gape pakete e e nang le leina le le tshwanang go ka tlosa di-JAR tsa yone tse di neng di tsamaisiwa pele tse di sa tlholeng di le teng, mme fela fa difaele tseo di sa ntse di tsamaisana le di-hashes tsa tsone tse di kwadilweng. JARs tse di sa laolweng le difaele tsa lefatshe ga di tlosiwe. Difaele tsa thulaganyo tse di tlamelwang ke pakete e ntšha di ka emisetsa tsa bogologolo; ponelopele e di bontsha pele ga o netefatsa. Boloka leina le le tshwanang la faele ya server-ZIP fa o tlhabolola pakete eo gore e lemogwe jaaka pakete e e tshwanang.
+ID ya tlaleletso  ·  1.0 → 1.1  ·  Tlosa mod-1.0.jar  ·  Tsenya mod-1.1.jar  ·  Go busediwa ga phetogo → Go busetsa morago phetogo
 
 GO LAOLWA GA LEFATSHE
 Dirisa Worlds go kwala maina a dipolanete tse di lemogilweng. Import World ZIP e kopolola lefatshe le le tshwanang-kgatiso mo foldareng e ntshwa e e nang le leina; ga e kwale lefatshe le le leng teng kgotsa go fetola magareng ga Java le Bedrock. Tlhopha lefatshe le le tsentsweng mme o bo o tsenya Activate World go fetola leina la maemo le Synix's world setting mmogo. Tshimologo e e latelang e tsenya lefatshe le le tlhophilweng. Go fetolwa ga peo go ama go bopiwa ga lefatshe le lesha, e seng lefelo le le leng teng.

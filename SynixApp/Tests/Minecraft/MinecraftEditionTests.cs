@@ -74,12 +74,14 @@ public sealed class MinecraftEditionTests : IDisposable
 	}
 
 	[Theory]
-	[InlineData("1.20.6", false)]
+	[InlineData("1.20", false)]
+	[InlineData("1.20.1", true)]
+	[InlineData("1.20.6", true)]
 	[InlineData("1.21", true)]
 	[InlineData("1.21.1", true)]
 	[InlineData("26.1", true)]
 	[InlineData("latest", true)]
-	public void NeoForgeIsOfferedOnlyForMinecraft121AndNewer(
+	public void NeoForgeRecognizesSupportedMinecraftReleases(
 		string version,
 		bool expected)
 	{
@@ -261,6 +263,7 @@ public sealed class MinecraftEditionTests : IDisposable
 	[Theory]
 	[InlineData(MinecraftMetadataService.VanillaLoader)]
 	[InlineData(MinecraftMetadataService.FabricLoader)]
+	[InlineData(MinecraftMetadataService.QuiltLoader)]
 	[InlineData(MinecraftMetadataService.ForgeLoader)]
 	[InlineData(MinecraftMetadataService.NeoForgeLoader)]
 	public void EveryJavaLoaderUsesTheSharedMinecraftServerProperties(string loader)

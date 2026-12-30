@@ -11256,7 +11256,7 @@ Update saméméh pangropéa: {5}</value>
     <value>Paké dunya nu dipilih dina ngamimitian saterusna? Dunya ayeuna tetep dina disk. Ngan pilih dunya anu cocog sareng édisi, vérsi, sareng mod ieu server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ngimpor pak sérver nu dipercaya ieu? Paket Modrinth tiasa ngaunduh file anu dirujuk tina sumber HTTPS anu disatujuan. Mods jeung naskah kaulinan ngajalankeun kode di jero server game. Layout, hash, kasaluyuan, sareng cek antivirus anu sayogi sanés jaminan kaamanan. Pariksa sagala parobahan saméméh nerapkeun eta.</value>
+    <value>Ngimpor pak sérver nu dipercaya ieu? Paket Modrinth / CurseForge tiasa ngaunduh file anu dirujuk tina sumber HTTPS anu disatujuan. Mods jeung naskah kaulinan ngajalankeun kode di jero server game. Layout, hash, kasaluyuan, sareng cek antivirus anu sayogi sanés jaminan kaamanan. Pariksa sagala parobahan saméméh nerapkeun eta.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Pariksa maca metadata tanpa ngamuat kode mod. Rentang versi kompléks, kagumantungan kondisional, jeung sababaraha metadata bundled/legacy merlukeun tinjauan manual. Pariksa ieu teu ngajamin kasaluyuan atawa henteuna malware.</value>
@@ -11859,7 +11859,7 @@ Nutup jandéla detil atawa sumberdaya-monitor teu eureun game. Pamakéan dashboa
 2. Édit naskah setélan server pikeun nangtukeun daptar pilihan peta, ticker, jeung kecap akses.
 
 3. Dokuméntasi resmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilih édisi Minecraft saméméh milih mods atawa setélan sambungan. Java jeung Bedrock mangrupakeun tipeu server anu misah; Bedrock lain hiji loader Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Pilih édisi Minecraft saméméh milih mods atawa setélan sambungan. Java jeung Bedrock mangrupakeun tipeu server anu misah; Bedrock lain hiji loader Java.
 
 Nyetel server nu
 1. Jieun hiji éntri Minecraft jeung pilih Java atawa Bedrock.
@@ -11871,14 +11871,14 @@ Nyetel server nu
 7. Nyieun cadangan dunya gawé saméméh nambahkeun mod.
 
 Java jeung Bedrock
-Java pilihan kaasup Vanilla, Fabric, Forge, NeoForge, Paper, jeung Purpur dimana ngawangun anu sadia. Paké versi jeung ngawangun selectors; Paper jeung Purpur maké plugins, sedengkeun Fabric, Forge, jeung NeoForge maké mods nu cocog. Synix ngundeur runtime nu dipilih ti panyadia resmina.
+Java pilihan kaasup Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, jeung Purpur dimana ngawangun anu sadia. Paké versi jeung ngawangun selectors; Paper jeung Purpur maké plugins, sedengkeun Fabric / Quilt, Forge, jeung NeoForge maké mods nu cocog. Synix ngundeur runtime nu dipilih ti panyadia resmina.
 
 Bedrock ngagunakeun resmi Bedrock dedicated Server paket jeung teu make Java.
 
 PIKEUN KAHIRUPAN
 Pilih loader nu diperlukeun ku mods Anjeun. Cocog jeung versi Minecraft, loader, dependencies, jeung sagala sarat sisi klien.
 
-Paket Fabric, Forge, NeoForge, jeung plugin-server teu bisa ditukeurkeun. Nyieun mod atawa folder plugins teu masangkeun loader atawa kerangka server nu diperlukeun. Browse Catalog teu otomatis modpack atawa dependencies instalasi.
+Paket Fabric / Quilt, Forge, NeoForge, jeung plugin-server teu bisa ditukeurkeun. Nyieun mod atawa folder plugins teu masangkeun loader atawa kerangka server nu diperlukeun. Browse Catalog teu otomatis modpack atawa dependencies instalasi.
 
 Konfigurasi
 Konfigurasi manages server.properties jeung édisi-spésifik setélan. Java ogé nawiskeun modeu Spectator. Nilai teknis jeung paréntah tetep bentukna Minecraft nyangka.
@@ -12106,19 +12106,19 @@ Lamun masalahna tetep aya, catetan lampahna, kasalahan nu pasti, jeung éditan l
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server khusus nyiptakeun GameUserSettings.ini. Synix ngajaga éta file anu dihasilkeun sareng ngatur setélan server anu disayogikeun ngalangkungan pilihan peluncuran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Merlukeun Metamod:Source jeung SourceMod anu cocog pikeun versi server ieu. Plugin .smx anu dikompilasi asup kana fortressforever/addons/sourcemod/plugins; panarjamahan, gamedata jeung ekstensi tetep folder documented maranéhanana.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tes Konéksi jeung Jumlah Pamaén</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Masang atawa ngamutahirkeun hiji Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Masang atawa ngamutahirkeun hiji Server MODPACK
 1. Jieun cadangan server pinuh jeung eureun server. Paké Synix kalawan idin Windows normal.
 2. Nyetel jeung nerapkeun versi Minecraft pak, loader, jeung loader ngawangun kahiji.
-3. Dina Minecraft Control Center → Mods &amp; Plugins, pilih Import Server Pack. Pilih Modrinth .mrpack atawa ZIP server lengkep nu ngandung mod/plugin jeung file konfigurasi.
+3. Mods &amp; plugins → Pakét Impor / Apdet  ·  JAR / ZIP / MRPACK
 4. Modeu server opsional dileungitkeun kacuali kaasup modeu server opsional dipilih. Éntri Modrinth klien-ngan jeung overrides klien teu diimpor.
 5. Pariksa hasil scan, pariksa metadata, eusi anu dileungitkeun, jeung unggal file anu rék ditambihan, diganti, atawa dipiceun. Konfirmasi ngan lamun sumber jeung parobahan anu luyu.
 6. Mimitian sacara manual sanggeus instalasi, baca konsol, sarta uji sambungan klien nu cocog.
 
-Importor henteu ngajalankeun skrip peluncuran anu disayogikeun pakét, ngagentos dunya, atanapi nyalin root server.properties. Ngundeur pak pangarang nu lengkep lamun CurseForge klien ékspor ngandung ngan hiji download manifest. Ngundeur pribadi, host nu teu dirojong, atawa loader nu teu dirojong butuh file server nu dirojong ku pangarangna; Synix teu bypass larangan panyadia.
+Importor henteu ngajalankeun skrip peluncuran anu disayogikeun pakét, ngagentos dunya, atanapi nyalin root server.properties. Ngundeur pak pangarang nu lengkep lamun CurseForge klien ékspor ngandung ngan hiji download manifest. Ngundeur pribadi, host nu teu dirojong, atawa loader nu teu dirojong butuh file server nu dirojong ku pangarangna; Synix teu bypass larangan panyadia.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth undeuran anu hash-dipariksa. Métadata JAR anu dirojong dipariksa pikeun loader, eusi klien-hijina, ID duplikat, sareng kagumantungan anu dinyatakeun tanpa ngajalankeun JAR. Metadata anu teu dipikanyaho sareng kisaran versi kompléks meryogikeun tinjauan. Scan anu bersih atawa kurangna konflik nu diidentipikasi henteu ngajamin mod téh aman atawa cocog. Kagiatan nu leungit teu diundeur sacara sepi.
 
-Ngimpor deui paket nu ngaranna sarua bisa ngaluarkeun JAR-na nu geus teu aya deui, tapi ngan lamun file-file éta masih cocog jeung hash-hash anu kacatet. JARs unmanaged jeung file dunya teu dihapus. file konfigurasi disadiakeun ku pak anyar bisa ngaganti leuwih heubeul; nu sawangan nembongkeun eta saméméh anjeun mastikeun. Tetep ngaran file server-ZIP nu sarua lamun ngamutahirkeun pakét nu jadi dipikawanoh salaku pakét nu sarua.
+Add-on ID  ·  1.0 → 1.1  ·  Dipiceun mod-1.0.jar  ·  Tambahkeun mod-1.1.jar  ·  Pamulihan parobahan → Balikkeun / cageur parobahan
 
 PANGALAMAN DUNYA
 Paké Dunya pikeun daptar dunya nu dipikawanoh. Import World ZIP nyalin hiji dunya édisi anu cocog kana folder anu dingaranan anyar; eta teu overwrite hiji dunya aya atawa ngarobah antara Java jeung Bedrock. Pilih hiji dunya nu dipasang jeung Aktipkeun Dunya pikeun ngarobah ngaran tingkat jeung setélan dunya Synix babarengan. Dimimitian saterusna ngamuat dunya nu dipilih. Ngarobah bibit mangaruhan generasi dunya anyar, teu taneuh aya.

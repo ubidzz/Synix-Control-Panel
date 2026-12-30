@@ -11256,7 +11256,7 @@ Fɛɛrɛ min bɛ wele ko {5}</value>
     <value>I bɛ diɲɛ sugandi min na, i ka o ta fan dɔ la wa? Bi diɲɛ bɛ to diski kan. Diɲɛ kelen dɔrɔn de sugandi min bɛnnen don nin baarada in ka sɛbɛn, a bayɛlɛmani, ani a cogoyaw la.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Aw bɛ nin baara kɛli kɛ ka baara kɛ ni a ye wa? Modrinth pakɛti bɛ se ka sɛbɛn ɲɛfuraw bila ka bɔ HTTPS sɛbɛn ɲɛsiraw la. Mods ni game scriptw bɛ code bila game server kɔnɔ. A labɛncogo, hashing, bɛnbaliya, ani banakisɛfagalan lajɛ minnu bɛ yen, olu tɛ sigida ɲuman ye. A' ye o yɛlɛmaniw bɛɛ lajɛ sani i ka u kɛ.</value>
+    <value>Aw bɛ nin baara kɛli kɛ ka baara kɛ ni a ye wa? Modrinth / CurseForge pakɛti bɛ se ka sɛbɛn ɲɛfuraw bila ka bɔ HTTPS sɛbɛn ɲɛsiraw la. Mods ni game scriptw bɛ code bila game server kɔnɔ. A labɛncogo, hashing, bɛnbaliya, ani banakisɛfagalan lajɛ minnu bɛ yen, olu tɛ sigida ɲuman ye. A' ye o yɛlɛmaniw bɛɛ lajɛ sani i ka u kɛ.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Sɛgɛsɛgɛli bɛ metadata kalan n'o tɛ mod code bila. Diɲɛ suguya minnu ka gɛlɛn, danfaraw, ani metadata dɔw lajɛlen / kɔrɔmanw ye, olu ka kan ka sɛgɛsɛgɛli kɛ u bolo. Nin sɛgɛsɛgɛli ninnu t'a jira k'a jɛyalen don ko malware tɛ yen wala a tɛ yen.</value>
@@ -11859,7 +11859,7 @@ N'i bɛ kunnafoni dɔw datugu wala i bɛ baara kɛ ni fɛɛrɛw ye, o tɛ jɔyɔ
 2. Aw bɛ baara kɛ ka saratiw sigi senfɛ walasa ka lɛtɛrɛw, tagamasiyɛnw ani kumalabanaw sugandi.
 
 3. Fɛɛrɛ min bɛ wele ko https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Aw bɛ Minecraft sɛbɛnni sugandi sani aw ka modw wala jɛmukanw sugandi. Java ni Bedrock ye server suguyaw ye; Bedrock tɛ Java bagabaga ye.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Aw bɛ Minecraft sɛbɛnni sugandi sani aw ka modw wala jɛmukanw sugandi. Java ni Bedrock ye server suguyaw ye; Bedrock tɛ Java bagabaga ye.
 
 K'i ka baara kɛyɔrɔ sigi
 1. A' ye Minecraft sɛbɛn dɔ dilan ka Java walima Bedrock sugandi.
@@ -11871,14 +11871,14 @@ K'i ka baara kɛyɔrɔ sigi
 7. I ka baara kɛcogo lajɛ sani i ka modw fara u kan.
 
 Java ani BEDROCK
-Java sugandiliw ye Vanilla, Fabric, Forge, NeoForge, Paper, ani Purpur yɔrɔ minnu na, olu bɛ sɔrɔ. Aw bɛ nin version in ta ani aw bɛ a sugandili fɛn dɔw dilan; Paper ni Purpur bɛ plugins kɛ, k'a sɔrɔ Fabric, Forge, ani NeoForge bɛ u ka modɔnw kɛ. Synix bɛ baara waati sugandili bila a ka baarakɛla la.
+Java sugandiliw ye Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ani Purpur yɔrɔ minnu na, olu bɛ sɔrɔ. Aw bɛ nin version in ta ani aw bɛ a sugandili fɛn dɔw dilan; Paper ni Purpur bɛ plugins kɛ, k'a sɔrɔ Fabric / Quilt, Forge, ani NeoForge bɛ u ka modɔnw kɛ. Synix bɛ baara waati sugandili bila a ka baarakɛla la.
 
 Bedrock bɛ baara kɛ ni Bedrock Dedicated Server pakɛti ye ani a tɛ baara kɛ ni Java ye.
 
 I KA ƝƐNƆW LA
 Aw bɛ aw ka modw ɲini min na. A bɛ bɛn Minecraft waleya ma, a bɛ tali kɛ, a bɛ tali kɛ, ani a bɛ kanminɛli ɲini fɛn o fɛn.
 
-Fabric, Forge, NeoForge ani plugin-server pakɛtiw tɛ falenfalen ye. Mods walima plugins ka fɔlifɛn dilanni tɛ laadaladon wala serfɛri jɔyɔrɔ ɲini. Browse Catalog tɛ modpack wala dependency installation automatic ye.
+Fabric / Quilt, Forge, NeoForge ani plugin-server pakɛtiw tɛ falenfalen ye. Mods walima plugins ka fɔlifɛn dilanni tɛ laadaladon wala serfɛri jɔyɔrɔ ɲini. Browse Catalog tɛ modpack wala dependency installation automatic ye.
 
 FASOKAN
 Configure bɛ server.properties ni sɛbɛnni kɛrɛnkɛrɛnnen taabolow mara. Java fana bɛ Spectator cogoya di. Fɛɛrɛsiraw ni fɔlenw bɛ Minecraft kɔnɔna cogo kelen na.
@@ -12106,19 +12106,19 @@ Ni gɛlɛya bɛ tɔ, ka baarakɛcogo sɛbɛn, fili kɛcɔgɔ, ani ka jatɛminɛ 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sɛnɛkɛla kɛrɛnkɛrɛnnen bɛ GameUserSettings.ini dilan. Synix b'o kunnafonidila min dilan, a bɛ o mara ani a bɛ baara kɛ ni baaradenw ka layiridenw ye.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>A ka kan ni Metamod:Source ani SourceMod jɔyɔrɔ bɛnnen ye nin baarada in kɔnɔ. Compiled .smx plugins go in fortressforever/addons/sourcemod/plugins; Sɛbɛw bayɛlɛmaniw, game dataw ani a kɔrɔɲɔgɔnmaw bɛ u ka sɛbɛninw mara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kɔrɔbɔli sɛgɛsɛgɛli ni ɲɔgɔndantigɛlaw jateminɛ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SÉRƐBƐRA MODPACK KƆNƆ walima ka a yɛlɛ
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SÉRƐBƐRA MODPACK KƆNƆ walima ka a yɛlɛ
 1. A' ye backup kɛ k'a bali ka baara kɛ. Aw bɛ Synix ta ni Windows labɛnw ye.
 2. Minecraft version, loader, ani loader build bɛ kɛ fɔlɔ ka o labɛn.
-3. Minecraft Control Center → Mods &amp; Plugins kɔnɔ, aw bɛ Import Server Pack sugandi. Aw bɛ Modrinth .mrpack sugandi walima baarada ZIP dafalen min bɛ sɔrɔ modi/plugins tiɲɛniw ani konfigirasiɔn sɛbɛninw na.
+3. Mods &amp; plugins → Import / update packet  ·  JAR / ZIP / MRPACK
 4. Aw bɛ aw tɛgɛsɛgɛri kɛ ka kunnafoniw di u ma. Modrinth sɛbɛnniw ni kunnafoni minnu bɛ sɔrɔ kantigɛliden dɔrɔn na, olu tɛ se ka di.
 5. A' ye sɛgɛsɛgɛli kɛ, ka metadata lajɛ, ka kɔnɔna min kofɔlen tɛ, ani a' ye sɛbɛnw bɛɛ lajɛ minnu ka kan ka fara, k'u falenfalen, walima k'u bɔ. Aw bɛ a fɔ ko aw ye sɛbɛn ɲɛ nin ye:
 6. Aw bɛ a bila ni bolo ye, aw bɛ konsoli kalan, ani aw bɛ a lajɛ ko a bɛnnen don ni a ye.
 
-Dɔgɔtɔrɔ tɛ se ka fɛn bila senfɛ ni a tɛ se ka fɛn bila senfɛ. server.properties. Aw bɛ sɛbɛnnikɛla ka baaradafura bɛɛ jabi n'o ye CurseForge client export dɔ ye min kɔnɔna ye jabilibolo dɔrɔn de ye. Diɲɛ min bɛ kunnafoni bila mɔgɔ dɔ kan, a tigi tɛ se ka o kunnafoni bila mɔgɔ wɛrɛ fɛ. Synix t'a to a tɛ se ka bali ka baara kɛ ni a tigi ye.
+Dɔgɔtɔrɔ tɛ se ka fɛn bila senfɛ ni a tɛ se ka fɛn bila senfɛ. server.properties. Aw bɛ sɛbɛnnikɛla ka baaradafura bɛɛ jabi n'o ye CurseForge client export dɔ ye min kɔnɔna ye jabilibolo dɔrɔn de ye. Diɲɛ min bɛ kunnafoni bila mɔgɔ dɔ kan, a tigi tɛ se ka o kunnafoni bila mɔgɔ wɛrɛ fɛ. Synix t'a to a tɛ se ka bali ka baara kɛ ni a tigi ye.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth binkanniw ye hash-segin. JAR ka metadata minnu bɛ dɛmɛ don, olu lajɛlen don ni jɔrɔbaa ye, ni kunnafoni sɔrɔyɔrɔ dɔrɔn tɛ, ni ID fila tɛ, ani ni u y'a jira ko u lafililen don ni JAR tɛ baara kɛ. Metadata dɔnnenw ni sɛbɛnni suguya gɛlɛmanw bɛ kan ka sɛgɛsɛgɛ. Sɛgɛsɛgɛli jɛlen walima bɛnbaliya minnu tɛ yen, olu tɛ se k'a jira ko mod bɛ se ka bali wala ko a bɛ bɛn. Fanga min bɛ yen, o tɛ bila sen na.
 
-N'i bɛ segin ka na ni a tɔgɔ kelen ye, o bɛ se ka a ka JAR minnu mara ka kɔrɔ, olu tɛ yen tugun, nka n'o faliw bɛ bɛn u ka hash sɛbɛnnenw ma dɔrɔn. JAR ni diɲɛ kunnafoni minnu ma mara, olu tɛ bɔ yen. Fɛɛrɛ minnu bɛ kɛ ka ɲɛsin sigida kuraw ma, olu bɛ se ka kɔrɔlenw sigi sen kan. Aw bɛ u lajɛ ɲɛfɛ sani aw ka a jɛya. Aw bɛ a tɔgɔ kelen mara ni aw bɛ a sɛbɛn ɲɛ ZIP la walasa a ka dɔn ko o ye sɛbɛn ɲɛ kelen ye.
+Fɛɛrɛ wɛrɛ:  ·  1.0 → 1.1  ·  Aw bɛ a labɔ mod-1.0.jar  ·  Ka fara o kan mod-1.1.jar  ·  Fɛɛrɛ minnu na aw bɛ a yɛlɛma ka segin → Fɛɛrɛ min na aw bɛ se ka a yɛlɛma
 
 DUNI ƝƐNAMAYA
 Aw bɛ diɲɛw kofɔ minnu dɔnnen don. Ka diɲɛ ZIP sɛbɛri kɛ ka diɲɛ kɛlɛn ɲɔgon-dɔnni kɛ folda kura dɔ la min tɔgɔ bɔra; a tɛ sɛbɛnni kɛ diɲɛ kan min bɛ yen walima ka yɛlɛma Java ni Bedrock cɛ. Aw bɛ diɲɛ sigi yɔrɔ dɔ sugandi ani ka diɲɛ kɛcogo yɛlɛma walisa aw ka Synix tɔgɔ ni diɲɛ sigi yɔrɔ yɛlɛma ɲɔgɔn fɛ. O kɔ, u ye diɲɛ min sugandi, o bɛ daminɛ. Ka kisɛ yɛlɛma, o bɛ kɛ sababu ye ka diɲɛ kura sɔrɔ, a tɛ kɛ yɔrɔ kɔrɔlen na.

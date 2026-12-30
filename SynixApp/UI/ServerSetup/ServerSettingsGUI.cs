@@ -103,6 +103,18 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			}
 		}
 
+		private string? _initialMinecraftRuntime;
+
+		internal void BeginMinecraftSetup(string runtime)
+		{
+			if (_isEditMode || pnlPageGeneral.HasSelectedGame) return;
+			bool bedrock = runtime == MinecraftControlProfile.BedrockEdition;
+			_initialMinecraftRuntime = bedrock ? null : MinecraftMetadataService.RequireLoader(runtime);
+			pnlPageGeneral.cmbMinecraftEdition.SelectedItem = bedrock
+				? MinecraftControlProfile.BedrockEdition : MinecraftControlProfile.JavaEdition;
+			pnlPageGeneral.cmbGame.SelectedItem = "Minecraft";
+		}
+
 		internal void OpenAutomationPage() => btnNavAutomation_Click(this, EventArgs.Empty);
 
 		private void ConfigureModernShell()
@@ -467,7 +479,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				Add("VerificationStep.Install", $"SteamCMD {bundled.AppId} · {bundled.DownloadContents}");
 				Add("VerificationStep.Start", bundled.ServerCommand);
 			}
-			Add("ServerSetup.Review.Version", pnlPageGeneral.GameVersion);
+			Add("ServerSetup.Review.Version", pnlPageGeneral.GameVersionForInstall);
 			if (pnlPageGeneral.IsMinecraftSelected)
 			{
 				Add("ServerSetup.Review.Edition", pnlPageGeneral.MinecraftEdition);
@@ -840,6 +852,12 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 						"ServerSetup.Validation.MinecraftVersionRequired");
 					_requirementsReady = false;
 				}
+				else if (minecraftLoaderNeedsAttention)
+				{
+					_validationMessage = LocalizationManager.Get(
+						"ServerSetup.Validation.MinecraftLoaderRequired");
+					_requirementsReady = false;
+				}
 				else if (pnlPageSecurity.RequiredAdminPasswordMissing)
 				{
 					_validationMessage = LocalizationManager.Get(
@@ -864,12 +882,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				{
 					_validationMessage = LocalizationManager.Get(
 						"ServerSetup.Validation.RequiredDetail", worldSettingsError);
-					_requirementsReady = false;
-				}
-				else if (minecraftLoaderNeedsAttention)
-				{
-					_validationMessage = LocalizationManager.Get(
-						"ServerSetup.Validation.MinecraftLoaderRequired");
 					_requirementsReady = false;
 				}
 				else if (missingRequirement != null)
@@ -1187,7 +1199,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					: pnlPageNetwork.RconPassword,
 				InstallPath = pnlPageInstall.InstallPath.Trim(),
 				MaxRam = pnlPageGeneral.MaximumRam,
-				GameVersion = pnlPageGeneral.GameVersion,
+				GameVersion = pnlPageGeneral.GameVersionForInstall,
 				MinecraftEdition = isMinecraft
 					? pnlPageGeneral.MinecraftEdition
 					: MinecraftControlProfile.JavaEdition,
@@ -1302,7 +1314,14 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					ServerRegistry.Servers.Add(NewServer);
 				}
 
-				if (masterData != null)
+				// The install flow fetches the icon on a worker after the runtime is ready.
+				// An uncached icon must never hold up saving a Minecraft server.
+				if (isMinecraft)
+				{
+					if ((ServerIconCache.Icons.GetValueOrDefault(NewServer.Game) ?? _existingServer?.DisplayIcon) is Image icon)
+						NewServer.DisplayIcon = icon;
+				}
+				else if (masterData != null)
 				{
 					string fullExecutablePath =
 						GameLaunchCommandBuilder.ResolveExecutablePath(
@@ -1384,9 +1403,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					if (pnlPageGeneral.IsMinecraftSelected)
 					{
 						await pnlPageGeneral.RefreshMinecraftRuntimeAsync(
-							_existingServer?.MinecraftLoader ??
-								MinecraftMetadataService.VanillaLoader,
-							_existingServer?.MinecraftLoaderVersion ?? "Official");
+							_existingServer?.MinecraftLoader ?? _initialMinecraftRuntime ?? MinecraftMetadataService.VanillaLoader,
+							_existingServer?.MinecraftLoaderVersion, chooseRecommendedBuild: _initialMinecraftRuntime != null,
+							suggestInitialRelease: _initialMinecraftRuntime != null);
+						_initialMinecraftRuntime = null;
 					}
 				}
 			}

@@ -405,7 +405,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cardMinecraftRuntime.FillColor = Color.FromArgb(17, 27, 45);
 			cardMinecraftRuntime.Location = new Point(0, 242);
 			cardMinecraftRuntime.Name = "cardMinecraftRuntime";
-			cardMinecraftRuntime.Size = new Size(914, 200);
+			cardMinecraftRuntime.Size = new Size(914, 148);
 			cardMinecraftRuntime.TabIndex = 2;
 			cardMinecraftRuntime.Visible = true;
 
@@ -456,7 +456,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cmbMinecraftEdition.Items.AddRange(new object[] { "Java", "Bedrock" });
 			cmbMinecraftEdition.Location = new Point(24, 72);
 			cmbMinecraftEdition.Name = "cmbMinecraftEdition";
-			cmbMinecraftEdition.Size = new Size(260, 34);
+			cmbMinecraftEdition.Size = new Size(162, 34);
 			cmbMinecraftEdition.TabIndex = 3;
 
 			// lblMinecraftLoader
@@ -464,10 +464,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblMinecraftLoader.BackColor = Color.FromArgb(17, 27, 45);
 			lblMinecraftLoader.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
 			lblMinecraftLoader.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftLoader.Location = new Point(24, 106);
+			lblMinecraftLoader.Location = new Point(206, 52);
 			lblMinecraftLoader.Name = "lblMinecraftLoader";
 			lblMinecraftLoader.Size = new Size(43, 15);
-			lblMinecraftLoader.TabIndex = 2;
+			lblMinecraftLoader.TabIndex = 4;
 			lblMinecraftLoader.Text = LocalizationManager.Get("ServerSetup.Runtime.Loader");
 
 			// cmbMinecraftLoader
@@ -481,21 +481,21 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cmbMinecraftLoader.ForeColor = Color.FromArgb(245, 247, 251);
 			cmbMinecraftLoader.FormattingEnabled = true;
 			cmbMinecraftLoader.ItemHeight = 28;
-			cmbMinecraftLoader.Items.AddRange(new object[] { "Vanilla", "Fabric", "Forge" });
-			cmbMinecraftLoader.Location = new Point(24, 126);
+			cmbMinecraftLoader.Items.AddRange(new object[] { "Vanilla", "Fabric", "Quilt", "Forge", "NeoForge" });
+			cmbMinecraftLoader.Location = new Point(206, 72);
 			cmbMinecraftLoader.Name = "cmbMinecraftLoader";
-			cmbMinecraftLoader.Size = new Size(260, 34);
-			cmbMinecraftLoader.TabIndex = 3;
+			cmbMinecraftLoader.Size = new Size(186, 34);
+			cmbMinecraftLoader.TabIndex = 5;
 
 			// lblMinecraftLoaderVersion
 			lblMinecraftLoaderVersion.AutoSize = true;
 			lblMinecraftLoaderVersion.BackColor = Color.FromArgb(17, 27, 45);
 			lblMinecraftLoaderVersion.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
 			lblMinecraftLoaderVersion.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftLoaderVersion.Location = new Point(310, 106);
+			lblMinecraftLoaderVersion.Location = new Point(412, 52);
 			lblMinecraftLoaderVersion.Name = "lblMinecraftLoaderVersion";
 			lblMinecraftLoaderVersion.Size = new Size(88, 15);
-			lblMinecraftLoaderVersion.TabIndex = 4;
+			lblMinecraftLoaderVersion.TabIndex = 6;
 			lblMinecraftLoaderVersion.Text = LocalizationManager.Get("Text.55519B4895A4D9906EDA");
 
 			// cmbMinecraftLoaderVersion
@@ -510,10 +510,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cmbMinecraftLoaderVersion.ForeColor = Color.FromArgb(245, 247, 251);
 			cmbMinecraftLoaderVersion.FormattingEnabled = true;
 			cmbMinecraftLoaderVersion.ItemHeight = 28;
-			cmbMinecraftLoaderVersion.Location = new Point(310, 126);
+			cmbMinecraftLoaderVersion.Location = new Point(412, 72);
 			cmbMinecraftLoaderVersion.Name = "cmbMinecraftLoaderVersion";
-			cmbMinecraftLoaderVersion.Size = new Size(350, 34);
-			cmbMinecraftLoaderVersion.TabIndex = 5;
+			cmbMinecraftLoaderVersion.Size = new Size(254, 34);
+			cmbMinecraftLoaderVersion.TabIndex = 7;
 
 			// lblMinecraftJava
 			lblMinecraftJava.Anchor = AnchorStyles.Top | AnchorStyles.Right;
@@ -521,10 +521,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblMinecraftJava.BackColor = Color.FromArgb(17, 27, 45);
 			lblMinecraftJava.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
 			lblMinecraftJava.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftJava.Location = new Point(686, 106);
+			lblMinecraftJava.Location = new Point(686, 52);
 			lblMinecraftJava.Name = "lblMinecraftJava";
 			lblMinecraftJava.Size = new Size(82, 15);
-			lblMinecraftJava.TabIndex = 6;
+			lblMinecraftJava.TabIndex = 8;
 			lblMinecraftJava.Text = LocalizationManager.Get("Text.88C573E39AAAD5793190");
 
 			// lblMinecraftJavaValue
@@ -533,11 +533,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblMinecraftJavaValue.BorderStyle = BorderStyle.FixedSingle;
 			lblMinecraftJavaValue.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
 			lblMinecraftJavaValue.ForeColor = Color.FromArgb(32, 214, 199);
-			lblMinecraftJavaValue.Location = new Point(686, 126);
+			lblMinecraftJavaValue.Location = new Point(686, 72);
 			lblMinecraftJavaValue.Name = "lblMinecraftJavaValue";
 			lblMinecraftJavaValue.Padding = new Padding(10, 0, 10, 0);
 			lblMinecraftJavaValue.Size = new Size(204, 34);
-			lblMinecraftJavaValue.TabIndex = 7;
+			lblMinecraftJavaValue.TabIndex = 9;
 			lblMinecraftJavaValue.Text = LocalizationManager.Get("Text.37B681C48EE6D830AF79");
 			lblMinecraftJavaValue.TextAlign = ContentAlignment.MiddleLeft;
 
@@ -547,10 +547,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblMinecraftRuntimeHelper.BackColor = Color.FromArgb(17, 27, 45);
 			lblMinecraftRuntimeHelper.Font = new Font("Segoe UI", 8F);
 			lblMinecraftRuntimeHelper.ForeColor = Color.FromArgb(158, 172, 194);
-			lblMinecraftRuntimeHelper.Location = new Point(24, 170);
+			lblMinecraftRuntimeHelper.Location = new Point(24, 116);
 			lblMinecraftRuntimeHelper.Name = "lblMinecraftRuntimeHelper";
 			lblMinecraftRuntimeHelper.Size = new Size(866, 18);
-			lblMinecraftRuntimeHelper.TabIndex = 8;
+			lblMinecraftRuntimeHelper.TabIndex = 10;
 			lblMinecraftRuntimeHelper.Text = LocalizationManager.Get("Text.69B1390848A4F53A80A2");
 
 			// cardCompatibility
@@ -567,7 +567,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cardCompatibility.Controls.Add(lblLastTestedVersion);
 			cardCompatibility.CornerRadius = 12;
 			cardCompatibility.FillColor = Color.FromArgb(17, 27, 45);
-			cardCompatibility.Location = new Point(0, 458);
+			cardCompatibility.Location = new Point(0, 406);
 			cardCompatibility.Name = "cardCompatibility";
 			cardCompatibility.Size = new Size(914, 146);
 			cardCompatibility.TabIndex = 3;

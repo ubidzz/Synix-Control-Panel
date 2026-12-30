@@ -184,7 +184,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 				GameServer? server = GetSelectedServer();
 				if (server == null || !ModSystemCatalog.CanOpenManager(server))
 					return;
-				using ModPluginManager dialog = new(server);
+				using Form dialog = CreateAddOnManager(server);
 				dialog.ShowDialog(this);
 			};
 
@@ -587,7 +587,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			rtbLog.SelectionLength = 0;
 			rtbLog.SelectionColor = ResolveLogColor(textColor);
 
-			if (rtbLog.Lines.Length > 500)
+			if (rtbLog.GetLineFromCharIndex(rtbLog.TextLength) >= 500)
 			{
 				rtbLog.ReadOnly = false;
 				rtbLog.Select(0, rtbLog.GetFirstCharIndexFromLine(100));
@@ -599,7 +599,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			rtbLog.SelectionFont = isBold ? boldFont : regularFont;
 			rtbLog.AppendText(
 				timeStamp + displayedMessage + Environment.NewLine);
-			rtbLog.SelectionStart = rtbLog.Text.Length;
+			rtbLog.SelectionStart = rtbLog.TextLength;
 			rtbLog.ScrollToCaret();
 		}
 
@@ -787,7 +787,13 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 			if (btnReadiness != null) btnReadiness.Enabled = hasSelection;
 			if (btnServerOptions != null) btnServerOptions.Enabled = hasSelection;
-			if (btnConfigure != null) btnConfigure.Enabled = hasSelection;
+			if (btnConfigure != null)
+			{
+				btnConfigure.Enabled = hasSelection;
+				string title = server != null && GameDatabase.IsMinecraft(server.Game)
+					? MinecraftAddOnText.Get("OpenPanel") : LocalizationManager.Get("Text.6DEFAFA2CAA653041739");
+				if (btnConfigure.Text != title) LocalizationManager.SetDataText(btnConfigure, title);
+			}
 			if (btnStart != null) btnStart.Enabled = hasSelection;
 			if (btnRestart != null) btnRestart.Enabled = hasSelection;
 			if (btnStop != null) btnStop.Enabled = hasSelection;
@@ -1013,7 +1019,14 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			switch (choice.SelectedChoice)
 			{
 				case AddServerChoice.CreateNew:
-					await Core.Instance.AddServerAndReport();
+					await Core.Instance.AddServerAndReport(showMinecraftProgress: ShowInstallStatus);
+					break;
+				case AddServerChoice.Minecraft:
+					using (MinecraftRuntimeChoiceDialog picker = new())
+					{
+						if (picker.ShowDialog(this) == DialogResult.OK)
+							await Core.Instance.AddServerAndReport(picker.Choice, ShowInstallStatus);
+					}
 					break;
 				case AddServerChoice.ImportExisting:
 					using (ExistingServerImportWizard import = new())
@@ -1031,6 +1044,12 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			if (isInitializing) return;
 			GameServer? selectedServer = GetSelectedServer();
 			if (selectedServer == null) return;
+			if (sender == btnConfigure && GameDatabase.IsMinecraft(selectedServer.Game))
+			{
+				using MinecraftControlCenter panel = new(selectedServer);
+				panel.ShowDialog(this);
+				return;
+			}
 			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "EditConfig"))
 			{
 				AppendLog(lockMsg, Color.Orange);
@@ -1313,6 +1332,10 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 					ex.Message);
 			}
 		}
+
+		internal static Form CreateAddOnManager(GameServer server) => GameDatabase.IsMinecraft(server.Game)
+			? new MinecraftControlCenter(server, openLibrary: true)
+			: new ModPluginManager(server);
 
 		internal static void UpdateModPluginManagerMenuItem(ToolStripMenuItem item, GameServer? server)
 		{

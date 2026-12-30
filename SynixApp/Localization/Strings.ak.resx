@@ -11256,7 +11256,7 @@ Nkrataa a wɔde di dwuma ansa na wɔretie: {5}</value>
     <value>Fa wiase a wɔapaw no di dwuma wɔ mfiase a edi hɔ no mu? Wiase a ɛwɔ hɔ nnɛ no da so wɔ disk so. Paw wiase bi a ɛne saa dwumadifoɔ yi nhyehyeɛ, nkyerɛaseɛ, ne mods hyia nko ara.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Wode saa adansifo a wɔde wɔn ho to wo so yi bae? Modrinth pac bɛtumi atwe file a wɔaka ho asɛm afiri HTTPS nsonsonoeɛ mu. Mods ne game scripts yɛ code wɔ game server no mu. Nhyehyɛe, hash, ɛne nhyehyeɛ, ne antivirus a ɛwɔ hɔ no nyɛ ahobammɔ ho bɔborɔ. Hwehwɛ nsakrae nyinaa mu ansa na wode adi dwuma.</value>
+    <value>Wode saa adansifo a wɔde wɔn ho to wo so yi bae? Modrinth / CurseForge pac bɛtumi atwe file a wɔaka ho asɛm afiri HTTPS nsonsonoeɛ mu. Mods ne game scripts yɛ code wɔ game server no mu. Nhyehyɛe, hash, ɛne nhyehyeɛ, ne antivirus a ɛwɔ hɔ no nyɛ ahobammɔ ho bɔborɔ. Hwehwɛ nsakrae nyinaa mu ansa na wode adi dwuma.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Nhwehwɛmu no kenkan metadata a wonni mod code. Nhwɛso ahorow a emu yɛ den, gyinabea ahorow a wɔhyɛ ho nkuran, ne metadata bi a wɔakyekyɛ/wɔahyɛ mu no hwehwɛ nsaano nhwehwɛmu. Nhwehwɛmu yi nnyɛ adanseɛ sɛ malware no nni hɔ.</value>
@@ -11859,7 +11859,7 @@ Nkrataabu anaa agyinatufo ho nhwehwɛmu hwɛɛfo mfɛnsere no to ban a, ɛrensi 
 2. Twe krataafa a wɔde di dwuma wɔ nkataho no so de kyerɛ nsrahwɛ a wobɛtumi ayɛ, nkataho, ne nsaano nkyerɛwee.
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Paw Minecraft edition ansa na woayi mods anaa connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Paw Minecraft edition ansa na woayi mods anaa connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
 
 SET UP THE SERVER
 1. Wobenya Minecraft na wobenya Java anaa Bedrock.
@@ -11871,14 +11871,14 @@ SET UP THE SERVER
 7. Yɛ adwuma wiase no ho backup ansa na wode mods aka ho.
 
 Java ne Bedrock
-Java hwehwɛɛ Vanilla, Fabric, Forge, NeoForge, Paper, ne Purpur wɔ hɔ a wobedi. Wubetumi akenkan nea ɛto so abiɛsa no. Paper ne Purpur fa plugins, na Fabric, Forge, ne NeoForge fa wɔn matching mods. Synix de n'asɛmti a wɔhyew no kyekyere no wɔ n'asɛmti a wɔhyew no mu.
+Java hwehwɛɛ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ne Purpur wɔ hɔ a wobedi. Wubetumi akenkan nea ɛto so abiɛsa no. Paper ne Purpur fa plugins, na Fabric / Quilt, Forge, ne NeoForge fa wɔn matching mods. Synix de n'asɛmti a wɔhyew no kyekyere no wɔ n'asɛmti a wɔhyew no mu.
 
 Bedrock de official Bedrock Dedicated Server package na ɛnyɛ Java.
 
 Ɛfa Mods
 Yi loader a wo mods hia no. Hwehwɛ Minecraft version, loader, dependencies, ne client-side ahwehwɛde biara.
 
-Fabric, Forge, NeoForge, ne plugin-server pakiti no yɛ asɛkyee. Sɛ woyɛ mods anaa plugins folder a, ɛmfa ho sɛ wobekum loader anaa server framework. Browse Catalog a ɛto so abiɛsa no yɛ modpack anaa dependency installation.
+Fabric / Quilt, Forge, NeoForge, ne plugin-server pakiti no yɛ asɛkyee. Sɛ woyɛ mods anaa plugins folder a, ɛmfa ho sɛ wobekum loader anaa server framework. Browse Catalog a ɛto so abiɛsa no yɛ modpack anaa dependency installation.
 
 Nsɛmti:
 Configure hwɛ server.properties ne edition-specific parameters so. Java nso wɔ Spectator mode. Technical values and controls retain the form expected by Minecraft.
@@ -12106,19 +12106,19 @@ Sɛ ɔhaw no da so ara wɔ hɔ a, kyerɛw adeyɛ no, mfomso pɔtee no, ne kyerɛ
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Adwumayɛfoɔ a wɔde wɔn ho ahyɛ adwuma no yɛ GameUserSettings.ini. Synix di faeloo a ɛwowɔ no so na ɛhwɛ server agyinatuo a wɔde ma wɔ twetiatwa dwumadie mu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Yehia Metamod:Source ne SourceMod a ɛne nhyehyɛeɛ hyia ma saa adwumakuo yi. .smx plugins a wɔahyehyɛ no kɔ fortressforever/addons/sourcemod/plugins mu; Nkyerɛkyerɛmu, game data ne extension a ɛka ho no de wɔn documented folders di dwuma.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Asomdwoeɛ ho sɔhwɛ ne agyinatufoɔ akontaabu</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Nkwampaefo a wɔwɔ Serwer ModPack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Nkwampaefo a wɔwɔ Serwer ModPack
 1. Wobeyi full-server backup na wobeyi server no adi. Wobeyɛ Synix ne normal Windows permissions.
 2. Sete na fa pack no exact Minecraft version, loader, ne loader build di kan.
-3. Wɔ Minecraft Control Center → Mods &amp; Plugins mu no, yi Import Server Pack. Paw Modrinth .mrpack anaa server ZIP a ɛwie pɛyɛ a emu wɔ mods/plugins ne configuration files ankasa.
+3. Mods &amp; plugins → Aduane/ update package  ·  JAR / ZIP / MRPACK
 4. Wɔayi Server Mods a wontua ho ka biara asi nkyɛn, gye sɛ wɔayi Server Mods a wontua ho ka bi. W'ahwɛ ɔmofoɔ no nko ara Modrinth Nkrataa ahodoɔ a w'akyerew so nneema a ɛwɔ sɛ awofoɔ hunu wɔ wɔn nsa ano
 5. Hwɛ scan no ho nsunsuanso, metadata nhwehwɛmu, nsɛm a wɔayi afi mu, ne ɔfã biara a ɛsɛ sɛ wode ka ho, sesa, anaa yi fi hɔ. Sɛ mfitiase ne nsesaeɛ yi fata a, ɛnde gye tom.
 6. Wobekum nea ɛto so abiɛsa akyi no, ka konsole no ho, na wobegye n'asɛmti a ɛto so abiɛsa no.
 
-Nnipa a wonni no, wobegye n'asɛmti no so, na wobegye n'asɛmti so, na wobegye n'asɛmti so server.properties. Wusuasua ɔkyerɛwfo's full server pack sɛ CurseForge klienti a ɛto so abiɛsa yɛ download manifest. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix ntumi nnya nea ɔbea no bɛhyɛ no so.
+Nnipa a wonni no, wobegye n'asɛmti no so, na wobegye n'asɛmti so, na wobegye n'asɛmti so server.properties. Wusuasua ɔkyerɛwfo's full server pack sɛ CurseForge klienti a ɛto so abiɛsa yɛ download manifest. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix ntumi nnya nea ɔbea no bɛhyɛ no so.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads no yɛ hash-check. Wɔhwɛ JAR metadata a wɔgye tom no so hwehwɛ nea ɛrehyehyɛ ade, nea ɛwɔ client-only mu, ID ahorow a wɔakyɛ, ne dependencies a wɔaka ho asɛm no bere a wɔnam JAR no so. Meta-data a wonnim ne nkyerɛase ahorow a emu yɛ den hia nhwehwɛmu. Nhwehwɛmu a emu da hɔ anaa nsonsonoe biara a wonhu mma wonhu sɛ mod bi di mu. Wɔmfa dependencies a ayera no ntwe ase wɔ kommyɛ mu.
 
-Sɛ wo san de pack koro no ara di dwuma bio a, wobɛtumi ayi JARs a w'adi so dada a ɛnni hɔ bio no, nanso sɛ saa files no da so ne wɔn hashes a wɔatwerɛ no di nsɛ a. Wɔmfa JARs ne world files a wɔnhwɛ so nni dwuma no. Configuration files a new pack no de ma no betumi abesi nea atwam no ananmu; Mfonini no kyerɛ wɔn ansa na w'ahyɛ mu den. Fa server-ZIP fael din koro no ara di dwuma bere a woreyɛ saa pack no na ama wɔahu sɛ ɛyɛ pack koro no ara.
+Nkyerɛkyerɛmu foforo  ·  1.0 → 1.1  ·  Yi no mod-1.0.jar  ·  Ka ho mod-1.1.jar  ·  Nsakrae a ɛbɛba mu → Twe/san twe nsakrae no
 
 WORLD MANAGEMENT
 Fa Worlds ma kyerɛw akenkanfo no. Import World ZIP copy one matching-edition world into a new named folder; nea ɛto so abiɛsa no, ɛno nti, ɛnsɛ sɛ wogye adawurubɔfo a wɔwɔ asase so ho adi, na ɛnsɛ sɛ wokɔfa Java ne Bedrock ho. Choose an installed world and Activate World to change level-name and Synix's world setting together. Nneɛma a ɛto so abiɛsa no bɛtow nea wɔhyew no. Nkurɔfo a wɔasra wɔn no yɛ nnipa a wɔwɔ asase so nyinaa, na ɛnyɛ nnipa a wɔwɔ asase so nyinaa.

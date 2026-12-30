@@ -199,7 +199,7 @@ The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Holog
 
 ### Optional Synix Firewall plug-in
 
-Open **Settings → General → Synix Firewall** and choose **Install Firewall**. The plug-in starts in the system tray with Synix. If you also use standalone Firewall v0.1.12 or later, only the first copy runs. The **Firewall** button and **Ctrl+Shift+F** open that copy. When you exit standalone, the installed plug-in starts automatically. Synix downloads compatible plug-in updates automatically and applies them on restart. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
+Open **Settings → General → Synix Firewall** and choose **Install Firewall**. The plug-in starts in the system tray with Synix. Right-click the tray shield and choose **Exit Firewall** to stop monitoring while the Control Panel and servers keep running. If you also use standalone Firewall v0.1.12 or later, only the first copy runs. The **Firewall** button and **Ctrl+Shift+F** open that copy. When you exit standalone, the installed plug-in starts automatically. Synix downloads compatible plug-in updates automatically and applies them on restart. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
 
 ### Interface languages
 
@@ -213,10 +213,22 @@ The language roadmap targets all Windows/.NET languages and separate writing sys
 
 ## ⛏️ Minecraft Java and Bedrock
 
-Minecraft support is isolated from other game-server workflows and includes:
+See the [Minecraft setup and content guide](docs/Minecraft.md) for screenshots, server choices and recovery steps.
+
+Select **Add Server → Minecraft server → Choose server type**. Synix opens the Minecraft Control Center after installation. For an existing server, select it on the dashboard and click **Minecraft panel**. You can check player counts, ports and uptime, open the console, manage worlds, and restore changes from this window.
 
 - Separate Java and Bedrock setup, installation, importing, ports, icons, configuration, and connection guidance.
-- Automatic Java and loader selection for Vanilla, Fabric, Forge, and compatible NeoForge 1.21+ releases.
+- Pick your Minecraft release in **Server identity → Game Version**. Under **Minecraft Runtime**, choose the edition and loader. Synix lists compatible loader builds and the required Java version. Java supports Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, Purpur and Folia.
+- With NeoForge selected, open **Game Version** to see which releases have stable or beta builds. **Loader Version** lists stable builds first. Switching loaders keeps your chosen Minecraft release until you change it.
+- For Java loaders and plugin servers, Synix checks the selected build against the Minecraft release before Review and again during installation. If a saved build is missing or unsupported, choose a matching **Loader Version** to continue. Selecting **latest** saves the exact release shown at Review. Vanilla and Bedrock require no loader build.
+- Install the server before adding a modpack. Match its game and loader versions to the pack's requirements. Back up an existing server before changing its runtime.
+- Stop the server and open **Add content** or go directly to **Server Options → Mod & Plugin Manager**. The content library shows categories for your server type. Use **Browse Modrinth** for matching releases, **Choose files** for JARs and ZIPs, or **Choose folder** to import a folder of JARs. You can drag and drop a group of JARs and simple add-on ZIPs for one review and one undo. Import each full modpack separately.
+- **Mods and plugins** go to `mods` for Fabric, Quilt, Forge and NeoForge or `plugins` for Paper, Purpur and Folia. Folia requires a plugin to declare support. You can include required dependencies when downloading individual mods or plugins. Select an installed JAR to disable or enable it.
+- **Modpacks** accept Modrinth packs and supported server ZIP files. Check the Minecraft version and loader before importing. The library lists the installed mods individually.
+- **Data packs** go in the active Java world's `datapacks` folder. For **Bedrock**, import a `.mcpack`, `.mcaddon` or ZIP to register behavior and resource packs with the active world.
+- **Shaders** go in the player's local Minecraft profile. Choose that folder, then select the shader in a compatible client such as Iris. **Resource packs** can go in that same profile or be offered when players join a Java server. Sharing requires an HTTPS link to the exact ZIP. Synix can use the Modrinth link or a link you supply. Requiring players to accept the pack is optional.
+- Review each change before installing. Use **Change recovery** to undo server file changes. Player files stay separate from the server history. Synix leaves existing player files in place.
+- Synix checks declared dependencies, game and Java versions, loader compatibility, duplicate IDs and client-only mods. These checks cannot predict every runtime conflict. CurseForge manifests with remote files require an approved `SYNIX_CURSEFORGE_API_KEY` and permission to distribute the files. The author's full server ZIP is the simplest option.
 - Installation of Microsoft's official Bedrock Dedicated Server package.
 - Managed `server.properties` and Bedrock configuration values for names, ports, maximum players, worlds, seeds, RCON, supported local-management settings, and native game modes.
 - Native **Survival**, **Creative**, and **Adventure** choices instead of generic PVE/PVP values.
@@ -395,6 +407,8 @@ The Synix knowledge base is included directly in the application and covers:
 - **Quality checks:** Automated tests, CodeQL scanning, package hashes, and a release-readiness report
 
 Official Synix release packages include the .NET 11 runtime and do not require users to install .NET separately. Developers build Synix with the [.NET 11 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0). The repository's `global.json` selects SDK 11.0.100 or a later stable .NET 11 feature band. Source builds and tests run on the .NET 11 Windows Desktop Runtime.
+
+For local releases in Visual Studio 2026, use a Folder publish profile targeting **Desktop → Synix → Publish**. Keep the EXE, MSI and release manifest together there. Synix stages the build under `obj` while it runs the release checks and cleans up that temporary copy afterward. Keep full builds out of `artifacts`.
 
 ## 🖼️ Gallery
 

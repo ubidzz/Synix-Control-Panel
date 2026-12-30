@@ -11256,7 +11256,7 @@ Update vor der Wartung: {5}</value>
     <value>Verwenden Sie die ausgewählte Welt beim nächsten Start? Die aktuelle Welt bleibt auf der Festplatte. Wähl nur e Welt, wo mit de Edition, Version und Mods vo däm Server kompatibel isch.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Dieses vertrauenswürdige Serverpaket importieren? Ein Modrinth-Paket kann referenzierte Dateien von genehmigten HTTPS-Quellen herunterladen. Mods und Spielskripte laufe Code innerhalb vom Spielserver. Layout, Hash, Kompatibilität und verfügbare Antiviren-Prüfungen sind keine Sicherheitsgarantie. Überprüfe Sie alle Änderungen, bevor Sie sie anwenden.</value>
+    <value>Dieses vertrauenswürdige Serverpaket importieren? Ein Modrinth / CurseForge-Paket kann referenzierte Dateien von genehmigten HTTPS-Quellen herunterladen. Mods und Spielskripte laufe Code innerhalb vom Spielserver. Layout, Hash, Kompatibilität und verfügbare Antiviren-Prüfungen sind keine Sicherheitsgarantie. Überprüfe Sie alle Änderungen, bevor Sie sie anwenden.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Prüft Metadaten ohne Mod-Code zu laden. Komplexe Versionsbereiche, bedingte Abhängigkeite und e baar gebündelte/ältere Metadaten erfordere manuelli Überprüfung. Diese Prüfungen garantieren keine Kompatibilität oder Abwesenheit von Malware.</value>
@@ -11859,7 +11859,7 @@ Das Schließe vom Details- oder Ressourcenmonitor-Fenster stoppt das Spiel nit. 
 2. Bearbeiten Sie das Skript für die Servereinstellungen, um Kartenauswahllisten, Tickers und Passwörter zu definieren.
 
 3. Offizielli Dokumentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Wähle die Minecraft-Edition, bevor du Mods oder Verbindungseinstellunge wählst. Java und Bedrock sind unterschiedliche Servertypen; Bedrock ist nicht ein Java Loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Wähle die Minecraft-Edition, bevor du Mods oder Verbindungseinstellunge wählst. Java und Bedrock sind unterschiedliche Servertypen; Bedrock ist nicht ein Java Loader.
 
 Server einrichten
 1. Erstellen Minecraft Eingabe und Auswahl Java oder Bedrock.
@@ -11871,14 +11871,14 @@ Server einrichten
 7. Mache Sie eine Sicherungskopie der Arbeitswelt, bevor Sie Mods hinzufügen.
 
 Java und Bedrock
-D'Java-Variante umfasse Vanilla, Fabric, Forge, NeoForge, Paper und Purpur, wo Builds verfügbar sin. Verwende d Versions- und Build-Selektore; Paper und Purpur use plugins, while Fabric, Forge, und NeoForge Verwenden Sie ihre passenden Mods. Synix lädt die gwählte Laufzeitumgebung vom offizielle Anbieter herunter.
+D'Java-Variante umfasse Vanilla, Fabric / Quilt, Forge, NeoForge, Paper und Purpur, wo Builds verfügbar sin. Verwende d Versions- und Build-Selektore; Paper und Purpur use plugins, while Fabric / Quilt, Forge, und NeoForge Verwenden Sie ihre passenden Mods. Synix lädt die gwählte Laufzeitumgebung vom offizielle Anbieter herunter.
 
 Bedrock verwendet d'offizielle Bedrock Dediziertes Server-Paket und nutzt keini Java.
 
 Match the Mods
 Wähle Sie den Lader, der von Ihren Mods benötigt wird. Passt uf die Minecraft-Version, den Lader, Abhängigkeite und alle clientseitigen Anforderungen.
 
-Fabric, Forge, NeoForge und Plugin-Server-Pakete sind nicht austauschbar. Wenn du e Mods- oder Plugin-Ordner erstellsch, wird de nötige Lader oder Server-Framework nit installiert. Browse Catalog isch kei automatischi Modpack- oder Abhängigkeitsinstallation.
+Fabric / Quilt, Forge, NeoForge und Plugin-Server-Pakete sind nicht austauschbar. Wenn du e Mods- oder Plugin-Ordner erstellsch, wird de nötige Lader oder Server-Framework nit installiert. Browse Catalog isch kei automatischi Modpack- oder Abhängigkeitsinstallation.
 
 KONFIGURATION
 Configure verwaltet server.properties und editionsspezifische Einstellunge. Java Bietet au Zueschauer-Modus. Technische Werte und Befehle behalten die Form, die Minecraft erwartet.
@@ -12106,19 +12106,19 @@ Wenn das Problem weiterhin besteht, notiere Sie die Aktion, den genauen Fehler u
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Der dedizierte Server erstellt GameUserSettings.ini. Synix bewahrt die generierte Datei und verwaltet die Servereinstellunge, wo über Startoptione zur Verfügung gestellt werden.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Benötigt en kompatible Metamod:Source und SourceMod Build für diese Serverversion. Kompilierte.smx Plugins go in fortressforever/addons/sourcemod/plugins; Begleitende Übersetzige, Spieldaten und Erweiterige behalte ihre dokumentierte Ordner.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbindungstests und Spielerzählung</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installiere oder aktualisiere e Server Modpack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installiere oder aktualisiere e Server Modpack
 1. Erstellen Sie eine vollständige Server-Sicherung und stoppen Sie den Server. Verwenden Synix mit normalem Windows Permissions.
 2. Setze und wende die genaue Minecraft Version, Loader und Loader Build zuerst an.
-3. In Minecraft Kontrollzentrum → Mods &amp; Plugins, wähle Import Server Pack. Wähle en Modrinth.mrpack oder e komplette Server ZIP mit aktuellen Mods/Plugins und Konfigurationsdateien.
+3. Mods &amp; Plugins → Import / update pack  ·  JAR / ZIP / MRPACK
 4. Optionale Server-Mods wärde übersprunge, es sei denn Include optional server mods isch wählbar. Client-only Modrinth Einträge und Client-Overrides werden nicht importiert.
 5. Überprüfe Sie das Scanergebnis, Metadatenkontrolle, übersprungene Inhalt und jede Datei, wo hinzugefügt, ersetzt oder entfernt wird. Bestätige nur, wenn die Quelle und Änderungen passend sind.
 6. Starte Sie nach der Installation manuell, lesen Sie die Konsole und testen Sie eine passende Client-Verbindung.
 
-Der Importeur führt keine Startskripte aus, die im Paket enthalten sind, ersetzt keine Welten und überschreibt kein Root-server.properties. Lade das vollständige Serverpaket des Autors herunter, wenn ein CurseForge-Clientexport nur ein Downloadmanifest enthält. Private Herunterladige, nicht unterstützte Hosts oder nicht unterstützte Lader brauche die vom Autor unterstützte Serverdateie; Synix umgeht die Providerbeschränkungen nicht.
+Der Importeur führt keine Startskripte aus, die im Paket enthalten sind, ersetzt keine Welten und überschreibt kein Root-server.properties. Lade das vollständige Serverpaket des Autors herunter, wenn ein CurseForge-Clientexport nur ein Downloadmanifest enthält. Private Herunterladige, nicht unterstützte Hosts oder nicht unterstützte Lader brauche die vom Autor unterstützte Serverdateie; Synix umgeht die Providerbeschränkungen nicht.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth Downloads sind Hash-geprüft. Unterstützte JAR-Metadate wärde auf Loader, Client-only-Inhalt, doppelte IDs und deklarierte Abhängigkeite überprüft, ohne dass de JAR lauft. Unbekannte Metadaten und komplexi Versionsbereiche brauche Überprüfung. Ein sauberer Scan oder das Fehlen identifizierter Konflikte garantiert nicht, dass ein Mod sicher oder kompatibel ist. Fehlende Abhängigkeite wärde nit stillschweigend heruntergelade.
 
-Wenn du das gleichnamige Paket erneut importierst, kannst du die vorher verwalteten JAR-Dateien entfernen, die nicht mehr vorhanden sind, aber nur, wenn diese Dateien immer noch mit ihren aufgezeichneten Hashes übereinstimmen. Nicht verwaltete JAR- und Weltdateien werden nicht entfernt. Konfigurationsdateie, wo vom neje Paket zur Verfüegig stellt wärde, könne älteri ersetze; Die Vorschau zeigt sie, bevor Sie bestätigen. Behalte den gleichen Server-ZIP Dateinamen, wenn du dieses Paket aktualisierst, damit es als dasselbe Paket erkannt wird.
+Add-On-ID  ·  1.0 → 1.1  ·  Entferne mod-1.0.jar  ·  Hinzufüge mod-1.1.jar  ·  Wiederherstellung ändere → Änderung rückgängig mache/wiederherstellen
 
 WORLD MANAGEMENT
 Benutze Welte, um erkannte Welte z liste. Import World ZIP kopiert eine passende Welt in einen neu benannten Ordner; Es überschriibt kei existierende Welt oder konvertiert zwischen Java und Bedrock. Wähle en installierti Welt und wähle "Welt aktiviere", um den Level-Namen und die Welteinstellunge vo Synix gemeinsam z ändere. Der nächste Start lädt die ausgewählte Welt. D'Änderig vom Saatgut beeinflusst d'Generierig vo neue Welte, nit vo bestehende Gebiete.

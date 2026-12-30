@@ -11256,7 +11256,7 @@ Aktualizimi para mirëmbajtjes: {5}</value>
     <value>Përdorni botën e zgjedhur në fillimin e ardhshëm? Bota aktuale mbetet në disk. Vetëm zgjidhni një botë në përputhje me versionin, versionin dhe modet e këtij server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importoni këtë paketë të besueshëm server? Një paketë Modrinth mund të shkarkojë skedarët e referuar nga burimet e miratuara HTTPS. Modet dhe skriptet e lojës drejtojnë kod brenda serverit të lojës. Layout, hash, kompatibiliteti dhe kontrollet e disponueshme të antivirusit nuk janë garanci e sigurisë. Shikoni të gjitha ndryshimet përpara se t'i aplikoni ato.</value>
+    <value>Importoni këtë paketë të besueshëm server? Një paketë Modrinth / CurseForge mund të shkarkojë skedarët e referuar nga burimet e miratuara HTTPS. Modet dhe skriptet e lojës drejtojnë kod brenda serverit të lojës. Layout, hash, kompatibiliteti dhe kontrollet e disponueshme të antivirusit nuk janë garanci e sigurisë. Shikoni të gjitha ndryshimet përpara se t'i aplikoni ato.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontrollet lexojnë metadata pa ngarkuar kodin mod. Vargjet e komplikuara të versionit, vargjet e kushtëzuara dhe disa metadata të mbledhura / të trashëguara kërkojnë rishikim manual. Këto kontrolle nuk garantojnë përputhshmërinë ose mungesën e malware-it.</value>
@@ -11859,7 +11859,7 @@ Mbyllimi i një dritare të detajeve ose monitorimit të burimeve nuk e ndalon l
 2. Editojeni skriptimin e cilësimeve të serverit për të përcaktuar listat e zgjedhjes së hartave, tickers dhe fjalëkalimet.
 
 3. Dokumentacioni zyrtar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
 
 Zgjidhni serverin
 1. Krijoni një hyrje Minecraft dhe zgjidhni Java ose Bedrock.
@@ -11871,14 +11871,14 @@ Zgjidhni serverin
 7. Mbështetni botën e punës para se të shtoni modet.
 
 Java dhe BEDROCK
-Zgjedhjet Java përfshijnë Vanilla, Fabric, Forge, NeoForge, Paper dhe Purpur ku janë të disponueshme ndërtimet. Përdorni versionin dhe ndërtoni selektorë; Paper dhe Purpur përdorin shtojca, ndërsa Fabric, Forge dhe NeoForge përdorin modet e tyre të përshtatshme. Synix shkarkon kohën e zgjedhur të drejtimit nga ofruesi i tij zyrtar.
+Zgjedhjet Java përfshijnë Vanilla, Fabric / Quilt, Forge, NeoForge, Paper dhe Purpur ku janë të disponueshme ndërtimet. Përdorni versionin dhe ndërtoni selektorë; Paper dhe Purpur përdorin shtojca, ndërsa Fabric / Quilt, Forge dhe NeoForge përdorin modet e tyre të përshtatshme. Synix shkarkon kohën e zgjedhur të drejtimit nga ofruesi i tij zyrtar.
 
 Bedrock përdor paketën zyrtare Bedrock Server i dedikuar dhe nuk përdor Java.
 
 GJALTOJE MODET
 Zgjidhni ngarkuesin e kërkuar nga modet tuaja. Bashko versionin Minecraft, ngarkuesin, varësitë dhe çdo kërkesë nga ana e klientit.
 
-Paketat Fabric, Forge, NeoForge dhe plugin-server nuk janë të ndërrueshme. Krijimi i një dosje modesh ose shtojcave nuk instalon karkuesin e kërkuar ose strukturën e serverit. Browse Catalog nuk është instalimi automatik i modpack ose të varësisë.
+Paketat Fabric / Quilt, Forge, NeoForge dhe plugin-server nuk janë të ndërrueshme. Krijimi i një dosje modesh ose shtojcave nuk instalon karkuesin e kërkuar ose strukturën e serverit. Browse Catalog nuk është instalimi automatik i modpack ose të varësisë.
 
 Konfigurimi
 Konfiguroni menaxhon server.properties dhe cilësimet specifike të edicionit. Java gjithashtu ofron mode spektator. Vlerat teknike dhe urdhrat mbajnë formën që Minecraft pret.
@@ -12106,19 +12106,19 @@ Nëse problemi persiston, regjistrojeni veprimin, gabimin e saktë dhe një frag
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveri i dedikuar krijon GameUserSettings.ini. Synix ruajt atë skedar të gjeneruar dhe menaxhon cilësimet e serverit të ofruara përmes opsioneve të nisjes.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kërkon një ndërtim të pajtueshëm Metamod:Source dhe SourceMod për këtë version server. Plugins .smx të kompiliuar shkojnë në fortressforever/addons/sourcemod/plugins; Përkthimet e shoqëruara, të dhënat e lojërave dhe zgjatjet mbajnë dosjet e tyre të dokumentuara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testet e lidhjes dhe numrat e lojtarëve</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instalo ose përditëso një server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instalo ose përditëso një server MODPACK
 1. Bëj një backup të plotë të serverit dhe ndalo serverin. Përdor Synix me të drejta normale Windows.
 2. Përcakto dhe apliko versionin e saktë Minecraft të paketës, ngarkuesin dhe ndërtimin e ngarkuesit së pari.
-3. Në Qendrën e Kontrollit Minecraft → Mods &amp; Plugins, zgjidhni Import Server Pack. Zgjidh një Modrinth.mrpack ose një server të plotë ZIP që përmban mods/plugins aktuale dhe file të konfigurimit.
+3. Mods &amp; Plugins → Paketa e importit / përditësimit  ·  JAR / ZIP / MRPACK
 4. Mods opsionale të serverit hiqen përveç nëse është zgjedhur Përfshi mods opsionale të serverit. Entratët Modrinth vetëm për klientë dhe mbishkrimet e klientëve nuk importohen.
 5. Shiko rezultatin e skanimit, kontrollet e metadatës, përmbajtjen e zhvendosur dhe çdo file që duhet shtuar, zëvendësuar apo hequr. Konfirmo vetëm nëse burimi dhe ndryshimet janë të përshtatshme.
 6. Fillo manualisht pas instalimit, lexo konsolën dhe provo një lidhje të përshtatshme klient.
 
-Importuesi nuk ekzekuton skriptët e nisjes të furnizuar nga paketa, zëvendëson botët apo mbishkruan root server.properties. Download the author's full server package if a CurseForge eksporti i klientit përmban vetëm një manifest shkarkimi. Shkarkimet private, host-ët e pasuportuar apo ngarkimet e pasuportuara kanë nevojë për file server të autorit; Synix nuk i kapërcen kufizimet e ofruesve.
+Importuesi nuk ekzekuton skriptët e nisjes të furnizuar nga paketa, zëvendëson botët apo mbishkruan root server.properties. Download the author's full server package if a CurseForge eksporti i klientit përmban vetëm një manifest shkarkimi. Shkarkimet private, host-ët e pasuportuar apo ngarkimet e pasuportuara kanë nevojë për file server të autorit; Synix nuk i kapërcen kufizimet e ofruesve.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth shkarkimet janë hash-kontrolluar. Metatë dhënat JAR të mbështetura inspektohen për ngarkim, përmbajtje vetëm kliente, ID të dyfishtë dhe varësi të deklaruara pa ekzekutuar JAR. Metatë dhënat e panjohura dhe intervalet komplekse të versionit kërkojnë rishikim. Një skanim i pastër ose mungesa e konflikteve të identifikuara nuk garanton që një mod është i sigurt apo i përshtatshëm. Varësitë që mungojnë nuk shkarkohen në mënyrë të heshtur.
 
-Riimportimi i paketës me të njëjtin emër mund të heqë JAR-ët e saj të menazhuar më parë që nuk janë më të pranishëm, por vetëm kur këto file ende përputhen me hashes e tyre të regjistruara. JAR-at dhe skedarët botërorë të papërdorur nuk hiqen. Filet e konfigurimit të ofruar nga paketa e re mund të zëvendësojnë ato më të vjetra; pamja e parë i tregon ato para se të konfirmosh. Mbaje të njëjtin emër file server-ZIP kur përditëson atë paketë në mënyrë që të njihet si e njëjta paketë.
+ID shtesë  ·  1.0 → 1.1  ·  Shkarko mod-1.0.jar  ·  Shtoj mod-1.1.jar  ·  Ndryshimi i rimëkëmbjes → Ndryshimi / rikuperimi i ndryshimit
 
 MJEDISJA BOtërore
 Përdor Botat për të listuar botët e njohura. Importo botën ZIP kopjon një botë të përshtatshme në një kartelë me emër të ri; nuk mbishkruan një botë ekzistuese apo konverton midis Java dhe Bedrock. Zgjidh një botë të instaluar dhe Aktivizo Botën për të ndryshuar emrin e nivelit dhe rregullimet e botës së Synix së bashku. Fillimi tjetër ngarkon botën e zgjedhur. Ndryshimi i farave ndikon në krijimin e një bote të re, jo në terrenin ekzistues.

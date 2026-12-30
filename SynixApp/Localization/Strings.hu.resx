@@ -666,7 +666,7 @@ A részletek vagy az erőforrás-monitor ablak bezárása nem állítja le a já
 2. Szerkessze a kiszolgáló beállításainak parancsfájlját a leképezési kiválasztási listák, jelzők és jelszavak meghatározásához.
 
 3. Hivatalos dokumentáció: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
 
 A szerver beállítása
 1. Hozzon létre egy Minecraft bejegyzést, és válassza a Java vagy a Bedrock lehetőséget.
@@ -678,14 +678,14 @@ A szerver beállítása
 7. Készíts biztonsági másolatot a világról, mielőtt módosítanál.
 
 Java és Bedrock
-A Java lehetőségek közé tartozik a Vanilla, a Fabric, a Forge, a NeoForge, a Paper és a Purpur, ahol a buildek elérhetők. Használja a verzió és a build választókat; a Paper és a Purpur pluginokat használ, míg a Fabric, Forge és a NeoForge a megfelelő modokat használja. Synix Letölti a kiválasztott futtatókörnyezetet a hivatalos szolgáltatójától.
+A Java lehetőségek közé tartozik a Vanilla, a Fabric / Quilt, a Forge, a NeoForge, a Paper és a Purpur, ahol a buildek elérhetők. Használja a verzió és a build választókat; a Paper és a Purpur pluginokat használ, míg a Fabric / Quilt, Forge és a NeoForge a megfelelő modokat használja. Synix Letölti a kiválasztott futtatókörnyezetet a hivatalos szolgáltatójától.
 
 A Bedrock a hivatalos Bedrock Dedicated Server csomagot használja, és nem használja a Java-et.
 
 Mérkőzés a mods
 Válaszd ki a modjaid által igényelt betöltőt. Megfelel a Minecraft verziónak, a betöltőnek, a függőségeknek és az ügyféloldali követelményeknek.
 
-A Fabric, a Forge, a NeoForge és a plugin-server csomagok nem cserélhetők fel. A mods vagy plugins mappa létrehozása nem telepíti a szükséges betöltőt vagy szerver keretrendszert. A Böngészés a katalógusban nem automatikus modpack vagy függőség telepítése.
+A Fabric / Quilt, a Forge, a NeoForge és a plugin-server csomagok nem cserélhetők fel. A mods vagy plugins mappa létrehozása nem telepíti a szükséges betöltőt vagy szerver keretrendszert. A Böngészés a katalógusban nem automatikus modpack vagy függőség telepítése.
 
 KONFIGURÁCIÓ
 A Beállítás a server.properties és a kiadásspecifikus beállításokat kezeli. A Java Spectator módot is kínál. A műszaki értékek és parancsok megtartják a Minecraft elvárt formát.
@@ -913,19 +913,19 @@ Ha a probléma továbbra is fennáll, rögzítse a műveletet, a pontos hibát �
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>A dedikált szerver létrehozza a GameUserSettings.ini. Synix Megőrzi a létrehozott fájlt, és kezeli az indítási opciókon keresztül megadott szerverbeállításokat.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ehhez a kiszolgálói verzióhoz kompatibilis Metamod:Source és SourceMod build szükséges. A lefordított.smx bővítmények a fortressforever/addons/sourcemod/plugins mappába kerülnek; a kísérő fordítások, játékadatok és bővítmények megtartják a dokumentált mappáikat.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Csatlakozási tesztek és játékosszámok</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Telepítse vagy frissítse a szerver ModPack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Telepítse vagy frissítse a szerver ModPack
 1. Készítsen teljes szerver biztonsági mentést, és állítsa le a szervert. Használja a Synix-et normál Windows engedélyekkel.
 2. Először állítsa be és alkalmazza a csomag pontos Minecraft verzióját, betöltőjét és betöltőjét.
-3. A Minecraft Vezérlőközpont → Mods &amp; Plugins menüpontban válassza az Import Server Pack lehetőséget. Válasszon egy Modrinth.mrpack vagy egy teljes szervert ZIP tartalmazó tényleges mods/plugins és konfigurációs fájlokat.
+3. Modok &amp; bővítmények → Import / frissítés csomag  ·  JAR / ZIP / MRPACK
 4. Az opcionális szervermodokat kihagyja a rendszer, hacsak az Opcionális szervermodokat tartalmaz beállítás nincs kiválasztva. A csak ügyféloldali Modrinth bejegyzéseket és ügyfélfelülírásokat a rendszer nem importálja.
 5. Tekintse át a beolvasási eredményt, a metaadat-ellenőrzéseket, a kihagyott tartalmat és minden hozzáadott, cserélt vagy eltávolított fájlt. Csak akkor erősítse meg, ha a forrás és a módosítások megfelelőek.
 6. A telepítés után manuálisan indítsa el, olvassa el a konzolt, és tesztelje a megfelelő ügyfélkapcsolatot.
 
-Az importáló nem futtatja a csomag által biztosított indító parancsfájlokat, nem cseréli le a világokat, és nem írja felül a root server.properties-et. Töltse le a szerző teljes kiszolgálói csomagját, ha a CurseForge ügyfélexport csak egy letöltési nyilvántartást tartalmaz. A privát letöltésekhez, nem támogatott gazdagépekhez vagy nem támogatott betöltőkhöz a szerző támogatott szerverfájljaira van szükség; a Synix nem kerüli meg a szolgáltatói korlátozásokat.
+Az importáló nem futtatja a csomag által biztosított indító parancsfájlokat, nem cseréli le a világokat, és nem írja felül a root server.properties-et. Töltse le a szerző teljes kiszolgálói csomagját, ha a CurseForge ügyfélexport csak egy letöltési nyilvántartást tartalmaz. A privát letöltésekhez, nem támogatott gazdagépekhez vagy nem támogatott betöltőkhöz a szerző támogatott szerverfájljaira van szükség; a Synix nem kerüli meg a szolgáltatói korlátozásokat.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth letöltések hash-ellenőrzött. A támogatott JAR metaadatok ellenőrzése a betöltő, az ügyfél-tartalom, a duplikált azonosítók és a deklarált függőségek szempontjából a JAR futtatása nélkül. Az ismeretlen metaadatok és összetett verziótartományok felülvizsgálatot igényelnek. A tiszta ellenőrzés vagy az azonosított ütközések hiánya nem garantálja, hogy a mod biztonságos vagy kompatibilis. A hiányzó függőségek nem lesznek csendesen letöltve.
 
-Az azonos nevű csomag újbóli importálásával eltávolíthatja a korábban kezelt, már nem létező JAR fájlokat, de csak akkor, ha ezek a fájlok még mindig megfelelnek a rögzített kivonatoknak. A nem kezelt JAR-ok és világfájlok nem kerülnek eltávolításra. Az új csomag által biztosított konfigurációs fájlok lecserélhetik a régebbieket; az előnézet megmutatja őket, mielőtt megerősítené. A csomag frissítésekor tartsa meg ugyanazt a server-ZIP fájlnevet, hogy a rendszer azonos csomagként ismerje fel.
+A Kiegészítő azonosítója  ·  1.0 → 1.1  ·  Eltávolítás mod-1.0.jar  ·  Hozzáadás mod-1.1.jar  ·  Módosítsa a helyreállítást → Módosítás visszavonása / visszaállítása
 
 WORLD MANAGEMENT Kft.
 Használd a Worlds-t a felismerhető világok listázásához. A ZIP-es világ importálása egy egyező kiadású világot másol egy új névvel ellátott mappába; nem ír felül egy meglévő világot, és nem konvertál a Java és a Bedrock között. Válassz ki egy telepített világot és az Activate World gombot, hogy megváltoztasd a pálya nevét és a Synix világ beállításait együtt. A következő indítás betölti a kiválasztott világot. A mag megváltoztatása egy új világ létrejöttét befolyásolja, nem a meglévő terepet.
@@ -4478,7 +4478,7 @@ Játékosok: {4} • Játék port: {5} • Lekérdezés / IPv6 port: {6}
 Világ: {7}
 Hirdett név / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft szerver csomag (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importálja ezt a megbízható kiszolgáló csomagot? A Modrinth jelű csomag jóváhagyott HTTPS-forrásokból képes hivatkozott fájlokat letölteni. A modok és a játékszkriptek kódot futtatnak a játékszerveren belül. Az elrendezés, a kivonatolás, a kompatibilitás és a rendelkezésre álló vírusellenőrzések nem garantálják a biztonságot. Az alkalmazás előtt tekintse át az összes módosítást.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importálja ezt a megbízható kiszolgáló csomagot? A Modrinth / CurseForge jelű csomag jóváhagyott HTTPS-forrásokból képes hivatkozott fájlokat letölteni. A modok és a játékszkriptek kódot futtatnak a játékszerveren belül. Az elrendezés, a kivonatolás, a kompatibilitás és a rendelkezésre álló vírusellenőrzések nem garantálják a biztonságot. Az alkalmazás előtt tekintse át az összes módosítást.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>A folyamat erőforrásai</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>A játékos neve</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Engedélyezési lista: add</value></data>

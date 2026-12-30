@@ -11256,7 +11256,7 @@ Aggiornamentu prima di manutenzione: {5}</value>
     <value>Vulete usari u munnu silezziunatu a l'iniziu succissivu? U munnu attuale rimane supra lu discu. Scegli sulu un munnu cumpatìbbili cu l'edizzioni, a virsioni e li mod di stu servituri.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importà stu pacchettu di servituri fiduciatu? Un pacchettu Modrinth pò scaricà i fugliali di riferimentu da fonti HTTPS approvate. Mods e script di jocu eseguiscenu codice dintra lu servituri di jocu. U layout, l'hash, a compatibilità è i controlli antivirus dispunibili ùn sò micca una garanzia di sicurità. Rivisioni di tutti li canciamenti prima d'applicalli.</value>
+    <value>Importà stu pacchettu di servituri fiduciatu? Un pacchettu Modrinth / CurseForge pò scaricà i fugliali di riferimentu da fonti HTTPS approvate. Mods e script di jocu eseguiscenu codice dintra lu servituri di jocu. U layout, l'hash, a compatibilità è i controlli antivirus dispunibili ùn sò micca una garanzia di sicurità. Rivisioni di tutti li canciamenti prima d'applicalli.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Cuntrolla li metadati letti senza caricari u còdici mod. L'intervalli di virsioni cumplessi, li dipendenzi cunniziunali, e certi metadati culligati/legati richiedinu una revisioni manuali. Sti cuntrolli nun garantiscinu a compatibilità o l'assenza di malware.</value>
@@ -11859,7 +11859,7 @@ La chiusura di na finestra di dettagliu o di monitoru risursi nun ferma lu jocu.
 2. Modifica lu script di l'impostazioni dû servituri pi difinìri li liste di selezzioni dâ mappa, i tickers e li password.
 
 3. Documentazione Ufficiali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
 
 Configurazione del server
 1. Crea un novu cartulare Minecraft Entrata e selezzioni Java o Bedrock.
@@ -11871,14 +11871,14 @@ Configurazione del server
 7. Faci na copia di sicurizza dû munnu di travagghiu prima di agghiunciri mods.
 
 Java e Bedrock
-Java e scelte includenu Vanilla, Fabric, Forge, NeoForge, Paper, e Purpur unni ci sunnu compilazioni dispunibili. Usate a versione è i selettori di custruzzioni; Paper e Purpur use plugins, while Fabric, Forge, e NeoForge usate i so mods currispondenti. Synix scaricà u runtime sceltu da u so fornituri ufficiale.
+Java e scelte includenu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, e Purpur unni ci sunnu compilazioni dispunibili. Usate a versione è i selettori di custruzzioni; Paper e Purpur use plugins, while Fabric / Quilt, Forge, e NeoForge usate i so mods currispondenti. Synix scaricà u runtime sceltu da u so fornituri ufficiale.
 
 Bedrock usa l'ufficiali Bedrock Pacchettu di servituri dedicatu è ùn usa micca Java.
 
 Currispondi a li modi
 Sceglite u caricaturi richiestu di i vostri mods. Coincidenza di a versione Minecraft, caricatore, dipendenze, è ogni requisiti client-side.
 
-I pacchetti Fabric, Forge, NeoForge e plugin-server nun sunnu scambiabili. Criannu na cartella di moduli o plugin nun s'installa lu caricaturi o lu framework di sirvizziu richiestu. Browse Catalog ùn hè micca un modpack automaticu o n'installazione di dipendenza.
+I pacchetti Fabric / Quilt, Forge, NeoForge e plugin-server nun sunnu scambiabili. Criannu na cartella di moduli o plugin nun s'installa lu caricaturi o lu framework di sirvizziu richiestu. Browse Catalog ùn hè micca un modpack automaticu o n'installazione di dipendenza.
 
 Cunfigurazioni
 Configure gestisci server.properties e l'impostazioni specifichi di l'edizzioni. Java offre dinù a modalità spettatore. I valuri tecnichi e i cumandamenti mantèninu a forma Minecraft aspetta.
@@ -12106,19 +12106,19 @@ Si lu prubblema persisti, rigistra l'azzioni, l'errori esattu e un breve estratt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>U servitore dedicatu crea GameUserSettings.ini. Synix cunserva u fugliale generatu e gestisci l'impostazioni di u servitore furniti attraversu l'opzioni di lanciu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Richiede un Metamod:Source e SourceMod cumpatibbili pi sta virsioni di servituri. Compilatu.smx plugins vanu in fortressforever/addons/sourcemod/plugins; li traduzzioni, i dati di giru e l'estensioni accumpagnanti mantèninu i so cartulari documentati.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Pruvi di cunnessione e cunti di ghjucatori</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALLARE O AGGIORNAMENTI UN SERVER MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLARE O AGGIORNAMENTI UN SERVER MODPACK
 1. Fate una copia di sicurizza di tuttu u servituri e arrestate lu servituri. Uso Synix cu normali Windows permessi.
 2. Stabilisci e applica prima a versione esatta Minecraft, u caricatore è a custruzzioni di u caricatore di u pacchettu.
-3. In Minecraft Control Center → Mods &amp; Plugins, sceglite Import Server Pack. Selezziunate un Modrinth.mrpack o un ZIP di servitore cumpletu chì cuntene mods/plugins attuali è i fugliali di cunfigurazione.
+3. Mods e plugin → Importa / aggiorna u pacchettu  ·  JAR / ZIP / MRPACK
 4. Li mod di servituri opzziunali sunnu saltati a menu ca Includi mod di servituri opzziunali sia selezionatu. Li vuci Modrinth di sulu cliente e li sovrascrizzioni di cliente nun sunnu importati.
 5. Rivisiona lu risultatu dâ scansioni, li cuntrolli di metadati, u cuntinutu saltatu e tutti li file da agghiunciri, rimpiazzari o rimuviri. Cunfirmà sulu si la sorgenti e li canciamenti sunnu appropriati.
 6. Avvia manualmente dopu l'installazione, leggi a cunsola è prova una cunnessione clienta currispondenti.
 
-L'importaturi nun esegue li script di lanciu furniti di u pacchettu, sustituisci i munni o sovrascrivi a radice server.properties. Scaricà u pacchettu di servituri cumpletu di l'auturi si un esportu di cliente CurseForge cuntene sulu un manifestu di scaricamentì. Li scarichi privati, l'òspiti nun supportati o i caricaturi nun supportati hannu bisognu di li fugliali dû servituri supportatu di l'auturi; U Synix ùn escludi micca i restrizzioni di u fornituri.
+L'importaturi nun esegue li script di lanciu furniti di u pacchettu, sustituisci i munni o sovrascrivi a radice server.properties. Scaricà u pacchettu di servituri cumpletu di l'auturi si un esportu di cliente CurseForge cuntene sulu un manifestu di scaricamentì. Li scarichi privati, l'òspiti nun supportati o i caricaturi nun supportati hannu bisognu di li fugliali dû servituri supportatu di l'auturi; U Synix ùn escludi micca i restrizzioni di u fornituri.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 I scarichi Modrinth sò verificati. I metadati JAR supportati sò ispezionati pi lu caricaturi, u cuntenutu solu di clientu, ID duppiati, e dipendenze dichjarati senza eseguì u JAR. Li metadati sconosciuti e l'intervalli di virsioni cumplessi richiedanu revisioni. Una scansioni pulita o a mancanza di cunflitti identificati nun garantisci ca un mod sia sicuru o cumpatibbili. Li dipinnenzi mancanti nun sunnu scaricati silenziusamenti.
 
-Riimportà u stissu pacchettu pò rimuviri i so JAR gestiti prima ca nun sunnu cchiù prisenti, ma sulu quannu sti fugliali currispondenu ancora a li so hash registrati. Li JAR non gestiti e li file di lu munnu nun sunnu rimossi. I fugliali di cunfigurazione furniti da u novu pacchettu ponu rimpiazzà i vechji; l'anteprima li mostra prima di cunfirmà. Manteni lu stissu nomi di figghiu ZIP dû servituri quannu si aggiorna stu pacchettu, accussì hè ricunnisciutu comu u stissu pacchettu.
+ID di l'add-on  ·  1.0 → 1.1  ·  Rimuovi mod-1.0.jar  ·  Aggiungi mod-1.1.jar  ·  Cancia ripristinu → Annulla / ripristina u cambiamentu
 
 GESTIONE MONDIALE
 Usate Mondi pi elencari li munni riconosciuti. Import World ZIP copia un munnu currispondenti a l'edizzioni in una nova cartella chiamatu; ùn si sovrascrivi un munnu esistenti o si cunverte trà Java e Bedrock. Sceglite un munnu stallatu e Attivate u munnu pi canciari lu nomu dû liveddu e l'impostazioni dû munnu di Synix. Lu prossimu avviu carica lu munnu scigghiutu. Lu canciamentu di la sementi affìrma la ginirazziuni di nu novu munnu, nun di un terrenu esistenti.

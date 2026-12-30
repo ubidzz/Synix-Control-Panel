@@ -1052,14 +1052,14 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 					7. Back up the working world before adding mods.
 
 					JAVA AND BEDROCK
-					Java choices include Vanilla, Fabric, Forge, NeoForge, Paper, and Purpur where builds are available. Use the version and build selectors; Paper and Purpur use plugins, while Fabric, Forge, and NeoForge use their matching mods. Synix downloads the selected runtime from its official provider.
+					Java choices include Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, and Purpur. Choose Game Version under Server identity. Under Minecraft Runtime, choose the loader and a compatible build. For NeoForge, open Game Version to see which releases offer stable builds. Install the server before adding mods in Minecraft Control Center. Paper and Purpur use plugins.
 
 					Bedrock uses the official Bedrock Dedicated Server package and does not use Java.
 
 					MATCH THE MODS
 					Choose the loader required by your mods. Match the Minecraft version, loader, dependencies, and any client-side requirements.
 
-					Fabric, Forge, NeoForge, and plugin-server packages are not interchangeable. Creating a mods or plugins folder does not install the required loader or server framework. Browse Catalog is not automatic modpack or dependency installation.
+					Choose server mods built for your loader and Minecraft release. Some Fabric mods can run on Quilt. Check the author's instructions, especially for older versions. Synix inspects the metadata before installation.
 
 					CONFIGURATION
 					Configure manages server.properties and edition-specific settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
@@ -1110,17 +1110,17 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 					"""
 					INSTALL OR UPDATE A SERVER MODPACK
 					1. Make a full-server backup and stop the server. Use Synix with normal Windows permissions.
-					2. Set and apply the pack's exact Minecraft version, loader, and loader build first.
-					3. In Minecraft Control Center → Mods & Plugins, choose Import Server Pack. Select a Modrinth .mrpack or a complete server ZIP containing actual mods/plugins and configuration files.
+					2. Match Game Version under Server identity and the loader settings under Minecraft Runtime to the pack. If you change versions, back up your worlds, save and choose Apply selected runtime in Minecraft Control Center.
+					3. In Minecraft Control Center → Mods & Plugins, choose Install mods / pack or drop files onto the list. Select one or more JARs, one ZIP of mods, a complete server ZIP, or a Modrinth .mrpack.
 					4. Optional server mods are skipped unless Include optional server mods is selected. Client-only Modrinth entries and client overrides are not imported.
 					5. Review the scan result, metadata checks, skipped content, and every file to be added, replaced, or removed. Confirm only if the source and changes are appropriate.
 					6. Start manually after installation, read the console, and test a matching client connection.
 
-					The importer does not run pack-supplied launch scripts, replace worlds, or overwrite root server.properties. Download the author's full server pack if a CurseForge client export contains only a download manifest. Private downloads, unsupported hosts, or unsupported loaders need the author's supported server files; Synix does not bypass provider restrictions.
+					The importer skips launch scripts, worlds and root server.properties. CurseForge manifests with file references require an approved API key in SYNIX_CURSEFORGE_API_KEY and files available for distribution. Use the author's full server ZIP if any required file is unavailable.
 
-					Modrinth downloads are hash-checked. Supported JAR metadata is inspected for loader, client-only content, duplicate IDs, and declared dependencies without running the JAR. Unknown metadata and complex version ranges require review. A clean scan or a lack of identified conflicts does not guarantee a mod is safe or compatible. Missing dependencies are not silently downloaded.
+					Synix checks each download against the file size and hash reported by the pack or provider. Supported JAR metadata is inspected for loader, client-only content, duplicate IDs, and declared dependencies without running the JAR. Unknown metadata and complex version ranges require review. A clean scan or a lack of identified conflicts does not guarantee a mod is safe or compatible. Missing dependencies are not silently downloaded.
 
-					Reimporting the same named pack can remove its previously managed JARs that are no longer present, but only when those files still match their recorded hashes. Unmanaged JARs and world files are not removed. Configuration files supplied by the new pack can replace older ones; the preview shows them before you confirm. Keep the same server-ZIP filename when updating that pack so it is recognized as the same pack.
+					Reimporting the same named pack can remove its previously managed JARs that are no longer present, but only when those files still match their recorded hashes. When a new JAR has the same unique mod ID and loader as an installed JAR with a different filename, the preview shows the version change and removal of the older file. Review configuration replacements too. Keep the same server ZIP name for whole-pack updates. Use Recovery to undo the changes.
 
 					WORLD MANAGEMENT
 					Use Worlds to list recognized worlds. Import World ZIP copies one matching-edition world into a new named folder; it does not overwrite an existing world or convert between Java and Bedrock. Select an installed world and Activate World to change level-name and Synix's world setting together. The next start loads the selected world. Changing the seed affects generation of a new world, not existing terrain.

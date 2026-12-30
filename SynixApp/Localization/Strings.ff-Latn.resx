@@ -11256,7 +11256,7 @@ Jaɓɓorgo yeeso jaɓɓorgo: {5}</value>
     <value>E huutoree e nder duuniyaaru booɗngo to fuɗɗam? Dunyaaji ɗi'i ɗon jooɗoto dow disk. Soɓee tan ko duniyaaru huutoreeɗo e nde server'en, feccere, e modi.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ko importirol server ngal? Pakki Modrinth waawata jaɓɓorgo faylji haalanɗe diga fuɗɗuje HTTPS jaɓɓorɗe. Mods e game script'en ɗon wurtina koode nder server game. Layout, hash, compatibility, e jaɓɓorgo antivirus je ɗon haandi naa'ji tabitol jam. Kaŋko tawtoree ko'e ceertuɗe fuu ka ɓaawo tuugugo ɗe.</value>
+    <value>Ko importirol server ngal? Pakki Modrinth / CurseForge waawata jaɓɓorgo faylji haalanɗe diga fuɗɗuje HTTPS jaɓɓorɗe. Mods e game script'en ɗon wurtina koode nder server game. Layout, hash, compatibility, e jaɓɓorgo antivirus je ɗon haandi naa'ji tabitol jam. Kaŋko tawtoree ko'e ceertuɗe fuu ka ɓaawo tuugugo ɗe.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Checks jaara metadata fuɗuki mod code. Ɗuum ɓurɗe ɓeydaade, ko haɓɓii e haala, e yoga e metadata fuɗɗaaɗi/taƴaaɗi ɗaɓɓitaaki gootol. Ɗi'e kollaaku'en ɗon tabbitina'en hawtaaki malla walaa malware.</value>
@@ -11859,7 +11859,7 @@ E huutorooɗo kuugal ngam yi'ugo CPU server nden e taariika memory. Ɗi'e jaaynd
 2. Jaɓɓorgo Deftere sarɗiiji server ngam hollude lisɗe suɓugo map, tikkereeji, e passwordji.
 
 3. Jaɓɓorgo Kewuuji pinal: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Suɓo edition Minecraft arande suɓugo mods malla setting connection. Java e Bedrock ngoni serweruuji feere-feere; Bedrock naa'a laatoowo Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Suɓo edition Minecraft arande suɓugo mods malla setting connection. Java e Bedrock ngoni serweruuji feere-feere; Bedrock naa'a laatoowo Java.
 
 SETTING THE SERVER
 1. Hokka tagdi Minecraft nden suɓi Java malla Bedrock.
@@ -11871,14 +11871,14 @@ SETTING THE SERVER
 7. Wonduki nder duniyaaru kuuɗe yeeso ɓeydude mods.
 
 Java e BEDROCK
-Yiɗde Java hawti e Vanilla, Fabric, Forge, NeoForge, Paper, e Purpur to ɗum haani. naftoraade version e maɓɓitaaki tagdi; Paper e Purpur naftorooji plugins, nde Fabric, Forge, e NeoForge naftorooji modol maɓɓe. Synix ɗon jaɓɓa wakkati huutore diga marɗo maako.
+Yiɗde Java hawti e Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, e Purpur to ɗum haani. naftoraade version e maɓɓitaaki tagdi; Paper e Purpur naftorooji plugins, nde Fabric / Quilt, Forge, e NeoForge naftorooji modol maɓɓe. Synix ɗon jaɓɓa wakkati huutore diga marɗo maako.
 
 Bedrock huutoroo jaaynde Bedrock Dedicated Server package e huutoroo Java.
 
 HINDE Ɗe Firooje
 Suɓaa loader ko moodi'en yiɗi. Ɗuɓɓugo Minecraft version, loader, dependences, e ko haani dow ɓaawo client.
 
-Fabric, Forge, NeoForge, e plugin-server packages naa'e footi. Hokka moodi walla plugin folder naa wurtina loader ko haani koo server framework. Browse Catalog naa' ɗum modpack wala dependency installation automatic.
+Fabric / Quilt, Forge, NeoForge, e plugin-server packages naa'e footi. Hokka moodi walla plugin folder naa wurtina loader ko haani koo server framework. Browse Catalog naa' ɗum modpack wala dependency installation automatic.
 
 FULNugol
 Haɓɓitaade ɗon jaɓɓa server.properties e foondooji feere-feere. Java boo ɗon hokkata laawol Spectator. Fuuji e dowlaaji Technical keep the form Minecraft expects.
@@ -12106,19 +12106,19 @@ To caɗeele ɗon ɓeyda, wurtina kuuɗe booɗɗe, kaɓirɗe booɗɗe, e jaabawol
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server je ɗon haɓɓii ɗon waɗa GameUserSettings.ini. Synix ɗon hokka fayl je ɗum wurtina nden ɗon jaɓɓa huutoreeji server je ɓe hokkata nder jannde fuɗugo.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ɗuɗo yiɗi metamod:Source e SourceMod hawtaade ngam ɗemngal server ngal. .smx plugins go'o nder fortressforever/addons/sourcemod/plugins; jaɓɓorgo baylitol, gamedata e ɓeydiingooji ɗon hawrita boondi maɓɓe.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Firooji hawtaade e limngal jokkere</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>wurtina mala ɓesda modpack server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>wurtina mala ɓesda modpack server
 1. Waɗde jaɓɓorgo server fulɓe e halki server ngal. E huutore Synix bee hakkilooji Windows je ɗon haandi.
 2. Seti e huutoree ko Minecraft version, loader, e loader build.
-3. Nder Minecraft Control Center → Mods &amp; Plugins, suɓi Import Server Pack. Yiɗugo Modrinth .mrpack malla ZIP server fulfulde hawtigo mods/plugins asli e faylji configuration.
+3. Mods &amp; plugins → import / update pack  ·  JAR / ZIP / MRPACK
 4. Moodji serverji je footi laarama sey ni to a suɓi Include optional server mods. Wattinolji Modrinth je jaɓɓoowo tan e jaɓɓorɗe jaɓɓoowo ɓeydaaka.
 5. Yi'a jaɓɓorgo scan, metadata checks, content skiped, e kala fayl to ɓeydanaama, suɓaa, ko woɗɗitaama. Tabitin tan to fuɗɗoode nden e baylitol ngol haani.
 6. Fuɗɗita e juuɗe caggal ɗum, nanngi console, be lartol hawtaade maccuɗo.
 
-Maajinoowo naftirtaako ɗemɗe fuɗnaango nder pakki, naftirtaaki duniyaaru, malla naftirtaaki root server.properties. Download pakki server fulfulde mawɗo to jaaynde CurseForge client export ɗon hawti tan e manifest download. Downloadji goɗɗi, hostji ɗi ngaɗataa jaɓɓorgo, koo loaders ɗi ngaɗataa jaɓɓorgo ɗaɓɓitoto faylji serverji ɗi mawɗo jaɓɓorgo yiɗi; Synix ɗon foofta hakkillaaji marɓe.
+Maajinoowo naftirtaako ɗemɗe fuɗnaango nder pakki, naftirtaaki duniyaaru, malla naftirtaaki root server.properties. Download pakki server fulfulde mawɗo to jaaynde CurseForge client export ɗon hawti tan e manifest download. Downloadji goɗɗi, hostji ɗi ngaɗataa jaɓɓorgo, koo loaders ɗi ngaɗataa jaɓɓorgo ɗaɓɓitoto faylji serverji ɗi mawɗo jaɓɓorgo yiɗi; Synix ɗon foofta hakkillaaji marɓe.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads ɗon hash-check. Metadata JAR je ɗon jaɓɓa ɗon lartake ngam laɓɓinol, ɓesngu client tan, IDji duplicate, be tagdi je ɗon anndina diga jugo JAR. Metadata anndaaɗum e laabi feerootiral ɓurɗi foondugo foondugo. Ɗuɓɓuki laaɓtuɗum ko walaa ko haani huutoreeɗum ɗon tabbitina mod goɗɗum ko haani koo ko haani. Ɗu'um ɓeydaaku ɗon du'a jaɓugo nder ɓernde.
 
-Ɗu'um fuɗɗituki jaɓɓorgo biyeteeɗo ɗon waawata sakkinki JAR'en ɗi ɗonno woodi, ammaa tan to fayl'en ɗi ɗon hawta bee hash'en ɗi ɗum wurtini. JAR'en e fayluuji duniyaaru ɗi ɓe njogitaaki ina laaɓtataa. Defte Configuration haɓɓiiɗe nder pakkere keso ina waawi jeytaago defte ɓurii; tawtoreeɓe ɗon holla ɓe yeeso on ɗon anndina. Hokka innde fayl server-ZIP gootol to ɓeydaaki pakke nden ngam ɗum anndina bana pakke boo.
+Add-on ID  ·  1.0 → 1.1  ·  Jaɓɓorgo Fuuta mod-1.0.jar  ·  Ɓeydaago mod-1.1.jar  ·  Ceertol warugo → Jaɓɓorgo / jaɓɓorgo ceerno
 
 DUNIYAAL DUNIYAAL
 E huutoree Dunyaaji ngam anndude dunyaaji ɗi anndaama. Jaɓɓorgo Duniyaa ZIP jaɓɓorgo go'o e jaɓɓorgo go'o e nder deftere innde kesum; ko wurtinaaki aduna woodi koo waylittaaki hakkunde Java e Bedrock. Taɓɓi duniyaru ɗon haɓɓaa e Activate World ngam waylude innde darnde e duniyaaru Synix. Ɗo fuɗɗam ɓaawo ɗon ɗon haɓɓoo duuniyaaru. Ceerno seed ɗon wallita ɓesngu duuniyaaru kesam, naa nokkuuje ɗon ɗon.

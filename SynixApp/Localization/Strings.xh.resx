@@ -11256,7 +11256,7 @@ Ukuhlaziywa ngaphambi kokugcinwa: {5}</value>
     <value>Sebenzisa ihlabathi elikhethiweyo ekuqaleni okulandelayo? Ihlabathi langoku lihlala likwi-disk. Khetha kuphela ihlabathi ehambelanayo le nkonzo inguqulelo, inguqulelo, kwaye mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ukungenisa le pakethi yomncedisi ithembekileyo? Iphakheji yeModrinth inokukhuphela iifayile ezibhekiselelwe kwimithombo yeHTTPS evunyiweyo. Iimod kunye nezicwangciso zomdlalo ziqhuba ikhowudi ngaphakathi kweseva yomdlalo. Ukucwangciswa, i-hash, ukuhambelana nokuhlolwa kwe-antivirus akuqinisekisi ukhuseleko. Qwalasela zonke iinguqulelo ngaphambi kokuba uzisebenzise.</value>
+    <value>Ukungenisa le pakethi yomncedisi ithembekileyo? Iphakheji yeModrinth / CurseForge inokukhuphela iifayile ezibhekiselelwe kwimithombo yeHTTPS evunyiweyo. Iimod kunye nezicwangciso zomdlalo ziqhuba ikhowudi ngaphakathi kweseva yomdlalo. Ukucwangciswa, i-hash, ukuhambelana nokuhlolwa kwe-antivirus akuqinisekisi ukhuseleko. Qwalasela zonke iinguqulelo ngaphambi kokuba uzisebenzise.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Iitsheki zifunda iimetadata ngaphandle kokulayisha ikhowudi ye-mod. Uluhlu lweenguqulelo eziyinkimbinkimbi, ukuxhomekeka okunemibandela, kunye neminye imethadatha ehlanganisiweyo / eyimfuziselo idinga ukuhlaziywa ngesandla. Ezi ziqinisekiso aziqinisekisi ukuhambelana okanye ukungabikho kwe-malware.</value>
@@ -11859,7 +11859,7 @@ Ukuvala iinkcukacha okanye iwindow yokubeka esweni izixhobo akuyeki umdlalo. Seb
 2. Hlela iskripthi sokuseta kwiseva ukuze uchaze uluhlu lokukhetha imephu, ii-tickers kunye namaphasiwedi.
 
 3. Uxwebhu olusemthethweni: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Khetha uhlelo lwe-Minecraft ngaphambi kokukhetha ii-mods okanye izilungiselelo zonxibelelwano. I-Java kunye ne-Bedrock ziintlobo ezahlukeneyo zeseva; I-Bedrock ayingomthwalo we-Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Khetha uhlelo lwe-Minecraft ngaphambi kokukhetha ii-mods okanye izilungiselelo zonxibelelwano. I-Java kunye ne-Bedrock ziintlobo ezahlukeneyo zeseva; I-Bedrock ayingomthwalo we-Java.
 
 Cwangcisa ISERVER
 1. Yenza i-Minecraft kwaye ukhethe i-Java okanye i-Bedrock.
@@ -11871,14 +11871,14 @@ Cwangcisa ISERVER
 7. Qinisekisa ukuba usebenza kakuhle ngaphambi kokuba ufake ii-mods.
 
 IJAVA NE-BEDROCK
-Ukhetho lwe-Java lubandakanya iVanilla, i-Fabric, i-Forge, i-NeoForge, i-Paper, kunye ne-Purpur apho kukho ukwakhiwa. Sebenzisa iinguqulelo uze wenze abakhethiweyo; I-Paper kunye ne-Purpur zisebenzisa iiplagi, ngelixa i-Fabric, i-Forge, kunye ne-NeoForge zisebenzisa ii-mods zazo ezihambelanayo. I-Synix ikhuphela ixesha lokuqhuba elikhethiweyo kumboneleli wayo osemthethweni.
+Ukhetho lwe-Java lubandakanya iVanilla, i-Fabric / Quilt, i-Forge, i-NeoForge, i-Paper, kunye ne-Purpur apho kukho ukwakhiwa. Sebenzisa iinguqulelo uze wenze abakhethiweyo; I-Paper kunye ne-Purpur zisebenzisa iiplagi, ngelixa i-Fabric / Quilt, i-Forge, kunye ne-NeoForge zisebenzisa ii-mods zazo ezihambelanayo. I-Synix ikhuphela ixesha lokuqhuba elikhethiweyo kumboneleli wayo osemthethweni.
 
 I-Bedrock isebenzisa iphakheji esemthethweni ye-Bedrock yeSeva ezinikezelweyo kwaye ayisebenzisi i-Java.
 
 FANELISA Iindlela
 Khetha i-loader efunekayo kwiimod zakho. Hlanganisa inguqulelo ye-Minecraft, umthwalo, ukuxhomekeka, kunye naziphi na iimfuno zomxhasi.
 
-Iiphakheji zeFabric, Forge, NeoForge, kunye neeplagi-server azifani. Ukudala ifolda ye-mods okanye iiplagi ayifaki i-loader efunekayo okanye isakhelo seseva. I-Browse Catalog ayiyiyo i-modpack okanye ukufakelwa koxhomekeko oluzenzekelayo.
+Iiphakheji zeFabric / Quilt, Forge, NeoForge, kunye neeplagi-server azifani. Ukudala ifolda ye-mods okanye iiplagi ayifaki i-loader efunekayo okanye isakhelo seseva. I-Browse Catalog ayiyiyo i-modpack okanye ukufakelwa koxhomekeko oluzenzekelayo.
 
 UMHLABA
 Ukucwangcisa kulawula i-server.properties kunye nezilungiselelo ezithile zohlelo. I-Java inika nemodi yeSpectator. Ixabiso lobugcisa kunye nemiyalelo igcina ifom Minecraft ulindele.
@@ -12106,19 +12106,19 @@ Ukuba ingxaki iyaqhubeka, bhala isenzo, impazamo echanekileyo, nesicatshulwa esi
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Umncedisi ozinikeleyo wenza i-GameUserSettings.ini. I-Synix igcina ifayile evelisiweyo kwaye ilawula useto lweseva olunikezelwa ngeendlela zokuqalisa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ifuna ukwakhiwa kweMetamod:Source kunye neSourceMod ehambelanayo kule nguqulo yeseva. I-plugins ezihlanganisiweyo .smx zisebenza kwifortressforever/addons/sourcemod/plugins; Iinguqulelo, idatha yemidlalo kunye nolwandiso oluhambelana nazo zigcina iifolda zazo ezichaziweyo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Iimvavanyo zoqhagamshelwano kunye nezibalo zabadlali</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Faka okanye uhlaziye i-MODPACK ye-Server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Faka okanye uhlaziye i-MODPACK ye-Server
 1. Yenza i-backup epheleleyo yomncedisi uze umise umncedisi. Sebenzisa i-Synix ngeemvume eziqhelekileyo ze-Windows.
 2. Cwangcisa uze usebenzise inguqulelo echanekileyo yepakethi yeMinecraft, ukulayisha, kunye nokwakha ukulayisha kuqala.
-3. KwiMinecraft Control Center → Mods &amp; Plugins, khetha Import Server Pack. Khetha i-Modrinth .mrpack okanye iseva epheleleyo ye-ZIP equlathe ii-mods / iiplagi kunye neefayile zokulungelelanisa.
+3. Mods &amp; plugins → Iphakheji yokungenisa / yokuhlaziya  ·  JAR / ZIP / MRPACK
 4. Iimodeli zeseva ezikhethiweyo ziyashiywa ngaphandle kokuba i-Include option server mods ikhethiwe. Ukufakwa kwe-Modrinth kumxhasi kuphela kunye nokugqitywa komxhasi akungeniswa.
 5. Jonga umphumo wokuskena, ukuhlolwa kwemethadatha, umxholo ongekhoyo, kunye neefayile zonke eziza kongezelelwa, zitshintshwe okanye zisuswe. Qinisekisa kuphela ukuba umthombo notshintsho lufanelekile.
 6. Qalisa ngesandla emva kokufaka, funda ikhonsoli uze uvavanye uqhagamshelo lomxhasi oluhambelanayo.
 
-Umthengisi akaqhutyelwa izikripthi zokuqalisa ezibonelelwe kwipakethi, atshintshe imihlaba okanye abhale ngaphezulu i-root server.properties. Khuphela iphakheji yeseva epheleleyo yombhali ukuba ukuthumela umthengi weCurseForge kuqukethe kuphela imenyu yokukhuphela. Ukukhuphela kwangasese, ii-hosts ezingaxhaswanga, okanye abalayishi abangaxhaswanga bafuna iifayile zeseva ezixhaswa ngumbhali; I-Synix ayihambisani nezithintelo zabanikezeli.
+Umthengisi akaqhutyelwa izikripthi zokuqalisa ezibonelelwe kwipakethi, atshintshe imihlaba okanye abhale ngaphezulu i-root server.properties. Khuphela iphakheji yeseva epheleleyo yombhali ukuba ukuthumela umthengi weCurseForge kuqukethe kuphela imenyu yokukhuphela. Ukukhuphela kwangasese, ii-hosts ezingaxhaswanga, okanye abalayishi abangaxhaswanga bafuna iifayile zeseva ezixhaswa ngumbhali; I-Synix ayihambisani nezithintelo zabanikezeli.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ukukhutshelwa kweModrinth kuqinisekisiwe nge-hash. I-metadata ye-JAR exhaswayo ihlolwe kumthwalo, umxholo womxhasi kuphela, ii-ID eziphindaphindiweyo, kunye nokuxhomekeka okubhengeziweyo ngaphandle kokuqhuba i-JAR. I-metadata engaziwayo kunye neendidi zeenguqulelo ezintsonkothileyo zifuna ukuhlaziywa. Ukuhlolwa okucocekileyo okanye ukungabikho kweengxabano ezichaziweyo akuqinisekisi ukuba imodeli ikhuselekile okanye iyahambelana. Ukuxhomekeka okungekhoyo akukhutshelwa cwaka.
 
-Ukungenisa kwakhona iphakheji enegama elifanayo kunokususa ii-JAR zayo eziphethwe ngaphambili ezingasekhoyo, kodwa kuphela xa ezo fayile zisahambelana nee-hashes zazo ezigciniweyo. I-JAR engalawulwayo kunye neefayile zehlabathi azicinywa. Iifayile zokulungelelanisa ezibonelelwe kwipakethi entsha zinokutshintsha ezindala; ukuboniswa kwangaphambi kokuba uqinisekise. Gcina igama elifanayo lefayile ye-server-ZIP xa uhlaziya loo phakheji ukuze ibonwe njengepakheji efanayo.
+I-ID eyongezelelweyo  ·  1.0 → 1.1  ·  Susa mod-1.0.jar  ·  Yongeza mod-1.1.jar  ·  Guqula ukubuyiswa → Ukurhoxisa / ukubuyisela utshintsho
 
 UKULAWULWA KWEMHLABA
 Sebenzisa iiHlabathi ukubhalisa imihlaba eyaziwayo. Ukungenisa i-ZIP yeHlabathi ikopi enye yehlabathi elihambelanayo kwifolda entsha enegama; ayibhali phezu kwehlabathi elikhoyo okanye iguqule phakathi kweJava neBedrock. Khetha ihlabathi efakiweyo uze usebenze ihlabathi ukutshintsha inqanaba igama kunye nehlabathi Synix setting kunye. Isiqalo esilandelayo silayisha ihlabathi elikhethiweyo. Ukutshintsha imbewu kuchaphazela ukuveliswa kwehlabathi elitsha, kungekhona umhlaba okhoyo.

@@ -24,6 +24,8 @@
 		<ProjectReference Include="ConsoleLifecycleFixture\ConsoleLifecycleFixture.csproj" ReferenceOutputAssembly="false" Private="false" OutputItemType="ConsoleLifecycleFixtureTarget" />
 		<Compile Remove="ConsoleFixture\**\*.cs" />
 		<Compile Remove="ConsoleLifecycleFixture\**\*.cs" />
+		<!-- Publish runs this file as a separate .NET app after the test assembly is built. -->
+		<Compile Remove="Infrastructure\PublishTests.cs" />
 		<EmbeddedResource Include="..\Database\GameDefinitions\steam-download-audit.json" LogicalName="Synix.Tests.SteamDownloadAudit.json" />
 	</ItemGroup>
 	<ItemGroup Condition="Exists('..\..\Plugins\Hologram\Synix.Hologram.csproj')">

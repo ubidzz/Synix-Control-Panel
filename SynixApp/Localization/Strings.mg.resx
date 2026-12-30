@@ -11256,7 +11256,7 @@ Fanavaozana alohan'ny fikojakojana: {5}</value>
     <value>Ampiasao ny tontolo voafantina amin'ny fanombohana manaraka? Mijanona eo amin'ny kapila ny tontolo ankehitriny. Safidio fotsiny ny tontolo mifanaraka amin'ny fanontana, ny dikan-teny ary ny mods an'ity mpizara ity.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ampidiro ity fonosana mpizara azo itokisana ity? Ny fonosana Modrinth dia afaka misintona rakitra voatanisa avy amin'ny loharanom-baovao HTTPS nankatoavina. Mampandeha kaody ao anatin'ny mpizara lalao ny mod sy ny script lalao. Tsy azo antoka ny fiarovana ny layout, ny hash, ny fampifanarahana ary ny fanaraha-maso antivirus misy. Diniho tsara ny fanovana rehetra alohan'ny hampiharana azy ireo.</value>
+    <value>Ampidiro ity fonosana mpizara azo itokisana ity? Ny fonosana Modrinth / CurseForge dia afaka misintona rakitra voatanisa avy amin'ny loharanom-baovao HTTPS nankatoavina. Mampandeha kaody ao anatin'ny mpizara lalao ny mod sy ny script lalao. Tsy azo antoka ny fiarovana ny layout, ny hash, ny fampifanarahana ary ny fanaraha-maso antivirus misy. Diniho tsara ny fanovana rehetra alohan'ny hampiharana azy ireo.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Mamaky ny metadata ny fanamarinana nefa tsy mampiditra kaody mod. Mitaky famerenana an-tanana ny karazana dikan-teny sarotra, ny fiankinan-doha miorina amin'ny fepetra ary ny metadata sasany napetraka / voatokana. Ireo fanaraha-maso ireo dia tsy manome antoka ny mifanentana na ny tsy fisian'ny malware.</value>
@@ -11859,7 +11859,7 @@ Tsy manakana ny lalao ny fanakatonana varavarankely momba ny antsipiriany na ny 
 2. Amboary ny script fametrahana ny mpizara mba hamaritana lisitry ny fisafidianana sarintany, marika ary tenimiafina.
 
 3. Fanamarihana ofisialy: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
 
 Apetraho ny SERVER
 1. Mamorona fidirana Minecraft ary mifidy Java na Bedrock.
@@ -11871,14 +11871,14 @@ Apetraho ny SERVER
 7. Ampidiro ny tontolon'ny asa alohan'ny hanampiana mod.
 
 Java sy BEDROCK
-Ny safidy Java dia ahitana ny Vanilla, Fabric, Forge, NeoForge, Paper, ary Purpur izay misy fananganana. Ampiasao ny dikan-teny sy manangana selectors; Paper sy Purpur dia mampiasa plugins, raha Fabric, Forge, ary NeoForge kosa mampiasa ny mody mifanaraka aminy. Ny Synix dia misintona ny fotoana fandefasana voafantina avy amin'ny mpamatsy ofisialy azy.
+Ny safidy Java dia ahitana ny Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ary Purpur izay misy fananganana. Ampiasao ny dikan-teny sy manangana selectors; Paper sy Purpur dia mampiasa plugins, raha Fabric / Quilt, Forge, ary NeoForge kosa mampiasa ny mody mifanaraka aminy. Ny Synix dia misintona ny fotoana fandefasana voafantina avy amin'ny mpamatsy ofisialy azy.
 
 Ny Bedrock dia mampiasa ny fonosana Bedrock Dedicated Server ofisialy ary tsy mampiasa Java.
 
 Mifanaraka Amin'ny Fomba
 Mifidiana ny loader takian'ny mod anao. Mifanaraka amin'ny dikan-teny Minecraft, loader, fiankinan-doha, ary ny fepetra takian'ny mpanjifa rehetra.
 
-Ny fonosana Fabric, Forge, NeoForge, ary plugin-server dia tsy azo ovaina. Ny famoronana fampirimana mods na plugins dia tsy mametraka ny loader na rafitra mpizara takiana. Ny Catalog Browse dia tsy fametrahana modpack na fiankinan-doha mandeha ho azy.
+Ny fonosana Fabric / Quilt, Forge, NeoForge, ary plugin-server dia tsy azo ovaina. Ny famoronana fampirimana mods na plugins dia tsy mametraka ny loader na rafitra mpizara takiana. Ny Catalog Browse dia tsy fametrahana modpack na fiankinan-doha mandeha ho azy.
 
 FAMPINY
 Ny Configure dia mitantana ny server.properties sy ny toe-javatra manokana amin'ny fanontana. Ny Java dia manolotra ny fomba Spectator ihany koa. Ny soatoavina ara-teknika sy ny baiko dia mitazona ny endrika andrasan'ny Minecraft.
@@ -12106,19 +12106,19 @@ Raha mitohy ny olana, soraty ny hetsika, ny fahadisoana marina, ary ny sombintso
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Mamorona GameUserSettings.ini ny mpizara natokana. Synix dia mitahiry ilay rakitra novokarina ary mitantana ny fikirakirana mpizara omena amin'ny alàlan'ny safidy fanombohana.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Mitaky fananganana mifanaraka amin'ny Metamod:Source sy SourceMod ho an'ity kinova mpizara ity. Ny plugins .smx voaangona dia mandeha ao amin'ny fortressforever/addons/sourcemod/plugins; Ny fandikan-teny, ny angon-drakitra momba ny lalao ary ny fanitarana dia mitazona ireo lahatahiry voarakitra.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Fitsapana fifandraisana sy kaonty mpilalao</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALL OR UPDATE ny MODPACK mpizara
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL OR UPDATE ny MODPACK mpizara
 1. Manaova backup feno amin'ny mpizara ary atsaharo ny mpizara. Ampiasao ny Synix miaraka amin'ny fahazoan-dàlana Windows mahazatra.
 2. Mametraha sy mampihatra ny dikan-teny Minecraft marina amin'ny fonosana, loader, ary loader build aloha.
-3. Ao amin'ny Minecraft Control Center → Mods &amp; Plugins, safidio ny Import Server Pack. Safidio ny Modrinth .mrpack na ny mpizara feno ZIP misy mods / plugins tena izy sy rakitra fikirakirana.
+3. Mods &amp; plugins → Fonosana fanavaozana / fanavaozana  ·  JAR / ZIP / MRPACK
 4. Tsy azo atao ny miala amin'ny Mods mpizara tsy voatery raha tsy voafantina ny Inclure mods mpizara tsy voatery. Ny fidirana Modrinth ho an'ny mpanjifa ihany no tsy ampidirina.
 5. Avereno jerena ny valin'ny fandinihana, ny fanamarinana metadata, ny votoatin'ny tsy hita, ary ny rakitra rehetra tokony ampiana, soloina na esorina. Ampahafantaro raha toa ka mety ny loharano sy ny fanovana.
 6. Atombohy amin'ny tanana aorian'ny fametrahana, vakio ny console, ary andramo ny fifandraisana mpanjifa mifanentana.
 
-Ny mpanafatra dia tsy mihazakazaka script fandefasana entana, manolo izao tontolo izao, na overwrite root server.properties. Misintona ny fonosana mpizara feno an'ny mpanoratra raha toa ka ny fanondranana mpanjifa CurseForge dia tsy misy afa-tsy ny manifesto fampidinana. Mila rakitra mpizara tohanan'ny mpanoratra ny fampidinana manokana, mpampiantrano tsy tohanana, na mpampindram-bokatra tsy tohanana; Ny Synix dia tsy manelingelina ny famerana ataon'ny mpamatsy.
+Ny mpanafatra dia tsy mihazakazaka script fandefasana entana, manolo izao tontolo izao, na overwrite root server.properties. Misintona ny fonosana mpizara feno an'ny mpanoratra raha toa ka ny fanondranana mpanjifa CurseForge dia tsy misy afa-tsy ny manifesto fampidinana. Mila rakitra mpizara tohanan'ny mpanoratra ny fampidinana manokana, mpampiantrano tsy tohanana, na mpampindram-bokatra tsy tohanana; Ny Synix dia tsy manelingelina ny famerana ataon'ny mpamatsy.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Voamarina amin'ny hash ny fampidinana Modrinth. Ny metadata JAR tohanan'ny JAR dia zahana raha misy loader, votoaty ho an'ny mpanjifa ihany, ID duplicate, ary fiankinan-doha voalaza nefa tsy mihazakazaka ny JAR. Mitaky famerenana ny metadata tsy fantatra sy ny karazana dikan-teny sarotra. Tsy azo antoka fa azo antoka na mifanentana ny mod iray raha misy fandinihana madio na tsy misy fifandirana fantatra. Tsy ampidinina mangina ireo fiankinan-doha tsy hita.
 
-Ny fanavaozana indray ny fonosana mitovy anarana dia afaka manala ireo JAR izay efa notantanana teo aloha izay tsy misy intsony, fa raha toa ka mbola mifanandrify amin'ny hashes voarakitra ireo rakitra ireo. Tsy esorina ny JAR sy ny rakitra manerantany tsy voatantana. Ny rakitra fanamboarana natolotry ny fonosana vaovao dia afaka manolo ireo antitra; Asehon'ny fampisehoana mialoha azy ireo alohan'ny hanamafisana. Ataovy mitovy ny anaran'ny rakitra mpizara-ZIP rehefa manavao io fonosana io mba ho fantatra ho toy ny fonosana mitovy.
+Fanamarihana fanampiny  ·  1.0 → 1.1  ·  Esory mod-1.0.jar  ·  Manampy mod-1.1.jar  ·  Fanovana fanarenana → Fanafoanana / fanarenana ny fanovana
 
 FANADINANA ERA-MISY
 Ampiasao ny Worlds mba hamaritana ireo tontolo ekena. Manafatra izao tontolo izao ZIP kopia iray mifanitsy-fanontana izao tontolo izao ho vaovao nomena lahatahiry; tsy manoratra tontolo efa misy na manova eo anelanelan'ny Java sy Bedrock. Misafidiana tontolo napetraka ary Ampandehano izao tontolo izao mba hanovana ny anaran'ny sehatra sy ny tontolon'ny Synix miaraka. Ny fanombohana manaraka dia mameno ny tontolo voafantina. Ny fanovana ny voa dia misy fiantraikany amin'ny famoronana tontolo vaovao, fa tsy tany efa misy.

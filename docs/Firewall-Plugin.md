@@ -8,12 +8,14 @@ Synix Firewall is an optional Windows connection monitor. It opens inside the ru
 2. Choose **Install Firewall**. Keep Settings open while Synix downloads and verifies the latest compatible release from synix.info.
 3. Monitoring normally starts in the system tray as soon as installation finishes and each time you launch Synix. Close Settings and click the shield in the tray, choose **Firewall** on the dashboard or press **Ctrl+Shift+F**.
 
+Right-click the shield in the Windows system tray to **Open Synix Firewall** or **Exit Firewall**. Exiting stops the plug-in for this session and leaves the Control Panel, servers and Windows Firewall rules in place. To restart monitoring, choose **Firewall**, press **Ctrl+Shift+F** or relaunch the Control Panel.
+
 ## Using the standalone app
 
 Only one Firewall runs at a time in your Windows session. This also applies when either window is hidden or minimized.
 
 - If standalone Firewall v0.1.12 or later starts first, Synix skips the plug-in and its tray icon. **Firewall** and **Ctrl+Shift+F** bring up the existing standalone window. When you exit standalone from the tray, Synix starts the installed plug-in in the background.
-- If the plug-in starts first, launching the standalone EXE exits quietly, including at Windows sign-in. Open the plug-in from the dashboard or tray. To switch to standalone, exit Synix or remove the plug-in, then run the EXE.
+- If the plug-in starts first, launching the standalone EXE exits quietly, including at Windows sign-in. Open the plug-in from the dashboard or tray. To switch to standalone, right-click the plug-in shield, choose **Exit Firewall**, then run the EXE.
 - Without the plug-in installed, you can run standalone alongside the Control Panel.
 
 ## Automatic updates
@@ -28,7 +30,7 @@ The first install is optional. Removing Firewall stops automatic checks. The sta
 - **Firewall** hides the dashboard once the monitor has rendered. The dashboard stays available if opening fails.
 - **Back to Synix** returns to your dashboard. The monitor keeps its current page, history, watchlist and pause state. Live sampling continues in the background unless paused.
 - **Pause** suspends sampling. Select **Resume** to restart it.
-- **Close (X)** on Firewall returns to the dashboard and ends administrator access. Regular monitoring continues with the same activity history. To end it, exit Synix or remove the plug-in.
+- **Close (X)** on Firewall returns to the dashboard and ends administrator access. Regular monitoring continues with the same activity history. To end it, right-click the tray shield and choose **Exit Firewall**.
 
 ## Monitoring and privacy
 

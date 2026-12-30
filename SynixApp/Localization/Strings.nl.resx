@@ -2039,7 +2039,7 @@ Het sluiten van een details of resource-monitor venster stopt het spel niet. Geb
 2. Bewerk het script voor serverinstellingen om kaartselectielijsten, tickers en wachtwoorden te definiëren.
 
 3. Officiële documentatie: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
 
 De server instellen
 1. Maak een vermelding Minecraft en selecteer Java of Bedrock.
@@ -2051,14 +2051,14 @@ De server instellen
 7. Maak een back-up van de werkende wereld voordat je mods toevoegt.
 
 Java en Bedrock
-Java keuzes omvatten Vanilla, Fabric, Forge, NeoForge, Paper, en Purpur waar builds beschikbaar zijn. Gebruik de versie en build selectors; Paper en Purpur gebruiken plugins, terwijl Fabric, Forge en NeoForge hun overeenkomende mods gebruiken. Synix downloadt de geselecteerde runtime van de officiële provider.
+Java keuzes omvatten Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, en Purpur waar builds beschikbaar zijn. Gebruik de versie en build selectors; Paper en Purpur gebruiken plugins, terwijl Fabric / Quilt, Forge en NeoForge hun overeenkomende mods gebruiken. Synix downloadt de geselecteerde runtime van de officiële provider.
 
 Bedrock gebruikt het officiële Bedrock Dedicated Server pakket en gebruikt niet Java.
 
 MATCH DE MODS
 Kies de lader die je nodig hebt voor je mods. Overeenkomen met de Minecraft-versie, lader, afhankelijkheden en eventuele client-side vereisten.
 
-Fabric, Forge, NeoForge en plugin-server pakketten zijn niet uitwisselbaar. Het aanmaken van een mods of plugins map installeert niet de vereiste lader of server framework. Catalogus openen is geen automatische modpack of afhankelijkheid installatie.
+Fabric / Quilt, Forge, NeoForge en plugin-server pakketten zijn niet uitwisselbaar. Het aanmaken van een mods of plugins map installeert niet de vereiste lader of server framework. Catalogus openen is geen automatische modpack of afhankelijkheid installatie.
 
 CONFIGURATIE
 Configureren beheert server.properties en editiespecifieke instellingen. Java biedt ook Spectator mode. Technische waarden en opdrachten houden de vorm Minecraft verwacht.
@@ -2286,19 +2286,19 @@ Als het probleem zich blijft voordoen, noteert u de actie, de exacte fout en een
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>De dedicated server maakt GameUserSettings.ini aan. Synix behoudt dat gegenereerde bestand en beheert de serverinstellingen die worden geleverd via opstartopties.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vereist een compatibele Metamod:Source en SourceMod build voor deze serverversie. Gecompileerde.smx plugins gaan in fortressforever/addons/sourcemod/plugins; begeleidende vertalingen, gamedata en extensies behouden hun gedocumenteerde mappen.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbindingstests en aantal spelers</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installeren of updaten van een server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installeren of updaten van een server MODPACK
 1. Maak een back-up van de volledige server en stop de server. Gebruik Synix met normale Windows machtigingen.
 2. Stel eerst de exacte Minecraft-versie, lader en laderbuild van het pakket in en pas deze toe.
-3. In Minecraft-beheercentrum → Mods &amp; Plugins, kies Import Server Pack. Selecteer een Modrinth.mrpack of een complete server ZIP met daadwerkelijke mods/plugins en configuratiebestanden.
+3. Mods en plug-ins → Pakket importeren / bijwerken  ·  JAR / ZIP / MRPACK
 4. Optionele servermods worden overgeslagen tenzij Inclusief optionele server mods is geselecteerd. Alleen client Modrinth-vermeldingen en clientoverschrijvingen worden niet geïmporteerd.
 5. Bekijk het scanresultaat, metadatacontroles, overgeslagen inhoud en elk bestand dat moet worden toegevoegd, vervangen of verwijderd. Bevestig alleen als de bron en wijzigingen geschikt zijn.
 6. Start handmatig na de installatie, lees de console en test een overeenkomende clientverbinding.
 
-De importer voert geen door het pakket geleverde startscripts uit, vervangt geen werelden en overschrijft geen root server.properties. Download het volledige serverpakket van de auteur als een CurseForge-clientexport alleen een downloadmanifest bevat. Voor privédownloads, niet-ondersteunde hosts of niet-ondersteunde laders zijn de ondersteunde serverbestanden van de auteur nodig; Synix omzeilt providerbeperkingen niet.
+De importer voert geen door het pakket geleverde startscripts uit, vervangt geen werelden en overschrijft geen root server.properties. Download het volledige serverpakket van de auteur als een CurseForge-clientexport alleen een downloadmanifest bevat. Voor privédownloads, niet-ondersteunde hosts of niet-ondersteunde laders zijn de ondersteunde serverbestanden van de auteur nodig; Synix omzeilt providerbeperkingen niet.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads worden gehasht. Ondersteunde JAR-metagegevens worden geïnspecteerd op lader, client-only-inhoud, dubbele id&apos;s en gedeclareerde afhankelijkheden zonder de JAR uit te voeren. Onbekende metagegevens en complexe versiebereiken moeten worden beoordeeld. Een schone scan of het ontbreken van geïdentificeerde conflicten garandeert niet dat een mod veilig of compatibel is. Ontbrekende afhankelijkheden worden niet stil gedownload.
 
-Als u het pakket met dezelfde naam opnieuw importeert, kunt u de eerder beheerde JAR&apos;s verwijderen die niet meer aanwezig zijn, maar alleen als die bestanden nog steeds overeenkomen met hun opgenomen hashes. Niet-beheerde JAR&apos;s en wereldbestanden worden niet verwijderd. Configuratiebestanden die door het nieuwe pakket worden geleverd, kunnen oudere bestanden vervangen; het voorbeeld toont ze voordat u bevestigt. Houd dezelfde server-ZIP bestandsnaam bij het bijwerken van dat pakket, zodat het wordt herkend als hetzelfde pakket.
+Add-on-ID  ·  1.0 → 1.1  ·  Verwijderen mod-1.0.jar  ·  Toevoegen mod-1.1.jar  ·  Wijzigingen herstellen → Wijziging ongedaan maken / herstellen
 
 WORLD MANAGEMENT BV
 Gebruik Werelden om een lijst te maken van herkende werelden. Import World ZIP kopieert één match-edition wereld naar een nieuwe naam map; het overschrijft niet een bestaande wereld of converteert tussen Java en Bedrock. Selecteer een geïnstalleerde wereld en Activeer Wereld om de levelnaam en de wereldinstelling van Synix samen te veranderen. De volgende start laadt de geselecteerde wereld. Het veranderen van het zaad beïnvloedt de generatie van een nieuwe wereld, niet het bestaande terrein.
@@ -5765,7 +5765,7 @@ Spelers: {4} • Spelpoort: {5} • Query / IPv6 poort: {6}
 Wereld: {7}
 Geadverteerde naam / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft serverpakket (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Dit vertrouwde serverpakket importeren? Een Modrinth-pakket kan verwezen bestanden downloaden van goedgekeurde HTTPS-bronnen. Mods en game scripts draaien code binnen de game server. Lay-out, hash, compatibiliteit en beschikbare antiviruscontroles zijn geen veiligheidsgarantie. Bekijk alle wijzigingen voordat u ze toepast.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Dit vertrouwde serverpakket importeren? Een Modrinth / CurseForge-pakket kan verwezen bestanden downloaden van goedgekeurde HTTPS-bronnen. Mods en game scripts draaien code binnen de game server. Lay-out, hash, compatibiliteit en beschikbare antiviruscontroles zijn geen veiligheidsgarantie. Bekijk alle wijzigingen voordat u ze toepast.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Vernieuwen om online namen en opgeslagen toegangslijsten te bekijken. Kies of typ een spelersnaam en bekijk de actie. Opdrachten vereisen een actieve server en een werkende consoleverbinding. Bedrock ondersteunt geen Java ban commando&apos;s.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Beoordeling voor het toepassen: {0} nieuw • {1} vervangen • {2} verwijderd. Vorige bestanden worden behouden voor herstel. Er is geen server gestart.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Klaar. Er wordt automatisch geen server gestart.</value></data>

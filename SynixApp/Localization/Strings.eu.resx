@@ -11256,7 +11256,7 @@ Eguneratu mantentze-lanak egin aurretik: {5}</value>
     <value>Aukeratutako mundua erabili hurrengo hasieran? Gaur egungo mundua diskoan geratzen da. Aukeratu soilik zerbitzari honen edizioarekin, bertsioarekin eta modekin bateragarria den mundua.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Zerbitzari konfiantzazko pakete hau inporta? Modrinth paketeak fitxategi erreferenteak deskarga ditzake HTTPS iturri onartuetatik. Modak eta jokoa idazmakinak jokoaren zerbitzariaren barruan dabiltza. Layout-a, hash-a, bateragarritasuna eta antivirus-azterketak ez dira segurtasun-berme bat. Aztertu aldaketa guztiak aplikatu aurretik.</value>
+    <value>Zerbitzari konfiantzazko pakete hau inporta? Modrinth / CurseForge paketeak fitxategi erreferenteak deskarga ditzake HTTPS iturri onartuetatik. Modak eta jokoa idazmakinak jokoaren zerbitzariaren barruan dabiltza. Layout-a, hash-a, bateragarritasuna eta antivirus-azterketak ez dira segurtasun-berme bat. Aztertu aldaketa guztiak aplikatu aurretik.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Txekeek metadatuak irakurtzen dituzte mod-kodea kargatu gabe. Bertsio-tarte konplexuak, baldintzapeko mendekotasunak eta zenbait metadata multzoak/herentziazkoak eskuz berrikusi behar dira. Kontrol horiek ez dute bermatzen malwarearen bateragarritasuna edo eza.</value>
@@ -11859,7 +11859,7 @@ Xehetasun edo baliabideen monitorizatzeko leihoa itxiz ez da jokoa gelditzen. Er
 2. Editatu zerbitzariaren ezarpenen gidoia mapa aukeraketa zerrendak, markatzaileak eta pasahitzak zehazteko.
 
 3. Dokumentazio ofiziala: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
 
 Konfiguratu zerbitzaria
 1. Sortu Minecraft sarrera eta aukeratu Java edo Bedrock.
@@ -11871,14 +11871,14 @@ Konfiguratu zerbitzaria
 7. Atzera egin lan mundura, modak gehitu aurretik.
 
 JAVA ETA BEDROCK
-Java aukerak Vanilla, Fabric, Forge, NeoForge, Paper eta Purpur dira eraikitzeko eskuragarriak diren lekuetan. Erabili bertsioa eta eraiki hautaketa; Paper eta Purpur pluginak erabiltzen dituzte, eta Fabric, Forge eta NeoForge euren modua erabiltzen dute. Synixk bere zerbitzari ofizialetatik deskargatzen du aukeratutako martxa-denbora.
+Java aukerak Vanilla, Fabric / Quilt, Forge, NeoForge, Paper eta Purpur dira eraikitzeko eskuragarriak diren lekuetan. Erabili bertsioa eta eraiki hautaketa; Paper eta Purpur pluginak erabiltzen dituzte, eta Fabric / Quilt, Forge eta NeoForge euren modua erabiltzen dute. Synixk bere zerbitzari ofizialetatik deskargatzen du aukeratutako martxa-denbora.
 
 Bedrock ofiziala erabiltzen du Bedrock Zerbitzari dedikatu paketea eta ez du erabiltzen Java.
 
 BAT ETORRI MODUEKIN
 Aukeratu zure modek behar duten kargatzailea. Minecraft bertsioa, kargatzailea, mendekotasunak eta bezeroaren aldeko edozein eskakizun konparatu.
 
-Fabric, Forge, NeoForge eta plugin-zerbitzarien paketeak ez dira trukagarriak. Mod edo plugin karpeta bat sortzeak ez du beharrezkoa den kargatzailea edo zerbitzari-markoa instalatzen. Browse Catalog ez da modpack automatikoa edo mendekotasun-instalazioa.
+Fabric / Quilt, Forge, NeoForge eta plugin-zerbitzarien paketeak ez dira trukagarriak. Mod edo plugin karpeta bat sortzeak ez du beharrezkoa den kargatzailea edo zerbitzari-markoa instalatzen. Browse Catalog ez da modpack automatikoa edo mendekotasun-instalazioa.
 
 KONFIGURAZIOA
 Konfiguratzeak server.properties eta edizio-espezifikoen konfigurazioak kudeatzen ditu. Javaek ere ikusle modua eskaintzen du. Balio teknikoak eta aginduek Minecraft-k espero duen moduan jarraitzen dute.
@@ -12106,19 +12106,19 @@ Arazoak irauten badu, erregistratu ekintza, errore zehatza eta egunkari-zati lab
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Zerbitzariak GameUserSettings.ini sortzen du. Synix-k sortutako fitxategia gordetzen du eta martxan jartzeko aukeren bidez hornitutako zerbitzariaren ezarpenak kudeatzen ditu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Metamod:Source eta SourceMod eraikuntza bateragarriak behar dira zerbitzari bertsio honetarako. Kompilatutako .smx plug-in guztiak fortressforever/addons/source mod/plug-inetan sartzen dira. Eusko Jaurlaritzaren laguntzarekin egindako azpitituluak</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konexio probak eta jokalari kopurua</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALATU EDO EGUNERATU ZERBITZAILE MODPACK BAT
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALATU EDO EGUNERATU ZERBITZAILE MODPACK BAT
 1. Egin zerbitzari osoa eta itxi zerbitzaria. Erabili Synix Windows baimena normalekin.
 2. Paketearen Minecraft bertsio zehatza, kargatzailea eta kargatzailearen eraikuntza jarri eta aplikatu lehenengo.
-3. Minecraft Kontrolgunean → Mods &amp; Plugins, Import Server Pack hautatu. Aukeratu Modrinth .mrpack edo zerbitzari osoko ZIP bat, mod/plugin eta konfigurazio fitxategiak dituena.
+3. Mods eta pluginak → Inportatu / eguneratu paketea  ·  JAR / ZIP / MRPACK
 4. Aukerako zerbitzari modak saihesten dira, ez bada aukerako zerbitzari modak sartzea aukeratzen da. Modrinth sarrerak eta bezeroaren gainbegiradak ez dira inportatzen.
 5. Aztertu eskaneatze emaitza, metadatuen egiaztapena, saltatutako edukiak eta gehitu, ordezkatu edo kendu beharreko fitxategi guztiak. Konfirmatu iturria eta aldaketak egokiak badira.
 6. Eskuz abiatu instalazioaren ondoren, irakurri kontsola eta probatu konektatutako bezero bat.
 
-Inportatzaileak ez ditu martxan jartzen paketean emandako martxan jartzeko gidoiak, mundua ordezkatu edo root server.properties gainetik idatzi. Deskargatu egilearen zerbitzari-pakete osoa, CurseForge export bezeroak deskarga-manifestoa bakarrik baditu. Deskarga pribatuek, euskarri gabeko ostalariek edo euskarri gabeko kargatzaileek egilearen zerbitzari-fitxategiak behar dituzte; Synix-ek ez ditu hornitzaileen murrizketak saihesten.
+Inportatzaileak ez ditu martxan jartzen paketean emandako martxan jartzeko gidoiak, mundua ordezkatu edo root server.properties gainetik idatzi. Deskargatu egilearen zerbitzari-pakete osoa, CurseForge export bezeroak deskarga-manifestoa bakarrik baditu. Deskarga pribatuek, euskarri gabeko ostalariek edo euskarri gabeko kargatzaileek egilearen zerbitzari-fitxategiak behar dituzte; Synix-ek ez ditu hornitzaileen murrizketak saihesten.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth deskargak hash-kontrolatuta daude. JAR-ren metadata jasotzailearen, bezeroaren edukiaren, identifikazio bikoitzaren eta mendekotasun deklaratuen bila dabiltza JAR-a martxan jarri gabe. Metadata ezezagunak eta bertsio konplexuak berrikusi behar dira. Eskanerra garbia edo gatazkarik ez egoteak ez du bermatzen mod bat segurua edo bateragarria denik. Desagertutako dependentziak ez dira isilpean deskargatzen.
 
-Izen emandako pakete bera berreskuratzeak jada ez dauden jadanik kudeatzen diren JARrak kendu ditzake, baina fitxategi horiek grabatutako hashekin bat datozenean bakarrik. JAR eta munduko fitxategi kudeatu gabeak ez dira kentzen. Pakete berriak emandako konfigurazio fitxategiek zaharrak ordezkatu ditzakete. Aurrestreinaldiak baieztatu aurretik erakutsiko ditu. Gorde zerbitzari-ZIP fitxategi-izen bera pakete hori eguneratzen duzunean, beraz pakete bera bezala ezagutuko da.
+Gehitu IDa  ·  1.0 → 1.1  ·  Kendu mod-1.0.jar  ·  Gehitu mod-1.1.jar  ·  Aldatu berreskurapena → Desegin / berrezarri aldaketa
 
 MUNDUAREN KUDEAKETA
 Erabili Mundua munduen zerrenda egiteko. Inportatu mundua ZIP kopia bat bateragarria edizio mundua izen berria zorroan; Ez da existitzen den mundu bat gainetik idazten edo Java eta Bedrock artean eraldatzen. Aukeratu instalatutako mundua eta aktibatu mundua maila-izena eta Synix munduko konfigurazioa aldatzeko. Hurrengo abian, aukeratu den mundua kargatzen da. Hazia aldatzeak mundu berri bat sortzen du, ez dagoeneko dagoen lurraldea.

@@ -11096,7 +11096,7 @@ Mettre à jour avant la maintenance : {5}</value>
     <value>Utiliser ce monde au prochain démarrage ? Le monde actuel reste sur le disque. Choisissez uniquement un monde compatible avec l’édition, la version et les mods du serveur.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importer ce pack de confiance ? Modrinth peut télécharger des fichiers depuis les sources HTTPS autorisées. Les mods et scripts exécutent du code dans le serveur. Les contrôles de structure, d’empreinte, de compatibilité et d’antivirus ne garantissent pas la sécurité. Vérifiez tous les changements avant application.</value>
+    <value>Importer ce pack de confiance ? Modrinth / CurseForge peut télécharger des fichiers depuis les sources HTTPS autorisées. Les mods et scripts exécutent du code dans le serveur. Les contrôles de structure, d’empreinte, de compatibilité et d’antivirus ne garantissent pas la sécurité. Vérifiez tous les changements avant application.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Les métadonnées sont lues sans charger le code. Vérifiez manuellement les plages complexes, dépendances conditionnelles et certaines métadonnées anciennes ou imbriquées. Ces contrôles ne garantissent ni compatibilité ni absence de logiciel malveillant.</value>
@@ -11699,7 +11699,7 @@ La fermeture d&apos;une fenêtre de détails ou de moniteur de ressources n&apos
 2. Modifiez le script des paramètres du serveur pour définir les listes de sélection de mappage, les tickers et les mots de passe.
 
 3. Documentation officielle: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Choisissez l&apos;édition Minecraft avant de choisir les mods ou les paramètres de connexion. Java et Bedrock sont des types de serveurs distincts ; Bedrock n&apos;est pas un chargeur Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Choisissez l&apos;édition Minecraft avant de choisir les mods ou les paramètres de connexion. Java et Bedrock sont des types de serveurs distincts ; Bedrock n&apos;est pas un chargeur Java.
 
 CONFIGURER LE SERVEUR
 1. Créez une entrée Minecraft et sélectionnez Java ou Bedrock.
@@ -11711,14 +11711,14 @@ CONFIGURER LE SERVEUR
 7. Sauvegardez le monde de travail avant d&apos;ajouter des mods.
 
 Java et Bedrock
-Les choix Java incluent Vanilla, Fabric, Forge, NeoForge, Paper et Purpur lorsque des compilations sont disponibles. Utilisez les sélecteurs de version et de build; Paper et Purpur utilisent des plugins, tandis que Fabric, Forge, et NeoForge utilisent leurs mods correspondants. Synix télécharge le runtime sélectionné auprès de son fournisseur officiel.
+Les choix Java incluent Vanilla, Fabric / Quilt, Forge, NeoForge, Paper et Purpur lorsque des compilations sont disponibles. Utilisez les sélecteurs de version et de build; Paper et Purpur utilisent des plugins, tandis que Fabric / Quilt, Forge, et NeoForge utilisent leurs mods correspondants. Synix télécharge le runtime sélectionné auprès de son fournisseur officiel.
 
 Bedrock utilise le package officiel Bedrock Dedicated Server et n&apos;utilise pas Java.
 
 MATCHEZ LES MODS
 Choisissez le chargeur requis par vos mods. Faites correspondre la version Minecraft, le chargeur, les dépendances et toutes les exigences côté client.
 
-Les packages Fabric, Forge, NeoForge et plugin-server ne sont pas interchangeables. La création d&apos;un dossier mods ou plugins n&apos;installe pas le chargeur ou le framework serveur requis. Parcourir le catalogue n&apos;est pas une installation automatique de modpack ou de dépendance.
+Les packages Fabric / Quilt, Forge, NeoForge et plugin-server ne sont pas interchangeables. La création d&apos;un dossier mods ou plugins n&apos;installe pas le chargeur ou le framework serveur requis. Parcourir le catalogue n&apos;est pas une installation automatique de modpack ou de dépendance.
 
 CONFIGURATION
 Configurer gère server.properties et les paramètres spécifiques à l&apos;édition. Java offre également le mode Spectateur. Les valeurs techniques et les commandes conservent la forme Minecraft attendue.
@@ -11946,19 +11946,19 @@ Si le problème persiste, enregistrez l&apos;action, l&apos;erreur exacte et un 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Le serveur dédié crée GameUserSettings.ini. Synix conserve ce fichier généré et gère les paramètres du serveur fournis par les options de lancement.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Nécessite un build compatible Metamod:Source et SourceMod pour cette version de serveur. Les plugins.smx compilés vont dans fortressforever/addons/sourcemod/plugins ; les traductions, les données de jeu et les extensions conservent leurs dossiers documentés.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tests de connexion et comptes de joueurs</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALLATION OU MISE À JOUR D&apos;UN SERVER MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLATION OU MISE À JOUR D&apos;UN SERVER MODPACK
 1. Effectuez une sauvegarde complète du serveur et arrêtez le serveur. Utilisez Synix avec les autorisations normales Windows.
 2. Définissez et appliquez d&apos;abord la version exacte Minecraft, le chargeur et la compilation du chargeur du pack.
-3. Dans Centre de contrôle Minecraft → Mods &amp; Plugins, choisissez Import Server Pack. Sélectionnez un Modrinth.mrpack ou un serveur complet ZIP contenant les mods/plugins réels et les fichiers de configuration.
+3. Mods et plugins → Importer / actualiser un pack  ·  JAR / ZIP / MRPACK
 4. Les mods de serveur optionnels sont ignorés sauf si Inclure les mods de serveur optionnels est sélectionné. Les entrées Modrinth client uniquement et les remplacements client ne sont pas importés.
 5. Passez en revue le résultat de l&apos;analyse, les vérifications des métadonnées, le contenu ignoré et chaque fichier à ajouter, remplacer ou supprimer. Confirmez uniquement si la source et les modifications sont appropriées.
 6. Démarrez manuellement après l&apos;installation, lisez la console et testez une connexion client correspondante.
 
-L&apos;importateur n&apos;exécute pas les scripts de lancement fournis par le pack, ne remplace pas les mondes et ne remplace pas la racine server.properties. Téléchargez le pack de serveur complet de l&apos;auteur si une exportation de client CurseForge contient uniquement un manifeste de téléchargement. Les téléchargements privés, les hôtes non pris en charge ou les chargeurs non pris en charge nécessitent les fichiers du serveur pris en charge de l&apos;auteur ; Synix ne contourne pas les restrictions du fournisseur.
+L&apos;importateur n&apos;exécute pas les scripts de lancement fournis par le pack, ne remplace pas les mondes et ne remplace pas la racine server.properties. Téléchargez le pack de serveur complet de l&apos;auteur si une exportation de client CurseForge contient uniquement un manifeste de téléchargement. Les téléchargements privés, les hôtes non pris en charge ou les chargeurs non pris en charge nécessitent les fichiers du serveur pris en charge de l&apos;auteur ; Synix ne contourne pas les restrictions du fournisseur.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth téléchargements sont hachés. Les métadonnées JAR prises en charge sont inspectées pour le chargeur, le contenu client uniquement, les ID en double et les dépendances déclarées sans exécuter le JAR. Les métadonnées inconnues et les plages de versions complexes nécessitent un examen. Une analyse propre ou l&apos;absence de conflits identifiés ne garantit pas qu&apos;un mod est sûr ou compatible. Les dépendances manquantes ne sont pas téléchargées silencieusement.
 
-La réimportation du pack du même nom peut supprimer ses fichiers JAR précédemment gérés qui ne sont plus présents, mais uniquement lorsque ces fichiers correspondent encore à leurs hachages enregistrés. Les fichiers JAR et les fichiers de monde non gérés ne sont pas supprimés. Les fichiers de configuration fournis par le nouveau pack peuvent remplacer les fichiers plus anciens ; l&apos;aperçu les affiche avant que vous ne confirmiez. Gardez le même nom de fichier server-ZIP lors de la mise à jour de ce pack afin qu&apos;il soit reconnu comme le même pack.
+ID du module  ·  1.0 → 1.1  ·  Supprimer mod-1.0.jar  ·  Ajouter mod-1.1.jar  ·  Récupération des modifications → Annuler / récupérer
 
 Gestion mondiale
 Utilisez Mondes pour lister les mondes reconnus. Importer le monde ZIP copie un monde d&apos;édition correspondante dans un nouveau dossier nommé ; il n&apos;écrase pas un monde existant ni ne convertit entre Java et Bedrock. Sélectionnez un monde installé et Activer le monde pour changer le nom du niveau et le paramètre du monde de Synix ensemble. Le prochain démarrage charge le monde sélectionné. Changer la graine affecte la génération d&apos;un nouveau monde, pas le terrain existant.

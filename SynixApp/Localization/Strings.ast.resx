@@ -11256,7 +11256,7 @@ Actualización antes del mantenimientu: {5}</value>
     <value>¿Usuar el mundu seleccionáu na próxima salida? El mundu actual permanez nel discu. Solo escoyer un mundu compatible con la edición, versión y mods d'esti servidor.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importar este paquete de servidores confiables? Un paquete Modrinth puede descargar archivos referenciados de fontes HTTPS aprobadas. Mods y scripts de xogu corren códigos dientro del servidor de xogu. La distribución, el hash, la compatibilidá y les verificaciones de antivirus disponibles nun son garantía de seguridá. Revisar tolos cambeos antes d'aplicar-yos.</value>
+    <value>Importar este paquete de servidores confiables? Un paquete Modrinth / CurseForge puede descargar archivos referenciados de fontes HTTPS aprobadas. Mods y scripts de xogu corren códigos dientro del servidor de xogu. La distribución, el hash, la compatibilidá y les verificaciones de antivirus disponibles nun son garantía de seguridá. Revisar tolos cambeos antes d'aplicar-yos.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Los cheques lleen metadatos ensin cargar códigos mod. Los rangos de versiones complexos, les dependencies condicionales y dellos metadatos agrupados/heredados requieren revisión manual. Estes verificaciones nun garantizan la compatibilidá o la ausencia de malware.</value>
@@ -11859,7 +11859,7 @@ El cierre d'un detalle o de la ventana de control de recursos nun interrumpe el 
 2. Editar el guión de configuración del servidor pa definir listes de selección del mapa, marcadores y contraseñes.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
 
 Establecer el servidor
 1. Crear un Minecraft Entra y seleccione Java o Bedrock.
@@ -11871,14 +11871,14 @@ Establecer el servidor
 7. El mundu del trabayu antes d'agrega modificaciones.
 
 Java y BEDROCK
-Les opciones de Java inclúin Vanilla, Fabric, Forge, NeoForge, Paper y Purpur onde les construcciones tán disponibles. Utilizar la versión y construyir selectores; Paper y Purpur usen plugins, ente que Fabric, Forge y NeoForge usen los sos mods correspondientes. Synix descarga el tiempu de funcionamientu seleccionáu del so prestador oficial.
+Les opciones de Java inclúin Vanilla, Fabric / Quilt, Forge, NeoForge, Paper y Purpur onde les construcciones tán disponibles. Utilizar la versión y construyir selectores; Paper y Purpur usen plugins, ente que Fabric / Quilt, Forge y NeoForge usen los sos mods correspondientes. Synix descarga el tiempu de funcionamientu seleccionáu del so prestador oficial.
 
 Bedrock utiliza'l paquete oficial de Bedrock Server Dedicáu y nun usa Java.
 
 Capacitación con los modos
 Escueye'l cargador necesariu de los mod. La combinación de la versión Minecraft, cargador, dependencies y cualquier requisito del cliente.
 
-Los paquetes Fabric, Forge, NeoForge y plugin-server nun son intercambiables. La creación d'una carpeta de mods o plugins nun instala el cargador o sistema de servidor necesariu. El Catálogu de navegación nun ye una instalación automática de modpacks o dependencies.
+Los paquetes Fabric / Quilt, Forge, NeoForge y plugin-server nun son intercambiables. La creación d'una carpeta de mods o plugins nun instala el cargador o sistema de servidor necesariu. El Catálogu de navegación nun ye una instalación automática de modpacks o dependencies.
 
 Configuración
 Configure manexa server.properties y configuraciones específiques d'edición. Java tamién ofrece'l mode espectador. Los valores técnicos y los comandos siguen la forma que espera Minecraft.
@@ -12106,19 +12106,19 @@ Si'l problema persiste, rexistra la acción, l'error exactu y un curtiu extractu
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>El servidor dedicáu crea GameUserSettings.ini. Synix preserva'l ficheru generáu y xestiona les configuraciones del servidor suministrada a través d'opciones de llanzamientu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requiere una versión compatible de Metamod:Source y SourceMod pa esta versión del servidor. Los plugins .smx compilados van en fortressforever/addons/sourcemod/plugins; Les traducciones, gamedatos y extensiones que les acompañen conserven les sos carpetes documentadas.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Les pruebes de conexión y el conteu de xugadores</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALAR O actualizar un MODPACK del servidor
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALAR O actualizar un MODPACK del servidor
 1. Fai una copia de seguridad del servidor completo y apaga'l servidor. Utiliza Synix con permisos normales de Windows.
 2. Establecer y aplicar el paquete exactu Minecraft La versión, cargador y cargador construyir primero.
-3. En Minecraft Control Center → Mods &amp; Plugins, elixe Import Server Pack. Seleccione un Modrinth .mrpack o un servidor completo ZIP que contenga mods/plugins reales y archivos de configuración.
+3. Mods &amp; plugins → Importar / actualizar paquete  ·  JAR / ZIP / MRPACK
 4. Los mods opcionales del servidor son saltados a menos que se seleccione Incluir los mods opcionales del servidor. Les entrades Modrinth y les redirecciones del cliente non son importaes.
 5. Revisar el resultáu del escáner, les verificaciones de metadatos, el conteníu saltáu, y cada archivu a agregar, reemplazar o eliminar. Confirmar solo si la fonte y los cambeos son apropiaos.
 6. Na actualidá, el sistema de control ye un sistema de control automáticu de datos.
 
-El importador nun executa scripts de llanzamientu suministrados en paquetes, reemplaza mundos o sobrescribe la raíz server.properties. Descargar el paquete de servidor completo del autor si un client export CurseForge contién solamente un manifiestu de descarga. Les descargaes privaes, host non compatibles o cargadores non compatibles necesitan los archivos de servidor compatibles del autor; La Synix nun pasa por alto les restricciones del prestador.
+El importador nun executa scripts de llanzamientu suministrados en paquetes, reemplaza mundos o sobrescribe la raíz server.properties. Descargar el paquete de servidor completo del autor si un client export CurseForge contién solamente un manifiestu de descarga. Les descargaes privaes, host non compatibles o cargadores non compatibles necesitan los archivos de servidor compatibles del autor; La Synix nun pasa por alto les restricciones del prestador.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Los descargaos de Modrinth son hash-verificados. Los metadatos de JAR soportados son inspeccionados en busca de cargadores, conteníu únicamente pa clientes, ID duplicados y dependencies declaradas ensin executar el JAR. Los metadatos desconocíos y los rangos de versiones complexos requieren revisión. Una escaneación neta o la falta de conflictos identificaos nun garantiza que un mod sía seguro o compatible. Les dependencies faltantes nun son descargaes silenciosamente.
 
-La reimportación del mesmu paquete denomináu puede eliminar los JARs xestionados previamente que ya no tán presentes, pero solo cuando esos archivos siguen coincidiendo con los hashes grabaos. Los JAR y archivos mundiales nun s'eliminen. Los archivos de configuración suministrados pol nuevu paquete pueden reemplazar a los antiguos. La vista previa les mostra antes de confirmar. Conservar el mesmu nome de archivu de servidor-ZIP cuando actualiza'l paquete pa que se reconozca como'l mesmu paquete.
+Identificación añal  ·  1.0 → 1.1  ·  Escapar mod-1.0.jar  ·  Agregación mod-1.1.jar  ·  Cambiar la recuperación → Canceló / recuperó la modificación
 
 L'ADEMIENTO MUNDIAL
 Utiliza los Mundos pa facer una llista de mundos reconocíos. Importa World ZIP copia un mundu de la edición correspondiente en una nueva carpeta con nome; Nun sobreescribe un mundu esistente ni conviértese ente Java y Bedrock. Seleccionar un mundu instaláu y activar el mundu pa cambiar el nome del nivel y la configuración del mundu de Synix. La siguiente salida carga'l mundu seleccionáu. La modificación de la semilla afecta a la xeneración d'un mundu nuevu, non al terrén esistente.

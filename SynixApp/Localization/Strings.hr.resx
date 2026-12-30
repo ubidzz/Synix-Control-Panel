@@ -11256,7 +11256,7 @@ Ažuriranje prije održavanja: {5}</value>
     <value>Koristiti odabrani svijet pri sljedećem pokretanju? Sadašnji svijet ostaje na disku. Odaberite samo svijet kompatibilan s izdanjem, verzijom i modovima ovog poslužitelja.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Uvesti ovaj pouzdani poslužiteljski paket? Modrinth paket može preuzeti referentne datoteke iz odobrenih HTTPS izvora. Modovi i skripte igre pokreću kod unutar poslužitelja igre. Izgled, hash, kompatibilnost i dostupne antivirusne provjere nisu sigurnosno jamstvo. Pregledajte sve promjene prije nego ih primijenite.</value>
+    <value>Uvesti ovaj pouzdani poslužiteljski paket? Modrinth / CurseForge paket može preuzeti referentne datoteke iz odobrenih HTTPS izvora. Modovi i skripte igre pokreću kod unutar poslužitelja igre. Izgled, hash, kompatibilnost i dostupne antivirusne provjere nisu sigurnosno jamstvo. Pregledajte sve promjene prije nego ih primijenite.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Provjerava pročitane metapodatke bez učitavanja mod koda. Složeni rasponi verzija, uvjetne ovisnosti i neki skupni/naslijeđeni metapodaci zahtijevaju ručni pregled. Ove provjere ne jamče kompatibilnost ili nepostojanje zlonamjernog softvera.</value>
@@ -11859,7 +11859,7 @@ Zatvaranje detalja ili prozora za nadzor resursa ne zaustavlja igru. Upotrijebit
 2. Uredite skriptu postavki poslužitelja da definirate popise odabira karte, oznake i lozinke.
 
 3. Službena dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Odaberite Minecraft izdanje prije odabira modova ili postavki veze. Java i Bedrock su različite vrste poslužitelja; Bedrock nije Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Odaberite Minecraft izdanje prije odabira modova ili postavki veze. Java i Bedrock su različite vrste poslužitelja; Bedrock nije Java loader.
 
 POSTAVITE POSLUŽITELJ
 1. Kreirajte Minecraft unos i odaberite Java ili Bedrock.
@@ -11871,14 +11871,14 @@ POSTAVITE POSLUŽITELJ
 7. Napravite sigurnosnu kopiju radnog svijeta prije dodavanja modova.
 
 JAVA I BEDROCK
-Java izbori uključuju Vanilla, Fabric, Forge, NeoForge, Paper i Purpur gdje su dostupne međugradnje. Koristite selektore verzije i izgradnje; Paper i Purpur koriste dodatke, dok Fabric, Forge i NeoForge koriste svoje odgovarajuće modove. Synix preuzima odabrano vrijeme izvođenja od svog službenog pružatelja usluga.
+Java izbori uključuju Vanilla, Fabric / Quilt, Forge, NeoForge, Paper i Purpur gdje su dostupne međugradnje. Koristite selektore verzije i izgradnje; Paper i Purpur koriste dodatke, dok Fabric / Quilt, Forge i NeoForge koriste svoje odgovarajuće modove. Synix preuzima odabrano vrijeme izvođenja od svog službenog pružatelja usluga.
 
 Bedrock koristi službeni Bedrock Dedicated Server paket i ne koristi Javu.
 
 USKLADITE SE S MODOVIMA
 Odaberite učitavač koji zahtijevaju vaši modovi. Uskladite se s verzijom Minecraft, učitavačem, ovisnostima i svim zahtjevima na strani klijenta.
 
-Fabric, Forge, NeoForge i paketi poslužitelja dodataka nisu međusobno zamjenjivi. Stvaranje mape modova ili dodataka ne instalira potreban okvir za učitavanje ili poslužitelj. Browse Catalog nije automatska instalacija modpacka ili zavisnosti.
+Fabric / Quilt, Forge, NeoForge i paketi poslužitelja dodataka nisu međusobno zamjenjivi. Stvaranje mape modova ili dodataka ne instalira potreban okvir za učitavanje ili poslužitelj. Browse Catalog nije automatska instalacija modpacka ili zavisnosti.
 
 KONFIGURACIJA
 Configure upravlja server.properties i postavkama specifičnim za izdanje. Java također nudi Spectator mod. Tehničke vrijednosti i naredbe zadržavaju oblik koji Minecraft očekuje.
@@ -12106,19 +12106,19 @@ Ako se problem nastavi, zabilježite radnju, točnu pogrešku i kratak redigiran
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Namjenski poslužitelj stvara GameUserSettings.ini. Synix čuva tu generiranu datoteku i upravlja postavkama poslužitelja danim putem opcija pokretanja.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Za ovu verziju poslužitelja zahtijeva kompatibilnu verziju Metamod:Source i SourceMod. Prevedeni.smx dodaci idu u fortressforever/addons/sourcemod/plugins; popratni prijevodi, podaci o igrama i proširenja zadržavaju svoje dokumentirane mape.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testovi povezivanja i brojanje igrača</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALIRAJTE ILI AŽURIRAJTE MODPACK POSLUŽITELJA
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALIRAJTE ILI AŽURIRAJTE MODPACK POSLUŽITELJA
 1. Napravite sigurnosnu kopiju cijelog poslužitelja i zaustavite poslužitelj. Koristite Synix s normalnim Windows dopuštenjima.
 2. Najprije postavite i primijenite točnu Minecraft verziju paketa, učitavač i verziju učitavača.
-3. U Minecraft Control Center → Mods &amp; Plugins, odaberite Import Server Pack. Odaberite Modrinth.mrpack ili kompletan poslužitelj ZIP koji sadrži stvarne modove/dodatke i konfiguracijske datoteke.
+3. Modovi i dodaci → Paket za uvoz/ažuriranje  ·  JAR / ZIP / MRPACK
 4. Neobavezne modifikacije poslužitelja se preskaču osim ako je odabrano Uključi opcijske modifikacije poslužitelja. Modrinth unosi samo za klijenta i nadjačavanja klijenta se ne uvoze.
 5. Pregledajte rezultate skeniranja, provjere metapodataka, preskočeni sadržaj i svaku datoteku koju želite dodati, zamijeniti ili ukloniti. Potvrdite samo ako su izvor i promjene prikladni.
 6. Pokrenite ručno nakon instalacije, pročitajte konzolu i testirajte odgovarajuću vezu klijenta.
 
-Uvoznik ne pokreće skripte za pokretanje paketa, ne zamjenjuje svjetove niti prepisuje root server.properties. Preuzmite autorov puni poslužiteljski paket ako izvoz klijenta CurseForge sadrži samo manifest preuzimanja. Privatna preuzimanja, nepodržani hostovi ili nepodržani učitavači trebaju autorove podržane datoteke poslužitelja; Synix ne zaobilazi ograničenja pružatelja usluga.
+Uvoznik ne pokreće skripte za pokretanje paketa, ne zamjenjuje svjetove niti prepisuje root server.properties. Preuzmite autorov puni poslužiteljski paket ako izvoz klijenta CurseForge sadrži samo manifest preuzimanja. Privatna preuzimanja, nepodržani hostovi ili nepodržani učitavači trebaju autorove podržane datoteke poslužitelja; Synix ne zaobilazi ograničenja pružatelja usluga.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth preuzimanja su hash-provjerena. Podržani metapodaci JAR pregledavaju se za učitavač, sadržaj samo za klijente, duplicirane ID-ove i deklarirane ovisnosti bez pokretanja JAR. Nepoznati metapodaci i složeni rasponi verzija zahtijevaju pregled. Čisto skeniranje ili nedostatak identificiranih sukoba ne jamče da je mod siguran ili kompatibilan. Zavisnosti koje nedostaju ne preuzimaju se tiho.
 
-Ponovnim uvozom istog naziva paketa mogu se ukloniti prethodno upravljani JAR-ovi koji više nisu prisutni, ali samo kada te datoteke još uvijek odgovaraju svojim snimljenim hashovima. Neupravljani JAR-ovi i datoteke svijeta ne uklanjaju se. Konfiguracijske datoteke koje donosi novi paket mogu zamijeniti starije; pregled ih prikazuje prije nego što potvrdite. Zadržite isti naziv datoteke poslužitelja - ZIP kada ažurirate taj paket kako bi se prepoznao kao isti paket.
+ID dodatka  ·  1.0 → 1.1  ·  Ukloni mod-1.0.jar  ·  Dodati mod-1.1.jar  ·  Promjena oporavka → Poništavanje / vraćanje promjene
 
 UPRAVLJANJE SVIJETOM
 Koristite Svjetove za popis prepoznatih svjetova. Import World ZIP kopira jedan svijet odgovarajućeg izdanja u novu mapu s nazivom; ne prepisuje postojeći svijet niti pretvara između Jave i Bedrocka. Odaberite instalirani svijet i Aktivirajte svijet da zajedno promijenite naziv razine i postavke svijeta Synix. Sljedeći početak učitava odabrani svijet. Promjena sjemena utječe na stvaranje novog svijeta, a ne postojećeg terena.

@@ -666,7 +666,7 @@ Utilizaţi monitorul de resurse pentru a inspecta serverul CPU şi istoricul de 
 2. Editați scriptul de setări server pentru a defini listele de selecție a hărții, tickerele și parolele.
 
 3. Documentație oficială: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
 
 Configurarea serverului
 1. Creaţi o intrare Minecraft şi selectaţi Java sau Bedrock.
@@ -678,14 +678,14 @@ Configurarea serverului
 7. Faceți o copie de rezervă a lumii de lucru înainte de a adăuga moduri.
 
 Java și Bedrock
-Alegerile Java includ Vanilla, Fabric, Forge, NeoForge, Paper și Purpur unde sunt disponibile construcții. Utilizați selectoarele de versiune și de construcție; Paper și Purpur folosesc pluginuri, în timp ce Fabric, Forge și NeoForge folosesc modurile lor potrivite. Synix descarcă runtime-ul selectat de la furnizorul său oficial.
+Alegerile Java includ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper și Purpur unde sunt disponibile construcții. Utilizați selectoarele de versiune și de construcție; Paper și Purpur folosesc pluginuri, în timp ce Fabric / Quilt, Forge și NeoForge folosesc modurile lor potrivite. Synix descarcă runtime-ul selectat de la furnizorul său oficial.
 
 Bedrock utilizează pachetul oficial Bedrock Dedicated Server și nu utilizează Java.
 
 Potriviți modurile
 Alegeți încărcătorul necesar pentru modurile dvs. Potriviți versiunea Minecraft, încărcătorul, dependențele și orice cerințe de partea clientului.
 
-Fabric, Forge, NeoForge, şi plugin-server pachete nu sunt interschimbabile. Crearea unui dosar mods sau plugins nu instalează încărcătorul necesar sau cadrul serverului. Răsfoiți catalogul nu este o instalare automată a modpack-ului sau a dependenței.
+Fabric / Quilt, Forge, NeoForge, şi plugin-server pachete nu sunt interschimbabile. Crearea unui dosar mods sau plugins nu instalează încărcătorul necesar sau cadrul serverului. Răsfoiți catalogul nu este o instalare automată a modpack-ului sau a dependenței.
 
 CONFIGURAREA
 Configurare gestionează server.properties și setări specifice ediției. Java oferă, de asemenea, modul Spectator. Valorile tehnice și comenzile păstrează forma Minecraft așteptată.
@@ -913,19 +913,19 @@ Dacă problema persistă, înregistrați acțiunea, eroarea exactă și un scurt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serverul dedicat creează GameUserSettings.ini. Synix păstrează fişierul generat şi gestionează setările serverului furnizate prin opţiunile de lansare.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Necesită o construcție compatibilă Metamod:Source și SourceMod pentru această versiune de server. Plugin-urile.smx compilate merg în fortressforever/addons/sourcemod/plugins; traducerile însoțitoare, gamedata și extensiile își păstrează folderele documentate.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Teste de conexiune şi numărarea jucătorilor</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instalarea sau actualizarea unui server ModPack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instalarea sau actualizarea unui server ModPack
 1. Faceți o copie de rezervă completă a serverului și opriți serverul. Utilizați Synix cu permisiuni normale Windows.
 2. Setați și aplicați mai întâi versiunea exactă Minecraft a pachetului, încărcătorul și construcția încărcătorului.
-3. În Minecraft Centrul de control → Mods &amp; Plugins, alegeți Import Server Pack. Selectați un Modrinth.mrpack sau un server complet ZIP care conține mods / pluginuri reale și fișiere de configurare.
+3. Moduri &amp; plugin-uri → Pachet de import / actualizare  ·  JAR / ZIP / MRPACK
 4. Modurile opționale de server sunt ignorate dacă nu este selectată opțiunea Include modurile serverului opționale. Client-numai Modrinth intrări şi suprascrieri client nu sunt importate.
 5. Revizuiți rezultatul scanării, verificările metadatelor, conținutul sărit și fiecare fișier care trebuie adăugat, înlocuit sau eliminat. Confirmați numai dacă sursa și modificările sunt adecvate.
 6. Pornește manual după instalare, citește consola și testează o conexiune client potrivită.
 
-Importatorul nu rulează scripturi de lansare furnizate de pachet, înlocuiește lumi sau suprascrie rădăcina server.properties. Descărcați pachetul de server complet al autorului dacă un export de client CurseForge conține doar un manifest de descărcare. Descărcările private, gazdele neacceptate sau încărcătoarele neacceptate necesită fișierele de server acceptate ale autorului; Synix nu ocolește restricțiile furnizorilor.
+Importatorul nu rulează scripturi de lansare furnizate de pachet, înlocuiește lumi sau suprascrie rădăcina server.properties. Descărcați pachetul de server complet al autorului dacă un export de client CurseForge conține doar un manifest de descărcare. Descărcările private, gazdele neacceptate sau încărcătoarele neacceptate necesită fișierele de server acceptate ale autorului; Synix nu ocolește restricțiile furnizorilor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth descărcările sunt verificate cu hash. Metadatele JAR acceptate sunt inspectate pentru încărcător, conținut numai pentru clienți, ID-uri duplicate și dependențe declarate fără a rula JAR. Metadatele necunoscute și intervalele de versiuni complexe necesită revizuire. O scanare curată sau lipsa conflictelor identificate nu garantează că un mod este sigur sau compatibil. Dependențele lipsă nu sunt descărcate în mod silențios.
 
-Reimportarea aceluiași pachet numit poate elimina fișierele JAR gestionate anterior care nu mai sunt prezente, dar numai atunci când aceste fișiere se potrivesc încă cu hash-urile înregistrate. Fișierele JAR și fișierele mondiale negestionate nu sunt eliminate. Fișierele de configurare furnizate de noul pachet le pot înlocui pe cele mai vechi; previzualizarea le arată înainte de a confirma. Păstrați același nume de fișier server-ZIP atunci când actualizați acel pachet, astfel încât să fie recunoscut ca același pachet.
+ID-ul suplimentului  ·  1.0 → 1.1  ·  Eliminare mod-1.0.jar  ·  Adăugați mod-1.1.jar  ·  Recuperare prin schimbare → Anulați / recuperați modificarea
 
 MANAGEMENTUL LUMII
 Folosește Lumea pentru a lista lumile recunoscute. Import World ZIP copiază o lume de ediție potrivită într-un folder nou numit; nu suprascrie o lume existentă sau nu convertește între Java și Bedrock. Selectați o lume instalată și Activați lumea pentru a schimba numele nivelului și setarea lumii Synix împreună. Următoarea pornire încarcă lumea selectată. Schimbarea seminței afectează generarea unei noi lumi, nu a terenului existent.
@@ -4478,7 +4478,7 @@ Jucători: {4} • Port joc: {5} • Port interogare / IPv6: {6}
 World: {7}
 Numele anunţului / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Pachet de server Minecraft (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importați acest pachet de server de încredere? Un pachet Modrinth poate descărca fișiere de referință din surse HTTPS aprobate. Modurile și scripturile de joc rulează cod în interiorul serverului de joc. Aspectul, hash-ul, compatibilitatea și verificările antivirus disponibile nu sunt o garanție a siguranței. Revizuiți toate modificările înainte de a le aplica.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importați acest pachet de server de încredere? Un pachet Modrinth / CurseForge poate descărca fișiere de referință din surse HTTPS aprobate. Modurile și scripturile de joc rulează cod în interiorul serverului de joc. Aspectul, hash-ul, compatibilitatea și verificările antivirus disponibile nu sunt o garanție a siguranței. Revizuiți toate modificările înainte de a le aplica.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>Resurse de proces</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>Numele jucătorului</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Lista de permisiuni: add</value></data>

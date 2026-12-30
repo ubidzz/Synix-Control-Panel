@@ -50,6 +50,61 @@ public sealed class FirewallPluginTests
     }
 
     [Fact]
+    public void TrayExitStopsOnlyThePluginAndReleasesItsInstanceUntilExplicitlyOpened()
+    {
+        WorkflowUiTest.Run(() =>
+        {
+            var original = LicenseManager.CurrentContext;
+            try
+            {
+                LicenseManager.CurrentContext = new DesigntimeLicenseContext();
+                using var dashboard = new MainGUI();
+                static FieldInfo Field(string field) => typeof(MainGUI).GetField(field,
+                    BindingFlags.Instance | BindingFlags.NonPublic)!;
+                var name = $@"Local\SynixFirewall.Test.{Guid.NewGuid():N}";
+                using var instance = new FirewallInstance(name);
+                Assert.True(instance.TryAcquire(false));
+                Field("_firewallInstance").SetValue(dashboard, instance);
+                using var button = new SynixButton();
+                Field("_firewallButton").SetValue(dashboard, button);
+                using var menu = Assert.IsType<ContextMenuStrip>(WorkflowUiTest.Invoke(dashboard, "CreateFirewallTrayMenu"));
+                using var tray = new NotifyIcon { ContextMenuStrip = menu };
+                Field("_firewallTray").SetValue(dashboard, tray);
+                var view = new View();
+                using var session = new FirewallSession(() => view, _ => Assert.Fail(), () => Assert.Fail());
+                session.StartBackground();
+                Field("_firewallSession").SetValue(dashboard, session);
+                Field("_firewallLoading").SetValue(dashboard, Task.FromResult<IFirewallPlugin>(new Plugin(view)));
+                Assert.Equal("Open Synix Firewall", menu.Items[0].Text);
+                Assert.Equal("Exit Firewall", menu.Items[2].Text);
+                menu.Items[0].PerformClick();
+                Assert.Equal(1, view.Shows);
+                view.Back();
+                menu.Items[2].PerformClick();
+                Assert.Equal(1, view.Closes);
+                Assert.False(dashboard.IsDisposed);
+                Assert.False(button.IsDisposed);
+                Assert.Contains("stopped", button.AccessibleDescription);
+                Assert.True(menu.IsDisposed);
+                Assert.Null(Field("_firewallTray").GetValue(dashboard));
+                Assert.Null(Field("_firewallSession").GetValue(dashboard));
+                Assert.Null(Field("_firewallLoading").GetValue(dashboard));
+                Assert.False(EventWaitHandle.TryOpenExisting(name, out _));
+
+                // A background refresh must not reacquire, signal or wait for the standalone copy.
+                using var standalone = new EventWaitHandle(false, EventResetMode.AutoReset, name);
+                WorkflowUiTest.Invoke(dashboard, "StartFirewall", false);
+                Assert.Null(Field("_standaloneWatch").GetValue(dashboard));
+                Assert.False(standalone.WaitOne(0));
+                WorkflowUiTest.Invoke(dashboard, "ShowFirewall");
+                Assert.True(standalone.WaitOne(0));
+                WorkflowUiTest.Invoke(dashboard, "DisposeFirewallMode");
+            }
+            finally { LicenseManager.CurrentContext = original; }
+        });
+    }
+
+    [Fact]
     public void StandaloneSuppressesPluginAndTrayUntilExit()
     {
         if (!FirewallPluginLoader.IsInstalled) return;

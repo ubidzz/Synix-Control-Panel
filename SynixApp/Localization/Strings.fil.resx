@@ -11256,7 +11256,7 @@ Pag-update bago ang pagpapanatili: {5}</value>
     <value>Gamitin ang napiling mundo sa susunod na pagsisimula? Ang kasalukuyang daigdig ay nananatiling nasa disk. Piliin lamang ang isang mundo na katugma sa edisyon, bersyon, at mga mod ng server na ito.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>I-import ang pinagkakatiwalaang pakete ng server na ito? Ang isang Modrinth pack ay maaaring mag-download ng mga naka-refer na file mula sa mga naaprubahang mapagkukunan ng HTTPS. Ang mga mod at mga script ng laro ay nagpapatakbo ng code sa loob ng server ng laro. Ang layout, hash, pagkakapantay-pantay, at magagamit na mga pagsusuri sa antivirus ay hindi garantiya ng kaligtasan. Suriin ang lahat ng pagbabago bago ilapat.</value>
+    <value>I-import ang pinagkakatiwalaang pakete ng server na ito? Ang isang Modrinth / CurseForge pack ay maaaring mag-download ng mga naka-refer na file mula sa mga naaprubahang mapagkukunan ng HTTPS. Ang mga mod at mga script ng laro ay nagpapatakbo ng code sa loob ng server ng laro. Ang layout, hash, pagkakapantay-pantay, at magagamit na mga pagsusuri sa antivirus ay hindi garantiya ng kaligtasan. Suriin ang lahat ng pagbabago bago ilapat.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Sinusuri ang pagbabasa ng metadata nang walang pag-load ng mod code. Ang kumplikadong mga saklaw ng bersyon, kondisyonal na mga pagkasalalay, at ilang bundled / legacy metadata ay nangangailangan ng manu-manong pagsusuri. Ang mga pagsusuri na ito ay hindi garantiya ng pagiging katugma o kawalan ng malware.</value>
@@ -11859,7 +11859,7 @@ Ang pagsasara ng isang window ng detalye o monitor ng mapagkukunan ay hindi tumi
 2. I-edit ang script ng mga setting ng server upang tukuyin ang mga listahan ng pagpili ng mapa, mga ticker, at mga password.
 
 3. Opisyal na Dokumentasyon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
 
 I-set up ang server
 1. Lumikha ng isang entry ng Minecraft at piliin ang Java o Bedrock.
@@ -11871,14 +11871,14 @@ I-set up ang server
 7. I-back up ang working world bago magdagdag ng mga mods.
 
 Java at BEDROCK
-Ang mga pagpipilian sa Java ay kinabibilangan ng Vanilla, Fabric, Forge, NeoForge, Paper, at Purpur kung saan magagamit ang mga build. Gumamit ng mga selector ng bersyon at pagbuo; Paper at Purpur gumagamit ng mga plugin, habang ang Fabric, Forge, at NeoForge ay gumagamit ng kanilang mga katumbas na mods. I-download ng Synix ang napiling runtime mula sa opisyal na provider nito.
+Ang mga pagpipilian sa Java ay kinabibilangan ng Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, at Purpur kung saan magagamit ang mga build. Gumamit ng mga selector ng bersyon at pagbuo; Paper at Purpur gumagamit ng mga plugin, habang ang Fabric / Quilt, Forge, at NeoForge ay gumagamit ng kanilang mga katumbas na mods. I-download ng Synix ang napiling runtime mula sa opisyal na provider nito.
 
 Gumagamit ang Bedrock ng opisyal na pakete ng Bedrock Dedicated Server at hindi gumagamit ng Java.
 
 IPAKIT ang MODES
 Piliin ang loader na kinakailangan ng iyong mga mod. I-match ang bersyon ng Minecraft, loader, dependencies, at anumang mga kinakailangan sa gilid ng kliyente.
 
-Ang mga pakete ng Fabric, Forge, NeoForge, at plugin-server ay hindi mapagpalitan. Ang paglikha ng isang mod o plugin folder ay hindi nag-install ng kinakailangang loader o server framework. Browse Catalog ay hindi awtomatikong modpack o dependency pag-install.
+Ang mga pakete ng Fabric / Quilt, Forge, NeoForge, at plugin-server ay hindi mapagpalitan. Ang paglikha ng isang mod o plugin folder ay hindi nag-install ng kinakailangang loader o server framework. Browse Catalog ay hindi awtomatikong modpack o dependency pag-install.
 
 CONFIGURATION
 Configure pinamamahalaan server.properties at edition-specific na mga setting. Nag-aalok din ang Java ng mode ng Spectator. Ang mga teknikal na halaga at mga utos ay nagpapanatili ng anyo na inaasahan ng Minecraft.
@@ -12106,19 +12106,19 @@ Kung nagpapatuloy ang problema, i-record ang pagkilos, eksaktong pagkakamali, at
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ang dedikadong server ay lumilikha ng GameUserSettings.ini. Iniingatan ng Synix ang nilikha na file at pinamamahalaan ang mga setting ng server na ibinigay sa pamamagitan ng mga pagpipilian sa paglulunsad.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kinakailangan ang isang katugma na Metamod:Source at SourceMod build para sa bersyon ng server na ito. Ang mga naka-compile na .smx plugins ay pumupunta sa fortressforever/addons/sourcemod/plugins; ang kasamang mga pagsasalin, gamedata at extension ay nag-iingat ng kanilang dokumentadong mga folder.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Mga pagsubok sa koneksyon at bilang ng mga manlalaro</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Mag-install o mag-update ng isang MODPACK ng Server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Mag-install o mag-update ng isang MODPACK ng Server
 1. Gumawa ng isang buong backup ng server at pigilan ang server. Gumamit ng Synix na may normal na mga pahintulot ng Windows.
 2. I-set at ilapat ang eksaktong bersyon ng Minecraft ng pack, loader, at loader build muna.
-3. Sa Minecraft Control Center → Mods &amp; Plugins, piliin ang Import Server Pack. Piliin ang isang Modrinth .mrpack o isang kumpletong ZIP ng server na naglalaman ng mga aktwal na mods / plugins at mga file ng pag-configure.
+3. Mods &amp; mga plugin → I-import / Baguhin ang Pack  ·  JAR / ZIP / MRPACK
 4. Ang mga opsyunal na mod ng server ay iniiwasan maliban kung ang Isama ang mga opsyunal na mod ng server ay napiling. Ang mga entry ng Modrinth ng kliyente lamang at mga overrides ng kliyente ay hindi nai-import.
 5. Suriin ang resulta ng pag-scan, pag-check ng metadata, pag-skip ng nilalaman, at bawat file na idinagdag, pinalitan, o tinanggal. Kumpirmahin lamang kung ang pinagmulan at pagbabago ay angkop.
 6. Magsimula nang manu-manong pagkatapos ng pag-install, basahin ang console, at subukan ang isang tumutugma na koneksyon ng client.
 
-Ang importador ay hindi tumatakbo ng pack-supplied launch script, palitan mundo, o overwrite root server.properties. I-download ang buong pakete ng server ng may-akda kung ang isang pag-export ng kliyente ng CurseForge ay naglalaman lamang ng isang manifest ng pag-download. Ang mga pribadong pag-download, hindi suportadong mga host, o hindi suportadong mga loader ay nangangailangan ng mga suportadong file ng server ng may-akda; Ang Synix ay hindi lumiliko sa mga paghihigpit ng provider.
+Ang importador ay hindi tumatakbo ng pack-supplied launch script, palitan mundo, o overwrite root server.properties. I-download ang buong pakete ng server ng may-akda kung ang isang pag-export ng kliyente ng CurseForge ay naglalaman lamang ng isang manifest ng pag-download. Ang mga pribadong pag-download, hindi suportadong mga host, o hindi suportadong mga loader ay nangangailangan ng mga suportadong file ng server ng may-akda; Ang Synix ay hindi lumiliko sa mga paghihigpit ng provider.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ang mga pag-download ng Modrinth ay nag-hash-check. Ang suportadong metadata ng JAR ay sinusuri para sa loader, nilalaman ng kliyente lamang, duplicate ID, at idineklara ang mga pagkasalalay nang hindi pinapatakbo ang JAR. Ang mga hindi kilalang metadata at kumplikadong hanay ng bersyon ay nangangailangan ng pagsusuri. Ang isang malinis na pag-scan o kakulangan ng natukoy na mga salungatan ay hindi garantiya na ang isang mod ay ligtas o katugma. Ang nawawalang mga dependensiya ay hindi tahimik na nai-download.
 
-Ang muling pag-import ng parehong pinangalanan na pack ay maaaring alisin ang mga naunang pinamamahalaang JAR na hindi na naroroon, ngunit kapag ang mga file na iyon ay tumutugma pa rin sa kanilang naitala na mga hash. Ang hindi pinamamahalaan na mga JAR at mga world file ay hindi aalisin. Ang mga configuration file na ibinigay ng bagong pack ay maaaring palitan ang mga mas lumang mga; ang preview ay nagpapakita ng mga ito bago mo kumpirmahin. Panatilihin ang parehong server-ZIP filename kapag nag-update ng pack na iyon upang ito ay kinikilala bilang parehong pack.
+ID ng Add-on  ·  1.0 → 1.1  ·  Alisin mod-1.0.jar  ·  Magdagdag mod-1.1.jar  ·  Baguhin ang pagbawi → I-undo / ibalik ang pagbabago
 
 PANAG-AMBAG ng DAAN
 Gamitin ang Mga Mundo upang ilista ang mga kilalang mundo. Ang Import World ZIP ay nagkopya ng isang mundo ng katumbas na edisyon sa isang bagong pinangalanan na folder; hindi ito nag-overwrite ng isang umiiral na mundo o nag-convert sa pagitan ng Java at Bedrock. Piliin ang isang naka-install na mundo at Activate World upang baguhin ang pangalan ng antas at ang setting ng mundo ng Synix nang magkasama. Ang susunod na pagsisimula ay nag-load ng napiling mundo. Ang pagbabago ng binhi ay nakakaapekto sa pagbuo ng isang bagong sanlibutan, hindi sa umiiral na lupa.

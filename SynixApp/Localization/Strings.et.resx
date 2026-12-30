@@ -11280,7 +11280,7 @@ Uuendamine enne hooldust: {5}</value>
     <value>Kas kasutada valitud maailma järgmisel käivitamisel? Praegune maailm jääb kettale. Valige ainult selle serveri versiooni, versiooni ja modidega ühilduv maailm.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Impordi see usaldusväärne serveripakk? Modrinth pakett võib alla laadida viidatud faile heakskiidetud HTTPS allikatest. Mods ja mänguskriptid käivitavad koodi mänguserveri sees. Paigutus, räsi, ühilduvus ja olemasolevad viirusetõrje kontrollid ei ole ohutuse garantii. Vaadake kõik muudatused üle enne nende rakendamist.</value>
+    <value>Impordi see usaldusväärne serveripakk? Modrinth / CurseForge pakett võib alla laadida viidatud faile heakskiidetud HTTPS allikatest. Mods ja mänguskriptid käivitavad koodi mänguserveri sees. Paigutus, räsi, ühilduvus ja olemasolevad viirusetõrje kontrollid ei ole ohutuse garantii. Vaadake kõik muudatused üle enne nende rakendamist.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Märgib metaandmete lugemise ilma Mod koodi laadimata. Keerulised versioonivahemikud, tingimuslikud sõltuvused ja mõned komplekteeritud / pärandi metaandmed vajavad käsitsi läbivaatamist. Need kontrollid ei taga ühilduvust ega pahavara puudumist.</value>
@@ -12293,7 +12293,7 @@ Ressursimonitori abil saab kontrollida serveri CPU ja mälu ajalugu. Need näidu
 
 3. Ametlik dokumentatsioon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
     <value>Vali Minecraft väljaanne enne valides Mods või ühenduse seaded. Java ja Bedrock on eraldi serveritüübid; Bedrock ei ole Java laadur.
 
 SEADISTA SERVER
@@ -12306,14 +12306,14 @@ SEADISTA SERVER
 7. Tagastage töömaailm enne modide lisamist.
 
 JAVA JA BEDROCK
-Java valikute hulka kuuluvad Vanilla, Fabric, Forge, NeoForge, Paper ja Purpur, kus ehitamine on saadaval. Kasutage versiooni ja ehitage valijaid; Paper ja Purpur kasutavad pluginaid, samas kui Fabric, Forge ja NeoForge kasutavad oma sobivaid mooduseid. Synix laadib valitud käituskeskkonna alla oma ametlikust pakkujast.
+Java valikute hulka kuuluvad Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ja Purpur, kus ehitamine on saadaval. Kasutage versiooni ja ehitage valijaid; Paper ja Purpur kasutavad pluginaid, samas kui Fabric / Quilt, Forge ja NeoForge kasutavad oma sobivaid mooduseid. Synix laadib valitud käituskeskkonna alla oma ametlikust pakkujast.
 
 Bedrock kasutab ametlikku Bedrock Dedicated Server paketti ja ei kasuta Java.
 
 SOBITA MODIFIKATSIOONID
 Vali laadur, mida sinu modid nõuavad. Sobib Minecraft versioon, laadur, sõltuvused ja kõik kliendipoolsed nõuded.
 
-Fabric, Forge, NeoForge ja plugin-server paketid ei ole vahetatavad. Mods või pluginate kausta loomine ei paigalda vajalikku laadurit või serveri raamistikku. Sirvimiskataloog ei ole automaatne modpack ega sõltuvusinstallatsioon.
+Fabric / Quilt, Forge, NeoForge ja plugin-server paketid ei ole vahetatavad. Mods või pluginate kausta loomine ei paigalda vajalikku laadurit või serveri raamistikku. Sirvimiskataloog ei ole automaatne modpack ega sõltuvusinstallatsioon.
 
 KONFIGURATSIOON
 Seadistamine haldab server.properties ja väljaandespetsiifilisi seadistusi. Java pakub ka Spectator režiimi. Tehnilised väärtused ja käsud hoiavad vormi, mida Minecraft ootab.
@@ -12662,20 +12662,20 @@ Kui probleem püsib, registreerige tegevus, täpne viga ja lühike redigeeritud 
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Ühenduse testid ja mängijate arv</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.038F77202928E0B63633" xml:space="preserve">
     <value>SERVERI MODIPAKETI PAIGALDAMINE VÕI UUENDAMINE
 1. Tee kogu serverist varukoopia ja peata server. Kasuta Synixit tavaliste Windowsi õigustega.
 2. Esmalt määra ja rakenda paketi täpne Minecrafti versioon, laadur ning laaduri järk.
-3. Vali Minecrafti juhtimiskeskus → Modifikatsioonid ja pistikprogrammid → Impordi serveripakett. Vali Modrinthi .mrpack või täielik serveri ZIP-fail, mis sisaldab modifikatsioone, pistikprogramme ja seadistusfaile.
+3. Modifikatsioonid ja pistikprogrammid → Impordi või uuenda paketti  ·  JAR / ZIP / MRPACK
 4. Valikulised serverimodifikatsioonid jäetakse vahele, kui pole valitud Kaasa valikulised serverimodifikatsioonid. Ainult kliendile mõeldud Modrinthi kirjeid ja kliendifailide asendusi ei impordita.
 5. Vaata üle skannimistulemus, metaandmete kontrollid, vahele jäetud sisu ning kõik lisatavad, asendatavad ja eemaldatavad failid. Kinnita ainult siis, kui allikas ja muudatused on sobivad.
 6. Pärast paigaldamist käivita server käsitsi, loe konsooli ja proovi ühendust sobiva kliendiga.
 
-Importija ei käivita paketiga kaasas olevaid käivitusskripte, ei asenda maailmu ega kirjuta üle juurkausta faili server.properties. Kui CurseForge'i kliendieksport sisaldab ainult allalaadimisloendit, laadi alla autori täielik serveripakett. Privaatsed allalaadimised ning toetamata hostid või laadurid vajavad autori toetatud serverifaile; Synix ei lähe teenusepakkuja piirangutest mööda.
+Importija ei käivita paketiga kaasas olevaid käivitusskripte, ei asenda maailmu ega kirjuta üle juurkausta faili server.properties. Kui CurseForge'i kliendieksport sisaldab ainult allalaadimisloendit, laadi alla autori täielik serveripakett. Privaatsed allalaadimised ning toetamata hostid või laadurid vajavad autori toetatud serverifaile; Synix ei lähe teenusepakkuja piirangutest mööda.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinthi allalaadimiste räsi kontrollitakse. Toetatud JAR-failide metaandmeid uuritakse laaduri, ainult kliendile mõeldud sisu, korduvate ID-de ja deklareeritud sõltuvuste tuvastamiseks ilma JAR-faili käivitamata. Tundmatud metaandmed ja keerulised versioonivahemikud vajavad ülevaatamist. Puhas skannimistulemus või tuvastatud konfliktide puudumine ei taga modifikatsiooni ohutust ega ühilduvust. Puuduvaid sõltuvusi ei laadita vaikimisi alla.
 
-Sama nimega paketi uuesti importimine võib eemaldada varem hallatud JAR-failid, mida uues paketis enam pole, kuid ainult siis, kui need failid vastavad endiselt salvestatud räsidele. Hallamata JAR-faile ja maailmafaile ei eemaldata. Uue paketiga kaasas olevad seadistusfailid võivad asendada varasemad; eelvaade näitab neid enne kinnitamist. Paketi uuendamisel säilita serveri ZIP-faili nimi, et see tuvastataks sama paketina.
+Lisand ID  ·  1.0 → 1.1  ·  Eemalda mod-1.0.jar  ·  Lisa mod-1.1.jar  ·  Muudatuste taastamine → Tühista / taasta muutus
 
 MAAILMADE HALDAMINE
 Tuvastatud maailmade loendi avamiseks vali Maailmad. Impordi maailma ZIP kopeerib ühe sobiva väljaande maailma uude nimega kausta; see ei kirjuta olemasolevat maailma üle ega teisenda Java ja Bedrocki vahel. Vali paigaldatud maailm ja Aktiveeri maailm, et muuta korraga nii level-name kui ka Synixi maailmaseadet. Järgmisel käivitusel laaditakse valitud maailm. Seemne muutmine mõjutab uue maailma loomist, mitte olemasolevat maastikku.

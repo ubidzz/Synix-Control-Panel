@@ -11256,7 +11256,7 @@ Ažuriranje pre održavanja: {5}</value>
     <value>Koristiti odabrani svet na sledećem početku? Sadašnji svet ostaje na disku. Samo izaberite svet koji je kompatibilan sa izdanjem, verzijom i modovima ovog servera.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Uvesti ovaj pouzdani serverski paket? Modrinth paket može da preuzme navedene datoteke sa odobrenih HTTPS izvora. Modovi i skripte igre izvršavaju kod unutar servera igre. Provere rasporeda datoteka, kontrolnih suma, kompatibilnosti i dostupnih antivirusa nisu garancija bezbednosti. Pregledajte sve promene pre primene.</value>
+    <value>Uvesti ovaj pouzdani serverski paket? Modrinth / CurseForge paket može da preuzme navedene datoteke sa odobrenih HTTPS izvora. Modovi i skripte igre izvršavaju kod unutar servera igre. Provere rasporeda datoteka, kontrolnih suma, kompatibilnosti i dostupnih antivirusa nisu garancija bezbednosti. Pregledajte sve promene pre primene.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Proverke čitaju metadanke bez nagruđivanja mod koda. Kompleksni opsegovi verzije, uslovne zavisnosti i neki metadanci koji su bili punjeni/posleđeni zahtevaju ručni pregled. Ove proverke ne garantuju kompatibilnost ili odsustvo zlovrednog softvera.</value>
@@ -11859,7 +11859,7 @@ Zatvaranje detalja ili prozora za nadzor resursa ne zaustavlja igru. Koristite a
 2. Redaktirajte skript postavki servera kako biste definisali liste izbora mape, markere i lozinke.
 
 3. Oficijalna dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Izaberite izdanje Minecraft pre izbora modesa ili podešavanja veze. Java i Bedrock su odvojeni tipovi servera; Bedrock nije zagruvač Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Izaberite izdanje Minecraft pre izbora modesa ili podešavanja veze. Java i Bedrock su odvojeni tipovi servera; Bedrock nije zagruvač Java.
 
 USTAVITE SERVER
 1. Napravite upis Minecraft i odaberete Java ili Bedrock.
@@ -11871,14 +11871,14 @@ USTAVITE SERVER
 7. Zaštiti radni svet pre dodavanja modifikacija.
 
 JaVA I BEDROK
-Izbor Java uključuje Vanila, Fabric, Forge, NeoForge, Paper i Purpur gde su dostupne konstrukcije. Koristite verziju i izgradite selektore; Paper i Purpur koriste plagine, dok Fabric, Forge i NeoForge koriste svoje odgovarajuće modove. Synix preuzima odabrano vreme rada od svog zvaničnog pružaoca.
+Izbor Java uključuje Vanila, Fabric / Quilt, Forge, NeoForge, Paper i Purpur gde su dostupne konstrukcije. Koristite verziju i izgradite selektore; Paper i Purpur koriste plagine, dok Fabric / Quilt, Forge i NeoForge koriste svoje odgovarajuće modove. Synix preuzima odabrano vreme rada od svog zvaničnog pružaoca.
 
 Bedrock koristi zvanični paket Dedicated Server Bedrock i ne koristi Java.
 
 SPODNITE S MODIJIM
 Izaberite zagruvač koji zahtevaju vaši modovi. Uporedi Minecraft verziju, zagruvač, zavisnosti i bilo kakve zahteve klijenta.
 
-Paketi Fabric, Forge, NeoForge i plagin-server nisu zamenljivi. Stvaranje papke modova ili plagina ne instalira potrebnu frejmvork za zagruznik ili server. Katalog pregledanja nije automatska modulna pakovanja ili instalacija zavisnosti.
+Paketi Fabric / Quilt, Forge, NeoForge i plagin-server nisu zamenljivi. Stvaranje papke modova ili plagina ne instalira potrebnu frejmvork za zagruznik ili server. Katalog pregledanja nije automatska modulna pakovanja ili instalacija zavisnosti.
 
 Konfiguracija
 Konfiguriranje upravlja server.properties i podešavanja specifičnih za izdanje. Java takođe nudi režim gledača. Tehničke vrednosti i komande održavaju oblik koji Minecraft očekuje.
@@ -12106,19 +12106,19 @@ Ako se problem i dalje nastaje, zapišite akciju, točnu grešku i kratak isprav
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Dedividualni server stvara GameUserSettings.ini. Synix čuva generisanu fajl i upravlja podešavanjem servera koje se pružaju putem opcija za pokretanje.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Potreban je kompatibilan Metamod:Source i SourceMod build za ovu verziju servera. Kompilirani .smx dodaci idu u fortressforever/addons/sourcemod/plugins; pridružavajući prevodi, gamedate i proširenja zadržavaju svoje dokumentovane papki.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testi za povezanost i brojevi igrača</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>USTANTAL Ili APDETAL Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>USTANTAL Ili APDETAL Server MODPACK
 1. Napravite rezervnu kopiju i zaustavite server. Koristite Synix sa normalnim Windows dozvolama.
 2. Uredi i primeni točnu verziju Minecraft paketa, zagruznik i konstrukciju zagruznika prvo.
-3. U Centru za kontrolu Minecraft → Modove i dodaci, izaberite Import serverski paket. Izaberite Modrinth .mrpack ili kompletni server ZIP koji sadrži stvarne modove/plagine i konfiguracione datoteke.
+3. Modove i dodaci → Paket uvoza / ažuriranja  ·  JAR / ZIP / MRPACK
 4. Opcionalni modovi servera se propuštaju, osim ako nije izabran opcionalni Modovi servera uključiti. Uveze se samo za klijente Modrinth upis i prevazilaznice za klijente.
 5. Pregledajte rezultate skeneranja, proverke metadatova, propušteno sadržaj i svaku fajlu koja treba dodati, zameniti ili ukloniti. Potvrdite samo ako je izvor i promene odgovarajuće.
 6. Počnete ručno nakon instalacije, pročitajte konzolu i testirajte odgovarajuću povezanost klijenta.
 
-Unositelj ne pokreće putnice za lansiranje isporučene u paku, ne zamenjuje svetove ili ne prepiše koreni server.properties. Preuzmite kompletni paket servera autora ako izvoz klijenta CurseForge sadrži samo manifest za preuzimanje. Privatna preuzimanja, ne poddržavani hosti ili ne poddržani zagruvači zahtevaju autorske podržane serverske datoteke; Synix ne oblaže ograničenja o pružaocima.
+Unositelj ne pokreće putnice za lansiranje isporučene u paku, ne zamenjuje svetove ili ne prepiše koreni server.properties. Preuzmite kompletni paket servera autora ako izvoz klijenta CurseForge sadrži samo manifest za preuzimanje. Privatna preuzimanja, ne poddržavani hosti ili ne poddržani zagruvači zahtevaju autorske podržane serverske datoteke; Synix ne oblaže ograničenja o pružaocima.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth preuzimanja su heši-proverena. Poddrženih metadatova JAR-a se inspektiraju na zagruznika, sadržaja samo za klijente, dupliranih identifikacija i deklarisanih zavisnosti bez pokretanja JAR-a. Nepoznati metadanci i kompleksni opseži verzija zahtevaju pregled. Čisto skaniranje ili nedostatak identifikovanih konflikata ne garantuje da je mod siguran ili kompatibilan. Isčeznale zavisnosti se ne preuzimaju u tišini.
 
-Povtorno uvođenje istih imenenih pakova može ukloniti prethodno upravljane JAR-e koje više nisu prisutne, ali samo kada se te datoteke još uvek odgovaraju njihovim zapisanim heševima. Neupravljeni JAR i svetske datoteke se ne uklanjaju. Konfiguracione datoteke koje pruža novi paket mogu zameniti starije; Pregled ih pokazuje pre potvrde. Držite isto ime datoteke servera-ZIP kada ažurirate taj paket tako da se prepozna kao isti paket.
+Dodatna identifikacija  ·  1.0 → 1.1  ·  Uvlačenje mod-1.0.jar  ·  Dodavanje mod-1.1.jar  ·  Promena oporavak → Ukrenuti / oporaviti promenu
 
 SVEDNOSTVO MENGEMENT
 Koristite Svetove da navedete priznate svetove. Importirajte svet ZIP kopira jedan svet odgovarajućeg izdanja u novu familiran papku; ne prepišu postojeći svet ili konvertuju između Java i Bedrock. Izaberite instaliran svet i aktivirajte svet kako biste promenili ime nivoa i podešavanje sveta Synix zajedno. Sledeći početak zagruđuje odabran svet. Promena semena utiče na generaciju novog sveta, a ne na postojeći teren.

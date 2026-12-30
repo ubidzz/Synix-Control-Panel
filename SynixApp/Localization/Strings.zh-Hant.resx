@@ -2059,7 +2059,7 @@ Synix 傳送 server.GenerateAPIToken，讀取完整的新鮮輸出，驗證本�
 2. 編輯伺服器設定指令碼以定義對映選擇列表、標記和密碼。
 
 3. 官方檔案：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
 
 設定伺服器
 1. 建立一個 Minecraft 條目，並選擇 Java 或 Bedrock。
@@ -2071,14 +2071,14 @@ Synix 傳送 server.GenerateAPIToken，讀取完整的新鮮輸出，驗證本�
 7. 在新增模組之前備份工作世界。
 
 Java和床墊
-Java的選擇包括Vanilla、Fabric、Forge、NeoForge、Paper和Purpur，這裡是可用的版本。 使用版本和構建選擇器；Paper和Purpur使用外掛，而Fabric、Forge和NeoForge使用其匹配的模組。 Synix 從官方供應商下載所選定的執行時。
+Java的選擇包括Vanilla、Fabric / Quilt、Forge、NeoForge、Paper和Purpur，這裡是可用的版本。 使用版本和構建選擇器；Paper和Purpur使用外掛，而Fabric / Quilt、Forge和NeoForge使用其匹配的模組。 Synix 從官方供應商下載所選定的執行時。
 
 Bedrock使用官方的 Bedrock Dedicated Server 包，而不使用 Java。
 
 匹配模式
 選擇你的模組所需的裝載程式。 匹配 Minecraft 版本、載入程式、依賴關係和任何客戶端要求。
 
-Fabric、Forge、NeoForge和plugin-server包不能互換。 建立模組或外掛資料夾不會安裝所需的載入器或伺服器框架。 瀏覽目錄 不是自動的 modpack 或依賴性安裝。
+Fabric / Quilt、Forge、NeoForge和plugin-server包不能互換。 建立模組或外掛資料夾不會安裝所需的載入器或伺服器框架。 瀏覽目錄 不是自動的 modpack 或依賴性安裝。
 
 配置
 設定 管理 server.properties 和版本特定的設定。 Java也提供觀眾模式。 技術值和命令保持Minecraft期望的形式。
@@ -2306,19 +2306,19 @@ Synix 驗證本地端點屬於所選的伺服器，並將其證書釘上。 不�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>專用伺服器建立GameUserSettings.ini 。 Synix 保留生成的檔案，並管理透過啟動選項提供的伺服器設定。</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>此伺服器版本需要相容Metamod:Source和SourceMod的構建。 已編譯的.smx外掛放在fortressforever/addons/sourcemod/plugins;伴隨的翻譯、遊戲資料和擴充套件保留在資料夾中。</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>連線測試和玩家數量</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>安裝或更新伺服器MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>安裝或更新伺服器MODPACK
 1. 做完整的伺服器備份並停止伺服器 使用 Synix 和正常的 Windows 許可權。
 2. 首先設定並應用包的 Minecraft 版本、載入程式和載入程式構建。
-3. 在 Minecraft 控制中心 → 模組和外掛, 選擇 Import Server Pack. 選擇一個 Modrinth.mrpack 或一個完整的伺服器 ZIP 包含實際的 mods/plugins 和配置檔案。
+3. 模組與外掛 → 匯入 / 更新整合包  ·  JAR / ZIP / MRPACK
 4. 可選的伺服器模組會跳過,除非選中 包含可選的伺服器模組 。 只限客戶端的 Modrinth 條目和客戶端覆蓋不會被匯入。
 5. 檢視掃描結果、後設資料檢查、跳過的內容以及每個要新增、替換或移除的檔案。 只有在原始碼和修改是合適的情況下才會確認。
 6. 安裝後手動啟動,讀取控制檯,並測試匹配的客戶端連線。
 
-匯入程式不會執行包提供的啟動指令碼、替換世界或覆蓋 root server.properties。 如果 CurseForge 客戶端匯出只包含一個下載清單, 則下載作者的完整伺服器包。 私人下載、不受支援的主機或不受支援的載入器需要作者支援的伺服器檔案；Synix不會繞過供應商限制。
+匯入程式不會執行包提供的啟動指令碼、替換世界或覆蓋 root server.properties。 如果 CurseForge 客戶端匯出只包含一個下載清單, 則下載作者的完整伺服器包。 私人下載、不受支援的主機或不受支援的載入器需要作者支援的伺服器檔案；Synix不會繞過供應商限制。  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth個下載的檔案都經過了雜湊檢查 。 在不執行 JAR 的情況下檢查載入程式、客戶端內容、重複 ID 和宣告的依賴關係的 JAR 後設資料。 未知的元資料和複雜的版本範圍需要審查。 清潔的掃描或缺乏辨識的衝突並不保證模組是安全或相容的。 缺少的依賴關係不會預設下載。
 
-重新匯入相同名稱的包可以移除其之前管理的不再存在的 JAR,但只有當這些檔案仍然符合其記錄的雜湊時才會如此。 未管理的 JAR 和世界檔案不會被移除。 新包提供的配置檔案可以替換舊的配置檔案;在你確認之前預覽會顯示它們。 在更新該包時,保留相同的 server-ZIP 檔名,以便它被認定為相同的包。
+附加元件 ID  ·  1.0 → 1.1  ·  移除 mod-1.0.jar  ·  新增 mod-1.1.jar  ·  變更復原 → 復原 / 還原變更
 
 世界管理
 使用世界列出已知的世界。 Import World ZIP 將一個匹配版本的世界複製到一個新命名的資料夾中；它不會覆蓋已有的世界，也不會在Java和Bedrock之間轉換。 選擇一個已安裝的世界，並選擇「啟動世界」，以改變關卡名稱和Synix的世界設定。 下一次啟動會載入選定的世界。 改變種子會影響新世界的產生 ， 而不是現有地形 。
@@ -5764,7 +5764,7 @@ Java: {2} • RAM 限制： {3} 英國
 全世界 ： {7}
 廣告名稱/MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft 伺服器包; ) (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>匯入此受信任的伺服器包? Modrinth包可以從批准的HTTPS來源下載引用的檔案。 模組和遊戲指令碼在遊戲伺服器內執行程式碼 。 佈局、雜湊、相容性和可用的防病毒檢查不是安全保證。 在應用之前檢查所有更改。</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>匯入此受信任的伺服器包? Modrinth / CurseForge包可以從批准的HTTPS來源下載引用的檔案。 模組和遊戲指令碼在遊戲伺服器內執行程式碼 。 佈局、雜湊、相容性和可用的防病毒檢查不是安全保證。 在應用之前檢查所有更改。</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>重新整理以檢視線上名稱和已儲存的存取列表。 選擇或輸入玩家名稱，然後檢視動作。 命令需要一個執行的伺服器和一個正常的控制檯連線。 Bedrock 不支援Java ban命令。</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>申請前請查閱： {0} 新 • {1} 取代 • {2} 移除。 以前的檔案被保留以供恢復。 沒有啟動任何伺服器。</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>準備好了 沒有伺服器會自動啟動。</value></data>

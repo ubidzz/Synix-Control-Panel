@@ -11256,7 +11256,7 @@ Sasisho kabla ya matengenezo: {5}</value>
     <value>Kutumia ulimwengu uliochaguliwa katika mwanzo ujao? Ulimwengu wa sasa unabaki kwenye diski. Chagua tu ulimwengu sambamba na toleo hili server, toleo, na mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Kuagiza hii ya kuaminika server pakiti? Pakiti ya Modrinth inaweza kupakua faili zilizotajwa kutoka vyanzo vya HTTPS vilivyokubaliwa. Mods na maandishi ya mchezo kukimbia code ndani ya mchezo server. Mpangilio, hash, utangamano, na vipimo vya antivirus vinavyopatikana si dhamana ya usalama. Chunguza mabadiliko yote kabla ya kuyafanya.</value>
+    <value>Kuagiza hii ya kuaminika server pakiti? Pakiti ya Modrinth / CurseForge inaweza kupakua faili zilizotajwa kutoka vyanzo vya HTTPS vilivyokubaliwa. Mods na maandishi ya mchezo kukimbia code ndani ya mchezo server. Mpangilio, hash, utangamano, na vipimo vya antivirus vinavyopatikana si dhamana ya usalama. Chunguza mabadiliko yote kabla ya kuyafanya.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Checks kusoma metadata bila kupakia mod code. Aina ngumu ya toleo, dependencies masharti, na baadhi ya bundled / legacy metadata zinahitaji ukaguzi wa mwongozo. Ukaguzi huu hauwezi kuhakikisha utangamano au ukosefu wa programu hasidi.</value>
@@ -11859,7 +11859,7 @@ Kufunga maelezo au rasilimali-mwangalizi dirisha haina kuacha mchezo. Tumia hatu
 2. Hariri script ya mipangilio ya seva kuamua orodha za uteuzi wa ramani, tickers, na nywila.
 
 3. Hati rasmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Chagua toleo Minecraft kabla ya kuchagua mods au mipangilio ya uhusiano. Java na Bedrock ni aina tofauti za seva; Bedrock si mzigo wa Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Chagua toleo Minecraft kabla ya kuchagua mods au mipangilio ya uhusiano. Java na Bedrock ni aina tofauti za seva; Bedrock si mzigo wa Java.
 
 SET THE SERVER
 1. Unda kuingia Minecraft na kuchagua Java au Bedrock.
@@ -11871,14 +11871,14 @@ SET THE SERVER
 7. Kufuatilia ulimwengu wa kazi kabla ya kuongeza mods.
 
 Java NA BEDROCK
-Java uchaguzi ni Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur ambapo builds zinapatikana. Tumia toleo na kujenga selectors; Paper na Purpur hutumia programu-jalizi, wakati Fabric, Forge, na NeoForge hutumia mods zao zinazofanana. Synix hupakua runtime iliyochaguliwa kutoka kwa mtoa huduma wake rasmi.
+Java uchaguzi ni Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur ambapo builds zinapatikana. Tumia toleo na kujenga selectors; Paper na Purpur hutumia programu-jalizi, wakati Fabric / Quilt, Forge, na NeoForge hutumia mods zao zinazofanana. Synix hupakua runtime iliyochaguliwa kutoka kwa mtoa huduma wake rasmi.
 
 Bedrock inatumia rasmi Bedrock Server Dedicated mfuko na haina kutumia Java.
 
 Ulinganishe Na Maonyesho
 Chagua loader required na mods yako. Kupatanisha toleo Minecraft, loader, dependencies, na mahitaji yoyote ya upande mteja.
 
-Fabric, Forge, NeoForge, na programu-jalizi-server pakiti si kubadilishana. Kuunda folda ya mods au programu-jalizi haipaswi kusanikisha loader au mfumo wa seva unaohitajika. Browse Catalog si moja kwa moja modpack au dependence usakinishaji.
+Fabric / Quilt, Forge, NeoForge, na programu-jalizi-server pakiti si kubadilishana. Kuunda folda ya mods au programu-jalizi haipaswi kusanikisha loader au mfumo wa seva unaohitajika. Browse Catalog si moja kwa moja modpack au dependence usakinishaji.
 
 JAMBO LA KUFANYA
 Configure inasimamia server.properties na mipangilio maalum ya toleo. Java pia inatoa mode Spectator. Thamani za kiufundi na amri kuweka fomu Minecraft inatarajia.
@@ -12106,19 +12106,19 @@ Ikiwa tatizo linaendelea, andika hatua, kosa sahihi, na kifupi kilichopangwa kab
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server kujitolea huunda GameUserSettings.ini. Synix huhifadhi faili iliyozalishwa na hutumia mipangilio ya seva iliyotolewa kupitia chaguzi za uzinduzi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Inahitaji Metamod:Source na SourceMod build sambamba kwa toleo hili server. Compiled .smx Plugins kwenda katika fortressforever/addons/sourcemod/plugins; Tafsiri zinazoambatana, gamedata na upanuzi huhifadhi folda zao zilizoandikwa.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Majaribio ya Kuunganisha na Idadi ya Wachezaji</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALL au updated Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL au updated Server MODPACK
 1. Fanya backup kamili ya seva na kusimamisha server. Tumia Synix na ruhusa za kawaida Windows.
 2. Weka na kutumia pakiti sahihi Minecraft toleo, loader, na loader kujenga kwanza.
-3. Katika Minecraft Control Center → Mods &amp; Plugins, kuchagua Import Server Pack. Chagua Modrinth .mrpack au server kamili ZIP ambayo ina mods halisi / Plugins na faili Configuration.
+3. Mods &amp; Plugins → Pakiti ya kuagiza / sasisha  ·  JAR / ZIP / MRPACK
 4. Optional server mods ni skipped isipokuwa ni pamoja optional server mods ni kuchaguliwa. Msaada wa Modrinth kwa wateja tu na overrides za wateja haziingiwi.
 5. Angalia matokeo ya skanning, kuangalia metadata, yaliyomo skip, na kila faili kuongezwa, kubadilishwa, au kuondolewa. Thibitisha tu ikiwa chanzo na mabadiliko ni sahihi.
 6. Kuanza kwa mikono baada ya kufunga, kusoma konzoli, na mtihani sambamba uhusiano mteja.
 
-Waagizaji hawafanyi maandishi ya uzinduzi yaliyotolewa kwenye pakiti, kubadilisha ulimwengu, au kuandika juu ya mizizi server.properties. Pakiti kamili ya mtumiaji wa mwandishi kupakua ikiwa nje ya mteja CurseForge ina tu maandishi ya kupakua. Kupakua binafsi, hosts zisizoungwa mkono, au loaders zisizoungwa mkono zinahitaji faili za seva zinazoungwa mkono na mwandishi; Synix haipiti vizuizi vya mtoa huduma.
+Waagizaji hawafanyi maandishi ya uzinduzi yaliyotolewa kwenye pakiti, kubadilisha ulimwengu, au kuandika juu ya mizizi server.properties. Pakiti kamili ya mtumiaji wa mwandishi kupakua ikiwa nje ya mteja CurseForge ina tu maandishi ya kupakua. Kupakua binafsi, hosts zisizoungwa mkono, au loaders zisizoungwa mkono zinahitaji faili za seva zinazoungwa mkono na mwandishi; Synix haipiti vizuizi vya mtoa huduma.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth kupakuliwa ni hash-cheki. Metadata ya JAR inayoungwa mkono huchunguzwa kwa upakiaji, maudhui ya mteja tu, vitambulisho vya duplicate, na utegemezi uliotangazwa bila kuendesha JAR. Metadata haijulikani na mbalimbali za toleo ngumu zinahitaji marekebisho. Ukaguzi safi au kukosekana kwa migogoro inayotambuliwa hakuthibitishi kwamba mod ni salama au inaendana. Utegemezi uliopotea hauwezi kupakuliwa kwa utulivu.
 
-Kuagiza tena pakiti sawa na jina inaweza kuondoa JARs yake awali kudhibitiwa ambayo ni tena haipo, lakini tu wakati faili hizo bado kufanana hashes zao kumbukumbu. JAR zisizoendeshwa na faili za ulimwengu haziondozwi. Faili za usanidi zinazotolewa na pakiti mpya zinaweza kuchukua nafasi ya faili za zamani; onyesho la awali linaonyesha kabla ya kuthibitisha. Kudumisha jina la faili server-ZIP sawa wakati updating pakiti hiyo hivyo ni kutambuliwa kama pakiti sawa.
+Kitambulisho cha kuongeza  ·  1.0 → 1.1  ·  Ondoa mod-1.0.jar  ·  Ongeza mod-1.1.jar  ·  Kubadilisha rekodi → Kuondoa / kurejesha mabadiliko
 
 UTAJIRI WA Ulimwengu
 Tumia Worlds kuorodhesha ulimwengu unaotambuliwa. Kuingiza dunia ZIP nakala moja sambamba-toleo dunia katika folda mpya jina; haina overwriting ulimwengu zilizopo au kubadilisha kati ya Java na Bedrock. Chagua dunia imewekwa na kuamsha ulimwengu ili kubadilisha jina la ngazi na mazingira ya ulimwengu wa Synix pamoja. Mwanzo unaofuata hubeba ulimwengu uliochaguliwa. Kubadili mbegu huathiri kizazi cha ulimwengu mpya, si eneo lililopo.

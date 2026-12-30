@@ -5,6 +5,7 @@
 using Synix_Control_Panel.SynixEngine;
 using Synix_Control_Panel.SynixEngine.ModManagement;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
+using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using System.Diagnostics;
 using System.Security.Cryptography;
@@ -63,13 +64,20 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 		}
 
 		public static int Install(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
+			=> InstallAsync(server, blueprint, logCallback, onPidStarted).GetAwaiter().GetResult();
+
+		// Start on a worker even on cache hits. Extraction, verification and launching Java
+		// may do substantial synchronous work before or between awaits.
+		internal static Task<int> InstallAsync(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
 		{
 			ArgumentNullException.ThrowIfNull(logCallback);
-			if (blueprint.AppID == "0" || blueprint.AppID.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase))
-			{
-				return InstallDirectDownloadAsync(server, blueprint, logCallback).GetAwaiter().GetResult();
-			}
+			return blueprint.AppID == "0" || blueprint.AppID.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase)
+				? Task.Run(() => InstallDirectDownloadAsync(server, blueprint, logCallback))
+				: Task.Run(() => InstallSteam(server, blueprint, logCallback, onPidStarted));
+		}
 
+		private static int InstallSteam(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted)
+		{
 			ProcessStartInfo startInfo;
 			int? downloadThrottleKbps = GetConfiguredDownloadThrottleKbps();
 			try
@@ -676,6 +684,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			int requiredJava = 8;
 			string javaExeCmd = "java";
 			string javaExecutable = "java";
+			int systemJava = 0;
 			string minecraftLoader = MinecraftMetadataService.VanillaLoader;
 			string minecraftLoaderVersion = "Official";
 			string forgeArtifactVersion = "";
@@ -707,91 +716,91 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					}
 					else
 					{
-						minecraftLoader = MinecraftMetadataService.NormalizeLoader(server.MinecraftLoader);
+						string gameVersion = server.GameVersion;
+						string requestedBuild = server.MinecraftLoaderVersion;
+						minecraftLoader = MinecraftMetadataService.ValidateLoaderSelection(
+							server.MinecraftLoader, gameVersion, requestedBuild);
 						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.QueryingMinecraftJava", minecraftLoader));
-					minecraftMetadata = await MinecraftMetadataService.GetVersionMetadataAsync(server.GameVersion);
-					server.MinecraftEdition = MinecraftControlProfile.JavaEdition;
-					server.GameVersion = minecraftMetadata.Version;
-					requiredJava = minecraftMetadata.JavaMajorVersion;
-					server.RequiredJavaVersion = requiredJava;
-					server.MinecraftLoader = minecraftLoader;
+						minecraftMetadata = await MinecraftMetadataService.GetVersionMetadataAsync(gameVersion);
+						minecraftLoaderVersion = await MinecraftMetadataService.ResolveLoaderVersionAsync(
+							minecraftLoader, minecraftMetadata.Version, requestedBuild);
+						requiredJava = minecraftMetadata.JavaMajorVersion;
 
-					minecraftLoaderVersion = await MinecraftMetadataService.ResolveLoaderVersionAsync(
-						minecraftLoader,
-						server.GameVersion,
-						server.MinecraftLoaderVersion);
-					server.MinecraftLoaderVersion = minecraftLoaderVersion;
+						if (MinecraftPluginRuntime.IsPluginRuntime(minecraftLoader))
+						{
+							pluginArtifact = await MinecraftPluginRuntime.GetArtifactAsync(minecraftLoader, minecraftMetadata.Version, minecraftLoaderVersion);
+							downloadUrl = pluginArtifact.Url.AbsoluteUri;
+							fileName = "server.jar";
+						}
+						else if (minecraftLoader == MinecraftMetadataService.FabricLoader &&
+							!MinecraftMetadataService.NeedsFullInstaller(minecraftLoader, minecraftLoaderVersion))
+						{
+							downloadUrl = (await MinecraftMetadataService.GetFabricServerJarUriAsync(
+								minecraftMetadata.Version,
+								minecraftLoaderVersion)).AbsoluteUri;
+							fileName = "server.jar";
+						}
+						else if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
+						{
+							Uri forgeInstallerUri = await MinecraftMetadataService.GetForgeInstallerUriAsync(
+								minecraftMetadata.Version,
+								minecraftLoaderVersion);
+							downloadUrl = forgeInstallerUri.AbsoluteUri;
+							forgeArtifactVersion = Uri.UnescapeDataString(
+								forgeInstallerUri.Segments[^2].TrimEnd('/'));
+							fileName = "forge-installer.jar";
+							try
+							{
+								expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
+									.Trim()
+									.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
+							}
+							catch (Exception suppressedException)
+							{
+								ApplicationLogService.WriteSuppressedException(suppressedException);
+								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeChecksumUnavailable"));
+							}
+						}
+						else if (minecraftLoader == MinecraftMetadataService.NeoForgeLoader)
+						{
+							Uri neoForgeInstallerUri = await MinecraftMetadataService.GetNeoForgeInstallerUriAsync(
+								minecraftMetadata.Version,
+								minecraftLoaderVersion);
+							downloadUrl = neoForgeInstallerUri.AbsoluteUri;
+							neoForgeArtifactVersion = Uri.UnescapeDataString(
+								neoForgeInstallerUri.Segments[^2].TrimEnd('/'));
+							fileName = "neoforge-installer.jar";
+							try
+							{
+								expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
+									.Trim()
+									.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
+							}
+							catch (Exception suppressedException)
+							{
+								ApplicationLogService.WriteSuppressedException(suppressedException);
+								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeChecksumUnavailable"));
+							}
+						}
+						else
+						{
+							downloadUrl = minecraftMetadata.ServerDownloadUrl;
+							expectedDownloadSha1 = minecraftMetadata.ServerSha1;
+							fileName = "server.jar";
+						}
+						server.MinecraftEdition = MinecraftControlProfile.JavaEdition;
+						server.GameVersion = minecraftMetadata.Version;
+						server.RequiredJavaVersion = requiredJava;
+						server.MinecraftLoader = minecraftLoader;
+						server.MinecraftLoaderVersion = minecraftLoaderVersion;
 
-					if (MinecraftPluginRuntime.IsPluginRuntime(minecraftLoader))
-					{
-						pluginArtifact = await MinecraftPluginRuntime.GetArtifactAsync(minecraftLoader, server.GameVersion, minecraftLoaderVersion);
-						downloadUrl = pluginArtifact.Url.AbsoluteUri;
-						fileName = "server.jar";
-					}
-					else if (minecraftLoader == MinecraftMetadataService.FabricLoader)
-					{
-						downloadUrl = (await MinecraftMetadataService.GetFabricServerJarUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion)).AbsoluteUri;
-						fileName = "server.jar";
-					}
-					else if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
-					{
-						Uri forgeInstallerUri = await MinecraftMetadataService.GetForgeInstallerUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion);
-						downloadUrl = forgeInstallerUri.AbsoluteUri;
-						forgeArtifactVersion = Uri.UnescapeDataString(
-							forgeInstallerUri.Segments[^2].TrimEnd('/'));
-						fileName = "forge-installer.jar";
-						try
-						{
-							expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
-								.Trim()
-								.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
-						}
-						catch (Exception suppressedException)
-						{
-							ApplicationLogService.WriteSuppressedException(suppressedException);
-							logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeChecksumUnavailable"));
-						}
-					}
-					else if (minecraftLoader == MinecraftMetadataService.NeoForgeLoader)
-					{
-						Uri neoForgeInstallerUri = await MinecraftMetadataService.GetNeoForgeInstallerUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion);
-						downloadUrl = neoForgeInstallerUri.AbsoluteUri;
-						neoForgeArtifactVersion = Uri.UnescapeDataString(
-							neoForgeInstallerUri.Segments[^2].TrimEnd('/'));
-						fileName = "neoforge-installer.jar";
-						try
-						{
-							expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
-								.Trim()
-								.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
-						}
-						catch (Exception suppressedException)
-						{
-							ApplicationLogService.WriteSuppressedException(suppressedException);
-							logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeChecksumUnavailable"));
-						}
-					}
-					else
-					{
-						downloadUrl = minecraftMetadata.ServerDownloadUrl;
-						expectedDownloadSha1 = minecraftMetadata.ServerSha1;
-						fileName = "server.jar";
-					}
-
-					logCallback?.Invoke(
-						LocalizationManager.Get(
-							"Installer.Activity.ResolvedMinecraftJava",
-							server.GameVersion,
-							minecraftLoader,
-							minecraftLoaderVersion,
-							requiredJava));
-
+						logCallback?.Invoke(
+							LocalizationManager.Get(
+								"Installer.Activity.ResolvedMinecraftJava",
+								server.GameVersion,
+								minecraftLoader,
+								minecraftLoaderVersion,
+								requiredJava));
 					}
 				}
 				catch (Exception ex)
@@ -872,7 +881,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 						if (totalBytes.HasValue)
 						{
 							int percent = (int)((double)totalRead / totalBytes.Value * 100);
-							if (percent > lastReportedPercent)
+							if (percent > lastReportedPercent && (minecraftMetadata == null && !isBedrock || lastReportedPercent < 0 ||
+								percent == 100 || percent >= lastReportedPercent + 10))
 							{
 								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.Downloading", fileName, percent));
 								lastReportedPercent = percent;
@@ -890,7 +900,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				}
 
 				if (minecraftMetadata != null &&
-					minecraftLoader == MinecraftMetadataService.VanillaLoader &&
+					(minecraftLoader == MinecraftMetadataService.VanillaLoader ||
+					 MinecraftMetadataService.NeedsFullInstaller(minecraftLoader, minecraftLoaderVersion)) &&
 					minecraftMetadata.ServerSize > 0 &&
 					new FileInfo(fullFilePath).Length != minecraftMetadata.ServerSize)
 				{
@@ -974,9 +985,9 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					}
 					else
 					{
-						int systemJava = Core.GetSystemJavaVersion();
+						systemJava = await Core.GetSystemJavaVersionAsync();
 
-						if (systemJava < requiredJava)
+						if (systemJava < requiredJava || (requiredJava == 8 && systemJava != 8))
 						{
 							string javaStatus = systemJava == 0
 								? LocalizationManager.Get("Installer.JavaStatus.None")
@@ -1040,10 +1051,14 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 						}
 					}
 
-					if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
+					if (MinecraftMetadataService.NeedsFullInstaller(minecraftLoader, minecraftLoaderVersion))
 					{
-						if (Core.GetSystemJavaVersion() < requiredJava &&
-							javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
+						await MinecraftLoaderInstaller.InstallAsync(server.InstallPath, javaExecutable,
+							server.GameVersion, minecraftLoader, minecraftLoaderVersion);
+					}
+					else if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
+					{
+						if (systemJava < requiredJava && javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
 						{
 							logCallback?.Invoke(
 								LocalizationManager.Get("Installer.Activity.ForgeJavaRequired", requiredJava));
@@ -1061,8 +1076,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					}
 					else if (minecraftLoader == MinecraftMetadataService.NeoForgeLoader)
 					{
-						if (Core.GetSystemJavaVersion() < requiredJava &&
-							javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
+						if (systemJava < requiredJava && javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
 						{
 							logCallback?.Invoke(
 								LocalizationManager.Get("Installer.Activity.NeoForgeJavaRequired", requiredJava));
@@ -1175,23 +1189,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				if (!installer.Start())
 					throw new InvalidOperationException(LocalizationManager.Get("Installer.Error.ForgeStart"));
 
-				Task<string> outputTask = installer.StandardOutput.ReadToEndAsync();
-				Task<string> errorTask = installer.StandardError.ReadToEndAsync();
-				using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(10));
-				try
-				{
-					await installer.WaitForExitAsync(timeout.Token);
-				}
-				catch (OperationCanceledException)
-				{
-					try { installer.Kill(entireProcessTree: true); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-					throw new TimeoutException(LocalizationManager.Get("Installer.Error.ForgeTimeout"));
-				}
-
-				string output = await outputTask;
-				string errors = await errorTask;
-				LogProcessOutput(output, "FORGE", logCallback!);
-				LogProcessOutput(errors, "FORGE", logCallback!);
+				await WaitForLoaderInstallerAsync(installer, "FORGE", "Installer.Error.ForgeTimeout", logCallback);
 
 				if (installer.ExitCode != 0)
 				{
@@ -1245,21 +1243,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				if (!installer.Start())
 					throw new InvalidOperationException(LocalizationManager.Get("Installer.Error.NeoForgeStart"));
 
-				Task<string> outputTask = installer.StandardOutput.ReadToEndAsync();
-				Task<string> errorTask = installer.StandardError.ReadToEndAsync();
-				using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(10));
-				try
-				{
-					await installer.WaitForExitAsync(timeout.Token);
-				}
-				catch (OperationCanceledException)
-				{
-					try { installer.Kill(entireProcessTree: true); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-					throw new TimeoutException(LocalizationManager.Get("Installer.Error.NeoForgeTimeout"));
-				}
-
-				LogProcessOutput(await outputTask, "NEOFORGE", logCallback!);
-				LogProcessOutput(await errorTask, "NEOFORGE", logCallback!);
+				await WaitForLoaderInstallerAsync(installer, "NEOFORGE", "Installer.Error.NeoForgeTimeout", logCallback);
 				if (installer.ExitCode != 0)
 				{
 					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeExitCode", installer.ExitCode));
@@ -1291,7 +1275,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				"libraries",
 				"net",
 				"neoforged",
-				"neoforge",
+				server.GameVersion == "1.20.1" ? "forge" : "neoforge",
 				neoForgeArtifactVersion,
 				"win_args.txt");
 			if (!File.Exists(argsPath))
@@ -1340,17 +1324,55 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				LocalizationManager.Get("Installer.Error.ForgeLauncherMissing"));
 		}
 
-		private static void LogProcessOutput(
-			string output,
-			string source,
-			Action<string> logCallback)
+		private static async Task WaitForLoaderInstallerAsync(Process installer, string source,
+			string timeoutKey, Action<string>? logCallback)
 		{
-			foreach (string rawLine in output.Split(['\r', '\n'], StringSplitOptions.RemoveEmptyEntries))
+			using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(10));
+			void WriteBatch(string batch) => FileHandler.QueueLog("Synix_Log", batch);
+			var output = ReadLoaderLogAsync(installer.StandardOutput, source, WriteBatch, timeout.Token);
+			var errors = ReadLoaderLogAsync(installer.StandardError, source, WriteBatch, timeout.Token);
+			try
 			{
-				string line = rawLine.Trim();
-				if (line.Length > 0)
-					logCallback?.Invoke($"[{source}] {line}");
+				await Task.WhenAll(installer.WaitForExitAsync(timeout.Token), output, errors).ConfigureAwait(false);
 			}
+			catch (OperationCanceledException)
+			{
+				try { if (!installer.HasExited) installer.Kill(entireProcessTree: true); }
+				catch (Exception ex) { ApplicationLogService.WriteSuppressedException(ex); }
+				throw new TimeoutException(LocalizationManager.Get(timeoutKey));
+			}
+			if (installer.ExitCode == 0) return;
+			foreach (string tail in new[] { await output, await errors })
+				if (tail.Length > 0) logCallback?.Invoke(tail);
+		}
+
+		// Forge can write thousands of processor lines in a second. Keep the transcript in
+		// the redacted file log and give the dashboard only a bounded tail on failure.
+		internal static async Task<string> ReadLoaderLogAsync(TextReader reader, string source,
+			Action<string> writeBatch, CancellationToken token)
+		{
+			StringBuilder batch = new();
+			Queue<string> tail = new();
+			while (await reader.ReadLineAsync(token).ConfigureAwait(false) is { } raw)
+			{
+				string line = raw.Trim();
+				if (line.Length == 0) continue;
+				if (batch.Length > 0) batch.AppendLine();
+				batch.Append($"[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] [{source}] ").Append(line);
+				if (batch.Length >= 16 * 1024)
+				{
+					writeBatch(batch.ToString());
+					batch.Clear();
+				}
+				if (tail.Count == 6) tail.Dequeue();
+				tail.Enqueue(line);
+			}
+			if (batch.Length > 0) writeBatch(batch.ToString());
+			return string.Join(Environment.NewLine, tail.Select(line =>
+			{
+				string safe = SecretRedactor.Redact(line);
+				return $"[{source}] " + (safe.Length <= 320 ? safe : safe[..320] + "…");
+			}));
 		}
 
 		private static string QuoteCommandArgument(string value)

@@ -11256,7 +11256,7 @@ Garawul diňi: {5}</value>
     <value>Indiki başlanjykda saýlanan dünýäni ulanmakmy? Häzirki dünýä diskde galýar. Diňe bu serveryň neşirine, görnüşine we modlaryna görä dünyan saýlaň.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Bu ynamdar server paketini import etmek? Modrinth paketine HTTPS-da rugsat berilýän faýllary almaga rugsat berilýär. Modlar we oýun skriptleri oýun serweriniň içinde kody işleýär. Çykyş, haş, deňeşdirmeklik we antivirus seretmeler howpsuzlyk üçin kepillik bermeýär. Ähli özgerişikleri ulanmazdan öň, barlap görüň.</value>
+    <value>Bu ynamdar server paketini import etmek? Modrinth / CurseForge paketine HTTPS-da rugsat berilýän faýllary almaga rugsat berilýär. Modlar we oýun skriptleri oýun serweriniň içinde kody işleýär. Çykyş, haş, deňeşdirmeklik we antivirus seretmeler howpsuzlyk üçin kepillik bermeýär. Ähli özgerişikleri ulanmazdan öň, barlap görüň.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Çekler mod kodyny doldurman metadata okadylar. Kompleks versiýa aralyklary, şertli baglanyşyklar we käbir birikdirilen / gadymy metadatalar manyly seredilmegi talap edýär. Bu barlamalar çirkin serişdesiniň ýa-da ýoklugynyň bardygyny tassyklamaýar.</value>
@@ -11859,7 +11859,7 @@ Serweriniň CPU we ýatlama taryhyny barlamak üçin resurs moniterini ulan. Bu 
 2. Serwer düzedişleri skriptini üýtgetip, harita saýlama listesi, şertnamalary we şertnamany belle.
 
 3. Resmi dokumentatsiya: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
 
 Serveri goý
 1. Minecraft girişi döredip, Java ýa-da Bedrock saýlaň.
@@ -11871,14 +11871,14 @@ Serveri goý
 7. Modlar goşmazdan öň iş düýşüne arkaýyn seret.
 
 JAVA WE BEDROCK
-Java saýlamalary Vanilla, Fabric, Forge, NeoForge, Paper we Purpur. Versiýany ulan we saýlap-seçenleri ýasap; Paper we Purpur plaginleri ulanyp, Fabric, Forge we NeoForge öz modlaryny ulanýarlar. Synix saýlanan işleji wagtyny öz resmi guramasyndan indirýär.
+Java saýlamalary Vanilla, Fabric / Quilt, Forge, NeoForge, Paper we Purpur. Versiýany ulan we saýlap-seçenleri ýasap; Paper we Purpur plaginleri ulanyp, Fabric / Quilt, Forge we NeoForge öz modlaryny ulanýarlar. Synix saýlanan işleji wagtyny öz resmi guramasyndan indirýär.
 
 Bedrock resmi Bedrock Dedicated Server paketi ulanýar we Java ulanmaýar.
 
 ÝARATLARYŇ ÝARATLYGY
 Modlaryňyz üçin talap edilen yükleýji saýlaň. Minecraft versiýasy, yükleýji, baglanyşyklar we her hili myhman tarapyndaky talaplary deňeşdir.
 
-Fabric, Forge, NeoForge we plagin-server paketleri özara üýtgedilmeýär. Mods ýa-da plaginler möhüri döredilende, talap edilen yükleýji ýa-da server çerçivesini goýulmaýar. Browse Catalog avtomatik modpack ýa-da baglylyk quraşmasy däl.
+Fabric / Quilt, Forge, NeoForge we plagin-server paketleri özara üýtgedilmeýär. Mods ýa-da plaginler möhüri döredilende, talap edilen yükleýji ýa-da server çerçivesini goýulmaýar. Browse Catalog avtomatik modpack ýa-da baglylyk quraşmasy däl.
 
 ÇYKLAR
 Konfigure server.properties hem-de neşir üçin belli guramalary dolandyrýar. Java Spectator mody hem berýär. Minecraft-yň garaşýan görnüşi ýaly, texniki qiymetler we görkezmeler.
@@ -12106,19 +12106,19 @@ Eger kynçylyk dowam etse, ýene-de başga özgerişler etmezden öň, hereketin
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Adat server GameUserSettings.ini döredýär. Synix ýaradylýan faýly saklaýar we başlatma mümkinçiligi arkaly berilýän server guramalaryny dolandyrýar.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bu server versiýasy üçin Metamod:Source we SourceMod gurluşygyny talap edýär. .smx plaginleri fortressforever/addons/sourcemod/plugins-de bar terjimeleri, gamedatalary we uzaltmalaryny goldaýan dokumentleşdirilen galterleri saklaýarlar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Baglanyş testleri we oýunçylaryň sany</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SERVER MODPACK-i goýuň ýa-da täzeden ulanyň
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SERVER MODPACK-i goýuň ýa-da täzeden ulanyň
 1. Täze serişdary gaýd et we serişdary sakla. Normal Windows ygtyýarlary bilen Synix ulan.
 2. Ilki bilen Minecraft serişdesini, yükleýjigini we yükleýjigini goýup ulan.
-3. Minecraft Kontrol Merkezi → Mods &amp; Pluginsde Import Server Pack saýlaň. Modrinth .mrpack ýa-da aslynda modlar/plugins we konfigüratyýa faýllar bilen doly server ZIP saýlaň.
+3. Mods &amp; Plugins → Import / täzelenme paketi  ·  JAR / ZIP / MRPACK
 4. Serwer modlary saýlamak üçin saýlanan serwer modlary saýlamaýança goýulýar. Modrinth entrikalary we diňe myhman üçin geçirilýän serişdeleri import edilmeýär.
 5. Skaning netijesini, metadatalary barlamagy, goýberilen maglumaty we goşuljak, üýtgediljek ýa-da çykaryljak ähli faýllary barlaň. Çykyş we üýtgeşikler ýerlikli bolsa, ony diňe bir tassyklaň.
 6. Oýlanandan soň el bilen başlaň, konsoluny okap çykyň we bir-birine meňzeş müşiir baglanyşygyny synlaň.
 
-Çykyşçy paket bilen berilýän başlatma skriptlerini, düýşleri üýtgetmeýär ýa-da server.properties köküni ýazmaýar. CurseForge kliýenti eksporty diňe alyşma manifisti içeren bolsa, ýazyjynyň doly server paketini al. Gizli enjamlar, gollanmaýan hostlar ýa-da gollanmaýan yükleýjiler muhalefetçiniň gollanýan server faýllary gerek; Synix sylagçylaryň çäklendirmelerinden daşlaşmaýar.
+Çykyşçy paket bilen berilýän başlatma skriptlerini, düýşleri üýtgetmeýär ýa-da server.properties köküni ýazmaýar. CurseForge kliýenti eksporty diňe alyşma manifisti içeren bolsa, ýazyjynyň doly server paketini al. Gizli enjamlar, gollanmaýan hostlar ýa-da gollanmaýan yükleýjiler muhalefetçiniň gollanýan server faýllary gerek; Synix sylagçylaryň çäklendirmelerinden daşlaşmaýar.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth ýüklemeleri hash-kontrollanýar. Dönüklenen JAR metadatalary yükleýji, diňe klient içgisi, nusga IDler we JAR işletilmän belgili baglanyşyklar üçin seredilýär. Mälim bolmadyk metadatalar we möhüm versiýalar seredilmegi talap edýär. Saý tarama ýa-da belli çatışmalaryň bolmadyklygy modyň howpsuz ýa-da deňeşdirilýändigini tassyklamaýar. Ýitirilýän baglanyşyklar sessiz indirilmeýär.
 
-Şoňa meňzeş adlanýan paketi gaýdyp import etmek öňden bejerilen JAR-lary aýyryp biler, ýöne bu faýllar henizem ýazylan haşlaryna laýyk gelende. Ýokarylan JARlar we dünýä faýllary aýyrylmaýar. Täze paketde berilýän konfigüratsion faýllar gadymy faýllaryň ýerine geçirip biler; öňki seredişde olary tassyklamazdan öň görkezýärler. Bu paketiň täzelenmegi bilen şol bir server-ZIP faýl adyny saklaň, şonda ol şol bir paket hökmünde tanalýar.
+Täze ID  ·  1.0 → 1.1  ·  Çykyş mod-1.0.jar  ·  Ekle mod-1.1.jar  ·  Ýagdaýy üýtget → Çykyşy ýatyr / gaýtar
 
 DÜNYŇ YLGAP BERIŞI
 Dünýäler bilen tanalýan düýşleri agzap geç. Dünýäniň ZIP nusgasyny täzeden atlandyrylýan äpişge bir düýş düýşüni göçürmek; bu bar döwletden ybarat däl ýa-da Java bilen Bedrock arasyndaky konvertsyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasyýasy Synix-yň düýş nusgasyny we düýş adyny üýtgetmek üçin ýerleşdirilen düýşüni saýla we düýşüni aktivle. Indiki başlama saýlanan düýäni doldurýar. Toýy üýtgetmek täze dünýä döredýär, häzirki ýere däl.

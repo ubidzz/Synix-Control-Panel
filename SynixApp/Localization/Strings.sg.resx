@@ -11256,7 +11256,7 @@ Yapu ti tënë ni kozo na lekengo aye: {5}</value>
     <value>Mo lingbi ti sala kusala na sese so mo soro ni na ngoi so mo yeke to nda ni? Sese so e yeke dä laso ayeke ngbâ na ndo ti disque. Gi ti soro mbeni dunia so ague oko na ye so a sigigi na ni na ndo ti serveur so, na aye so a gbian.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Mo lingbi ti yôro ni na ndo ti serveur so a zia bê dä? Mbeni pakete ti Modrinth alingbi ti téléchargé a-archive so a sara tënë na ndo ni na yâ ti agbakuru ti HTTPS. A-Mods nga na a-script ti angia ayeke sara kua na kode so ayeke na yâ ti serveur ti angia ni. Layout, hash, compatibilité, nga na aye so ayeke dä ti bâ wala a yeke bata zo nzoni ayeke pëpe mbeni ye so alingbi ti sara si zo aduti nzoni. Gbu li na ndo ti achangement kue kozoni si mo sara ni.</value>
+    <value>Mo lingbi ti yôro ni na ndo ti serveur so a zia bê dä? Mbeni pakete ti Modrinth / CurseForge alingbi ti téléchargé a-archive so a sara tënë na ndo ni na yâ ti agbakuru ti HTTPS. A-Mods nga na a-script ti angia ayeke sara kua na kode so ayeke na yâ ti serveur ti angia ni. Layout, hash, compatibilité, nga na aye so ayeke dä ti bâ wala a yeke bata zo nzoni ayeke pëpe mbeni ye so alingbi ti sara si zo aduti nzoni. Gbu li na ndo ti achangement kue kozoni si mo sara ni.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>A yeke gi ti bâ wala a diko métadonnées ni sân ti zia na yâ ni code ti mod. A hunda ti tene a kiri a bâ yâ ti atënë ni na maboko ndali ti so atënë ni ayeke nde nde. Aye so ayeke fa pëpe wala aye ni ayeke na lege ni wala a yeke na sioni kode ape.</value>
@@ -11859,7 +11859,7 @@ Ti kanga mbeni fenêtre so afa anzene nzene tënë wala ti bâ aye so ayeke na y
 2. Gbu li na ndo ti script so a zia ni na ndo ti serveur ti fa molongo ti aye so a lingbi ti soro na yâ ti carte ni, tickers nga na atënë ti lutingo na ni.
 
 3. Nduru mbeti ni: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
 
 Leke SERVER ni
 1. Sara mbeni ye so iri ni ayeke Minecraft na soro Java wala Bedrock.
@@ -11871,14 +11871,14 @@ Leke SERVER ni
 7. Sara backup ti aye so ayeke sara kua na ndo ti sese kozo ti tene mo zia na yâ ni afini kode.
 
 JAVA NA BEDROCK
-Java aye ti soro Vanilla, Fabric, Forge, NeoForge, Paper, nga na Purpur so a lingbi ti leke ni. Sara kua na aversê nga na aye so a soro ti leke ni; Paper na Purpur asala kusala na a-plugin, na ngoi so Fabric, Forge, na NeoForge asala kusala na a-mode ti ala so ague oko. Synix ayeke téléchargé ye so lo soro ti sara ni na lege ti zo so amû ni.
+Java aye ti soro Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, nga na Purpur so a lingbi ti leke ni. Sara kua na aversê nga na aye so a soro ti leke ni; Paper na Purpur asala kusala na a-plugin, na ngoi so Fabric / Quilt, Forge, na NeoForge asala kusala na a-mode ti ala so ague oko. Synix ayeke téléchargé ye so lo soro ti sara ni na lege ti zo so amû ni.
 
 Bedrock asala kusala na official Bedrock Dedicated Server package na lo sala kusala na Java pepe.
 
 Sara ye alingbi na bango ndo ti azo ni
 Soro ye so mo yeke na bezoin ni ti sara kua na ni. Sara match na version ti Minecraft, loader, aye so ayeke na gbe ni nga na aye kue so client ahunda.
 
-Fabric, Forge, NeoForge nga na a-package ti a-plugin-server alingbi pëpe ti changé tere na popo ti ala. Lekengo mbeni molongo ti a-mode wala a-plugin ayeke zia pëpe na ndo ni ye so a hunda ti yôro ni wala aye ti yâ ti serveur ni. Browse Catalog ayeke pëpe mbeni modpack wala installation ti aye so andu ni.
+Fabric / Quilt, Forge, NeoForge nga na a-package ti a-plugin-server alingbi pëpe ti changé tere na popo ti ala. Lekengo mbeni molongo ti a-mode wala a-plugin ayeke zia pëpe na ndo ni ye so a hunda ti yôro ni wala aye ti yâ ti serveur ni. Browse Catalog ayeke pëpe mbeni modpack wala installation ti aye so andu ni.
 
 GIGI TI MBENI ZO
 Configure ayeke bâ lege ti server.properties nga na aye so a zia na yâ ni. Java ayeke nga na kode ti sarango ye ti azo so ayeke bâ ni. Aye ti kode ni nga na akomandema ni ayeke tongana ti so Minecraft aku.
@@ -12106,19 +12106,19 @@ Tongana kpale ni angbâ ti gue, sû na mbeti ye so a sara, mbilimbili faute ni, 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveur so a zia ni na sese ayeke sara GameUserSettings.ini. Synix ayeke bata ni nga lo yeke bâ lege ti aye so a zia na ndö ti serveur ni.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>A hunda ti wara Metamod:Source nga na SourceMod so alingbi na version ti serveur so. A-plugin ti .smx so a bungbi ni ague na yâ ti fortressforever/addons/sourcemod/plugins; Atënë so a kiri na pekoni, adocument ti angia ni nga na aye ti yongo ni ayeke ngbâ lakue na yâ ti agbakuru ti ala.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>A tara kangbingo ni nga a diko wungo ti azo so ayeke sara ni</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Yôro wala gbian mbeni MODPACK ti serveur
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Yôro wala gbian mbeni MODPACK ti serveur
 1. Sara backup ti serveur ni kue na kanga lege na lo. Sara kua na Synix na andia ti Windows.
 2. Leke na sara kua na aversê Minecraft, loader nga na loader so a leke ni kozo.
-3. Na yâ ti Minecraft Control Center → Mods &amp; Plugins, soro Import Server Pack. Soro mbeni Modrinth .mrpack wala ZIP ti serveur ni kue so na yâ ni mo yeke wara tâ mod/plugin nga na afayele ti lekengo ni.
+3. Mods &amp; plugins → Pakete ti yôro na ndo ni / ti kiri na ni  ·  JAR / ZIP / MRPACK
 4. A yeke zia pëpe na ndo ti a-option so a zia na ndo ti serveur, gi tongana a soro tënë Include optional server mods. A yeke yôro pëpe a-entry ti Modrinth so ayeke gi ti client nga na a-override ti client.
 5. Bâ aye so a wara na yâ ti scanner, a-métadonnées, aye so a zia ni pëpe nga na ambeti kue so a lingbi a zia na ndo ni wala a zi ni. Fa ni gi tongana ndo so a wara tënë ni dä nga na achangement so a sara alingbi na ni.
 6. To nda ni na maboko na peko ti so a zia ni na yâ ti ordinateur ni awe, diko ye so ayeke na ndo ti ordinateur ni nga tara ti bâ wala mbeni client ni ague oko.
 
-Wafango ye ni ayeke sara kua pëpe na a-script so a zia na yâ ti bozo ni, lo yeke kiri na ndo ti dunia ni pëpe wala lo yeke sû na ndo ti gere ti server.properties pëpe. Téléchargé pack ti serveur ni kue tongana mbeni client ti CurseForge ayeke na gi mbeni manifeste ti téléchargement. Ti téléchargé ni na mbeni lege so ayeke ti lo pëpe, wala ti kiri na ni na ndo ti mbeni ordinateur, a hunda ti tene zo so asû ni amû peko ti aye so; Synix ayeke hon pëpe na ndo ti andia so a zia ndali ti azo so ayeke mû ka ambeti.
+Wafango ye ni ayeke sara kua pëpe na a-script so a zia na yâ ti bozo ni, lo yeke kiri na ndo ti dunia ni pëpe wala lo yeke sû na ndo ti gere ti server.properties pëpe. Téléchargé pack ti serveur ni kue tongana mbeni client ti CurseForge ayeke na gi mbeni manifeste ti téléchargement. Ti téléchargé ni na mbeni lege so ayeke ti lo pëpe, wala ti kiri na ni na ndo ti mbeni ordinateur, a hunda ti tene zo so asû ni amû peko ti aye so; Synix ayeke hon pëpe na ndo ti andia so a zia ndali ti azo so ayeke mû ka ambeti.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 A yeke bâ yâ ti aye so a téléchargé na ndo ti Modrinth. A yeke bâ metadata ti JAR so a mû maboko na ni ti bâ wala loader ayeke dä, wala aye so ayeke gi ndali ti client ni, wala a yeke wara agere-mbeti nde nde nga na aye so ayeke na gbe ni sân ti tene a sara kua na JAR. A hunda ti kiri ti bâ aye so a hinga ni pëpe nga na agere-mbeti so akpengba mingi. A yeke pëpe ndali ti so mbeni ye ni ayeke nzoni wala a yeke na kpale pëpe si a lingbi ti sara kua na ni. A yeke téléchargé pëpe aye so ayeke na yâ ni me so a wara ni pëpe.
 
-Ti kiri ti yôro na yâ kodoro oko pakete so iri ni ayeke oko alingbi ti zi a-JAR ti lo so a bata ni kozoni awe so ayeke dä mbeni pëpe, me gi tongana a-file so ague oko na a-hashes ti ala so a sû na mbeti. A yeke zi pëpe a-JAR nga na a-fichier ti dunia so a sara kua na ni pëpe. A-archive ti lekengo aye so a zia na yâ ti fini pakete ni alingbi ti mû place ti angbene ni; A yeke fa ni kozo ti tene mo yeda na ni. Zia iri ti fichier ZIP ti serveur ni angbâ gi oko na ngoi so mo yeke kiri na peko ti pack ni tongaso si a hinga ni tongana oko pack ni.
+Add-on ID  ·  1.0 → 1.1  ·  Ti zi ni mod-1.0.jar  ·  Zia na ndo ni mod-1.1.jar  ·  Fango peko ti aye so achangé → Kiringo na peko ti changement ni
 
 KOTA NGANGU TI DUNIA
 Sara kua na aye ti dunia ti fa molongo ti aye so a hinga ni. Import World ZIP asara copie ti mbeni dunia na yâ ti mbeni fini bozo so iri ni ayeke nde; A yeke kiri na ndo ti mbeni dunia so ayeke dä awe pëpe wala a yeke changé ni na popo ti Java nga na Bedrock. Soro mbeni dunia so a zia ni awe na sala kusala na ni ti changé iri ti niveau nga na place so Synix azia ni. Na pekoni, a yeke zia na yâ ni dunia so mo soro ni. Gbiango yâ ti le-kobe ni asala ngangu na ndo maïngo ti mbeni fini sese, me pëpe na ndo so ayeke dä fadeso.

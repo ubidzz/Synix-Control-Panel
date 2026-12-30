@@ -93,13 +93,29 @@ public sealed class ProcessRecoveryTests
 				if (!Process.HasExited)
 				{
 					Process.Kill(entireProcessTree: true);
-					Process.WaitForExit(5000);
+					if (!Process.WaitForExit(5000))
+						throw new TimeoutException("The isolated recovery fixture did not exit within five seconds.");
 				}
 			}
 			finally
 			{
 				Process.Dispose();
-				Directory.Delete(Root, recursive: true);
+			}
+
+			// Windows can briefly keep the copied executable mapped after process exit.
+			// Retry only fixture cleanup and propagate the final error if the lock persists.
+			for (int attempt = 0; ; attempt++)
+			{
+				try
+				{
+					File.Delete(Executable);
+					Directory.Delete(Root);
+					break;
+				}
+				catch (Exception error) when (attempt < 10 && error is IOException or UnauthorizedAccessException)
+				{
+					Thread.Sleep(50 * (attempt + 1));
+				}
 			}
 		}
 	}

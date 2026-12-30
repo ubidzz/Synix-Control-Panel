@@ -11256,7 +11256,7 @@ Dateer op voor onderhoud: {5}</value>
     <value>Gebruik die geselekteerde wêreld op die volgende begin? Die huidige wêreld bly op 'n skyf. Kies net 'n wêreld verenigbaar met hierdie bediener se uitgawe, weergawe, en mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importeer hierdie betroubare bediener pakket? 'n Modrinth-pakket kan verwysingslêers van goedgekeurde HTTPS-bronne aflaai. Mods en spel skrifte loop kode binne die spel bediener. Layout, hash, verenigbaarheid en beskikbare antivirus-kontroles is geen waarborg vir veiligheid nie. Hersien al die veranderinge voordat jy dit toepas.</value>
+    <value>Importeer hierdie betroubare bediener pakket? 'n Modrinth / CurseForge-pakket kan verwysingslêers van goedgekeurde HTTPS-bronne aflaai. Mods en spel skrifte loop kode binne die spel bediener. Layout, hash, verenigbaarheid en beskikbare antivirus-kontroles is geen waarborg vir veiligheid nie. Hersien al die veranderinge voordat jy dit toepas.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontroles lees metadata sonder om modkode te laai. Komplekse weergawes, voorwaardelike afhanklikhede en 'n paar gebundelde / erfenis metadata vereis handmatige hersiening. Hierdie kontrole waarborg nie die verenigbaarheid of afwesigheid van malware nie.</value>
@@ -11859,7 +11859,7 @@ Die sluiting van 'n detail- of hulpbronmonitorvenster stop nie die spel nie. Geb
 2. Bewerk die bediener instellings script om kaart keuse lyste, tikers en wagwoorde te definieer.
 
 3. Amptelike dokumentasie: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Kies die Minecraft-uitgawe voordat jy mods of verbindingsinstellings kies. Java en Bedrock is afsonderlike bedienertipes; Bedrock is nie 'n Java laaier.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Kies die Minecraft-uitgawe voordat jy mods of verbindingsinstellings kies. Java en Bedrock is afsonderlike bedienertipes; Bedrock is nie 'n Java laaier.
 
 Stel die bediener op
 1. Skep 'n Minecraft inskrywing en kies Java of Bedrock.
@@ -11871,14 +11871,14 @@ Stel die bediener op
 7. Bevestig die werkswêreld voordat jy mods byvoeg.
 
 Java en Bedrock
-Java keuses sluit Vanilla, Fabric, Forge, NeoForge, Paper, en Purpur waar geboue beskikbaar is. Gebruik die weergawe en bou kiesers; Paper en Purpur gebruik plugins, terwyl Fabric, Forge en NeoForge hul ooreenstemmende mod gebruik. Synix laai die geselekteerde hardloop tyd van sy amptelike verskaffer af.
+Java keuses sluit Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, en Purpur waar geboue beskikbaar is. Gebruik die weergawe en bou kiesers; Paper en Purpur gebruik plugins, terwyl Fabric / Quilt, Forge en NeoForge hul ooreenstemmende mod gebruik. Synix laai die geselekteerde hardloop tyd van sy amptelike verskaffer af.
 
 Bedrock gebruik die amptelike Bedrock toegewyde bediener pakket en nie gebruik Java.
 
 PAS DIE MODS
 Kies die laaier vereis deur jou mods. Pas die Minecraft weergawe, laaier, afhanklikhede, en enige kliënt-kant vereistes.
 
-Fabric, Forge, NeoForge en plugin-bediener pakkette is nie verwisselbaar. Die skep van 'n mod of plugins gids nie die vereiste laaier of bediener raamwerk te installeer. Browse Catalog is nie 'n outomatiese modpack of afhanklikheidsinstalling nie.
+Fabric / Quilt, Forge, NeoForge en plugin-bediener pakkette is nie verwisselbaar. Die skep van 'n mod of plugins gids nie die vereiste laaier of bediener raamwerk te installeer. Browse Catalog is nie 'n outomatiese modpack of afhanklikheidsinstalling nie.
 
 Opstelling
 Configure bestuur server.properties en uitgawe-spesifieke instellings. Java bied ook die Spectator-modus aan. Tegniese waardes en opdragte hou die vorm wat Minecraft verwag.
@@ -12106,19 +12106,19 @@ As die probleem voortduur, skryf die aksie, presiese fout, en 'n kort redigeer l
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Die toegewyde bediener skep GameUserSettings.ini. Synix bewaar die gegenereerde lêer en bestuur die bedienerinstellings verskaf deur middel van begin opsies.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vereis 'n verenigbare Metamod:Source en SourceMod bou vir hierdie bediener weergawe. Kompileerde .smx plugins gaan in fortressforever/addons/sourcemod/plugins; vertalings, gamedata en uitbreidings behou hul gedokumenteerde dopgehou.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbinding Toetse en Speler Tel</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installeer of opdateer 'n bediener modpack
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installeer of opdateer 'n bediener modpack
 1. Maak 'n volle bediener rugsteun en stop die bediener. Gebruik Synix met normale Windows magtigings.
 2. Stel en toe te pas die pak se presiese Minecraft weergawe, laaier, en laaier bou eerste.
-3. In Minecraft Control Center → Mods &amp; Plugins, kies Import Server Pack. Kies 'n Modrinth .mrpack of 'n volledige ZIP bediener wat werklike mods / plugins en konfigurasie lêers bevat.
+3. Mods &amp; Inprop modules → In voer / dateer op pakkie  ·  JAR / ZIP / MRPACK
 4. Opsionele bedienermodes word geskop, tensy opsionele bedienermodes ingesluit is gekies. Slegs kliënt-gebaseerde Modrinth-inskrywings en kliënt-overrides word nie ingevoer nie.
 5. Kyk na die skandeerresultaat, metadata-kontroles, gemiste inhoud en elke lêer wat bygevoeg, vervang of verwyder moet word. Bevestig slegs indien die bron en veranderinge toepaslik is.
 6. Begin handmatig na installasie, lees die konsole, en toets 'n ooreenstemmende kliënt konneksie.
 
-Die invoerder voer nie die pakket verskaf begin skrifte, vervang wêrelde, of oorskryf wortel server.properties. Laai die volledige bediener pakket van die skrywer af as 'n CurseForge kliënt uitvoer bevat net 'n aflaai manifest. Privaat aflaai, nie-ondersteunde gasheer of nie-ondersteunde laaiers benodig die skrywer se ondersteunende bediener lêers; Synix omseil nie verskafferbeperkings nie.
+Die invoerder voer nie die pakket verskaf begin skrifte, vervang wêrelde, of oorskryf wortel server.properties. Laai die volledige bediener pakket van die skrywer af as 'n CurseForge kliënt uitvoer bevat net 'n aflaai manifest. Privaat aflaai, nie-ondersteunde gasheer of nie-ondersteunde laaiers benodig die skrywer se ondersteunende bediener lêers; Synix omseil nie verskafferbeperkings nie.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth aflaai is hash-gekontroleer. Ondersteunde JAR-metadata word nagegaan vir laaier, kliëntgebaseerde inhoud, duplikaat-ID's en aangekondigde afhanklikhede sonder om die JAR uit te voer. Onbekende metadata en komplekse weergawesreekse vereis hersiening. 'n Skoon skandering of 'n gebrek aan geïdentifiseerde konflikte waarborg nie dat 'n mod veilig of verenigbaar is nie. Vermiste afhanklikhede word nie stilletjies afgelaai nie.
 
-Herinvoer van dieselfde naam pakket kan verwyder sy voorheen bestuur JAR's wat nie meer teenwoordig is, maar slegs wanneer daardie lêers nog steeds ooreenstem met hul aangeteken hashes. Onbestuurde JAR's en wêreldlêers word nie verwyder nie. Konfigurasie lêers wat deur die nuwe pakket verskaf word, kan ouer lêers vervang; die voorskou wys hulle voordat jy bevestig. Hou dieselfde bediener-ZIP lêernaam wanneer jy die pakket opdateer sodat dit as dieselfde pakket herken word.
+Inprop Id  ·  1.0 → 1.1  ·  Verwyder mod-1.0.jar  ·  Voeg by... mod-1.1.jar  ·  Verander herstel → Ontdoen / herstel verander
 
 Wêreld Bestuur
 Gebruik wêrelde om erkende wêrelde te lys. Invoer Wêreld ZIP kopieer 'n ooreenstemmende-uitgawe wêreld in 'n nuwe naam gids; Dit oorskryf nie 'n bestaande wêreld of omskep tussen Java en Bedrock nie. Kies 'n geïnstalleerde wêreld en aktiveer wêreld om vlak naam en Synix se wêreld instelling saam te verander. Die volgende begin laai die geselekteerde wêreld. Die verandering van die saad beïnvloed die opwekking van 'n nuwe wêreld, nie bestaande terrein nie.

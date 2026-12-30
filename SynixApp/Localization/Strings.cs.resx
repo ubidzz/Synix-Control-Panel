@@ -2039,7 +2039,7 @@ Zavření okna detailů nebo monitoru zdrojů nezastaví hru. Pokud je to váš 
 2. Upravte skript nastavení serveru a definujte seznamy výběru map, tickery a hesla.
 
 3. Oficiální dokumentace: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Před výběrem modů nebo nastavení připojení vyberte verzi Minecraft. Java a Bedrock jsou samostatné typy serverů; Bedrock není Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Před výběrem modů nebo nastavení připojení vyberte verzi Minecraft. Java a Bedrock jsou samostatné typy serverů; Bedrock není Java loader.
 
 Nastavení serveru
 1. Vytvořte položku Minecraft a vyberte Java nebo Bedrock.
@@ -2051,14 +2051,14 @@ Nastavení serveru
 7. Zálohujte pracovní svět před přidáním modifikací.
 
 Java a Bedrock
-Java možnosti zahrnují Vanilla, Fabric, Forge, NeoForge, Paper a Purpur, kde jsou k dispozici sestavy. Použijte selektor verze a sestavení; Paper a Purpur používají pluginy, zatímco Fabric, Forge a NeoForge používají odpovídající mody. Synix stáhne vybraný runtime od jeho oficiálního poskytovatele.
+Java možnosti zahrnují Vanilla, Fabric / Quilt, Forge, NeoForge, Paper a Purpur, kde jsou k dispozici sestavy. Použijte selektor verze a sestavení; Paper a Purpur používají pluginy, zatímco Fabric / Quilt, Forge a NeoForge používají odpovídající mody. Synix stáhne vybraný runtime od jeho oficiálního poskytovatele.
 
 Bedrock používá oficiální balíček Bedrock Dedicated Server a nepoužívá Java.
 
 Srovnejte mods
 Vyberte si nakladač požadovaný vašimi modifikacemi. Srovnejte verzi Minecraft, zaváděcí program, závislosti a všechny požadavky na straně klienta.
 
-Fabric, Forge, NeoForge a plugin-server balíčky nejsou zaměnitelné. Vytvoření složky mods nebo plugins nenainstaluje požadovaný loader nebo server framework. Procházet katalog není automatická instalace modpacku nebo závislostí.
+Fabric / Quilt, Forge, NeoForge a plugin-server balíčky nejsou zaměnitelné. Vytvoření složky mods nebo plugins nenainstaluje požadovaný loader nebo server framework. Procházet katalog není automatická instalace modpacku nebo závislostí.
 
 KONFIGURACE
 Nástroj Nastavit spravuje nastavení server.properties a nastavení specifická pro edice. Java také nabízí režim diváka. Technické hodnoty a příkazy udržují tvar Minecraft očekává.
@@ -2286,19 +2286,19 @@ Pokud problém přetrvává, zaznamenejte akci, přesnou chybu a krátký redigo
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Dedikovaný server vytvoří GameUserSettings.ini. Synix zachová generovaný soubor a spravuje nastavení serveru poskytované prostřednictvím možností spuštění.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vyžaduje kompatibilní Metamod:Source a SourceMod sestavení pro tuto verzi serveru. Kompilované.smx pluginy jdou do fortressforever/addons/sourcemod/plugins; doprovodné překlady, gamedata a rozšíření si ponechávají své dokumentované složky.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testy připojení a počet hráčů</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instalace nebo aktualizace serveru MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instalace nebo aktualizace serveru MODPACK
 1. Vytvořte zálohu celého serveru a zastavte server. Použijte Synix s normální Windows oprávnění.
 2. Nejprve nastavte a použijte přesnou verzi balíčku Minecraft, zavaděč a sestavení zavaděče.
-3. V Centrum správy Minecraft → Mods &amp; Plugins, zvolte Import Server Pack. Vyberte Modrinth.mrpack nebo kompletní server ZIP obsahující aktuální mods/pluginy a konfigurační soubory.
+3. Mody a pluginy → Importovat / aktualizovat balíček  ·  JAR / ZIP / MRPACK
 4. Volitelné serverové modifikace jsou přeskakovány, pokud není vybrána možnost Zahrnout volitelné serverové mody. Položky Modrinth pouze pro klienty a přepsání klienta nejsou importovány.
 5. Zkontrolujte výsledek skenování, kontroly metadat, přeskočený obsah a každý soubor, který má být přidán, nahrazen nebo odebrán. Potvrďte pouze v případě, že zdroj a změny jsou vhodné.
 6. Po instalaci spusťte ručně, přečtěte si konzolu a otestujte odpovídající připojení klienta.
 
-Importér nespustí spouštěcí skripty dodané balíčkem, nenahradí světy ani nepřepíše kořen server.properties. Stáhněte autorův úplný balíček serveru, pokud export klienta CurseForge obsahuje pouze manifest stahování. Soukromé stahování, nepodporované hostitele nebo nepodporované načítací programy vyžadují autor podporované serverové soubory; Synix neobchází omezení poskytovatele.
+Importér nespustí spouštěcí skripty dodané balíčkem, nenahradí světy ani nepřepíše kořen server.properties. Stáhněte autorův úplný balíček serveru, pokud export klienta CurseForge obsahuje pouze manifest stahování. Soukromé stahování, nepodporované hostitele nebo nepodporované načítací programy vyžadují autor podporované serverové soubory; Synix neobchází omezení poskytovatele.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth stahování jsou kontrolovány hash. Podporovaná metadata JAR jsou kontrolována na zaváděč, obsah pouze pro klienty, duplicitní ID a deklarované závislosti bez spuštění JAR. Neznámá metadata a složité rozsahy verzí vyžadují kontrolu. Čistá kontrola nebo absence identifikovaných konfliktů nezaručuje, že je mod bezpečný nebo kompatibilní. Chybějící závislosti nejsou tiše staženy.
 
-Opětovným importem stejně pojmenovaného balíčku lze odebrat jeho dříve spravované soubory JAR, které již nejsou přítomny, ale pouze v případě, že tyto soubory stále odpovídají jejich zaznamenaným hodnotám hash. Nespravované soubory JAR a soubory světa nejsou odstraněny. Konfigurační soubory dodané novým balíčkem mohou nahradit starší soubory; náhled je zobrazí před potvrzením. Při aktualizaci tohoto balíčku ponechte stejný název souboru server-ZIP, aby byl rozpoznán jako stejný balíček.
+ID doplňku  ·  1.0 → 1.1  ·  Odebrat mod-1.0.jar  ·  Přidat mod-1.1.jar  ·  Obnovení změn → Vrátit / obnovit změnu
 
 Světový management
 Použijte Světy pro seznam rozpoznaných světů. Import světa ZIP zkopíruje jeden odpovídající edice světa do nové pojmenované složky; nepřepíše existující svět nebo převod mezi Java a Bedrock. Vyberte nainstalovaný svět a Activate World pro změnu level-name a nastavení světa Synix společně. Další start načte vybraný svět. Změna semena ovlivňuje vytvoření nového světa, ne existujícího terénu.
@@ -5765,7 +5765,7 @@ Počet hráčů: {4} • Herní port: {5} • Dotaz / IPv6 port: {6}
 World: {7}
 Inzerovaný název / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft serverový balíček (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importovat tento balíček důvěryhodného serveru? Balíček Modrinth může stahovat odkazované soubory ze schválených zdrojů HTTPS. Mody a herní skripty spouštějí kód uvnitř herního serveru. Rozložení, hash, kompatibilita a dostupné antivirové kontroly nejsou zárukou bezpečnosti. Všechny změny před použitím zkontrolujte.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importovat tento balíček důvěryhodného serveru? Balíček Modrinth / CurseForge může stahovat odkazované soubory ze schválených zdrojů HTTPS. Mody a herní skripty spouštějí kód uvnitř herního serveru. Rozložení, hash, kompatibilita a dostupné antivirové kontroly nejsou zárukou bezpečnosti. Všechny změny před použitím zkontrolujte.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Aktualizujte pro zobrazení online jmen a uložených seznamů přístupu. Vyberte nebo zadejte jméno hráče a zkontrolujte akci. Příkazy vyžadují spuštěný server a funkční připojení ke konzoli. Bedrock nepodporuje Java ban příkazy.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Kontrola před použitím: {0} nové • {1} nahrazen • {2} odstraněn. Předchozí soubory jsou zachovávány pro obnovení. Není spuštěn žádný server.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Připraven. Žádný server není spuštěn automaticky.</value></data>

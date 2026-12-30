@@ -11256,7 +11256,7 @@ Atualizadu antis di mantenimentu: {5}</value>
     <value>Uza kel mundu ki bu skodje na kel otu pontu? Mundu di oji ta fika na disk. Só skodje un mundu konpativel ku ediçon, verson i modi di es servidor.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Bu ta importa kel paketu di servidor konfiavel li? Un paketu di Modrinth pode fazedu download di arquivos referenciadu di fonti aprovadu di HTTPS. Modus i skriptus di jogu ta kumesa ta skrebe kódigu déntu di sérvu di jogu. Modi ki nu pode faze kel-li, ka ta siginifika seguransa. Revizita tudu mudansa antis di aplika-s.</value>
+    <value>Bu ta importa kel paketu di servidor konfiavel li? Un paketu di Modrinth / CurseForge pode fazedu download di arquivos referenciadu di fonti aprovadu di HTTPS. Modus i skriptus di jogu ta kumesa ta skrebe kódigu déntu di sérvu di jogu. Modi ki nu pode faze kel-li, ka ta siginifika seguransa. Revizita tudu mudansa antis di aplika-s.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kes próva ta lé metadata sen karga kódigu di mod. Difikuldadi di verson, dependénsia kondisionadu i alguns metadata djuntu/di legadu ta rekerimenta manualmente. Es verifikason ka ta garanti konpatibilidadi ô ausénsia di malware.</value>
@@ -11859,7 +11859,7 @@ Si nu kaba ku un skrita di informason ô di monitorizason di rekursus, ka ta kab
 2. Edita skriptu di konfigurason di servidor pa defini lista di seleison di mapa, tickers i palavra-passe.
 
 3. Dokumentason ofisial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
 
 SETU DI SERVIÇÃO
 1. Faze un entrada di Minecraft i skodje Java ô Bedrock.
@@ -11871,14 +11871,14 @@ SETU DI SERVIÇÃO
 7. Dianti di modifikason, faze un kopia di kel mundu ki ta trabadja.
 
 Java I BEDROCK
-Java opson ta inklui Vanilla, Fabric, Forge, NeoForge, Paper, i Purpur undi ki konstruson sta disponível. Uza verson i faze selector; Paper i Purpur ta uza plugins, enkuantu Fabric, Forge i NeoForge ta uza ses modifikason. Synix ta fazedu download di runtime skodjedu na se provedor ofisial.
+Java opson ta inklui Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, i Purpur undi ki konstruson sta disponível. Uza verson i faze selector; Paper i Purpur ta uza plugins, enkuantu Fabric / Quilt, Forge i NeoForge ta uza ses modifikason. Synix ta fazedu download di runtime skodjedu na se provedor ofisial.
 
 Bedrock ta uza paketu ofisial di Bedrock Dedicated Server i ka ta uza Java.
 
 KONPINHA ku kes manera di faze
 Skodje kel karga ki bu modus ta pidi. Konpara ku verson di Minecraft, kargador, dependénsas i kualker rekizitu di kel algen.
 
-Paketu Fabric, Forge, NeoForge i paketu di plug-in-server ka ta skrebedu. Kria un folda di modus ô plugins ka ta instala kargador ô kuadru di servidor ki es meste. Browse Catalog é ka un modpack automátiku ô instalason di dependénsia.
+Paketu Fabric / Quilt, Forge, NeoForge i paketu di plug-in-server ka ta skrebedu. Kria un folda di modus ô plugins ka ta instala kargador ô kuadru di servidor ki es meste. Browse Catalog é ka un modpack automátiku ô instalason di dependénsia.
 
 KONGRASON
 Konfigura ta administra server.properties y setus espesifikus pa ediçon. Java ta oferese módi di spetador. Valór tékniku no komandu kontinua iha forma ne'ebé Minecraft espera.
@@ -12106,19 +12106,19 @@ Si prubléma kontinua ta kontínua, skrebe akson ki dja fazedu, erru ki dja faze
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Kel servidor dedikadu ta kria GameUserSettings.ini. Synix ta preserva kel arquivo jenéradu y ta géra konfigurações di servidor fornecido através di opson di lansamentu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requer un konpitível Metamod:Source i SourceMod build pa es verson di servidor. Plugins .smx kompiladu ta bai na fortressforever/addons/sourcemod/plugins; Traduções, gamedata e extensions ki ta acompanha ta mante ses folders dokumentadu.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testus di konekson i konta di jugador</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALA ô ATUTA un MODPACK di servidor
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALA ô ATUTA un MODPACK di servidor
 1. Faze un kopia di servisu interu i para kel servisu. Uza Synix ku autorizason normal di Windows.
 2. Prumeru, seta i aplika verson Minecraft, karga, i karga.
-3. Na Minecraft Control Center → Mods &amp; Plugins, skodje Import Server Pack. Skodje un Modrinth .mrpack ô un servidor kompletu ZIP ki ten modi/plugins y arquivos di konfigurason.
+3. Mods &amp; plugins → Paké di importason / atualizason  ·  JAR / ZIP / MRPACK
 4. Modus di servidor opcional ta ser salta si ka enklui modus di servidor opcional é skodjedu. Ningen ka ta importa entri Modrinth y overrides di kliente.
 5. Revizita rezultadu di skaneamentu, verifikason di metadata, konteúdu ki ka sta skaneadu, i kada faxu ki ta ben agravadu, ranja ô tiradu. Konfirma sô si fonte i mudansa é apropriadu.
 6. Kumesa manualmente dipôs di instalason, lé konsolu, y teste un konekson di klienti ki ta konbina.
 
-Importador ka ta kumesa skrita di lansamentu ki sta na paketu, ka ta ranja mundus ô ka ta skrebe server.properties di raiz. Deskarga kel paket di servidor kompletu di autor si un exportason di kliente di CurseForge ten sô un manifestu di deskarga. Deskarga privadu, host ki ka ta apoia, ô kargador ki ka ta apoia meste di arquivos di servidor ki autor ta apoia; Synix ka ta obi ku restriksyonus di prestadoris.
+Importador ka ta kumesa skrita di lansamentu ki sta na paketu, ka ta ranja mundus ô ka ta skrebe server.properties di raiz. Deskarga kel paket di servidor kompletu di autor si un exportason di kliente di CurseForge ten sô un manifestu di deskarga. Deskarga privadu, host ki ka ta apoia, ô kargador ki ka ta apoia meste di arquivos di servidor ki autor ta apoia; Synix ka ta obi ku restriksyonus di prestadoris.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Downloads di Modrinth sta ku hash-check. Metadata di JAR ki ta apoia ta ser inspetadu pa kargador, konteúdu só pa klientus, ID duplicadu y dependénsia deklaradu sen runja JAR. Metadata ki ka konxedu i variantis di verson konplikadu meste ser revizuadu. Un skaneamentu klaru ô falta di konflitu identifikadu ka ta garanti ma un mod é siguru ô konpativel. Ka ta fazedu diziginason di dependénsia ki sta faltadu.
 
-Re-importason di kel mesmu pakote ki ten nomi ta pode leba kes JAR ki dja sta djuntu ku el ki ka sta más, má sô óras ki kes arquivus inda ta parse ku ses hashes gravadu. JAR ki ka sta administradu i arquivus di mundu ka ta ser tiradu. Dosis di konfigurason di novu pakete pode ranja kes más antigus; kel prévisu ta mostra-s antis di bu konfirma. Mantene kel mesmu nómi di arquivo di servidor-ZIP óras ki bu ta atualiza es pakote pa es ser rekonhidu komu es mesmu pakote.
+Identifikasaun adisionál  ·  1.0 → 1.1  ·  Tarrafa mod-1.0.jar  ·  Agrega mod-1.1.jar  ·  Modifika rekuperason → Modifikadu / rekuperadu
 
 GERASON di mundu interu
 Uza mundu pa skrebedu monti rekonhidu. Importa Mundu ZIP ta kopia un mundu di ediçon matcheadu na un novu folda ku nomi; es ka ta skrebedu un mundu ki dja existe ô konvertidu entri Java y Bedrock. Skodje un mundu ki sta instaladu i Aktiva Mundu pa bu muda nomi di nivel y setamenti di mundu di Synix djuntu. Na kel otu pontu, mundu ki nu skodjedu ta ben. Modi ki kes algen ta muda kes simenti ta afeta un mundu novu, ka un terrenu ki dja existe.

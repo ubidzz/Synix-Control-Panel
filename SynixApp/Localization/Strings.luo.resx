@@ -11256,7 +11256,7 @@ Weche manyien kapok itimo ritruok: {5}</value>
     <value>Be ibiro tiyo gi piny ma iyiero e chako? Piny masani siko e disk. Yier mana piny ma luwore gi loko mar serverni, version, kod mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ere kaka inyalo ng'ado mar kelo pak mar server ma igeno? Pack mar Modrinth nyalo golo fail molos gi weche mowuok e fuonde mag HTTPS moyiego. Mod kod script mag tuke tiyo gi kodhi ei server mar tuke. Layout, hash, kod timo nonro e wi antivirus ok nyal miyo ng'ato obed ma onge hinyruok. Non lokruok duto kapok itiyogo.</value>
+    <value>Ere kaka inyalo ng'ado mar kelo pak mar server ma igeno? Pack mar Modrinth / CurseForge nyalo golo fail molos gi weche mowuok e fuonde mag HTTPS moyiego. Mod kod script mag tuke tiyo gi kodhi ei server mar tuke. Layout, hash, kod timo nonro e wi antivirus ok nyal miyo ng'ato obed ma onge hinyruok. Non lokruok duto kapok itiyogo.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Chenro mar nono gik moko osomogi maok ochiko kod mod. Weche moting'o weche mopogore opogore, weche moting'o weche motudore gi wechego, koda moko kuom weche moting'o weche machon nyaka tim nonro mar lwedo. Nonro ma kamago ok nyis ni malware onge.</value>
@@ -11859,7 +11859,7 @@ Golo weche e yo mayot kata keto chenro mar nono gik moko ok bi miyo tugono orum.
 2. Tim lokruok e script mar keto chenro mag server mondo ing'e kuonde ma inyalo yiero map, kod weche moting'o weche motelo.
 
 3. Weche mag Ofis: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Yier gocho mar Minecraft kapok iyiero mod kata chenro mag tudruok. Java kod Bedrock gin kit server mopogore opogore; Bedrock ok en loader mar Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Yier gocho mar Minecraft kapok iyiero mod kata chenro mag tudruok. Java kod Bedrock gin kit server mopogore opogore; Bedrock ok en loader mar Java.
 
 Ket Jatichno
 1. Yud weche mag Minecraft kendo yier Java kata Bedrock.
@@ -11871,14 +11871,14 @@ Ket Jatichno
 7. Tim nonro mar tich kapok imedo timo lokruok.
 
 Java kod BEDROCK
-Yiero mar Java oriwo Vanilla, Fabric, Forge, NeoForge, Paper, kod Purpur kama olosore. Ti gi weche ma yudore e Muma kendo iged gik ma inyalo yiero; Paper kod Purpur tiyo gi plugins, to Fabric, Forge, kod NeoForge tiyo gi modgi mowinjore. Synix golo thuolo mar tiyo ma oyier kuom jatichne molony.
+Yiero mar Java oriwo Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, kod Purpur kama olosore. Ti gi weche ma yudore e Muma kendo iged gik ma inyalo yiero; Paper kod Purpur tiyo gi plugins, to Fabric / Quilt, Forge, kod NeoForge tiyo gi modgi mowinjore. Synix golo thuolo mar tiyo ma oyier kuom jatichne molony.
 
 Bedrock tiyo gi paket mar Bedrock Dedicated Server kendo ok oti gi Java.
 
 RITU gi Yore mag Tiego
 Yier gima idwaro ni itim. Winjruok e kind Minecraft, loader, gik ma ng'ato dwaro, kod gik mamoko ma dwarore kuom japuonj.
 
-Fabric, Forge, NeoForge, kod paket mag plugin-server ok nyal lokore. Tiyo gi mod kata plugins ok nyal miyo ng'ato oti gi loader kata server. Browse Catalog ok en modpack mod or dependency installation.
+Fabric / Quilt, Forge, NeoForge, kod paket mag plugin-server ok nyal lokore. Tiyo gi mod kata plugins ok nyal miyo ng'ato oti gi loader kata server. Browse Catalog ok en modpack mod or dependency installation.
 
 Ranyisi
 Configure ochung'ne server.properties kod weche motudore gi gocho. Java bende chiwo yore mag Spectator. Weche mag tiegruok kod chike mag tiegruok biro bedo kaka Minecraft dwaro.
@@ -12106,19 +12106,19 @@ Kapo ni chandruogno pod dhi nyime, ndik gima ne itimo, kethruok ma notimore gadi
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server mochiw konyo loso GameUserSettings.ini. Synix rito fail molosno kendo ochung'ne kuonde mitimoe server kokalo kuom yore mag chako.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Dwarore ni oti gi Metamod:Source kod SourceMod modhi maber e timo kamano. Plugins .smx ma ne ochan ne dhi tiyo gi fortressforever/addons/sourcemod/plugins; Weche molos gi weche molok, kod weche molos gi weche molosgo, biro siko ka gin kaka kalatese ma ondikgi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Teste mag Winjruok kod Kwan mar Jogo</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>TEG KIT MODPACK mar Server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>TEG KIT MODPACK mar Server
 1. Tim backup mar server duto kae to igeng'e. Ti gi Synix gi ratiro mapile mag Windows.
 2. Ket kendo iti gi yo makare mar Minecraft, loader, kod loader.
-3. E Minecraft Control Center → Mods &amp; Plugins, yier Import Server Pack. Yier Modrinth .mrpack kata server ZIP moting'o mod/plugins kod fail mag chenro.
+3. Mods &amp; Plugins → Import / update pack  ·  JAR / ZIP / MRPACK
 4. Mods mag server ma ok oyier ibiro wilgo mak mana ka ok oyier Mods mag Server ma ok oyier. Weche mag Modrinth kod weche mag ng'ado bura ne japuonjre kende ok onego okel.
 5. Non ane nonro ma ne otim, nonro mar metadata, weche ma ne ok ondik, kod gik moko duto ma ne dwarore ni omed, okaw kargi, kata ogol. Ne ni nitie kuonde moko ma ne itimoe nonro.
 6. Tim tijni gi lwedo bang ' ketogi, som konsoli, kendo item tudruok ma kamano.
 
-Ng'at mokelo ok ti gi script mag chako tiyo gi paket, ok okaw kar piny, kata ok ondik weche moko e wi root server.properties. Gol pak mar server duto mar jandiko kapo ni CurseForge client export oting'o mana download manifest kende. Golo gik moko e kompyuta, golo gik moko e ot, kata ting'o gik moko e ot, dwaro ni jandiko okonygi gi weche ma gitiyogo. Synix ok nyal geng'o tong' ma jomisonari oketo.
+Ng'at mokelo ok ti gi script mag chako tiyo gi paket, ok okaw kar piny, kata ok ondik weche moko e wi root server.properties. Gol pak mar server duto mar jandiko kapo ni CurseForge client export oting'o mana download manifest kende. Golo gik moko e kompyuta, golo gik moko e ot, kata ting'o gik moko e ot, dwaro ni jandiko okonygi gi weche ma gitiyogo. Synix ok nyal geng'o tong' ma jomisonari oketo.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Dwoko mar Modrinth en hash-checked. Ka ok itiyo gi JAR, ibiro nono ka be nitie ng'at mitimo tij loader, weche moting'o mana gik ma jorit tiyogo, ID ariyo, kod gik ma otenore kuom JAR. Weche ma ok ong'ere kendo ma nigi kuonde mopogore opogore mag loko Muma dwarore ni onon. Ka ng'ato otimo nonro maler kata ka ok onyal fwenyo gik ma kelo ywaruok, mano ok nyis ni mod en gima ber. Gik ma ok ochuno ni ng'ato obed gi winjruok maber gi nyawadgi ok nyal gologi aling' ling'.
 
-Kuom dok e piny gi nyingno, inyalo golo JARs ma ne itiyogo chon ma koro onge, to mana ka gik moko duto pod luwore gi hash ma ne ondikgi. JAR kod fail mag piny ma ok oting'o jolok ohala ok nyal gol oko. Fichni mag loso gik moko mayudore e paket manyien nyalo kawo kar machon; Fweny ma ne okor nyiso gigo ka pok ing'ado mar timo kamano. Bed gi nying mar fayilo mar server-ZIP ma chalre sama iloso pakno mondo okwan kaka paket achiel.
+Ranyisi mar Ng'ato  ·  1.0 → 1.1  ·  Golo mod-1.0.jar  ·  Dwoko mod-1.1.jar  ·  Lokruok mar chango → Golo / dwoko lokruok
 
 GIMA JI TIMO E PINY NGIMA
 Ti gi piny mondo inyis piny ma ji ong'eyo. Kony piny gi ZIP mondo okop piny moro e yo machal gi mano e folda manyien; ok ondik piny ma nitie kata ok olok piny e kind Java kod Bedrock. Yier piny moting'o kendo ti gi piny mondo ilok nying level kod piny mar Synix. Chakruok maluwo biro ting'o piny moyier. Loko kodhi kelo piny manyien, to ok lowo masani.

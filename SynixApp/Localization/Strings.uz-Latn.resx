@@ -11256,7 +11256,7 @@ Ta'mirlanishdan oldin yangilanish: {5}</value>
     <value>Keyingi boshlang'ichda tanlangan dunyodan foydalanasizmi? Hozirgi dunyo diskda qoladi. Faqat ushbu serverning nashri, versiyasi va modiga mos keladigan dunyoni tanlang.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ushbu ishonchli server paketini import qilasizmi? Modrinth paketi tasdiqlangan HTTPS manbalaridan ma'lum fayllarni yuklab olish mumkin. Modlar va o'yin skriptlari o'yin serverida kodni ishlaydi. Layout, hash, moslashuvchanlik va mavjud antivirus tekshiruvlari xavfsizlik kafolatini bermaydi. O'zgarishlarni qo'llashdan oldin ularni qayta ko'rib chiqing.</value>
+    <value>Ushbu ishonchli server paketini import qilasizmi? Modrinth / CurseForge paketi tasdiqlangan HTTPS manbalaridan ma'lum fayllarni yuklab olish mumkin. Modlar va o'yin skriptlari o'yin serverida kodni ishlaydi. Layout, hash, moslashuvchanlik va mavjud antivirus tekshiruvlari xavfsizlik kafolatini bermaydi. O'zgarishlarni qo'llashdan oldin ularni qayta ko'rib chiqing.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Tekshirishlar metadatalarni mod kodini yuklamasdan o'qiydi. Murakkab versiyalar doirasi, shartli bog'liqliklar va ba'zi bir to'plamlangan / meros bo'lgan metadatalar qo'lda qayta ko'rib chiqilishini talab qiladi. Ushbu tekshirishlar zararli dasturlarning barqarorligini yoki yo'qligini kafolatlamaydi.</value>
@@ -11859,7 +11859,7 @@ Ma'lumotlar yoki resurslarni nazorat qilish oynasini yopish o'yinni to'xtatmaydi
 2. Xaritani tanlash ro'yxatlari, tikerlar va maxfiy so'zlarni belgilash uchun server sozlamalarini tahrirlang.
 
 3. Rasmiy hujjatlar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
 
 Serverni oʻrnating
 1. Minecraft yozuvini yaratish va Java yoki Bedrock tanlang.
@@ -11871,14 +11871,14 @@ Serverni oʻrnating
 7. Modlarni qo'shishdan oldin ish dunyosini tiklang.
 
 JAVA va BEDROCK
-Java variantlariga Vanilla, Fabric, Forge, NeoForge, Paper va Purpur kabi variantlar kiradi. Versiyadan foydalaning va tanlovchilarni yarating; Paper va Purpur plaginlardan foydalanadi, Fabric, Forge va NeoForge o'zlarining moslashtirilgan modlaridan foydalanadi. Synix o'z rasmiy provayderidan tanlangan ishga tushirish vaqtini yuklaydi.
+Java variantlariga Vanilla, Fabric / Quilt, Forge, NeoForge, Paper va Purpur kabi variantlar kiradi. Versiyadan foydalaning va tanlovchilarni yarating; Paper va Purpur plaginlardan foydalanadi, Fabric / Quilt, Forge va NeoForge o'zlarining moslashtirilgan modlaridan foydalanadi. Synix o'z rasmiy provayderidan tanlangan ishga tushirish vaqtini yuklaydi.
 
 Bedrock rasmiy Bedrock Bag'ishlangan Server paketidan foydalanadi va Javadan foydalanmaydi.
 
 Modlarga moslashing
 Modlar uchun zarur bo'lgan yuklagichni tanlang. Minecraft versiyasi, yuklovchi, bog'liqliklar va mijoz tomonidagi har qanday talablarga mos keladi.
 
-Fabric, Forge, NeoForge va plagin-server paketlari bir-biriga almashtirilishi mumkin emas. Mods yoki plaginlar jildini yaratish kerakli yuklovchi yoki server tuzilmasini o'rnatmaydi. Browse Catalog avtomatik modpack yoki bog'liqlik o'rnatish emas.
+Fabric / Quilt, Forge, NeoForge va plagin-server paketlari bir-biriga almashtirilishi mumkin emas. Mods yoki plaginlar jildini yaratish kerakli yuklovchi yoki server tuzilmasini o'rnatmaydi. Browse Catalog avtomatik modpack yoki bog'liqlik o'rnatish emas.
 
 Konfiguratsiya
 Konfiguratsiya server.properties va nashrga moslamalarni boshqaradi. Java ham spektakl rejimi bilan ta'minlanadi. Texnik qiymatlar va buyruqlar Minecraft kutgan shaklda saqlanadi.
@@ -12106,19 +12106,19 @@ Agar muammo davom etsa, keyingi o'zgarishlarni amalga oshirishdan oldin amalni, 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>O'ziga bag'ishlangan server GameUserSettings.ini yaratadi. Synix hosil qilingan faylni saqlab qoladi va ishga tushirish variantlari orqali taqdim etilgan server sozlamalarini boshqaradi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ushbu server versiyasi uchun moslashtirilgan Metamod:Source va SourceMod qurilmasini talab qiladi. Qo'shilgan .smx plaginlari fortressforever/addons/sourcemod/pluginsda ishlaydi; Qo'shma tarjimalar, o'yin ma'lumotlari va kengaytmalar hujjatlashtirilgan jildlarini saqlab qoladi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Aloqa sinovlari va o'yinchilar soni</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Server MODPACK-ni oʻrnatish yoki yangilash
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Server MODPACK-ni oʻrnatish yoki yangilash
 1. To'liq serverni qo'llab-quvvatlash va serverni to'xtatish. Synixdan normal Windows ruxsatnomalari bilan foydalaning.
 2. Avval paketning to'g'ri Minecraft versiyasini, yuklovchi va yuklovchi qurilishini o'rnating va qo'llash.
-3. Minecraft boshqaruv markazi → Mods &amp; Plugins-da Import Server Packni tanlang. Modrinth .mrpack yoki haqiqiy modlar / plaginlar va konfiguratsiya fayllarini o'z ichiga olgan to'liq server ZIP tanlang.
+3. Modlar va plaginlar → Import / yangilanish paketlari  ·  JAR / ZIP / MRPACK
 4. Opsional server modlari o'tkazib yuboriladi, agar "Include optional server mods" tanlanmagan bo'lsa. Faqat mijoz uchun ishlatiladigan Modrinth yozuvlari va mijozlarni o'zgartirishlar import qilinmaydi.
 5. Scan natijasini, metadatalarni tekshirishni, o'tkazib yuborilgan tarkibni va qo'shilishi, almashtirilishi yoki olib tashlanishi kerak bo'lgan har bir faylni ko'rib chiqing. Ilova va o'zgarishlar tegishli bo'lsa, faqat tasdiqlang.
 6. O'rnatilgandan so'ng qo'lda ishga tushiring, konsolni o'qing va moslashadigan mijoz aloqalarini sinab ko'ring.
 
-Import qiluvchi paketda taqdim etilgan ishga tushirish skriptlarini ishga tushirmaydi, olamlarni o'zgartirmaydi yoki server.properties root-ni qayta yozmaydi. Agar CurseForge mijoz eksportida faqat yuklab olish manifesti mavjud bo'lsa, muallifning to'liq server paketini yuklab oling. Xususiy yuklab olishlar, qo'llab-quvvatlanmagan xostlar yoki qo'llab-quvvatlanmagan yuklovchilarga muallifning qo'llab-quvvatlanadigan server fayllari kerak; Synix provayderlar cheklovlarini chetga surmaydi.
+Import qiluvchi paketda taqdim etilgan ishga tushirish skriptlarini ishga tushirmaydi, olamlarni o'zgartirmaydi yoki server.properties root-ni qayta yozmaydi. Agar CurseForge mijoz eksportida faqat yuklab olish manifesti mavjud bo'lsa, muallifning to'liq server paketini yuklab oling. Xususiy yuklab olishlar, qo'llab-quvvatlanmagan xostlar yoki qo'llab-quvvatlanmagan yuklovchilarga muallifning qo'llab-quvvatlanadigan server fayllari kerak; Synix provayderlar cheklovlarini chetga surmaydi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth yuklab olishlari hash-kontrollangan. Qo'llab-quvvatlanadigan JAR metadatalari JARni ishga tushirmasdan yuklovchi, faqat mijoz tarkibi, takrorlangan identifikatorlar va deklaratsiyalangan bog'liqliklar uchun tekshiriladi. Noma'lum metadotlar va murakkab versiyalar o'lchamlari qayta ko'rib chiqish kerak. To'g'ri skan qilish yoki aniqlangan ziddiyatlar yo'qligi modning xavfsiz yoki moslashuvchanligiga kafolat bermaydi. Yo'q bo'lgan bog'liqliklarni ovozsiz yuklab olish mumkin emas.
 
-Xuddi shu nomlangan paketni qayta import qilish ilgari boshqariladigan JAR-larni olib tashlashi mumkin, ammo faqat ushbu fayllar hali ham o'zlarining qayd etilgan hashlariga mos kelganda. Boshqaruvsiz JARlar va dunyo fayllari olib tashlanmaydi. Yangi paketda taqdim etilgan konfiguratsiya fayllar eski fayllarni almashtirishi mumkin; tasdiqlashdan oldin oldindan ko'rish ularni ko'rsatadi. Ushbu paketni yangilash paytida server-ZIP fayl nomini bir xil saqlang, shunda u xuddi shu paket sifatida tan olinadi.
+Qo'shimcha identifikatsiya  ·  1.0 → 1.1  ·  Oʻchirish mod-1.0.jar  ·  Qoʻshish mod-1.1.jar  ·  Qayta tiklanish oʻzgarishi → Oʻzgarishni bekor qilish / tiklash
 
 DUNYONNI boshqarish
 Tan olingan olamlarni ro'yxatga olish uchun Dunyolardan foydalaning. World ZIP-ni import qilish uchun bitta moslashuvchan nashrdagi dunyoni yangi nomlangan jildga nusxa olish; u mavjud dunyoni qayta yozmaydi yoki Java va Bedrock o'rtasida o'zgartirmaydi. Synix-ning darajali nomi va dunyo sozlamalarini birlashtirish uchun o'rnatilgan dunyoni tanlang va dunyoni faollashtiring. Keyingi boshlang'ichda tanlangan dunyo yuklanadi. Urug'ni o'zgartirish mavjud hudud emas, balki yangi dunyo yaratilishiga ta'sir qiladi.

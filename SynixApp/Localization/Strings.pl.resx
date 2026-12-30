@@ -2038,7 +2038,7 @@ Zamknięcie okna szczegółów lub monitora zasobów nie zatrzymuje gry. Użyj a
 2. Edytuj skrypt ustawień serwera, aby zdefiniować listy wyboru mapy, tickery i hasła.
 
 3. Oficjalna dokumentacja: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Wybierz edycję Minecraft przed wybraniem modów lub ustawień połączenia. Serwery Java i Bedrock są odrębnymi typami serwerów; Bedrock nie jest programem ładującym Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Wybierz edycję Minecraft przed wybraniem modów lub ustawień połączenia. Serwery Java i Bedrock są odrębnymi typami serwerów; Bedrock nie jest programem ładującym Java.
 
 Konfiguracja serwera
 1. Utwórz wpis Minecraft i wybierz pozycję Java lub Bedrock.
@@ -2050,14 +2050,14 @@ Konfiguracja serwera
 7. Zrób kopię zapasową świata roboczego przed dodaniem modów.
 
 Java i Bedrock
-Wybór Java obejmuje Vanilla, Fabric, Forge, NeoForge, Paper i Purpur, gdzie kompilacje są dostępne. Użyj selektorów wersji i kompilacji; Paper i Purpur używają wtyczek, podczas gdy Fabric, Forge i NeoForge używają pasujących modów. Synix pobiera wybrany środowisko wykonawcze od oficjalnego dostawcy.
+Wybór Java obejmuje Vanilla, Fabric / Quilt, Forge, NeoForge, Paper i Purpur, gdzie kompilacje są dostępne. Użyj selektorów wersji i kompilacji; Paper i Purpur używają wtyczek, podczas gdy Fabric / Quilt, Forge i NeoForge używają pasujących modów. Synix pobiera wybrany środowisko wykonawcze od oficjalnego dostawcy.
 
 Bedrock używa oficjalnego pakietu Bedrock Dedicated Server i nie używa Java.
 
 Dopasuj mods
 Wybierz ładowarkę wymaganą przez twoje mody. Dopasuj wersję Minecraft, program ładujący, zależności i wszelkie wymagania po stronie klienta.
 
-Pakiety Fabric, Forge, NeoForge i plugin-server nie są wymienne. Tworzenie folderu mods lub plugins nie powoduje instalacji wymaganego ładowacza lub frameworka serwera. Przeglądanie katalogu nie jest automatyczną instalacją modpack lub zależności.
+Pakiety Fabric / Quilt, Forge, NeoForge i plugin-server nie są wymienne. Tworzenie folderu mods lub plugins nie powoduje instalacji wymaganego ładowacza lub frameworka serwera. Przeglądanie katalogu nie jest automatyczną instalacją modpack lub zależności.
 
 KONFIGURACJA
 Konfiguruj zarządza server.properties i ustawienia specyficzne dla wersji. Java oferuje również tryb widzów. Wartości techniczne i polecenia zachowują oczekiwaną formę Minecraft.
@@ -2285,19 +2285,19 @@ Jeśli problem nadal występuje, zapisz akcję, dokładny błąd i krótki zreda
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serwer dedykowany tworzy GameUserSettings.ini. Synix zachowuje ten wygenerowany plik i zarządza ustawieniami serwera dostarczonymi za pośrednictwem opcji uruchamiania.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Wymaga zgodnej kompilacji Metamod:Source i SourceMod dla tej wersji serwera. Skompilowane wtyczki.smx trafiają do fortressforever/addons/sourcemod/plugins; tłumaczenia towarzyszące, dane gry i rozszerzenia zachowują swoje foldery dokumentacji.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testy połączeń i liczba graczy</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALACJA LUB AKTUALIZACJA SERWERA MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALACJA LUB AKTUALIZACJA SERWERA MODPACK
 1. Wykonaj kopię zapasową pełnego serwera i zatrzymaj serwer. Użyj Synix z normalnymi uprawnieniami Windows.
 2. Najpierw ustaw i zastosuj dokładną wersję pakietu Minecraft, program ładujący i kompilację programu ładującego.
-3. W Centrum sterowania Minecraft → Mods &amp; Plugins, wybierz Import Server Pack. Wybierz Modrinth.mrpack lub kompletny serwer ZIP zawierający rzeczywiste mody/pluginy i pliki konfiguracyjne.
+3. Mody i wtyczki → Importuj / aktualizuj paczkę  ·  JAR / ZIP / MRPACK
 4. Opcjonalne modyfikacje serwera są pomijane, chyba że zaznaczono Dołącz opcjonalne mody serwera. Wpisy klienta Modrinth i zastępowania klienta nie są importowane.
 5. Przejrzyj wynik skanowania, sprawdzanie metadanych, pominiętą zawartość i każdy plik, który ma zostać dodany, zastąpiony lub usunięty. Zatwierdź tylko wtedy, gdy źródło i zmiany są odpowiednie.
 6. Uruchom ręcznie po instalacji, odczytaj konsolę i przetestuj pasujące połączenie klienta.
 
-Importer nie uruchamia skryptów uruchamiających dostarczonych w pakiecie, nie zastępuje światów ani nie nadpisuje pliku root server.properties. Pobierz pełny pakiet serwera autora, jeśli eksport klienta CurseForge zawiera tylko manifest pobierania. Prywatne pobieranie, nieobsługiwane hosty lub nieobsługiwane ładowarki wymagają obsługiwanych plików serwera autora; Synix nie omija ograniczeń dostawcy.
+Importer nie uruchamia skryptów uruchamiających dostarczonych w pakiecie, nie zastępuje światów ani nie nadpisuje pliku root server.properties. Pobierz pełny pakiet serwera autora, jeśli eksport klienta CurseForge zawiera tylko manifest pobierania. Prywatne pobieranie, nieobsługiwane hosty lub nieobsługiwane ładowarki wymagają obsługiwanych plików serwera autora; Synix nie omija ograniczeń dostawcy.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth pobrania są hash-sprawdzone. Obsługiwane metadane JAR są sprawdzane pod kątem ładowacza, zawartości tylko klienta, zduplikowanych identyfikatorów i zadeklarowanych zależności bez uruchamiania JAR. Nieznane metadane i złożone zakresy wersji wymagają przeglądu. Czyste skanowanie lub brak zidentyfikowanych konfliktów nie gwarantuje, że mod jest bezpieczny lub kompatybilny. Brakujące zależności nie są cicho pobierane.
 
-Ponowne zaimportowanie pakietu o tej samej nazwie może usunąć wcześniej zarządzane pliki JAR, które nie są już obecne, ale tylko wtedy, gdy te pliki nadal pasują do ich zapisanych skrótów. Niezarządzane pliki JAR i pliki świata nie są usuwane. Pliki konfiguracyjne dostarczone przez nowy pakiet mogą zastąpić starsze; podgląd pokazuje je przed potwierdzeniem. Zachowaj tę samą nazwę pliku server-ZIP podczas aktualizacji tego pakietu, aby był rozpoznawany jako ten sam pakiet.
+ID dodatku  ·  1.0 → 1.1  ·  Usuń mod-1.0.jar  ·  Dodaj mod-1.1.jar  ·  Cofanie zmian → Cofnij / odzyskaj zmianę
 
 Zarządzanie światem
 Użyj Worlds, aby wyświetlić listę rozpoznanych światów. Importowanie świata ZIP kopiuje jeden pasujący świat edycji do nowego nazwanego folderu; nie zastępuje istniejącego świata ani nie konwertuje między Java a Bedrock. Wybierz zainstalowany świat i aktywuj świat, aby zmienić nazwę poziomu i ustawienie świata Synix razem. Następny start wczytuje wybrany świat. Zmiana nasiona wpływa na wytworzenie nowego świata, a nie istniejącego terenu.
@@ -5764,7 +5764,7 @@ Gracze: {4} • Port gry: {5} • Zapytanie / IPv6 port: {6}
 World: {7}
 Nazwa reklamowana / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft pakiet serwera (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importować ten pakiet zaufanego serwera? Pakiet Modrinth może pobierać odwołane pliki z zatwierdzonych źródeł HTTPS. Modyfikacje i skrypty gry uruchamiają kod wewnątrz serwera gry. Układ, hash, kompatybilność i dostępne kontrole antywirusowe nie są gwarancją bezpieczeństwa. Przejrzyj wszystkie zmiany przed ich zastosowaniem.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importować ten pakiet zaufanego serwera? Pakiet Modrinth / CurseForge może pobierać odwołane pliki z zatwierdzonych źródeł HTTPS. Modyfikacje i skrypty gry uruchamiają kod wewnątrz serwera gry. Układ, hash, kompatybilność i dostępne kontrole antywirusowe nie są gwarancją bezpieczeństwa. Przejrzyj wszystkie zmiany przed ich zastosowaniem.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Odśwież, aby wyświetlić nazwy online i zapisane listy dostępu. Wybierz lub wpisz nazwę gracza, a następnie przejrzyj akcję. Polecenia wymagają uruchomionego serwera i połączenia z konsolą. Bedrock nie obsługuje poleceń banowania Java.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Przegląd przed zastosowaniem: {0} nowy • {1} zastąpiony • {2} usunięty. Poprzednie pliki są zachowywane do odzyskiwania. Nie uruchomiono żadnego serwera.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Gotowe. Żaden serwer nie jest uruchamiany automatycznie.</value></data>

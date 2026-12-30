@@ -2059,7 +2059,7 @@ Synix 发送 server.GenerateAPIToken,读取完整的新输出,验证本地 API,�
 2. 编辑服务器设置脚本以定义映射选择列表、标记和密码。
 
 3. 正式文件：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
 
 设置服务器
 1. 创建 Minecraft 条目,然后选择 Java 或 Bedrock。
@@ -2071,14 +2071,14 @@ Synix 发送 server.GenerateAPIToken,读取完整的新输出,验证本地 API,�
 7. 在添加模组之前备份工作世界。
 
 爪哇和贝德罗克
-Java 选项包括 Vanilla、Fabric、Forge、NeoForge、Paper 和 Purpur(可用构建 ) 。 使用版本和构建选择器;Paper 和 Purpur 使用插件,而 Fabric、Forge 和 NeoForge 使用其匹配的模组。 Synix 从其官方提供商下载选定的运行时。
+Java 选项包括 Vanilla、Fabric / Quilt、Forge、NeoForge、Paper 和 Purpur(可用构建 ) 。 使用版本和构建选择器;Paper 和 Purpur 使用插件,而 Fabric / Quilt、Forge 和 NeoForge 使用其匹配的模组。 Synix 从其官方提供商下载选定的运行时。
 
 Bedrock 使用官方 Bedrock 专用服务器包,而不使用 Java。
 
 匹配模块
 选择您的模组所需的加载器。 匹配 Minecraft 版本、加载程序、依赖项和任何客户端要求。
 
-Fabric、Forge、NeoForge 和 plugin-server 包不能互换。 创建 mods 或插件文件夹不会安装所需的加载程序或服务器框架。 浏览目录不是自动modpack或依赖安装。
+Fabric / Quilt、Forge、NeoForge 和 plugin-server 包不能互换。 创建 mods 或插件文件夹不会安装所需的加载程序或服务器框架。 浏览目录不是自动modpack或依赖安装。
 
 配置
 配置 管理 server.properties 和版本特定设置。 Java 还提供观众模式。 技术值和命令保持形式Minecraft期望。
@@ -2306,19 +2306,19 @@ Synix 验证本地端点属于所选服务器,并对其证书进行绑定。 不
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>专用服务器创建 GameUserSettings.ini。 Synix 保留生成的文件并管理通过启动选项提供的服务器设置。</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>对于此服务器版本,需要兼容的 Metamod:Source 和 SourceMod 构建。 编译后的.smx 插件放在 fortressforever/addons/sourcemod/plugins 中;伴随的翻译、游戏数据和扩展保留其文档文件夹。</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>连接测试和玩家计数</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>安装或更新服务器 MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>安装或更新服务器 MODPACK
 1. 制作全服务器备份并停止服务器。 使用 Synix 与正常的 Windows 权限。
 2. 首先设置并应用包的准确版本 Minecraft、加载程序和加载程序构建。
-3. 在 Minecraft 控制中心 → 模组和插件 中,选择导入服务器包。 选择 Modrinth.mrpack 或包含实际 mods/plugins 和配置文件的完整服务器 ZIP。
+3. 模组与插件 → 导入 / 更新整合包  ·  JAR / ZIP / MRPACK
 4. 除非选择 包括可选的服务器模组,否则可选服务器模组将被跳过。 仅客户端 Modrinth 条目和客户端覆盖不会导入。
 5. 查看扫描结果、元数据检查、跳过的内容以及要添加、替换或删除的每个文件。 只有当源代码和更改是合适的时候才确认。
 6. 安装后手动启动,读取控制台,并测试匹配的客户端连接。
 
-导入程序不会运行包提供的启动脚本、替换世界或覆盖 root server.properties。 如果 CurseForge 客户端导出仅包含下载清单,则下载作者的完整服务器包。 私有下载、不受支持的主机或不受支持的加载程序需要作者支持的服务器文件;Synix 不会绕过提供商限制。
+导入程序不会运行包提供的启动脚本、替换世界或覆盖 root server.properties。 如果 CurseForge 客户端导出仅包含下载清单,则下载作者的完整服务器包。 私有下载、不受支持的主机或不受支持的加载程序需要作者支持的服务器文件;Synix 不会绕过提供商限制。  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth 下载是哈希检查。 在不运行 JAR 的情况下检查 JAR 元数据是否包含加载程序、仅客户端内容、重复 ID 和声明的依赖项。 未知元数据和复杂的版本范围需要审查。 干净的扫描或没有发现冲突并不能保证模组是安全或兼容的。 缺失的依赖项不会默认下载。
 
-重新导入相同名称的包可以删除其先前管理的不再存在的 JAR,但仅限这些文件仍然与其记录的哈希值匹配的情况。 未管理的 JAR 和世界文件不会被删除。 新包提供的配置文件可以替换旧文件;预览在您确认之前显示这些文件。 更新该包时,保留相同的 server-ZIP 文件名,以便将其识别为相同的包。
+扩展 ID  ·  1.0 → 1.1  ·  移除 mod-1.0.jar  ·  添加 mod-1.1.jar  ·  更改恢复 → 撤销 / 恢复更改
 
 世界管理
 使用 Worlds 列出已识别的世界。 导入世界 ZIP 将一个匹配版本的世界复制到新命名的文件夹中;它不会覆盖现有世界,也不会在世界 Java 和 Bedrock 之间进行转换。 选择一个已安装的世界并激活世界来改变水平名称和Synix的世界设置一起。 下次启动时会加载选定的世界。 改变种子影响新世界的生成,而不是现有地形。
@@ -5764,7 +5764,7 @@ Java: {2} • RAM 限制： {3} GB 英镑
 世界：{7}
 广告名称/MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft 服务器包 (; ) 文件格式 (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>导入此受信任服务器包? Modrinth 包可以从经批准的 HTTPS 源下载引用的文件。 模组和游戏脚本在游戏服务器内运行代码。 布局、散列、兼容性和可用的防病毒检查并非安全保证。 应用之前,请检查所有更改。</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>导入此受信任服务器包? Modrinth / CurseForge 包可以从经批准的 HTTPS 源下载引用的文件。 模组和游戏脚本在游戏服务器内运行代码。 布局、散列、兼容性和可用的防病毒检查并非安全保证。 应用之前,请检查所有更改。</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>刷新以查看在线名称和保存的访问列表。 选择或键入玩家名称,然后查看操作。 命令需要运行的服务器和正常工作的控制台连接。 Bedrock 不支持 Java 禁用命令。</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>申请前审查: {0} 新 • {1} 替换 • {2} 删除。 以前的文件保留用于恢复。 没有服务器启动。</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>准备 没有服务器会自动启动。</value></data>

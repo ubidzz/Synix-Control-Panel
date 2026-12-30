@@ -11256,7 +11256,7 @@ Baxımdan əvvəl yeniləmə: {5}</value>
     <value>Seçili dünya bir sonrakı başlanğıcda istifadə edilsinmi? Hazırkı dünya diskdə qalır. Yalnız bu serverin edisiyası, versiyası və modları ilə uyğunlaşan bir dünya seçin.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Bu etibarlı server paketini idxal etmək? Modrinth paketi təsdiqlənmiş HTTPS mənbələrindən istinad edilmiş faylları yükləyə bilər. Modlar və oyun skriptləri oyun serverinin içərisində kod çalışır. Lay-out, hash, uyğunluq və mövcud antivirus yoxlamaları təhlükəsizliyin zəmanəti deyil. Onları tətbiq etməzdən əvvəl bütün dəyişiklikləri nəzərdən keçirin.</value>
+    <value>Bu etibarlı server paketini idxal etmək? Modrinth / CurseForge paketi təsdiqlənmiş HTTPS mənbələrindən istinad edilmiş faylları yükləyə bilər. Modlar və oyun skriptləri oyun serverinin içərisində kod çalışır. Lay-out, hash, uyğunluq və mövcud antivirus yoxlamaları təhlükəsizliyin zəmanəti deyil. Onları tətbiq etməzdən əvvəl bütün dəyişiklikləri nəzərdən keçirin.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Çeklər mod kodunu yükləmədən metadata oxumuşdur. Kompleksi versiya aralıqları, şərti asılılıqlar və bəzi qruplaşdırılmış/mənəvi metadatalar əl ilə yoxlanılmalıdır. Bu yoxlamalar zərərli proqramların uyğunluğunu və ya olmamasını təmin etmir.</value>
@@ -11859,7 +11859,7 @@ Bu serverin CPU və yaddaş keçmişini yoxlamaq üçün resurs monitorunu istif
 2. Xəritə seçmə siyahıları, tickers və şifrələri təsvir etmək üçün server qurğuları skriptini redaktə et.
 
 3. Rəsmi sənədlər: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Modlar və ya bağlantı qurğularını seçmədən əvvəl Minecraft versiyasıni seçin. Java və Bedrock fərqli server növləridir; Bedrock Java yükləyicisi deyil.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Modlar və ya bağlantı qurğularını seçmədən əvvəl Minecraft versiyasıni seçin. Java və Bedrock fərqli server növləridir; Bedrock Java yükləyicisi deyil.
 
 Serveri qur
 1_Yarat Minecraft daxil et və seç Java ya da Bedrock.
@@ -11871,14 +11871,14 @@ Serveri qur
 7. Modları əlavə etməzdən əvvəl iş dünyasını ehtiyat nüsxə et.
 
 Java və Bedrock
-Java seçimləri Vanilla, Fabric, Forge, NeoForge, Paper və Purpur daxildir. Versiya və qurğu seçicilərini istifadə edin; Paper və Purpur əlavələr istifadə edir, Fabric, Forge və NeoForge isə uyğun modları istifadə edir. Synix seçilmiş iş vaxtını öz rəsmi təminatçısından yükləyir.
+Java seçimləri Vanilla, Fabric / Quilt, Forge, NeoForge, Paper və Purpur daxildir. Versiya və qurğu seçicilərini istifadə edin; Paper və Purpur əlavələr istifadə edir, Fabric / Quilt, Forge və NeoForge isə uyğun modları istifadə edir. Synix seçilmiş iş vaxtını öz rəsmi təminatçısından yükləyir.
 
 Bedrock rəsmi istifadə edir Bedrock Özəl Server paketi və istifadə etmir Java.
 
 MOD-ları uyğunlaşdır
 Modların tələb etdiyi yükləyicini seçin. Minecraft versiyası, yükləyici, asılılıqlar və hər hansı müştəri tərəf tələblərinə uyğun gəlsin.
 
-Fabric, Forge, NeoForge və plugin-server paketləri bir-biri ilə əvəz oluna bilməz. mods ya da plugins qovluğunu yaratmaq lazımi yükləyicini və ya server quruluşunu quraşdırmır. Kataloqu Gəzmək avtomat modpack və ya asılılıq quraşdırmasıdır.
+Fabric / Quilt, Forge, NeoForge və plugin-server paketləri bir-biri ilə əvəz oluna bilməz. mods ya da plugins qovluğunu yaratmaq lazımi yükləyicini və ya server quruluşunu quraşdırmır. Kataloqu Gəzmək avtomat modpack və ya asılılıq quraşdırmasıdır.
 
 Quraşdır
 Quraşdırma server.properties və buraxılış xüsusiyyətli qurğuları idarə edir. Java həmçinin Gözləyici modunu təklif edir. Texniki dəyərlər və əmrlər Minecraft'nin gözlədiyi formayı saxlayır.
@@ -12106,19 +12106,19 @@ Profilin imkanlarını və hazırkı vəziyyətini yoxlayın. Bəzi seçimlər o
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Müəyyən edilmiş server GameUserSettings.ini yaradır. Synix yaradılmış faylları qoruyur və başlanğıc seçimləri vasitəsilə server qurğularını idarə edir.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bu server versiyası üçün uyğun Metamod:Source və SourceMod quruluşunu tələb edir. Yüklənmiş .smx plaginləri fortressforever/addons/sourcemod/plugins daxil edilir. Əlavə edilmiş tərcümələr, oyun məlumatları və uzantılar sənədləşdirilmiş qovluqlarını saxlayır.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Bağlantı testi və oyunçu sayı</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SERVER MODPACK-ı quraşdır və ya yenilə
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SERVER MODPACK-ı quraşdır və ya yenilə
 1. Bütün serverin ehtiyat nüsxə nüsxəsini yarat və serveri dayandır. Synix-ni normal Windows icazələri ilə istifadə et.
 2. Əvvəlcə paketin tam Minecraft versiyası, yükləyicisi və yükləyici quruluşunu təyin edib tətbiq et.
-3. Minecraft İdarəetmə Mərkəzi → Modlar və Əlavələr bölməsində, Server Paketini İxrac et seçin. Modrinth.mrpack ya da real modlar/əlavələr və konfiqurasiya faylları olan tam server ZIP seçin.
+3. Modlar və əlavələr → Paketi idxal et / yenilə  ·  JAR / ZIP / MRPACK
 4. Seçici server modları daxil et seçilmədikcə seçici server modları keçilir. Yalnız müştəri Modrinth daxilolmaları və müştəri üstələmələri idxal edilmir.
 5. İzləmə nəticəsini, metadata yoxlamalarını, keçilmiş məzmunu və əlavə ediləcək, əvəz ediləcək ya da sililəcək hər bir faylını nəzərdən keçirin. Yalnız mənbə və dəyişikliklər uyğun olduqda təsdiqləyin.
 6. Quraşdırmadan sonra əllə başlat, konsolu oxu və uyğun müştəri bağlantısını yoxla.
 
-İdxalçı paketlə təmin edilmiş başlanğıc skriptini işlətmir, dünyaları əvəz etmir və ya kök server.properties-ni üstə yazır. Əgər CurseForge müştəri ixracı yalnız bir yükləmə manifesti varsa müəllifin tam server paketini yüklə. Özəl yükləmələr, dəstəklənməyən qovşaqlar və ya dəstəklənməyən yükləyicilər müəllifin dəstəklənən server fayllarına ehtiyac duyur; Synix provayder məhdudiyyətlərini keçmir.
+İdxalçı paketlə təmin edilmiş başlanğıc skriptini işlətmir, dünyaları əvəz etmir və ya kök server.properties-ni üstə yazır. Əgər CurseForge müştəri ixracı yalnız bir yükləmə manifesti varsa müəllifin tam server paketini yüklə. Özəl yükləmələr, dəstəklənməyən qovşaqlar və ya dəstəklənməyən yükləyicilər müəllifin dəstəklənən server fayllarına ehtiyac duyur; Synix provayder məhdudiyyətlərini keçmir.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth yükləmələri hash-əzbərlənir. Dəstəklənən JAR metamə'lumatları yükləyici, yalnız müştəri məzmunu, təkrarlanmış ID'lər və JAR'ı işlətmədən elan edilmiş asılılıqlar üçün yoxlanılır. Namə'lum metamə'lumatlar və mürəkkəb versiya diapazonları yenidən baxılmasını tələb edir. Təmiz bir yoxlama və ya qarşıdurmaların aşkar edilməməsi mod'un təhlükəsiz və uyğun olduğunu təmin etmir. Eksik asılılıqlar səssizcə yüklənmir.
 
-Aynı adı olan paketi yenidən idxal etmək onun əvvəlcə idarə olunan və artıq mövcud olmayan JAR'larını çıxara bilər, lakin yalnız bu fayllar onların qeyd edilmiş hash'larına uyğun olduqda. İdarə edilməmiş JAR'lar və dünya faylları çıxarılmayacaq. Yeni paketin təqdim etdiyi konfiqurasiya faylları köhnələrini əvəz edə bilər; önizləmə onları təsdiq etməzdən əvvəl göstərir. Paketi yenilədikdə eyni server-ZIP fayl adını saxlayın ki, eyni paket kimi tanına bilsin.
+Əlavə ID  ·  1.0 → 1.1  ·  _Sil mod-1.0.jar  ·  Əlavə Et mod-1.1.jar  ·  _Dəyiş → Dəyişməni geri al / bərpa et
 
 İdarəetmə
 Tanınmış dünyaları siyahıya almaq üçün Dünyaları istifadə et. Dünyanı ZIP-ə daxil et yeni adlı qovluğa uyğun bir dünya nüsxəsini köçür; mövcud dünyanın üstünə yazmaz və ya Java ilə Bedrock arasında çevirmir. Qurulmuş bir dünya seçin və səviyyə adı və Synix'nin dünya qurğularını dəyişmək üçün Dünyanı Aktivləşdir. Sonrakı başlanğıc seçilmiş dünya yüklənir. Toxumun dəyişdirilməsi mövcud olmayan torpaqların deyil, yeni dünyanın yaradılmasına təsir edir.

@@ -11256,7 +11256,7 @@ Diweddariad cyn cynnal a chadw: {5}</value>
     <value>Defnyddiwch y byd a ddewiswyd ar y dechrau nesaf? Mae'r byd presennol yn aros ar y disc. Dim ond dewis y byd sy'n cyd-fynd â chyhoeddiad, fersiwn, a modiadau'r gweinydd hwn.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importio'r pecyn gweinydd ymddiriedol hwn? Gall pecyn Modrinth lawrlwytho ffeiliau cyfeirio o ffynonellau HTTPS a gymeradwywyd. Mods a sgriptiau gêm rhedeg cod o fewn y gweinydd gêm. Nid yw dyluniad, hash, cydnawsedd, a gwirio antivirus sydd ar gael yn sicrwydd diogelwch. Adolygu'r holl newidiadau cyn eu defnyddio.</value>
+    <value>Importio'r pecyn gweinydd ymddiriedol hwn? Gall pecyn Modrinth / CurseForge lawrlwytho ffeiliau cyfeirio o ffynonellau HTTPS a gymeradwywyd. Mods a sgriptiau gêm rhedeg cod o fewn y gweinydd gêm. Nid yw dyluniad, hash, cydnawsedd, a gwirio antivirus sydd ar gael yn sicrwydd diogelwch. Adolygu'r holl newidiadau cyn eu defnyddio.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Mae gwerthiadau'n darllen metadata heb ladd cod mod. Mae arolygon fersiynau cymhleth, cyfyngiadau amodol, a rhai metadata wedi'i bwnc/gwydded yn gofyn am adolygiad llaw. Nid yw'r profiadau hyn yn sicrhau cydnawsedd neu absenoldeb malware.</value>
@@ -11859,7 +11859,7 @@ Nid yw cau ffenestr manylion neu monitro adnoddau yn atal y gêm. Defnyddiwch we
 2. Edrychwch ar y sgripti lleoliadau gweinyddwr i ddiffinio rhestr dewis map, tickers, a cyfrinachau.
 
 3. Documentiaeth swyddogol: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
 
 Ffurfweddu' r Gweinydd
 1. Creu mynediad Minecraft a dewis Java neu Bedrock.
@@ -11871,14 +11871,14 @@ Ffurfweddu' r Gweinydd
 7. Cefnogi'r byd gwaith cyn ychwanegu modiadau.
 
 Java a Bedrock
-Mae dewis Java yn cynnwys Vanilla, Fabric, Forge, NeoForge, Paper, a Purpur lle mae adeiladu ar gael. Defnyddiwch y fersiwn a adeiladu dewiswyr; Mae Paper a Purpur yn defnyddio plugins, tra bod Fabric, Forge, a NeoForge yn defnyddio eu modws cyfateb. Mae Synix yn lawrlwytho'r amser rhedeg a ddewiswyd gan ei ddarparwr swyddogol.
+Mae dewis Java yn cynnwys Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, a Purpur lle mae adeiladu ar gael. Defnyddiwch y fersiwn a adeiladu dewiswyr; Mae Paper a Purpur yn defnyddio plugins, tra bod Fabric / Quilt, Forge, a NeoForge yn defnyddio eu modws cyfateb. Mae Synix yn lawrlwytho'r amser rhedeg a ddewiswyd gan ei ddarparwr swyddogol.
 
 Mae Bedrock yn defnyddio'r pecyn Gweinydd Dedicated Bedrock swyddogol ac nid yw'n defnyddio Java.
 
 Cydweddu'r Modiwlau
 Dewiswch y llwytho sydd ei hangen ar gyfer eich mods. Mae'n cyd-fynd â'r fersiwn Minecraft, llwythowr, dibynnuoedd, a unrhyw gofynion ochr y cleient.
 
-Nid yw pecynnau Fabric, Forge, NeoForge, a'r gweinydd plugin yn cael eu trafod. Nid yw creu ffolder mods neu plugins yn gosod y fframwaith llwytho neu gweinydd sydd ei hangen. Nid yw Browse Catalog yn gosod modpack neu ddibyniaeth awtomatig.
+Nid yw pecynnau Fabric / Quilt, Forge, NeoForge, a'r gweinydd plugin yn cael eu trafod. Nid yw creu ffolder mods neu plugins yn gosod y fframwaith llwytho neu gweinydd sydd ei hangen. Nid yw Browse Catalog yn gosod modpack neu ddibyniaeth awtomatig.
 
 Ffurfweddiad
 Configure yn rheoli server.properties a gosodiadau penodol i'r etholiad. Mae Java hefyd yn cynnig modd Spectator. Mae gwerthoedd a gorchmynion technegol yn cadw'r ffurf y mae Minecraft yn disgwyl.
@@ -12106,19 +12106,19 @@ Os mae'r broblem yn parhau, cofrestrwch y weithred, y gwall cywir, a thystiolaet
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Mae'r gweinydd ymroddedig yn creu GameUserSettings.ini. Mae Synix yn cadw'r ffeil a gynhyrchwyd ac yn rheoli lleoliadau'r gweinyddwr a ddarperir trwy opsiynau lansio.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Mae'n gofyn am adeiladu Metamod:Source a SourceMod cyfateb i'r fersiwn gweinydd hwn. Mae plugins .smx wedi'u compile yn mynd i mewn i fortressforever/addons/sourcemod/plugins; Mae'r cyfieithiadau, y data gamedata a'r estyniadau sy'n ei ddogfen yn cadw eu dosbarthiadau dogfenol.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Arbrofion Cysylltiad a Cyfrifo Chwaraewyr</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Gosod neu ddiweddaru modpack gweinydd
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Gosod neu ddiweddaru modpack gweinydd
 1. Gwnewch bac-up llawn gweinydd ac atal y gweinydd. Defnyddiwch Synix gyda chyfarwyddedau Windows arferol.
 2. gosod a chymhwyso fersiwn cywir Minecraft y pecyn, llwytho, a llwytho adeiladu cyntaf.
-3. Yn Ganolfan Rheoli Minecraft → Mods &amp; Plugins, dewiswch Pack Gwasanaeth Import. Dewiswch Modrinth .mrpack neu gweinydd ZIP llawn sy'n cynnwys modws/plugins gwirioneddol a ffeiliau addasu.
+3. Modiwlau ac Ategion → Mewnforio / diweddaru pecyn  ·  JAR / ZIP / MRPACK
 4. Mae modiadau gweinydd dewisol yn cael eu hysgrifennu oni bai'r opsiwn Modiau gweinydd dewisol yn cael ei ddewis. Ni ddylfir y cofnodion a'r gwrthwynebydd Modrinth ar gyfer cleient yn unig.
 5. Edrychwch ar ganlyniad y sgrinio, archwiliadau metadata, cynnwys a gafodd ei golli, a phob ffeil i'w ychwanegu, ei ddisodli, neu'i dynnu. Gwnewch yn siŵr mai'r ffynhonnell a'r newidiadau sy'n briodol yw hyn.
 6. Dechrau llaw ar ôl gosod, darllen y console, a profi cysylltiad cleient cyfatebol.
 
-Nid yw'r allforwr yn rhedeg sgriptiau lansio sy'n cael ei ddarparu ar y pecyn, yn adlewyrchu bydiau, neu'n ysgrifennu dros y gwreidd server.properties. I lawrlwytho pecyn gweinydd llawn yr awdur os yw allforiwr cleient CurseForge yn cynnwys dim ond manifest lawrlwytho. Mae'n rhaid i lawrlwythiadau preifat, cynnal nad yw'n cael eu cefnogi, neu laddwyr nad yw'n cael eu cefnogi gael ffeiliau gweinyddwr a gymorthir gan yr awdur; Nid yw Synix yn mynd i'r afael â chyfyngiadau'r darparwr.
+Nid yw'r allforwr yn rhedeg sgriptiau lansio sy'n cael ei ddarparu ar y pecyn, yn adlewyrchu bydiau, neu'n ysgrifennu dros y gwreidd server.properties. I lawrlwytho pecyn gweinydd llawn yr awdur os yw allforiwr cleient CurseForge yn cynnwys dim ond manifest lawrlwytho. Mae'n rhaid i lawrlwythiadau preifat, cynnal nad yw'n cael eu cefnogi, neu laddwyr nad yw'n cael eu cefnogi gael ffeiliau gweinyddwr a gymorthir gan yr awdur; Nid yw Synix yn mynd i'r afael â chyfyngiadau'r darparwr.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Mae lawrlwythiadau Modrinth yn cael eu gwirio gan hash. Mae metadata JAR a gymerir yn cael ei archwilio ar gyfer llwytho, cynnwys cleient yn unig, IDiau duplegedig, ac annibyniaeth a ddatganwyd heb gychwyn y JAR. Mae angen adolygu metadata a chanolfannau fersiynau cymhleth. Nid yw sganio glan neu diffyg a gafodd eu hadnabod yn sicrhau bod mod yn ddiogel na'n gydnaws. Nid yw dibynnu'r rhai sy'n colli yn cael eu lawrlwytho'n dawel.
 
-Gall dychwelyd y pecyn yr un enw gael ei ddileu ei JARs rheoli yn flaenorol nad ydynt bellach yn bresennol, ond dim ond pan fydd y ffeiliau hynny'n cyd-fynd â'u hashes cofnodi. Nid yw JARs a ffeiliau byd nad ydynt wedi'u rheoli yn cael eu dileu. Gall ffeiliau ffurfweddu a ddarperir gan y pecyn newydd gymryd lle rhai hen; Mae'r rhagolwg yn eu dangos cyn i chi gadarnhau. Cadwch yr un enw ffeil gweinydd-ZIP wrth ddiweddaru'r pecyn hwnnw fel y bydd yn cael ei adnabod fel yr un pecyn.
+ID ychwanegiad  ·  1.0 → 1.1  ·  &amp; Gwaredu mod-1.0.jar  ·  &amp; Ychwanegu mod-1.1.jar  ·  Newid adfer → Dadwneud / adfer newid
 
 Rheoli Byd- eang
 Defnyddiwch y Bydiau i restr y bydiau cydnabyddedig. Importh y byd ZIP copiwch un o'r ffigurau cyfateb y byd i ffolder newydd enwog; nid yw'n drosaru byd presennol neu'n troi rhwng Java a Bedrock. Dewiswch fyd wedi'i osod a Gweithredu Byd i newid enw lefel a lleoliad byd Synix gyda'i gilydd. Mae'r dechrau nesaf yn llwytho'r byd a ddewiswyd. Mae newid y sib yn effeithio ar genedigaeth byd newydd, nid tirfa presennol.

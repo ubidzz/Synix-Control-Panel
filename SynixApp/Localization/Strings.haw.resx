@@ -11256,7 +11256,7 @@ Hoʻohou ma mua o ka mālama: {5}</value>
     <value>E hoʻohana i ka honua i koho ʻia ma ka hoʻomaka hou? E noho ana ka honua nei ma ka diski. E koho wale i kahi honua e hoʻopilikia ana i kēia lawelawe'ōpala, mana a me nā mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>E hoʻouna i kēia pūʻulu lawelawe i manaʻoʻia? Hiki i kahi pahu Modrinth ke hoʻoiho i nā faila i hōʻike ʻia mai nā kumu HTTPS i hoʻokō ʻia. ʻO nā mods a me nā scripts pāʻani e hoʻokō i ka kānāwai i loko o ka mea lawelawe pāʻani. ʻAʻole ka hōʻoia palekana o ka hoʻolālā, ka hash, ke kūlike, a me nā hōʻike antivirus i loaʻa. Hōʻike i nā hoʻololi āpau ma mua o ka hoʻohana ʻana iā lākou.</value>
+    <value>E hoʻouna i kēia pūʻulu lawelawe i manaʻoʻia? Hiki i kahi pahu Modrinth / CurseForge ke hoʻoiho i nā faila i hōʻike ʻia mai nā kumu HTTPS i hoʻokō ʻia. ʻO nā mods a me nā scripts pāʻani e hoʻokō i ka kānāwai i loko o ka mea lawelawe pāʻani. ʻAʻole ka hōʻoia palekana o ka hoʻolālā, ka hash, ke kūlike, a me nā hōʻike antivirus i loaʻa. Hōʻike i nā hoʻololi āpau ma mua o ka hoʻohana ʻana iā lākou.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>E nānā i ka metadata heluhelu me ka ʻole o ka hoʻouka ʻana i ke kānāwai mod. Nā wahi o ka mana maʻalahi, nā mea e pili ana i nā kūlana, a me kekahi mau metadata bundled / legacy e pono ai ka nānā lima. ʻAʻole hōʻoia kēia mau hōʻike i ka hoʻopilikia a i ʻole ka ʻole o nā mea hoʻopunipuni.</value>
@@ -11859,7 +11859,7 @@ E hoʻohana i ka mea nānā waiwai e nānā i ka CPU a me ka moʻomanaʻo o ka m
 2. Hoʻoponopono i ka'ōlelo huna hoʻonohonoho lawelawe e hoʻoholo i nā papa inoa koho papa, tickers, a me nā hua'ōlelo.
 
 3. Hoʻolaha Hoʻolaha: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>E koho i ka mana Minecraft ma mua o ka koho ʻana i nā hoʻonohonoho mods a i ʻole pili. ʻO Java a me Bedrock he mau ʻano lawelawe ʻokoʻa; Bedrock ʻaʻole he loader Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>E koho i ka mana Minecraft ma mua o ka koho ʻana i nā hoʻonohonoho mods a i ʻole pili. ʻO Java a me Bedrock he mau ʻano lawelawe ʻokoʻa; Bedrock ʻaʻole he loader Java.
 
 Hoʻonohonoho i ka mea lawelawe
 1. E hana i kahi Minecraft hoʻokomo a koho Java a Bedrock.
@@ -11871,14 +11871,14 @@ Hoʻonohonoho i ka mea lawelawe
 7. Hoʻoili i ka honua hana ma mua o ka hoʻohui 'ana i nā mods.
 
 Java a me Bedrock
-Java nā koho e like me Vanilla, Fabric, Forge, NeoForge, Papera me Purpur kahi i loaʻa ai nā hana. E hoʻohana i ka mana a me nā koho hana; Paper a Purpur e hoʻohana i nā plugina, akā Fabric, Forgea me NeoForge e hoʻohana i ko lākou mau mods hoʻohālikelike. Hoʻoiho ʻo Synix i ka manawa hoʻouka i koho ʻia mai kona mea hāʻawi ʻo ka ʻoihana.
+Java nā koho e like me Vanilla, Fabric / Quilt, Forge, NeoForge, Papera me Purpur kahi i loaʻa ai nā hana. E hoʻohana i ka mana a me nā koho hana; Paper a Purpur e hoʻohana i nā plugina, akā Fabric / Quilt, Forgea me NeoForge e hoʻohana i ko lākou mau mods hoʻohālikelike. Hoʻoiho ʻo Synix i ka manawa hoʻouka i koho ʻia mai kona mea hāʻawi ʻo ka ʻoihana.
 
 Hoʻohana ʻo Bedrock i ka pahu lawelawe Bedrock Dedicated Server a ʻaʻole hoʻohana i ka Java.
 
 E ho'āʻo i ka mods
 E koho i ka mea hoʻouka e pono ai kāu mau mods. E hoʻokō i ka mana Minecraft, loader, dependencies, a me kekahi mau koi client-side.
 
-Fabric, Forge, NeoForge, a me nā pahu plugin-server ʻaʻole hiki ke hoʻololi. ʻAʻole e hoʻouka ka hana ʻana i kahi pūnāwai mods a i ʻole plugina i ka mea hoʻouka pono a i ʻole ka framework server. ʻAʻole ka modpack a i ʻole ka hoʻonohonoho ʻana o ka hoʻopilikino ʻana i ka Browse Catalog.
+Fabric / Quilt, Forge, NeoForge, a me nā pahu plugin-server ʻaʻole hiki ke hoʻololi. ʻAʻole e hoʻouka ka hana ʻana i kahi pūnāwai mods a i ʻole plugina i ka mea hoʻouka pono a i ʻole ka framework server. ʻAʻole ka modpack a i ʻole ka hoʻonohonoho ʻana o ka hoʻopilikino ʻana i ka Browse Catalog.
 
 Hoʻonohonoho
 Manaʻo ka hoʻonohonoho i nā hoʻonohonoho server.properties a me nā hōʻike-hoʻokahi. Java hāʻawi pū i ka mode Spectator. Nā kumukūʻai a me nā kānāwai ʻenehana e mālama i ka ʻano Minecraft i manaʻo ʻia.
@@ -12106,19 +12106,19 @@ Inā paʻa ka pilikia, kālele i ka hana, ka hewa pono, a me kahi hōʻike hōʻ
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Hoʻokumu ʻia ka lawelawe lawelawe GameUserSettings.ini. Synix mālama i ka faila i hana ʻia a hoʻokele i nā hoʻonohonoho server i hāʻawi ʻia ma o nā koho hoʻomaka.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E pono ana i kahi Metamod:Source a me SourceMod e hoʻokumu ana no kēia mana o ka mea lawelawe. Hoʻokumu ʻia nā plugins.smx e hele i ka fortressforever / addon / sourcemod / plugins; nā hoʻololi e pili ana, gamedata a me nā hoʻonui e mālama i kā lākou pūʻolo i hoʻopaʻa ʻia.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Nā Hōʻike Hoʻouka a me nā Papana Pāʻani</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>E hoʻouka a i ʻole e hoʻohou i kahi modpack server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>E hoʻouka a i ʻole e hoʻohou i kahi modpack server
 1. E hana i kahi kāleka hōʻoia server-full a hoʻopau i ka server. Hoʻohana i Synix me nā kuleana Windows maʻamau.
 2. E hoʻonohonoho a hoʻohana i ka mana Minecraft, loader, a me ka loader build mua o ka pahu.
-3. I ka Minecraft Control Center → Mods &amp; Plugins, koho Import Server Pack. E koho i kahi Modrinth.mrpack a i ʻole kahi kikowaena ZIP piha e loaʻa ana nā mods / plugins maoli a me nā faila hoʻonohonoho.
+3. Nā mea hoʻohui → Hoʻouka / hoʻohou i ka pahu  ·  JAR / ZIP / MRPACK
 4. Hoʻokuʻu ʻia nā mods server koho ʻole inā ʻaʻole i koho ʻia Kaʻana like i nā mods server koho ʻole. ʻAʻole i hoʻouna ʻia nā ʻike Modrinth client-only a me nā hoʻololi client.
 5. E nānā i ka hopena kālailai, nā hōʻike metadata, nā mea i hoʻokuʻu ʻia, a me kēlā me kēia faila e hoʻohui ʻia, hoʻololi ʻia, a i ʻole e kāpae ʻia. E hōʻoia wale inā he kūpono ka pūnaehana a me nā hoʻololi.
 6. E hoʻomaka i ka lima ma hope o ka hoʻonohonoho ʻana, e heluhelu i ka console, a hoʻāʻo i kahi pilina mea kūʻai mai.
 
-ʻAʻole ka mea hoʻouna e hana i nā kāleka hoʻomaka i hāʻawi ʻia e ka pahu, e hoʻololi i nā honua, a i ʻole e kākau hou i ka root server.properties. Hoʻouka i ka pahu lawelawe piha o ka mea kākau inā he hōʻike hoʻoiho wale nō ka CurseForge client export. E pono nā faila hoʻouna pilikino, nā mea hoʻokipa ʻole, a i ʻole nā ​​hoʻouka ʻole i nā faila kikowaena i kākoʻo ʻia e ka mea kākau; Synix ʻaʻole e hoʻokau i nā kānāwai hāʻawi.
+ʻAʻole ka mea hoʻouna e hana i nā kāleka hoʻomaka i hāʻawi ʻia e ka pahu, e hoʻololi i nā honua, a i ʻole e kākau hou i ka root server.properties. Hoʻouka i ka pahu lawelawe piha o ka mea kākau inā he hōʻike hoʻoiho wale nō ka CurseForge client export. E pono nā faila hoʻouna pilikino, nā mea hoʻokipa ʻole, a i ʻole nā ​​hoʻouka ʻole i nā faila kikowaena i kākoʻo ʻia e ka mea kākau; Synix ʻaʻole e hoʻokau i nā kānāwai hāʻawi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads i ka hash-checked. Hoʻopaʻa ʻia ka metadata JAR i kākoʻo ʻia no ka loader, nā mea hoʻohana wale nō, nā ID duplicate, a me nā pilina i hōʻike ʻia me ka hoʻokō ʻole i ka JAR. E pono ke nānā 'ia nā metadata a me nā' āpana o ka mana maʻamau. ʻAʻole hōʻoia ka hōʻiliʻili ʻana i ka hoʻomaʻemaʻe, a i ʻole ka ʻole o nā kūkākūkā i ʻike ʻia, he palekana a i ʻole hoʻohana pū ʻia paha kahi mod. ʻAʻole i hoʻouna ʻia nā mea kū'ē i hala.
 
-Hiki i ka hoʻihoʻi hou ʻana i ka pahu inoa like ke kāpae i kāna JARs i hoʻokele mua ʻia ʻaʻole ia e kū nei, akā inā wale nō e pili ana nā faila i kā lākou hashes i hoʻopaʻa ʻia. ʻAʻole e kāpae ʻia nā JAR a me nā faila honua i hoʻokele ʻole ʻia. Hiki i nā faila hoʻonohonoho i hāʻawi ʻia e ka pahu hou ke hoʻololi i nā mea ʻōpio; hōʻike ka hōʻike mua iā lākou ma mua o kou hōʻoia ʻana. E mālama i ka inoa faila server-ZIP like i ka wā e hoʻohou ai i ka pākuʻi no laila e ʻike ʻia ia he pākuʻi like.
+ID hoʻohui  ·  1.0 → 1.1  ·  _Hoʻokuʻu mod-1.0.jar  ·  E hoʻohui mod-1.1.jar  ·  Hoʻololi i ka hoʻōla → E hoʻihoʻi i ka hoʻololi
 
 Hoʻokele honua
 E hoʻohana i ka Worlds e hōʻike i nā honua i ʻike ʻia. Import World ZIP kope i kekahi o nā honua e pili ana i ka manaʻo i loko o kahi pūʻulu inoa hou; ʻAʻole ia e kākau i kahi honua i loko o ka honua a i ʻole e hoʻololi ma waena o Java a me Bedrock. E koho i kahi honua i hoʻokomo ʻia a me ka ʻO Activate World e hoʻololi i ka inoa o ka pae a me ka hoʻonohonoho honua o Synix. Hoʻouka ka hoʻomaka hou i ka honua i koho ʻia. Ke hoʻololi nei i ka'ōpala e hoʻopili ana i ka uluʻana o kahi honua hou,ʻaʻole ka'āina i loko.

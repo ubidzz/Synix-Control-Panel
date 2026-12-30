@@ -2038,7 +2038,7 @@ Bir detay veya kaynak-monitor penceresini kapatmak oyunu durdurmaz. İstediğini
 2. Harita seçim listeleri, tickers ve parolaları tanımlamak için sunucu ayarları scriptini düzenleyiniz.
 
 3. Resmi Belge: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
 
 Sunucuyu Ayarla
 1. Bir Minecraft girdisi oluşturun ve Java veya Bedrock&apos;u seçin.
@@ -2050,14 +2050,14 @@ Sunucuyu Ayarla
 7. Modlar eklemeden önce çalışma dünyasını yedekle.
 
 Java ve Bedrock
-Java seçenekleri Vanilla, Fabric, Forge, NeoForge, Paper ve Purpur&apos;u içerir. Versiyon ve yapı seçicilerini kullanın; Paper ve Purpur eklentileri kullanırken, Fabric, Forge ve NeoForge eşleşen modları kullanır. Synix, resmi sağlayıcısından seçilen çalışma süresini indirir.
+Java seçenekleri Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ve Purpur&apos;u içerir. Versiyon ve yapı seçicilerini kullanın; Paper ve Purpur eklentileri kullanırken, Fabric / Quilt, Forge ve NeoForge eşleşen modları kullanır. Synix, resmi sağlayıcısından seçilen çalışma süresini indirir.
 
 Bedrock, resmi Bedrock Dedicated Server paketini kullanır ve Java&apos;i kullanmaz.
 
 Modları eşle
 Modların istediği yükleyiciyi seçin. Minecraft sürümünü, yükleyiciyi, bağımlılıkları ve herhangi bir istemci tarafı gereksinimini karşılayın.
 
-Fabric, Forge, NeoForge, ve plugin-server paketleri değiştirilebilir değildir. Modlar veya eklentiler dizini oluşturmak gerekli yükleyici veya sunucu çerçevesini yüklemez. Kataloğu Gez otomatik modpack veya bağımlılık kurulumu değildir.
+Fabric / Quilt, Forge, NeoForge, ve plugin-server paketleri değiştirilebilir değildir. Modlar veya eklentiler dizini oluşturmak gerekli yükleyici veya sunucu çerçevesini yüklemez. Kataloğu Gez otomatik modpack veya bağımlılık kurulumu değildir.
 
 Yapılandırma
 Yapılandır server.properties ve sürüm-özel ayarları yönetir. Java ayrıca Gözlemci modunu da sunmaktadır. Teknik değerler ve komut form Minecraft beklenir.
@@ -2285,19 +2285,19 @@ Sorun devam ederse, daha fazla ilişkisiz değişiklik yapmadan önce eylemi, ke
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Özel sunucu GameUserSettings.ini&apos;i oluşturur. Synix, oluşturulan dosyayı korur ve başlatma seçenekleri aracılığıyla sunulan sunucu ayarlarını yönetir.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bu sunucu sürümü için uyumlu bir Metamod:Source ve SourceMod yapı gerektirir. Derlenmiş.smx eklentileri fortressforever/addons/sourcemod/plugins&apos;e gider; eşlik eden çeviriler, gamedata ve eklentiler belgelenmiş klasörlerini korurlar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Bağlantı Testleri ve Oyuncu Sayıları</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Sunucu modpack&apos;ini yükle veya güncelleştir
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Sunucu modpack&apos;ini yükle veya güncelleştir
 1. Tüm sunucudan bir yedek yap ve sunucuyu durdur. Normal Windows izinleriyle Synix&apos;i kullanın.
 2. Paketin tam Minecraft sürümünü, yükleyicisini ve yükleyicisini önceden ayarlayın ve uygulayın.
-3. Minecraft Kontrol Merkezi → Modlar ve Eklentiler&apos;de, Import Server Pack&apos;i seçin. Modrinth.mrpack veya gerçek mods/plugins ve konfigürasyon dosyaları içeren tam bir sunucu ZIP seçiniz.
+3. Modlar ve eklentiler → Paketi içe aktar / güncelle  ·  JAR / ZIP / MRPACK
 4. Opsiyonel sunucu modları Opsiyonel sunucu modları dahil et seçilmedikçe atlatılmaktadır. Sadece istemci Modrinth girişleri ve istemci üstlenmeleri ithal edilmez.
 5. Tarama sonucunu, meta veri kontrollerini, atlatılmamış içeriği ve eklenecek, değiştirilecek veya kaldırılacak her dosyayı inceleyin. Sadece kaynak ve değişiklikler uygunsa doğrula.
 6. Kurulumdan sonra el ile başlatın, konsolu okuyun ve eşleşen bir istemci bağlantısını test edin.
 
-İhracatçı paket-temin edilmiş başlatma scriptlerini çalıştırmaz, dünyaları değiştirmez veya kök server.properties&apos;i değiştirmez. Bir CurseForge istemci ihracatında sadece bir indirme manifes bulunursa yazarın tam sunucu paketini indirin. Özel indirmeler, desteklenmeyen hostlar veya desteklenmeyen yükleyicilerin yazarın desteklenen sunucu dosyalarına ihtiyacı vardır; Synix sağlayıcı kısıtlamalarını atlamaz.
+İhracatçı paket-temin edilmiş başlatma scriptlerini çalıştırmaz, dünyaları değiştirmez veya kök server.properties&apos;i değiştirmez. Bir CurseForge istemci ihracatında sadece bir indirme manifes bulunursa yazarın tam sunucu paketini indirin. Özel indirmeler, desteklenmeyen hostlar veya desteklenmeyen yükleyicilerin yazarın desteklenen sunucu dosyalarına ihtiyacı vardır; Synix sağlayıcı kısıtlamalarını atlamaz.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth indirmeler hash-kontrol edildi. Desteklenen JAR meta verileri yükleyici, yalnızca istemci içeriği, çifte ID&apos;ler ve JAR&apos;ı çalıştırmadan ilan edilen bağımlılıklar için kontrol edilir. Bilinmeyen meta verileri ve karmaşık versiyon aralıkları gözden geçirilmelidir. Temiz bir tarama veya tanımlanmış çatışmaların eksikliği bir mod&apos;un güvenli veya uyumlu olduğunu garanti etmez. Kayıp bağımlılıklar sessizce indirilmez.
 
-Aynı isimli paketi yeniden ithal etmek, artık mevcut olmayan önceden yönetilen JAR&apos;larını kaldırabilir, ancak sadece bu dosyalar hala kaydedilmiş hash&apos;larına uyumlu olduğunda. Yönetilmeyen JAR&apos;lar ve dünya dosyaları silinmez. Yeni paket tarafından sağlanan yapılandırma dosyaları eskilerinin yerini alabilir; önizleme onları doğrulamadan önce gösterir. Bu paketi güncellerken aynı server-ZIP dosya adını tut, böylece aynı paket olarak tanınır.
+Eklenti kimliği  ·  1.0 → 1.1  ·  Kaldır mod-1.0.jar  ·  Ekle mod-1.1.jar  ·  Değişiklikleri kurtarma → Değişikliği geri al / kurtar
 
 DÜNYA İDARİSİ
 Tanınan dünyaları listelemek için Dünyaları kullanın. Import World ZIP, bir eşleşen sürüm dünyasını yeni adı verilen bir klasöre kopyalar; mevcut bir dünya üzerinde yazmaz veya Java ve Bedrock arasında dönüştürmez. Bir yüklü dünyayı seçin ve seviye-adını ve Synix&apos;in dünya ayarlarını birlikte değiştirmek için Dünyayı Etkinleştir&apos;i seçin. Bir sonraki başlatma seçilen dünyayı yükler. Tohumları değiştirmek yeni bir dünya yaratmayı etkiler, mevcut araziyi değil.
@@ -5764,7 +5764,7 @@ Erişim tarihi: 2008-08-05.  ^ &quot;{4} - Oyun bağlantı noktası {5} - Query
 Dünya: {7}
 Reklam adı / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft sunucu paketi (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Bu güvenilir sunucu paketini ihraç etmeli miyim? Bir Modrinth paketi onaylanmış HTTPS kaynaklarından referans dosyalarını indirebilir. Modlar ve oyun scriptleri oyun sunucusu içinde kod yürütür. Tasarım, hash, uyumluluk ve mevcut antivirüs kontrolleri güvenlik garantisi değildir. Uygulamadan önce tüm değişiklikleri inceleyin.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Bu güvenilir sunucu paketini ihraç etmeli miyim? Bir Modrinth / CurseForge paketi onaylanmış HTTPS kaynaklarından referans dosyalarını indirebilir. Modlar ve oyun scriptleri oyun sunucusu içinde kod yürütür. Tasarım, hash, uyumluluk ve mevcut antivirüs kontrolleri güvenlik garantisi değildir. Uygulamadan önce tüm değişiklikleri inceleyin.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Çevrimiçi isimler ve kaydedilmiş erişim listelerini görmek için yenile. Bir oyuncu adını seçin veya yazın, sonra eylemi gözden geçirin. Komutlar çalıştırılan bir sunucu ve çalışan bir konsol bağlantısı gerektirir. Bedrock Java ban komutlarını desteklemez.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Uygulamadan önce gözden geçirin: {0} new • {1} replaced • {2} removed. Önceki dosyalar geri kazanmak için tutulur. Sunucu başlatılmadı.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Hazır. Sunucu otomatik olarak başlatılmamıştır.</value></data>

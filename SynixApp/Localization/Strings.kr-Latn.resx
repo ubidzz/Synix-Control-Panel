@@ -11256,7 +11256,7 @@ Kǝla gǝnatǝye: {5}</value>
     <value>Dunya suwandǝna dǝn faidatǝ badiyaram fuwuyen? Dunya kǝrmabe dǝ disk lan kara. Kǝndaramma do suronzǝ-a, fasal-a, kuru mod-a server adǝye dǝga kalkalzǝyinma bas kartǝ.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Modrinth pack dǝ fayil zaumaro faidatǝ suro source HTTPS soyen. Mods-a game scripts-a sandiye code-a suro game server-a lan faidatǝ. Layout-a, hash-a, kasattǝ-a, kuru antivirus-a check-a mbeji sandiya kǝratǝgǝnyi. Kǝratǝ-a sambisodǝga faidatǝyin.</value>
+    <value>Modrinth / CurseForge pack dǝ fayil zaumaro faidatǝ suro source HTTPS soyen. Mods-a game scripts-a sandiye code-a suro game server-a lan faidatǝ. Layout-a, hash-a, kasattǝ-a, kuru antivirus-a check-a mbeji sandiya kǝratǝgǝnyi. Kǝratǝ-a sambisodǝga faidatǝyin.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Shi checks dǝ metadata kǝlanzǝnyi coded modbe loading men. Kǝla bayanna ngǝwuso, kǝlanzǝdǝbe kuru metadatawa ngǝwuso-a gadegade-a mǝradǝzana. Kǝndowa adǝye kasatsǝgǝnyi au malwarebe faltǝnyi.</value>
@@ -11859,7 +11859,7 @@ Fatowa au kǝla kǝla kǝmbube dǝ gǝnyi bikke dǝga datǝgǝnyi. Kǝndo dashbo
 2. Sǝrdǝga server settings script dǝga tǝbandǝna kǝla listǝ kartǝbe, tickers-a password-a tǝbandǝnaben.
 
 3. Huwuma Kǝreye: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Suro mods au connect settingsbe sadinbedǝn, Minecraft edition dǝga zawarzayin. Java-a Bedrock-a sandima serverbe sammason faidatǝ; Bedrock shima loader Javabe gǝnyi.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Suro mods au connect settingsbe sadinbedǝn, Minecraft edition dǝga zawarzayin. Java-a Bedrock-a sandima serverbe sammason faidatǝ; Bedrock shima loader Javabe gǝnyi.
 
 Kǝrmai Kǝrmai Kǝrmai
 1. Shiye shiga Minecraft gultin kuru shiye Java au Bedrock dǝga fǝlejin.
@@ -11871,14 +11871,14 @@ Kǝrmai Kǝrmai Kǝrmai
 7. Kǝrmai kǝla cidabe dǝga fǝlezǝna dǝn.
 
 JAVA A BEDROCK
-Javabe sandima Vanilla, Fabric, Forge, NeoForge, Paper, kuru Purpur sandima gargammadǝ mbeji. Fasal dǝga faidatǝ-a gǝratǝ-a; Paper-a Purpur-a plugins-a faidatǝ, loktu Fabric-a, Forge-a, NeoForge-a faidatǝ mod-a sadin. Synix dǝ loktu runtime kǝlanzǝbe sǝdǝna.
+Javabe sandima Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, kuru Purpur sandima gargammadǝ mbeji. Fasal dǝga faidatǝ-a gǝratǝ-a; Paper-a Purpur-a plugins-a faidatǝ, loktu Fabric / Quilt-a, Forge-a, NeoForge-a faidatǝ mod-a sadin. Synix dǝ loktu runtime kǝlanzǝbe sǝdǝna.
 
 Bedrock dǝ zaumaro Bedrock Dedicated Server paktǝ faidatǝ kuru zaumaro Java faidatǝnyi.
 
 Kǝrmai Yedǝn Gǝnyi
 Loader dǝga awo kǝla mod ye dǝga faidatǝ. Minecraft version, loader, dependencies, a kuru client-side requirements a kǝltǝna.
 
-Fabric, Forge, NeoForge, kuru plugin-server packages dǝ zaumaro faltǝnyi. Mods-a au plugins-a faidatǝga suwudǝnadǝ shima loader-a au server framework-a sadinba. Browse Catalog dǝ shima modpack au dependence installationbe kǝlanzǝnyi.
+Fabric / Quilt, Forge, NeoForge, kuru plugin-server packages dǝ zaumaro faltǝnyi. Mods-a au plugins-a faidatǝga suwudǝnadǝ shima loader-a au server framework-a sadinba. Browse Catalog dǝ shima modpack au dependence installationbe kǝlanzǝnyi.
 
 Kǝrmai Kǝla
 Configure dǝ server.properties-a kuru editǝ kǝla settings-a so. Java dǝ futu Spectatorben faidatǝ. Kǝrmai-a kǝrmai-a kǝrmai-a dǝ shima futu Minecraft ye tǝmanzǝna.
@@ -12106,19 +12106,19 @@ Shi kasuwu dǝga fuwutǝyin, kǝrtǝgǝnyi, kǝrtǝgǝnyi, kuru loktu kǝndodǝg
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Kǝrmai server dǝ GameUserSettings.ini dǝga kǝlanzǝna. Synix dǝ fayildǝ awo tǝwandǝna dǝga kǝnǝngatǝ kuru faidatǝ serverbedǝ sandiro faidatǝro.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Metamod:Source-a SourceMod-a faidatǝga mǝradǝtǝna. Plugins .smx dǝga cidatǝro wallono suro fortressforever/addons/sourcemod/plugins; Kǝla bayanna, gamedata-a kuru faidatǝ-a sandidǝye sandima sandiye fayil-a faidatǝ-a sadin.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Cidawu Kǝrabe-a Kǝrabe-a Kǝrabe-a</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>MODPACK Kǝla Server Yedǝ Kǝlan Gǝratǝna
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>MODPACK Kǝla Server Yedǝ Kǝlan Gǝratǝna
 1. Kǝrmai kǝnǝgǝnzǝbe dǝ zaumaro faltin kuru kǝnǝgǝnzǝga kǝnǝgǝnzǝnyi. Synix lan faidatǝ sha Windowsbe faidatǝ.
 2. Kǝrma dǝye Minecraft versiyon, loader-a loader-a kǝlanzǝyin.
-3. Minecraft Control Center → Mods &amp; Plugins lan, Import Server Pack dǝga fǝlejin. Modrinth .mrpack au ZIP serverbe sambisoro kǝla mods/plugins a kuru fayila konfigurationbe mbeji.
+3. Mods &amp; Plugins → Import / update pack dǝga  ·  JAR / ZIP / MRPACK
 4. Optional server mods dǝ letǝgǝnyi sai nǝm Include optional server mods dǝ kartǝgǝnyi. Modrinth do kǝmoduwu bas-a kuru kǝmoduwuwa do kǝmoduwu bas-a gǝnyi faidatin.
 5. Kǝrmai scanbe, metadata kǝlanzǝnabe, surodǝga kuru fayila kada zauro faidatǝ, faltǝgǝnyi, au suwudǝnyi. Kǝla fuwutǝ-a faltǝ-a faidatǝ-a mbeji.
 6. Kǝrmai kǝlanzǝna lan start karǝgǝna, console dǝga kǝlanzǝna, kuru kǝrtǝgǝ kǝrtǝgǝma dǝga kǝrtǝgǝyin.
 
-Lardǝ am cidaro gǝnatǝgǝna dǝ sandima shiro pack-supplied launch scripts, replace worlds, au overwrite root server.properties sǝdǝnyi. Kǝla kǝlanzǝye nǝm server pack dǝga sǝdǝna maa CurseForge kǝlanzǝye export dǝ suronzan download manifest dǝma mbeji. Private downloads, non-supported hosts, au non-supported loaders so dǝye suronzǝbe fayil serverbe banazǝna mǝradǝzana; Synix dǝ kalkallo kǝmbu sǝdǝnyi.
+Lardǝ am cidaro gǝnatǝgǝna dǝ sandima shiro pack-supplied launch scripts, replace worlds, au overwrite root server.properties sǝdǝnyi. Kǝla kǝlanzǝye nǝm server pack dǝga sǝdǝna maa CurseForge kǝlanzǝye export dǝ suronzan download manifest dǝma mbeji. Private downloads, non-supported hosts, au non-supported loaders so dǝye suronzǝbe fayil serverbe banazǝna mǝradǝzana; Synix dǝ kalkallo kǝmbu sǝdǝnyi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads dǝ hash- checked. Metadata JAR be dǝga banazǝnadǝ loader-a, kalkallo kare-a, duplicate IDs-a, kuru dependencies bayantǝna-a kǝla JAR be ladǝn gǝnatin. Metadata donyi notǝnyi dǝ kuru nǝm kura-kura do fafaltǝ mǝradǝna. Kǝlanzǝ kǝlanzǝro gǝnatǝgǝ au nǝmngaltǝnzǝ asutinba ma sǝkkǝ mod dǝ nǝmngaltin au kalkaljin ba. Kǝndodǝga gǝnyiro awowa nǝmngǝlabe gǝnyi sandiya asutin ba.
 
-Kǝla samno botǝnama dǝga faidatǝ awoa JAR-a gǝnatǝgǝnabe sadin, amma sandi fayilan awoa kasattǝgǝnabedǝga kǝltǝlan. JAR-a kuru fayila dunyabe sandima gǝnatǝgǝnyi. Fasal shimadǝn faidatǝ suro fasal bǝlinben tǝbandǝnadǝ shima karewa kureye faltǝyin. Shi preview dǝ sandiya bayanzǝna kǝla adǝye bayantǝna. Shi server-ZIP faidata faidatabe adǝgaima saktǝyin loktu paktǝ adǝn faidata.
+Add-on ID  ·  1.0 → 1.1  ·  Kǝrǝngǝna mod-1.0.jar  ·  Addǝ mod-1.1.jar  ·  Shiye Kǝla Kǝla Gǝmnati Yedǝn Gǝnyi → Awo faltǝ / awo faltǝye faltǝro waljin
 
 DUNYA Yedǝn Kǝrmai
 Dunyawa faidatǝ dunyawa nozǝnabe daptǝ nankaro. Import World ZIP ye dunya fal matching-edition yedǝ suro folder bǝlindǝro sakkin; Dunya kǝlanzǝye gǝrtǝnyi au kate Java-a Bedrock-a faltǝnyi. Kǝla dinadǝye gǝnatǝ-a kǝndaram dinaye-a faltǝ nankaro Synix's kǝndaram dinaye dǝga falzǝyin. Badiyaram fuwunna dǝye dunya suwandǝna dǝga kǝlzǝyin. Kǝska dǝ faltǝdǝ kǝla dunya bǝlinbero faidatin, na dǝwo kǝlanzǝma dǝro gǝnyi.

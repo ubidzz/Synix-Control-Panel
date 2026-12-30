@@ -11256,7 +11256,7 @@ Uppdatering áðrenn viðgerð: {5}</value>
     <value>Brúka tú útvaldu heimurin til næsta start? Núverandi heimurin verður verandi á disk. Vel bert ein heim, sum er samsvarandi útgávu, útgávu og mótum hjá hesi tænastuni.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Umsitur tú hesa álitligu serverpakkan? Ein Modrinth pakki kann taka niður referentar skrásetingar frá góðkendum HTTPS keldur. Mods og spæl skriftir koyra kóða inni í spælið server. Layout, hash, samsvarandi og tiltøk við virusøkum eru ikki trygdargóðir. Umhugsa allar broytingar, áðrenn tú brúkar tær.</value>
+    <value>Umsitur tú hesa álitligu serverpakkan? Ein Modrinth / CurseForge pakki kann taka niður referentar skrásetingar frá góðkendum HTTPS keldur. Mods og spæl skriftir koyra kóða inni í spælið server. Layout, hash, samsvarandi og tiltøk við virusøkum eru ikki trygdargóðir. Umhugsa allar broytingar, áðrenn tú brúkar tær.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontrollir lesa metadata uttan at lata mod-kód. Kompleksu útgávu røktar, treytandi avhendingar, og summi bundin / arvin metadata krevja handaliga endurskoðun. Hesar kanningar tryggja ikki, at malware er samansett ella ikki er til staðar.</value>
@@ -11859,7 +11859,7 @@ At stinga ein detalju- ella resource-monitor-vindu steðgar ikki spælinum. Brú
 2. Rætta skriptin fyri tænastustøðuni til at seta listar, tíkar og loyniorð í kortið.
 
 3. Útbúgvingaruppgávur https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
 
 Settu serverin á stovn
 1. Skapa ein Minecraft inntøku og velja Java ella Bedrock.
@@ -11871,14 +11871,14 @@ Settu serverin á stovn
 7. Fylg teg aftur í arbeiðsumhvørvinum, áðrenn tú leggur til mótun.
 
 Java og BEDROCK
-Java val er millum annað Vanilla, Fabric, Forge, NeoForge, Paper og Purpur, har bygningar eru tøkar. Brúka útgávu og gera valvirksemi; Paper og Purpur brúka plugins, meðan Fabric, Forge og NeoForge brúka teirra samsvarandi mods. Synix sleppur niður útvaldu runtime frá sínum opinbera veitarum.
+Java val er millum annað Vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur, har bygningar eru tøkar. Brúka útgávu og gera valvirksemi; Paper og Purpur brúka plugins, meðan Fabric / Quilt, Forge og NeoForge brúka teirra samsvarandi mods. Synix sleppur niður útvaldu runtime frá sínum opinbera veitarum.
 
 Bedrock brúkar opinbera Bedrock Dedicated Server pakkan og brúkar ikki Java.
 
 TAKI við atkvøðurnar
 Vel loading, ið tínir mods krevja. Møguleiki er at seta Minecraft útgávu, loader, avhendingar og hvørjar kreftir hjá kundanum.
 
-Fabric, Forge, NeoForge og plugin-server pakkar eru ikki skiftandi. At skapa ein mods ella plugins mappur ikki seta neyðugu loading ella server ramma. Browse Catalog er ikki sjálvvirkandi modpack ella avhendingarinstallatión.
+Fabric / Quilt, Forge, NeoForge og plugin-server pakkar eru ikki skiftandi. At skapa ein mods ella plugins mappur ikki seta neyðugu loading ella server ramma. Browse Catalog er ikki sjálvvirkandi modpack ella avhendingarinstallatión.
 
 HANDLINGur
 Configure stýrir server.properties og útgávu-specifiskar stillingar. Java gevur eisini sjónvarpstilfar. Tøkniligir virðir og boð halda tann form, sum Minecraft væntar sær.
@@ -12106,19 +12106,19 @@ Um trupulleikin heldur fram, skal tú skriva til ritgerðina, akkurátuna av fei
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ávísa servarin skapar GameUserSettings.ini. Synix varðveitir, at genereraða skrá og stýrir servarin stillingar útvegað gjøgnum lofting valmøguleikar.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Tørvur er á einum sambæriligum Metamod:Source og SourceMod byggi til hesa server útgávu. Kompilaðu .smx-plugins fara í fortressforever/addons/sourcemod/plugins; Umsetingar, leikupplýsingar og víðgongdir, sum fylgja við, varðveita sínar dokumenteraðar faldarar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Sambandsroyndir og leikaratalið</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SETTA ella dagføra eitt server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SETTA ella dagføra eitt server MODPACK
 1. Ger eina full-servera backup og steðga servaranum. Brúka Synix við vanligum Windows loyvum.
 2. Setur og brúkar neyvan Minecraft útgávu av pakka, loader, og loader byggir fyrst.
-3. Í Minecraft Control Center → Mods &amp; Plugins velur tú Import Server Pack. Vel eitt Modrinth .mrpack ella ein komplett server ZIP, ið inniheldur veruliga mods/plugins og konfiguratiónar.
+3. Mods &amp; plugins → Útflutningur / dagføring pakki  ·  JAR / ZIP / MRPACK
 4. Vinnaligir server-mods verða sleptur, uttan so at inkludera servera-mods er valt. Tað er ikki loyvt at innflyta Modrinth-førslur, sum bert eru til viðskiftafólksins skuld, og yvirskipanir hjá viðskiftafólki.
 5. Sí eftir úrslitinum av skanningini, metadata-kannunum, innihaldinum, sum er slept, og hvørjari skráseting, ið skal leggjast afturat, skiftast út ella tikin burtur. Kunngerð bert, um keldan og broytingarnar eru hóskandi.
 6. Byrja handvirksemið eftir uppsetingina, les konsoluna og royn ein samsvarandi kundasamband.
 
-Importarin ger ikki settir í gongd útgávuskriftir, skipar heimum út ella yvirskrivar rót server.properties. Download full server pakkan hjá rithøvundinum, um ein CurseForge klient útflutningur bert inniheldur ein download manifest. Tað er neyðugt, at skrivstovufelagar hava stuðul til privat niðurtøkur, óstuðulandi hostar ella óstuðulandi lastarar; Synix umgir ikki avmarkingarnar hjá veitaranum.
+Importarin ger ikki settir í gongd útgávuskriftir, skipar heimum út ella yvirskrivar rót server.properties. Download full server pakkan hjá rithøvundinum, um ein CurseForge klient útflutningur bert inniheldur ein download manifest. Tað er neyðugt, at skrivstovufelagar hava stuðul til privat niðurtøkur, óstuðulandi hostar ella óstuðulandi lastarar; Synix umgir ikki avmarkingarnar hjá veitaranum.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth upptøkur eru hash-tilteknar. Stuðlað JAR metadata verður kannað fyri loading, bert kundatilfeingi, dupuleraðar ID'ar og lýstar treytir uttan at koyra JAR. Ókend metadata og trupul útgávu rásir krevja endurskoðun. Eitt reint skanning ella ein mangul av ávísum konfliktum tryggjar ikki, at ein móttøka er trygg ella sambærilig. Missandi ástøði verða ikki tikin niður í stillan hátt.
 
-Við at innflyta aftur sama nevnd pakk kann taka burtur fyrr stýrd JARs, sum ikki longur eru til staðar, men bert tá ið hesir skrásetingar enn samsvara teirra skrásett hashes. Óviðgjørd JAR og heimsfiler verða ikki strikað. Konfiguratiónsfílarnir, sum verða veittir við nýggju pakkanum, kunnu skifta fyri eldri; Fyrireikingin vísir tey, áðrenn tú staðfestir. Haldi somu server-ZIP skránavn, tá ið tú dagførir pakkin, so hann verður viðurkendur sum sama pakk.
+Tiltakið  ·  1.0 → 1.1  ·  Loyvi at taka av mod-1.0.jar  ·  Legg afturat mod-1.1.jar  ·  Broyting av endurnýtslu → Umvæla / endurgeva broytingar
 
 STÓRNÍ í heiminum
 Brúka Worlds til at lista eftir viðurkenndum heimum. At innflyta World ZIP kopierar eina samsvarandi útgávu av heiminum í ein nýggjan nevnd mappa; Tað skrivar ikki yvir ein verandi heim ella konverterar ikki millum Java og Bedrock. Vel ein settan heim og aktivera heim til at broyta stødd navnið og heimsstillingina hjá Synix saman. Næsta byrjan ber til at lata út valda heimin. At broyta sáðini ávirkar, at ein nýggi heimur verður skapt, og ikki eitt nú verandi øki.

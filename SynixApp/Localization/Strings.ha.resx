@@ -11256,7 +11256,7 @@ Sabuntawa kafin kiyayewa: {5}</value>
     <value>Ka yi amfani da duniyar da aka zaɓa a farkon farawa? Duniyar da muke ciki yanzu ta ci gaba da kasancewa a kan faifai. Kawai zabi wani duniya jituwa da wannan uwar garken ta edition, version, da kuma mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ka shigo da wannan kwamfutar da aka amince da ita? A Modrinth kunshin iya sauke referenced fayiloli daga amince HTTPS kafofin. Mods da kuma wasan rubutun gudu code a cikin wasan uwar garken. Yanayin, hash, jituwa, da kuma gwajin riga-kafi da ake samu ba tabbacin tsaro ba ne. Ka yi la'akari da dukan canje-canjen kafin ka yi amfani da su.</value>
+    <value>Ka shigo da wannan kwamfutar da aka amince da ita? A Modrinth / CurseForge kunshin iya sauke referenced fayiloli daga amince HTTPS kafofin. Mods da kuma wasan rubutun gudu code a cikin wasan uwar garken. Yanayin, hash, jituwa, da kuma gwajin riga-kafi da ake samu ba tabbacin tsaro ba ne. Ka yi la'akari da dukan canje-canjen kafin ka yi amfani da su.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Bincike karanta metadata ba tare da loading mod code. Rukunin juzu'i masu rikitarwa, dogaro da yanayi, da wasu metadata da aka tattara / gado suna buƙatar bita ta hannu. Wadannan bincike ba su tabbatar da jituwa ko babu malware.</value>
@@ -11859,7 +11859,7 @@ Rufe wani daki-daki ko kayan aiki duba taga ba ya dakatar da wasan. Ka yi amfani
 2. Shirya rubutun saitunan uwar garke don ayyana jerin zaɓin taswira, alamomi, da kalmomin shiga.
 
 3. Takaddun hukuma: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Zabi Minecraft edition kafin zabar mods ko dangane saituna. Java da Bedrock nau'ikan sabobin daban ne; Bedrock ba mai ɗaukar kaya na Java bane.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Zabi Minecraft edition kafin zabar mods ko dangane saituna. Java da Bedrock nau'ikan sabobin daban ne; Bedrock ba mai ɗaukar kaya na Java bane.
 
 Sanya Sabis ɗin
 1. Ƙirƙiri shigarwar Minecraft kuma zaɓi Java ko Bedrock.
@@ -11871,14 +11871,14 @@ Sanya Sabis ɗin
 7. Ka ba da bayanan aiki kafin ka ƙara mods.
 
 Java da kuma BEDROCK
-Zaɓuɓɓukan Java sun haɗa da Vanilla, Fabric, Forge, NeoForge, Paper, da Purpur inda ake samun gini. Yi amfani da version da kuma gina selectors; Paper da Purpur suna amfani da plugins, yayin da Fabric, Forge, da NeoForge suna amfani da mods masu dacewa. Synix yana sauke lokacin gudu da aka zaɓa daga mai ba da sabis na hukuma.
+Zaɓuɓɓukan Java sun haɗa da Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, da Purpur inda ake samun gini. Yi amfani da version da kuma gina selectors; Paper da Purpur suna amfani da plugins, yayin da Fabric / Quilt, Forge, da NeoForge suna amfani da mods masu dacewa. Synix yana sauke lokacin gudu da aka zaɓa daga mai ba da sabis na hukuma.
 
 Bedrock yana amfani da aikin hukuma na Bedrock Dedicated Server kuma baya amfani da Java.
 
 Ka Yi Biyayya da Yanayin
 Zabi loader da aka bukata ta hanyar your mods. Daidaita da Minecraft version, loader, dependencies, da kuma duk wani abokin ciniki gefen bukatun.
 
-Fabric, Forge, NeoForge, da kuma plugin-uwar garken fakitin ba su musanya. Samar da fayil na mods ko plugins ba ya shigar da loader ko tsarin uwar garke da ake bukata. Browse Catalog ba atomatik modpack ko dogara shigarwa.
+Fabric / Quilt, Forge, NeoForge, da kuma plugin-uwar garken fakitin ba su musanya. Samar da fayil na mods ko plugins ba ya shigar da loader ko tsarin uwar garke da ake bukata. Browse Catalog ba atomatik modpack ko dogara shigarwa.
 
 Ƙaddamarwa
 Saita sarrafa server.properties da kuma edition takamaiman saituna. Java kuma yana ba da yanayin kallo. Ƙimar fasaha da umarni sun kasance kamar yadda Minecraft ke tsammani.
@@ -12106,19 +12106,19 @@ Idan matsalar ta ci gaba, ka rubuta abin da aka yi, kuskuren da aka yi, da kuma 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sabobin sadaukarwa suna ƙirƙirar GameUserSettings.ini. Synix yana adana fayil ɗin da aka ƙirƙira kuma yana sarrafa saitunan uwar garken da aka bayar ta hanyar zaɓuɓɓukan ƙaddamarwa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Yana bukatar a dace Metamod:Source da SourceMod gina ga wannan uwar garke version. A tattara .smx plugins tafi a fortressforever/addons/sourcemod/plugins; fassarar da ke tare da su, bayanan wasan kwaikwayo da kuma kari suna riƙe da manyan fayilolin da aka rubuta.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Gwaje-gwajen Hadin Kai da Ƙididdigar 'Yan Wasa</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Shigar ko sabunta wani Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Shigar ko sabunta wani Server MODPACK
 1. Ka yi cikakken sabobin ajiya kuma dakatar da uwar garke. Yi amfani da Synix tare da izinin Windows na al'ada.
 2. Saita da kuma amfani da daidai pack ta Minecraft version, loader, da loader gina farko.
-3. A cikin Minecraft Control Center → Mods &amp; Plugins, zaɓi Import Server Pack. Zaɓi Modrinth .mrpack ko cikakken uwar garken ZIP wanda ya ƙunshi ainihin mods / plugins da fayilolin sanyi.
+3. Mods &amp; plugins → Import / sabuntawa shirya  ·  JAR / ZIP / MRPACK
 4. Za a tsallake mods na uwar garke na zaɓi sai dai idan an zaɓi Haɗa Mods na uwar garke na zaɓi. Ba a shigo da shigarwar Modrinth na abokin ciniki kawai ba kuma ba za a shigo da abubuwan da suka shafi abokin ciniki ba.
 5. Duba sakamakon binciken, duba metadata, abun ciki da aka tsallake, da kuma kowane fayil da za a ƙara, maye gurbin, ko cire. Tabbatar kawai idan tushen da kuma canje-canjen sun dace.
 6. Fara da hannu bayan shigarwa, karanta na'ura mai kwakwalwa, da kuma gwada matching abokin ciniki dangane.
 
-Mai shigo da kaya baya gudanar da rubutun kaddamarwa da aka bayar a cikin fakitin, maye gurbin duniyoyi, ko kuma sake rubuta tushen server.properties. Download cikakken marubucin ta uwar garken fakitin idan wani CurseForge abokin ciniki fitarwa ya ƙunshi kawai a download manifesto. Downloads masu zaman kansu, ba a goyan bayan runduna, ko ba a goyan bayan loaders bukatar marubucin goyon bayan uwar garke fayiloli; Synix ba ya ƙetare takunkumin mai samarwa.
+Mai shigo da kaya baya gudanar da rubutun kaddamarwa da aka bayar a cikin fakitin, maye gurbin duniyoyi, ko kuma sake rubuta tushen server.properties. Download cikakken marubucin ta uwar garken fakitin idan wani CurseForge abokin ciniki fitarwa ya ƙunshi kawai a download manifesto. Downloads masu zaman kansu, ba a goyan bayan runduna, ko ba a goyan bayan loaders bukatar marubucin goyon bayan uwar garke fayiloli; Synix ba ya ƙetare takunkumin mai samarwa.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Za a bincika saukewar Modrinth ta hanyar hash. Ana bincika metadata na JAR da ake tallafawa don mai lodawa, abun ciki na abokin ciniki kawai, IDs guda biyu, da kuma dogaro da aka bayyana ba tare da gudanar da JAR ba. Ba a san metadata da rikitarwa version zangon bukatar bita. A tsabta scan ko rashin gano rikice-rikice ba ya tabbatar da wani mod ne mai lafiya ko jituwa. Ba a sauke abubuwan da suka ɓace ba.
 
-Sake shigo da wannan kunshin mai suna zai iya cire JARs da aka sarrafa a baya waɗanda ba su da yanzu, amma kawai idan waɗannan fayilolin har yanzu sun dace da hash ɗin da aka rubuta. Ba a cire JARs da fayilolin duniya da ba a sarrafa su ba. Fayilolin daidaitawa da aka kawo ta sabon kunshin na iya maye gurbin tsofaffin; Ana nuna su kafin ka tabbatar da hakan. Ci gaba da wannan sunan fayil na uwar garke-ZIP lokacin sabunta wannan kunshin don a gane shi a matsayin kunshin guda.
+Ƙarin ID  ·  1.0 → 1.1  ·  Ka cire mod-1.0.jar  ·  Ƙara mod-1.1.jar  ·  Canja dawowa → Canja / dawo da canji
 
 HALIN DUNIYA
 Yi amfani da Duniya don lissafa duniya da aka sani. Import Duniya ZIP kofe daya dace-edit duniya a cikin wani sabon sunan babban fayil; ba ya overwriting wani duniya ko maida tsakanin Java da Bedrock. Zabi shigar da duniya da kuma kunna Duniya don canja matakin sunan da duniya saitin Synix tare. Farawa na gaba yana ɗauke da duniyar da aka zaɓa. Canjin iri yana shafar samar da sabuwar duniya, ba ƙasar da ta wanzu ba.

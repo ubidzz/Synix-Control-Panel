@@ -11256,7 +11256,7 @@ Aktualiséiert virum Ënnerhalt: {5}</value>
     <value>Den ausgewielte Welt op der nächster Start ze benotzen? Déi aktuell Welt bleift op Disk. Wielt nëmmen eng Welt kompatibel mat der Editioun, Versioun an Mods vun dësem Server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Dëse vertrauenswürdege Serverpaket importéieren? E Modrinth Pack kann Referenzdateien aus genehmegte HTTPS Quellen eroflueden. Mods an Spill Skript lafen Code bannent de Spiller Server. Layout, Hash, Kompatibilitéit an verfügbare Antiviruskontrollen sinn keng Sécherheetsgarantie. Iwwerpréift all Ännerungen ier Dir se ufänkt ze benotzen.</value>
+    <value>Dëse vertrauenswürdege Serverpaket importéieren? E Modrinth / CurseForge Pack kann Referenzdateien aus genehmegte HTTPS Quellen eroflueden. Mods an Spill Skript lafen Code bannent de Spiller Server. Layout, Hash, Kompatibilitéit an verfügbare Antiviruskontrollen sinn keng Sécherheetsgarantie. Iwwerpréift all Ännerungen ier Dir se ufänkt ze benotzen.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>D'Checks liesen Metadaten ouni Modcode ze laden. Komplexe Versiounsbereiche, bedingte Abhängegkeeten an e puer gebündelt/gebuer Metadaten brauchen eng manuell Iwwerpréiwung. Dës Kontrollen garantéieren net d'Kompatibilitéit oder d'Absenz vu Malware.</value>
@@ -11859,7 +11859,7 @@ E Detail oder e Ressourcen-Monitorfenster ze schléissen stoppt d'Spill net. Ben
 2. Ännert de Server-Settings-Skript fir Karten-Auswahllëschten, Tickers an Passwierder ze definéieren.
 
 3. Offiziell Dokumentatioun: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
 
 Installéiert den Server
 1. Erstellt eng Minecraft Entrée a wielt Java oder Bedrock.
@@ -11871,14 +11871,14 @@ Installéiert den Server
 7. Gitt d'Aarbechtswelt zréck ier Dir Mods addéiert.
 
 Java an BEDROCK
-Java Optiounen sinn Vanilla, Fabric, Forge, NeoForge, Paper, an Purpur wou Builds verfügbar sinn. Benotzt d'Versioun an bauen Selectoren; Paper an Purpur benotzen Plugins, wärend Fabric, Forge a NeoForge hir matmaachen Mods benotzen. Synix downloadt déi gewielt Laufzäit vun hirem offiziellen Provider.
+Java Optiounen sinn Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, an Purpur wou Builds verfügbar sinn. Benotzt d'Versioun an bauen Selectoren; Paper an Purpur benotzen Plugins, wärend Fabric / Quilt, Forge a NeoForge hir matmaachen Mods benotzen. Synix downloadt déi gewielt Laufzäit vun hirem offiziellen Provider.
 
 Bedrock benotzt den offiziellen Bedrock Dedicated Server Package a benotzt net Java.
 
 D'Mode passen
 Wielt de Loader deen Är Mods erfuerderen. Passt mat der Minecraft Versioun, Loader, Abhängegkeeten, an all Client-Säit Ufuerderunge.
 
-Fabric, Forge, NeoForge, an Plugin-Server Packagen sinn net austauschbar. Eng Mods oder Plugins Ordner ze kreéieren installéiert net den erfuerderleche Loader oder Server Framework. Browse Catalog ass net automatesch Modpack oder Ofhängegkeet Installatioun.
+Fabric / Quilt, Forge, NeoForge, an Plugin-Server Packagen sinn net austauschbar. Eng Mods oder Plugins Ordner ze kreéieren installéiert net den erfuerderleche Loader oder Server Framework. Browse Catalog ass net automatesch Modpack oder Ofhängegkeet Installatioun.
 
 Konfiguratioun
 Configure verwalt server.properties an Editioun-spezifesch Astellungen. Java bitt och de Spectator Modus. Technesch Wäerter a Kommandoen halen d'Form déi Minecraft erwaart.
@@ -12106,19 +12106,19 @@ Wann de Problem nach ëmmer bleift, schreift d'Aktioun, den exakte Feeler an e k
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Den speziellen Server schafft GameUserSettings.ini. Synix behält déi generéiert Datei a verwalt d'Serverinstellungen déi duerch Startoptiounen geliwwert ginn.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Erfuerdert eng kompatibel Metamod:Source an SourceMod Build fir dës Serverversioun. Kompiliéiert .smx Plugins ginn an FortressForever/Addons/Sourcemod/Plugins; déi begleitend iwwersetzungen, gamedaten an extensiounen halen hir dokumentéiert folders.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbindungsprobleemer a Spillerzäite</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installéiert oder aktualiséiert e Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installéiert oder aktualiséiert e Server MODPACK
 1. Maacht eng voll-Server Backup a stoppen den Server. Benotzt Synix mat normale Windows Berechtigungen.
 2. Setzt an ufänkt déi exakt Minecraft Versioun vum Package, Loader a Loader Build als éischt.
-3. Am Minecraft Kontrollzentrum → Mods &amp; Plugins, wielt Import Server Pack. Wielt e Modrinth .mrpack oder e komplette Server ZIP deen tatsächlech Mods / Plugins an Konfiguratiounsdateien enthält.
+3. Mods &amp; Plugins → Import / Update Pack  ·  JAR / ZIP / MRPACK
 4. Optional Server Mods ginn iwwersprangen, ausser wann optional Server Mods Include ausgewielt ass. D'Modrinth-Entscheedungen an d'Client-overrides ginn net importéiert.
 5. Iwwerpréift d'Scanresultater, Metadatenkontrollen, verpasst Inhalt an all Dateie déi bäigefüügt, ersat oder geläscht ginn. Bestätegt nëmmen, wann d'Quell an d'Ännerunge passend sinn.
 6. Start manuell no der Installatioun, liest d'Konsole an probéiert eng passend Clientverbindung.
 
-Den Importeur leeft net Pack-Lieferung Startskripter aus, ersetzt Welten oder iwwerschreift Root server.properties. Download de komplette Serverpakket vum Auteur wann en CurseForge Client Export nëmmen e Download Manifest enthält. Private Downloads, net ënnerstëtzt Hosts oder net ënnerstëtzt Loaders brauchen den Autor ënnerstëtzt Server Fichieren; Synix ëmgehéiert d'Beschränkungen vum Provider net.
+Den Importeur leeft net Pack-Lieferung Startskripter aus, ersetzt Welten oder iwwerschreift Root server.properties. Download de komplette Serverpakket vum Auteur wann en CurseForge Client Export nëmmen e Download Manifest enthält. Private Downloads, net ënnerstëtzt Hosts oder net ënnerstëtzt Loaders brauchen den Autor ënnerstëtzt Server Fichieren; Synix ëmgehéiert d'Beschränkungen vum Provider net.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth Downloads sinn hash-checkéiert. Ënnerstëtzt JAR Metadaten ginn op Loader, Client-nëmmen Inhalt, duplizéiert ID'en an deklaréiert Ofhängegkeeten kontrolléiert ouni de JAR ze lafen. Onbekannt Metadaten an komplex Versiounsbereichen brauchen Iwwerpréiwung. E klenge Scan oder e Mangel u identifizéierten Konflikter garantéiert net datt e Mod sécher oder kompatibel ass. Vermisst Abhängegkeeten ginn net roueg erofgelueden.
 
-D'Wiederimport vum selwechte genannt Pack kann seng virdru verwaltete JARs entfernen, déi net méi präsent sinn, awer nëmmen wann dës Dateien nach ëmmer mat hiren opgehollte Hash matmaachen. Net verwaltete JARs a Weltdateien ginn net geläscht. Konfiguratiounsdateien, déi vum neie Package zur Verfügung gestallt ginn, kënnen déi eelere ersetzen; d'View weist se ier Dir bestätegt. Den selwechten Server-ZIP Dateiennumm bei der Aktualiséierung vun deem Pack ze halen, sou datt et als déiselwecht Pack erkannt gëtt.
+Add-on ID  ·  1.0 → 1.1  ·  Entfernt mod-1.0.jar  ·  Addéieren mod-1.1.jar  ·  Ännerung vun der Erhuelung → Ännerungen annuléieren / recuperéieren
 
 D'Weltverwaltung
 Benotzt Welten fir anerkannt Welten ze léieren. Import Welt ZIP kopéiert eng matmaachen-Editioun Welt an en neie genannt Ordner; et iwwerschreift keng existent Welt oder gëtt net tëscht Java an Bedrock konvertéiert. Wielt eng installéiert Welt a Aktivéiert Welt fir den Niveau-Numm an d'Weltinstellunge vu Synix zesummen ze änneren. De nächste Start laadt d'gewielte Welt. D'Ännerung vum Samen beaflosst d'Generatioun vun enger neier Welt, net existent Terrain.

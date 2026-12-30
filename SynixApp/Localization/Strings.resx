@@ -440,7 +440,7 @@
     <value>  🔒 [REQUIRED] {0}</value>
   </data>
   <data name="ServerSetup.Validation.MinecraftLoaderRequired" xml:space="preserve">
-    <value>  🔒 [MINECRAFT] No compatible loader build is selected.</value>
+    <value>  🔒 [MINECRAFT] Select a supported loader and a matching Loader Version.</value>
   </data>
   <data name="ServerSetup.Validation.RequirementDetail" xml:space="preserve">
     <value>  ⚠️ [REQUIREMENT] {0}</value>
@@ -607,7 +607,7 @@ Enter the credentials again and press Save Changes to protect them for this Wind
     <value>Synix installs the compatible {0} server loader. Add your own mods after installation.</value>
   </data>
   <data name="ServerSetup.Minecraft.NoCompatibleBuild" xml:space="preserve">
-    <value>No compatible {0} server build exists for Minecraft {1}.</value>
+    <value>No compatible {0} build exists for Minecraft {1}. Choose a different game version or loader.</value>
   </data>
   <data name="ServerSetup.Minecraft.Helper.ResolvedVanilla" xml:space="preserve">
     <value>Minecraft {0} uses the official Mojang server and Java {3}.</value>
@@ -5966,7 +5966,7 @@ Free up space or choose another save location, then try again.</value>
     <value>[CRITICAL] NeoForge installation requires Java {0}. Portable Java installation was not completed.</value>
   </data>
   <data name="Installer.Activity.ModsFolderReady" xml:space="preserve">
-    <value>[MINECRAFT] The mods folder is ready. Synix leaves mod selection and installation to the user.</value>
+    <value>[MINECRAFT] The mods folder is ready. Open Content library in Minecraft Control Center to add mods or a pack.</value>
   </data>
   <data name="Installer.Activity.GeneratingLauncher" xml:space="preserve">
     <value>[SYSTEM] Generating the Minecraft {0} Start.bat bootstrapper...</value>
@@ -11092,7 +11092,7 @@ Any other custom configuration values will be removed.</value>
     <value>Individual add-ons</value>
   </data>
   <data name="MinecraftWorkspace.ImportPack" xml:space="preserve">
-    <value>Import / update pack</value>
+    <value>Install mods / pack</value>
   </data>
   <data name="MinecraftWorkspace.Checks" xml:space="preserve">
     <value>Compatibility checks</value>
@@ -11224,7 +11224,7 @@ Update before maintenance: {5}</value>
     <value>Import a Java or Bedrock world ZIP into a NEW folder, then select it to use it. Existing worlds are not replaced. Editions are not converted. Switching does not upgrade, downgrade, or verify a world's game/mod compatibility; back up first.</value>
   </data>
   <data name="MinecraftWorkspace.ModsHelp" xml:space="preserve">
-    <value>Inspect JAR metadata and dependencies, manage individual add-ons, or review a complete server pack. Use the pack's exact game version and loader build. Compatibility checks are advisory and do not prove that code is safe or that every mod will work.</value>
+    <value>Open Individual add-ons to browse Modrinth or import local files. You can also drop JARs, a folder of JARs, a ZIP or a Modrinth pack onto this list. Review the changes before installing.</value>
   </data>
   <data name="MinecraftWorkspace.BackupsHelp" xml:space="preserve">
     <value>Full backups include the server folder, worlds, add-ons, and configuration. Stop the server first. Verify integrity before restoring. Restoring replaces server files; receipts verify archive integrity, not whether the backup contains a pre-existing problem.</value>
@@ -11251,7 +11251,7 @@ Update before maintenance: {5}</value>
     <value>Use the selected world on the next start? The current world stays on disk. Only choose a world compatible with this server's edition, version, and mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Import this trusted server pack? A Modrinth pack can download referenced files from approved HTTPS sources. Mods and game scripts run code inside the game server. Layout, hash, compatibility, and available antivirus checks are not a safety guarantee. Review all changes before applying them.</value>
+    <value>Review these files from a trusted source? Modrinth and CurseForge packs may download files from approved HTTPS sources. Mods and scripts can run code when your server starts. Check the version comparison and any removals before applying. Compatibility and antivirus checks cannot guarantee safety.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Checks read metadata without loading mod code. Complex version ranges, conditional dependencies, and some bundled/legacy metadata require manual review. These checks do not guarantee compatibility or absence of malware.</value>
@@ -11278,7 +11278,7 @@ Update before maintenance: {5}</value>
     <value>Review before applying: {0} new • {1} replaced • {2} removed. Previous files are retained for recovery. No server is started.</value>
   </data>
   <data name="MinecraftWorkspace.Error.Runtime" xml:space="preserve">
-    <value>The requested stable server build or its download metadata is unavailable. Refresh the version/build selection and try again.</value>
+    <value>The selected server build or its installer is unavailable. Refresh the version selection and try again.</value>
   </data>
   <data name="MinecraftWorkspace.Error.Size" xml:space="preserve">
     <value>This content exceeds the supported file, metadata, or total-size limits.</value>
@@ -11293,7 +11293,7 @@ Update before maintenance: {5}</value>
     <value>A file changed since review or since this operation. Refresh and review again. No unrelated edits will be overwritten.</value>
   </data>
   <data name="MinecraftWorkspace.Error.Layout" xml:space="preserve">
-    <value>The package layout or path is unsafe, ambiguous, or unsupported. Select a supported server pack or world archive.</value>
+    <value>Check the archive layout and file names. Select JARs and ZIPs of add-ons together. Choose complete packs one at a time. Use a Modrinth or CurseForge manifest to match a pack’s versions.</value>
   </data>
   <data name="MinecraftWorkspace.Error.ActiveWorld" xml:space="preserve">
     <value>This is the active imported world. Switch to another world before undoing its import.</value>
@@ -11320,7 +11320,7 @@ Update before maintenance: {5}</value>
     <value>The content type does not match the selected server software. Mods need the matching mod loader; Bukkit/Paper plugins need a plugin runtime.</value>
   </data>
   <data name="MinecraftWorkspace.Error.CurseForgeManifest" xml:space="preserve">
-    <value>This is a CurseForge client manifest, not a complete server pack. Download the author's server ZIP containing the actual mods and configs; unavailable files are not silently skipped.</value>
+    <value>Synix could not retrieve every required file from CurseForge. Download the author's full server ZIP with the actual mods and configs. Manifest downloads require an approved SYNIX_CURSEFORGE_API_KEY and permission from the mod authors.</value>
   </data>
   <data name="MinecraftWorkspace.Error.PackVersion" xml:space="preserve">
     <value>The pack's Minecraft version and loader/build must match this server. Select and apply that exact runtime first. Unsupported loaders are not substituted.</value>
@@ -11854,7 +11854,7 @@ Closing a details or resource-monitor window does not stop the game. Use the das
 2. Edit the server settings script to define map selection lists, tickers, and passwords.
 
 3. Official Documentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Choose the Minecraft edition before choosing mods or connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Choose the Minecraft edition before choosing mods or connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
 
 SET UP THE SERVER
 1. Create a Minecraft entry and select Java or Bedrock.
@@ -11866,14 +11866,14 @@ SET UP THE SERVER
 7. Back up the working world before adding mods.
 
 JAVA AND BEDROCK
-Java choices include Vanilla, Fabric, Forge, NeoForge, Paper, and Purpur where builds are available. Use the version and build selectors; Paper and Purpur use plugins, while Fabric, Forge, and NeoForge use their matching mods. Synix downloads the selected runtime from its official provider.
+Java choices include Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, and Purpur. Choose Game Version under Server identity. Under Minecraft Runtime, choose the loader and a compatible build. For NeoForge, open Game Version to see which releases offer stable builds. Install the server before adding mods in Minecraft Control Center. Paper and Purpur use plugins.
 
 Bedrock uses the official Bedrock Dedicated Server package and does not use Java.
 
 MATCH THE MODS
 Choose the loader required by your mods. Match the Minecraft version, loader, dependencies, and any client-side requirements.
 
-Fabric, Forge, NeoForge, and plugin-server packages are not interchangeable. Creating a mods or plugins folder does not install the required loader or server framework. Browse Catalog is not automatic modpack or dependency installation.
+Choose server mods built for your loader and Minecraft release. Some Fabric mods can run on Quilt. Check the author&apos;s instructions, especially for older versions. Synix inspects the metadata before installation.
 
 CONFIGURATION
 Configure manages server.properties and edition-specific settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
@@ -12101,19 +12101,19 @@ If the problem persists, record the action, exact error, and a short redacted lo
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>The dedicated server creates GameUserSettings.ini. Synix preserves that generated file and manages the server settings supplied through launch options.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requires a compatible Metamod:Source and SourceMod build for this server version. Compiled .smx plugins go in fortressforever/addons/sourcemod/plugins; accompanying translations, gamedata and extensions retain their documented folders.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Connection Tests and Player Counts</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALL OR UPDATE A SERVER MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL OR UPDATE A SERVER MODPACK
 1. Make a full-server backup and stop the server. Use Synix with normal Windows permissions.
-2. Set and apply the pack&apos;s exact Minecraft version, loader, and loader build first.
-3. In Minecraft Control Center → Mods &amp; Plugins, choose Import Server Pack. Select a Modrinth .mrpack or a complete server ZIP containing actual mods/plugins and configuration files.
+2. Match Game Version under Server identity and the loader settings under Minecraft Runtime to the pack. If you change versions, back up your worlds, save and choose Apply selected runtime in Minecraft Control Center.
+3. In Minecraft Control Center → Mods &amp; Plugins, choose Install mods / pack or drop files onto the list. Select one or more JARs, one ZIP of mods, a complete server ZIP, or a Modrinth .mrpack.
 4. Optional server mods are skipped unless Include optional server mods is selected. Client-only Modrinth entries and client overrides are not imported.
 5. Review the scan result, metadata checks, skipped content, and every file to be added, replaced, or removed. Confirm only if the source and changes are appropriate.
 6. Start manually after installation, read the console, and test a matching client connection.
 
-The importer does not run pack-supplied launch scripts, replace worlds, or overwrite root server.properties. Download the author&apos;s full server pack if a CurseForge client export contains only a download manifest. Private downloads, unsupported hosts, or unsupported loaders need the author&apos;s supported server files; Synix does not bypass provider restrictions.
+The importer skips launch scripts, worlds and root server.properties. CurseForge manifests with file references require an approved API key in SYNIX_CURSEFORGE_API_KEY and files available for distribution. Use the author&apos;s full server ZIP if any required file is unavailable.
 
-Modrinth downloads are hash-checked. Supported JAR metadata is inspected for loader, client-only content, duplicate IDs, and declared dependencies without running the JAR. Unknown metadata and complex version ranges require review. A clean scan or a lack of identified conflicts does not guarantee a mod is safe or compatible. Missing dependencies are not silently downloaded.
+Synix checks each download against the file size and hash reported by the pack or provider. Supported JAR metadata is inspected for loader, client-only content, duplicate IDs, and declared dependencies without running the JAR. Unknown metadata and complex version ranges require review. A clean scan or a lack of identified conflicts does not guarantee a mod is safe or compatible. Missing dependencies are not silently downloaded.
 
-Reimporting the same named pack can remove its previously managed JARs that are no longer present, but only when those files still match their recorded hashes. Unmanaged JARs and world files are not removed. Configuration files supplied by the new pack can replace older ones; the preview shows them before you confirm. Keep the same server-ZIP filename when updating that pack so it is recognized as the same pack.
+Reimporting the same named pack can remove its previously managed JARs that are no longer present, but only when those files still match their recorded hashes. When a new JAR has the same unique mod ID and loader as an installed JAR with a different filename, the preview shows the version change and removal of the older file. Review configuration replacements too. Keep the same server ZIP name for whole-pack updates. Use Recovery to undo the changes.
 
 WORLD MANAGEMENT
 Use Worlds to list recognized worlds. Import World ZIP copies one matching-edition world into a new named folder; it does not overwrite an existing world or convert between Java and Bedrock. Select an installed world and Activate World to change level-name and Synix&apos;s world setting together. The next start loads the selected world. Changing the seed affects generation of a new world, not existing terrain.

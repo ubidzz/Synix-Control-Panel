@@ -11256,7 +11256,7 @@ Okukyusakyusa nga tonnalongoosa: {5}</value>
     <value>Oyinza okukozesa ensi ey'olubereberye? Ensi ey'okutuusa kati ebeera ku diski. Funa ensi yokka egirina akakwate n'enkyusa ya server eno, enkyusa, ne mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Okuggya mu nsi ekiwandiiko kino eky'obwesige? Modrinth pack esobola okulonda fayiro ezikozesebwa okuva mu nsibuko za HTTPS ezaasiimibwa. Mods n'ebiwandiiko by'omuzannyo bifulumya koodi munda mu server y'omuzannyo. Enkola y'okukozesa ebikozesebwa, enkola ey'okukakasa nti ebikozesebwa bikwatagana, n'ebikozesebwa mu kukozesa ebikozesebwa ku bulumbaganyi tebikuuma bukuumi. Weekenneenye enkyukakyuka zonna ezikoleddwa nga tonnazikozesa.</value>
+    <value>Okuggya mu nsi ekiwandiiko kino eky'obwesige? Modrinth / CurseForge pack esobola okulonda fayiro ezikozesebwa okuva mu nsibuko za HTTPS ezaasiimibwa. Mods n'ebiwandiiko by'omuzannyo bifulumya koodi munda mu server y'omuzannyo. Enkola y'okukozesa ebikozesebwa, enkola ey'okukakasa nti ebikozesebwa bikwatagana, n'ebikozesebwa mu kukozesa ebikozesebwa ku bulumbaganyi tebikuuma bukuumi. Weekenneenye enkyukakyuka zonna ezikoleddwa nga tonnazikozesa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Enkola y'okukebera esoma metadata nga tebikubye koodi ya mod. Enkola ez'enjawulo ez'okuvvuunula, enzikiriza ez'ekimu n'ebiwandiiko ebimu eby'obugagga byetaaga okukeberezebwa mu mikono. Okukebera kuno tekukakasa nti programu enkambwe zikwatagana oba tezikyaliwo.</value>
@@ -11859,7 +11859,7 @@ Okusiba akasanduuko k'ebintu oba akawungeezi k'eby'obugagga tekimalako muzannyo.
 2. Yiga enkola y'okuteekawo obuweereza okusobola okunnyonnyola olukalala lw'okulonda olupapula, ebiwandiiko, n'ama passwords.
 
 3. Ekiwandiiko ky'Obuyinza: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Funa eddiyo ya Minecraft nga tonnaba kusala mods oba entekateeka z'okugatta. Java ne Bedrock ze zimu ku ngeri z'abaweereza; Bedrock si loader ya Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Funa eddiyo ya Minecraft nga tonnaba kusala mods oba entekateeka z'okugatta. Java ne Bedrock ze zimu ku ngeri z'abaweereza; Bedrock si loader ya Java.
 
 LOWOOZA OMUKONDA
 1. Ssaawo ekiwandiiko Minecraft n'olonda Java oba Bedrock.
@@ -11871,14 +11871,14 @@ LOWOOZA OMUKONDA
 7. Weeyongere okukola emirimu gy'omu nsi nga tonnaba kuddamu.
 
 Java NA BEDROCK
-Java by'osalawo birimu Vanilla, Fabric, Forge, NeoForge, Paper, ne Purpur nga wabaawo ebikozesebwa. Kozesa enkyusa n'okuteekawo eby'okulonda; Paper ne Purpur bakozesa plugins, ate Fabric, Forge, ne NeoForge bakozesa mods zaabwe. Synix afulumya ekiseera eky'okutambuliramu ekiragiddwa okuva ku muweereza we ow'obuyinza.
+Java by'osalawo birimu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ne Purpur nga wabaawo ebikozesebwa. Kozesa enkyusa n'okuteekawo eby'okulonda; Paper ne Purpur bakozesa plugins, ate Fabric / Quilt, Forge, ne NeoForge bakozesa mods zaabwe. Synix afulumya ekiseera eky'okutambuliramu ekiragiddwa okuva ku muweereza we ow'obuyinza.
 
 Bedrock ekozesa enkola ya Bedrock Dedicated Server n'etakozesa Java.
 
 YINGIRIZA ENKONDO
 Salawo loader eyagambibwa abagenyi bo. Gisaana ne Minecraft eddiini, loader, ebyesigamiziddwa, n'ebisaanyizo byonna eby'omugenyi.
 
-Fabric, Forge, NeoForge, n'ebipakiti bya plugin-server tebikyusibwa. Okutonda folda ya mods oba plugins tekuteeka loader oba entegeka y'omuddugaza gye yeetaaga. Browse Catalog si modpack oba installation y'obwesigika.
+Fabric / Quilt, Forge, NeoForge, n'ebipakiti bya plugin-server tebikyusibwa. Okutonda folda ya mods oba plugins tekuteeka loader oba entegeka y'omuddugaza gye yeetaaga. Browse Catalog si modpack oba installation y'obwesigika.
 
 EKY'OKULONDA
 Configure efuga server.properties n'obutonde obukwata ku nkyusa. Java era esobola okukuyamba mu ngeri ya Spectator. Ebisaanyizo n'ebiragiro bya tekinologiya bibeera nga Minecraft bw'etusuubira.
@@ -12106,19 +12106,19 @@ Bwe kiba nti ekizibu ekyo tekinnaggwaawo, fuba okuwandiika ekikolwa ekyo, ensobi
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sserva ey'enjawulo ekola GameUserSettings.ini. Synix ekwata fayiro eno era n'ekwata enkola z'okuweereza eziweereddwa okuyitira mu by'okulonda.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kyetaagisa entegeka ya Metamod:Source ne SourceMod ezituukagana ku kivvulu kino. Plugins .smx ezikoleddwa zigenda mu fortressforever/addons/sourcemod/plugins; Enkyusa, gamedata n'ebiwandiiko ebikwatagana nabyo bibeera mu buwandiike bwabyo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ebigezo by'Okugatta n'Okutunuulira Abazannyi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>OKUSIMBULA oba Okussaawo Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>OKUSIMBULA oba Okussaawo Server MODPACK
 1. Fuba okuddaabiriza olupapula lwonna n'okuyimiriza olupapula. Kozesa Synix ng'olina ebisaanyizo bya Windows.
 2. Ssaawo n'otandika okukozesa enkyusa ya Minecraft, loader, ne loader.
-3. Mu Minecraft Control Center → Mods &amp; Plugins, welula Import Server Pack. Londa Modrinth .mrpack oba ZIP ey'obuweereza obujjuvu erimu mods/plugins ez'amazima n'ebiwandiiko by'enteekateeka.
+3. Mods &amp; Plugins → Empeereza y'Okuggya / Okuggya  ·  JAR / ZIP / MRPACK
 4. Mods z'omuddugavu ez'okwesalirawo ziggibwawo okuggyako ng'okuteekawo mods z'omuddugavu ez'okwesalirawo kulondeddwa. Modrinth entuuyo z'omugenyi zokka n'ebiwandiiko by'omugenzi ebikwataganyizibwa nabyo tebifulumizibwa.
 5. Weekenneenye ebivudde mu kunoonyereza, okukebera metadata, omutindo gw'omutwe ogutabaamu, n'ebiwandiiko byonna ebigenda okwongerwako, okuddaabirizibwa, oba okuggibwawo. Bikkirize kyokka singa ensibuko n'enkyukakyuka bikyali bituufu.
 6. Tandika okukikozesa oluvannyuma lw'okuteekawo, soma ekiteeso, era gezaako okukebera akakwate ak'omugenyi.
 
-Omufulumizi tassa mu nkola biwandiiko bya kutandika ebiweereddwa mu mpeke, takyusa nsi, wadde okuwandiika ku server.properties. Download server pack ey'omuwandiisi bw'eba ng'ekiteeka kya CurseForge kirimu ekiragiro ky'okukoppolola kyokka. Okuzannya ebintu eby'ekyama, host ezitawagirwa, oba loaders ezitawagirwa zeetaaga fayiro z'omuwandiisi eziwagirwa; Synix teyeefiiriza buzibu bwa bawagizi.
+Omufulumizi tassa mu nkola biwandiiko bya kutandika ebiweereddwa mu mpeke, takyusa nsi, wadde okuwandiika ku server.properties. Download server pack ey'omuwandiisi bw'eba ng'ekiteeka kya CurseForge kirimu ekiragiro ky'okukoppolola kyokka. Okuzannya ebintu eby'ekyama, host ezitawagirwa, oba loaders ezitawagirwa zeetaaga fayiro z'omuwandiisi eziwagirwa; Synix teyeefiiriza buzibu bwa bawagizi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads ze ziddukiddwa. Metadata ya JAR eyesigamiziddwa yeetegerezebwa ku loader, omutindo gw'omugenyi gwokka, ID ez'enjawulo, n'obwesigika obwategekeddwa awatali kutambuza JAR. Obulungi bw'ebiwandiiko ebikwatagana n'ebiwandiiko by'ebiwandiiko eby'enjawulo tebitegeerekeka. Okukebera obulungi oba obutasobola kulaba buzibu bwonna tekitegeeza nti mod erina obukuumi oba nti ekwatagana. Enkolagana ezisooka tezitwalibwa mu bugenderevu.
 
-Okuyingiza mu kibinja kye kimu ekiyitibwa kisobola okuggyawo JAR ezikoleddwa edda nga tezikyaliwo, naye ng'ezo fayiro zikyagenda mu maaso n'okutuusa ku hash ezaazimbiddwa. JAR n'ebiwandiiko by'ensi ebitali mu buyinza tebiggibwawo. Ebiwandiiko by'okuteekawo ebiweereddwa mu kivvulu ekiggya bisobola okudda mu kifo ky'ebiwandiiko eby'edda; Ebisooka bibalaga nga tonnakkiriza. Kwata erinnya ly'essanduuko y'e-server-ZIP lye limu ng'okolera packet eyo okusobola okukitegeera ng'ekikonde kye kimu.
+Ekiwandiiko ekirala  ·  1.0 → 1.1  ·  Ggyayo mod-1.0.jar  ·  Weeyongere mod-1.1.jar  ·  Ekyusa okuddaabiriza → Okuggyawo / okuzzaawo enkyukakyuka
 
 OBUKULU BWA BULUNGU
 Kozesa Ensi okuwandiika ensi ezimanyiddwa. Yingiza World ZIP ekikopo ekimu eky'ensi ekikwatagana n'ekitabo mu folda empya eyitibwa; tekikoma kuwandiika nsi eriwo oba okukyuka wakati wa Java ne Bedrock. Funa ensi eyateekebwawo n'okukolamu ensi okukyusa linnya ly'omutindo n'ensi ya Synix wamu. Okutandika okw'okubiri kuzimba ensi eyalondeddwa. Okukyusa ensigo kukwata ku kuzaala ensi empya, so si nsi eriwo kati.

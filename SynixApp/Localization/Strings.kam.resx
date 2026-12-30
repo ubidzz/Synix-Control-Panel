@@ -11256,7 +11256,7 @@ Kũvĩndũa maũndũ matanamba kũtũmĩwa: {5}</value>
     <value>We no ũtũmĩe nthĩ ĩla ũnyuvĩte? Nthĩ ĩno ya ũmũnthĩ yĩthĩawa ĩilyĩ o ũndũ yĩilyĩ mbeenĩ. Nyuva nthĩ ĩla yĩ na ũalyũlo, mbulosua, na modũ ila syĩ nthĩnĩ wa seva ĩno.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Kwoosa ngelekany'o ya mũthũkũmi wa Yeova. Paketi ya Modrinth no ĩlike mavukunĩ ala monanĩtw'e kuma mavukunĩ ala manyuvĩtwe HTTPS. Syĩndũ ila iseũvĩtw'e nĩ mũndũ mwene kana kombiũta ĩseũvĩtw'e na masinĩ syĩkaa maũndũ asu. Kũsiĩĩa kombiũta, kũandĩka mesengyi mbuku, kũtũmĩana kombiũta na kombiũta, na kũkwatya ĩla kombyũta yĩũtũmĩa simũ, ti maũndũ matonya kũtuma ĩkala yĩ ndũmu. Ũtanamba kwosa ĩtambya yĩngĩ, sũanĩa ĩngĩ moalyũku ala meekiwe.</value>
+    <value>Kwoosa ngelekany'o ya mũthũkũmi wa Yeova. Paketi ya Modrinth / CurseForge no ĩlike mavukunĩ ala monanĩtw'e kuma mavukunĩ ala manyuvĩtwe HTTPS. Syĩndũ ila iseũvĩtw'e nĩ mũndũ mwene kana kombiũta ĩseũvĩtw'e na masinĩ syĩkaa maũndũ asu. Kũsiĩĩa kombiũta, kũandĩka mesengyi mbuku, kũtũmĩana kombiũta na kombiũta, na kũkwatya ĩla kombyũta yĩũtũmĩa simũ, ti maũndũ matonya kũtuma ĩkala yĩ ndũmu. Ũtanamba kwosa ĩtambya yĩngĩ, sũanĩa ĩngĩ moalyũku ala meekiwe.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Syĩndũ ila iĩkĩĩthasya kana ve kĩndũ kĩ na vata wa kũtumbĩthw'a, nitonya kũsoma metadata. Nĩ kana tũmanye ũndũ tũtonya kwĩka ũu, nũseo tũkekalaa twĩ metho tũmanye ũndũ tũtonya kwĩka nĩ kana tũmanye ũndũ tũtonya kwĩka. Kũsiw'a kũu kũitumaa andũ methĩwa mate na ũlũsani kana mate na ũlũsani.</value>
@@ -11859,7 +11859,7 @@ Kũvingũa ndĩlĩsyanĩ ya kũsisya syĩndũ ila syĩ kw'o kana kũvingũa ndĩ
 2. Sisya mũandĩko wa kũvangĩthya maũndũ nĩ kana ũmanye maũndũ ala me nthĩnĩ wa kaati, tũmaũndũ twa kũkũnĩa simũ, na ndeto sya ũsiĩlo.
 
 3. Maũndũ ma kwĩkwatw'a: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Ũtanamba kũnyuva nzĩa sya kũvĩndũa maũndũ, no ũnyuve Mbivilia ĩla ĩalyũlĩtwe Minecraft. Java na Bedrock nĩ mĩthemba yĩ kĩvathũkany'o ya seva; Bedrock ti loader ya Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Ũtanamba kũnyuva nzĩa sya kũvĩndũa maũndũ, no ũnyuve Mbivilia ĩla ĩalyũlĩtwe Minecraft. Java na Bedrock nĩ mĩthemba yĩ kĩvathũkany'o ya seva; Bedrock ti loader ya Java.
 
 ĨTHYĨWA NA MŨTŨMBI
 1. Ũmba namba ya Minecraft na ũimantha namba ya Java kana Bedrock.
@@ -11871,14 +11871,14 @@ Kũvingũa ndĩlĩsyanĩ ya kũsisya syĩndũ ila syĩ kw'o kana kũvingũa ndĩ
 7. Ĩka ũkunĩkĩli ĩũlũ wa maũndũ ala ũtonya kwĩka ũtanamba kwongela mosũngĩo.
 
 Java NA BEDROCK
-Mĩio ĩla ĩtũmĩawa nĩ Java nĩ Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur. Tũmĩa ũvano ũsu na ũyũmbany'a syĩndũ ila itonya kũũtũmĩa; Paper na Purpur matũmĩaa ma-plugin, namo Fabric, Forge, na NeoForge matũmĩaa ma-mode moo. Synix nĩyumasya ndatĩka ĩla ĩnyuvĩtwe kuma kwa mũnengani wayo wa simũ.
+Mĩio ĩla ĩtũmĩawa nĩ Java nĩ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur. Tũmĩa ũvano ũsu na ũyũmbany'a syĩndũ ila itonya kũũtũmĩa; Paper na Purpur matũmĩaa ma-plugin, namo Fabric / Quilt, Forge, na NeoForge matũmĩaa ma-mode moo. Synix nĩyumasya ndatĩka ĩla ĩnyuvĩtwe kuma kwa mũnengani wayo wa simũ.
 
 Bedrock ĩtũmĩaa mũio wa mwanya wa Bedrock Dedicated Server na ndĩtũmĩaa Java.
 
 ĨTHĨWA NA MAVINDA
 Nyuva loader ĩla ũkwenda. Ĩkwatĩanĩe na Mbivilia ya Minecraft, loader, maũndũ ala mũndũ ũkwendeew'a namo, na maũndũ onthe ala mũeni wendaa.
 
-Mbulosua ya Fabric, Forge, NeoForge, na Plugin-server ti sya kũalyũka. Kũmbany'a folda ya mods kana plugins kũitumaa vethĩwa vata wa loader kana server framework. Kĩlungu kya Browse Catalog kĩyĩsa kũtũmĩwa ta modpack kana kũũngamĩa maũndũ.
+Mbulosua ya Fabric / Quilt, Forge, NeoForge, na Plugin-server ti sya kũalyũka. Kũmbany'a folda ya mods kana plugins kũitumaa vethĩwa vata wa loader kana server framework. Kĩlungu kya Browse Catalog kĩyĩsa kũtũmĩwa ta modpack kana kũũngamĩa maũndũ.
 
 KŨLĨKANY'A
 Wĩa wa Configure nĩ kũtongoesya maũndũ ma server.properties na ala makonetye Mbivilia. O na ĩngĩ, Java yĩthĩawa na nzĩa ya kwĩloela. Maũndũ ma tekinolongyia na maũndũ ala matongoew'e nĩmo maĩlĩte kwĩthĩwa mailyĩ o tondũ Minecraft wendaa.
@@ -12106,19 +12106,19 @@ Ethĩwa thĩna ũsu nũendeee, ĩandĩka ũndũ weekie, ĩvĩtyo yĩla weekie, n
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Syĩndũ ila syatũmĩawa kũseũvya simũ isu nĩ GameUserSettings.ini. Synix nĩyĩkalaa yĩsũvĩĩte ĩsandũkũ yĩu na ĩiũngamĩa mĩvango ya seva ĩla yĩ vo kwĩsĩla nzĩa sya kwambĩĩa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Nĩvethĩawa vata wa kũtumbĩthw'a kwa metamod:Source na SourceMod. Mĩthemba ya .smx ĩla ĩseũvĩtw'e ĩtw'ĩka fortressforever/addons/sourcemod/plugins; Mavuku ala matũmĩawa kũalyũla Mbivilia, mavukunĩ ma kũthaũka, na mavukunĩ ma kwongeleela ala matũmĩawa kũalyũla Mbivilia nĩmaumasya mavisa moo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Maũndũ ma Kũtũmĩa Ũtonyi wa Kũtũmĩa Indaneti</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>ŨNDŨ WA KWĨTHYĨWA KYA VATA NA KŨVINDA MODPACK ya Seva
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>ŨNDŨ WA KWĨTHYĨWA KYA VATA NA KŨVINDA MODPACK ya Seva
 1. Ĩka ũkunĩkĩli ĩũlũ wa kĩla kĩendeee na ũimĩsiĩĩa. Tũmĩa Synix wĩ na mĩvaka ya Windows.
 2. Ambĩĩsya na ũitũmĩa ũvoo ũla wosanĩte nesa vyũ na Mbivilia ya Minecraft, loader, na loader.
-3. Nthĩnĩ wa Minecraft Control Center → Mods &amp; Plugins, na ĩndĩ ũithi Kĩsesenĩ kya kw'oko kwa aũme Nyuva Modrinth .mrpack kana Seva yĩ na mbulosua yĩtawa ZIP ĩandĩkĩtwe na maũndũ ma kũseũvya.
+3. Mods &amp; Plugins → Ĩsese ya Import / Update  ·  JAR / ZIP / MRPACK
 4. O na ĩngĩ, ti lasima tũvathũkany'e nzĩa ila syĩtĩkĩlĩtw'e sya kũseũvya syĩndũ ila syĩtĩkĩlĩtw'e. Mavuku ma Modrinth ala matũmĩawa nĩ mũthũkũmi e weka na mavukunĩ ala matũmĩawa nĩ mũthũkũmi ti ma kũthoow'a.
 5. Sisya nesa kĩla kyesie kumĩthw'a, ũkunĩkĩli wa metadata, ũvoo ũla ũtaumĩthĩtw'e, na visa syonthe ila syaĩle kwongeleelwa, kũtũngĩwa, kana kũvetwa. Ĩka ũkunĩkĩli ethĩwa ve vata wa kũvĩndũa vala syumĩte na ethĩwa ve vata wa kwĩka ũu.
 6. Yambĩĩa na kw'oko ĩtina wa kũmwĩkĩa, soma kombiũta ĩsu, na ũyĩka ũkunĩkĩli ĩũlũ wa ũndũ ũendeee.
 
-Mũnengani wa mĩio ya kwĩnza ndathũkũmaa wĩa wa kũtwaa mĩio ya kwĩnza, kũvĩndũa nthĩ, kana kũandĩka mũsingi wa server.properties. Nĩ kana ũkwate ũvoo w'onthe ũla waĩle kũandĩkĩthw'a mũvĩanĩ ũsu, no ũtũmĩe CurseForge Kũthoow'a kw'onthe kũla kũandĩkĩthĩtw'e nĩ kasũmba ka kũthoosya syĩndũ kwĩthĩawa na ũvano wa kumya mĩvothi. Mavuku ma kumya maũvoo, mavukunĩ ala matethetw'e, kana mavukunĩ ala matethetw'e nĩ mũandĩki nĩmaĩle kũtũmĩwa nĩ mũandĩki. Synix ndĩvĩtũkanaa na mĩvaka ya mũnengani wa syĩndũ.
+Mũnengani wa mĩio ya kwĩnza ndathũkũmaa wĩa wa kũtwaa mĩio ya kwĩnza, kũvĩndũa nthĩ, kana kũandĩka mũsingi wa server.properties. Nĩ kana ũkwate ũvoo w'onthe ũla waĩle kũandĩkĩthw'a mũvĩanĩ ũsu, no ũtũmĩe CurseForge Kũthoow'a kw'onthe kũla kũandĩkĩthĩtw'e nĩ kasũmba ka kũthoosya syĩndũ kwĩthĩawa na ũvano wa kumya mĩvothi. Mavuku ma kumya maũvoo, mavukunĩ ala matethetw'e, kana mavukunĩ ala matethetw'e nĩ mũandĩki nĩmaĩle kũtũmĩwa nĩ mũandĩki. Synix ndĩvĩtũkanaa na mĩvaka ya mũnengani wa syĩndũ.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Mavuku ala maumiw'e nĩ Modrinth nĩmaĩkĩĩthw'e. Masyĩtwa ala matũmĩawa kũĩkĩĩthya kana nĩvethĩĩtwe vata wa kũtumbĩthw'a kwa nzĩa syĩ kĩvathũkany'o, no matũmĩwe kũĩkĩĩthya kana nĩvethĩĩtwe vata wa kũtumbĩthw'a kwa nzĩa syĩ kĩvathũkany'o. Ve vata wa kũsisya metadata ĩla ĩtaĩ yĩsĩkĩe na mĩthemba yĩ kĩvathũkany'o ya Mbivilia. Kwĩthĩwa na ũkunĩkĩli mũseo kana kũema kwĩthĩwa na ithokoo ti kwasya kana mod nĩ nzeo kana nĩtonya kũtũmĩwa nesa. Mũndũ ndesa kumya syĩndũ ila ũtethĩawa nasyo ateũkũlya.
 
-Kũtũmĩa ĩngĩ ĩsandũkũ yĩu yĩ na ĩsyĩtwa yĩngĩ no kũvetange JAR ila syatũmĩiwe tene, ila itakethĩwa vo ĩngĩ, ĩndĩ no ĩla maũndũ asu maendeee kwĩanana na ndeto ila syaandĩkiwe. Mavuku ma JAR na ma World ala mataũngamĩwe maivetwa. Mavuku ma kũseũvya ala maumĩthĩtw'e nĩ kavuku kau no matũngĩĩe ala ma tene; Mbulosua ĩsu nĩyonanĩtye maũndũ asu matanamba kwĩkĩwa vinya. Ĩkalaa wĩ na ĩsyĩtwa o yĩu ya faili ĩla ũvandũkaa pakiti ĩsu nĩ kana yĩsĩkĩe ta pakiti o ĩsu.
+Ĩsandũkũ ya kwongeleela  ·  1.0 → 1.1  ·  Ĩvetanga mod-1.0.jar  ·  Ongela mod-1.1.jar  ·  Ĩka moalyũku maũndũnĩ ma kũtũngĩĩa → Kũvĩndũa / kũtũngĩĩa moalyũku
 
 MŨTHENYA WA KŨLONGANĨWA Kwa Nthĩ Yonthe
 Tũmĩa "Mavuku ma Ũvoo Mũseo" kũandĩka maũndũ ala ũtonya kwĩthĩwa ũtesĩ. Kwoosa ngelekany'o ĩno: Ve mũndũ watwie kũtumbĩthya mavuku kwa ithyomo syĩ kĩvathũkany'o, na eenda kũtũmĩa kĩthyomo kĩla ũkwenda. Mbivilia ndyaĩtye kana mũndũ aĩ atonya kwĩkala tene na tene. Java na Bedrock. ĩĩ Select an installed world and Activate World nĩ kana ũvĩndũe syĩtwa ya kĩsio SynixAndũ ĩũlũ wa nthĩ nĩmekĩte moalyũku maingĩ mũno. Wambĩlĩlyonĩ wa kĩlungu kĩĩ ve kĩlungu kĩngĩ kĩũneenea kĩla kĩũneenewa. Kĩtumi nũndũ kũvĩndũa mbeũ nĩkũtumaa nthĩ yĩthĩwa yĩ nzaũ, ĩndĩ ti atĩ no nginya nthĩ yĩthĩwe yĩ nzaũ na mbanake.

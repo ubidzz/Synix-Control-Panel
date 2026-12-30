@@ -11256,7 +11256,7 @@ Cusboonaysiinta ka hor dayactirka: {5}</value>
     <value>Isticmaal adduunka la doortay marka xigta? Dunida hadda jirta waxay ku sii jirtaa disk. Kaliya dooro adduun la jaan qaada daabacaadda, nooca, iyo mods ee server-kan.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Dhoofinta xirmadan serverka lagu kalsoonaan karo? Xirmada Modrinth waxay ka soo dejisan kartaa faylasha tixraaca laga helo ilo la ansixiyay ee HTTPS. Mods iyo qoraallada ciyaarta waxay ku shaqeeyaan koodhka gudaha serverka ciyaarta. Qaab dhismeedka, hash, iswaafajinta, iyo hubinta antivirus ee la heli karo ma aha dammaanad badbaado. Dib u eeg dhammaan isbeddellada ka hor intaadan isticmaalin.</value>
+    <value>Dhoofinta xirmadan serverka lagu kalsoonaan karo? Xirmada Modrinth / CurseForge waxay ka soo dejisan kartaa faylasha tixraaca laga helo ilo la ansixiyay ee HTTPS. Mods iyo qoraallada ciyaarta waxay ku shaqeeyaan koodhka gudaha serverka ciyaarta. Qaab dhismeedka, hash, iswaafajinta, iyo hubinta antivirus ee la heli karo ma aha dammaanad badbaado. Dib u eeg dhammaan isbeddellada ka hor intaadan isticmaalin.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Checks waxay aqriyaan metadata iyada oo aan la buuxin code mod. Kala duwanaanshaha noocyada adag, ku tiirsan shuruudaha, iyo qaar ka mid ah metadata-yada la isku daray / dhaxlay waxay u baahan yihiin dib-u-eegis gacanta. Baadhitaannadaas ma damaanad qaadi karaan in barnaamijyada xunxun ay la jaan qaadaan ama aysan jirin.</value>
@@ -11859,7 +11859,7 @@ Xidhitaanka faahfaahinta ama daaqadda kormeerka khayraadka ma joojiso ciyaarta. 
 2. Hagaaji qoraalka goobaha server-ka si loo qeexo liisaska xulashada khariidadda, calaamadaha, iyo erayada sirta ah.
 
 3. Dukumiintiyada rasmiga ah: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Dooro daabacaadda Minecraft ka hor intaadan dooran mods ama goobaha isku xirnaanta. Java iyo Bedrock waa noocyo server oo kala duwan; Bedrock ma aha xamuulka Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Dooro daabacaadda Minecraft ka hor intaadan dooran mods ama goobaha isku xirnaanta. Java iyo Bedrock waa noocyo server oo kala duwan; Bedrock ma aha xamuulka Java.
 
 Samee server-ka
 1. Abuur gelitaanka Minecraft oo dooro Java ama Bedrock.
@@ -11871,14 +11871,14 @@ Samee server-ka
 7. Ka hor intaadan ku darin qaababka shaqada.
 
 Java iyo BEDROCK
-Xulashada Java waxaa ka mid ah Vanilla, Fabric, Forge, NeoForge, Paper, iyo Purpur halkaas oo dhismaha la heli karo. Isticmaal nooca iyo dhiso xulashada; Paper iyo Purpur waxay isticmaalaan plugins, halka Fabric, Forge, iyo NeoForge ay adeegsadaan qaababkooda isku midka ah. Synix waxay ka soo dejisaa adeeg bixiyaha rasmiga ah waqtiga hawlgalka la doortay.
+Xulashada Java waxaa ka mid ah Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, iyo Purpur halkaas oo dhismaha la heli karo. Isticmaal nooca iyo dhiso xulashada; Paper iyo Purpur waxay isticmaalaan plugins, halka Fabric / Quilt, Forge, iyo NeoForge ay adeegsadaan qaababkooda isku midka ah. Synix waxay ka soo dejisaa adeeg bixiyaha rasmiga ah waqtiga hawlgalka la doortay.
 
 Bedrock wuxuu isticmaalaa xirmada rasmiga ah ee Bedrock Dedicated Server mana isticmaalo Java.
 
 Ku habboonaada
 Dooro loaderka ay u baahan yihiin mods aad. U dhigma nooca Minecraft, loaders, ku xiran, iyo shuruudaha dhinaca macmiilka.
 
-Xirmooyinka Fabric, Forge, NeoForge, iyo plug-server ma beddeli karaan. Abuuritaanka faylka mods ama plugins ma rakibto loaderka loo baahan yahay ama nidaamka server-ka. Browse Catalog ma aha modpack ama rakibaadda ku tiirsan.
+Xirmooyinka Fabric / Quilt, Forge, NeoForge, iyo plug-server ma beddeli karaan. Abuuritaanka faylka mods ama plugins ma rakibto loaderka loo baahan yahay ama nidaamka server-ka. Browse Catalog ma aha modpack ama rakibaadda ku tiirsan.
 
 Qaabka loo qaabeeyo
 Hagaajinta waxay maamushaa server.properties iyo goobaha daabacaadda gaarka ah. Java sidoo kale waxay bixisaa habka daawadayaasha. Qiimaha farsamada iyo amarradu waxay sii joogaan qaabka ay Minecraft filayso.
@@ -12106,19 +12106,19 @@ Haddii dhibaatadu sii socoto, diiwaangelinta tallaabooyinka, qaladka saxda ah, i
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server-ka loo qoondeeyay wuxuu abuuraa GameUserSettings.ini. Synix waxay kaydisaa faylka la abuuray waxayna maamushaa goobaha serverka ee lagu bixiyo ikhtiyaarrada bilowga.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Waxay u baahan tahay Metamod:Source iyo SourceMod dhismaha la jaan qaada nooca server-ka. Plugins-ka .smx ee la soo aruuriyay waxay ku shaqeeyaan fortressforever/addons/sourcemod/plugins; Turjumaadaha, xogta ciyaarta iyo kordhinta ay la socdaan waxay haystaan faylkooda dukumiintiyada.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Imtixaanka isku xirka iyo tirinta ciyaartoyda</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>DHAGEYSO ama cusbooneysii MODPACK Server
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>DHAGEYSO ama cusbooneysii MODPACK Server
 1. Ka dhig server-ka buuxda oo jooji serverka. Isticmaal Synix oggolaanshaha caadiga ah ee Windows.
 2. Go'aami oo ku dheji nooca saxda ah ee xirmada Minecraft, load, iyo loader dhismaha ugu horeysay.
-3. Xarunta Xakamaynta Minecraft → Mods &amp; Plugins, ka dooro Import Server Pack. Dooro Modrinth .mrpack ama ZIP server dhamaystiran oo ku jira mods / plugins dhabta ah iyo faylasha qaabeynta.
+3. Mods &amp; plugins → Xirmada dhoofinta / cusbooneysiinta  ·  JAR / ZIP / MRPACK
 4. Mods server ikhtiyaari ah waa la dhaafay haddii aan lagu dooran Mods server ikhtiyaari ah ku dar. Wax soo saarka Modrinth ee macaamiisha oo keliya iyo qalabka macaamiisha lagu wareejiyo lama soo dhoofiyo.
 5. Dib u eeg natiijada baaritaanka, hubinta metadata, waxyaabaha la dhaafay, iyo dhammaan faylasha lagu daro, beddelidda, ama tirtirida. Xaqiiji kaliya haddii isha iyo isbeddelka ay ku habboon yihiin.
 6. Ku bilow gacanta ka dib markii rakibidda, akhri qalabka, iyo tijaabi isku xirnaanta macmiilka.
 
-Dhoofiyuhu ma shaqeeyo barnaamijyada bilowga ee xirmada la bixiyo, ma beddeleyso adduunyo, ama ma overwrite root server.properties. Soo dejiso xirmo server buuxa ee qoraaga haddii dhoofinta macmiilka CurseForge ay ku jirto oo keliya buugga soo dejinta. Soo dejinta gaarka loo leeyahay, marti-geliyeyaasha aan la taageerin, ama loaders aan la taageerin waxay u baahan yihiin faylasha server-ka ee ay taageerayaan qoraaga; Synix ma dhaafto xaddidaadaha bixiyaha.
+Dhoofiyuhu ma shaqeeyo barnaamijyada bilowga ee xirmada la bixiyo, ma beddeleyso adduunyo, ama ma overwrite root server.properties. Soo dejiso xirmo server buuxa ee qoraaga haddii dhoofinta macmiilka CurseForge ay ku jirto oo keliya buugga soo dejinta. Soo dejinta gaarka loo leeyahay, marti-geliyeyaasha aan la taageerin, ama loaders aan la taageerin waxay u baahan yihiin faylasha server-ka ee ay taageerayaan qoraaga; Synix ma dhaafto xaddidaadaha bixiyaha.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads waa hash-sheegtay. Metadataha JAR ee la taageeray waxaa la baaray in ay jiraan loaders, content-ka kaliya ee macmiilka, aqoonsiyada duplicate, iyo kuxiranimada la sheegay iyada oo aan la shaqeynin JAR. Macluumaadka metadata ee aan la aqoon iyo noocyada kala duwan ee noocyada kala duwan waxay u baahan yihiin dib u eegis. Sawirka nadiifka ah ama la'aanta khilaafaadka la aqoonsan yahay ma damaanad qaadi karto in mod uu amaan yahay ama waafaqsan yahay. Xiriirada la'aanta ah lama soo degsado si aamusan.
 
-Dib u soo dejinta isku xirmada la yiraahdo waxay ka saari kartaa JAR-yada horay loo maareeyay ee aan hadda joogin, laakiin kaliya marka faylashaas ay weli la jaan qaadaan hash-yadooda la duubay. JAR-yada aan la maareynin iyo faylasha adduunka lama tirtiro. Dukumentiyada qaabeynta ee lagu soo bandhigay xirmada cusub waxay beddeli karaan kuwa hore; Muuqaalka hore ayaa muujinaya ka hor intaadan xaqiijin. U hay isla magaca faylka server-ZIP marka la cusbooneysiiyo xirmada si loo aqoonsado inay tahay isku xirmada.
+Aqoonsiga lagu daro  ·  1.0 → 1.1  ·  Ka saar mod-1.0.jar  ·  Ku dar mod-1.1.jar  ·  Beddelka soo kabashada → Dib-u-celinta / soo celinta isbeddelka
 
 Maamulka Adduunka
 Isticmaal Caalamka si aad u liis gareyso caalamka la aqoonsan yahay. Import World ZIP nuqul ka mid ah daabacaadda ku haboon dunida in folder cusub magacaabay; ma overwrites adduunka jira ama beddelid u dhexeeya Java iyo Bedrock. Dooro dunida lagu rakibay iyo Activate World si aad u bedesho magaca heerka iyo adduunka ee Synix. Bilowga soo socda wuxuu ku xiran yahay adduunka la doortay. Isbeddelka abuurka wuxuu saameyn ku yeelanayaa abuurista adduun cusub, ma aha dhulka jira.

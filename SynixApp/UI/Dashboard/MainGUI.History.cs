@@ -16,6 +16,20 @@ public partial class MainGUI
 	private readonly Dictionary<string, Task<ServerBackupHealth>> _pendingBackupHealth = new();
 	private System.Windows.Forms.Timer? _backupHealthTimer;
 	private ModernSettingsButton? _historyButton;
+	private readonly Label _installStatus = new()
+	{
+		Name = "minecraftInstallStatus", Dock = DockStyle.Fill, Height = 48, Visible = false,
+		AutoEllipsis = true, UseMnemonic = false, TextAlign = ContentAlignment.MiddleLeft,
+		Margin = new Padding(0, 5, 0, 0)
+	};
+
+	private void ShowInstallStatus(string? message)
+	{
+		if (_installStatus.IsDisposed || IsDisposed) return;
+		_installStatus.ForeColor = SettingsPalette.Accent;
+		_installStatus.Text = message ?? string.Empty;
+		_installStatus.Visible = message != null;
+	}
 	private ToolStripMenuItem? _historyMenuItem;
 	private bool _readingBackupHealth;
 
@@ -31,8 +45,9 @@ public partial class MainGUI
 		// Translated headings and actions get their own wrapping rows, not overlapping fixed coordinates.
 		activityCard.Controls.Clear();
 		activityCard.Padding = new Padding(16);
-		TableLayoutPanel layout = new() { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 3, Margin = Padding.Empty };
+		TableLayoutPanel layout = new() { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 4, Margin = Padding.Empty };
 		layout.ColumnStyles.Add(new(SizeType.Percent, 100));
+		layout.RowStyles.Add(new(SizeType.AutoSize));
 		layout.RowStyles.Add(new(SizeType.AutoSize));
 		layout.RowStyles.Add(new(SizeType.AutoSize));
 		layout.RowStyles.Add(new(SizeType.Percent, 100));
@@ -48,7 +63,8 @@ public partial class MainGUI
 		rtbLog.Margin = new Padding(0, 6, 0, 0);
 		layout.Controls.Add(lblActivityTitle, 0, 0);
 		layout.Controls.Add(actions, 0, 1);
-		layout.Controls.Add(rtbLog, 0, 2);
+		layout.Controls.Add(_installStatus, 0, 2);
+		layout.Controls.Add(rtbLog, 0, 3);
 		layout.SizeChanged += (_, _) => lblActivityTitle.MaximumSize = new Size(Math.Max(1, layout.ClientSize.Width), 0);
 		activityCard.Controls.Add(layout);
 		ThemeManager.Apply(activityCard);

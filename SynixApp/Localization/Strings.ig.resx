@@ -11256,7 +11256,7 @@ Melite tupu mmezi: {5}</value>
     <value>Iji ụwa a họọrọ mee ihe ná mbido ọzọ? Ụwa dị ugbu a na-anọgide na diski. Naanị họrọ ụwa dakọtara na mbipụta nke ihe nkesa a, nsụgharị, na mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ị na-ebubata ngwugwu ihe nkesa a tụkwasịrị obi? Ihe ngwugwu Modrinth nwere ike ibudata faịlụ ndị e zoro aka na ha site na isi mmalite HTTPS akwadoro. Mods na egwuregwu edemede na-agba ọsọ koodu n'ime egwuregwu nkesa. Nhazi, hash, ndakọrịta, na nchọpụta antivirus dịnụ abụghị nkwa nchekwa. Legodị mgbanwe ọ bụla e mere tupu i mee ya.</value>
+    <value>Ị na-ebubata ngwugwu ihe nkesa a tụkwasịrị obi? Ihe ngwugwu Modrinth / CurseForge nwere ike ibudata faịlụ ndị e zoro aka na ha site na isi mmalite HTTPS akwadoro. Mods na egwuregwu edemede na-agba ọsọ koodu n'ime egwuregwu nkesa. Nhazi, hash, ndakọrịta, na nchọpụta antivirus dịnụ abụghị nkwa nchekwa. Legodị mgbanwe ọ bụla e mere tupu i mee ya.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Checks na-agụ metadata na-enweghị loading mod koodu. Ọdịiche nsụgharị dị mgbagwoju anya, ịdabere na ọnọdụ, na ụfọdụ metadata agbakwunyere / nketa chọrọ nyocha aka. Nnyocha ndị a adịghị ekwe nkwa ndakọrịta ma ọ bụ enweghị malware.</value>
@@ -11859,7 +11859,7 @@ Imechi ihe ọmụma ma ọ bụ windo na-enyocha ihe onwunwe adịghị akwụs
 2. Dezie edemede ntọala ihe nkesa iji kọwaa ndepụta nhọrọ map, tickers, na okwuntughe.
 
 3. Ihe odide gọọmentị: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Họrọ mbipụta Minecraft tupu ịhọrọ mods ma ọ bụ ntọala njikọ. Java na Bedrock bụ ụdị sava dị iche iche; Bedrock abụghị a Java loader.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Họrọ mbipụta Minecraft tupu ịhọrọ mods ma ọ bụ ntọala njikọ. Java na Bedrock bụ ụdị sava dị iche iche; Bedrock abụghị a Java loader.
 
 Ịtọlite Ihe Nlekọta Ọrụ
 1. Mepụta ntinye Minecraft ma họrọ Java ma ọ bụ Bedrock.
@@ -11871,14 +11871,14 @@ Imechi ihe ọmụma ma ọ bụ windo na-enyocha ihe onwunwe adịghị akwụs
 7. Mee nkwado ndabere na mpaghara ọrụ tupu ị gbakwunye mods.
 
 JAVA NA BEDROCK
-Nhọrọ Java gụnyere Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur ebe nrụpụta dị. Jiri version na-ewu selectors; Paper na Purpur na-eji plugins, ebe Fabric, Forge, na NeoForge na-eji mods ha kwekọrọ. Synix na-ebudata oge ọsọ ahọpụtara site n'aka onye na-eweta ọrụ ya.
+Nhọrọ Java gụnyere Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur ebe nrụpụta dị. Jiri version na-ewu selectors; Paper na Purpur na-eji plugins, ebe Fabric / Quilt, Forge, na NeoForge na-eji mods ha kwekọrọ. Synix na-ebudata oge ọsọ ahọpụtara site n'aka onye na-eweta ọrụ ya.
 
 Bedrock na-eji ọrụ Bedrock Dedicated Server ngwugwu ma anaghị eji Java.
 
 NA-EJIRI ỤMỤ NDỊ Na-eme Ihe
 Họrọ loader chọrọ site gị mods. Dabara na Minecraft version, loader, dependencies, na ihe ọ bụla ahịa n'akụkụ chọrọ.
 
-Fabric, Forge, NeoForge, na ngwa mgbakwunye-ihe nkesa ngwugwu abụghị interchangeable. Ịmepụta folda mods ma ọ bụ plugins adịghị arụnye loader ma ọ bụ usoro ihe nkesa achọrọ. Nchọgharị katalọgụ abụghị akpaghị aka modpack ma ọ bụ dabere echichi.
+Fabric / Quilt, Forge, NeoForge, na ngwa mgbakwunye-ihe nkesa ngwugwu abụghị interchangeable. Ịmepụta folda mods ma ọ bụ plugins adịghị arụnye loader ma ọ bụ usoro ihe nkesa achọrọ. Nchọgharị katalọgụ abụghị akpaghị aka modpack ma ọ bụ dabere echichi.
 
 Nhazi
 Nhazi na-achịkwa server.properties na ntọala edition. Java na-enyekwa ọnọdụ Spectator. Technical ụkpụrụ na iwu ịnọgide na-ụdị Minecraft atụ anya.
@@ -12106,19 +12106,19 @@ Lelee ikike nke profaịlụ na ọnọdụ ugbu a. A na-egbochi ụfọdụ nh�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ihe nkesa raara onwe ya nye na-emepụta GameUserSettings.ini. Synix na-echekwa faịlụ ahụ mepụtara ma jikwaa ntọala sava nyere site na nhọrọ mmalite.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Achọrọ a dakọtara Metamod:Source na SourceMod wuru maka a nkesa version. Compiled .smx plugins na-aga na fortressforever/addons/sourcemod/plugins; Nsụgharị, gamedata na ndọtị ndị so ya na-echekwa nchekwa ha edepụtara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ule Njikọ na Ọnụ ọgụgụ Ndị Ọkpụkpọ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Wụnye ma ọ bụ melite a Server MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Wụnye ma ọ bụ melite a Server MODPACK
 1. Mee nkwado ndabere nke ihe nkesa zuru ezu ma kwụsị ihe nkesa ahụ. Jiri Synix na ikike Windows nkịtị.
 2. Ntọala ma tinye kpọmkwem Minecraft version nke ngwugwu, loader, na loader ewu mbụ.
-3. Na Minecraft Control Center → Mods &amp; Plugins, họrọ Import Server Pack. Họrọ a Modrinth .mrpack ma ọ bụ a zuru ezu ihe nkesa ZIP nwere n'ezie mods / plugins na nhazi faịlụ.
+3. Mods &amp; plugins → Import / update ngwugwu  ·  JAR / ZIP / MRPACK
 4. A na-ahapụ moddị ihe nkesa nhọrọ ọ gwụla ma ahọpụtara Gụnye Mods ihe nkesa nhọrọ. A naghị ebubata ihe ntinye Modrinth maka ndị ahịa naanị na ndị ahịa overrides.
 5. Nyochaa nsonaazụ nyocha, nyochaa metadata, ọdịnaya a na-agbada, na faịlụ ọ bụla a ga-agbakwunye, dochie, ma ọ bụ wepụ. Naanị kwado ya ma ọ bụrụ na isi iyi na mgbanwe ndị ahụ kwesịrị ekwesị.
 6. Malitere aka mgbe arụnyere, gụọ njikwa ahụ, ma nwalee njikọ onye ahịa kwekọrọ.
 
-Onye na-ebubata ngwaahịa anaghị agba ọsọ na ngwugwu ngwugwu, dochie ụwa, ma ọ bụ overwrite mgbọrọgwụ server.properties. Download onye edemede zuru ezu nkesa ngwugwu ma ọ bụrụ na a CurseForge ahịa mbupụ nwere nanị a download manifesto. Nbudata onwe onye, ndị ọbịa na-akwadoghị, ma ọ bụ ndị na-ebugharị na-akwadoghị chọrọ faịlụ sava nke onye edemede kwadoro; Synix adịghị agbanahụ mgbochi ndị na-eweta ọrụ.
+Onye na-ebubata ngwaahịa anaghị agba ọsọ na ngwugwu ngwugwu, dochie ụwa, ma ọ bụ overwrite mgbọrọgwụ server.properties. Download onye edemede zuru ezu nkesa ngwugwu ma ọ bụrụ na a CurseForge ahịa mbupụ nwere nanị a download manifesto. Nbudata onwe onye, ndị ọbịa na-akwadoghị, ma ọ bụ ndị na-ebugharị na-akwadoghị chọrọ faịlụ sava nke onye edemede kwadoro; Synix adịghị agbanahụ mgbochi ndị na-eweta ọrụ.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads na-hash-enyocha. A na-enyocha metadata JAR na-akwado maka loader, ọdịnaya naanị onye ahịa, ID abụọ, na ndabere ekwupụtara na-enweghị JAR. Metadata a na-amaghị ama na nsụgharị dị mgbagwoju anya chọrọ nyocha. Nnyocha dị ọcha ma ọ bụ enweghị esemokwu ndị a chọpụtara adịghị ekwe nkwa na mod dị mma ma ọ bụ dakọtara. A naghị ebudata ihe ndị na-adabere n'ihe ndị na-efu efu na nzuzo.
 
-Iweghachite otu ngwugwu aha ahụ nwere ike iwepu JAR ndị a na-achịkwabu nke na-adịkwaghị, mana naanị mgbe faịlụ ndị ahụ ka kwekọrọ na hash ha edere. A naghị ewepụ JAR na faịlụ ụwa ndị a na-achịkwaghị. faịlụ nhazi nke ngwugwu ọhụrụ ahụ nwere ike dochie ndị ochie; Nlele mbụ ahụ na-egosi ha tupu ị kwado. Nọgidenụ na-otu server-ZIP faịlụ aha mgbe emelite na ngwugwu ka ọ na-aghọta dị ka otu ngwugwu.
+Add-on ID  ·  1.0 → 1.1  ·  Wepụ ya mod-1.0.jar  ·  Tinye mod-1.1.jar  ·  Gbanwee mgbake → Ihichapụ / weghachite mgbanwe
 
 IHE NDỊ Na-achị Ụwa
 Jiri Worlds depụta ụwa ndị a ma ama. Import World ZIP depụtaghachiri otu kwekọrọ ekwekọ mbipụta ụwa n'ime a ọhụrụ aha nchekwa; ọ naghị ede ụwa dị adị ma ọ bụ gbanwee n'etiti Java na Bedrock. Họrọ ụwa arụnyere ma rụọ ọrụ ụwa iji gbanwee ọkwa-aha na ụwa ntọala nke Synix ọnụ. Mbido ọzọ na-ebu ụwa a họọrọ. Ịgbanwe mkpụrụ ahụ na-emetụta ọgbọ nke ụwa ọhụrụ, ọ bụghị ala dị adị.

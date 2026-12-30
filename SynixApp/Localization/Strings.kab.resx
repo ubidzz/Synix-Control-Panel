@@ -11256,7 +11256,7 @@ Update before maintenance: {5}</value>
     <value>Ssexdem ddunit i d-yefren deg tazwara-nni i d-iteddun? Ddunit n tura teqqim deg uḍar. Xtaṛ kan yiwen n umaḍal i yeddukklen d usebter-agi, d anagraw, d yimedyazen.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ad d-tessufɣeḍ adlis-a n uselkim yettwassnen? Modrinth pack yezmer ad d-yekkes idlisen i d-yettmeslayen seg isufaren HTTPS yettwasemmalen. Mods d iskriten n urar zedɣen aɣbel deg uselkim n urar. Tameẓla, hash, tdukli, d uḍebsi n antivirus i yellan mačči d aseggwas n laman. Rnu-d akk timeddukliwin qbel ad ten-tesxedmeḍ.</value>
+    <value>Ad d-tessufɣeḍ adlis-a n uselkim yettwassnen? Modrinth / CurseForge pack yezmer ad d-yekkes idlisen i d-yettmeslayen seg isufaren HTTPS yettwasemmalen. Mods d iskriten n urar zedɣen aɣbel deg uselkim n urar. Tameẓla, hash, tdukli, d uḍebsi n antivirus i yellan mačči d aseggwas n laman. Rnu-d akk timeddukliwin qbel ad ten-tesxedmeḍ.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Isebtaren i d-yettɣaren metadata mebla ad d-tessuffu amaruz. Isebtaren i sɛan azday ɣer "Isebtaren imeqqranen" Tiɣriwin-a ur d-yefkan ara ttemneqsayt neɣ ulac n malware.</value>
@@ -11859,7 +11859,7 @@ Tameɣra n yineggura neɣ n uḍebsi n yedrimen ur d-teḥbes ara wurar. Sseqdec
 2. Edited the server settings script to define map selection lists, tickers, and passwords.
 
 3. Asebtar amasiḥan: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Select the Minecraft Edition uqbel ad d-tefren imeddukal neɣ isebtaren n useqqamu. Java d Bedrock d timsirin n useqdec i yeffɣen; Bedrock mačči d amaruz n Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Select the Minecraft Edition uqbel ad d-tefren imeddukal neɣ isebtaren n useqqamu. Java d Bedrock d timsirin n useqdec i yeffɣen; Bedrock mačči d amaruz n Java.
 
 Ssebba n uselkim
 1. Create a Minecraft entry and select Java or Bedrock.
@@ -11871,14 +11871,14 @@ Ssebba n uselkim
 7. Qqbel ad ternuḍ modification-nni, ssebba ɣef umahil n uxeddim.
 
 JAVA D BEDROCK
-Isebtaren i sɛan azday ɣer Java: Vanilla, Fabric, Forge, NeoForge, Paper, d Purpur anda llan iẓuran. Sseqdec asebter-nni u ssebba n yiɣilen; Paper d Purpur ssexdamen plugins, ma d Fabric, Forge, d NeoForge ssexdamen modsen-nsen. Synix yettwaḥseb azday n usebter i d-yettwassnen seg umseqdac-is ameqqran.
+Isebtaren i sɛan azday ɣer Java: Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, d Purpur anda llan iẓuran. Sseqdec asebter-nni u ssebba n yiɣilen; Paper d Purpur ssexdamen plugins, ma d Fabric / Quilt, Forge, d NeoForge ssexdamen modsen-nsen. Synix yettwaḥseb azday n usebter i d-yettwassnen seg umseqdac-is ameqqran.
 
 Bedrock yesseqdac aɣbel n Serveur dédié officiel Bedrock ur yesseqdac ara Java.
 
 SSAYEN TAMsirt
 Select the loader required by your mods. Select the loader required by your mods. Isebtaren i sɛan azday ɣer " 'Minecraft " '
 
-Fabric, Forge, NeoForge, d yipakken n plugin-server ur ttwaṭṭfen ara. Asebtar n Mods neɣ Plugins ur d-yettunefki ara azref n uselkim neɣ n useqdec yettwaḥwaǧen. Browse Catalog ur yelli d asekkil n usebter neɣ n usebter n txeṭṭa.
+Fabric / Quilt, Forge, NeoForge, d yipakken n plugin-server ur ttwaṭṭfen ara. Asebtar n Mods neɣ Plugins ur d-yettunefki ara azref n uselkim neɣ n useqdec yettwaḥwaǧen. Browse Catalog ur yelli d asekkil n usebter neɣ n usebter n txeṭṭa.
 
 TAMURT
 Isebtaren i sɛan azday n server.properties d isebtaren i d-yellan ɣef usebter. Java tesɛa daɣen amkan Spectator. Isebtaren i sɛan azday ɣer "Isebtar i sɛan azday ɣer " Minecraft yettṛaǧu.
@@ -12106,19 +12106,19 @@ Ma yeqqim ugur-nni, rray ayen i d-yexdem, amḍal-nni akk-d yiwen n uḍris amec
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Aselkim i d-yettunefken yettnulfuz GameUserSettings.ini. Synix yettḥerrez afaylu-nni i d-yettunefken yerna yettḥerrez iseddin n uselkim i d-yettunefkan s usebter n usebter.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Yettwaḥwaǧ yiwen n uḍebsi n Metamod:Source d SourceMod i usentel-agi n useqdec. Isebtaren i sɛan azday ɣer "FortressForever/addons/sourcemod/plugins" Isebtaren i sɛan azday amaynut</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Imḍebbren n uḥric d imeɣran</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>ssebded neɣ ssqedceḍ aḍebsi n uselkim
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>ssebded neɣ ssqedceḍ aḍebsi n uselkim
 1. Xeddem-d asebtar n umseqdac akk d lbaṭel, ḥebset umseqdac. Use Synix with normal Windows permissions.
 2. Ssebba d useqdec n uḍebsi n Minecraft i d-yettunefkan, d amaruz, d amaruz amezwaru.
-3. Deg Minecraft Control Center → Mods &amp; Plugins, xtiṛ Import Server Pack. Ffer-d Modrinth .mrpack neɣ ZIP n uqeddac akkin yesɛan imuddiren n tidett d isefka n usnerni.
+3. Mods &amp; plugins → Import / update pack  ·  JAR / ZIP / MRPACK
 4. Isebtaren i sɛan azday deg taggayt: Isebtaren i sɛan azday ɣer "Modrinth" ur tt-id-yettunefken ara.
 5. Muqel ssebba n usefru, tesmekti n metadata, ayen i d-yeǧǧan, d yal adlis i ilaq ad t-yeddun, ad ttwaṭṭfen neɣ ad ttweḥcmen. Ẓer-d kan ma yella d asmi i d-yefkan d timgarad.
 6. Ddem s ufus mi d-teqqimeḍ, ɣṛeḍ taselkimt-nni, dɣa ttɛerḍeḍ tdukli n umseqdac i d-yeffɣen.
 
-Amseqdec ur yexdem ara iskripten n usebtu i d-yettunefkan deg uḍar, ur yettbeddil ara tiɣremin, neɣ ur yettaru ara azref server.properties. Download full server pack n umaru ma yella CurseForge Taɣawsa n uselkim tesɛa kan ameslay n usebtar. Isebtaren i sɛan azday ɣer "Isebtaren i sɛan azday ɣer " Synix ur tɛezzi ara tiḥricin n umseqdac.
+Amseqdec ur yexdem ara iskripten n usebtu i d-yettunefkan deg uḍar, ur yettbeddil ara tiɣremin, neɣ ur yettaru ara azref server.properties. Download full server pack n umaru ma yella CurseForge Taɣawsa n uselkim tesɛa kan ameslay n usebtar. Isebtaren i sɛan azday ɣer "Isebtaren i sɛan azday ɣer " Synix ur tɛezzi ara tiḥricin n umseqdac.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Isebtaren i sɛan azday ɣer "Modrinth" ttwaḥesben s hash. Isebtaren i sɛan azday ɣer "JAR" Isebtaren n umata ur nessin d isebtaren imeqqranen n uḍrisen i d-yeḥwaǧen leqder. Aḍris n tmeslayt yečča neɣ ulac n wuguren i yettwassen ur d-yeɛni ara ma yella amedya yettbanen neɣ yettemmal. Ur tt-id-yettunefkarent ara tiɣawsiwin i d-yeffɣen.
 
-Ad d-yeqqel ad d-yekkes JAR-s i d-yettwaselmen zik, ma d akken ur d-yeddin ara, maca kan mi ara d-yeqqlen timedyazt-nni i d-yettwaṭṭfen. JARs ur yettwaselkimen d idlisen n umaḍal ur tt-yeffɣen ara. Imedyazen n umennuɣ i d-yefkan s uḍebsi amaynut zemren ad beddlen imedyazen iqburen; Ad ten-id-yessken uqbel ad d-tessekleḍ. Ḥadret isem n udem n uselkim-ZIP am akken i d-yettwassnen am akken i d-yettwassen am akken.
+Add-on ID  ·  1.0 → 1.1  ·  Sseffɣen mod-1.0.jar  ·  Ad Add mod-1.1.jar  ·  Isebtaren i sɛan azday → Ad d-yekkes / ad d-yekkes
 
 TAMURT n umaḍal
 Seqdec Amaḍal akken ad d-tefkeḍ umuɣ n umaḍal yettwasnen. "Import World ZIP" yettak-d yiwen n umaḍal n tsuqilt i yedduklen ɣer usebter amaynut; Ur ttarra ara ɣef umaḍal yellan yakan neɣ ur tettbeddil ger Java d Bedrock. Ffer-d amaḍal yettwasbedden d Activate World akken ad tbeddleḍ isem n uswir d usbeddel n umaḍal n Synix. Asnulfu-nniḍen ad yerr amaḍal yettwafernen. Abeddel n yizerfan yettwaḥsab deg usnulfu n umaḍal amaynut, mačči deg wakal yellan yakan.

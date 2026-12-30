@@ -37,6 +37,218 @@ public sealed class MinecraftWorkspaceUiTests : IDisposable
 	}
 
 	[Fact]
+	public void LiveInstallationStatusFitsAboveTheLogAndReturnsItsSpace() => WorkflowUiTest.Run(() =>
+	{
+		var original = System.ComponentModel.LicenseManager.CurrentContext;
+		try
+		{
+			System.ComponentModel.LicenseManager.CurrentContext = new System.ComponentModel.Design.DesigntimeLicenseContext();
+			using var dashboard = new SynixApp.UI.Dashboard.MainGUI();
+			dashboard.InitializeActivityHistory(monitorBackups: false);
+			using Form host = new() { ShowInTaskbar = false, StartPosition = FormStartPosition.Manual,
+				Location = new Point(-20000, -20000), ClientSize = new Size(340, 330) };
+			var card = dashboard.Controls.Find("activityCard", true).Single();
+			card.Dock = DockStyle.Fill;
+			host.Controls.Add(card);
+			host.Show();
+			Application.DoEvents();
+			var status = card.Controls.Find("minecraftInstallStatus", true).Single();
+			var log = card.Controls.Find("rtbLog", true).Single();
+			int originalHeight = log.Height;
+			Assert.False(status.Visible);
+			WorkflowUiTest.Invoke(dashboard, "ShowInstallStatus", "NeoForge  ·  00:30   " + MinecraftAddOnText.Get("WritingServerSettings"));
+			Application.DoEvents();
+			Assert.True(status.Visible);
+			Assert.True(status.Height >= status.Font.Height * 2);
+			Assert.True(status.Bottom <= log.Top);
+			Assert.InRange(log.Height, 45, originalHeight - 1);
+			WorkflowUiTest.Invoke(dashboard, "ShowInstallStatus", new object[] { null! });
+			Application.DoEvents();
+			Assert.False(status.Visible);
+			Assert.Equal(originalHeight, log.Height);
+		}
+		finally { System.ComponentModel.LicenseManager.CurrentContext = original; }
+	});
+
+	[Fact]
+	public void LargePackReviewKeepsAllRowsAndMeasuresOnlyTheVisibleFiles() => WorkflowUiTest.Run(() =>
+	{
+		var changes = Enumerable.Range(0, 5093).Select(i => new MinecraftFileChange($"mods/{i}.jar", "input", null, null)).ToArray();
+		using var form = new MinecraftChangePreview(MinecraftControlCenter.TextFor("Checks"), changes, [], versions:
+			new Dictionary<string, string> { ["mods/5092.jar"] = "1.0" });
+		form.StartPosition = FormStartPosition.Manual;
+		form.Location = new(-20000, -20000);
+		form.Show();
+		Application.DoEvents();
+		var grid = Assert.IsType<DataGridView>(form.Controls.Find("minecraftChangePreviewGrid", true).Single());
+		Assert.True(grid.VirtualMode);
+		Assert.Equal(DataGridViewAutoSizeRowsMode.DisplayedCells, grid.AutoSizeRowsMode);
+		Assert.Equal(changes.Length, grid.RowCount);
+		grid.FirstDisplayedScrollingRowIndex = changes.Length - 1;
+		Application.DoEvents();
+		Assert.Equal("mods/5092.jar", grid.Rows[5092].Cells["File"].Value);
+		Assert.Equal("1.0", grid.Rows[5092].Cells["Version"].Value);
+		Assert.Equal(MinecraftControlCenter.TextFor("Add"), grid.Rows[5092].Cells["Change"].Value);
+		form.Close();
+	});
+
+	[Fact]
+	public void InstallerPublishesOnlyLatestActivityOnTheWindowThreadAndClearsItOnExit() => WorkflowUiTest.Run(() =>
+	{
+		var changes = new List<string?>();
+		int window = Environment.CurrentManagedThreadId;
+		using (var status = new MinecraftInstallProgress(_server, message =>
+		{
+			Assert.Equal(window, Environment.CurrentManagedThreadId);
+			changes.Add(message);
+		}))
+		{
+			Assert.Single(changes);
+			var send = Task.Run(() =>
+			{
+				for (int i = 1; i <= 5093; ++i) status.Report($"file {i}");
+				status.Report("finished 5093 files password=sensitive123");
+			});
+			WorkflowUiTest.WaitUntil(() => send.IsCompletedSuccessfully && changes[^1]!.Contains("finished 5093"));
+			Assert.InRange(changes.Count, 2, 5);
+			Assert.DoesNotContain("sensitive123", changes[^1]!);
+			Assert.Contains(_server.MinecraftLoader, changes[^1]!);
+		}
+		Assert.Null(changes[^1]);
+	});
+
+	[Theory]
+	[InlineData("NeoForge", "AddOn")]
+	[InlineData("Paper", "AddOn")]
+	[InlineData("Vanilla", "Data")]
+	[InlineData("Bedrock", "Bedrock")]
+	public void DashboardAddOnMenuOpensTheAppropriateLibraryDirectly(string runtime, string category) => WorkflowUiTest.Run(() =>
+	{
+		if (runtime == "Bedrock") _server.MinecraftEdition = runtime;
+		else _server.MinecraftLoader = runtime;
+		using var form = SynixApp.UI.Dashboard.MainGUI.CreateAddOnManager(_server);
+		Assert.IsType<MinecraftControlCenter>(form);
+		form.StartPosition = FormStartPosition.Manual;
+		form.Location = new Point(-20000, -20000);
+		form.Show();
+		WorkflowUiTest.WaitUntil(() => !form.UseWaitCursor);
+		var tabs = Assert.IsAssignableFrom<TabControl>(form.Controls.Find("minecraftWorkspaceTabs", true).Single());
+		Assert.Equal("Mods", tabs.SelectedTab?.Name);
+		Assert.True(form.Controls.Find("minecraftCategory" + category, true).Single().Visible);
+		Assert.Equal(category == "AddOn", form.Controls.Find("minecraftImportDirectory", true).Single().Visible);
+		form.Close();
+	});
+
+	[Fact]
+	public void BedrockChoiceOpensBedrockSetupWithoutAJavaLoader() => WorkflowUiTest.Run(() =>
+	{
+		using var setup = new SynixApp.UI.ServerSetup.ServerSettingsGUI();
+		setup.BeginMinecraftSetup("Bedrock");
+		var page = Descendants(setup).OfType<SynixApp.UI.ServerSetup.ServerSettingsGeneralPage>().Single();
+		Assert.True(page.IsMinecraftBedrockSelected);
+		Assert.True(page.HasMinecraftLoaderSelection);
+		Assert.Equal("Official", page.MinecraftLoaderVersion);
+	});
+
+	[Fact]
+	public void MinecraftEntryAndEachRuntimeAreSelectable() => WorkflowUiTest.Run(() =>
+	{
+		using var start = new SynixApp.UI.Onboarding.AddServerChoiceDialog();
+		start.StartPosition = FormStartPosition.Manual;
+		start.Location = new Point(-20000, -20000);
+		start.Show();
+		Application.DoEvents();
+		Capture(start, "minecraft-start.png");
+		Descendants(start).OfType<Button>().Single(b => b.Text == MinecraftAddOnText.Get("ChooseRuntime")).PerformClick();
+		Assert.Equal(SynixApp.UI.Onboarding.AddServerChoice.Minecraft, start.SelectedChoice);
+		start.Close();
+		using var choose = new MinecraftRuntimeChoiceDialog();
+		choose.StartPosition = FormStartPosition.Manual;
+		choose.Location = new Point(-20000, -20000);
+		choose.Show();
+		Application.DoEvents();
+		foreach (string runtime in MinecraftMetadataService.JavaLoaders.Append("Bedrock"))
+		{
+			var button = Assert.IsAssignableFrom<Button>(choose.Controls.Find("pick" + runtime, true).Single());
+			Assert.True(button.Visible && button.Enabled);
+			Assert.NotEqual("Why" + runtime, button.AccessibleDescription);
+		}
+		Capture(choose, "minecraft-picker.png");
+		((Button)choose.Controls.Find("pickNeoForge", true).Single()).PerformClick();
+		Assert.Equal("NeoForge", choose.Choice);
+		Assert.Equal(DialogResult.OK, choose.DialogResult);
+		choose.Close();
+	});
+
+	[Theory]
+	[InlineData("Fabric", "AddOn", true)]
+	[InlineData("Vanilla", "Data", true)]
+	[InlineData("Folia", "AddOn", true)]
+	[InlineData("Bedrock", "Bedrock", false)]
+	public void LibraryActionsFollowTheSelectedRuntime(string runtime, string initial, bool canBrowse) => WorkflowUiTest.Run(() =>
+	{
+		if (runtime == "Bedrock") _server.MinecraftEdition = runtime;
+		else _server.MinecraftLoader = runtime;
+		using MinecraftControlCenter form = new(_server);
+		form.StartPosition = FormStartPosition.Manual;
+		form.Location = new Point(-20000, -20000);
+		form.Show();
+		WorkflowUiTest.WaitUntil(() => !form.UseWaitCursor);
+		form.Size = form.MinimumSize;
+		Application.DoEvents();
+		Button Find(string name) => Assert.IsAssignableFrom<Button>(form.Controls.Find("minecraft" + name, true).Single());
+		if (runtime == "Fabric") Capture(form, "minecraft-home-small.png");
+		Find("GoMods").PerformClick();
+		WorkflowUiTest.WaitUntil(() => !form.UseWaitCursor);
+		Application.DoEvents();
+		Assert.True(Find("Category" + initial).Enabled);
+		Assert.True(((ModernSettingsButton)Find("Category" + initial)).UseAccentStyle);
+		Assert.Equal(canBrowse, Find("Catalog").Visible);
+		Assert.Equal(!ModSecurityScanner.IsCurrentProcessElevated(), Find("ImportPack").Enabled);
+		Assert.Equal(runtime == "Fabric", form.Controls.Find("minecraftCategoryModpack", true).Length == 1);
+		Capture(form, "minecraft-library-" + runtime + ".png");
+		if (runtime != "Bedrock")
+		{
+			Find("CategoryShader").PerformClick();
+			WorkflowUiTest.WaitUntil(() => !form.UseWaitCursor);
+			Assert.False(Find("ContentToggle").Visible);
+			Assert.True(((ModernSettingsButton)Find("CategoryShader")).UseAccentStyle);
+		}
+		form.Close();
+	});
+
+	[Fact]
+	public void OfferingAServerResourcePackRequiresAStoppedServerAndALink() => WorkflowUiTest.Run(() =>
+	{
+		foreach (bool stopped in new[] { true, false })
+		{
+			using var form = new MinecraftResourceDestination(null, stopped);
+			form.StartPosition = FormStartPosition.Manual;
+			form.Location = new Point(-20000, -20000);
+			form.Show();
+			Application.DoEvents();
+			var button = (Button)form.Controls.Find("minecraftSharePack", true).Single();
+			var link = form.Controls.Find("minecraftPackUrl", true).Single();
+			Assert.False(button.Enabled);
+			link.Text = "https://example.org/assets.zip";
+			Assert.Equal(stopped, button.Enabled);
+			if (stopped)
+			{
+				Capture(form, "minecraft-destination.png");
+				button.PerformClick();
+				Assert.False(form.Required);
+				Assert.Equal(link.Text, form.Offer?.AbsoluteUri);
+			}
+			else
+			{
+				((Button)form.Controls.Find("minecraftUseClient", true).Single()).PerformClick();
+				Assert.Null(form.Offer);
+			}
+			form.Close();
+		}
+	});
+
+	[Fact]
 	public void AllWorkspacePagesRenderAndExposeRealWorkflows() => WorkflowUiTest.Run(() =>
 	{
 		using MinecraftControlCenter form = new(_server);

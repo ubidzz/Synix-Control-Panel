@@ -629,7 +629,7 @@ namespace Synix_Control_Panel.SynixEngine
 			return true;
 		}
 
-		public static int GetSystemJavaVersion()
+		internal static async Task<int> GetSystemJavaVersionAsync()
 		{
 			try
 			{
@@ -645,8 +645,19 @@ namespace Synix_Control_Panel.SynixEngine
 				using Process proc = Process.Start(psi) ??
 					throw new InvalidOperationException(
 						LocalizationManager.Get("Validator.Java.StartFailed"));
-				string output = proc.StandardError.ReadToEnd();
-				proc.WaitForExit();
+				using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+				string output;
+				try
+				{
+					var stderr = proc.StandardError.ReadToEndAsync(timeout.Token);
+					await Task.WhenAll(stderr, proc.WaitForExitAsync(timeout.Token)).WaitAsync(timeout.Token).ConfigureAwait(false);
+					output = await stderr.ConfigureAwait(false);
+				}
+				catch (OperationCanceledException) when (timeout.IsCancellationRequested)
+				{
+					if (!proc.HasExited) proc.Kill();
+					return 0;
+				}
 
 				if (output.Contains("version \"1.8")) return 8;
 				if (output.Contains("version \"1.7")) return 7;

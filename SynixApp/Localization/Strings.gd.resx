@@ -11256,7 +11256,7 @@ Air ais ron cumail suas: {4}
     <value>A 'cleachdadh an t-saoghal a thaghte aig an ath tòiseachadh? Tha an t-saoghal gnàthach a 'fuireach air diosc. Dìreach tagh saoghal co-chòrdail leis an dreach, an dreach, agus mod an fhrithealaiche seo.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>A 'toirt a-steach an pacaich sèaraidh earbsach seo? Faodaidh pacaid Modrinth faidhlichean tagraidh a luchdachadh sìos bho stòran HTTPS ceadaichte. Mods agus sgriobtan geama a 'ruith còd taobh a-staigh an t-seirbheisiche geama. Chan eil rèiteachadh, hash, co-chòrdalachd, agus sgrùdaidhean antivirus rim faighinn na gearrantas tèarainteachd. Dèan sgrùdadh air na h-atharrachaidhean uile mus bi thu ga chleachdadh.</value>
+    <value>A 'toirt a-steach an pacaich sèaraidh earbsach seo? Faodaidh pacaid Modrinth / CurseForge faidhlichean tagraidh a luchdachadh sìos bho stòran HTTPS ceadaichte. Mods agus sgriobtan geama a 'ruith còd taobh a-staigh an t-seirbheisiche geama. Chan eil rèiteachadh, hash, co-chòrdalachd, agus sgrùdaidhean antivirus rim faighinn na gearrantas tèarainteachd. Dèan sgrùdadh air na h-atharrachaidhean uile mus bi thu ga chleachdadh.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Bidh ceacan a 'leughadh metadata gun a bhith a' luchdachadh còd mod. Feumaidh raon dreuchdan iom-fhillte, brathan co-shònraichte, agus cuid de metadata buntailte / leigeadh ath-sgrùdadh làimhe. Chan eil na sgrùdaidhean sin a' dèanamh cinnteach à co-chòrdalachd no gun robh malware ann.</value>
@@ -11859,7 +11859,7 @@ Chan eil dùnadh mion-fhiosrachadh no uinneag sùil air stòr a 'cur stad air a'
 2. Dèan deasachadh air sgriobt rèiteachaidh an fhrithealaiche gus liostaichean taghadh mapa, tickers, agus facal-faire a mhìneachadh.
 
 3. Clàr oifigeil: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Tagh an dreach Minecraft mus tagh thu mods no suidheachadh ceangal. Tha Java agus Bedrock na sheòrsaichean-frithealaiche air leth; Chan eil Bedrock na luchdadair Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Tagh an dreach Minecraft mus tagh thu mods no suidheachadh ceangal. Tha Java agus Bedrock na sheòrsaichean-frithealaiche air leth; Chan eil Bedrock na luchdadair Java.
 
 Cuir an t-seirbheis air dòigh
 1. Cruthaich clàr Minecraft agus tagh Java no Bedrock.
@@ -11871,14 +11871,14 @@ Cuir an t-seirbheis air dòigh
 7. Dèan cùl-taic air an t-saoghal obrach mus cuir thu mods.
 
 Java agus BEDROCK
-Tha roghainnean Java a 'toirt a-steach Vanilla, Fabric, Forge, NeoForge, Paper, agus Purpur far a bheil togail rim faighinn. Cleachd an dreach agus togail taghadh; Bidh Paper agus Purpur a 'cleachdadh plugins, fhad' s a bhios Fabric, Forge, agus NeoForge a' cleachdadh na modhan co-chòrdail aca. Bidh Synix a 'luchdachadh sìos an ùine ruith a chaidh a thaghadh bho an t-solaraiche oifigeil aige.
+Tha roghainnean Java a 'toirt a-steach Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, agus Purpur far a bheil togail rim faighinn. Cleachd an dreach agus togail taghadh; Bidh Paper agus Purpur a 'cleachdadh plugins, fhad' s a bhios Fabric / Quilt, Forge, agus NeoForge a' cleachdadh na modhan co-chòrdail aca. Bidh Synix a 'luchdachadh sìos an ùine ruith a chaidh a thaghadh bho an t-solaraiche oifigeil aige.
 
 Bidh Bedrock a 'cleachdadh pacaid oifigeil Bedrock Serbhadair sònraichte agus chan eil e a' cleachdadh Java.
 
 GAOLAIN na modhan
 Tagh an luchdadh a dh 'fheumas do mods. Co-chòrdaich an dreach Minecraft, loader, urraidhean, agus riatanasan taobh an neach-dèiligidh sam bith.
 
-Chan eil pacaidean Fabric, Forge, NeoForge, agus plug-in-serbhadair air an iomlaid. Chan eil a 'cruthachadh fholdair mods no plugins a' stàladh an loader no frèam-seirbheis riatanach. Chan e Catalog Browse modpack no stàladh an urra fèin-ghluasadach.
+Chan eil pacaidean Fabric / Quilt, Forge, NeoForge, agus plug-in-serbhadair air an iomlaid. Chan eil a 'cruthachadh fholdair mods no plugins a' stàladh an loader no frèam-seirbheis riatanach. Chan e Catalog Browse modpack no stàladh an urra fèin-ghluasadach.
 
 Sgrìonadh
 Bidh Configure a 'riaghladh server.properties agus rèiteachadh sònraichte dreuchdan. Tha Java cuideachd a 'tabhann modh Spèistear. Tha luachan teicnigeach agus òrdughan a 'cumail an cruth a tha Minecraft an dùil.
@@ -12106,19 +12106,19 @@ Ma tha an duilgheadas a 'fuireach, clàraich an gnìomh, mearachd gu mionaideach
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Bidh an fhrithealaiche sònraichte a 'cruthachadh GameUserSettings.ini. Bidh Synix a 'cumail suas an faidhle a chaidh a chruthachadh agus a' riaghladh na seataichean fhrithealaiche a tha air an toirt seachad tro roghainnean cur air bhog.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Tha feum air togail co-chòrdail Metamod:Source agus SourceMod airson an dreach fhrithealaiche seo. Bidh plugins .smx air an clàradh a 'dol a-steach fortressforever/addons/sourcemod/plugins; Bidh clàran, dàta geama agus leudachaidhean a tha còmhla riotha a 'cumail a-steach na faidhlichean sgrìobhainn aca.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Deuchainn Co-cheangal agus Cunntadh cluicheadairean</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>A ' stàladh no ùrachadh MODPACK Seirbheis
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>A ' stàladh no ùrachadh MODPACK Seirbheis
 1. Dèan cùl-taic làn-chlàir agus stad an fhrithealaiche. Cleachd Synix le ceadan àbhaisteach Windows.
 2. Cuir air dòigh agus cuir an pacaidh an dreach dìreach Minecraft, loader, agus loader togail a 'chiad.
-3. Anns an Ionad smachd Minecraft → Mods &amp; Plugins, tagh Pacaid Seirbheis a thoirt a-steach. Tagh Modrinth .mrpack no ZIP seirbheis iomlan a 'toirt a-steach mod / plugins agus faidhlichean rèiteachaidh fìor.
+3. Mods &amp; plugins → Pasgan a thoirt a-steach / ùrachadh  ·  JAR / ZIP / MRPACK
 4. Tha modan-seirbheis roghainneil air an sleamhnadh mura h-eil Modan-seirbheis roghainneil a 'toirt a-steach air a thaghadh. Chan eil clàran Modrinth a 'toirt a-steach ach airson an neach-dèiligidh agus na h-atharrachaidhean airson an neach-dèiligidh air an toirt a-steach.
 5. Thoir sùil air an toradh sgrùdaidh, sgrùdadh metadata, susbaint a chaidh a shàbhaladh, agus gach faidhle ri cur ris, a chur an àite, no a thoirt air falbh. Neartaich a-mhàin ma tha an tùs agus na h-atharrachaidhean iomchaidh.
 6. Tòisich gu làimhe às deidh an stàladh, leugh an console, agus deuchainn ceangal neach-dèiligidh co-chòrdail.
 
-Chan eil an neach-toirt a-steach a 'ruith sgriobtan tòiseachaidh a chaidh a lìbhrigeadh ann am pacaid, a' toirt àite saoghal, no a 'sgrìobhadh root server.properties. Luchdaich sìos pacaid seirbheis iomlan an t-ùghdar mura h-eil às-mhalairt neach-dèiligidh CurseForge a 'toirt a-steach dìreach manifist luchdachadh a-nuas. Feumaidh luchdachadh a-nuas prìobhaideach, aoighean gun taic, no luchdadairean gun taic faidhlichean an t-ùghdar taic; Chan eil Synix a 'dol seachad air cuingealachaidhean solaraiche.
+Chan eil an neach-toirt a-steach a 'ruith sgriobtan tòiseachaidh a chaidh a lìbhrigeadh ann am pacaid, a' toirt àite saoghal, no a 'sgrìobhadh root server.properties. Luchdaich sìos pacaid seirbheis iomlan an t-ùghdar mura h-eil às-mhalairt neach-dèiligidh CurseForge a 'toirt a-steach dìreach manifist luchdachadh a-nuas. Feumaidh luchdachadh a-nuas prìobhaideach, aoighean gun taic, no luchdadairean gun taic faidhlichean an t-ùghdar taic; Chan eil Synix a 'dol seachad air cuingealachaidhean solaraiche.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Tha luchdachadh a-nuas Modrinth hash-sgrùdadh. Bidh metadata JAR a tha a 'toirt taic air a sgrùdadh airson luchd- luchdachadh, susbaint ach airson an neach-dèiligidh, IDan dùbailte, agus urraidhean air an ainmeachadh gun a bhith a' ruith JAR. Feumaidh metadata neo-aithnichte agus raon dreuchdan iom-fhillte ath-sgrùdadh a dhèanamh. Chan eil sgrùdaidh glan no dìth co-fhallain aithnichte a 'dèanamh cinnteach gu bheil mod sàbhailte no co-chòrdail. Chan eil urraidhean a tha a dhìth air an luchdachadh a-nuas gu dìomhair.
 
-Faodaidh a bhith a 'toirt a-steach an pacaidh ris an aon ainm a thoirt air falbh na JARs a chaidh a riaghladh roimhe nach eil ann tuilleadh, ach a-mhàin nuair a bhios na faidhlichean sin fhathast a' coinneachadh ri na hashes a chaidh a chlàradh. Chan tèid JARs agus faidhlichean saoghal gun riaghladh a thoirt air falbh. Faodaidh faidhlichean rèiteachaidh a tha air an toirt seachad leis a 'phàcaid ùr na seann faidhlichean a chuir an àite; tha an ro-shealladh a 'sealltainn iad mus dèan thu dearbhadh. Cùm an aon ainm faidhle-seirbheis-ZIP nuair a bhios tu a 'dùsgadh an pacaid sin gus am bi e aithnichte mar an aon pacaid.
+ID a bharrachd  ·  1.0 → 1.1  ·  Thoir air falbh mod-1.0.jar  ·  Cuir ris mod-1.1.jar  ·  Atharraich ath-bheothachadh → Neo-dhèan / aisig atharrachadh
 
 TAGHAIR DHÈN
 Cleachd Cruinneachaidhean gus liosta de chruinneachaidhean aithnichte a dhèanamh. A ' toirt a-steach saoghal ZIP lethbhreacan aon co-chòrdachaidh-deasachadh saoghal ann an ùr ainmeachadh foldair; Chan eil e a 'sgrìobhadh thairis air saoghal a tha ann no a' tionndadh eadar Java agus Bedrock. Tagh stàladh saoghal agus Activate World gus an t-ainm ìre agus suidheachadh saoghal Synix atharrachadh còmhla. Tha an ath tòiseachadh a 'luchdachadh an t-saoghal roghnaichte. Bidh atharrachadh an sìol a 'toirt buaidh air gineadh saoghal ùr, chan e talamh a tha ann.

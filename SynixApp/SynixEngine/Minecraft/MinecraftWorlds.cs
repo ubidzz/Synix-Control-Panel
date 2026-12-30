@@ -9,7 +9,7 @@ using System.Text;
 
 namespace Synix_Control_Panel.SynixEngine.Minecraft;
 
-internal sealed class MinecraftStaging : IDisposable
+internal sealed class MinecraftStaging : IDisposable, IAsyncDisposable
 {
 	internal const int MaxFiles = 50000;
 	internal const long MaxFileBytes = 1024L * 1024 * 1024;
@@ -32,6 +32,23 @@ internal sealed class MinecraftStaging : IDisposable
 		using (FileStream output = new(destination, FileMode.CreateNew, FileAccess.Write))
 			ModPackageFiles.CopyExactBounded(input, output, length);
 		Files[normalized] = destination;
+		_bytes += length;
+	}
+
+	// Move the already verified temporary file within the staging tree instead of copying each download twice.
+	internal void AdoptDownload(string relative, string temp, long length)
+	{
+		string normalized = relative.Replace('\\', '/');
+		ModPathSafety.Resolve(Root, normalized);
+		ModPathSafety.EnsureNoLinks(temp);
+		if (!string.Equals(Path.GetDirectoryName(temp), Root, StringComparison.OrdinalIgnoreCase) ||
+			Files.ContainsKey(normalized) || new FileInfo(temp).Length != length) throw MinecraftContentTransactions.Error("Layout");
+		if (length < 0 || length > MaxFileBytes || checked(_bytes + length) > MaxTotalBytes ||
+			Files.Count >= MaxFiles) throw MinecraftContentTransactions.Error("Size");
+		string destination = ModPathSafety.Resolve(Root, "files/" + Guid.NewGuid().ToString("N"));
+		Directory.CreateDirectory(Path.GetDirectoryName(destination)!);
+		File.Move(temp, destination);
+		Files.Add(normalized, destination);
 		_bytes += length;
 	}
 
@@ -66,6 +83,8 @@ internal sealed class MinecraftStaging : IDisposable
 		ModPackageFiles.CopyExactBounded(stream, output, entry.Length);
 		return Encoding.UTF8.GetString(output.ToArray());
 	}
+
+	public ValueTask DisposeAsync() => new(Task.Run(Dispose));
 
 	public void Dispose()
 	{

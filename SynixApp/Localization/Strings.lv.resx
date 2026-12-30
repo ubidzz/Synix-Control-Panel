@@ -11280,7 +11280,7 @@ Atjaunināt pirms uzturēšanas: {5}</value>
     <value>Vai izmantot izvēlēto pasauli nākamajā palaišanas reizē? Pašreizējā pasaule paliek uz diska. Izvēlēties tikai ar šī servera versiju, versiju un modiem savietojamu pasauli.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importēt šo uzticamo servera pakotni? Modrinth pakotne var lejupielādēt atsauces failus no apstiprinātiem HTTPS avotiem. Modi un spēļu skripti palaist kodu iekšpusē spēli serveri. Izkārtojums, hash, saderība un pieejamās pretvīrusu pārbaudes nav drošības garantija. Pirms to lietošanas pārskatiet visas izmaiņas.</value>
+    <value>Importēt šo uzticamo servera pakotni? Modrinth / CurseForge pakotne var lejupielādēt atsauces failus no apstiprinātiem HTTPS avotiem. Modi un spēļu skripti palaist kodu iekšpusē spēli serveri. Izkārtojums, hash, saderība un pieejamās pretvīrusu pārbaudes nav drošības garantija. Pirms to lietošanas pārskatiet visas izmaiņas.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Pārbauda metadatu nolasīšanu bez mod koda ielādes. Komplekso versiju diapazoni, nosacītās atkarības un daži kompleksie/mantojuma metadati ir manuāli jāpārskata. Šīs pārbaudes negarantē saderību vai ļaunprogrammatūras neesamību.</value>
@@ -12293,7 +12293,7 @@ Detalizētās informācijas aizvēršana vai resursa-monitora logs neaptur spēl
 
 3. Oficiālā dokumentācija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
     <value>Izvēlieties Minecraft izdevumu, pirms izvēlaties modus vai savienojuma iestatījumus. Java un Bedrock ir atsevišķi serveru tipi; Bedrock nav Java iekrāvējs.
 
 IESTATIET SERVERI
@@ -12306,14 +12306,14 @@ IESTATIET SERVERI
 7. Pirms modu pievienošanas dublējiet darba pasauli.
 
 JAVA UN BEDROCK
-Java izvēle ietver Vanilla, Fabric, Forge, NeoForge, Paper un Purpur, kur ir pieejami būvējumi. Izmantojiet versiju un veidot pārslēdzējus; Paper un Purpur izmanto spraudņus, savukārt Fabric, Forge un NeoForge izmanto savus atbilstošos modus. Synix lejupielādē izvēlēto izpildlaiku no sava oficiālā pakalpojumu sniedzēja.
+Java izvēle ietver Vanilla, Fabric / Quilt, Forge, NeoForge, Paper un Purpur, kur ir pieejami būvējumi. Izmantojiet versiju un veidot pārslēdzējus; Paper un Purpur izmanto spraudņus, savukārt Fabric / Quilt, Forge un NeoForge izmanto savus atbilstošos modus. Synix lejupielādē izvēlēto izpildlaiku no sava oficiālā pakalpojumu sniedzēja.
 
 Bedrock izmanto oficiālo Bedrock izdalītā servera pakotni un neizmanto Java.
 
 SASKAŅOJIET MODIFIKĀCIJAS
 Izvēlieties iekrāvēju, ko pieprasa jūsu mods. Atrodiet Minecraft versiju, iekrāvēju, atkarības un jebkuras klienta puses prasības.
 
-Fabric, Forge, NeoForge un spraudņu servera pakotnes nav savstarpēji aizstājamas. Modu vai spraudņu mapes izveide neinstalē nepieciešamo iekrāvēju vai servera ietvaru. Pārlūkot katalogu nav automātiska modpack vai atkarības instalācija.
+Fabric / Quilt, Forge, NeoForge un spraudņu servera pakotnes nav savstarpēji aizstājamas. Modu vai spraudņu mapes izveide neinstalē nepieciešamo iekrāvēju vai servera ietvaru. Pārlūkot katalogu nav automātiska modpack vai atkarības instalācija.
 
 KONFIGURĀCIJA
 Konfigurēt pārvalda server.properties un izdevuma specifiskos iestatījumus. Java piedāvā arī Spectator režīmā. Tehniskās vērtības un komandas saglabā formu Minecraft sagaida.
@@ -12662,20 +12662,20 @@ Ja problēma joprojām pastāv, reģistrējiet darbību, precīzu kļūdu un īs
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Savienojuma testi un spēlētāju skaits</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.038F77202928E0B63633" xml:space="preserve">
     <value>SERVERA MODIFIKĀCIJU PAKOTNES INSTALĒŠANA VAI ATJAUNINĀŠANA
 1. Izveidojiet pilna servera rezerves kopiju un apturiet serveri. Izmantojiet Synix ar parastajām Windows atļaujām.
 2. Vispirms uzstādiet un uzstādiet iepakojuma precīzu Minecraft versiju, iekrāvēju un iekrāvēju.
-3. In Minecraft Control Center → Modi un spraudņi, izvēlieties Importēt servera pakotni. Izvēlieties Modrinth .mrpack vai pilnu serveri ZIP, kas satur faktiskos mods / plugins un konfigurācijas failus.
+3. Modifikācijas un spraudņi → Importēt vai atjaunināt pakotni  ·  JAR / ZIP / MRPACK
 4. Neobligātie servera modi tiek izlaisti, ja nav atlasīts Iekļaut papildu servera modi. Tikai Modrinth ieraksti un klientu ignorēšanas netiek importēti.
 5. Pārskatiet skenēšanas rezultātu, metadatu pārbaudes, izlaisto saturu un katru pievienojamo, aizstājamo vai noņemamo failu. Apstipriniet tikai tad, ja avots un izmaiņas ir piemērotas.
 6. Pēc instalēšanas sāciet manuāli, izlasiet konsoli un pārbaudiet atbilstošu klienta savienojumu.
 
-Importētājs nepalaiž pakotnē iekļautos palaišanas skriptus, neaizstāj pasaules un nepārraksta saknes mapes failu server.properties. Lejupielādējiet autora pilno servera pakotni, ja CurseForge klienta eksports satur tikai lejupielādes manifestu. Privātām lejupielādēm, neatbalstītiem resursdatoriem vai ielādētājiem vajadzīgi autora atbalstītie servera faili; Synix neapiet pakalpojuma sniedzēja ierobežojumus.
+Importētājs nepalaiž pakotnē iekļautos palaišanas skriptus, neaizstāj pasaules un nepārraksta saknes mapes failu server.properties. Lejupielādējiet autora pilno servera pakotni, ja CurseForge klienta eksports satur tikai lejupielādes manifestu. Privātām lejupielādēm, neatbalstītiem resursdatoriem vai ielādētājiem vajadzīgi autora atbalstītie servera faili; Synix neapiet pakalpojuma sniedzēja ierobežojumus.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth lejupielādes ir jau pārbaudītas. Atbalstītie JAR metadati tiek pārbaudīti attiecībā uz iekrāvēju, tikai klienta saturu, ID dublikātiem un deklarētajām atkarībām, neizmantojot JAR. Nezināmi metadati un sarežģīti versiju diapazoni ir jāpārskata. Tīra skenēšana vai konstatētu konfliktu trūkums negarantē, ka mod ir drošs vai saderīgs. Trūkstošās atkarības netiek klusi lejupielādētas.
 
-Atkārtoti importējot vienu un to pašu nosaukto paku var noņemt tās iepriekš pārvaldīto JARs, kas vairs nav klāt, bet tikai tad, kad šie faili joprojām atbilst to ierakstīto jaukšana. Nepārvaldītās JAR un pasaules faili netiek noņemti. Jaunā iepakojuma piegādātie konfigurācijas faili var aizstāt vecākus failus; priekšskatījumā tie tiek rādīti pirms apstiprināšanas. Atjauninot šo pakotni, saglabājiet to pašu servera-ZIP faila nosaukumu, lai tas tiktu atpazīts kā tas pats iepakojums.
+Papildinājums ID  ·  1.0 → 1.1  ·  Noņemt mod-1.0.jar  ·  Pievienot mod-1.1.jar  ·  Izmaiņu atkopšana → Atsaukt / atgūt izmaiņas
 
 PASAUĻU PĀRVALDĪBA
 Atveriet Pasaules, lai skatītu atpazītās pasaules. Importēt pasaules ZIP kopē vienu atbilstoša izdevuma pasauli jaunā nosauktā mapē; tas nepārraksta esošu pasauli un nepārveido starp Java un Bedrock. Izvēlieties instalētu pasauli un Aktivizēt pasauli, lai vienlaikus mainītu level-name un Synix pasaules iestatījumu. Nākamajā palaišanas reizē tiek ielādēta izvēlētā pasaule. Sākumvērtības maiņa ietekmē jaunas pasaules ģenerēšanu, nevis esošo reljefu.

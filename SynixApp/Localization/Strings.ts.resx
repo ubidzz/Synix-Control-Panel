@@ -11256,7 +11256,7 @@ Mpfuxeto emahlweni ka nhlayiso: {5}</value>
     <value>Tirhisa misava leyi u yi hlawuleke eka ku sungula loku landzelaka? Misava ya sweswi yi tshama eka diski. Hlawula misava leyi pfumelelanaka ni nkandziyiso, vuhundzuluxeri ni ti-mods ta server leyi ntsena.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Xana u nga nghenisa pakete leyi ya ti-server leti tshembekaka? Phakeji ya Modrinth yi nga kopa tifayili leti kombisiweke ku suka eka swihlovo leswi amukeriweke swa HTTPS. Ti-mods ni tikhodi ta mintlango ti tirhisa khodi leyi nga endzeni ka xitirhisiwa xa mintlango. Xiyimo, ku hlanganisa, ku twanana ni vukamberi bya swidlaya-switsongwatsongwana a hi xitiyisekiso xa vuhlayiseki. Kambisisa ku cinca hinkwako u nga si ku tirhisa.</value>
+    <value>Xana u nga nghenisa pakete leyi ya ti-server leti tshembekaka? Phakeji ya Modrinth / CurseForge yi nga kopa tifayili leti kombisiweke ku suka eka swihlovo leswi amukeriweke swa HTTPS. Ti-mods ni tikhodi ta mintlango ti tirhisa khodi leyi nga endzeni ka xitirhisiwa xa mintlango. Xiyimo, ku hlanganisa, ku twanana ni vukamberi bya swidlaya-switsongwatsongwana a hi xitiyisekiso xa vuhlayiseki. Kambisisa ku cinca hinkwako u nga si ku tirhisa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ku kamberiwa ku hlaya metadata handle ko nghenisa khodi ya mod. Swiyenge swa vuhundzuluxeri lebyi rharhanganeke, ku titshega hi swiyimo, na metadata yin'wana leyi hlanganisiweke/ya khale swi lava ku pfuxetiwa hi voko. Ku kambela loku a ku tiyisekisi leswaku progreme leyi nga ni khombo yi ta tirha kumbe a yi nge vi na yona.</value>
@@ -11859,7 +11859,7 @@ Ku pfala vuxokoxoko kumbe fambiselo ro kambela switirhisiwa a swi nge yimisi ntl
 2. Hlela tikhirediti ta tikhirediti ku hlamusela minxaxamelo ya tikhirediti, tickers na tipasiwedi.
 
 3. Matsalwa ya ximfumo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Hlawula nkandziyiso wa Minecraft u nga si hlawula ti-mods kumbe ku hlanganisa. Java na Bedrock i tinxaka to hambana ta seva; Bedrock a hi mulayisi wa Java.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Hlawula nkandziyiso wa Minecraft u nga si hlawula ti-mods kumbe ku hlanganisa. Java na Bedrock i tinxaka to hambana ta seva; Bedrock a hi mulayisi wa Java.
 
 KU VEKA SERVER
 1. Tsala Minecraft kutani u hlawula Java kumbe Bedrock.
@@ -11871,14 +11871,14 @@ KU VEKA SERVER
 7. Endla nkomiso wa misava ya ntirho u nga si engetela ti-mods.
 
 JAVA NA BEDROCK
-Swihlawulekisi swa Java swi katsa Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur laha ku akiwaka kona. Tirhisa vuhundzuluxeri ni ku vumba vahlawuri; Paper na Purpur ti tirhisa ti plugins, loko Fabric, Forge na NeoForge ti tirhisa ti mods ta tona leti fanaka. Synix yi kopa nkarhi wa ku tirha lowu hlawuriweke eka muphakeri wa yona wa ximfumo.
+Swihlawulekisi swa Java swi katsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur laha ku akiwaka kona. Tirhisa vuhundzuluxeri ni ku vumba vahlawuri; Paper na Purpur ti tirhisa ti plugins, loko Fabric / Quilt, Forge na NeoForge ti tirhisa ti mods ta tona leti fanaka. Synix yi kopa nkarhi wa ku tirha lowu hlawuriweke eka muphakeri wa yona wa ximfumo.
 
 Bedrock yi tirhisa official Bedrock Dedicated Server package naswona a yi tirhisi Java.
 
 RINGETA LESWI U NGA SWI VULAKA
 Hlawula xitirhisiwa lexi laviwaka hi ti-mods ta wena. Pimanisa nkandziyiso wa Minecraft, muchini wo rhwalela, swipimelo, na swilaveko swin'wana swa tlhelo ra khasimende.
 
-Fabric, Forge, NeoForge, na plug-in-server tiphakeji a ti cincani. Ku tumbuluxa fayili ya ti-mods kumbe ti-plugins a swi nghenisi muchini lowu lavekaka kumbe fambiselo ra seva. Browse Catalog a hi xitirhisiwa xo tiendlela hi wexe.
+Fabric / Quilt, Forge, NeoForge, na plug-in-server tiphakeji a ti cincani. Ku tumbuluxa fayili ya ti-mods kumbe ti-plugins a swi nghenisi muchini lowu lavekaka kumbe fambiselo ra seva. Browse Catalog a hi xitirhisiwa xo tiendlela hi wexe.
 
 KU HLAMUSELA
 Configure yi fambisa server.properties na swihlawulekisi swa nkandziyiso. Java na yona yi na ndlela ya Spectator. Timhaka ta vutshila ni swileriso swi hlayisa xivumbeko lexi Minecraft yi xi languteleke.
@@ -12106,19 +12106,19 @@ Loko xiphiqo xa ha ri kona, tsala leswi endlekeke, xihoxo lexi u nga na xona ni 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Xitirhisiwa xo hlawuleka xi vumba GameUserSettings.ini. Synix yi hlayisa fayili leyi yi nga kona naswona yi lawula ti-server settings leti nyikiwaka hi ku tirhisa launch options.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Swi lava leswaku Metamod:Source na SourceMod yi fambisana eka vuhundzuluxeri lebyi bya server. Ti-plugins ta .smx leti hlengeletiweke ti nghena eka fortressforever/addons/sourcemod/plugins; Vuhundzuluxeri lebyi fambisanaka na byona, vuxokoxoko bya mintlango ni ku ndlandlamuxiwa ka yona swi tshama eka tifayili ta swona.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Minkambelo ya ku hlanganisiwa ni ku hlayiwa ka vatlangi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>KU ENDLIWA KA MODPACK YA SERVER KUMBE KU Yi Pfuxeta
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>KU ENDLIWA KA MODPACK YA SERVER KUMBE KU Yi Pfuxeta
 1. Endla nkandziyiso lowu heleleke wa sefo kutani u tima sefo. Tirhisa Synix na mpfumelelo wa Windows.
 2. Rhanga hi ku veka ni ku tirhisa nkandziyiso wa Minecraft lowu pakanisaka wa phakeji, mulayisi ni mulayisi.
-3. Eka Minecraft Control Center → Mods &amp; Plugins, hlawula Import Server Pack. Hlawula Modrinth .mrpack kumbe ZIP leyi heleleke ya seva leyi nga na ti-mods/plugins ta xiviri na tifayili ta nhlelelo.
+3. Ti-mods na ti-plugins → Phakete yo nghenisa/ku pfuxeta  ·  JAR / ZIP / MRPACK
 4. Ti-optional server mods a ti tirhisiwi handle ka loko ku hlawuriwile Include optional server mods. Vuxokoxoko bya Modrinth bya tiklayente ntsena na ku hundzuluxiwa ka tiklayente a swi nghenisiwi.
 5. Pfuxeta vuyelo bya nkambelo, ku kambela metadata, rungula leri siyiweke ni fayili yin'wana ni yin'wana leyi faneleke yi engeteriwa, yi siviwa kumbe yi susiwa. Tiyisisa ntsena loko xihlovo na ku cinca swi fanerile.
 6. Sungula hi voko endzhaku ka ku nghenisa, hlaya khonsoli, kutani u kambela vuhlanganisi lebyi fambelanaka bya client.
 
-Muhumelerisi a nga tirhisi ti-scripts ta ku sungula leti nyikiwaka hi phakeji, ku siva misava, kumbe ku tsala ehenhla ka rimitsu ra server.properties. Kopa nkandziyiso lowu heleleke wa xitirhisiwa loko CurseForge yi ri na manifesitara yo kopa ntsena. Ti-download ta le xihundleni, ti-host leti nga seketeriwiki kumbe ti-loader leti nga seketeriwiki ti lava ti-server leti seketeriwaka hi mutsari; Synix a yi tluli swipimelo swa muphakeri.
+Muhumelerisi a nga tirhisi ti-scripts ta ku sungula leti nyikiwaka hi phakeji, ku siva misava, kumbe ku tsala ehenhla ka rimitsu ra server.properties. Kopa nkandziyiso lowu heleleke wa xitirhisiwa loko CurseForge yi ri na manifesitara yo kopa ntsena. Ti-download ta le xihundleni, ti-host leti nga seketeriwiki kumbe ti-loader leti nga seketeriwiki ti lava ti-server leti seketeriwaka hi mutsari; Synix a yi tluli swipimelo swa muphakeri.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ku kopiwa ka Modrinth ku kamberiwile. Metadata ya JAR leyi seketeriwaka yi kamberiwa ku vona loko ku nga ri na ti-loader, ti-client-only content, ti-ID leti phindhiweke, ni ti-dependencies leti tivisiweke handle ko tirhisa JAR. Metadata leyi nga tiviwiki ni swivumbeko swo rharhangana swi lava ku pfuxetiwa. Ku kambela loku baseke kumbe ku pfumaleka ka minkwetlembetano leyi kumiweke a swi tiyisekisi leswaku mod yi hlayisekile kumbe ya twanana. Swilo leswi kayivelaka a swi tekiwi hi ku olova.
 
-Ku tlhela u nghenisa pakete leyi nga na vito leri fanaka swi nga susa ti-JAR ta yona leti a ti lawuriwa khale, kambe ntsena loko tifayili teto ta ha fambisana ni ti-hashes ta tona leti rhekhodiweke. Ti-JAR ni ti-world file leti nga lawuriwiki a ti susiwi. Tifayili ta nhlelelo leti nyikiwaka hi phakeji leyintshwa ti nga siva ta khale; u nga si swi tiyisekisa. Hlayisa vito ra fayili ya server-ZIP loko u pfuxeta phakeji yoleyo leswaku yi ta tiviwa tanihi phakeji leyi fanaka.
+Add-on ID  ·  1.0 → 1.1  ·  Susa mod-1.0.jar  ·  Engetela mod-1.1.jar  ·  Ku vuyisela ku cinca → Pfuxeta/Pfuxeta ku cinca
 
 VULAWURI BYA MISAVA
 Tirhisa Misava ku longoloxa misava leyi tiviwaka. Import World ZIP yi kopa misava yin'we ya nkandziyiso lowu fanaka eka fayili leyintshwa; a yi hundzuluxeli misava leyi nga kona kumbe ku cinca exikarhi ka Java na Bedrock. Hlawula misava leyi nga kona kutani u hoxa Activate World ku cinca vito ra levhele na xiyimo xa misava ya Synix. Xiyenge lexi landzelaka xi nghenisa misava leyi u yi hlawuleke. Ku cinciwa ka mbewu swi khumba ku vumbiwa ka misava leyintshwa, ku nga ri ndhawu leyi nga kona.

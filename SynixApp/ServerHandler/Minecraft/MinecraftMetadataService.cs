@@ -2,6 +2,7 @@
 // Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
+using System.Collections.Concurrent;
 using System.Text.Json;
 using System.Net;
 using System.Text.RegularExpressions;
@@ -10,16 +11,17 @@ using System.Xml.Linq;
 
 namespace Synix_Control_Panel.SynixApp.ServerHandler
 {
-	internal static class MinecraftMetadataService
+	internal static partial class MinecraftMetadataService
 	{
 		internal const string VanillaLoader = "Vanilla";
+		internal const string QuiltLoader = "Quilt";
 		internal const string FabricLoader = "Fabric";
 		internal const string ForgeLoader = "Forge";
 		internal const string NeoForgeLoader = "NeoForge";
 
 		private const string MojangManifestUrl =
 			"https://piston-meta.mojang.com/mc/game/version_manifest_v2.json";
-		private const string FabricMetaBaseUrl = "https://meta.fabricmc.net/v2/versions";
+		internal const string FabricMetaBaseUrl = "https://meta.fabricmc.net/v2/versions";
 		private const string ForgeMavenBaseUrl =
 			"https://maven.minecraftforge.net/net/minecraftforge/forge";
 		private const string NeoForgeMavenBaseUrl =
@@ -38,7 +40,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		private static DateTime _catalogExpiresUtc = DateTime.MinValue;
 		private static IReadOnlyList<string>? _cachedForgeArtifactVersions;
 		private static DateTime _forgeCatalogExpiresUtc = DateTime.MinValue;
-		private static IReadOnlyList<string>? _cachedNeoForgeArtifactVersions;
+		private static IReadOnlyDictionary<string, NeoForgeRelease>? _cachedNeoForgeCatalog;
 		private static DateTime _neoForgeCatalogExpiresUtc = DateTime.MinValue;
 
 		internal sealed record MinecraftVersionCatalog(
@@ -150,20 +152,36 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		private static Version ParseBedrockVersion(string value) =>
 			Version.TryParse(value, out Version? version) ? version : new Version(0, 0);
 
+		internal static IReadOnlyList<string> JavaLoaders { get; } =
+			[VanillaLoader, FabricLoader, QuiltLoader, ForgeLoader, NeoForgeLoader,
+				MinecraftPluginRuntime.Paper, MinecraftPluginRuntime.Purpur, MinecraftPluginRuntime.Folia];
+
 		internal static string NormalizeLoader(string? loader)
 		{
-			if (string.Equals(loader, MinecraftPluginRuntime.Paper, StringComparison.OrdinalIgnoreCase))
-				return MinecraftPluginRuntime.Paper;
-			if (string.Equals(loader, MinecraftPluginRuntime.Purpur, StringComparison.OrdinalIgnoreCase))
-				return MinecraftPluginRuntime.Purpur;
-			if (string.Equals(loader, FabricLoader, StringComparison.OrdinalIgnoreCase))
-				return FabricLoader;
-			if (string.Equals(loader, ForgeLoader, StringComparison.OrdinalIgnoreCase))
-				return ForgeLoader;
-			if (string.Equals(loader, NeoForgeLoader, StringComparison.OrdinalIgnoreCase))
-				return NeoForgeLoader;
+			// Preserve an unrecognized saved loader so setup can ask for a correction.
+			string name = loader?.Trim() ?? string.Empty;
+			return JavaLoaders.FirstOrDefault(item => item.Equals(name, StringComparison.OrdinalIgnoreCase)) ?? name;
+		}
 
-			return VanillaLoader;
+		internal static string RequireLoader(string? loader)
+		{
+			string name = NormalizeLoader(loader);
+			if (name.Length == 0)
+				throw new InvalidOperationException(LocalizationManager.Get("ServerSetup.Validation.MinecraftLoaderRequired"));
+			if (!JavaLoaders.Contains(name))
+				throw new InvalidOperationException(LocalizationManager.Get("Minecraft.Metadata.CompatibleBuildMissing", name));
+			return name;
+		}
+
+		internal static string ValidateLoaderSelection(string? loader, string? gameVersion, string? build)
+		{
+			string name = RequireLoader(loader);
+			if (name == VanillaLoader) return name;
+			if (string.IsNullOrWhiteSpace(gameVersion))
+				throw new InvalidOperationException(LocalizationManager.Get("ServerSetup.Validation.MinecraftVersionRequired"));
+			if (!IsBuildId(build?.Trim()))
+				throw new InvalidOperationException(LocalizationManager.Get("ServerSetup.Validation.MinecraftLoaderRequired"));
+			return name;
 		}
 
 		internal static async Task<MinecraftVersionCatalog> GetVersionCatalogAsync(
@@ -232,6 +250,10 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			return version;
 		}
 
+		// Mojang gives each version description a content-addressed URL. A manifest
+		// refresh that changes the URL automatically invalidates the cached result.
+		private static readonly ConcurrentDictionary<string, MinecraftVersionMetadata> GameMetadata = new();
+
 		internal static async Task<MinecraftVersionMetadata> GetVersionMetadataAsync(
 			string? selectedVersion,
 			CancellationToken cancellationToken = default)
@@ -247,6 +269,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				throw new InvalidOperationException(LocalizationManager.Get("Minecraft.Metadata.VersionMetadataMissing", version));
 			}
 
+			if (GameMetadata.TryGetValue(metadataUrl, out var cached)) return cached;
 			string versionJson = await HttpClient.GetStringAsync(metadataUrl, cancellationToken)
 				.ConfigureAwait(false);
 			using JsonDocument document = JsonDocument.Parse(versionJson);
@@ -270,7 +293,7 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			if (string.IsNullOrWhiteSpace(downloadUrl))
 				throw new InvalidOperationException(LocalizationManager.Get("Minecraft.Metadata.ServerUrlMissing", version));
 
-			return new MinecraftVersionMetadata(version, downloadUrl, sha1, size, javaMajor);
+			return GameMetadata[metadataUrl] = new MinecraftVersionMetadata(version, downloadUrl, sha1, size, javaMajor);
 		}
 
 		internal static async Task<IReadOnlyList<string>> GetLoaderVersionsAsync(
@@ -278,24 +301,26 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			string? selectedGameVersion,
 			CancellationToken cancellationToken = default)
 		{
-			string normalizedLoader = NormalizeLoader(loader);
+			string normalizedLoader = RequireLoader(loader);
 			if (normalizedLoader == VanillaLoader)
 				return ["Official"];
+			if (string.IsNullOrWhiteSpace(selectedGameVersion))
+				throw new InvalidOperationException(LocalizationManager.Get("ServerSetup.Validation.MinecraftVersionRequired"));
 
 			string gameVersion = await ResolveVersionIdAsync(selectedGameVersion, cancellationToken)
 				.ConfigureAwait(false);
 
 			return normalizedLoader switch
 			{
-				MinecraftPluginRuntime.Paper or MinecraftPluginRuntime.Purpur =>
+				MinecraftPluginRuntime.Paper or MinecraftPluginRuntime.Purpur or MinecraftPluginRuntime.Folia =>
 					await MinecraftPluginRuntime.GetBuildsAsync(normalizedLoader, gameVersion, cancellationToken).ConfigureAwait(false),
-				FabricLoader => await GetFabricLoaderVersionsAsync(gameVersion, cancellationToken)
+				FabricLoader or QuiltLoader => await GetLightweightBuildsAsync(normalizedLoader, gameVersion, cancellationToken)
 					.ConfigureAwait(false),
 				ForgeLoader => await GetForgeLoaderVersionsAsync(gameVersion, cancellationToken)
 					.ConfigureAwait(false),
 				NeoForgeLoader => await GetNeoForgeLoaderVersionsAsync(gameVersion, cancellationToken)
 					.ConfigureAwait(false),
-				_ => ["Official"]
+				_ => throw new InvalidOperationException(LocalizationManager.Get("Minecraft.Metadata.CompatibleBuildMissing", normalizedLoader))
 			};
 		}
 
@@ -305,12 +330,17 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			string? selectedLoaderVersion,
 			CancellationToken cancellationToken = default)
 		{
-			string normalizedLoader = NormalizeLoader(loader);
+			string normalizedLoader = ValidateLoaderSelection(loader, selectedGameVersion, selectedLoaderVersion);
+			if (normalizedLoader == VanillaLoader) return "Official";
+
 			IReadOnlyList<string> compatibleBuilds = await GetLoaderVersionsAsync(
 				normalizedLoader,
 				selectedGameVersion,
 				cancellationToken).ConfigureAwait(false);
 
+			if (compatibleBuilds.Count == 0)
+				throw new InvalidOperationException(LocalizationManager.Get(
+					"ServerSetup.Minecraft.NoCompatibleBuild", normalizedLoader, selectedGameVersion));
 			return ResolveSelectedBuild(selectedLoaderVersion, compatibleBuilds, normalizedLoader);
 		}
 
@@ -321,8 +351,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 		{
 			string gameVersion = await ResolveVersionIdAsync(selectedGameVersion, cancellationToken)
 				.ConfigureAwait(false);
-			IReadOnlyList<string> compatibleLoaders = await GetFabricLoaderVersionsAsync(
-				gameVersion,
+			IReadOnlyList<string> compatibleLoaders = await GetLightweightBuildsAsync(
+				FabricLoader, gameVersion,
 				cancellationToken).ConfigureAwait(false);
 			string loaderVersion = ResolveSelectedBuild(selectedLoaderVersion, compatibleLoaders, FabricLoader);
 
@@ -391,6 +421,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				selectedLoaderVersion,
 				compatibleBuilds,
 				NeoForgeLoader);
+			if (gameVersion == "1.20.1")
+				return new Uri($"{LegacyNeoForgeBaseUrl}/1.20.1-{neoForgeVersion}/forge-1.20.1-{neoForgeVersion}-installer.jar");
 			string escapedVersion = Uri.EscapeDataString(neoForgeVersion);
 			return new Uri(
 				$"{NeoForgeMavenBaseUrl}/{escapedVersion}/neoforge-{escapedVersion}-installer.jar");
@@ -402,68 +434,21 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			if (value.Equals("latest", StringComparison.OrdinalIgnoreCase))
 				return true;
 
-			int separator = value.IndexOfAny(['-', '+', ' ']);
-			if (separator >= 0)
-				value = value[..separator];
-
-			string[] parts = value.Split('.', StringSplitOptions.RemoveEmptyEntries);
-			if (parts.Length < 2 ||
-				!int.TryParse(parts[0], out int major) ||
-				!int.TryParse(parts[1], out int minor))
-			{
+			if (!Version.TryParse(value, out var version) || version.Revision >= 0)
 				return false;
-			}
 
-			return major > 1 || (major == 1 && minor >= 21);
-		}
-
-		private static async Task<IReadOnlyList<string>> GetFabricLoaderVersionsAsync(
-			string gameVersion,
-			CancellationToken cancellationToken)
-		{
-			string json = await HttpClient.GetStringAsync(
-				$"{FabricMetaBaseUrl}/loader/{Uri.EscapeDataString(gameVersion)}",
-				cancellationToken).ConfigureAwait(false);
-			using JsonDocument document = JsonDocument.Parse(json);
-			List<string> stable = [];
-			List<string> all = [];
-
-			foreach (JsonElement entry in document.RootElement.EnumerateArray())
-			{
-				if (!entry.TryGetProperty("loader", out JsonElement loaderData) ||
-					!loaderData.TryGetProperty("version", out JsonElement versionElement))
-					continue;
-
-				string? version = versionElement.GetString();
-				if (string.IsNullOrWhiteSpace(version) || all.Contains(version, StringComparer.OrdinalIgnoreCase))
-					continue;
-
-				all.Add(version);
-				if (loaderData.TryGetProperty("stable", out JsonElement stableElement) && stableElement.GetBoolean())
-					stable.Add(version);
-			}
-
-			return stable.Count > 0 ? stable : all;
+			return version.Major >= 26 || (version.Major == 1 &&
+				(version.Minor == 21 || version.Minor == 20 && version.Build is >= 1 and <= 6));
 		}
 
 		private static async Task<IReadOnlyList<string>> GetForgeLoaderVersionsAsync(
 			string gameVersion,
 			CancellationToken cancellationToken)
 		{
+			if (!Version.TryParse(gameVersion, out var number) || number < new Version(1, 5, 2)) return [];
 			IReadOnlyList<string> artifactVersions = await GetForgeArtifactVersionsAsync(cancellationToken)
 				.ConfigureAwait(false);
-			List<string> builds = artifactVersions
-				.Where(version => TryExtractForgeLoaderVersion(version, gameVersion, out _))
-				.Select(version =>
-				{
-					TryExtractForgeLoaderVersion(version, gameVersion, out string build);
-					return build;
-				})
-				.Distinct(StringComparer.OrdinalIgnoreCase)
-				.Reverse()
-				.ToList();
-
-			return builds;
+			return ForgeBuilds(artifactVersions, gameVersion);
 		}
 
 		private static async Task<IReadOnlyList<string>> GetNeoForgeLoaderVersionsAsync(
@@ -473,46 +458,49 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			if (!IsNeoForgeCompatibleVersion(gameVersion))
 				return [];
 
-			string prefix = ResolveNeoForgeVersionPrefix(gameVersion);
-			IReadOnlyList<string> artifactVersions = await GetNeoForgeArtifactVersionsAsync(
-				cancellationToken).ConfigureAwait(false);
-			List<string> stable = artifactVersions
-				.Where(version => version.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-				.Where(version => !version.Contains("beta", StringComparison.OrdinalIgnoreCase))
-				.Reverse()
-				.ToList();
-			if (stable.Count > 0)
-				return stable;
-
-			return artifactVersions
-				.Where(version => version.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-				.Reverse()
-				.ToList();
+			var catalog = await GetNeoForgeCatalogAsync(cancellationToken).ConfigureAwait(false);
+			return catalog.TryGetValue(gameVersion, out var release) ? release.Builds : [];
 		}
 
-		private static async Task<IReadOnlyList<string>> GetNeoForgeArtifactVersionsAsync(
-			CancellationToken cancellationToken)
+		internal static async Task<IReadOnlyDictionary<string, NeoForgeRelease>> GetNeoForgeCatalogAsync(
+			CancellationToken cancellationToken = default)
 		{
-			if (_cachedNeoForgeArtifactVersions != null &&
+			if (_cachedNeoForgeCatalog != null &&
 				DateTime.UtcNow < _neoForgeCatalogExpiresUtc)
 			{
-				return _cachedNeoForgeArtifactVersions;
+				return _cachedNeoForgeCatalog;
 			}
 
 			await NeoForgeCatalogLock.WaitAsync(cancellationToken).ConfigureAwait(false);
 			try
 			{
-				if (_cachedNeoForgeArtifactVersions != null &&
+				if (_cachedNeoForgeCatalog != null &&
 					DateTime.UtcNow < _neoForgeCatalogExpiresUtc)
 				{
-					return _cachedNeoForgeArtifactVersions;
+					return _cachedNeoForgeCatalog;
 				}
 
-				_cachedNeoForgeArtifactVersions = await LoadMavenVersionsAsync(
+				var versions = await LoadMavenVersionsAsync(
 					$"{NeoForgeMavenBaseUrl}/maven-metadata.xml",
 					cancellationToken).ConfigureAwait(false);
+				var catalog = BuildNeoForgeCatalog(versions);
+				// Before 20.2 NeoForge shipped under a different Maven coordinate.
+				try
+				{
+					var legacy = await LoadMavenVersionsAsync(
+						$"{LegacyNeoForgeBaseUrl}/maven-metadata.xml", cancellationToken).ConfigureAwait(false);
+					var builds = ForgeBuilds(legacy, "1.20.1");
+					if (builds.Count > 0)
+						catalog.Add("1.20.1", new("1.20.1", builds));
+				}
+				catch (Exception ex) when (!cancellationToken.IsCancellationRequested &&
+					ex is HttpRequestException or XmlException or TaskCanceledException)
+				{
+					// The independent legacy repository must not take the current catalog offline.
+				}
+				_cachedNeoForgeCatalog = catalog;
 				_neoForgeCatalogExpiresUtc = DateTime.UtcNow.AddMinutes(30);
-				return _cachedNeoForgeArtifactVersions;
+				return _cachedNeoForgeCatalog;
 			}
 			finally
 			{
@@ -520,18 +508,46 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 		}
 
-		private static string ResolveNeoForgeVersionPrefix(string gameVersion)
+		internal sealed record NeoForgeRelease(string GameVersion, IReadOnlyList<string> Builds)
 		{
-			string[] parts = gameVersion.Split('.', StringSplitOptions.RemoveEmptyEntries);
-			if (parts.Length >= 2 && parts[0] == "1" && parts[1] == "21")
+			public string BuildLine => Builds[0][..Builds[0].LastIndexOf('.')] + ".x";
+			public bool HasStable => !Builds[0].EndsWith("-beta", StringComparison.OrdinalIgnoreCase);
+			public bool HasBeta => Builds[^1].EndsWith("-beta", StringComparison.OrdinalIgnoreCase);
+		}
+
+		internal static Dictionary<string, NeoForgeRelease> BuildNeoForgeCatalog(
+			IEnumerable<string> versions)
+		{
+			List<(string Game, string Version, int Number, bool Beta)> builds = [];
+			foreach (string version in versions.Distinct(StringComparer.OrdinalIgnoreCase))
 			{
-				int patch = parts.Length >= 3 && int.TryParse(parts[2], out int parsedPatch)
-					? parsedPatch
-					: 0;
-				return $"21.{patch}.";
+				bool beta = version.EndsWith("-beta", StringComparison.OrdinalIgnoreCase);
+				string numeric = beta ? version[..^5] : version;
+				if (!Version.TryParse(numeric, out Version? parts) || parts.ToString() != numeric)
+					continue;
+
+				// minor.patch.build targets 1.minor[.patch]. From 26 onward the hotfix is
+				// explicit, even for an unpatched game (26.4.0.build targets 26.4).
+				if (parts is { Major: 21, Build: >= 0, Revision: -1 } or
+					{ Major: 20, Minor: >= 2 and <= 6, Build: >= 0, Revision: -1 })
+				{
+					string game = parts.Minor == 0 ? "1.21" : $"1.{parts.Major}.{parts.Minor}";
+					builds.Add((game, version, parts.Build, beta));
+				}
+				else if (parts is { Major: >= 26, Revision: >= 0 })
+				{
+					string game = parts.ToString(parts.Build == 0 ? 2 : 3);
+					builds.Add((game, version, parts.Revision, beta));
+				}
 			}
 
-			return parts.Length >= 2 ? $"{parts[0]}.{parts[1]}." : gameVersion + ".";
+			// "latest" selects the first entry. Retain betas for pinned servers and modpacks.
+			return builds.GroupBy(build => build.Game).ToDictionary(
+				group => group.Key,
+				group => new NeoForgeRelease(group.Key, group.OrderBy(build => build.Beta)
+					.ThenByDescending(build => build.Number)
+					.Select(build => build.Version)
+					.ToArray()));
 		}
 
 		private static async Task<IReadOnlyList<string>> LoadMavenVersionsAsync(
@@ -569,24 +585,8 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 				if (_cachedForgeArtifactVersions != null && DateTime.UtcNow < _forgeCatalogExpiresUtc)
 					return _cachedForgeArtifactVersions;
 
-				string xml = await HttpClient.GetStringAsync(
-					$"{ForgeMavenBaseUrl}/maven-metadata.xml",
-					cancellationToken).ConfigureAwait(false);
-				XmlReaderSettings settings = new()
-				{
-					DtdProcessing = DtdProcessing.Prohibit,
-					XmlResolver = null
-				};
-
-				using StringReader stringReader = new(xml);
-				using XmlReader xmlReader = XmlReader.Create(stringReader, settings);
-				XDocument document = XDocument.Load(xmlReader, LoadOptions.None);
-				_cachedForgeArtifactVersions = document
-					.Descendants("version")
-					.Select(element => element.Value.Trim())
-					.Where(version => version.Length > 0)
-					.Distinct(StringComparer.OrdinalIgnoreCase)
-					.ToList();
+				_cachedForgeArtifactVersions = await LoadMavenVersionsAsync(
+					$"{ForgeMavenBaseUrl}/maven-metadata.xml", cancellationToken).ConfigureAwait(false);
 				_forgeCatalogExpiresUtc = DateTime.UtcNow.AddMinutes(30);
 				return _cachedForgeArtifactVersions;
 			}
@@ -616,23 +616,32 @@ namespace Synix_Control_Panel.SynixApp.ServerHandler
 			}
 
 			loaderVersion = artifactVersion[prefix.Length..];
-			return loaderVersion.Length > 0;
+			return IsBuildId(loaderVersion) && char.IsAsciiDigit(loaderVersion[0]);
 		}
 
-		private static string ResolveSelectedBuild(
+		internal static string ResolveSelectedBuild(
 			string? selectedVersion,
 			IReadOnlyList<string> compatibleBuilds,
 			string loaderName)
 		{
+			loaderName = RequireLoader(loaderName);
+			if (loaderName == VanillaLoader) return "Official";
 			if (compatibleBuilds.Count == 0)
 				throw new InvalidOperationException(LocalizationManager.Get("Minecraft.Metadata.CompatibleBuildMissing", loaderName));
 
 			string selected = selectedVersion?.Trim() ?? "";
-			if (selected.Length == 0 || selected.Equals("latest", StringComparison.OrdinalIgnoreCase))
-				return compatibleBuilds[0];
+			if (!IsBuildId(selected))
+				throw new InvalidOperationException(LocalizationManager.Get("ServerSetup.Validation.MinecraftLoaderRequired"));
 
 			string? exact = compatibleBuilds.FirstOrDefault(
 				build => build.Equals(selected, StringComparison.OrdinalIgnoreCase));
+			if (exact == null && loaderName == ForgeLoader && !selected.Contains('-'))
+			{
+				// Old Forge manifests omit the branch suffix on the Maven artifact.
+				var branches = compatibleBuilds.Where(build => build.StartsWith(selected + "-", StringComparison.Ordinal))
+					.Take(2).ToArray();
+				if (branches.Length == 1) return branches[0];
+			}
 			if (exact == null)
 				throw new InvalidOperationException(
 					LocalizationManager.Get("Minecraft.Metadata.BuildIncompatible", loaderName, selected));

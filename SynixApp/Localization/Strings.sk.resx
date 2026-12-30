@@ -11280,7 +11280,7 @@ Aktualizácia pred údržbou: {5}</value>
     <value>Použiť vybraný svet pri ďalšom štarte? Súčasný svet zostáva na disku. Vyberte si len svet kompatibilný s edíciou, verziou a mods tohto servera.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importovať tento dôveryhodný serverový balík? Balík Modrinth si môže stiahnuť referencované súbory zo schválených zdrojov HTTPS. Mods a herné skripty bežia kód vnútri herného servera. Usporiadanie, hašiš, kompatibilita a dostupné antivírusové kontroly nie sú zárukou bezpečnosti. Pred ich uplatnením prehodnoťte všetky zmeny.</value>
+    <value>Importovať tento dôveryhodný serverový balík? Balík Modrinth / CurseForge si môže stiahnuť referencované súbory zo schválených zdrojov HTTPS. Mods a herné skripty bežia kód vnútri herného servera. Usporiadanie, hašiš, kompatibilita a dostupné antivírusové kontroly nie sú zárukou bezpečnosti. Pred ich uplatnením prehodnoťte všetky zmeny.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontroluje čítanie metadát bez načítavania modového kódu. Komplexné rozsahy verzií, podmienené závislosti a niektoré metaúdaje bundled/legacy vyžadujú manuálne preskúmanie. Tieto kontroly nezaručujú kompatibilitu alebo neprítomnosť malwaru.</value>
@@ -12293,7 +12293,7 @@ Uzavretie detailov alebo okno strážcu zdroja nezastaví hru. Použite palubnú
 
 3. Oficiálna dokumentácia: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
     <value>Vyberte si vydanie Minecraft pred výberom mods alebo nastavenia pripojenia. Java a Bedrock sú samostatné typy serverov; Bedrock nie je Java nakladač.
 
 NASTAVENIE SERVERA
@@ -12306,14 +12306,14 @@ NASTAVENIE SERVERA
 7. Podporte pracovný svet pred pridaním mods.
 
 JAVA A PODNOŽ
-Pre Java sú podľa dostupných zostavení k dispozícii Vanilla, Fabric, Forge, NeoForge, Paper a Purpur. Použite výber verzie a zostavenia; Paper a Purpur používajú doplnky, zatiaľ čo Fabric, Forge a NeoForge používajú zodpovedajúce mody. Synix stiahne vybrané prostredie od jeho oficiálneho poskytovateľa.
+Pre Java sú podľa dostupných zostavení k dispozícii Vanilla, Fabric / Quilt, Forge, NeoForge, Paper a Purpur. Použite výber verzie a zostavenia; Paper a Purpur používajú doplnky, zatiaľ čo Fabric / Quilt, Forge a NeoForge používajú zodpovedajúce mody. Synix stiahne vybrané prostredie od jeho oficiálneho poskytovateľa.
 
 Bedrock používa oficiálny balík Bedrock dedikovaný Server a nepoužíva Java.
 
 ZÁPAS MODS
 Vyberte si nakladač požadovaný vašimi modulmi. Zápas verzia Minecraft, loader, závislé, a všetky požiadavky na strane klienta.
 
-Fabric, Forge, NeoForge a plugin-server balenia nie sú zameniteľné. Vytvorenie priečinku modov alebo modulov nenainštaluje požadovaný nakladač alebo rámec servera. Prehliadanie katalógu nie je automatický modul alebo inštalácia závislosti.
+Fabric / Quilt, Forge, NeoForge a plugin-server balenia nie sú zameniteľné. Vytvorenie priečinku modov alebo modulov nenainštaluje požadovaný nakladač alebo rámec servera. Prehliadanie katalógu nie je automatický modul alebo inštalácia závislosti.
 
 NASTAVENIE
 Nastaviť správu server.properties a špecifické nastavenia pre edíciu. Java ponúka aj režim Spectator. Technické hodnoty a príkazy udržať formu Minecraft očakáva.
@@ -12662,20 +12662,20 @@ Ak problém pretrváva, zaznamenajte akciu, presnú chybu a krátky červený v�
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Testy pripojenia a počet hráčov</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.038F77202928E0B63633" xml:space="preserve">
     <value>INŠTALOVAŤ ALEBO AKTUALIZOVAŤ SERVER MODPACK
 1. Urobiť plnú zálohu servera a zastaviť server. Použite Synix s normálnymi Windows oprávnenia.
 2. Nastaviť a použiť balenie je presné Minecraft verzia, nakladač, a nakladač stavať prvý.
-3. V Riadiace centrum Minecraft → Moduly a moduly, vyberte import Server Pack. Vyberte Modrinth .mrpack alebo kompletný server ZIP obsahujúci aktuálne mods/plugins a konfiguračné súbory.
+3. Mody a doplnky → Importovať / aktualizovať balík  ·  JAR / ZIP / MRPACK
 4. Voliteľné moduly servera sú preskočené, pokiaľ nie je vybraný voliteľný modul servera. Len klient Modrinth položky a klient prepíše nie sú importované.
 5. Preskúmajte výsledky skenovania, kontroly metaúdajov, preskočený obsah a každý súbor, ktorý má byť pridaný, nahradený alebo odstránený. Potvrďte len vtedy, ak je zdroj a zmeny vhodné.
 6. Začnite ručne po inštalácii, prečítajte si konzolu a otestujte zodpovedajúce pripojenie klienta.
 
-Dovozca nespúšťa skripty na spustenie, nenahrádza svety ani neprepisuje koreň server.properties. Stiahnite si plnú balíček serverov autora, ak CurseForge klient export obsahuje len zoznam sťahovania. Súkromné sťahovanie, nepodporované hostiteľov alebo nepodporované nakladače potrebujú autorove podporované súbory servera; Synix neobíde obmedzenia poskytovateľa.
+Dovozca nespúšťa skripty na spustenie, nenahrádza svety ani neprepisuje koreň server.properties. Stiahnite si plnú balíček serverov autora, ak CurseForge klient export obsahuje len zoznam sťahovania. Súkromné sťahovanie, nepodporované hostiteľov alebo nepodporované nakladače potrebujú autorove podporované súbory servera; Synix neobíde obmedzenia poskytovateľa.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Sťahovanie Modrinth je kontrolované hash. Podporované metaúdaje JAR sú kontrolované pre načítanie, obsah iba klienta, duplicitné ID a deklarované závislosti bez spustenia JAR. Neznáme metaúdaje a komplexné rozsahy verzií vyžadujú preskúmanie. Čistý sken alebo nedostatok zistených konfliktov nezaručuje, že mod je bezpečný alebo kompatibilný. Chýbajúce závislosti nie sú ticho stiahnuté.
 
-Reimportácia rovnakého pomenovaného balenia môže odstrániť jeho predtým riadené JAR, ktoré už nie sú prítomné, ale len vtedy, keď tieto súbory stále zodpovedajú ich nahraným hashes. Neriadené JAR a svetové súbory nie sú odstránené. Konfiguračné súbory dodávané novým balíkom môžu nahradiť staršie; náhľad ich zobrazí pred potvrdením. Udržujte rovnaký server-ZIP názov súboru pri aktualizácii tohto balenia, takže je rozpoznaný ako rovnaké balenie.
+ID doplnku  ·  1.0 → 1.1  ·  Odstrániť mod-1.0.jar  ·  Pridať mod-1.1.jar  ·  Obnova zmien → Vrátiť / obnoviť zmenu
 
 RIADENIE SVETA
 Použi svety na zoznam uznávaných svetov. Import World ZIP skopíruje jeden zodpovedajúci-edition svet do nového pomenovaného priečinka; neprepisuje existujúci svet alebo previesť medzi Java a Bedrock. Vyberte nainštalovaný svet a Aktivovať svet zmeniť level-name a Synix svet nastavenia dohromady. Nasledujúci štart načíta vybraný svet. Zmena semena ovplyvňuje generáciu nového sveta, nie existujúceho terénu.

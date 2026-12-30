@@ -11256,7 +11256,7 @@ Reiri antaŭ prizorgado: {4}
     <value>Ĉu vi uzos la elektitan mondon en la venonta komenco? La nuna mondo restas sur disko. Nur elektu mondon kongrua kun la eldono, versio, kaj modifoj de ĉi tiu servilo.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ĉu vi importas tiun fidindan serviston? Modrinth paketo povas elŝuti referencitajn dosierojn de aprobitaj HTTPS fontoj. Modoj kaj ludskriboj funkciigas kodon ene de la ludservilo. Layout, hash, kongruo, kaj haveblaj antivirus-kontroloj ne garantias sekurecon. Reviziu ĉiujn ŝanĝojn antaŭ ol apliki ilin.</value>
+    <value>Ĉu vi importas tiun fidindan serviston? Modrinth / CurseForge paketo povas elŝuti referencitajn dosierojn de aprobitaj HTTPS fontoj. Modoj kaj ludskriboj funkciigas kodon ene de la ludservilo. Layout, hash, kongruo, kaj haveblaj antivirus-kontroloj ne garantias sekurecon. Reviziu ĉiujn ŝanĝojn antaŭ ol apliki ilin.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ĉekoj legas metadatumojn sen ŝarĝo de mod-kodo. Komplikaj versio-intervaloj, kondiĉaj dependecoj, kaj kelkaj kunligitaj/legitaj metadatenoj postulas manan revizion. Ĉi tiuj kontroloj ne garantias la kongruon aŭ la mankon de malica softvaro.</value>
@@ -11859,7 +11859,7 @@ Fermi fenestron pri detaloj aŭ rimed-monitor ne haltigas la ludon. Uzu la pafil
 2. Redakti la servistemojn skripto por difini mapo selektado listoj, etikedoj, kaj pasvortoj.
 
 3. Oficiala dokumentaĵo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
+  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
 
 Metu la serviston
 1. Kreu Minecraft enskribon kaj elektu Java aŭ Bedrock.
@@ -11871,14 +11871,14 @@ Metu la serviston
 7. Reprenu la laboron antaŭ ol aldoni modifojn.
 
 JAVA kaj BEDROCK
-Java elektoj inkludas Vanilon, Fabric, Forge, NeoForge, Paper, kaj Purpur kie konstruoj estas haveblaj. Uzu la version kaj konstrui selektistojn; Paper kaj Purpur uzas aldonaĵojn, dum Fabric, Forge, kaj NeoForge uzas siajn matĉantajn modojn. Synix elŝutas la elektitan funkciantan tempon de sia oficiala provizanto.
+Java elektoj inkludas Vanilon, Fabric / Quilt, Forge, NeoForge, Paper, kaj Purpur kie konstruoj estas haveblaj. Uzu la version kaj konstrui selektistojn; Paper kaj Purpur uzas aldonaĵojn, dum Fabric / Quilt, Forge, kaj NeoForge uzas siajn matĉantajn modojn. Synix elŝutas la elektitan funkciantan tempon de sia oficiala provizanto.
 
 Bedrock uzas la oficialan Bedrock Dedicated Server-paketon kaj ne uzas Java.
 
 MALIGAS LA MODOJ
 Elektu la ŝarĝilon postulitan de viaj modoj. Kunigu la Minecraft versio, ŝarĝilo, dependecoj, kaj ajna kliento flanko postuloj.
 
-Fabric, Forge, NeoForge, kaj plugin-servilpaketoj ne estas interŝanĝeblaj. La kreado de modoj aŭ aldonaj dosieroj ne instalas la postulitan ŝarĝilon aŭ servistranĉon. Browse Catalog ne estas aŭtomata modpack aŭ dependenco instalado.
+Fabric / Quilt, Forge, NeoForge, kaj plugin-servilpaketoj ne estas interŝanĝeblaj. La kreado de modoj aŭ aldonaj dosieroj ne instalas la postulitan ŝarĝilon aŭ servistranĉon. Browse Catalog ne estas aŭtomata modpack aŭ dependenco instalado.
 
 Konfiguro
 Konfiguru administras server.properties kaj eldonajn specifajn agordojn. Java ankaŭ ofertas spektantaron. Teknikaj valoroj kaj komandoj konservas la formon, kiun Minecraft atendas.
@@ -12106,19 +12106,19 @@ Se la problemo daŭras, registri la agon, precizan eraron, kaj mallongan redakti
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>La dediĉita servilo kreas GameUserSettings.ini. Synix konservas tiun generitan dosieron kaj administras la servilojn provizitajn tra lanĉopcioj.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Necesas kongrua Metamod:Source kaj SourceMod konstrui por ĉi tiu servilo versio. Kompilitaj .smx-plugins iras en fortressforever/addons/sourcemod/plugins; la akompanitaj tradukoj, gamedatoj kaj plilongigoj konservas siajn dokumentitajn dosierojn.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konektaj testoj kaj ludanto nombro</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instali aŭ ĝisdatigi servilo MODPACK
+  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instali aŭ ĝisdatigi servilo MODPACK
 1. Faru kompletan rezervan serviston kaj haltigu la serviston. Uzu Synix kun normalaj Windows permesoj.
 2. Difinu kaj apliki la ekzakta Minecraft versio de la pakaĵo, ŝarĝilo, kaj ŝarĝilo konstruo unue.
-3. En Minecraft Control Center → Mods &amp; Plugins, elektu Import Server Pack. Elektu Modrinth .mrpack aŭ kompleta ZIP servilo enhavanta realajn modoj/plugins kaj konfiguro dosieroj.
+3. Modoj &amp; Plugins → Importa / ĝisdatigpaketo  ·  JAR / ZIP / MRPACK
 4. Elekteblaj servistmodoj estas preterlasitaj krom se inkludu elekteblajn servistmodojn estas selektita. Nur kliento-Modrinth enskriboj kaj kliento-overridoj ne estas importitaj.
 5. Rigardu la rezulton de la skanado, metadatajn kontroladojn, preterlasitan enhavon kaj ĉiun dosieron aldonitan, anstataŭigitan aŭ forigitan. Konfirmu nur se la fonto kaj ŝanĝoj estas konvenaj.
 6. Komencu manmaniere post instalado, legu la konzolon, kaj testu matĉan klientan konekton.
 
-La importisto ne funkciigas pakajn lanĉskriptojn, anstataŭigas mondojn, aŭ transskribas radikon server.properties. Elŝutu la plenan servilo paketo de la aŭtoro se CurseForge kliento eksportas enhavas nur elŝuti manifesto. Privataj elŝutoj, ne apogitaj gastigantoj, aŭ ne apogitaj ŝarĝiloj bezonas la subtenitajn servilojn de la verkinto; Synix ne preterlasas provizorajn restriktojn.
+La importisto ne funkciigas pakajn lanĉskriptojn, anstataŭigas mondojn, aŭ transskribas radikon server.properties. Elŝutu la plenan servilo paketo de la aŭtoro se CurseForge kliento eksportas enhavas nur elŝuti manifesto. Privataj elŝutoj, ne apogitaj gastigantoj, aŭ ne apogitaj ŝarĝiloj bezonas la subtenitajn servilojn de la verkinto; Synix ne preterlasas provizorajn restriktojn.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 La elŝutoj de Modrinth estas hash-kontrolitaj. Subtenataj JAR metadatenoj estas inspektitaj por ŝarĝanto, nur kliento enhavo, duplikaj identigiloj, kaj deklaritaj dependecoj sen prizorgado de la JAR. Nekonataj metadatenoj kaj kompleksaj versio-intervaloj postulas revizion. Pura skanado aŭ manko de identigitaj konfliktoj ne garantias ke mod estas sekura aŭ kongrua. Mankas dependaĵoj ne estas silente elŝutitaj.
 
-Reimportante la saman nomitan pakaĵon povas forigi ĝiajn antaŭe administritajn JAR-ojn kiuj jam ne estas ĉeestantaj, sed nur kiam tiuj dosieroj daŭre kongruas kun iliaj registritaj haŝoj. Neadministritaj JARoj kaj mondo dosieroj ne estas forigitaj. Konfiguraj dosieroj provizitaj per la nova pakaĵo povas anstataŭigi pli malnovajn; La antaŭrigardo montras ilin antaŭ ol vi konfirmas. Konservu la saman servilo-ZIP dosiernomon kiam ĝisdatigante tiun pakaĵon tiel ke ĝi estas rekonita kiel la sama pakaĵo.
+Aldona identigilo  ·  1.0 → 1.1  ·  Forigu mod-1.0.jar  ·  Aldoni mod-1.1.jar  ·  Ŝanĝo de rekupero → Forigo / reakiro de ŝanĝo
 
 Monda administrado
 Uzu mondojn por listigi rekonitajn mondojn. Importado ZIP mondo kopias unu kongruanta eldono mondo en nova nomita dosiero; Ĝi ne transskribas ekzistantan mondon aŭ konvertas inter Java kaj Bedrock. Elektu instalitan mondon kaj Aktivigu mondon por ŝanĝi la nivelnomon kaj la mondan instalon de Synix kune. La sekva komenco ŝarĝas la elektitan mondon. La ŝanĝo de la semo influas la generacion de nova mondo, ne ekzistanta tereno.
