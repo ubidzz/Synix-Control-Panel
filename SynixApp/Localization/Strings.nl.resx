@@ -2039,7 +2039,7 @@ Het sluiten van een details of resource-monitor venster stopt het spel niet. Geb
 2. Bewerk het script voor serverinstellingen om kaartselectielijsten, tickers en wachtwoorden te definiëren.
 
 3. Officiële documentatie: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Serverdashboard → Minecraft → Import server → Servermap (Java → Start.bat, Bedrock → bedrock_server.exe). Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Serverdashboard → Minecraft → Import server → Servermap (Java → Start.bat, Bedrock → bedrock_server.exe). Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
 
 De server instellen
 1. New server → Java / Bedrock

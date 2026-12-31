@@ -11859,7 +11859,7 @@ Synix ສົ່ງ server.GenerateAPIToken, ອ່ານຜົນຜະລິດ
 2. ແກ້ໄຂສະກຣິບການຕັ້ງຄ່າເຄື່ອງແມ່ຂ່າຍເພື່ອ ກໍາ ນົດບັນຊີເລືອກແຜນທີ່, tickers, ແລະລະຫັດຜ່ານ.
 
 3. ເອກະສານທາງການ: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard ເຄື່ອງແມ່ຂ່າຍ → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). ເລືອກສະບັບ Minecraft ກ່ອນທີ່ຈະເລືອກ mods ຫຼືການຕັ້ງຄ່າເຊື່ອມຕໍ່. Java ແລະ Bedrock ແມ່ນປະເພດເຄື່ອງແມ່ຂ່າຍທີ່ແຍກຕ່າງຫາກ; Bedrock ບໍ່ແມ່ນ loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard ເຄື່ອງແມ່ຂ່າຍ → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). ເລືອກສະບັບ Minecraft ກ່ອນທີ່ຈະເລືອກ mods ຫຼືການຕັ້ງຄ່າເຊື່ອມຕໍ່. Java ແລະ Bedrock ແມ່ນປະເພດເຄື່ອງແມ່ຂ່າຍທີ່ແຍກຕ່າງຫາກ; Bedrock ບໍ່ແມ່ນ loader Java.
 
 ການຕັ້ງຄ່າ Server
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken жібереді, толық жаңа шығыст
 2. Картаны таңдау тізімдерін, таңбаларды және парольдерді анықтау үшін сервердің баптаулары скриптісін өңдеу.
 
 3. Ресми құжаттама: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Сервер десерті → Minecraft → Import server → Сервер қапшығы (Java → Start.bat, Bedrock → bedrock_server.exe). Модтарды немесе қосылым параметрлерін таңдаудан бұрын Minecraft редакциясын таңдаңыз. Java және Bedrock - бөлек сервер түрлері; Bedrock Java жүктеуші емес.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Сервер десерті → Minecraft → Import server → Сервер қапшығы (Java → Start.bat, Bedrock → bedrock_server.exe). Модтарды немесе қосылым параметрлерін таңдаудан бұрын Minecraft редакциясын таңдаңыз. Java және Bedrock - бөлек сервер түрлері; Bedrock Java жүктеуші емес.
 
 Серверді орнату
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Ma'lumotlar yoki resurslarni nazorat qilish oynasini yopish o'yinni to'xtatmaydi
 2. Xaritani tanlash ro'yxatlari, tikerlar va maxfiy so'zlarni belgilash uchun server sozlamalarini tahrirlang.
 
 3. Rasmiy hujjatlar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Serverlar paneli → Minecraft → Import server → Server jildlari (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Serverlar paneli → Minecraft → Import server → Server jildlari (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
 
 Serverni oʻrnating
 1. New server → Java / Bedrock

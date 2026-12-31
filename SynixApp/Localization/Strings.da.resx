@@ -666,7 +666,7 @@ Lukning af et detaljer eller ressource-monitor vindue stopper ikke spillet. Brug
 2. Rediger scriptet til serverindstillinger for at definere kortvalgslister, tickers og adgangskoder.
 
 3. Officiel dokumentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server-dashboard → Minecraft → Import server → Servermappe (Java → Start.bat, Bedrock → bedrock_server.exe). Vælg Minecraft-udgaven, før du vælger mods eller forbindelsesindstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-indlæser.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server-dashboard → Minecraft → Import server → Servermappe (Java → Start.bat, Bedrock → bedrock_server.exe). Vælg Minecraft-udgaven, før du vælger mods eller forbindelsesindstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-indlæser.
 
 Opsætning af serveren
 1. New server → Java / Bedrock

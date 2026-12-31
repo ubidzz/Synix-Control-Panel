@@ -2059,7 +2059,7 @@ Synix 发送 server.GenerateAPIToken,读取完整的新输出,验证本地 API,�
 2. 编辑服务器设置脚本以定义映射选择列表、标记和密码。
 
 3. 正式文件：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>服务器面板 → Minecraft → Import server → 服务器文件夹 (Java → Start.bat, Bedrock → bedrock_server.exe). 在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>服务器面板 → Minecraft → Import server → 服务器文件夹 (Java → Start.bat, Bedrock → bedrock_server.exe). 在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
 
 设置服务器
 1. New server → Java / Bedrock

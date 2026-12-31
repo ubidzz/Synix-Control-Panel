@@ -12293,7 +12293,7 @@ Uzavretie detailov alebo okno strážcu zdroja nezastaví hru. Použite palubnú
 
 3. Oficiálna dokumentácia: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
     <value>Prehľad serverov → Minecraft → Import server → Priečinok servera (Java → Start.bat, Bedrock → bedrock_server.exe). Vyberte si vydanie Minecraft pred výberom mods alebo nastavenia pripojenia. Java a Bedrock sú samostatné typy serverov; Bedrock nie je Java nakladač.
 
 NASTAVENIE SERVERA

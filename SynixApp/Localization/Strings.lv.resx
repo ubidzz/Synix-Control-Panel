@@ -12293,7 +12293,7 @@ Detalizētās informācijas aizvēršana vai resursa-monitora logs neaptur spēl
 
 3. Oficiālā dokumentācija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
     <value>Serveru vadības panelis → Minecraft → Import server → Servera mape (Java → Start.bat, Bedrock → bedrock_server.exe). Izvēlieties Minecraft izdevumu, pirms izvēlaties modus vai savienojuma iestatījumus. Java un Bedrock ir atsevišķi serveru tipi; Bedrock nav Java iekrāvējs.
 
 IESTATIET SERVERI

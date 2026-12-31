@@ -11859,7 +11859,7 @@ Bu serverin CPU və yaddaş keçmişini yoxlamaq üçün resurs monitorunu istif
 2. Xəritə seçmə siyahıları, tickers və şifrələri təsvir etmək üçün server qurğuları skriptini redaktə et.
 
 3. Rəsmi sənədlər: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server → Minecraft → Import server → Server Qovluğu (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar və ya bağlantı qurğularını seçmədən əvvəl Minecraft versiyasıni seçin. Java və Bedrock fərqli server növləridir; Bedrock Java yükləyicisi deyil.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server → Minecraft → Import server → Server Qovluğu (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar və ya bağlantı qurğularını seçmədən əvvəl Minecraft versiyasıni seçin. Java və Bedrock fərqli server növləridir; Bedrock Java yükləyicisi deyil.
 
 Serveri qur
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ஐ அனுப்புகிறது, மு�
 2. வரைபடத் தேர்வு பட்டியல்கள், டைக்கர்கள் மற்றும் கடவுச்சொற்களை வரையறுக்க சேவையக அமைப்புகள் ஸ்கிரிப்டைத் திருத்தவும்.
 
 3. அதிகாரப்பூர்வ ஆவணங்கள்ஃ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>சர்வர் டாஷ்போர்டு → Minecraft → Import server → சேவையக அடைவு (Java → Start.bat, Bedrock → bedrock_server.exe). மாட்கள் அல்லது இணைப்பு அமைப்புகளைத் தேர்ந்தெடுப்பதற்கு முன் Minecraft பதிப்பைத் தேர்ந்தெடுக்கவும். Java மற்றும் Bedrock வெவ்வேறு சேவையக வகைகள்; Bedrock ஒரு Java ஏற்றி அல்ல.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>சர்வர் டாஷ்போர்டு → Minecraft → Import server → சேவையக அடைவு (Java → Start.bat, Bedrock → bedrock_server.exe). மாட்கள் அல்லது இணைப்பு அமைப்புகளைத் தேர்ந்தெடுப்பதற்கு முன் Minecraft பதிப்பைத் தேர்ந்தெடுக்கவும். Java மற்றும் Bedrock வெவ்வேறு சேவையக வகைகள்; Bedrock ஒரு Java ஏற்றி அல்ல.
 
 சேவையகத்தை அமைக்கவும்
 1. New server → Java / Bedrock

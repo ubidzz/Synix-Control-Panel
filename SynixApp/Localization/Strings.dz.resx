@@ -11859,7 +11859,7 @@ Create Batch File གིས་ འགོ་བཙུགས་ནིའི་ཡ�
 2. ཌའི་ལོག་གི་སྒྲིག་གཞི་ཡིག་འབྲུ་འདི་ བསྒྱུར་བཅོས་འབད་དེ་ ས་ཁྲ་སེལ་འཐུ་ཐོ་ཚུ་དང་ ཐིག་ཁྲ་དང་ལྡི་ཡིག་ཚུ་ གསལ་སྟོན་འབདཝ་ཨིན།
 
 3. གཞུང་འབྲེལ་ཡིག་ཆ་: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard འདི་ → Minecraft → Import server → ཞབས་ཏོག་གི་ ཕོལཌར་ (Java → Start.bat, Bedrock → bedrock_server.exe). མོཌ་ ཡང་ན་ འབྲེལ་བ་འཐབ་ནི་གི་ གཞི་བཀོད་ཚུ་གདམ་ཁ་རྐྱབ་ནི་གི་ཧེ་མ་ Minecraft ཐོན་རིམ་འདི་གདམ་ཁ་རྐྱབ། Java དང་ Bedrock འདི་ དབྱེ་བ་ཕྱེ་སྟེ་ཡོད་མི་ ཞབས་ཏོག་ཞབས་ཏོག་གི་རིགས་ཨིན། Bedrock འདི་ Java ལཱོ་ཌར་མེན།
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard འདི་ → Minecraft → Import server → ཞབས་ཏོག་གི་ ཕོལཌར་ (Java → Start.bat, Bedrock → bedrock_server.exe). མོཌ་ ཡང་ན་ འབྲེལ་བ་འཐབ་ནི་གི་ གཞི་བཀོད་ཚུ་གདམ་ཁ་རྐྱབ་ནི་གི་ཧེ་མ་ Minecraft ཐོན་རིམ་འདི་གདམ་ཁ་རྐྱབ། Java དང་ Bedrock འདི་ དབྱེ་བ་ཕྱེ་སྟེ་ཡོད་མི་ ཞབས་ཏོག་ཞབས་ཏོག་གི་རིགས་ཨིན། Bedrock འདི་ Java ལཱོ་ཌར་མེན།
 
 ཞབས་ཏོག་ཞབས་ཏོག་ཚུ་གཞི་བཙུགས་འབད།
 1. New server → Java / Bedrock

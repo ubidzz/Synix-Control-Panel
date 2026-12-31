@@ -666,7 +666,7 @@ Bruk ressursovervåking til å inspisere serverens CPU og minneloggen. Disse avl
 2. Rediger serverinnstillingene for å definere kartvalgslister, tickers og passord.
 
 3. Offisiell dokumentasjon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tjenerdashboard → Minecraft → Import server → Tjenermappe (Java → Start.bat, Bedrock → bedrock_server.exe). Velg Minecraft-utgaven før du velger mods eller tilkoblingsinnstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-laster.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tjenerdashboard → Minecraft → Import server → Tjenermappe (Java → Start.bat, Bedrock → bedrock_server.exe). Velg Minecraft-utgaven før du velger mods eller tilkoblingsinnstillinger. Java og Bedrock er separate servertyper. Bedrock er ikke en Java-laster.
 
 Sett opp tjeneren
 1. New server → Java / Bedrock

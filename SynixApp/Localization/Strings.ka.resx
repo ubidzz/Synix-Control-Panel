@@ -11859,7 +11859,7 @@ Synix გაგზავნის server.GenerateAPIToken, კითხულო
 2. შეცვალეთ სერვერის პარამეტრების სკრიპტი რუკის შერჩევის სიების, ტიკერებისა და პაროლების განსაზღვრის მიზნით.
 
 3. ოფიციალური დოკუმენტაცია: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>სერვერის დეშბორდი → Minecraft → Import server → სერვერის საქაღალდე (Java → Start.bat, Bedrock → bedrock_server.exe). აირჩიეთ Minecraft გამოცემა, სანამ აირჩევთ მოდები ან კავშირის პარამეტრები. Java და Bedrock ცალკე სერვერის ტიპებია; Bedrock არ არის Java დამტვირთველი.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>სერვერის დეშბორდი → Minecraft → Import server → სერვერის საქაღალდე (Java → Start.bat, Bedrock → bedrock_server.exe). აირჩიეთ Minecraft გამოცემა, სანამ აირჩევთ მოდები ან კავშირის პარამეტრები. Java და Bedrock ცალკე სერვერის ტიპებია; Bedrock არ არის Java დამტვირთველი.
 
 დააყენეთ სერვერი
 1. New server → Java / Bedrock

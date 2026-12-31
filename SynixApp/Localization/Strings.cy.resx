@@ -11859,7 +11859,7 @@ Nid yw cau ffenestr manylion neu monitro adnoddau yn atal y gêm. Defnyddiwch we
 2. Edrychwch ar y sgripti lleoliadau gweinyddwr i ddiffinio rhestr dewis map, tickers, a cyfrinachau.
 
 3. Documentiaeth swyddogol: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Panel Gweinydd → Minecraft → Import server → Plygell Gweinydd (Java → Start.bat, Bedrock → bedrock_server.exe). Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Panel Gweinydd → Minecraft → Import server → Plygell Gweinydd (Java → Start.bat, Bedrock → bedrock_server.exe). Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
 
 Ffurfweddu' r Gweinydd
 1. New server → Java / Bedrock

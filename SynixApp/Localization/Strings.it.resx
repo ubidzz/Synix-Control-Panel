@@ -2038,7 +2038,7 @@ La chiusura di una finestra di dettaglio o di monitoraggio delle risorse non arr
 2. Modificare lo script delle impostazioni del server per definire elenchi di selezione della mappa, ticker e password.
 
 3. Documentazione ufficiale: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard server → Minecraft → Import server → Cartella del server (Java → Start.bat, Bedrock → bedrock_server.exe). Scegliere l&apos;edizione Minecraft prima di scegliere mod o impostazioni di connessione. Java e Bedrock sono tipi di server separati; Bedrock non è un caricatore Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard server → Minecraft → Import server → Cartella del server (Java → Start.bat, Bedrock → bedrock_server.exe). Scegliere l&apos;edizione Minecraft prima di scegliere mod o impostazioni di connessione. Java e Bedrock sono tipi di server separati; Bedrock non è un caricatore Java.
 
 Impostare il server
 1. New server → Java / Bedrock

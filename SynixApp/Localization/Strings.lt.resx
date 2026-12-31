@@ -12293,7 +12293,7 @@ Detalės uždarymas ar resursų monitoriaus langas nesustabdo žaidimo. Naudokit
 
 3. Oficiali dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
     <value>Serverių valdymo skydas → Minecraft → Import server → Serverio aplankas (Java → Start.bat, Bedrock → bedrock_server.exe). Pasirinkite Minecraft leidimą prieš pasirinkdami modus arba ryšio nustatymus. Java ir Bedrock yra atskiri serverių tipai; Bedrock nėra Java krautuvas.
 
 NUSTATYKITE SERVERĮ

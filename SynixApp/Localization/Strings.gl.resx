@@ -11859,7 +11859,7 @@ Fechar un detalle ou unha ventana de monitoreo de recursos non detiene o xogo. U
 2. Modificar o script de configuración do servidor para definir listas de selección de mapas, marcadores e contrasinas.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Panel do servidor → Minecraft → Import server → Cartafol do servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Seleccione a edición Minecraft antes de escoller mods ou configuracións de conexión. Java e Bedrock son tipos de servidores separados; Bedrock non é un cargador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Panel do servidor → Minecraft → Import server → Cartafol do servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Seleccione a edición Minecraft antes de escoller mods ou configuracións de conexión. Java e Bedrock son tipos de servidores separados; Bedrock non é un cargador Java.
 
 CONFIGURAR O SERVIDOR
 1. New server → Java / Bedrock

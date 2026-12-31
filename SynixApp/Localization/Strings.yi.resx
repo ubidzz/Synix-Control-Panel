@@ -11859,7 +11859,7 @@ Synix סענדז server.GenerateAPIToken, לייענט די גאַנץ פריש 
 2. רעדאַגירן די סערווער סעטטינגס סקריפּט צו דעפינירן מאַפּע סעלעקציע רשימות, טיקערס, און פּאַסווערדז.
 
 3. באַאַמטער דאַקיומענטיישאַן: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>סערווער דאַשבאָרד → Minecraft → Import server → סערווער פאָלדער (Java → Start.bat, Bedrock → bedrock_server.exe). קלייַבן די Minecraft אַדישאַן איידער טשוזינג מאָדס אָדער פֿאַרבינדונג סעטטינגס. Java און Bedrock זענען באַזונדער סערווער טייפּס; Bedrock איז נישט אַ Java לאָדער.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>סערווער דאַשבאָרד → Minecraft → Import server → סערווער פאָלדער (Java → Start.bat, Bedrock → bedrock_server.exe). קלייַבן די Minecraft אַדישאַן איידער טשוזינג מאָדס אָדער פֿאַרבינדונג סעטטינגס. Java און Bedrock זענען באַזונדער סערווער טייפּס; Bedrock איז נישט אַ Java לאָדער.
 
 שטעלן אַרויף די סערווער
 1. New server → Java / Bedrock

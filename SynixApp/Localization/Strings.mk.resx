@@ -11859,7 +11859,7 @@ Synix испраќа server.GenerateAPIToken, чита целосниот нов
 2. Редагирајте го скриптот за поставки на серверот за да ги дефинирате листата за избор на карти, означувачите и лозинките.
 
 3. Официјална документација: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Дашборд на сервер → Minecraft → Import server → Папка на серверот (Java → Start.bat, Bedrock → bedrock_server.exe). Изберете изданието Minecraft пред да изберете модуси или поставки за поврзување. Java и Bedrock се одделни типови на сервери; Bedrock не е товарник на Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Дашборд на сервер → Minecraft → Import server → Папка на серверот (Java → Start.bat, Bedrock → bedrock_server.exe). Изберете изданието Minecraft пред да изберете модуси или поставки за поврзување. Java и Bedrock се одделни типови на сервери; Bedrock не е товарник на Java.
 
 Наредете го серверот
 1. New server → Java / Bedrock

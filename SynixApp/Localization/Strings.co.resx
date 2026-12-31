@@ -11859,7 +11859,7 @@ La chiusura di na finestra di dettagliu o di monitoru risursi nun ferma lu jocu.
 2. Modifica lu script di l'impostazioni dû servituri pi difinìri li liste di selezzioni dâ mappa, i tickers e li password.
 
 3. Documentazione Ufficiali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servituri → Minecraft → Import server → Cartella dû servituri (Java → Start.bat, Bedrock → bedrock_server.exe). Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Servituri → Minecraft → Import server → Cartella dû servituri (Java → Start.bat, Bedrock → bedrock_server.exe). Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
 
 Configurazione del server
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ҝөндәрир, там јени чыхышы о�
 2. Хәритә сечмә сијаһылары, тиҹкерс вә шифрәләри тәсвир етмәк үчүн сервер гурғулары скриптини редактә ет.
 
 3. Рәсми сәнәдләр: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Сервер → Minecraft → Import server → Сервер Говлуғу (Java → Start.bat, Bedrock → bedrock_server.exe). Модлар вә ја бағланты гурғуларыны сечмәдән әввәл Minecraft версијасыни сечин. Java вә Bedrock фәргли сервер нөвләридир; Bedrock Java јүкләјиҹиси дејил.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Сервер → Minecraft → Import server → Сервер Говлуғу (Java → Start.bat, Bedrock → bedrock_server.exe). Модлар вә ја бағланты гурғуларыны сечмәдән әввәл Minecraft версијасыни сечин. Java вә Bedrock фәргли сервер нөвләридир; Bedrock Java јүкләјиҹиси дејил.
 
 Сервери гур
 1. New server → Java / Bedrock

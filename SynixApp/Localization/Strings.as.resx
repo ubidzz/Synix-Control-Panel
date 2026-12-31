@@ -11859,7 +11859,7 @@ Synixয়ে server.GenerateAPIToken প্ৰেৰণ কৰে, সম্�
 2. মেপ নিৰ্বাচন তালিকা, টিকাৰ আৰু পাছৱৰ্ড সংজ্ঞায়িত কৰিবলৈ চাৰ্ভাৰ ছেটিংছ স্ক্ৰিপ্ট সম্পাদনা কৰক।
 
 3. অফিচিয়েল ডকুমেন্টেশ্যনঃ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>চাৰ্ভাৰ ডেশ্বৰ্ড → Minecraft → Import server → চাৰ্ভাৰ ফোল্ডাৰ (Java → Start.bat, Bedrock → bedrock_server.exe). মোড বা সংযোগ ছেটিং নিৰ্বাচন কৰাৰ আগতে Minecraft সংস্কৰণটো চয়ন কৰক। Java আৰু Bedrock পৃথক চাৰ্ভাৰ প্ৰকাৰ; Bedrock এটা Java লোডাৰ নহয়।
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>চাৰ্ভাৰ ডেশ্বৰ্ড → Minecraft → Import server → চাৰ্ভাৰ ফোল্ডাৰ (Java → Start.bat, Bedrock → bedrock_server.exe). মোড বা সংযোগ ছেটিং নিৰ্বাচন কৰাৰ আগতে Minecraft সংস্কৰণটো চয়ন কৰক। Java আৰু Bedrock পৃথক চাৰ্ভাৰ প্ৰকাৰ; Bedrock এটা Java লোডাৰ নহয়।
 
 চাৰ্ভাৰ স্থাপন কৰক
 1. New server → Java / Bedrock

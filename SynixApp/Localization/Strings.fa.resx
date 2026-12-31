@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken را ارسال می کند، محصول جدید 
 2. ویرایش اسکریپت تنظیمات سرور برای تعریف لیست های انتخاب نقشه، تایکر ها و رمز عبور.
 
 3. مستندات رسمی: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>داشبورد سرور → Minecraft → Import server → پوشه سرور (Java → Start.bat, Bedrock → bedrock_server.exe). قبل از انتخاب مود ها یا تنظیمات اتصال نسخه Minecraft را انتخاب کنید. Java و Bedrock انواع سرور های جداگانه هستند. Bedrock یک بارگر Java نیست.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>داشبورد سرور → Minecraft → Import server → پوشه سرور (Java → Start.bat, Bedrock → bedrock_server.exe). قبل از انتخاب مود ها یا تنظیمات اتصال نسخه Minecraft را انتخاب کنید. Java و Bedrock انواع سرور های جداگانه هستند. Bedrock یک بارگر Java نیست.
 
 سرور را تنظیم کنید
 1. New server → Java / Bedrock

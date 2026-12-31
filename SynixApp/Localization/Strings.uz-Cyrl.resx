@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken-ни юборади, тўлиқ янги маҳс�
 2. Харитани танлаш рўйхатлари, тикерлар ва махфий сўзларни белгилаш учун сервер созламаларини таҳрирланг.
 
 3. Расмий ҳужжатлар: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Серверлар панели → Minecraft → Import server → Сервер жилдлари (Java → Start.bat, Bedrock → bedrock_server.exe). Модлар ёки алоқа созламаларини танлашдан олдин Minecraft нашрини танланг. Java ва Bedrock алоҳида сервер турлари; Bedrock Java юклагичи эмас.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Серверлар панели → Minecraft → Import server → Сервер жилдлари (Java → Start.bat, Bedrock → bedrock_server.exe). Модлар ёки алоқа созламаларини танлашдан олдин Minecraft нашрини танланг. Java ва Bedrock алоҳида сервер турлари; Bedrock Java юклагичи эмас.
 
 Серверни ўрнатинг
 1. New server → Java / Bedrock

@@ -2038,7 +2038,7 @@ Zamknięcie okna szczegółów lub monitora zasobów nie zatrzymuje gry. Użyj a
 2. Edytuj skrypt ustawień serwera, aby zdefiniować listy wyboru mapy, tickery i hasła.
 
 3. Oficjalna dokumentacja: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Panel serwerów → Minecraft → Import server → Folder serwera (Java → Start.bat, Bedrock → bedrock_server.exe). Wybierz edycję Minecraft przed wybraniem modów lub ustawień połączenia. Serwery Java i Bedrock są odrębnymi typami serwerów; Bedrock nie jest programem ładującym Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Panel serwerów → Minecraft → Import server → Folder serwera (Java → Start.bat, Bedrock → bedrock_server.exe). Wybierz edycję Minecraft przed wybraniem modów lub ustawień połączenia. Serwery Java i Bedrock są odrębnymi typami serwerów; Bedrock nie jest programem ładującym Java.
 
 Konfiguracja serwera
 1. New server → Java / Bedrock

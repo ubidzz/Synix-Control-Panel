@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ಅನ್ನು ಕಳುಹಿಸುತ್ತದ�
 2. ನಕ್ಷೆ ಆಯ್ಕೆ ಪಟ್ಟಿಗಳು, ಟಿಕ್ಕರ್ಗಳು ಮತ್ತು ಪಾಸ್ವರ್ಡ್ಗಳನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಲು ಸರ್ವರ್ ಸೆಟ್ಟಿಂಗ್ಗಳ ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಸಂಪಾದಿಸಿ.
 
 3. ಅಧಿಕೃತ ದಾಖಲೆಃ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>ಸರ್ವರ್ ಡ್ಯಾಶ್ಬೋರ್ಡ್ → Minecraft → Import server → ಸರ್ವರ್ ಫೋಲ್ಡರ್ (Java → Start.bat, Bedrock → bedrock_server.exe). ಮೋಡ್ಗಳು ಅಥವಾ ಸಂಪರ್ಕ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಆಯ್ಕೆಮಾಡುವ ಮೊದಲು Minecraft ಆವೃತ್ತಿಯನ್ನು ಆರಿಸಿ. Java ಮತ್ತು Bedrock ಪ್ರತ್ಯೇಕ ಸರ್ವರ್ ಪ್ರಕಾರಗಳಾಗಿವೆ; Bedrock ಒಂದು Java ಲೋಡರ್ ಅಲ್ಲ.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>ಸರ್ವರ್ ಡ್ಯಾಶ್ಬೋರ್ಡ್ → Minecraft → Import server → ಸರ್ವರ್ ಫೋಲ್ಡರ್ (Java → Start.bat, Bedrock → bedrock_server.exe). ಮೋಡ್ಗಳು ಅಥವಾ ಸಂಪರ್ಕ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಆಯ್ಕೆಮಾಡುವ ಮೊದಲು Minecraft ಆವೃತ್ತಿಯನ್ನು ಆರಿಸಿ. Java ಮತ್ತು Bedrock ಪ್ರತ್ಯೇಕ ಸರ್ವರ್ ಪ್ರಕಾರಗಳಾಗಿವೆ; Bedrock ಒಂದು Java ಲೋಡರ್ ಅಲ್ಲ.
 
 ಸರ್ವರ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿ
 1. New server → Java / Bedrock

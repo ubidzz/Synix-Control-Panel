@@ -11859,7 +11859,7 @@ Að loka smáatriðum eða auðlindamannsgluggi stöðvar ekki leikinn. Notaðu 
 2. Breyttu skrifritinu fyrir stillingar netstjóra til að skilgreina kortvalslista, merkingar og lykilorð.
 
 3. Ríkislegt gögn: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Sjónvarnarborð → Minecraft → Import server → Sjónvarp mappan (Java → Start.bat, Bedrock → bedrock_server.exe). Veldu útgáfu Minecraft áður en þú velur mods eða tengingar stillingar. Java og Bedrock eru aðskilin þjónustýpur; Bedrock er ekki Java hlaða.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Sjónvarnarborð → Minecraft → Import server → Sjónvarp mappan (Java → Start.bat, Bedrock → bedrock_server.exe). Veldu útgáfu Minecraft áður en þú velur mods eða tengingar stillingar. Java og Bedrock eru aðskilin þjónustýpur; Bedrock er ekki Java hlaða.
 
 Settu upp þjóninn
 1. New server → Java / Bedrock

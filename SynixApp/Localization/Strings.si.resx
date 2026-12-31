@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken එවනවා, සම්පූර්ණ නැ�
 2. සිතියම් තෝරාගැනීමේ ලැයිස්තු, ටයිකර් සහ මුරපද නිර්වචනය කිරීම සඳහා සේවාදායකයේ සැකසුම් ස්ක් රිප්ට් සංස්කරණය කරන්න.
 
 3. නිල ලේඛනය: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>සේවාදායක උපකරණ පුවරුව → Minecraft → Import server → සේවාදායක ෆෝල්ඩරය (Java → Start.bat, Bedrock → bedrock_server.exe). මෝඩ්ස් හෝ සම්බන්ධතා සැකසුම් තෝරා ගැනීමට පෙර Minecraft සංස්කරණය තෝරන්න. Java සහ Bedrock වෙනම සේවාදායක වර්ග වේ; Bedrock කියන්නේ Java Loader එකක් නෙවෙයි.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>සේවාදායක උපකරණ පුවරුව → Minecraft → Import server → සේවාදායක ෆෝල්ඩරය (Java → Start.bat, Bedrock → bedrock_server.exe). මෝඩ්ස් හෝ සම්බන්ධතා සැකසුම් තෝරා ගැනීමට පෙර Minecraft සංස්කරණය තෝරන්න. Java සහ Bedrock වෙනම සේවාදායක වර්ග වේ; Bedrock කියන්නේ Java Loader එකක් නෙවෙයි.
 
 සේවාදායකය සැකසීම
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken دەنێرێت، دەرکەوتنی تازەی ت�
 2. دەستکاری سکریپتی پێناسەی خزمەتگوزاری بکە بۆ دیاریکردنی لیستەکانی هەڵبژاردنی نەخشە، تیکرەکان و پاسۆردەکان.
 
 3. بەڵگەنامەی فەرمی: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>دەستەی کارگێڕی خزمەتگوزاری → Minecraft → Import server → فۆڵدرەی خزمەتگوزاری (Java → Start.bat, Bedrock → bedrock_server.exe). وەرگێڕانی Minecraft هەڵبژێرە پێش ئەوەی مۆدەکان یان ڕێکخستنەکانی پەیوەندی هەڵبژێریت. Java و Bedrock جۆرەکانی خزمەتگوزاری جیاوازن؛ Bedrock هەڵگرێکی Java نیە.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>دەستەی کارگێڕی خزمەتگوزاری → Minecraft → Import server → فۆڵدرەی خزمەتگوزاری (Java → Start.bat, Bedrock → bedrock_server.exe). وەرگێڕانی Minecraft هەڵبژێرە پێش ئەوەی مۆدەکان یان ڕێکخستنەکانی پەیوەندی هەڵبژێریت. Java و Bedrock جۆرەکانی خزمەتگوزاری جیاوازن؛ Bedrock هەڵگرێکی Java نیە.
 
 ڕێکخستنی خزمەتگوزاری
 1. New server → Java / Bedrock

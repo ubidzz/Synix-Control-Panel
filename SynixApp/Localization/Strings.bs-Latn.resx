@@ -11859,7 +11859,7 @@ Zatvaranje detalja ili prozora resursa ne zaustavlja igru. Koristite akciju Stop
 2. Redigirajte skript postavki servera kako biste definisali liste za izbor mape, oznake i lozinke.
 
 3. Zvanična dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Nadzorna ploča → Minecraft → Import server → Server direktorij (Java → Start.bat, Bedrock → bedrock_server.exe). Izaberite izdanje Minecraft prije odabir modova ili podešavanja veze. Java i Bedrock su zasebni tipovi servera; Bedrock nije punjač Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Nadzorna ploča → Minecraft → Import server → Server direktorij (Java → Start.bat, Bedrock → bedrock_server.exe). Izaberite izdanje Minecraft prije odabir modova ili podešavanja veze. Java i Bedrock su zasebni tipovi servera; Bedrock nije punjač Java.
 
 Postavite server
 1. New server → Java / Bedrock

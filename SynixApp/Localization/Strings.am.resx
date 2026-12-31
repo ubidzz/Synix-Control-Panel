@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ይልካል ፣ ሙሉውን አዲስ ውፅዓ�
 2. የአገልጋይ ቅንብሮች ስክሪፕትን በማርትዕ የካርታ ምርጫ ዝርዝሮችን ፣ ትኬቶችን እና የይለፍ ቃሎችን ለመግለጽ ያዘጋጁ።
 
 3. ኦፊሴላዊ ሰነድ: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>የአገልጋይ ዳሽቦርድ → Minecraft → Import server → የአገልጋይ አቃፊ (Java → Start.bat, Bedrock → bedrock_server.exe). ሞዶች ወይም ግንኙነት ቅንብሮች ከመምረጥዎ በፊት Minecraft እትም ይምረጡ. Java እና Bedrock የተለያዩ የአገልጋይ ዓይነቶች ናቸው ። Bedrock የ Java መጫኛ አይደለም.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>የአገልጋይ ዳሽቦርድ → Minecraft → Import server → የአገልጋይ አቃፊ (Java → Start.bat, Bedrock → bedrock_server.exe). ሞዶች ወይም ግንኙነት ቅንብሮች ከመምረጥዎ በፊት Minecraft እትም ይምረጡ. Java እና Bedrock የተለያዩ የአገልጋይ ዓይነቶች ናቸው ። Bedrock የ Java መጫኛ አይደለም.
 
 አገልጋዩን ያዘጋጁ
 1. New server → Java / Bedrock

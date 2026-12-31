@@ -666,7 +666,7 @@ Synix διαχειρίζεται υποστηριζόμενες τιμές εκ�
 2. Επεξεργαστείτε τη δέσμη ενεργειών ρυθμίσεων διακομιστή για να ορίσετε λίστες επιλογής χαρτογράφησης, και κωδικούς πρόσβασης.
 
 3. Επίσημη τεκμηρίωση: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Πίνακας εργαλείων διακομιστή → Minecraft → Import server → Φάκελος διακομιστή (Java → Start.bat, Bedrock → bedrock_server.exe). Επιλέξτε την έκδοση Minecraft πριν επιλέξετε ρυθμίσεις ή ρυθμίσεις σύνδεσης. Java και είναι ξεχωριστοί τύποι διακομιστή? δεν είναι ένα πρόγραμμα φόρτωσης Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Πίνακας εργαλείων διακομιστή → Minecraft → Import server → Φάκελος διακομιστή (Java → Start.bat, Bedrock → bedrock_server.exe). Επιλέξτε την έκδοση Minecraft πριν επιλέξετε ρυθμίσεις ή ρυθμίσεις σύνδεσης. Java και είναι ξεχωριστοί τύποι διακομιστή? δεν είναι ένα πρόγραμμα φόρτωσης Java.
 
 Ρύθμιση του διακομιστή
 1. New server → Java / Bedrock

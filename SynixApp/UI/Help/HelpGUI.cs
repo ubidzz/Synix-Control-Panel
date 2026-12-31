@@ -1064,7 +1064,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 					CONFIGURATION
 					Server setup manages the edition and server settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
 
-					Open Settings & files in Minecraft Control Center. Choose Edit selected file for text editing or Structured editor to edit individual settings. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix's saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
+					Open Settings & files in Minecraft Control Center to edit server.properties and mod or plugin configuration files. Choose Edit selected file for text editing or Structured editor to edit individual settings. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix's saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
 
 					Synix re-reads these settings before editing the entry or starting it, and when Refresh is used while stopped. If an external edit is invalid or conflicts with another entry, correct the named problem instead of repeatedly starting the server. An editor refuses to overwrite a file changed since it was opened; reopen it to load the new contents.
 

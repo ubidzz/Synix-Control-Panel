@@ -11816,7 +11816,7 @@ Das Schließen eines Details- oder Ressourcenmonitor-Fensters beendet das Spiel 
 2. Bearbeiten Sie das Skript für Servereinstellungen, um Zuordnungsauswahllisten, Tickers und Kennwörter zu definieren.
 
 3. Offizielle Dokumentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Serverübersicht → Minecraft → Import server → Serverordner (Java → Start.bat, Bedrock → bedrock_server.exe). Wählen Sie die Edition Minecraft, bevor Sie Mods oder Verbindungseinstellungen auswählen. Java und Bedrock sind separate Servertypen; Bedrock ist kein Java-Loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Serverübersicht → Minecraft → Import server → Serverordner (Java → Start.bat, Bedrock → bedrock_server.exe). Wählen Sie die Edition Minecraft, bevor Sie Mods oder Verbindungseinstellungen auswählen. Java und Bedrock sind separate Servertypen; Bedrock ist kein Java-Loader.
 
 Den Server einrichten
 1. New server → Java / Bedrock

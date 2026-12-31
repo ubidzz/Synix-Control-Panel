@@ -2039,7 +2039,7 @@ Att stänga ett detalj- eller resursövervakningsfönster stoppar inte spelet. A
 2. Redigera serverinställningsskriptet för att definiera mappningsvalslistor, tickers och lösenord.
 
 3. Officiell dokumentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Serveröversikt → Minecraft → Import server → Servermapp (Java → Start.bat, Bedrock → bedrock_server.exe). Välj utgåvan Minecraft innan du väljer mods eller anslutningsinställningar. Java och Bedrock är separata servertyper. Bedrock är inte en Java-inläsare.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Serveröversikt → Minecraft → Import server → Servermapp (Java → Start.bat, Bedrock → bedrock_server.exe). Välj utgåvan Minecraft innan du väljer mods eller anslutningsinställningar. Java och Bedrock är separata servertyper. Bedrock är inte en Java-inläsare.
 
 Ställ in servern
 1. New server → Java / Bedrock

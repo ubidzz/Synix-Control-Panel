@@ -2039,7 +2039,7 @@ Zavření okna detailů nebo monitoru zdrojů nezastaví hru. Pokud je to váš 
 2. Upravte skript nastavení serveru a definujte seznamy výběru map, tickery a hesla.
 
 3. Oficiální dokumentace: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Přehled serverů → Minecraft → Import server → Složka serveru (Java → Start.bat, Bedrock → bedrock_server.exe). Před výběrem modů nebo nastavení připojení vyberte verzi Minecraft. Java a Bedrock jsou samostatné typy serverů; Bedrock není Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Přehled serverů → Minecraft → Import server → Složka serveru (Java → Start.bat, Bedrock → bedrock_server.exe). Před výběrem modů nebo nastavení připojení vyberte verzi Minecraft. Java a Bedrock jsou samostatné typy serverů; Bedrock není Java loader.
 
 Nastavení serveru
 1. New server → Java / Bedrock

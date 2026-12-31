@@ -11859,7 +11859,7 @@ Serka un detaye òf un bentana di monitor di rekurso no ta stòp e wega. Usa e a
 2. Edita e script di setting di server pa defini lista di seleccion di mapa, ticker y password.
 
 3. Documentacion Oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard di Servidor → Minecraft → Import server → Folder di Servisio (Java → Start.bat, Bedrock → bedrock_server.exe). Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard di Servidor → Minecraft → Import server → Folder di Servisio (Java → Start.bat, Bedrock → bedrock_server.exe). Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
 
 SET UP E SERVER
 1. New server → Java / Bedrock

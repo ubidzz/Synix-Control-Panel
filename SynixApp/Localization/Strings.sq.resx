@@ -11859,7 +11859,7 @@ Mbyllimi i një dritare të detajeve ose monitorimit të burimeve nuk e ndalon l
 2. Editojeni skriptimin e cilësimeve të serverit për të përcaktuar listat e zgjedhjes së hartave, tickers dhe fjalëkalimet.
 
 3. Dokumentacioni zyrtar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard i serverit → Minecraft → Import server → Dosja e serverit (Java → Start.bat, Bedrock → bedrock_server.exe). Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard i serverit → Minecraft → Import server → Dosja e serverit (Java → Start.bat, Bedrock → bedrock_server.exe). Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
 
 Zgjidhni serverin
 1. New server → Java / Bedrock

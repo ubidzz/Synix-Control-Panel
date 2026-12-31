@@ -2038,7 +2038,7 @@ Bir detay veya kaynak-monitor penceresini kapatmak oyunu durdurmaz. İstediğini
 2. Harita seçim listeleri, tickers ve parolaları tanımlamak için sunucu ayarları scriptini düzenleyiniz.
 
 3. Resmi Belge: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Sunucu panosu → Minecraft → Import server → Sunucu Dizisi (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Sunucu panosu → Minecraft → Import server → Sunucu Dizisi (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
 
 Sunucuyu Ayarla
 1. New server → Java / Bedrock

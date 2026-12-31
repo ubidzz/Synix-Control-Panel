@@ -11859,7 +11859,7 @@ Ang pagsasara ng isang window ng detalye o monitor ng mapagkukunan ay hindi tumi
 2. I-edit ang script ng mga setting ng server upang tukuyin ang mga listahan ng pagpili ng mapa, mga ticker, at mga password.
 
 3. Opisyal na Dokumentasyon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard ng Server → Minecraft → Import server → Folder ng Server (Java → Start.bat, Bedrock → bedrock_server.exe). Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard ng Server → Minecraft → Import server → Folder ng Server (Java → Start.bat, Bedrock → bedrock_server.exe). Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
 
 I-set up ang server
 1. New server → Java / Bedrock

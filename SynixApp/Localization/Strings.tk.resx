@@ -11859,7 +11859,7 @@ Serweriniň CPU we ýatlama taryhyny barlamak üçin resurs moniterini ulan. Bu 
 2. Serwer düzedişleri skriptini üýtgetip, harita saýlama listesi, şertnamalary we şertnamany belle.
 
 3. Resmi dokumentatsiya: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Çykyş Tablasy → Minecraft → Import server → Server kagyzy (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Çykyş Tablasy → Minecraft → Import server → Server kagyzy (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
 
 Serveri goý
 1. New server → Java / Bedrock

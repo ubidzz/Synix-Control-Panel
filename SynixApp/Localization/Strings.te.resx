@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ను పంపుతుంది, పూర్�
 2. మ్యాప్ ఎంపిక జాబితాలు, టిక్కర్లు మరియు పాస్వర్డ్లను నిర్వచించడానికి సర్వర్ సెట్టింగుల స్క్రిప్ట్ను సవరించండి.
 
 3. అధికారిక డాక్యుమెంటేషన్ః https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>సర్వర్ డాష్బోర్డ్ → Minecraft → Import server → సర్వర్ ఫోల్డర్ (Java → Start.bat, Bedrock → bedrock_server.exe). మోడ్లు లేదా కనెక్షన్ సెట్టింగులను ఎంచుకునే ముందు Minecraft ఎడిషన్ను ఎంచుకోండి. Java మరియు Bedrock వేర్వేరు సర్వర్ రకాలు; Bedrock అనేది Java లోడర్ కాదు.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>సర్వర్ డాష్బోర్డ్ → Minecraft → Import server → సర్వర్ ఫోల్డర్ (Java → Start.bat, Bedrock → bedrock_server.exe). మోడ్లు లేదా కనెక్షన్ సెట్టింగులను ఎంచుకునే ముందు Minecraft ఎడిషన్ను ఎంచుకోండి. Java మరియు Bedrock వేర్వేరు సర్వర్ రకాలు; Bedrock అనేది Java లోడర్ కాదు.
 
 సర్వర్ను సెటప్ చేయండి
 1. New server → Java / Bedrock

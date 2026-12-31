@@ -2039,7 +2039,7 @@ Sử dụng bộ giám sát tài nguyên để kiểm tra máy chủ CPU và l�
 2. Sửa văn lệnh thiết lập máy chủ để xác định danh sách chọn bản đồ, ticker và mật khẩu.
 
 3. Tài liệu chính thức: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Bảng quản lý máy chủ → Minecraft → Import server → Thư mục máy chủ (Java → Start.bat, Bedrock → bedrock_server.exe). Chọn phiên bản Minecraft trước khi chọn mods hoặc thiết lập kết nối. Java và Bedrock là các kiểu máy chủ riêng biệt; Bedrock không phải là một loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Bảng quản lý máy chủ → Minecraft → Import server → Thư mục máy chủ (Java → Start.bat, Bedrock → bedrock_server.exe). Chọn phiên bản Minecraft trước khi chọn mods hoặc thiết lập kết nối. Java và Bedrock là các kiểu máy chủ riêng biệt; Bedrock không phải là một loader Java.
 
 Cấu hình máy phục vụ
 1. New server → Java / Bedrock

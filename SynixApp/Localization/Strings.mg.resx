@@ -11859,7 +11859,7 @@ Tsy manakana ny lalao ny fanakatonana varavarankely momba ny antsipiriany na ny 
 2. Amboary ny script fametrahana ny mpizara mba hamaritana lisitry ny fisafidianana sarintany, marika ary tenimiafina.
 
 3. Fanamarihana ofisialy: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard mpizara → Minecraft → Import server → Ny lahatahiry mpizara (Java → Start.bat, Bedrock → bedrock_server.exe). Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard mpizara → Minecraft → Import server → Ny lahatahiry mpizara (Java → Start.bat, Bedrock → bedrock_server.exe). Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
 
 Apetraho ny SERVER
 1. New server → Java / Bedrock

@@ -12293,7 +12293,7 @@ Zapiranje podrobnosti ali okna za nadzor virov ne ustavi igre. Uporabite armatur
 
 3. Uradna dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
     <value>Nadzorna plošča strežnikov → Minecraft → Import server → Mapa strežnika (Java → Start.bat, Bedrock → bedrock_server.exe). Izberite Minecraft izdajo pred izbiro mods ali nastavitve povezave. Java in Bedrock sta ločeni vrsti strežnikov; Bedrock ni naložitelj Java.
 
 NASTAVI STREŽNIK

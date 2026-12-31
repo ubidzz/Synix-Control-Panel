@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken-ро мефиристад, ҳосили пурра
 2. Скрипти танзими серверро барои муайян кардани рӯйхатҳои интихоби харита, тикерҳо ва паролҳо таҳрир кунед.
 
 3. Ҳуҷҷати расмӣ: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Дашбоди сервер → Minecraft → Import server → Папкаи сервер (Java → Start.bat, Bedrock → bedrock_server.exe). Пеш аз интихоби mods ё танзимоти пайвастшавӣ, нусхаи Minecraft-ро интихоб кунед. Java ва Bedrock намуди серверҳои алоҳида мебошанд; Bedrock боркунандаи Java нест.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Дашбоди сервер → Minecraft → Import server → Папкаи сервер (Java → Start.bat, Bedrock → bedrock_server.exe). Пеш аз интихоби mods ё танзимоти пайвастшавӣ, нусхаи Minecraft-ро интихоб кунед. Java ва Bedrock намуди серверҳои алоҳида мебошанд; Bedrock боркунандаи Java нест.
 
 Хизматрасонро насб кунед
 1. New server → Java / Bedrock

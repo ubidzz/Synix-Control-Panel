@@ -11854,7 +11854,7 @@ Closing a details or resource-monitor window does not stop the game. Use the das
 2. Edit the server settings script to define map selection lists, tickers, and passwords.
 
 3. Official Documentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Click Minecraft beside Add Server on the dashboard. Minecraft Control Center lists your Minecraft servers. To add an existing server, choose Import server and select the folder containing Start.bat for Java or bedrock_server.exe for Bedrock.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Click Minecraft beside Add Server on the dashboard. Minecraft Control Center lists your Minecraft servers. To add an existing server, choose Import server and select the folder containing Start.bat for Java or bedrock_server.exe for Bedrock.
 
 SET UP THE SERVER
 1. Choose New server. The software picker opens automatically for your first server.
@@ -11878,7 +11878,7 @@ Choose server mods built for your loader and Minecraft release. Some Fabric mods
 CONFIGURATION
 Server setup manages the edition and server settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
 
-Open Settings &amp; files in Minecraft Control Center. Choose Edit selected file for text editing or Structured editor to edit individual settings. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix&apos;s saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
+Open Settings &amp; files in Minecraft Control Center to edit server.properties and mod or plugin configuration files. Choose Edit selected file for text editing or Structured editor to edit individual settings. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix&apos;s saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
 
 Synix re-reads these settings before editing the entry or starting it, and when Refresh is used while stopped. If an external edit is invalid or conflicts with another entry, correct the named problem instead of repeatedly starting the server. An editor refuses to overwrite a file changed since it was opened; reopen it to load the new contents.
 

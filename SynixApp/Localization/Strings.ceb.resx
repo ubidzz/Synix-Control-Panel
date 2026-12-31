@@ -11859,7 +11859,7 @@ Ang pagsira sa usa ka detalye o bintana sa pagmonitor sa mga kabtangan dili mohu
 2. I-edit ang script sa mga setting sa server aron matino ang mga lista sa pagpili sa mapa, tickers, ug password.
 
 3. Opisyal nga Dokumentasyon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard sa Server → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Pilia ang edisyon sa Minecraft sa dili pa mopili sa mga mod o mga setting sa koneksyon. Ang Java ug Bedrock nagkalainlain nga mga matang sa server; Ang Bedrock dili usa ka Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard sa Server → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Pilia ang edisyon sa Minecraft sa dili pa mopili sa mga mod o mga setting sa koneksyon. Ang Java ug Bedrock nagkalainlain nga mga matang sa server; Ang Bedrock dili usa ka Java loader.
 
 I-SET UP ang SERVER
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Xehetasun edo baliabideen monitorizatzeko leihoa itxiz ez da jokoa gelditzen. Er
 2. Editatu zerbitzariaren ezarpenen gidoia mapa aukeraketa zerrendak, markatzaileak eta pasahitzak zehazteko.
 
 3. Dokumentazio ofiziala: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Zerbitzariaren kontrol-panela → Minecraft → Import server → Zerbitzariaren karpeta (Java → Start.bat, Bedrock → bedrock_server.exe). Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Zerbitzariaren kontrol-panela → Minecraft → Import server → Zerbitzariaren karpeta (Java → Start.bat, Bedrock → bedrock_server.exe). Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
 
 Konfiguratu zerbitzaria
 1. New server → Java / Bedrock

@@ -666,7 +666,7 @@ Utilizaţi monitorul de resurse pentru a inspecta serverul CPU şi istoricul de 
 2. Editați scriptul de setări server pentru a defini listele de selecție a hărții, tickerele și parolele.
 
 3. Documentație oficială: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tabloul de bord al serverului → Minecraft → Import server → Folder de server (Java → Start.bat, Bedrock → bedrock_server.exe). Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tabloul de bord al serverului → Minecraft → Import server → Folder de server (Java → Start.bat, Bedrock → bedrock_server.exe). Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
 
 Configurarea serverului
 1. New server → Java / Bedrock

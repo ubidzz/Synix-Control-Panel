@@ -11859,7 +11859,7 @@ Java: {2} • حد RAM: {3} GB
 2. قم بتعديل نص إعدادات الخادم لتحديد قوائم اختيار الخريطة والمزومات والكلمات المرور.
 
 3. الوثائق الرسمية: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>لوحة أجهزة الخادم → Minecraft → Import server → المجلد الخادم (Java → Start.bat, Bedrock → bedrock_server.exe). اختر إصدار Minecraft قبل اختيار تعديلات أو إعدادات الاتصال. Java و Bedrock هي أنواع خادم منفصلة. Bedrock ليس محمول Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>لوحة أجهزة الخادم → Minecraft → Import server → المجلد الخادم (Java → Start.bat, Bedrock → bedrock_server.exe). اختر إصدار Minecraft قبل اختيار تعديلات أو إعدادات الاتصال. Java و Bedrock هي أنواع خادم منفصلة. Bedrock ليس محمول Java.
 
 إعداد الخادم
 1. New server → Java / Bedrock

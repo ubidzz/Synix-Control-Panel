@@ -11859,7 +11859,7 @@ Synix ផ្ញើ server.GenerateAPIToken, អានការបញ្ចេញ
 2. កែច្នៃអក្សរ Settings Server ដើម្បីកំណត់បញ្ជីជ្រើសរើសផែនទី, ticker និងលេខសម្ងាត់។
 
 3. ឯកសារផ្លូវការ: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → ប្លុក Server (Java → Start.bat, Bedrock → bedrock_server.exe). ជ្រើសរើសការបោះពុម្ពផ្សាយ Minecraft មុនពេលជ្រើសរើស Mods ឬ Settings Connection ។ Java និង Bedrock គឺ ជា ប្រភេទ ស្ថាប័ន ផ្សេងៗ Bedrock មិនមែនជា loader Java ទេ។
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → ប្លុក Server (Java → Start.bat, Bedrock → bedrock_server.exe). ជ្រើសរើសការបោះពុម្ពផ្សាយ Minecraft មុនពេលជ្រើសរើស Mods ឬ Settings Connection ។ Java និង Bedrock គឺ ជា ប្រភេទ ស្ថាប័ន ផ្សេងៗ Bedrock មិនមែនជា loader Java ទេ។
 
 កំណត់ SERVER
 1. New server → Java / Bedrock

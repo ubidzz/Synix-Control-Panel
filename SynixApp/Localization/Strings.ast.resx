@@ -11859,7 +11859,7 @@ El cierre d'un detalle o de la ventana de control de recursos nun interrumpe el 
 2. Editar el guión de configuración del servidor pa definir listes de selección del mapa, marcadores y contraseñes.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>La tabla de control del servidor → Minecraft → Import server → La carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>La tabla de control del servidor → Minecraft → Import server → La carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
 
 Establecer el servidor
 1. New server → Java / Bedrock

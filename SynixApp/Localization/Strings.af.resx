@@ -11859,7 +11859,7 @@ Die sluiting van 'n detail- of hulpbronmonitorvenster stop nie die spel nie. Geb
 2. Bewerk die bediener instellings script om kaart keuse lyste, tikers en wagwoorde te definieer.
 
 3. Amptelike dokumentasie: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Bediener Dashboard → Minecraft → Import server → Bediener Gids (Java → Start.bat, Bedrock → bedrock_server.exe). Kies die Minecraft-uitgawe voordat jy mods of verbindingsinstellings kies. Java en Bedrock is afsonderlike bedienertipes; Bedrock is nie 'n Java laaier.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Bediener Dashboard → Minecraft → Import server → Bediener Gids (Java → Start.bat, Bedrock → bedrock_server.exe). Kies die Minecraft-uitgawe voordat jy mods of verbindingsinstellings kies. Java en Bedrock is afsonderlike bedienertipes; Bedrock is nie 'n Java laaier.
 
 Stel die bediener op
 1. New server → Java / Bedrock

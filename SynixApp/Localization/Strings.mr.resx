@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken पाठवते, संपूर्ण नव�
 2. नकाशा निवड याद्या, टायकर्स आणि संकेतशब्द परिभाषित करण्यासाठी सर्व्हर सेटिंग्ज स्क्रिप्ट संपादित करा.
 
 3. अधिकृत दस्तऐवज: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>सर्व्हर डॅशबोर्ड → Minecraft → Import server → सर्व्हर फोल्डर (Java → Start.bat, Bedrock → bedrock_server.exe). मोड किंवा कनेक्शन सेटिंग्ज निवडण्यापूर्वी Minecraft आवृत्ती निवडा. Java आणि Bedrock स्वतंत्र सर्व्हर प्रकार आहेत; Bedrock एक Java लोडर नाही.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>सर्व्हर डॅशबोर्ड → Minecraft → Import server → सर्व्हर फोल्डर (Java → Start.bat, Bedrock → bedrock_server.exe). मोड किंवा कनेक्शन सेटिंग्ज निवडण्यापूर्वी Minecraft आवृत्ती निवडा. Java आणि Bedrock स्वतंत्र सर्व्हर प्रकार आहेत; Bedrock एक Java लोडर नाही.
 
 सेव्हर सेट करा
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken موڪلي ٿو، مڪمل تازو محصول پ�
 2. نقشي جي چونڊ لسٽن، ٽڪر ۽ پاسورڊ کي بيان ڪرڻ لاءِ سرور سيٽنگ اسڪرپٽ کي ايڊٽ ڪريو.
 
 3. سرڪاري دستاويز: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>سرور ڊيش بورڊ → Minecraft → Import server → سرور فولڊر (Java → Start.bat, Bedrock → bedrock_server.exe). موڊس يا ڪنيڪشن سيٽنگن کي چونڊڻ کان اڳ Minecraft ايڊيشن چونڊيو. Java ۽ Bedrock جدا جدا سرور جا قسم آهن. Bedrock هڪ Java لوڊر نه آهي.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>سرور ڊيش بورڊ → Minecraft → Import server → سرور فولڊر (Java → Start.bat, Bedrock → bedrock_server.exe). موڊس يا ڪنيڪشن سيٽنگن کي چونڊڻ کان اڳ Minecraft ايڊيشن چونڊيو. Java ۽ Bedrock جدا جدا سرور جا قسم آهن. Bedrock هڪ Java لوڊر نه آهي.
 
 سرور سيٽ اپ ڪريو
 1. New server → Java / Bedrock

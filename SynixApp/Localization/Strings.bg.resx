@@ -11859,7 +11859,7 @@ Synix изпраща server.GenerateAPIToken, чете пълния свеж и�
 2. Редактирайте скрипта за настройки на сървъра, за да дефинирате списъци за избор на карта, тикери и пароли.
 
 3. Официална документация: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Табло за управление на сървъра → Minecraft → Import server → Сървърна папка (Java → Start.bat, Bedrock → bedrock_server.exe). Изберете изданието Minecraft, преди да изберете модове или настройки за връзка. Java и Bedrock са отделни типове сървъри; Bedrock не е програма за зареждане на Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Табло за управление на сървъра → Minecraft → Import server → Сървърна папка (Java → Start.bat, Bedrock → bedrock_server.exe). Изберете изданието Minecraft, преди да изберете модове или настройки за връзка. Java и Bedrock са отделни типове сървъри; Bedrock не е програма за зареждане на Java.
 
 НАСТРОЙКА НА СЪРВЪРА
 1. New server → Java / Bedrock

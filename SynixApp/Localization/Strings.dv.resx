@@ -11859,7 +11859,7 @@ Delete އިން ލިޔުމެއް އުނިކޮށް އަދި އޭގެ ކަށަވަ
 2. މަންޒަރު ހޮވުމުގެ ލިސްޓުތަކާއި، ޓިކަރުތަކާއި، ފާހަނަ ބަސްތައް ބަޔާންކުރުމަށްޓަކައި ސަރވަރގެ ސްކްރިޕްޓް ބަދަލުކުރާށެވެ.
 
 3. ރަސްމީ ލިޔުންތައް: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>ސަރވަރ ޑޭޝްބޯޑް → Minecraft → Import server → ސަރވަރ ފޯލްޑާ (Java → Start.bat, Bedrock → bedrock_server.exe). އެޕްލިކޭޝަނެއް ހޮވާށެވެ Minecraft ގުޅުން ނުވަތަ ގުޅުން ރާވާފައި ހުރިގޮތް ޔަގީންކުރުމަށް ކުރިން އިޢުލާނުކުރާށެވެ. Java އާއި Bedrock އަކީ ވަކިވަކި ސަރވަރ ވައްތަރުތަކެކެވެ. Bedrock އަކީ Java ލޯޑަރ އެއްނޫނެވެ.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>ސަރވަރ ޑޭޝްބޯޑް → Minecraft → Import server → ސަރވަރ ފޯލްޑާ (Java → Start.bat, Bedrock → bedrock_server.exe). އެޕްލިކޭޝަނެއް ހޮވާށެވެ Minecraft ގުޅުން ނުވަތަ ގުޅުން ރާވާފައި ހުރިގޮތް ޔަގީންކުރުމަށް ކުރިން އިޢުލާނުކުރާށެވެ. Java އާއި Bedrock އަކީ ވަކިވަކި ސަރވަރ ވައްތަރުތަކެކެވެ. Bedrock އަކީ Java ލޯޑަރ އެއްނޫނެވެ.
 
 ސަރވަރެއް ޤާއިމުކުރުން
 1. New server → Java / Bedrock

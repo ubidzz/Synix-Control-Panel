@@ -2038,7 +2038,7 @@ Synix отправляет server.GenerateAPIToken, читает полный с
 2. Измените сценарий параметров сервера, чтобы определить списки выбора сопоставлений, тикеры и пароли.
 
 3. Официальные документы: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Панель серверов → Minecraft → Import server → Папка сервера (Java → Start.bat, Bedrock → bedrock_server.exe). Выберите версию Minecraft перед выбором модов или настроек подключения. Java и Bedrock являются разными типами серверов; Bedrock не является загрузчиком Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Панель серверов → Minecraft → Import server → Папка сервера (Java → Start.bat, Bedrock → bedrock_server.exe). Выберите версию Minecraft перед выбором модов или настроек подключения. Java и Bedrock являются разными типами серверов; Bedrock не является загрузчиком Java.
 
 НАСТРОЙКА СЕРВЕРА
 1. New server → Java / Bedrock

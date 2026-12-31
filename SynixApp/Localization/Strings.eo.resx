@@ -11859,7 +11859,7 @@ Fermi fenestron pri detaloj aŭ rimed-monitor ne haltigas la ludon. Uzu la pafil
 2. Redakti la servistemojn skripto por difini mapo selektado listoj, etikedoj, kaj pasvortoj.
 
 3. Oficiala dokumentaĵo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servilpaĝo → Minecraft → Import server → Servo-grandaj dosieroj (Java → Start.bat, Bedrock → bedrock_server.exe). Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Servilpaĝo → Minecraft → Import server → Servo-grandaj dosieroj (Java → Start.bat, Bedrock → bedrock_server.exe). Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
 
 Metu la serviston
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ E Detail oder e Ressourcen-Monitorfenster ze schléissen stoppt d'Spill net. Ben
 2. Ännert de Server-Settings-Skript fir Karten-Auswahllëschten, Tickers an Passwierder ze definéieren.
 
 3. Offiziell Dokumentatioun: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Ordner (Java → Start.bat, Bedrock → bedrock_server.exe). Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Ordner (Java → Start.bat, Bedrock → bedrock_server.exe). Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
 
 Installéiert den Server
 1. New server → Java / Bedrock

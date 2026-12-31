@@ -2038,7 +2038,7 @@ Fechar uma janela de detalhes ou de monitor de recursos não interrompe o jogo. 
 2. Edite o script de configurações do servidor para definir listas de seleção de mapeamento, tickers e senhas.
 
 3. Documentação oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Painel de servidores → Minecraft → Import server → Pasta do servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolha a edição Minecraft antes de escolher mods ou configurações de conexão. Java e Bedrock são tipos de servidor separados; Bedrock não é um carregador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Painel de servidores → Minecraft → Import server → Pasta do servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolha a edição Minecraft antes de escolher mods ou configurações de conexão. Java e Bedrock são tipos de servidor separados; Bedrock não é um carregador Java.
 
 CONFIGURE O SERVIDOR
 1. New server → Java / Bedrock

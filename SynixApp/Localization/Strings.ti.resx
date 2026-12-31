@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ይልእኽ፡ ነቲ ምሉእ ሓዱሽ ውፅ�
 2. ዝርዝር ምምራጽ ካርታ፣ ኣመልካተ ምልክትን መሓልፎታትን ንምግላጽ ነቲ ናይ ሰርቨር ቅንብሮች ስክሪፕት ኣርትዕ።
 
 3. ወግዓዊ ሰነድ: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>ዳሽቦርድ ሰርቨር → Minecraft → Import server → ኣቃውማ ኣገልጋሊ (Java → Start.bat, Bedrock → bedrock_server.exe). ቅድሚ ሞዶች ወይ ኣቀማምጣ ምትእስሳር ምውሳድ ናይ Minecraft ሕታም ምረጽ። Javaን Bedrockን ዝተፈለየ ዓይነት ሰርቨር እየን። Bedrock ናይ Java መጫኛ ኣይኮነን።
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>ዳሽቦርድ ሰርቨር → Minecraft → Import server → ኣቃውማ ኣገልጋሊ (Java → Start.bat, Bedrock → bedrock_server.exe). ቅድሚ ሞዶች ወይ ኣቀማምጣ ምትእስሳር ምውሳድ ናይ Minecraft ሕታም ምረጽ። Javaን Bedrockን ዝተፈለየ ዓይነት ሰርቨር እየን። Bedrock ናይ Java መጫኛ ኣይኮነን።
 
 ነቲ ኣገልጋሊ ኣሰናድኦ
 1. New server → Java / Bedrock

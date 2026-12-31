@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken അയയ്ക്കുന്നു, പൂർണ
 2. മാപ്പ് സെലക്ഷൻ ലിസ്റ്റുകൾ, ടിക്കറുകൾ, പാസ്വേഡുകൾ എന്നിവ നിർവചിക്കുന്നതിന് സെർവർ ക്രമീകരണ സ്ക്രിപ്റ്റ് എഡിറ്റുചെയ്യുക.
 
 3. ഔദ്യോഗിക രേഖകൾഃ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>സെർവർ ഡാഷ്ബോർഡ് → Minecraft → Import server → സെർവർ ഫോൾഡർ (Java → Start.bat, Bedrock → bedrock_server.exe). മോഡുകളോ കണക്ഷൻ ക്രമീകരണങ്ങളോ തിരഞ്ഞെടുക്കുന്നതിന് മുമ്പ് Minecraft പതിപ്പ് തിരഞ്ഞെടുക്കുക. Java ഉം Bedrock ഉം പ്രത്യേക സെർവർ തരങ്ങളാണ്. Bedrock ഒരു Java ലോഡർ അല്ല.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>സെർവർ ഡാഷ്ബോർഡ് → Minecraft → Import server → സെർവർ ഫോൾഡർ (Java → Start.bat, Bedrock → bedrock_server.exe). മോഡുകളോ കണക്ഷൻ ക്രമീകരണങ്ങളോ തിരഞ്ഞെടുക്കുന്നതിന് മുമ്പ് Minecraft പതിപ്പ് തിരഞ്ഞെടുക്കുക. Java ഉം Bedrock ഉം പ്രത്യേക സെർവർ തരങ്ങളാണ്. Bedrock ഒരു Java ലോഡർ അല്ല.
 
 സെർവർ സജ്ജമാക്കുക
 1. New server → Java / Bedrock

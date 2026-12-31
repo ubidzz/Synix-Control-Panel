@@ -11699,7 +11699,7 @@ La fermeture d&apos;une fenêtre de détails ou de moniteur de ressources n&apos
 2. Modifiez le script des paramètres du serveur pour définir les listes de sélection de mappage, les tickers et les mots de passe.
 
 3. Documentation officielle: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tableau de bord des serveurs → Minecraft → Import server → Dossier du serveur (Java → Start.bat, Bedrock → bedrock_server.exe). Choisissez l&apos;édition Minecraft avant de choisir les mods ou les paramètres de connexion. Java et Bedrock sont des types de serveurs distincts ; Bedrock n&apos;est pas un chargeur Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tableau de bord des serveurs → Minecraft → Import server → Dossier du serveur (Java → Start.bat, Bedrock → bedrock_server.exe). Choisissez l&apos;édition Minecraft avant de choisir les mods ou les paramètres de connexion. Java et Bedrock sont des types de serveurs distincts ; Bedrock n&apos;est pas un chargeur Java.
 
 CONFIGURER LE SERVEUR
 1. New server → Java / Bedrock

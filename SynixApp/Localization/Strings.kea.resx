@@ -11859,7 +11859,7 @@ Si nu kaba ku un skrita di informason ô di monitorizason di rekursus, ka ta kab
 2. Edita skriptu di konfigurason di servidor pa defini lista di seleison di mapa, tickers i palavra-passe.
 
 3. Dokumentason ofisial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Diskursu di servidor → Minecraft → Import server → Folda di servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Diskursu di servidor → Minecraft → Import server → Folda di servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
 
 SETU DI SERVIÇÃO
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken ਭੇਜਦਾ ਹੈ, ਪੂਰਾ ਤਾਜ਼�
 2. ਨਕਸ਼ੇ ਦੀ ਚੋਣ ਸੂਚੀਆਂ, ਟਿਕਰਾਂ ਅਤੇ ਪਾਸਵਰਡਾਂ ਨੂੰ ਪਰਿਭਾਸ਼ਿਤ ਕਰਨ ਲਈ ਸਰਵਰ ਸੈਟਿੰਗ ਸਕ੍ਰਿਪਟ ਸੰਪਾਦਿਤ ਕਰੋ.
 
 3. ਅਧਿਕਾਰਤ ਦਸਤਾਵੇਜ਼ਃ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>ਸਰਵਰ ਡੈਸ਼ਬੋਰਡ → Minecraft → Import server → ਸਰਵਰ ਫੋਲਡਰ (Java → Start.bat, Bedrock → bedrock_server.exe). ਮਾਡ ਜਾਂ ਕਨੈਕਸ਼ਨ ਸੈਟਿੰਗਜ਼ ਦੀ ਚੋਣ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ Minecraft ਐਡੀਸ਼ਨ ਚੁਣੋ. Java ਅਤੇ Bedrock ਵੱਖਰੇ ਸਰਵਰ ਕਿਸਮ ਹਨ; Bedrock ਇੱਕ Java ਲੋਡਰ ਨਹੀਂ ਹੈ.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>ਸਰਵਰ ਡੈਸ਼ਬੋਰਡ → Minecraft → Import server → ਸਰਵਰ ਫੋਲਡਰ (Java → Start.bat, Bedrock → bedrock_server.exe). ਮਾਡ ਜਾਂ ਕਨੈਕਸ਼ਨ ਸੈਟਿੰਗਜ਼ ਦੀ ਚੋਣ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ Minecraft ਐਡੀਸ਼ਨ ਚੁਣੋ. Java ਅਤੇ Bedrock ਵੱਖਰੇ ਸਰਵਰ ਕਿਸਮ ਹਨ; Bedrock ਇੱਕ Java ਲੋਡਰ ਨਹੀਂ ਹੈ.
 
 ਸਰਵਰ ਸਥਾਪਤ ਕਰੋ
 1. New server → Java / Bedrock

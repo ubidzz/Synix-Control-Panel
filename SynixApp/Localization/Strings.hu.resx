@@ -666,7 +666,7 @@ A részletek vagy az erőforrás-monitor ablak bezárása nem állítja le a já
 2. Szerkessze a kiszolgáló beállításainak parancsfájlját a leképezési kiválasztási listák, jelzők és jelszavak meghatározásához.
 
 3. Hivatalos dokumentáció: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>A szerver irányítópultja → Minecraft → Import server → A szerver mappa (Java → Start.bat, Bedrock → bedrock_server.exe). Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>A szerver irányítópultja → Minecraft → Import server → A szerver mappa (Java → Start.bat, Bedrock → bedrock_server.exe). Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
 
 A szerver beállítása
 1. New server → Java / Bedrock

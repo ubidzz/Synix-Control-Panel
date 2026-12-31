@@ -12293,7 +12293,7 @@ Ressursimonitori abil saab kontrollida serveri CPU ja mälu ajalugu. Need näidu
 
 3. Ametlik dokumentatsioon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
     <value>Serverite juhtpaneel → Minecraft → Import server → Serverikataloog (Java → Start.bat, Bedrock → bedrock_server.exe). Vali Minecraft väljaanne enne valides Mods või ühenduse seaded. Java ja Bedrock on eraldi serveritüübid; Bedrock ei ole Java laadur.
 
 SEADISTA SERVER

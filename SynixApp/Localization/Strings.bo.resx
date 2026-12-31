@@ -11859,7 +11859,7 @@ Connection Information འདི་ཁ་བྱང་དང་། ཕོར་�
 2. འཛམ་གླིང་རྒྱས་བཤད་ཀྱི་གདམ་ཁའི་ཐོ་, tickers, and passwords ཚུ་ངེས་ཚིག་བཀོད་ནི་གི་དོན་ལས་ ཞབས་ཏོག་ཞབས་ཏོག་གི་སྒྲིག་བཀོད་ཡིག་ཆ་འདི་བཟོ་བཅོས་འབད།
 
 3. གཞུང་འབྲེལ་གྱི་ཡིག་ཆ་: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ཡང་ན་ connection settings གདམ་ཁ་རྐྱབས། སྔོན་དུ་ Minecraft འདྲ་ཕབ། Java དང་ Bedrock གཉིས་ནི་སོ་སོར་དབྱེ་བའི་ཞབས་དྲུང་དབྱེ་བ་ཡིན། Bedrock ནི་ Java loader མིན།
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ཡང་ན་ connection settings གདམ་ཁ་རྐྱབས། སྔོན་དུ་ Minecraft འདྲ་ཕབ། Java དང་ Bedrock གཉིས་ནི་སོ་སོར་དབྱེ་བའི་ཞབས་དྲུང་དབྱེ་བ་ཡིན། Bedrock ནི་ Java loader མིན།
 
 ཞབས་ཏོག་བཀོད།
 1. New server → Java / Bedrock

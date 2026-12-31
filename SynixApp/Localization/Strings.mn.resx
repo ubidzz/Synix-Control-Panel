@@ -11859,7 +11859,7 @@ Server-ийн дэлгэрэнгүй мэдээлэл авахын тулд тү
 2. Картын сонгон шалгаруулалтын жагсаалт, тэмдэглэл, нууц үгсийг тодорхойлохын тулд серверийн тохируулалтын скриптийг өөрчлөх.
 
 3. албан ёсны баримт бичиг: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Серверний дашборд → Minecraft → Import server → Серверийн хуудас (Java → Start.bat, Bedrock → bedrock_server.exe). Мод болон холбооны тохируулалтыг сонгох өмнө Minecraft-ийн хэвлэлийг сонгох. Java болон Bedrock нь өөр өөр сервер төрөл байдаг. Bedrock нь Java борлуулагч биш.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Серверний дашборд → Minecraft → Import server → Серверийн хуудас (Java → Start.bat, Bedrock → bedrock_server.exe). Мод болон холбооны тохируулалтыг сонгох өмнө Minecraft-ийн хэвлэлийг сонгох. Java болон Bedrock нь өөр өөр сервер төрөл байдаг. Bedrock нь Java борлуулагч биш.
 
 Хөдөлмөрийг тавих
 1. New server → Java / Bedrock

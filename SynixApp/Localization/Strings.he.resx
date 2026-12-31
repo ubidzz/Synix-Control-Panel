@@ -11859,7 +11859,7 @@ Synix שולח server.GenerateAPIToken, קורא את ההוצאת החדשה ה
 2. תיקון את סקרפט ההגדרות של השרת כדי להגדיר רשימות בחירת מפה, סימנים ופסיוודים.
 
 3. תיעוד רשמי: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>לוח המפקחים של השרת → Minecraft → Import server → תיק המשרת (Java → Start.bat, Bedrock → bedrock_server.exe). בחר את העדכון של Minecraft לפני שתבחרו מודים או הגדרות חיבור. Java ו- Bedrock הם סוגים של שרתים נפרדים; Bedrock הוא לא מטען Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>לוח המפקחים של השרת → Minecraft → Import server → תיק המשרת (Java → Start.bat, Bedrock → bedrock_server.exe). בחר את העדכון של Minecraft לפני שתבחרו מודים או הגדרות חיבור. Java ו- Bedrock הם סוגים של שרתים נפרדים; Bedrock הוא לא מטען Java.
 
 להגדיר את השרת
 1. New server → Java / Bedrock

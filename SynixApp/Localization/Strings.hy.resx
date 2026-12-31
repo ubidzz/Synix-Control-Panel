@@ -11859,7 +11859,7 @@ Synix- ն ուղարկում է server.GenerateAPIToken- ը, կարդում է �
 2. Թարգմանեք սերվերի կարգավորումների սցենարը ՝ քարտեզի ընտրության ցուցակներ, տիկերներ եւ գաղտնաբառներ սահմանելու համար:
 
 3. Պաշտոնական փաստաթղթերը: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Սերվերի դաշբորդ → Minecraft → Import server → Սերվերի պարկ (Java → Start.bat, Bedrock → bedrock_server.exe). Ընտրեք Minecraft հրատարակությունը նախքան մոդերի կամ կապի կարգավորումների ընտրությունը: Java եւ Bedrock տարբեր սերվերների տեսակներ են: Bedrock-ը Java բեռնիչ չէ:
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Սերվերի դաշբորդ → Minecraft → Import server → Սերվերի պարկ (Java → Start.bat, Bedrock → bedrock_server.exe). Ընտրեք Minecraft հրատարակությունը նախքան մոդերի կամ կապի կարգավորումների ընտրությունը: Java եւ Bedrock տարբեր սերվերների տեսակներ են: Bedrock-ը Java բեռնիչ չէ:
 
 Ստեղծեք սերվերը
 1. New server → Java / Bedrock

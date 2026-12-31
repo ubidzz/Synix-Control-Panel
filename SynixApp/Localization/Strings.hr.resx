@@ -11859,7 +11859,7 @@ Zatvaranje detalja ili prozora za nadzor resursa ne zaustavlja igru. Upotrijebit
 2. Uredite skriptu postavki poslužitelja da definirate popise odabira karte, oznake i lozinke.
 
 3. Službena dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Nadzorna ploča poslužitelja → Minecraft → Import server → Mapa poslužitelja (Java → Start.bat, Bedrock → bedrock_server.exe). Odaberite Minecraft izdanje prije odabira modova ili postavki veze. Java i Bedrock su različite vrste poslužitelja; Bedrock nije Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Nadzorna ploča poslužitelja → Minecraft → Import server → Mapa poslužitelja (Java → Start.bat, Bedrock → bedrock_server.exe). Odaberite Minecraft izdanje prije odabira modova ili postavki veze. Java i Bedrock su različite vrste poslužitelja; Bedrock nije Java loader.
 
 POSTAVITE POSLUŽITELJ
 1. New server → Java / Bedrock

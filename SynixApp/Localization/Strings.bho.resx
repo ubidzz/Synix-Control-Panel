@@ -11859,7 +11859,7 @@ Synix server.GenerateAPIToken भेजत बा, पूरा नया आउ
 2. मानचित्र चयन सूची, टिकर आउर पासवर्ड के परिभाषित करे खातिर सर्वर सेटिंग्स स्क्रिप्ट में संपादन करीं.
 
 3. आधिकारिक प्रलेखनः https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>सर्वर डैशबोर्ड → Minecraft → Import server → सर्वर फ़ोल्डर (Java → Start.bat, Bedrock → bedrock_server.exe). मोड या कनेक्शन सेटिंग्स चुनने से पहिले Minecraft संस्करण चुनें. Java अउरी Bedrock अलग-अलग सर्वर प्रकार होला; Bedrock Java लोडर नइखे.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>सर्वर डैशबोर्ड → Minecraft → Import server → सर्वर फ़ोल्डर (Java → Start.bat, Bedrock → bedrock_server.exe). मोड या कनेक्शन सेटिंग्स चुनने से पहिले Minecraft संस्करण चुनें. Java अउरी Bedrock अलग-अलग सर्वर प्रकार होला; Bedrock Java लोडर नइखे.
 
 सर्वर के सेटअप करीं
 1. New server → Java / Bedrock

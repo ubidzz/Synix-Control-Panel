@@ -11814,7 +11814,7 @@ Cerrar una ventana de detalles o de monitor de recursos no detiene el juego. Uti
 2. Edite el script de configuración del servidor para definir listas de selección de mapas, tickers y contraseñas.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Panel de servidores → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Elija la edición Minecraft antes de elegir mods o configuraciones de conexión. Java y Bedrock son tipos de servidor distintos; Bedrock no es un cargador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Panel de servidores → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Elija la edición Minecraft antes de elegir mods o configuraciones de conexión. Java y Bedrock son tipos de servidor distintos; Bedrock no es un cargador Java.
 
 CONFIGURACIÓN DEL SERVIDOR
 1. New server → Java / Bedrock

@@ -11859,7 +11859,7 @@ Menutup tetingkap perincian atau monitor sumber tidak menghentikan permainan. Gu
 2. Sunting skrip tetapan pelayan untuk mentakrif senarai pemilihan peta, ticker, dan kata laluan.
 
 3. Dokumen Rasmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Papan Pemuka Pelayan → Minecraft → Import server → Folder Pelayan (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Papan Pemuka Pelayan → Minecraft → Import server → Folder Pelayan (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
 
 Tetapkan Pelayan
 1. New server → Java / Bedrock

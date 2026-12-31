@@ -11859,7 +11859,7 @@ Ti kanga mbeni fenêtre so afa anzene nzene tënë wala ti bâ aye so ayeke na y
 2. Gbu li na ndo ti script so a zia ni na ndo ti serveur ti fa molongo ti aye so a lingbi ti soro na yâ ti carte ni, tickers nga na atënë ti lutingo na ni.
 
 3. Nduru mbeti ni: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tableau ti kua ti serveur → Minecraft → Import server → Dossier ti serveur ni (Java → Start.bat, Bedrock → bedrock_server.exe). Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tableau ti kua ti serveur → Minecraft → Import server → Dossier ti serveur ni (Java → Start.bat, Bedrock → bedrock_server.exe). Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
 
 Leke SERVER ni
 1. New server → Java / Bedrock

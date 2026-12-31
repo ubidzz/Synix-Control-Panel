@@ -11859,7 +11859,7 @@ Il-għeluq tad-dettalji jew tal-fenestra ta' monitoraġġ tar-riżorsi ma jwaqqa
 2. Edita l- iskript tas- settings tas- server biex tiddefinixxi listi ta ' għażla tal- mappa, tikers, u password.
 
 3. Dokumentazzjoni uffiċjali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard tas-server → Minecraft → Import server → Folder tas- server (Java → Start.bat, Bedrock → bedrock_server.exe). Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard tas-server → Minecraft → Import server → Folder tas- server (Java → Start.bat, Bedrock → bedrock_server.exe). Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
 
 Ippostja s-server
 1. New server → Java / Bedrock

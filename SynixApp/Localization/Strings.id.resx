@@ -2039,7 +2039,7 @@ Menutup jendela rincian atau jendela monitor sumber daya tidak menghentikan perm
 2. Sunting skrip pengaturan server untuk mendefinisikan daftar pemilihan peta, ticker, dan sandi.
 
 3. Dokumen resmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dasbor server → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dasbor server → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
 
 atur server
 1. New server → Java / Bedrock

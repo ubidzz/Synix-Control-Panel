@@ -2059,7 +2059,7 @@ Synix 傳送 server.GenerateAPIToken，讀取完整的新鮮輸出，驗證本�
 2. 編輯伺服器設定指令碼以定義對映選擇列表、標記和密碼。
 
 3. 官方檔案：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>伺服器面板 → Minecraft → Import server → 伺服器資料夾 (Java → Start.bat, Bedrock → bedrock_server.exe). 在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>伺服器面板 → Minecraft → Import server → 伺服器資料夾 (Java → Start.bat, Bedrock → bedrock_server.exe). 在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
 
 設定伺服器
 1. New server → Java / Bedrock
@@ -2083,12 +2083,12 @@ Fabric / Quilt、Forge、NeoForge和plugin-server包不能互換。 建立模組
 配置
 伺服器設定 → 版本類型 (Java / Bedrock). Java也提供觀眾模式。 技術值和命令保持Minecraft期望的形式。
 
-停止 → 設定與檔案 → 編輯所選檔案 / 結構化編輯器. 編輯server.properties和mod/plugin配置檔案。 Synix使用的值在server.properties儲存時同步。 宣傳名稱/MOTD與此條目的當地名稱不同。 重新整理重新載入外部配置編輯而停止。
+停止 → 設定與檔案 → 編輯所選檔案 / 結構化編輯器. 編輯 server.properties 和mod/plugin配置檔案。 Synix使用的值在 server.properties 儲存時同步。 宣傳名稱/MOTD與此條目的當地名稱不同。 重新整理重新載入外部配置編輯而停止。
 
 Synix 在編輯條目或啟動它之前重新讀取這些設定，並在停止時使用重新整理。 如果外部編輯無效或與其他條目相衝突, 修正指定的問題, 而不是重複啟動伺服器. 編輯器拒絕覆蓋自開啟以來已更改的檔案；重新開啟以載入新內容。
 
 更改伺服器執行時
-在更改版本或載入程式之前保留完整的伺服器備份。 伺服器設定 → Server &amp; version → Save changes → 總覽 → Install / update. Synix 分開準備官方執行時，保留server.properties和世界資料夾，並記錄替換的執行時檔案。 它不會自動啟動伺服器。 如果已記錄的執行時和選定的配置檔案不一致，則會阻止開始。
+在更改版本或載入程式之前保留完整的伺服器備份。 伺服器設定 → Server &amp; version → Save changes → 總覽 → Install / update. Synix 分開準備官方執行時，保留 server.properties 和世界資料夾，並記錄替換的執行時檔案。 它不會自動啟動伺服器。 如果已記錄的執行時和選定的配置檔案不一致，則會阻止開始。
 
 檔案回滾不會撤銷伺服器啟動後所做的世界更改。 永遠不要假設使用更新的 Minecraft 或不同的模組開啟的世界可以安全地由更舊的執行時載入; 取而代之的是恢復匹配的完整備份。
 

@@ -11859,7 +11859,7 @@ Tancant els detalls o la finestra de control de recursos no s’atura el joc. Us
 2. Edita l’script d’arranjament del servidor per a definir llistes de selecció del mapa, marques i contrasenyes.
 
 3. Documentació oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tauler del servidor → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolliu l’edició Minecraft abans d’escollir les modificacions o els paràmetres de connexió. Java i Bedrock són tipus de servidor separats; Bedrock no és un carregador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tauler del servidor → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolliu l’edició Minecraft abans d’escollir les modificacions o els paràmetres de connexió. Java i Bedrock són tipus de servidor separats; Bedrock no és un carregador Java.
 
 CONFIGURA EL SERVIDOR
 1. New server → Java / Bedrock

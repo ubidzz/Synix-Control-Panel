@@ -11859,7 +11859,7 @@ At stinga ein detalju- ella resource-monitor-vindu steðgar ikki spælinum. Brú
 2. Rætta skriptin fyri tænastustøðuni til at seta listar, tíkar og loyniorð í kortið.
 
 3. Útbúgvingaruppgávur https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servarabrævið → Minecraft → Import server → Tækið hjá servara (Java → Start.bat, Bedrock → bedrock_server.exe). Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Servarabrævið → Minecraft → Import server → Tækið hjá servara (Java → Start.bat, Bedrock → bedrock_server.exe). Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
 
 Settu serverin á stovn
 1. New server → Java / Bedrock

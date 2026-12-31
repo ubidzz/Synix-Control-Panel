@@ -11859,7 +11859,7 @@ Tancar un detalh o una fenèstra de monitorizacion de las ressorsas arrèsta pas
 2. Modificar lo script de las configuracions del servidor per definir las listas de seleccion de mapa, los tickers e los mots de passatge.
 
 3. Documentacion oficiala: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard del servidor → Minecraft → Import server → Dossièr del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Seleccionar l'edicion Minecraft abans de causir los mods o las configuracions de connexion. Java e Bedrock son de tipes de servidors separats; Bedrock es pas un carregador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard del servidor → Minecraft → Import server → Dossièr del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Seleccionar l'edicion Minecraft abans de causir los mods o las configuracions de connexion. Java e Bedrock son de tipes de servidors separats; Bedrock es pas un carregador Java.
 
 Configurar lo servidor
 1. New server → Java / Bedrock

@@ -666,7 +666,7 @@ Tiedot- tai resurssimonitori-ikkunan sulkeminen ei pysäytä peliä. Käytä hal
 2. Muokkaa palvelimen asetusskriptiä määrittääksesi kartan valintalistoja, tickereitä ja salasanoja.
 
 3. Virallinen dokumentaatio: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Palvelimen kojelauta → Minecraft → Import server → Palvelimen kansio (Java → Start.bat, Bedrock → bedrock_server.exe). Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Palvelimen kojelauta → Minecraft → Import server → Palvelimen kansio (Java → Start.bat, Bedrock → bedrock_server.exe). Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
 
 Palvelimen määrittäminen
 1. New server → Java / Bedrock
