@@ -11256,7 +11256,7 @@ rakharakhāva sē pahalē adyatanaḥ {5}</value>
     <value>agalī śuru'āta mēṁ cayanita duniyā kā upayōga karēṁ? vartamāna duniyā ḍiska para banī rahatī hai. kēvala isa sarvara kē sanskaraṇa, sanskaraṇa aura mŏḍa kē sātha saṅgata ēka duniyā cunēṁ.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>isa viśvasanīya sarvara paika āyāta? Modrinth paika anumōdita HTTPS srōtōṁ sē sandarbhita fā'ilēṁ ḍā'unalōḍa kara sakatā hai. mŏḍa aura gēma skripṭa gēma sarvara kē andara kōḍa calātē haiṁ. lē'ā'uṭa, haiśa, saṅgatatā aura upalabdha ēṇṭīvāyarasa jān̄ca surakṣā kī gāraṇṭī nahīṁ hai. unhēṁ lāgū karanē sē pahalē sabhī parivartanōṁ kī samīkṣā karēṁ.</value>
+    <value>isa viśvasanīya sarvara paika āyāta? Modrinth / CurseForge paika anumōdita HTTPS srōtōṁ sē sandarbhita fā'ilēṁ ḍā'unalōḍa kara sakatā hai. mŏḍa aura gēma skripṭa gēma sarvara kē andara kōḍa calātē haiṁ. lē'ā'uṭa, haiśa, saṅgatatā aura upalabdha ēṇṭīvāyarasa jān̄ca surakṣā kī gāraṇṭī nahīṁ hai. unhēṁ lāgū karanē sē pahalē sabhī parivartanōṁ kī samīkṣā karēṁ.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>cēka binā mŏḍa kōḍa lōḍa ki'ē mēṭāḍēṭā paṛhatē haiṁ. jaṭila sanskaraṇa rēn̄ja, saśarta nirbharatā'ēṁ aura kucha baṇḍala / virāsata mēṭāḍēṭā kō mainu'ala samīkṣā kī āvaśyakatā hōtī hai. ina jām̐cōṁ sē mailavēyara kī saṅgatatā yā anupasthiti kī gāraṇṭī nahīṁ milatī hai.</value>
@@ -11636,13 +11636,13 @@ jaba āpa sarvara śurū ARK {2} sē isa mŏḍa ḍā'unalōḍa karēgā. Syni
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD ḍā'unalōḍa aura pragati</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java mēṁ rcon.password hai; Bedrock mēṁ kō'ī antarnihita Java RCON anta bindu nahīṁ hai. UTF-8 kŏnfigarēśana sapōrṭa pratyēka RCON klā'iṇṭa kē caritra haiṇḍaliṅga kō sthāpita nahīṁ karatā hai. sarvara aura klā'iṇṭa kō ēka sātha satyāpita karēṁ.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>pratyēka sāmagrī paikēja aura filelist.xml kō ēka sātha rakhēṁ aura sarvara kē kŏnfigarēśana mēṁ paikēja sakṣama karēṁ. prakāśita gā'iḍa phlaigsa kē sanskaraṇa-nirbhara vivaraṇa; vartamāna mārgōṁ kā satyāpana karēṁ.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>apanā pahalā sarvara banānē kē li'ē isa gā'iḍa kā upayōga karēṁ. Synix isē isa pīsī para calātā hai, isali'ē lōgōṁ kō khēlatē samaya pīsī kō cālū rakhēṁ. sāmān'ya samarthita sēṭa'apa kē li'ē āpakō lŏnca kamāṇḍa likhanē kī āvaśyakatā nahīṁ hai.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>apanā pahalā sarvara banānē kē li'ē isa gā'iḍa kā upayōga karēṁ. Synix isē isa pīsī para calātā hai, isali'ē lōgōṁ kō khēlatē samaya pīsī kō cālū rakhēṁ. sāmān'ya samarthita sēṭa'apa kē li'ē āpakō lŏnca kamāṇḍa likhanē kī āvaśyakatā nahīṁ hai.
 
-1. Synix khōlēṁ aura SteamCMD nirbharatā jān̄ca samāpta hōnē dēṁ.
-2. Add Server cunēṁ, phira ēka nayā sarvara banā'ēm̐. yadi sarvara fā'ilēṁ pahalē sē hī maujūda haiṁ, tō isakē bajāya āyāta maujūdā sarvara cunēṁ.
-3. sāmān'ya para, ēka advitīya sarvara nāma darja karēṁ aura khēla kā cayana karēṁ. yadi yē vikalpa dikhā'ī dētē haiṁ tō sanskaraṇa, gēma sanskaraṇa yā lōḍara cunēṁ.
+1. Synix → sarvara ḍaiśabōrḍa → Minecraft    •    an'ya — Synix khōlēṁ aura SteamCMD nirbharatā jān̄ca samāpta hōnē dēṁ.
+2. Minecraft → New server / Import server    •    an'ya — Add Server cunēṁ, phira ēka nayā sarvara banā'ēm̐. yadi sarvara fā'ilēṁ pahalē sē hī maujūda haiṁ, tō isakē bajāya āyāta maujūdā sarvara cunēṁ.
+3. Minecraft → Server &amp; version (sarvara kā nāma, fōlḍara sthāpita karēṁ)    •    an'ya — sāmān'ya para, ēka advitīya sarvara nāma darja karēṁ aura khēla kā cayana karēṁ. yadi yē vikalpa dikhā'ī dētē haiṁ tō sanskaraṇa, gēma sanskaraṇa yā lōḍara cunēṁ.
 4. prastāvita mūlyōṁ kō banā'ē rakhēṁ jaba taka ki āpakō kucha alaga kī āvaśyakatā na hō. sakṣama sēṭa'apa pr̥ṣṭhōṁ kī samīkṣā karēṁ aura nīcē āvaśyaka sēṭiṅga sandēśa kō ṭhīka sē hala karēṁ.
-5. sēva sarvara cunēṁ. yaha ḍaiśabōrḍa mēṁ ēka praviṣṭi jōṛatā hai; isakā matalaba yaha nahīṁ hai ki khēla kī sthāpanā samāpta hō ga'ī hai.
+5. Minecraft → Review → Install server    •    an'ya — sēva sarvara cunēṁ. yaha ḍaiśabōrḍa mēṁ ēka praviṣṭi jōṛatā hai; isakā matalaba yaha nahīṁ hai ki khēla kī sthāpanā samāpta hō ga'ī hai.
 6. usa praviṣṭi kā cayana karēṁ aura prārambha cunēṁ. Synix dvārā dikhā'ē ga'ē kisī bhī saṅkētōṁ kā pālana karakē ḍā'unalōḍa aura pahalē śurū taiyārī kō samāpta karanē dēṁ.
 7. khēla kē svāmitva mēṁ kisī bhī sēṭa'apa kō pūrā karēṁ, jaisē ki ēka samajhautā, khātā sā'ina-ina karanā, yā usakē ina-gēma sarvara mainējara mēṁ satra banānā.
 8. apanē ghara kē nēṭavarka para isa pīsī yā kisī an'ya ḍivā'isa sē juṛēṁ. ēka bāra jaba yaha kāma karatā hai, tō mŏḍa jōṛanē yā baṛē badalāva karanē sē pahalē ēka baika'apa banā'ēṁ.
@@ -11859,36 +11859,36 @@ vivaraṇa yā sansādhana nigarānī viṇḍō kō banda karanē sē khēla ba
 2. mānacitra cayana sūcī, ṭikara aura pāsavarḍa kō paribhāṣita karanē kē li'ē sarvara sēṭiṅgsa skripṭa sampādita karēṁ.
 
 3. ādhikārika pralēkhanaḥ https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>mōḍa yā kanēkśana sēṭiṅgsa cunanē sē pahalē Minecraft sanskaraṇa kā cayana karēṁ. Java aura Bedrock alaga sarvara prakāra haiṁ; Bedrock Java lōḍara nahīṁ hai.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>sarvara ḍaiśabōrḍa → Minecraft → Import server → sarvara fōlḍara (Java → Start.bat, Bedrock → bedrock_server.exe). mōḍa yā kanēkśana sēṭiṅgsa cunanē sē pahalē Minecraft sanskaraṇa kā cayana karēṁ. Java aura Bedrock alaga sarvara prakāra haiṁ; Bedrock Java lōḍara nahīṁ hai.
 
 sarvara sēṭa'apa karēṁ
-1. ēka Minecraft praviṣṭi banā'ēṁ aura Java yā Bedrock kā cayana karēṁ.
-2. Java kē li'ē, cayanakartā'ōṁ dvārā pradāna ki'ē ga'ē Minecraft sanskaraṇa, lōḍara aura saṅgata lōḍara sanskaraṇa cunēṁ.
-3. duniyā, mūla khēla mōḍa, khilāṛī sīmā, mēmōrī, bandaragāhōṁ aura sakṣama surakṣā kṣētrōṁ kī samīkṣā karēṁ.
-4. Synix kē mādhyama sē sahējēṁ aura prārambha karēṁ.
-5. isē svīkāra karanē sē pahalē kisī bhī samajhautē kō paṛhēṁ yā usē turanta śurū karēṁ.
-6. lōḍa karanē kē li'ē pūrī duniyā kē li'ē pratīkṣā karēṁ, phira milāna klā'iṇṭa sanskaraṇa aura sanskaraṇa kē sātha śāmila hōṁ.
+1. New server → Java / Bedrock
+2. Server &amp; version → sarvara kā nāma, fōlḍara sthāpita karēṁ. Java kē li'ē, cayanakartā'ōṁ dvārā pradāna ki'ē ga'ē Minecraft sanskaraṇa, lōḍara aura saṅgata lōḍara sanskaraṇa cunēṁ.
+3. World &amp; network → nakśā / duniyā, viśva bīja, khēla mōḍa, maiksa plēyarsa, bandaragāha (Java → sarvara RAM (GB), Query, RCON)
+4. vaikalpika — Automation (baika'apa, punaḥ ārambha karēṁ) · Discord
+5. Review → Install server. isē svīkāra karanē sē pahalē kisī bhī samajhautē kō paṛhēṁ yā usē turanta śurū karēṁ.
+6. prārambha karēṁ. lōḍa karanē kē li'ē pūrī duniyā kē li'ē pratīkṣā karēṁ, phira milāna klā'iṇṭa sanskaraṇa aura sanskaraṇa kē sātha śāmila hōṁ.
 7. mŏḍa jōṛanē sē pahalē kāma kī duniyā baika'apa.
 
 JAVA aura BEDROCK
-Java vikalpōṁ mēṁ vainilā, Fabric, Forge, NeoForge, Paper aura Purpur śāmila haiṁ jahāṁ bilḍa upalabdha haiṁ. sanskaraṇa kā upayōga karēṁ aura cayanakartā banā'ēm̐; Paper aura Purpur plaga'insa kā upayōga karatē haiṁ, jabaki Fabric, Forge, aura NeoForge apanē milāna mōḍa kā upayōga karatē haiṁ. Synix apanē ādhikārika pradātā sē cayanita ranaṭā'ima ḍā'unalōḍa karatā hai.
+Java → Server &amp; version → khēla sanskaraṇa + lōḍara. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → plaga'insa. JAR mēṭāḍēṭā aura nirbharatā kā nirīkṣaṇa karēṁ, vyaktigata aiḍa-ŏna prabandhita karēṁ, yā pūrṇa sarvara paika kī samīkṣā karēṁ. paika kē saṭīka khēla sanskaraṇa aura lōḍara nirmāṇa kā upayōga karēṁ. saṅgatatā jān̄ca salāhakāra hai aura yaha sābita nahīṁ karatī ki kōḍa surakṣita hai yā hara mŏḍa kāma karēgā.
 
 Bedrock ādhikārika Bedrock samarpita sarvara paikēja kā upayōga karatā hai aura Java kā upayōga nahīṁ karatā hai.
 
 mōḍa sē mēla khā'ēṁ
 apanē mŏḍa kē li'ē āvaśyaka lōḍara cunēṁ. Minecraft sanskaraṇa, lōḍara, nirbharatā, aura kisī bhī klā'iṇṭa-sā'iḍa āvaśyakatā'ōṁ sē mēla khātā hai.
 
-Fabric, Forge, NeoForge, aura plaga'ina-sarvara paikēja vinimēya nahīṁ haiṁ. mŏḍa yā plaga'insa fōlḍara banānā āvaśyaka lōḍara yā sarvara phrēmavarka kō sthāpita nahīṁ karatā hai. brā'uza kaiṭalŏga svacālita mŏḍapaika yā nirbharatā sthāpanā nahīṁ hai.
+Fabric / Quilt, Forge, NeoForge, aura plaga'ina-sarvara paikēja vinimēya nahīṁ haiṁ. mŏḍa yā plaga'insa fōlḍara banānā āvaśyaka lōḍara yā sarvara phrēmavarka kō sthāpita nahīṁ karatā hai. brā'uza kaiṭalŏga svacālita mŏḍapaika yā nirbharatā sthāpanā nahīṁ hai.
 
 vin'yāsa
-kŏnfigara server.properties aura sanskaraṇa viśiṣṭa sēṭiṅgsa kā prabandhana karatā hai. Java bhī darśaka mōḍa pradāna karatā hai. takanīkī māna aura ādēśa Minecraft kē apēkṣita rūpa kō banā'ē rakhatē haiṁ.
+sarvara sēṭa'apa → sanskaraṇa (Java / Bedrock). Java bhī darśaka mōḍa pradāna karatā hai. takanīkī māna aura ādēśa Minecraft kē apēkṣita rūpa kō banā'ē rakhatē haiṁ.
 
-sarvara vikalpa sē, Minecraft niyantraṇa kēndra khōlēṁ. isakē sēṭiṅgsa pr̥ṣṭha mēṁ sarvara kī sampādana yōgya kŏnfigarēśana fā'ilēṁ sūcībad'dha haiṁ. sampādita fā'ila pāṭha sampādana pradāna karatā hai; sanracita sampādaka maujūdā prārūpa-jāgarūka sampādaka pradāna karatā hai. sarvara banda hōnē kē daurāna dōnōṁ parivartanōṁ kō sahējēṁ. jñāta server.properties māna jaisē pōrṭa, khilāṛī sīmā, duniyā, bīja, mōḍa aura kamāṇḍa-cainala sēṭiṅgsa bhī Synix kē sahējē ga'ē praviṣṭi kō apaḍēṭa karatē haiṁ. vijñāpanita nāma/MOTD sthānīya praviṣṭi nāma sē alaga hai. ajñāta mōḍa sēṭiṅgsa apanī fā'ilōṁ mēṁ rahatē haiṁ.
+ruka jā'ō → sēṭiṅgsa aura fā'ilēṁ → cayanita fā'ila sampādita karēṁ / sanracita sampādaka. server.properties aura mŏḍa / plaga'ina vin'yāsa fā'ilōṁ kō sampādita karēṁ. Synix dvārā upayōga ki'ē jānē vālē mānōṁ kō server.properties sahējē jānē para siṅkranā'iza kiyā jātā hai. vijñāpanita nāma / MOTD isa praviṣṭi kē sthānīya nāma sē alaga hai. riphrēśa rukatē samaya bāharī kŏnfiga sampādana kō punaḥ lōḍa karatā hai.
 
 Synix praviṣṭi kō sampādita karanē yā isē ārambha karanē sē pahalē ina sēṭiṅgsa kō phira sē paṛhatā hai, aura jaba riphrēśa kā upayōga rōkatē samaya kiyā jātā hai. yadi kō'ī bāharī sampādana amān'ya hai yā kisī an'ya praviṣṭi kē sātha saṅgharṣa karatā hai, tō sarvara kō bāra-bāra śurū karanē kē bajāya nāmita samasyā kō ṭhīka karēṁ. sampādaka kisī fā'ila kō khōlanē kē bāda sē badalakara ōvararā'iṭa karanē sē inakāra karatā hai; na'ī sāmagrī kō lōḍa karanē kē li'ē isē phira sē khōlēṁ.
 
 sarvara ranaṭā'ima badalanā
-sanskaraṇa yā lōḍara badalanē sē pahalē sarvara kā pūrā baika'apa rakhēṁ. sēṭa'apa mēṁ nayā ranaṭā'ima cunēṁ, samīkṣā ki'ē ga'ē praviṣṭi kō sahējēṁ, phira Minecraft niyantraṇa kēndra mēṁ ranaṭā'ima lāgū karēṁ kā cayana karēṁ. Synix ādhikārika ranaṭā'ima kō alaga sē taiyāra karatā hai, server.properties aura viśva fōlḍarōṁ kō sanrakṣita karatā hai, aura pratisthāpita ranaṭā'ima fā'ilōṁ kō rikŏrḍa karatā hai. yaha sarvara kō svacālita rūpa sē prārambha nahīṁ karatā hai. prārambha taba avarud'dha hōtā hai jaba rikŏrḍa ki'ē ga'ē ranaṭā'ima aura cayanita prōfā'ila asahamata hōtē haiṁ.
+sanskaraṇa yā lōḍara badalanē sē pahalē sarvara kā pūrā baika'apa rakhēṁ. sarvara sēṭa'apa → Server &amp; version → Save changes → avalōkana → Install / update. Synix ādhikārika ranaṭā'ima kō alaga sē taiyāra karatā hai, server.properties aura viśva fōlḍarōṁ kō sanrakṣita karatā hai, aura pratisthāpita ranaṭā'ima fā'ilōṁ kō rikŏrḍa karatā hai. yaha sarvara kō svacālita rūpa sē prārambha nahīṁ karatā hai. prārambha taba avarud'dha hōtā hai jaba rikŏrḍa ki'ē ga'ē ranaṭā'ima aura cayanita prōfā'ila asahamata hōtē haiṁ.
 
 sarvara śurū hōnē kē bāda ki'ē ga'ē viśva parivartanōṁ kō rōlabaika nahīṁ karatā hai. kabhī bhī yaha mata mānō ki ēka na'ī Minecraft yā alaga-alaga mŏḍa kē sātha khōlī ga'ī duniyā kō purānē ranaṭā'ima dvārā surakṣita rūpa sē lōḍa kiyā jā sakatā hai; isakē bajāya milāna pūrṇa backup punarprāpta karēṁ.
 
@@ -12106,19 +12106,19 @@ yadi samasyā banī rahatī hai, tō āgē kō'ī sambandhita badalāva karanē 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>samarpita sarvara GameUserSettings.ini banātā hai. Synix usa utpanna fā'ila kō sanrakṣita karatā hai aura lŏnca vikalpōṁ kē mādhyama sē pradāna kī ga'ī sarvara sēṭiṅgsa kā prabandhana karatā hai.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>isa sarvara sanskaraṇa kē li'ē ēka saṅgata Metamod:Source aura SourceMod bilḍa kī āvaśyakatā hōtī hai. saṅkalita .smx plaga'insa fortressforever/addons/sourcemod/plugins mēṁ jātē haiṁ; sātha mēṁ anuvāda, gēmēḍāṭā aura ēksaṭēnśana apanē pralēkhita fōlḍarōṁ kō banā'ē rakhatē haiṁ.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>kanēkṭiviṭī ṭēsṭa aura plēyara kī ginatī</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>ēka sarvara MODPACK sthāpita yā adyatana
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>ēka sarvara MODPACK sthāpita yā adyatana
 1. ēka pūrṇa sarvara baika'apa aura sarvara kō rōkanē. sāmān'ya Windows anumatiyōṁ kē sātha Synix kā upayōga karēṁ.
-2. pahalē paika kā saṭīka Minecraft sanskaraṇa, lōḍara aura lōḍara bilḍa sēṭa karēṁ aura lāgū karēṁ.
-3. Minecraft niyantraṇa kēndra → mŏḍa aura plaga'insa mēṁ, āyāta sarvara paika cunēṁ. Modrinth .mrpack yā ēka pūrṇa sarvara ZIP kā cayana karēṁ jisamēṁ vāstavika mŏḍa/plaga'insa aura kŏnfigarēśana fā'ilēṁ haiṁ.
+2. pahalē paika kā saṭīka Minecraft sanskaraṇa, lōḍara aura lōḍara bilḍa sēṭa karēṁ aura lāgū karēṁ. sarvara sēṭa'apa → Server &amp; version → Save changes → avalōkana → Install / update
+3. Minecraft niyantraṇa kēndra → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. vaikalpika sarvara mōḍa kō chōṛa diyā jātā hai jaba taka ki vaikalpika sarvara mōḍa śāmila karēṁ cayanita nahīṁ kiyā jātā hai. kēvala klā'iṇṭa kē li'ē Modrinth praviṣṭiyām̐ aura klā'iṇṭa ōvararā'iḍsa āyāta nahīṁ ki'ē jātē haiṁ.
 5. skaina kē pariṇāma, mēṭāḍēṭā jān̄ca, chōṛa dī ga'ī sāmagrī aura pratyēka fā'ila kō jōṛā, pratisthāpita yā haṭāyā jānā cāhi'ē. kēvala yadi srōta aura parivartana upayukta haiṁ tō puṣṭi karēṁ.
 6. sthāpanā kē bāda main'yu'ala rūpa sē śurū karēṁ, kansōla kō paṛhēṁ, aura ēka mēla khānē vālē klā'iṇṭa kanēkśana kā parīkṣaṇa karēṁ.
 
-āyātaka paika mēṁ āpūrti kī ga'ī lŏnca skripṭa calātā nahīṁ hai, duniyā'ōṁ kō pratisthāpita nahīṁ karatā hai, yā rūṭa server.properties kō ōvararā'iṭa nahīṁ karatā hai. lēkhaka kā pūrā sarvara paika ḍā'unalōḍa karēṁ yadi CurseForge klā'iṇṭa niryāta mēṁ kēvala ēka ḍā'unalōḍa mainiphēsṭa hōtā hai. nijī ḍā'unalōḍa, asamarthita hōsṭa yā asamarthita lōḍara kō lēkhaka dvārā samarthita sarvara fā'ilōṁ kī āvaśyakatā hōtī hai; Synix pradātā pratibandhōṁ kō bāyapāsa nahīṁ karatā hai.
+āyātaka paika mēṁ āpūrti kī ga'ī lŏnca skripṭa calātā nahīṁ hai, duniyā'ōṁ kō pratisthāpita nahīṁ karatā hai, yā rūṭa server.properties kō ōvararā'iṭa nahīṁ karatā hai. lēkhaka kā pūrā sarvara paika ḍā'unalōḍa karēṁ yadi CurseForge klā'iṇṭa niryāta mēṁ kēvala ēka ḍā'unalōḍa mainiphēsṭa hōtā hai. nijī ḍā'unalōḍa, asamarthita hōsṭa yā asamarthita lōḍara kō lēkhaka dvārā samarthita sarvara fā'ilōṁ kī āvaśyakatā hōtī hai; Synix pradātā pratibandhōṁ kō bāyapāsa nahīṁ karatā hai.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth ḍā'unalōḍa haiśa-cēka kara rahē haiṁ. samarthita JAR mēṭāḍēṭā kō lōḍara, kēvala klā'iṇṭa sāmagrī, ḍuplikēṭa ā'īḍī aura JAR calā'ē binā ghōṣita nirbharatā kē li'ē nirīkṣaṇa kiyā jātā hai. ajñāta mēṭāḍēṭā aura jaṭila sanskaraṇa rēn̄ja kō samīkṣā kī āvaśyakatā hōtī hai. ēka sāpha skaina yā pahacānē ga'ē saṅgharṣōṁ kī kamī kisī mŏḍa kī surakṣā yā saṅgatatā kī gāraṇṭī nahīṁ dētī hai. gāyaba nirbharatā'ēṁ cupacāpa ḍā'unalōḍa nahīṁ kī jātī haiṁ.
 
-usī nāmita paika kō phira sē āyāta karanē sē usakē pahalē prabandhita JAR haṭā'ē jā sakatē haiṁ jō aba maujūda nahīṁ haiṁ, lēkina kēvala jaba vē fā'ilēṁ abhī bhī unakē rikŏrḍa ki'ē ga'ē haiśa sē mēla khātī haiṁ. aniyantrita jē'ē'āra aura viśva fā'ilōṁ kō haṭāyā nahīṁ jātā hai. na'ē paika dvārā āpūrti kī ga'ī kŏnfigarēśana phā'ilēṁ purānī fā'ilōṁ kī jagaha lē sakatī haiṁ; puṣṭi karanē sē pahalē pūrvāvalōkana unhēṁ dikhātā hai. usa paika kō apaḍēṭa karatē samaya usī sarvara-ZIP fā'ila nāma kō banā'ē rakhēṁ tāki isē ēka hī paika kē rūpa mēṁ pahacānā jā'ē.
+atirikta ā'īḍī  ·  1.0 → 1.1  ·  haṭānā mod-1.0.jar  ·  jōṛēṁ mod-1.1.jar  ·  punarprāpti mēṁ parivartana → parivartana kō radda/bahāla karēṁ
 
 viśva prabandhana
 mān'yatā prāpta duniyā'ōṁ kō sūcībad'dha karanē kē li'ē viśva kā upayōga karēṁ. āyāta viśva zipa ēka milāna-sanskaraṇa duniyā kō ēka na'ē nāmita fōlḍara mēṁ kŏpī; yaha ēka maujūdā duniyā kō ōvararā'iṭa nahīṁ karatā hai yā Java aura Bedrock kē bīca parivartita nahīṁ karatā hai. sthāpita duniyā kā cayana karēṁ aura duniyā kō sakriya karēṁ stara nāma aura Synix kī duniyā sēṭiṅga kō ēka sātha badalanē kē li'ē. agalī śuru'āta cayanita duniyā kō lōḍa karatī hai. bīja kō badalanā na'ī duniyā kī pīṛhī kō prabhāvita karatā hai, maujūdā ilākē kō nahīṁ.
@@ -12216,13 +12216,12 @@ vaikalpika RCON yā praśāsana kē anta bindu'ōṁ kō sthānīya rakhēṁ, j
 
 3. ādhikārika pralēkhanaḥ https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>isa sarvara sanskaraṇa kē li'ē ēka saṅgata Metamod:Source aura SourceMod bilḍa kī āvaśyakatā hōtī hai. saṅkalita .smx plaga'insa kī āyu kī tulanā/addons/sourcemod/plugins mēṁ hōtī hai; sātha mēṁ anuvāda, gēmēḍāṭā aura ēksaṭēnśana apanē pralēkhita fōlḍarōṁ kō banā'ē rakhatē haiṁ.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX kaṇṭrōla painala  ?? sīmita svāmitva srōta upalabdha lā'isēnsa
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX kaṇṭrōla painala  ?? sīmita svāmitva srōta upalabdha lā'isēnsa
 
-lā'isēnsa sanśōdhana 1.4 ?? navambara 11, 2026
+lā'isēnsa sanśōdhana 1.5 — 2026-12-21
 
 yaha lā'isēnsa sanśōdhana hai, Synix aipa sanskaraṇa nahīṁ.
 kŏpīrā'iṭa © 2026 jēsana ṭarnara. sabhī adhikāra surakṣita haiṁ.
-amērikā kŏpīrā'iṭa rajisṭrēśana āvēdanaḥ pratyāśita
 
 yaha lā'isēnsa Synix kaṇṭrōla painala sŏfṭavēyara para lāgū hōtā hai, jisamēṁ isakā sōrsa kōḍa, saṅkalita bā'inarī, yūjara iṇṭaraphēsa, pralēkhana, kalākr̥ti, lōgō aura an'ya śāmila sāmagrī (sāmūhika rūpa sē,  ?? sŏfṭavēyara ??) śāmila haiṁ.
 
@@ -12573,14 +12572,14 @@ brā'uza kaiṭalŏga pradātā vēbasā'iṭa khōlatā hai. yaha nirbharatā'�
 pradātā dvārā prabandhita ā'īḍī kē li'ē, Remove Selected usa ā'īḍī kō Synix kē samarthita kŏnfigarēśana sē haṭā dētā hai; yaha ēka sthānīya paikēja rōlabaika nahīṁ hai. Synix rikŏrḍa parivartanōṁ yaha pradarśana karatā hai, hara mainu'ala sampādana nahīṁ. svatantra pūrṇa-sarvara baika'apa rakhēṁḥ ēka mŏḍa kō haṭānē sē duniyā analōḍa karanē yōgya hō sakatī hai yā mŏḍa kē svāmitva vālī sāmagrī kō haṭāyā jā sakatā hai.
 
 ēka khālī tālikā kā artha hai ki kō'ī samarthita aiḍa-ŏna cayanita sthāpanā kṣētra aura khōja sē mēla nahīṁ khātā hai. ḍiska para sabhī fā'ilōṁ kī khōja kī ga'ī thī, yaha mānanē sē pahalē prōfā'ila, fōlḍara aura phrēmavarka kō sāfa karēṁ.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>ēka praviṣṭi banānē sē pahalē Synix kō kisī gēma kē bārē mēṁ kyā patā hai, yaha jān̄canē kē li'ē Add Server → Game Support Catalogue khōlēṁ. kaiṭalŏga mēṁ āpakē insṭŏla ki'ē ga'ē ēplikēśana kē sātha śāmila paribhāṣā'ōṁ kā upayōga kiyā jātā hai.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>ēka praviṣṭi banānē sē pahalē Synix kō kisī gēma kē bārē mēṁ kyā patā hai, yaha jān̄canē kē li'ē Add Server → Game Support Catalogue khōlēṁ. kaiṭalŏga mēṁ āpakē insṭŏla ki'ē ga'ē ēplikēśana kē sātha śāmila paribhāṣā'ōṁ kā upayōga kiyā jātā hai.
 
 1. khēla kā nāma khōjēṁ.
 2. sūcī kō saṅkucita karanē kē li'ē kŏnfigarēśana, plēyara-ḍēṭā, krŏsaplē, saṅgatatā yā satyāpana filṭara kā upayōga karēṁ.
 3. khēla kā cayana karēṁ aura usakē vivaraṇa khōlēṁ, yā usakī paṅkti para ḍabala klika karēṁ.
 4. samarthita sēṭa'apa, sarvara-prōgrāma, pūrva śarta aura satyāpana jānakārī paṛhēṁ.
 
-yadi khēla apratyāśita rūpa sē anupasthita hai tō filṭara kō sāpha karēṁ. Minecraft kē Java aura Bedrock vikalpa dō ādāna-pradāna karanē yōgya mŏḍa sisṭama kē bajāya isakē sēṭa'apa varkaflō kā his'sā haiṁ.
+spaṣṭa filṭara    •    Java / Bedrock → sarvara ḍaiśabōrḍa → Minecraft
 
 kṣamatā'ōṁ kō dhyāna sē paṛhēṁ
 ēka prōfā'ila prabandhita kŏnfigarēśana, nirdēśita sēṭa'apa, lŏnca sēṭiṅgsa yā sīmita/mūla samarthana pradāna kara sakatā hai. ēka sūcībad'dha niṣpādita yā Steam AppID mēṁ sthāpanā kē kāmakāja kā varṇana kiyā gayā hai; yaha hara gēma rilīza kō pramāṇita nahīṁ karatā hai.
@@ -13012,17 +13011,17 @@ jaba taka āpa punarsthāpita sarvara aura klā'iṇṭa kanēkśana kā parīk�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>paridr̥śya</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>saṅgata saṅkalita mods Mods/UserCode mēṁ jātē haiṁ. Eco kē API sanskaraṇa sē mēla khā'ēṁ aura āvaśyaka sahāyaka sampatti kō banā'ē rakhēṁ.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>sarvara ŏparēśana vartamāna mēṁ cala rahā hai</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>āyāta maujūdā sarvara ēka samarthita sthāpanā kō pan̄jīkr̥ta karatā hai jō pahalē sē hī ḍiska para hai. yaha ēka punarsthāpanā nahīṁ hai aura ēka pūrṇa Synix sthānāntaraṇa paikēja āyāta karanē sē alaga hai.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>āyāta maujūdā sarvara ēka samarthita sthāpanā kō pan̄jīkr̥ta karatā hai jō pahalē sē hī ḍiska para hai. yaha ēka punarsthāpanā nahīṁ hai aura ēka pūrṇa Synix sthānāntaraṇa paikēja āyāta karanē sē alaga hai.
 
 isasē pahalē ki āpa āyāta karēṁ
 sthāpanā fōlḍara kē bāhara kisī bhī sahējanē sahita ēka alaga baika'apa banā'ēṁ. sarvara kō rōkēṁ aura ēka an'ya prabandhaka yā śēḍyūlara kō akṣama karēṁ jō isē śurū kara sakatā hai jabaki Synix isē prabandhita kara rahā hai.
 
 sthāpanā kō pan̄jīkr̥ta karēṁ
-1. sarvara jōṛanā → maujūdā sarvara āyāta karanā cunēṁ.
+1. Minecraft → Import server    •    an'ya — sarvara jōṛanā → maujūdā sarvara āyāta karanā cunēṁ.
 2. vāstavika sarvara sthāpanā fōlḍara kā cayana karēṁ, ēka śŏrṭakaṭa, zipa fā'ila yā gēma klā'iṇṭa fōlḍara nahīṁ.
 3. Synix yaha nirīkṣaṇa karanē dō, phira patā calā khēla, sanskaraṇa, niṣpādita, aura sēṭiṅgsa kī puṣṭi karēṁ.
 4. praviṣṭi kō ēka advitīya nāma dēṁ aura kisī bhī anupalabdha mānōṁ kō pūrā karēṁ.
-5. āyāta kō samāpta karēṁ, kŏnfigara khōlēṁ, aura isakē patha aura pōrṭa kī samīkṣā karēṁ.
+5. Minecraft → sarvara sēṭa'apa → World &amp; network (bandaragāha)    •    an'ya — āyāta kō samāpta karēṁ, kŏnfigara khōlēṁ, aura isakē patha aura pōrṭa kī samīkṣā karēṁ.
 6. tatparatā calā'ēm̐, phira ēka niyantrita prārambha karēṁ. jān̄cēṁ ki kyā icchita duniyā aura vin'yāsa lōḍa kiyā gayā thā.
 
 mahatvapūrṇa parivartana
@@ -13733,7 +13732,7 @@ Satisfactory kē lā'iva API vikalpa isakē niyantraṇa kēndra mēṁ ātē ha
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>khēla kē -mods tarka kē sātha ādēśita CurseForge pariyōjanā ā'īḍī kā upayōga karēṁ. kuka ki'ē ga'ē WindowsServer paikēja aura pradātā kī pahacāna mēla hōnī cāhi'ē; kēvala .uplugin fōlḍara kō kŏpī karanē sē pradātā dvārā prabandhita mŏḍa pan̄jīkr̥ta nahīṁ hōtā hai.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>āvaśyaka sēṭa'apa caraṇōṁ kī samīkṣā karanē kē bāda hī āgē baṛhēṁ.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>taiyāra</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>ēka maujūdā sarvara kē li'ē kŏnfigara cunēṁ, yā sēṭa'apa viṇḍō kā upayōga ēka banātē samaya karēṁ. kēvala una kṣētrōṁ kō badalēṁ jō āpakē khēla para lāgū hōtē haiṁ.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → sarvara sēṭa'apa    •    an'ya — ēka maujūdā sarvara kē li'ē kŏnfigara cunēṁ, yā sēṭa'apa viṇḍō kā upayōga ēka banātē samaya karēṁ. kēvala una kṣētrōṁ kō badalēṁ jō āpakē khēla para lāgū hōtē haiṁ.
 
 ārambhika aura unnata mōḍa
 śuru'ātī mōḍa sāmān'ya sēṭiṅgsa aura anuśansita lŏnca kamāṇḍa para jōra dētā hai. unnata mōḍa atirikta takanīkī niyantraṇōṁ kā khulāsā karatā hai, jisamēṁ samarthita RCON aura kaccē lŏnca vikalpa śāmila haiṁ. mōḍa svica karanē sē sahējē ga'ē māna miṭatē nahīṁ haiṁ. Discord sūcanā'ēṁ dōnōṁ mōḍa mēṁ upalabdha haiṁ.

@@ -1,15 +1,7 @@
-﻿// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+﻿// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using System.Diagnostics;
 using System.Text.Json.Serialization;
@@ -148,7 +140,9 @@ public class GameDefinition
 	[JsonIgnore]
 	public string[] RequiredLaunchFiles { get; init; } = [];
 	// These files come from a shared Steam depot, not a manual export from the client.
-	internal bool RequiresSharedSteamContent => DefinitionId == "blade-symphony";
+	// Darkest Hour is a mod for the Windows Red Orchestra dedicated server.
+	internal string? BaseServerAppId => DefinitionId == "darkest-hour-europe-44-45" ? "223240" : null;
+	internal bool RequiresSharedSteamContent => DefinitionId == "blade-symphony" || BaseServerAppId != null;
 	internal bool RequiresManualLaunchFiles => RequiredLaunchFiles.Length > 0 && !RequiresSharedSteamContent;
 	[JsonIgnore]
 	public string[] OptionalLaunchFiles { get; init; } = [];

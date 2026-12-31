@@ -38,7 +38,12 @@
   <data name="Completed" xml:space="preserve"><value>{0} finished. Server status is shown above.</value></data>
   <data name="Cancelled" xml:space="preserve"><value>Action cancelled.</value></data>
   <data name="Working" xml:space="preserve"><value>{0} in progress…</value></data>
-  <data name="OpenFailed" xml:space="preserve"><value>Hologram mode could not open. Try the dark compact background in Settings.</value></data>
+  <data name="OpenFailed" xml:space="preserve"><value>Hologram mode could not open. Check that the complete plug-in folder matches this Synix build, then restart Synix.</value></data>
+  <data name="InstallPlugin" xml:space="preserve"><value>Add the optional 3D view from synix.info. Close Settings after installation to use the diamond button or Ctrl+Shift+H.</value></data>
+  <data name="InstallButton" xml:space="preserve"><value>Install Hologram</value></data>
+  <data name="Installing" xml:space="preserve"><value>Installing…</value></data>
+  <data name="NotPublished" xml:space="preserve"><value>The Hologram plug-in for this build is not available on synix.info yet. Please try again later.</value></data>
+  <data name="InstallFailed" xml:space="preserve"><value>Synix could not download or verify the Hologram plug-in from synix.info. Check your connection and try again.</value></data>
   <data name="SettingsDescription" xml:space="preserve"><value>Use the Hologram mode button in the title bar for a compact server view. Restore panel returns to this dashboard.</value></data>
   <data name="AlwaysOnTop" xml:space="preserve"><value>Keep hologram above other windows</value></data>
   <data name="ReducedMotion" xml:space="preserve"><value>Reduce motion</value></data>
@@ -46,4 +51,11 @@
   <data name="BackgroundHelp" xml:space="preserve"><value>Use the dark background if transparent rendering causes problems. Background changes apply the next time you open Hologram mode.</value></data>
   <data name="ResetPosition" xml:space="preserve"><value>Reset hologram position</value></data>
   <data name="Drag" xml:space="preserve"><value>Drag to move the hologram</value></data>
+  <data name="RemoveButton" xml:space="preserve"><value>Remove Hologram</value></data>
+  <data name="ConfirmRemoval" xml:space="preserve"><value>Remove all installed versions of Hologram from this PC for your account? Your servers and preferences will stay in place. If the plug-in is in use, Synix will finish removing it the next time you open the app.</value></data>
+  <data name="RemovalPending" xml:space="preserve"><value>Hologram is disabled. Close and reopen Synix to finish removing files that are still in use.</value></data>
+  <data name="RetryRemoval" xml:space="preserve"><value>Retry removal</value></data>
+  <data name="PluginFolderUnavailable" xml:space="preserve"><value>Synix cannot safely access the Hologram folder. Check its location and permissions.</value></data>
+  <data name="RemovalFailed" xml:space="preserve"><value>Synix could not finish removing Hologram. Close any apps using its files and check the plug-in folder for unexpected files or links before retrying.</value></data>
+  <data name="OtherBuild" xml:space="preserve"><value>A previous or incomplete Hologram installation is on this PC. You can remove it or install the version for this build.</value></data>
 </root>

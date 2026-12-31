@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="WrongInterface" xml:space="preserve"><value>The plug-in does not implement its expected interface.</value></data>
+  <data name="InvalidId" xml:space="preserve"><value>Invalid plug-in ID.</value></data>
+  <data name="MissingManifest" xml:space="preserve"><value>Missing plug-in file list.</value></data>
+  <data name="InvalidDigest" xml:space="preserve"><value>Invalid package digest.</value></data>
+  <data name="InvalidFileName" xml:space="preserve"><value>Invalid plug-in filename.</value></data>
+  <data name="EmptyManifest" xml:space="preserve"><value>Empty plug-in file list.</value></data>
+  <data name="InvalidResponse" xml:space="preserve"><value>Invalid plug-in response.</value></data>
+  <data name="DownloadTooLarge" xml:space="preserve"><value>Plug-in package too large.</value></data>
+  <data name="WrongBuild" xml:space="preserve"><value>The plug-in package did not match this build.</value></data>
+  <data name="UnexpectedCount" xml:space="preserve"><value>Unexpected plug-in file count.</value></data>
+  <data name="MissingFile" xml:space="preserve"><value>Missing plug-in file: {0}</value></data>
+  <data name="PackageTooLarge" xml:space="preserve"><value>Plug-in contents too large.</value></data>
+  <data name="SizeMismatch" xml:space="preserve"><value>Unexpected plug-in file size.</value></data>
+  <data name="LocalDirectoryRequired" xml:space="preserve"><value>Plug-ins require a local directory.</value></data>
+  <data name="LinksForbidden" xml:space="preserve"><value>Plug-in links and junctions are not allowed.</value></data>
+  <data name="InvalidPath" xml:space="preserve"><value>Invalid plug-in path.</value></data>
+  <data name="UnexpectedEntry" xml:space="preserve"><value>Unexpected file or link in plug-in directory.</value></data>
+  <data name="IncompatibleFile" xml:space="preserve"><value>Incompatible plug-in file: {0}</value></data>
+  <data name="CannotLock" xml:space="preserve"><value>Cannot lock the plug-in directory.</value></data>
+  <data name="InvalidProbe" xml:space="preserve"><value>Invalid probe ID.</value></data>
+  <data name="RemovalPending" xml:space="preserve"><value>The plug-in is pending removal.</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>The plug-in is unavailable.</value></data>
+</root>

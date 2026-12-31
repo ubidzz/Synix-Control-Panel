@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Mods" xml:space="preserve"><value>Minecraft mods</value></data>
+  <data name="Plugins" xml:space="preserve"><value>Minecraft plugins</value></data>
+  <data name="ManagerGuide" xml:space="preserve"><value>Choose files from your PC or find compatible downloads on Modrinth. Review the changes before installing.</value></data>
+  <data name="DropMods" xml:space="preserve"><value>Drop mod JARs, a folder, a ZIP or a Modrinth pack here</value></data>
+  <data name="DropPlugins" xml:space="preserve"><value>Drop plugin JARs, a folder or a plugin ZIP here</value></data>
+  <data name="DropInfo" xml:space="preserve"><value>Synix checks for {0} on Minecraft {1} and puts compatible JARs in {2}. You can undo an import after installation.</value></data>
+  <data name="NeedRuntime" xml:space="preserve"><value>Open Setup in the Minecraft panel, choose a compatible loader, then select Install / update.</value></data>
+  <data name="NoJars" xml:space="preserve"><value>This server type does not support Java mods or plugins.</value></data>
+  <data name="ChooseFile" xml:space="preserve"><value>Choose files…</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Choose folder…</value></data>
+  <data name="FolderInfo" xml:space="preserve"><value>Choose the folder containing your JAR files, or a server folder with a {0} subfolder. Only JARs are imported.</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse Modrinth</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Download" xml:space="preserve"><value>Download for review</value></data>
+  <data name="Select" xml:space="preserve"><value>Choose add-ons for {0} {1}</value></data>
+  <data name="Filter" xml:space="preserve"><value>Minecraft add-ons (*.jar;*.zip;*.mrpack)|*.jar;*.zip;*.mrpack|Java archives (*.jar)|*.jar|Server packs (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
+  <data name="Search" xml:space="preserve"><value>Search</value></data>
+  <data name="Prompt" xml:space="preserve"><value>Search by name or keyword</value></data>
+  <data name="SearchInfo" xml:space="preserve"><value>Browse shows projects for your Minecraft version and loader. Search sends your keywords to Modrinth.</value></data>
+  <data name="Downloading" xml:space="preserve"><value>Preparing files for review…</value></data>
+  <data name="Working" xml:space="preserve"><value>Looking up compatible releases…</value></data>
+  <data name="Retry" xml:space="preserve"><value>Could not load Modrinth. Try again or choose files from your PC.</value></data>
+  <data name="NoResults" xml:space="preserve"><value>No results for this server. Try a different search.</value></data>
+  <data name="NoBuild" xml:space="preserve"><value>No compatible download found for this version. Choose another result.</value></data>
+  <data name="Project" xml:space="preserve"><value>Project</value></data>
+  <data name="Author" xml:space="preserve"><value>Author</value></data>
+  <data name="Description" xml:space="preserve"><value>Description</value></data>
+  <data name="Previous" xml:space="preserve"><value>Previous</value></data>
+  <data name="Next" xml:space="preserve"><value>Next</value></data>
+  <data name="Page" xml:space="preserve"><value>Page {0}</value></data>
+  <data name="IncludeRequired" xml:space="preserve"><value>Include required dependencies from Modrinth</value></data>
+  <data name="Pick" xml:space="preserve"><value>Select a project to see its compatible versions.</value></data>
+  <data name="Release" xml:space="preserve"><value>Version</value></data>
+  <data name="ReviewInfo" xml:space="preserve"><value>Synix verifies each download and shows all file changes before installation. Mods and plugins can run code when the server starts. Use sources you trust.</value></data>
+  <data name="CatalogNotice" xml:space="preserve"><value>Download {0} from Modrinth for review? {1} Synix will verify the downloads and show the proposed changes. Only install code from sources you trust.</value></data>
+  <data name="AlsoRequired" xml:space="preserve"><value>Required dependencies will also be downloaded for review.</value></data>
+  <data name="OnlySelected" xml:space="preserve"><value>Only this file will be downloaded.</value></data>
+  <data name="Files" xml:space="preserve"><value>{0}   •   {1:N2} MB   •   Required dependencies: {2}</value></data>
+  <data name="ImportDone" xml:space="preserve"><value>Installed. Start the server to load your changes.</value></data>
+  <data name="Undo" xml:space="preserve"><value>Undo last import</value></data>
+  <data name="Undone" xml:space="preserve"><value>Import undone. Your previous files were restored.</value></data>
+  <data name="Checking" xml:space="preserve"><value>Checking files…</value></data>
+  <data name="Apply" xml:space="preserve"><value>Applying reviewed changes…</value></data>
+  <data name="Count" xml:space="preserve"><value>{0} installed   ·   {1} shown</value></data>
+  <data name="Destination" xml:space="preserve"><value>DESTINATION</value></data>
+  <data name="ReadOnly" xml:space="preserve"><value>Browse installed files. Stop the server before installing or undoing changes.</value></data>
+  <data name="Empty" xml:space="preserve"><value>No add-ons installed. Choose files, choose a folder or browse Modrinth to get started.</value></data>
+  <data name="CreateTitle" xml:space="preserve"><value>Minecraft server</value></data>
+  <data name="DashboardButton" xml:space="preserve"><value>Minecraft</value></data>
+  <data name="OpenPanel" xml:space="preserve"><value>Minecraft panel</value></data>
+  <data name="ChooseTitle" xml:space="preserve"><value>Choose your server software</value></data>
+  <data name="ChooseGuide" xml:space="preserve"><value>Next, select the Minecraft version and a compatible build for your server.</value></data>
+  <data name="BedrockType" xml:space="preserve"><value>BEDROCK EDITION</value></data>
+  <data name="PluginType" xml:space="preserve"><value>JAVA   /   PLUGINS</value></data>
+  <data name="JavaType" xml:space="preserve"><value>JAVA EDITION</value></data>
+  <data name="ModType" xml:space="preserve"><value>JAVA   /   MODS</value></data>
+  <data name="WhyVanilla" xml:space="preserve"><value>The original Java experience. Supports world data packs.</value></data>
+  <data name="WhyFabric" xml:space="preserve"><value>Lightweight mod loader for custom gameplay and performance mods.</value></data>
+  <data name="WhyQuilt" xml:space="preserve"><value>For Quilt mods and compatible Fabric projects.</value></data>
+  <data name="WhyForge" xml:space="preserve"><value>A broad selection of mods and established modpacks.</value></data>
+  <data name="WhyNeoForge" xml:space="preserve"><value>For modern NeoForge mods and modpacks.</value></data>
+  <data name="WhyPaper" xml:space="preserve"><value>A versatile plugin server for communities and minigames.</value></data>
+  <data name="WhyPurpur" xml:space="preserve"><value>Paper plugins with more built-in gameplay settings.</value></data>
+  <data name="WhyFolia" xml:space="preserve"><value>Parallel regions for larger worlds. Requires Folia-ready plugins.</value></data>
+  <data name="WhyBedrock" xml:space="preserve"><value>For Bedrock players on mobile, Windows and supported devices.</value></data>
+  <data name="SectionOverview" xml:space="preserve"><value>SERVER</value></data>
+  <data name="SectionSettings" xml:space="preserve"><value>MANAGE</value></data>
+  <data name="SectionBackups" xml:space="preserve"><value>OPERATIONS</value></data>
+  <data name="Online" xml:space="preserve"><value>Players online</value></data>
+  <data name="Listening" xml:space="preserve"><value>Server port</value></data>
+  <data name="Memory" xml:space="preserve"><value>RAM limit</value></data>
+  <data name="Uptime" xml:space="preserve"><value>Uptime</value></data>
+  <data name="Software" xml:space="preserve"><value>Server software</value></data>
+  <data name="ApplyBuild" xml:space="preserve"><value>Install / update</value></data>
+  <data name="OpenLibrary" xml:space="preserve"><value>Add content</value></data>
+  <data name="Library" xml:space="preserve"><value>Content library</value></data>
+  <data name="JavaInfo" xml:space="preserve"><value>{0}{1}   ·   Java {3}&#10;Select a Minecraft version in setup, then apply the build here.</value></data>
+  <data name="BedrockInfo" xml:space="preserve"><value>Bedrock {2}&#10;Choose your server settings and install the dedicated server.</value></data>
+  <data name="BedrockGuide" xml:space="preserve"><value>Import behavior and resource packs for the active Bedrock world.</value></data>
+  <data name="VanillaGuide" xml:space="preserve"><value>Add world data packs, resource packs and player shaders. Mods and plugins need a different server type.</value></data>
+  <data name="ModGuide" xml:space="preserve"><value>Browse {0} mods and modpacks or import your own files. Add data packs, textures and shaders.</value></data>
+  <data name="PluginGuide" xml:space="preserve"><value>Find {0} plugins, import JARs or add world data packs. Manage player resources and shaders.</value></data>
+  <data name="SetupGuide" xml:space="preserve"><value>Back up the server before changing versions or adding content. Review file changes in Recovery.</value></data>
+  <data name="RunningGuide" xml:space="preserve"><value>Stop the server before changing software or installing server content. You can install player packs while it runs.</value></data>
+  <data name="PackReview" xml:space="preserve"><value>Check the selected version and its requirements. Review the files before installing. Only use packs from sources you trust.</value></data>
+  <data name="Modpack" xml:space="preserve"><value>Modpacks</value></data>
+  <data name="Shader" xml:space="preserve"><value>Shaders</value></data>
+  <data name="Resource" xml:space="preserve"><value>Resource packs</value></data>
+  <data name="Data" xml:space="preserve"><value>Data packs</value></data>
+  <data name="Bedrock" xml:space="preserve"><value>Bedrock add-ons</value></data>
+  <data name="FindContent" xml:space="preserve"><value>Search installed files, IDs or versions</value></data>
+  <data name="Manage" xml:space="preserve"><value>Manage add-ons</value></data>
+  <data name="Check" xml:space="preserve"><value>Check versions</value></data>
+  <data name="Enable" xml:space="preserve"><value>Enable</value></data>
+  <data name="Disable" xml:space="preserve"><value>Disable</value></data>
+  <data name="Registered" xml:space="preserve"><value>Registered</value></data>
+  <data name="Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="Installed" xml:space="preserve"><value>Installed</value></data>
+  <data name="GuideMods" xml:space="preserve"><value>Choose {0} mods for Minecraft {1}. Drop JARs, add-on ZIPs or a folder here. Review compatibility before installing into mods/.</value></data>
+  <data name="GuidePlugins" xml:space="preserve"><value>Choose {0} plugins for Minecraft {1}. Drop JARs, add-on ZIPs or a folder here. Review compatibility before installing into plugins/.</value></data>
+  <data name="GuideModpack" xml:space="preserve"><value>Choose a Modrinth pack (.mrpack) or a supported ZIP for {0} {1}. Review the mods and configuration files together. The list shows individual installed mods.</value></data>
+  <data name="GuideData" xml:space="preserve"><value>Add a data pack ZIP to the active world. Check that the pack supports Minecraft {1}. Back up the world before adding packs that change generation.</value></data>
+  <data name="GuideShader" xml:space="preserve"><value>Shaders run on the player’s PC. Choose a ZIP and select your Minecraft profile. Activate the pack in a compatible shader loader such as Iris.</value></data>
+  <data name="GuideResource" xml:space="preserve"><value>Choose a resource pack ZIP to install in your Minecraft profile or offer to players when they join. Sharing requires a direct HTTPS download link.</value></data>
+  <data name="GuideBedrock" xml:space="preserve"><value>Drop a .mcpack, .mcaddon or ZIP here to add behavior and resource packs to your active Bedrock world. Check the pack’s version and dependencies.</value></data>
+  <data name="NoMatches" xml:space="preserve"><value>No files match this search.</value></data>
+  <data name="ClientEmpty" xml:space="preserve"><value>Choose a pack to select your Minecraft profile.</value></data>
+  <data name="LibraryEmpty" xml:space="preserve"><value>No content here yet. Choose a file or drop it onto this list.</value></data>
+  <data name="ToggleInfo" xml:space="preserve"><value>The file will be renamed. You can reverse this change in Recovery. Check dependencies before restarting the server.</value></data>
+  <data name="BedrockFilter" xml:space="preserve"><value>Bedrock packs (*.mcpack;*.mcaddon;*.zip)|*.mcpack;*.mcaddon;*.zip</value></data>
+  <data name="JavaFilter" xml:space="preserve"><value>Minecraft content (*.jar;*.zip;*.mrpack)|*.jar;*.zip;*.mrpack|JAR files (*.jar)|*.jar|ZIP packs (*.zip)|*.zip|Modrinth packs (*.mrpack)|*.mrpack</value></data>
+  <data name="PickClient" xml:space="preserve"><value>Select your .minecraft folder or a launcher profile containing options.txt.</value></data>
+  <data name="TrustPack" xml:space="preserve"><value>Only install trusted content for your Minecraft version. Data and behavior packs can run commands or scripts.</value></data>
+  <data name="RequireUrl" xml:space="preserve"><value>Players must accept this download to join. {0}</value></data>
+  <data name="OfferUrl" xml:space="preserve"><value>Players can choose whether to download this pack. {0}</value></data>
+  <data name="ClientPath" xml:space="preserve"><value>Player profile — {0}. Existing files will be preserved.</value></data>
+  <data name="WorldPath" xml:space="preserve"><value>Active world — {0}</value></data>
+  <data name="MoreRequired" xml:space="preserve"><value>This project lists {0} required dependencies. Check them separately before playing.</value></data>
+  <data name="ShaderDone" xml:space="preserve"><value>Shader installed. Open the shader menu in your Minecraft client to activate it.</value></data>
+  <data name="ResourceDone" xml:space="preserve"><value>Resource pack installed. Activate it under Resource Packs in your Minecraft client.</value></data>
+  <data name="LocalResource" xml:space="preserve"><value>Install for this player</value></data>
+  <data name="LocalDescription" xml:space="preserve"><value>Choose your Minecraft profile on this PC. This only changes the selected player’s files.</value></data>
+  <data name="LocalAction" xml:space="preserve"><value>Choose profile…</value></data>
+  <data name="ServerResource" xml:space="preserve"><value>Offer to players on join</value></data>
+  <data name="StopToShare" xml:space="preserve"><value>Stop the server to change the resource pack offered to players.</value></data>
+  <data name="UrlDescription" xml:space="preserve"><value>Paste a public HTTPS link to this exact ZIP. You host the file. Synix calculates the pack hash from your copy and cannot verify the link.</value></data>
+  <data name="HostedDescription" xml:space="preserve"><value>Players will download this ZIP directly from Modrinth. Synix will save the link and pack hash in server.properties.</value></data>
+  <data name="RequiredPack" xml:space="preserve"><value>Require players to accept this pack to join</value></data>
+  <data name="ShareAction" xml:space="preserve"><value>Review server pack</value></data>
+  <data name="NoClient" xml:space="preserve"><value>Select a player profile to see its installed packs.</value></data>
+  <data name="PackUrlExample" xml:space="preserve"><value>https://example.org/pack.zip</value></data>
+  <data name="PackFiles" xml:space="preserve"><value>Synix will also retrieve the files listed for the server in the pack manifest.</value></data>
+  <data name="Folder" xml:space="preserve"><value>Folder</value></data>
+  <data name="PackId" xml:space="preserve"><value>Pack ID</value></data>
+  <data name="PackName" xml:space="preserve"><value>Pack name</value></data>
+  <data name="ExactRelease" xml:space="preserve"><value>Select and install a specific Minecraft version to browse Modrinth. You can still choose a local file.</value></data>
+  <data name="PreparingServer" xml:space="preserve"><value>Preparing your Minecraft server…</value></data>
+  <data name="WritingServerSettings" xml:space="preserve"><value>Saving server settings…</value></data>
+  <data name="FinishingInstall" xml:space="preserve"><value>Finishing server setup…</value></data>
+  <data name="BatchHint" xml:space="preserve"><value>Select JARs and ZIPs containing only add-ons together. Choose a full modpack, world pack, resource pack or shader pack separately.</value></data>
+  <data name="BatchNotice" xml:space="preserve"><value>Review {0} downloads for {1} {2}? Synix will check the JARs and their dependencies together before installing anything. Choose complete modpacks separately. Only install files you trust.</value></data>
+  <data name="NewServer" xml:space="preserve"><value>New server</value></data>
+  <data name="ImportServer" xml:space="preserve"><value>Import server</value></data>
+  <data name="ServerSelector" xml:space="preserve"><value>Minecraft servers</value></data>
+  <data name="InstallServer" xml:space="preserve"><value>Install server</value></data>
+  <data name="ImportMinecraftOnly" xml:space="preserve"><value>Select a Minecraft Java or Bedrock server folder.</value></data>
+  <data name="ImportInPanel" xml:space="preserve"><value>Open the Minecraft panel and choose Import server for this folder.</value></data>
+  <data name="InstallFailed" xml:space="preserve"><value>Minecraft setup could not finish. Your server is saved. Open Diagnostics to check server history, then use Install / update to retry.</value></data>
+  <data name="Installing" xml:space="preserve"><value>Installing {0}</value></data>
+  <data name="Saving" xml:space="preserve"><value>Saving {0}</value></data>
+  <data name="KeepOpen" xml:space="preserve"><value>Keep this window open. Your server will open here when setup finishes.</value></data>
+  <data name="NewServerInfo" xml:space="preserve"><value>New Minecraft server</value></data>
+  <data name="EditServerInfo" xml:space="preserve"><value>Edit {0}</value></data>
+  <data name="WorldHelp" xml:space="preserve"><value>Open Worlds after setup to import a world or switch the active one.</value></data>
+  <data name="ImportKeepFiles" xml:space="preserve"><value>Register an existing Minecraft server without downloading files or starting the server.</value></data>
+  <data name="ImportLocation" xml:space="preserve"><value>Existing server folder</value></data>
+  <data name="ImportPorts" xml:space="preserve"><value>Ports found in server.properties are shown here. You can change them in Server setup after import.</value></data>
+  <data name="ImportChanged" xml:space="preserve"><value>The ports changed since you chose this folder. Select the folder again to review its current settings.</value></data>
+  <data name="ImportTitle" xml:space="preserve"><value>Import a Minecraft server</value></data>
+  <data name="ImportHelp" xml:space="preserve"><value>Choose the folder that contains Start.bat for Java or bedrock_server.exe for Bedrock. Check the edition and ports before importing.</value></data>
+  <data name="InstallNotice" xml:space="preserve"><value>Private settings are hidden. Install server saves this profile and downloads the server files. You choose when to start the server.</value></data>
+  <data name="EditNotice" xml:space="preserve"><value>Private settings are hidden. After saving a version change, choose Install / update on the Minecraft overview to apply the new build.</value></data>
+  <data name="StepServer" xml:space="preserve"><value>Server &amp; version</value></data>
+  <data name="StepWorld" xml:space="preserve"><value>World &amp; network</value></data>
+  <data name="StepAutomation" xml:space="preserve"><value>Automation</value></data>
+  <data name="StepDiscord" xml:space="preserve"><value>Discord</value></data>
+  <data name="StepReview" xml:space="preserve"><value>Review</value></data>
+  <data name="HeaderServer" xml:space="preserve"><value>Minecraft {0} server</value></data>
+  <data name="HeaderWorld" xml:space="preserve"><value>World &amp; network</value></data>
+  <data name="HeaderAutomation" xml:space="preserve"><value>Startup &amp; restarts</value></data>
+  <data name="HeaderDiscord" xml:space="preserve"><value>Discord alerts</value></data>
+  <data name="HeaderReview" xml:space="preserve"><value>Review your Minecraft {0} server</value></data>
+  <data name="HintServer" xml:space="preserve"><value>Choose your server name, location and software.</value></data>
+  <data name="HintWorld" xml:space="preserve"><value>Set the game mode and the ports players will use.</value></data>
+  <data name="HintAutomation" xml:space="preserve"><value>Choose what happens before startup and when the server restarts.</value></data>
+  <data name="HintDiscord" xml:space="preserve"><value>Optional • Send server activity to your Discord channels.</value></data>
+  <data name="HintReview" xml:space="preserve"><value>Check the server software, world and network settings before continuing.</value></data>
+  <data name="NextStep" xml:space="preserve"><value>Next   ·   {0}</value></data>
+  <data name="BackStep" xml:space="preserve"><value>Back</value></data>
+  <data name="SaveProfile" xml:space="preserve"><value>Save changes</value></data>
+  <data name="RetryVersions" xml:space="preserve"><value>Refresh versions</value></data>
+  <data name="LoadingReleases" xml:space="preserve"><value>Checking Minecraft releases and compatible builds…</value></data>
+  <data name="NameLabel" xml:space="preserve"><value>Server name</value></data>
+  <data name="AdvertisedName" xml:space="preserve"><value>Name or message shown to players</value></data>
+  <data name="UseName" xml:space="preserve"><value>Use server name</value></data>
+  <data name="DefaultLocation" xml:space="preserve"><value>Use the default Minecraft folder</value></data>
+  <data name="BrowseFolder" xml:space="preserve"><value>Browse…</value></data>
+  <data name="IdentityCard" xml:space="preserve"><value>Server details</value></data>
+  <data name="FolderHint" xml:space="preserve"><value>Each server needs its own empty folder. To bring in a server you already have, use Import server.</value></data>
+  <data name="ExistingFolderHint" xml:space="preserve"><value>Server files stay in the current folder.</value></data>
+  <data name="SoftwareLabel" xml:space="preserve"><value>Server software</value></data>
+  <data name="ReleaseLabel" xml:space="preserve"><value>Minecraft version</value></data>
+  <data name="BuildLabel" xml:space="preserve"><value>Loader or server build</value></data>
+  <data name="JavaLabel" xml:space="preserve"><value>Required Java</value></data>
+  <data name="JavaSoftware" xml:space="preserve"><value>Java Edition</value></data>
+  <data name="BedrockSoftware" xml:space="preserve"><value>Bedrock Dedicated Server</value></data>
+  <data name="BedrockDownloadHint" xml:space="preserve"><value>Synix downloads the official Bedrock server package. Bedrock add-ons are available in the content library after installation.</value></data>
+  <data name="WorldCard" xml:space="preserve"><value>World settings</value></data>
+  <data name="LevelName" xml:space="preserve"><value>World folder name</value></data>
+  <data name="ModeLabel" xml:space="preserve"><value>Game mode</value></data>
+  <data name="PlayerLimit" xml:space="preserve"><value>Max players</value></data>
+  <data name="GenerateSeed" xml:space="preserve"><value>Generate</value></data>
+  <data name="WorldSeed" xml:space="preserve"><value>World seed</value></data>
+  <data name="MemoryLimit" xml:space="preserve"><value>Memory limit (GB)</value></data>
+  <data name="NewWorldHint" xml:space="preserve"><value>The seed is used when a new world is generated. You can import an existing world later in Worlds.</value></data>
+  <data name="NetworkCard" xml:space="preserve"><value>Player connections</value></data>
+  <data name="IPv4Port" xml:space="preserve"><value>IPv4 port</value></data>
+  <data name="IPv6Port" xml:space="preserve"><value>IPv6 port</value></data>
+  <data name="PlayPort" xml:space="preserve"><value>Game port</value></data>
+  <data name="QueryPort" xml:space="preserve"><value>Query port</value></data>
+  <data name="EnableRcon" xml:space="preserve"><value>Enable RCON</value></data>
+  <data name="QueryEnabled" xml:space="preserve"><value>Enable query</value></data>
+  <data name="RemotePort" xml:space="preserve"><value>RCON port</value></data>
+  <data name="RemoteSecret" xml:space="preserve"><value>RCON password</value></data>
+  <data name="BedrockPortHint" xml:space="preserve"><value>Bedrock uses UDP. Players enter your address and the port for their connection.</value></data>
+  <data name="JavaPortHint" xml:space="preserve"><value>Players use the game port. Query provides server information. RCON allows remote commands and needs a password.</value></data>
+  <data name="StartupBackup" xml:space="preserve"><value>Backup on start</value></data>
+  <data name="StartupUpdate" xml:space="preserve"><value>Update on start</value></data>
+  <data name="StartupCard" xml:space="preserve"><value>Before the server starts</value></data>
+  <data name="ScheduleCard" xml:space="preserve"><value>Scheduled restarts</value></data>
+  <data name="BackupOnStart" xml:space="preserve"><value>Create a backup before startup</value></data>
+  <data name="UpdateOnStart" xml:space="preserve"><value>Update server software before startup</value></data>
+  <data name="Arguments" xml:space="preserve"><value>Extra launch arguments (optional)</value></data>
+  <data name="StartupHint" xml:space="preserve"><value>Leave launch arguments blank to use the defaults for your server software.</value></data>
+  <data name="ScheduleRestarts" xml:space="preserve"><value>Enable scheduled restarts</value></data>
+  <data name="RestartSettings" xml:space="preserve"><value>Choose days and time</value></data>
+  <data name="RestartDetails" xml:space="preserve"><value>Restart on {0} day(s) per week at {1}</value></data>
+  <data name="ScheduleOff" xml:space="preserve"><value>Scheduled restarts are off</value></data>
+  <data name="ScheduleHint" xml:space="preserve"><value>You can wait for players to leave and make a backup before each restart.</value></data>
+  <data name="ReviewProfile" xml:space="preserve"><value>Server &amp; world</value></data>
+  <data name="ReviewInstall" xml:space="preserve"><value>Network &amp; installation</value></data>
+  <data name="EnabledLabel" xml:space="preserve"><value>On</value></data>
+  <data name="DisabledLabel" xml:space="preserve"><value>Off</value></data>
+  <data name="ReadyReview" xml:space="preserve"><value>Ready to save your Minecraft server.</value></data>
+  <data name="SetupReady" xml:space="preserve"><value>You can go straight to Review to keep the defaults.</value></data>
+  <data name="ProtectedSettings" xml:space="preserve"><value>Synix could not unlock the saved credentials. Reopen with the original Windows account to edit this server.</value></data>
+  <data name="NameRequired" xml:space="preserve"><value>Enter a name for this Minecraft server.</value></data>
+  <data name="NameInUse" xml:space="preserve"><value>That Minecraft server name is already in use.</value></data>
+  <data name="NeedFolder" xml:space="preserve"><value>Choose an install folder.</value></data>
+  <data name="NeedBuild" xml:space="preserve"><value>Select a compatible Minecraft release and server build.</value></data>
+  <data name="NeedPassword" xml:space="preserve"><value>Enter an RCON password or turn off RCON.</value></data>
+  <data name="NeedDay" xml:space="preserve"><value>Choose at least one restart day.</value></data>
+  <data name="FolderOccupied" xml:space="preserve"><value>Choose an empty folder for a new server, or use Import server for an existing installation.</value></data>
+  <data name="BadFolder" xml:space="preserve"><value>Choose an accessible folder without linked directories.</value></data>
+  <data name="SamePorts" xml:space="preserve"><value>Use different ports for the game and RCON.</value></data>
+  <data name="BusyPort" xml:space="preserve"><value>Port {0} is in use. Choose another port.</value></data>
+  <data name="ReopenServer" xml:space="preserve"><value>The selected server has changed. Reopen its setup.</value></data>
+</root>

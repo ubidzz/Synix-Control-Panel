@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixEngine.Minecraft;
 
@@ -18,14 +10,14 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement;
 internal sealed class MinecraftChangePreview : Form
 {
 	internal MinecraftChangePreview(string title, IReadOnlyList<MinecraftFileChange> changes,
-		IReadOnlyList<string> notes, bool canApply = true)
-		: this(title, changes, notes, canApply, null) { }
+		IReadOnlyList<string> notes, bool canApply = true, IReadOnlyDictionary<string, string>? versions = null)
+		: this(title, changes, notes, canApply, null, versions) { }
 
 	internal MinecraftChangePreview(string title, MinecraftCompatibilityReport report)
-		: this(title, [], [MinecraftControlCenter.TextFor("CompatibilityNotice")], false, report) { }
+		: this(title, [], [MinecraftControlCenter.TextFor("CompatibilityNotice")], false, report, null) { }
 
 	private MinecraftChangePreview(string title, IReadOnlyList<MinecraftFileChange> changes,
-		IReadOnlyList<string> notes, bool canApply, MinecraftCompatibilityReport? report)
+		IReadOnlyList<string> notes, bool canApply, MinecraftCompatibilityReport? report, IReadOnlyDictionary<string, string>? versions)
 	{
 		Text = title;
 		StartPosition = FormStartPosition.CenterParent;
@@ -47,13 +39,18 @@ internal sealed class MinecraftChangePreview : Form
 			changes.Count(change => change.Source != null && change.ExpectedPreviousHash != null),
 			changes.Count(change => change.Source == null)) : MinecraftControlCenter.TextFor("CompatibilitySummary",
 				report.AddOns.Count(addon => !addon.Bundled), report.Findings.Count);
+		if (versions != null && !canApply)
+			summary = "⚠  " + MinecraftControlCenter.TextFor("Checks") + "   ·   " + summary;
 		layout.Controls.Add(new Label { Name = "minecraftPreviewSummary", Dock = DockStyle.Fill, Text = summary,
-			ForeColor = SettingsPalette.SecondaryText, Padding = new Padding(4, 4, 4, 8) }, 0, 0);
+			ForeColor = versions != null && !canApply ? SettingsPalette.Warning : SettingsPalette.SecondaryText, Padding = new Padding(4, 4, 4, 8) }, 0, 0);
 		DataGridView grid = new() { Name = "minecraftChangePreviewGrid", Dock = DockStyle.Fill, ReadOnly = true,
 			AllowUserToAddRows = false, AllowUserToDeleteRows = false, RowHeadersVisible = false, MultiSelect = false };
 		if (report == null)
 		{
 			grid.Columns.Add(new DataGridViewTextBoxColumn { Name = "File", HeaderText = MinecraftControlCenter.TextFor("File"), AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill });
+			if (versions != null)
+				grid.Columns.Add(new DataGridViewTextBoxColumn { Name = "Version", HeaderText = MinecraftControlCenter.TextFor("Version"),
+					AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill });
 			grid.Columns.Add(new DataGridViewTextBoxColumn { Name = "Change", HeaderText = MinecraftControlCenter.TextFor("Change"), Width = 150 });
 		}
 		else
@@ -63,17 +60,34 @@ internal sealed class MinecraftChangePreview : Form
 					AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill, MinimumWidth = 95 });
 		}
 		MinecraftControlCenter.StyleContentGrid(grid);
-		if (report == null)
+		// Modpacks can contain thousands of files. Ask for the visible cells instead
+		// of adding and remeasuring the entire grid after every row.
+		int count = report == null ? changes.Count : Math.Max(1, report.Findings.Count);
+		grid.VirtualMode = true;
+		foreach (DataGridViewColumn column in grid.Columns) column.SortMode = DataGridViewColumnSortMode.NotSortable;
+		if (count > 100) grid.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.DisplayedCells;
+		grid.CellValueNeeded += (_, e) =>
 		{
-			foreach (MinecraftFileChange change in changes)
-				grid.Rows.Add(change.RelativePath, MinecraftControlCenter.TextFor(change.Source == null ? "Remove" :
-					change.ExpectedPreviousHash == null ? "Add" : "Replace"));
-		}
-		else if (report.Findings.Count == 0)
-			grid.Rows.Add(MinecraftControlCenter.TextFor("Checks"), MinecraftControlCenter.TextFor(
-				report.AddOns.Count == 0 ? "NoCompatibilityAddOns" : "NoCompatibilityFindings"));
-		else
-			foreach (MinecraftFinding finding in report.Findings) grid.Rows.Add(finding.Area, finding.Detail);
+			if (e.RowIndex < 0 || e.RowIndex >= count) return;
+			if (report != null)
+			{
+				if (report.Findings.Count == 0)
+					e.Value = MinecraftControlCenter.TextFor(e.ColumnIndex == 0 ? "Checks" :
+						report.AddOns.Count == 0 ? "NoCompatibilityAddOns" : "NoCompatibilityFindings");
+				else
+					e.Value = e.ColumnIndex == 0 ? report.Findings[e.RowIndex].Area : report.Findings[e.RowIndex].Detail;
+				return;
+			}
+			MinecraftFileChange change = changes[e.RowIndex];
+			e.Value = grid.Columns[e.ColumnIndex].Name switch
+			{
+				"File" => change.RelativePath,
+				"Version" => versions?.GetValueOrDefault(change.RelativePath, ""),
+				_ => MinecraftControlCenter.TextFor(change.Source == null ? "Remove" :
+					change.ExpectedPreviousHash == null ? "Add" : "Replace")
+			};
+		};
+		grid.RowCount = count;
 		ModernSettingsCard tableCard = new() { Dock = DockStyle.Fill, Padding = new Padding(4),
 			Margin = new Padding(3, 3, 3, 10), FillColor = SettingsPalette.Input, BackColor = SettingsPalette.Input };
 		tableCard.Controls.Add(grid);

@@ -1,21 +1,12 @@
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using static Synix_Control_Panel.SynixEngine.Core;
 
 namespace Synix_Control_Panel.SynixApp.UI.Hologram;
-
-internal enum ServerPanelAction { Start, Stop, Restart, Update, Backup, Status }
-internal sealed record ServerActionAvailability(bool Enabled, string Reason = "");
-internal sealed record ServerPanelResult(bool Succeeded, string Message, bool Cancelled = false);
-internal sealed record HologramServer(string Id, string Name, string Game, string State,
-    string Players, string Uptime, bool Online, bool Busy,
-    IReadOnlyDictionary<ServerPanelAction, ServerActionAvailability> Actions, string Progress = "");
-
-internal interface IServerPanelCommands
-{
-    IReadOnlyList<HologramServer> Snapshot();
-    Task<ServerPanelResult> ExecuteAsync(string serverId, ServerPanelAction action);
-}
 
 /// <summary>Shared by the full dashboard and compact view; all work remains in Core.</summary>
 internal sealed class ServerPanelCommands(Func<IReadOnlyList<GameServer>> servers,

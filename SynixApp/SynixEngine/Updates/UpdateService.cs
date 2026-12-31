@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Microsoft.Win32;
 using System.Net.Http.Headers;
 using System.Reflection;
@@ -381,6 +373,7 @@ namespace Synix_Control_Panel.SynixEngine
 			await using Stream input = await response.Content.ReadAsStreamAsync(
 				cancellationToken);
 			long received = 0;
+			int reportedPercent = -1;
 			await using (FileStream output = new(
 				fullDestinationPath,
 				FileMode.CreateNew,
@@ -402,9 +395,12 @@ namespace Synix_Control_Panel.SynixEngine
 							"Updates.Error.DownloadExceededSize"));
 
 					await output.WriteAsync(buffer.AsMemory(0, read), cancellationToken);
-					progress?.Report(new SynixUpdateDownloadProgress(
-						received,
-						asset.Size));
+					var update = new SynixUpdateDownloadProgress(received, asset.Size);
+					if (update.Percent != reportedPercent)
+					{
+						reportedPercent = update.Percent;
+						progress?.Report(update);
+					}
 				}
 
 				await output.FlushAsync(cancellationToken);

@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.ServerHandler;
@@ -54,6 +46,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 				LocalizationManager.Get("Onboarding.Import.StepFolder"),
 				18, 14, 540, 26, 11F));
 			_folderBox = Input(18, 52, 566, 38);
+			_folderBox.Name = "importServerFolder";
 			_folderBox.TextChanged += (_, _) => DetectGames();
 			folderCard.Controls.Add(_folderBox);
 			ModernSettingsButton browse = new()
@@ -82,6 +75,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 				382, 52, 330));
 			_gameBox = new ModernSettingsComboBox
 			{
+				Name = "importDetectedGame",
 				Location = new Point(18, 78),
 				Size = new Size(330, 40),
 				Enabled = false
@@ -141,7 +135,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 
 		private void DetectGames()
 		{
-			_detections = ExistingServerImport.Detect(_folderBox.Text);
+			var matches = ExistingServerImport.Detect(_folderBox.Text);
+			_detections = matches.Where(match => !GameDatabase.IsMinecraft(match.Game.Game)).ToArray();
 			_gameBox.Items.Clear();
 			foreach (ExistingServerDetection detection in _detections)
 				_gameBox.Items.Add(detection.DisplayName);
@@ -150,6 +145,13 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 			_importButton.Enabled = _detections.Count > 0;
 			if (_detections.Count == 0)
 			{
+				if (matches.Count > 0)
+				{
+					LocalizationManager.SetDataText(_detectionStatus,
+						MinecraftAddOnText.Get("ImportInPanel"));
+					_detectionStatus.ForeColor = SettingsPalette.Warning;
+					return;
+				}
 				LocalizationManager.BindText(
 					_detectionStatus,
 					Directory.Exists(_folderBox.Text.Trim())
@@ -177,13 +179,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 			if (detection == null)
 				return;
 
-			_nameBox.Text = MakeUniqueName(detection.DisplayName);
-			int defaultGamePort = detection.MinecraftEdition == MinecraftControlProfile.BedrockEdition
-				? MinecraftControlProfile.BedrockDefaultPort
-				: detection.Game.Port;
-			int defaultQueryPort = detection.MinecraftEdition == MinecraftControlProfile.BedrockEdition
-				? MinecraftControlProfile.BedrockDefaultIpv6Port
-				: detection.Game.QueryPort;
+			_nameBox.Text = ExistingServerImport.MakeUniqueName(detection.DisplayName);
+			int defaultGamePort = detection.Game.Port;
+			int defaultQueryPort = detection.Game.QueryPort;
 			_gamePort.Minimum = defaultGamePort == 0 ? 0 : 1;
 			_queryPort.Minimum = defaultQueryPort == 0 ? 0 : 1;
 			_gamePort.Enabled = defaultGamePort != 0;
@@ -211,27 +209,13 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 					_nameBox.Text,
 					(int)_gamePort.Value,
 					(int)_queryPort.Value,
-					ServerRegistry.Servers,
-					detection.MinecraftEdition);
-				ServerRegistry.Servers.Add(ImportedServer);
-				await Core.RefreshServerIconAsync(ImportedServer);
-				if (!Synix_Control_Panel.SynixApp.FileFolderHandler.FileHandler.SaveServers())
-					throw new IOException(LocalizationManager.Get(
-						"Onboarding.Import.SaveFailed"));
-
-				await Core.Instance.RebindProcesses();
-				ApplicationLogService.WriteLocalized(
-					"Onboarding.Import.Activity.Registered",
-					SettingsPalette.Success,
-					true,
-					ImportedServer.ServerName);
+					ServerRegistry.Servers);
+				await ExistingServerImport.RegisterAsync(ImportedServer);
 				DialogResult = DialogResult.OK;
 				Close();
 			}
 			catch (Exception exception)
 			{
-				if (ImportedServer != null)
-					ServerRegistry.Servers.Remove(ImportedServer);
 				ImportedServer = null;
 				PlainEnglishErrorDialog.ShowError(
 					this,
@@ -245,21 +229,6 @@ namespace Synix_Control_Panel.SynixApp.UI.Onboarding
 			_gameBox.SelectedIndex >= 0 && _gameBox.SelectedIndex < _detections.Count
 				? _detections[_gameBox.SelectedIndex]
 				: null;
-
-		private static string MakeUniqueName(string game)
-		{
-			string baseName = LocalizationManager.Get(
-				"Onboarding.Import.DefaultServerName",
-				game);
-			string candidate = baseName;
-			for (int suffix = 2; ServerRegistry.Servers.Any(server => server.ServerName.Equals(
-				candidate,
-				StringComparison.OrdinalIgnoreCase)); suffix++)
-			{
-				candidate = $"{baseName} {suffix}";
-			}
-			return candidate;
-		}
 
 		private static ModernSettingsCard Card(int left, int top, int width, int height) => new()
 		{

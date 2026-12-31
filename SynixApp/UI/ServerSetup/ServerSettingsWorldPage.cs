@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Design.Controls;
@@ -58,7 +50,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			_isLoading = true;
 			try
 			{
-				ConfigureForGame(gameData, isMinecraftBedrock: false);
+				ConfigureForGame(gameData);
 				txtWorldSeed.Text = server.WorldSeed ?? string.Empty;
 				int worldSize = IsSevenDaysToDie(gameData)
 					? SevenDaysToDieConfiguration.NormalizeWorldSize(server.WorldSize)
@@ -74,7 +66,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			}
 		}
 
-		public void ConfigureForGame(GameInfo? gameData, bool isMinecraftBedrock)
+		public void ConfigureForGame(GameInfo? gameData)
 		{
 			_isLoading = true;
 			try
@@ -88,11 +80,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				GameManagementCapability capabilities = gameData == null
 					? GameManagementCapability.None
 					: GameFix.GetManagementCapabilities(gameData);
-				if (isMinecraftBedrock)
-				{
-					capabilities |= GameManagementCapability.WorldSeed;
-				}
-
 				bool seedSupported =
 					(capabilities & GameManagementCapability.WorldSeed) != 0;
 				_seedSupported = seedSupported;

@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.Net;
 using System.Security.Cryptography;
 using System.Text.Json;
@@ -21,25 +13,45 @@ internal sealed record MinecraftRuntimeArtifact(Uri Url, string Hash, HashAlgori
 internal static class MinecraftPluginRuntime
 {
 	internal const string Paper = "Paper";
+	internal const string Folia = "Folia";
 	internal const string Purpur = "Purpur";
 	private static readonly HttpClient Client = CreateClient();
 	internal static bool IsPluginRuntime(string? loader) =>
 		string.Equals(loader, Paper, StringComparison.OrdinalIgnoreCase) ||
+		string.Equals(loader, Folia, StringComparison.OrdinalIgnoreCase) ||
 		string.Equals(loader, Purpur, StringComparison.OrdinalIgnoreCase);
+
+	private static string Api(string loader) => loader switch
+	{
+		Paper => "https://fill.papermc.io/v3/projects/paper",
+		Folia => "https://fill.papermc.io/v3/projects/folia",
+		Purpur => "https://api.purpurmc.org/v2/purpur",
+		_ => throw new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.Runtime"))
+	};
+
+	internal static async Task<IReadOnlyList<string>> GetGamesAsync(string loader, CancellationToken token)
+	{
+		using var catalog = await GetJsonAsync(Api(loader), token).ConfigureAwait(false);
+		if (catalog == null) return [];
+		var versions = catalog.RootElement.GetProperty("versions");
+		var list = loader == Purpur ? versions.EnumerateArray().AsEnumerable() :
+			versions.EnumerateObject().SelectMany(group => group.Value.EnumerateArray());
+		return list.Select(item => item.GetString() ?? "").Where(MinecraftMetadataService.IsBuildId).Distinct().ToArray();
+	}
 
 	internal static async Task<IReadOnlyList<string>> GetBuildsAsync(string loader, string version,
 		CancellationToken cancellationToken = default)
 	{
-		string url = loader == Paper
-			? $"https://fill.papermc.io/v3/projects/paper/versions/{Uri.EscapeDataString(version)}/builds"
-			: $"https://api.purpurmc.org/v2/purpur/{Uri.EscapeDataString(version)}";
+		string url = loader is Paper or Folia
+			? $"{Api(loader)}/versions/{Uri.EscapeDataString(version)}/builds"
+			: $"{Api(loader)}/{Uri.EscapeDataString(version)}";
 		using JsonDocument? document = await GetJsonAsync(url, cancellationToken).ConfigureAwait(false);
 		return document == null ? [] : ParseBuilds(loader, document.RootElement);
 	}
 
 	internal static IReadOnlyList<string> ParseBuilds(string loader, JsonElement root)
 	{
-		IEnumerable<string> builds = loader == Paper
+		IEnumerable<string> builds = loader is Paper or Folia
 			? root.EnumerateArray().Where(build => build.GetProperty("channel").GetString() == "STABLE")
 				.Select(build => build.GetProperty("id").ToString())
 			: root.GetProperty("builds").GetProperty("all").EnumerateArray().Select(build => build.ToString());
@@ -53,13 +65,13 @@ internal static class MinecraftPluginRuntime
 		if (!IsPluginRuntime(loader) || !int.TryParse(build, out int number) || number <= 0)
 			throw new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.Runtime"));
 		string path = $"{Uri.EscapeDataString(version)}/{number}";
-		string url = loader == Paper
-			? $"https://fill.papermc.io/v3/projects/paper/versions/{Uri.EscapeDataString(version)}/builds/{number}"
-			: $"https://api.purpurmc.org/v2/purpur/{path}";
+		string url = loader is Paper or Folia
+			? $"{Api(loader)}/versions/{Uri.EscapeDataString(version)}/builds/{number}"
+			: $"{Api(loader)}/{path}";
 		using JsonDocument? document = await GetJsonAsync(url, cancellationToken).ConfigureAwait(false);
 		if (document == null) throw new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.Runtime"));
 		JsonElement root = document.RootElement;
-		if (loader == Paper)
+		if (loader is Paper or Folia)
 		{
 			if (root.GetProperty("channel").GetString() != "STABLE")
 				throw new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.Runtime"));

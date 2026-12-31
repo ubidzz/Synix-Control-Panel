@@ -11256,7 +11256,7 @@ Xët yi ci wàll gi: {5}</value>
     <value>Xanaa di jëfandikoo àddina si ñu tànn ci wàll bi? Xeetu àddina sépp nekk na ci disk. Jëfal rekk àddina si ànd ak version yi, version yi ak mod yi.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Jëfandikukat bu ñu ko gëna yaakaar? Jëfandikukat Modrinth mën na jël fayl yu ñu référencé ci yeneen xët yu wóor HTTPS. Mods ak scripts yi di jëfandikoo code ci biir server bi. Layout, hashing, compatibilité ak test antivirus yi nekkul di garantee ci njàqare. Jëfaluleen lépp lu mujj bu ngeen di ko jëfe.</value>
+    <value>Jëfandikukat bu ñu ko gëna yaakaar? Jëfandikukat Modrinth / CurseForge mën na jël fayl yu ñu référencé ci yeneen xët yu wóor HTTPS. Mods ak scripts yi di jëfandikoo code ci biir server bi. Layout, hashing, compatibilité ak test antivirus yi nekkul di garantee ci njàqare. Jëfaluleen lépp lu mujj bu ngeen di ko jëfe.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Jëfandikukat yi jàngal metadata yi, bu ñu bañ a tëral mod code. Jëfandikukat yu komplexe yi, dëppoo yi, ak yeneen metadata yu ñu bind/yërëm soxla a seetlu ci loxo. Yëfandikukat yooyu mënul a garantee coobareel walla ñàkk malware.</value>
@@ -11636,13 +11636,13 @@ ARK dina jële mod bii ci {2} bi nga tàmbalee Server bi. Synix du coppite walla
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads ak àgg</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java am na rcon.password; Bedrock amul xët wu muj Java RCON. UTF-8 xëtu jëfandikukat bu nekk du am njàmbaar RCON Client bi. Jëfleen sunuwar bi ak client bi.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Sëriñ bi dafa wax ne: filelist.xml ci biir ak di séddale ay pakk ci jëfandikukatukaay bi. Xët yi ci wàll gi bi ñu bind; sàmm yoon yu am solo.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Jëfalu jëfandikoo tool bii ngir sàkk sa jëkk a Server. Synix moo koy jëfandikoo ci PC bii, bu ko defee bàyyi PC bi ñu koy jokkoo. Du nga war a bind ndigal bu ñu koy tàmbalee ngir jëfandikoo ko.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Jëfalu jëfandikoo tool bii ngir sàkk sa jëkk a Server. Synix moo koy jëfandikoo ci PC bii, bu ko defee bàyyi PC bi ñu koy jokkoo. Du nga war a bind ndigal bu ñu koy tàmbalee ngir jëfandikoo ko.
 
-1. Jëfleen Synix te jébbal SteamCMD taxawu dependency finalis.
-2. Jëfleen Add Server, ba noppi sàkk ay server yu bees. Su xaalis yi nekk ci sunuwaay bi am na, tànn Import Serveur existant.
-3. Ci Général, dugal ay tur yu bari te tànn njariñ gi. Sëriñ bi, nanga tànn téere bi, téere bi, walla téere bi ñu koy dugal.
+1. Synix → Xët yi ci wàll gi → Minecraft    •    Wàll yi — Jëfleen Synix te jébbal SteamCMD taxawu dependency finalis.
+2. Minecraft → New server / Import server    •    Wàll yi — Jëfleen Add Server, ba noppi sàkk ay server yu bees. Su xaalis yi nekk ci sunuwaay bi am na, tànn Import Serveur existant.
+3. Minecraft → Server &amp; version (Serveur bi, Jëfandikukat)    •    Wàll yi — Ci Général, dugal ay tur yu bari te tànn njariñ gi. Sëriñ bi, nanga tànn téere bi, téere bi, walla téere bi ñu koy dugal.
 4. Sàmmal njàqare yi ñu leen di wax, su dul nga soxla lu ëpp. Jëfleen ci xët yi lëkkalook jëfandikukat yu mën a jëfandikoo, te sàkku xam-xam gi ñu war a jëfandikoo ci wàll bi.
-5. Jëfleen Save Server. Lii di yokku benn bataaxal ci tool bi; du tekki ne xëtu bi dafa wéy.
+5. Minecraft → Review → Install server    •    Wàll yi — Jëfleen Save Server. Lii di yokku benn bataaxal ci tool bi; du tekki ne xëtu bi dafa wéy.
 6. Sëriñ bi, tànn ko, te tànn Start. Di jébbal mu tàmbalee wàll, ba noppi di jël njariñ yi Synix Xam-xam.
 7. Jëfalu jëfandikukat bu nekk ci tool bi, mel ni njëkk, dugg ci kont, walla sàkku benn ñànnaaw ci njàngat bu nekk ci tool bi.
 8. Déglu ci PC bii walla ci yeneen cosaan ci seen biir. Bi loolu wéyee, sàkkal ko bu baax bu nga tàmbalee am ay modifikati mbaa jëfandikoo yeneen cosaan yu mag.
@@ -11859,36 +11859,36 @@ Jëfandikoo benn xët walla fànnaaw bu jëm ci jëfandikukat yi, mënul a bàyy
 2. Jëfalu jëfekaay bi ngir sàmm listaan yi ñu tànn ci map yi, xët yi ñuy tekki, ak làquwaay yi.
 
 3. Xët yi ci wàll gi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Jëfalu edition Minecraft bi, bi nga bañ a tànn mod yi walla àddukaay yi. Java ak Bedrock ñooy jëfandikukat yu wuute gi; Bedrock du loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Xët yi ci wàll gi → Minecraft → Import server → Fëppalu Server bi (Java → Start.bat, Bedrock → bedrock_server.exe). Jëfalu edition Minecraft bi, bi nga bañ a tànn mod yi walla àddukaay yi. Java ak Bedrock ñooy jëfandikukat yu wuute gi; Bedrock du loader Java.
 
 Jëfalu Sëriñ
-1. Jëfandikoo njëkk Minecraft te tànn Java walla Bedrock.
-2. Ci Java, tànn version Minecraft, loader, ak version loader compatible bi ñu koy joxe.
-3. Xamal àddina si, xëtu njàlbéen gi, xeexukaay bi, màndarga bi, portaabu yi, ak àll yu séq.
-4. Sàmm te tàmbalee ci Synix.
-5. Jàngal muñ bu nekk, mbaa tàmbalee lu jëkk, ba nangu ko.
-6. Xaaj àddina si ba mu xeex, su boobaa ànd ak version client bi.
+1. New server → Java / Bedrock
+2. Server &amp; version → Serveur bi, Jëfandikukat. Ci Java, tànn version Minecraft, loader, ak version loader compatible bi ñu koy joxe.
+3. World &amp; network → Mapa / àddina si, Jëfandikukat àddina, Moomukaay bi, Xaley Max, Ports yi (Java → Server RAM (GB), Query, RCON)
+4. Xët yi ci wàll gi — Automation (Backups yi, Jëfandikukat) · Discord
+5. Review → Install server. Jàngal muñ bu nekk, mbaa tàmbalee lu jëkk, ba nangu ko.
+6. Jëfandikukat. Xaaj àddina si ba mu xeex, su boobaa ànd ak version client bi.
 7. Déglu ci jëfandikukat bi, ba noppi addal mod yi.
 
 Java ak BEDROCK
-Jëfandikukat Java bokk na ci Vanilla, Fabric, Forge, NeoForge, Paper, ak Purpur bi ñu am. jëfandikoo version bi te sàkk sélecteurs yi; Paper ak Purpur di jëfandikoo plugins, te Fabric, Forge, ak NeoForge di jëfandikoo seeni mod yu mat. Synix dafay wàcc jamonoy jëfandikoo gi ñu tànn ci jafe-jafeem bi.
+Java → Server &amp; version → Wàll bi + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins yi. Jëfandikoo metadata yi ci JAR ak ay jëfandikukat yi, sàmm add-ons yu nekk, walla seetlu benn serwer bu mat. Jëfal-leen version gépp bi ak loader bi. Jëfandikukat yu jëm ci coobare yi di njàngle, te du feeñu ne kod bi séy na walla ne mod yépp dina jëfandikoo.
 
 Bedrock di jëfandikoo pakkat bi ci Bedrock Serveur dédiéer bi te du jëfandikoo Java.
 
 Jëf-Jëf-Jëf-Jëf
 Sëriñ bi, nanga tànn lu sa mod yi waral. Jëfandikoo ci Minecraft version, loader, dependences, ak yeneen soxla client.
 
-Fabric, Forge, NeoForge, ak plug-in-server paket yi mënul a sos. Jëfandikoo mod yi walla plugins yi, du di jël loader bi ñu waral walla serwer bi. Browse Catalog du nekk ab modpack walla ab taxawaay.
+Fabric / Quilt, Forge, NeoForge, ak plug-in-server paket yi mënul a sos. Jëfandikoo mod yi walla plugins yi, du di jël loader bi ñu waral walla serwer bi. Browse Catalog du nekk ab modpack walla ab taxawaay.
 
 DECKÉÉER
-Configure dafay sàmm server.properties ak àddukaay yu bare. Java am na itam mode Spectator. Yëfandikukat yi ak àll yi sax na ni Minecraft yaakaar.
+Jëfandikukat bi → Édition (Java / Bedrock). Java am na itam mode Spectator. Yëfandikukat yi ak àll yi sax na ni Minecraft yaakaar.
 
-Ci Serveur Options, ubbil Minecraft Control Centre. Xët Sëriñ bi di jëkkale fayl yi ñu mën a wàcc ci jëfandikukat gi. Édite fayl di séddale téks; Éditeur àddukaay bi mooy éditeur bu am xam-xam ci format bi. Ñoo sàmm ay làquwaay bu nekk ci liggéey bi. Yëfandikukat server.properties yu ñu xam ni ports, limit player, monde, seed, mode, ak setig gi ñuy wax command-channel di fexe itam xët yi ñuy sàmm ci Synix. Xët wi ñuy xeex/MOTD wuute na ak tur gi ñu koy bind ci réew mi. Jëfandikukat yu ñu xamul di nekk ci seeni fayl.
+Jëfleen → Xët yi lëkkalook wii → Jëfandikoo fayl gi ñu tànn / Éditeur bu ñu jëmale. Jëfandikoo server.properties ak fayl yu mod/plugin yi. Yëfandikukat yi Synix jëfandikoo, di dëppoo bi ñuy sàmm server.properties. Nëm wu ñuy xeex / MOTD wuute na ak tur gi ci wàll bii. Réew-jaaru bi di fey-fey ay jëfekaay yi nekk ci njaboot bi, bi ñu taxaw.
 
 Synix di jàngal yeneen àll yi, bi nga bañ a wàcc walla tàmbalee ko, te bu ñu jëfandikoo refresh bi ci jamono gi. Su nekk benn wàll bu nekk ci njaboot du am njariñ walla dafa ànd ak yeneen wàll, soppi njariñ bi ñu koy tudde, te bañ a tàmbalee serwer bi. Jëfandikukat dafa bañ a soppi fayl bu ñu soppi gannaaw bi mu ubbi; Bindal ko ngir tëj ay xët yu bees.
 
 Jàppal jamonoy jëfandikukat bi
-Sëriñ bi dafa wax ne: Jëfalu jamonoy jëfandikoo bu bees ci Setup, sàmm téere gi ñu seet, ba noppi tànn Apply Runtime ci Minecraft Control Center. Synix di jël jamonoy jëfandikukat gi ci wàll bi, di sàmm server.properties ak fànn yi nekk ci àddina si, te di sàmm fayl yu jëfandikukat yi ñu sos. Dañu koy tàmbalee serwer bi. Jëfandikukat bi dafa tëj, ba fàww bu ñu ràññee ak profil gi ñu tànn du ànd.
+Sëriñ bi dafa wax ne: Jëfandikukat bi → Server &amp; version → Save changes → Jëfandikukat → Install / update. Synix di jël jamonoy jëfandikukat gi ci wàll bi, di sàmm server.properties ak fànn yi nekk ci àddina si, te di sàmm fayl yu jëfandikukat yi ñu sos. Dañu koy tàmbalee serwer bi. Jëfandikukat bi dafa tëj, ba fàww bu ñu ràññee ak profil gi ñu tànn du ànd.
 
 Jëfandikoo fayl bi dafa bañ a dàq ay làkk yu ñu def ci àddina si gannaaw bi Server bi tàmbalee. Buleen xalaat ne àddina si ubbi ak Minecraft bu bees walla yeneen mod yu wuute yi mën a am njariñ ci jamonoy jëfandikukat bu yàgg; Jëfleen ko, di jël ñu àndal.
 
@@ -12106,19 +12106,19 @@ Su fekkee ne njariñ bi am na sax, daal ci jëfandikoo gi, def lu jub, te sàkku
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveur dédié bi di sàkk GameUserSettings.ini. Synix di sàmm fayl bi ñu génne te di àgg àddukaay yi ñu jox ci jëfandikukat yi ñuy tàmbalee.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Jëfandikukat yi war nañu a jëfandikoo Metamod:Source ak SourceMod. Plugins .smx yi ñu sàkk di dugg ci fortressforever/addons/source mod/plugins; Yëfandikukat yi àndal ak làkk yi, xët yi ñuy jëfandikoo ak àddukaay yi di sàmm seeni fayl yu nekk ci wàll gi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Xët yi ci wàll gi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installeer of update a server modpack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Installeer of update a server modpack
 1. Tedd a daawude ci suudu ci suudu yi ak daawude suudu yi. Faa'a Synix ak defal Windows.
-2. Cii daay ak ci metti versiyoon Minecraft, loader, ak loader build.
-3. Ci Minecraft Control Center → Mods &amp; Plugins, tànn Import Server Pack. Tànnal ab Modrinth .mrpack walla ab ZIP bu mat sëkk bu am ay mod/plugins ak ay xët yu jëm ci jëfekaay bi.
+2. Cii daay ak ci metti versiyoon Minecraft, loader, ak loader build. Jëfandikukat bi → Server &amp; version → Save changes → Jëfandikukat → Install / update
+3. Minecraft Centre de contrôle → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Yëngu-yëngu yu ñu mënul a jëfandikoo dañu koy bàyyi, su fekkee ne tànnalul Yëngu-yëngu yu ñu mënul a jëfandikoo. Jëfandikoo yi nekk ci Modrinth yu jëfandikukat bi moom rekk, ak yëgalinu jëfandikukat bi, duñu ko dugal.
 5. Labbi ko waraa, metadata, fillaaji, ak fiilij yiit, waylu, ak tuuti. Njàllute te nga xam ne ci suudu ak waylaaji la mbaaw.
 6. Daab ci waylu caggal fiir, faay konsoli, faay tefaral ci kawtal ci client.
 
-Luutiiɗo teddiiɗon ma teddiiɗon maa teddiiɗon laanaaw-scripts, waylaay-worlds, wala waylaay root server.properties. Faay faay ɓoggi ci suwdaaji ci suwdaaji te xam ne CurseForge ay faay ɓoggi ci suwdaaji Faay-faay, faay-faay, faay-faay, faay-faay Synix ma war a faraas.
+Luutiiɗo teddiiɗon ma teddiiɗon maa teddiiɗon laanaaw-scripts, waylaay-worlds, wala waylaay root server.properties. Faay faay ɓoggi ci suwdaaji ci suwdaaji te xam ne CurseForge ay faay ɓoggi ci suwdaaji Faay-faay, faay-faay, faay-faay, faay-faay Synix ma war a faraas.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads are hash-checked. Metadata JAR la suɓɓaane la yi'aa faa dey laaboore, dey client-only content, duplikate IDs, and declared dependencies without running the JAR. Metadaata jikkee-jikkee ak version ranges jikkee-jikkee doole la sukkee-sukkee. Teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon teddiiɗon Diwgal-diwgal manngooɗoo diwgal-diwgal.
 
-Luutiidum fillaaji laatooji ci go'o waawaanoo, waawaanoo fillaaji laatooji ci go'o waawaanoo, laatooji ci go'o waawaanoo JARs ak fayil-fayil ci duniyar gi nga ma daay. Fiil-fiir-konfigurasyon giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit-giit la wartaale la tuuti ci'm te waawni. Labbi fillaaji ZIP-server-filename go'o ndey waawni fakkiiga yi, te waawii ko labbi fakkiiga yi.
+Xët yi ci wàll gi  ·  1.0 → 1.1  ·  Déggal mod-1.0.jar  ·  Jëfekaay mod-1.1.jar  ·  Jëfandikukat bi → Jëfandikukat / jële jëfekaay bi
 
 Mannaaj
 Faay Worlds (Dunyaaji) faay listar dunyaaji yiit. Faay World ZIP dayfa go'o ci go'o-edition-worlds yaago faay yiit; moo di ko wardee ci yoon wi di woon, maa di wardee ci Java ak Bedrock. Suɓale duniyar giir ak Activate World ci ay waylu noom-level ak Synix's world setting. Bitti ci caggal la tuubaay ci duniyaar gi. Waawude waylaare ndey waaway waawude duuniyaaji kesu, naa dey tuubaaku.
@@ -12216,13 +12216,12 @@ Bëgg-leen lu leen di féete RCON walla endpoints administrationn yi nekk ci bii
 
 3. Xët yi ci wàll gi: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Jëfandikukat yi war nañu a jëfandikoo Metamod:Source ak SourceMod. Plugins .smx yi ñu kompil yi dañuy wàcc ci ageofchivalry/addons/sourcemod/plugins; Yëfandikukat yi àndal ak làkk yi, xët yi ñuy jëfandikoo ak àddukaay yi di sàmm seeni fayl yu nekk ci wàll gi.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>panneau de commande synix  licence de source propriétaire limitée
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>panneau de commande synix  licence de source propriétaire limitée
 
-Lisensu revizion 1.4 — November 11, 2026
+Lisensu revizion 1.5 — 2026-12-21
 
 Njàllu liseen bi, naa lisen bi. Synix App version.
 Copyright © 2026 Jason Turner. Fuddooy ƴaɓɓooyee.
-Amerkan Copyright Registration Application: Pending
 
 Lisenci yi daay ci software Synix Control Panel, tedd ak source code, compiled binaries, user interface, documents, artwork, logos, and other included materials (collectively, the “Software”).
 
@@ -12573,14 +12572,14 @@ Jëfleen xaalis bi, bu ngeen bañ a dugal import. Lii di fexe import bi séentu 
 Ci mbirum ID bu jëfandikoo ci liggéey bi, Remove Selected dafay jële ID boobu ci konfigurasiyu Synix bi ñu koy topplee; du ci biir réew mi. Synix record yi di waaral, du wàll gu nekk. Sëriñ bi dafa wax ne: "Sëriñ bi dafa wàcc, ba mu am njàmbaar, ba mu am njàmbaar".
 
 Fëpp tabla dafa tekki ne amul add-on yu ñu koy topp ci wàllukaay bi ñu tànn ak seet. Jëfleen a seetlu te seetlu profil bi, folder bi ak framework bi, bi nga xamal ne fayl yépp ci disk lañuy seetlu.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Jëfleen Add Server → Catalogu jëfandikukat gi ngir seetlu lu Synix xam na lu jëm ci benn xëtu bi, ba noppi mu sàkk benn xëtu. Cataloog bi dafa jëfandikoo defay yi ànd ak app bi nga tëral.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Jëfleen Add Server → Catalogu jëfandikukat gi ngir seetlu lu Synix xam na lu jëm ci benn xëtu bi, ba noppi mu sàkk benn xëtu. Cataloog bi dafa jëfandikoo defay yi ànd ak app bi nga tëral.
 
 1. Xët bu jëm ci tur bi.
 2. Jëfalu jëfandikoo jëfekaay bi, xët-yëfandikukat yi, xët-yëfandikukat yi, njàmbaar yi, walla xët-yëfandikukat yi ngir tëj listu gi.
 3. Sëriñ bi, dugal ay xët yi ci wàll gi, mbaa dugal ci wàll bi.
 4. Xët yi ci wàll gi, jëfandikukat bi, soxla, ak xam-xami coobare.
 
-Sëriñ bi wax na ne: "Sëriñ bi dafa wàcc". Jëfandikukat Minecraft Java ak Bedrock ñoo bokk ci jëfandikoo jëfekaay bi, waaye du ñaari mod yu ñu ràññiku.
+Jëfandikukat yu leer    •    Java / Bedrock → Xët yi ci wàll gi → Minecraft
 
 Jàngal lu baax
 Jëfandikukat mën na tekki jëfandikoo gu am njariñ, jëfekaay gu am njariñ, jëfekaay yu ñu tàmbalee, walla jafe-jafe bu gàtt. Jëfandikukat bu ñuy jëfandikoo walla AppID Steam dafay tekki jëfekaay bi; du séddoo bépp lu ñu génne.
@@ -13012,17 +13011,17 @@ Sëriñ bi di ko sàmm, ba mu nekk ci wàll bi.</value></data>
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Sénarios yi</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods yu kompiteer yi dem nañu ci Mods/UserCode. Jëfandikukat yi ci Eco yi ñu war a ànd ak API.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Jëfandikukat bi ngi nekk ci wàll</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importe Serveur existant dafa réjistee njëkk bu ñu topplee bi nekk na ci disk. Dañu koy fexewaat te wuute na ci import bu mat a Synix transfer package.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importe Serveur existant dafa réjistee njëkk bu ñu topplee bi nekk na ci disk. Dañu koy fexewaat te wuute na ci import bu mat a Synix transfer package.
 
 Foofa nga jële
 Jëfandikoo benn coppite bu nekk, di boole ci wàllu sàmm yi nekk ci njaboot folder gi. Jëfalu Server bi te tàmbalee yeneen njàngat bu mën a koy tàmbalee, bi Synix di ko jëfandikoo.
 
 Régistreer la INSTALLATION bi
-1. Jëfleen Add Server → Importe Serveur existant.
+1. Minecraft → Import server    •    Wàll yi — Jëfleen Add Server → Importe Serveur existant.
 2. Sëriñ bi, di tànn màndarga wàllukaay bi, du màndarga, fayl ZIP, walla màndarga jëfandikukat yi.
 3. Déggal na Synix ngir seet ko, ba noppi dëggal lu ñu ràññee ci game, edition, executable, ak seting yi.
 4. Sëriñ bi dafa wax ne: "Sëriñ bi".
-5. Jëfalu import bi, ubbil Konfigure, te seetlu yoonam ak ports yi.
+5. Minecraft → Jëfandikukat bi → World &amp; network (Ports yi)    •    Wàll yi — Jëfalu import bi, ubbil Konfigure, te seetlu yoonam ak ports yi.
 6. Jëfleen preparation, ba noppi def benn jëfandikukat. Xamal ne àddina si ñu bëgg ak njàmbaar bi ñu koy fexe.
 
 Liy yëngu-yëngu yi
@@ -13733,7 +13732,7 @@ Jëfandikukat Satisfactory yi live API bokk nañu ci njiitu njariñ bi te nekk n
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Jëfalu jëfandikoo ay ID yu jëfekaay yi ci CurseForge ak argument yi ci -mods. Pakki WindowsServer yu ñu séddale ak njariñukaay bi war a mat; coppite .uplugin folder rekk du réygeel ay mod yu jëfandikoo ci liggéeykat bi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Sëriñ bi wax na ne: "Sëriñ bi dafa leen di joxe".</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Jàpp</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Suɓoo Ajuste ci suwdaaji jooɗiiɗum, maabo naftor suwdaaji waawniiri te waawniiri. Faay faay ci lu baax ci xam-xam.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Jëfandikukat bi    •    Wàll yi — Suɓoo Ajuste ci suwdaaji jooɗiiɗum, maabo naftor suwdaaji waawniiri te waawniiri. Faay faay ci lu baax ci xam-xam.
 
 Bëygal ak buuri
 Mowtool Beginner foorraay ci giit giir yi ak giit giir yi. Moot bu baax tuubaaku ko, te wartu RCON ak xuub ci limm. Laabi waylaaji moodi tedd ci waawdiiji. Noot Discord la yotti ci kaw.

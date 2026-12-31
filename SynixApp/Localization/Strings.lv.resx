@@ -11280,7 +11280,7 @@ Atjaunināt pirms uzturēšanas: {5}</value>
     <value>Vai izmantot izvēlēto pasauli nākamajā palaišanas reizē? Pašreizējā pasaule paliek uz diska. Izvēlēties tikai ar šī servera versiju, versiju un modiem savietojamu pasauli.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importēt šo uzticamo servera pakotni? Modrinth pakotne var lejupielādēt atsauces failus no apstiprinātiem HTTPS avotiem. Modi un spēļu skripti palaist kodu iekšpusē spēli serveri. Izkārtojums, hash, saderība un pieejamās pretvīrusu pārbaudes nav drošības garantija. Pirms to lietošanas pārskatiet visas izmaiņas.</value>
+    <value>Importēt šo uzticamo servera pakotni? Modrinth / CurseForge pakotne var lejupielādēt atsauces failus no apstiprinātiem HTTPS avotiem. Modi un spēļu skripti palaist kodu iekšpusē spēli serveri. Izkārtojums, hash, saderība un pieejamās pretvīrusu pārbaudes nav drošības garantija. Pirms to lietošanas pārskatiet visas izmaiņas.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Pārbauda metadatu nolasīšanu bez mod koda ielādes. Komplekso versiju diapazoni, nosacītās atkarības un daži kompleksie/mantojuma metadati ir manuāli jāpārskata. Šīs pārbaudes negarantē saderību vai ļaunprogrammatūras neesamību.</value>
@@ -11980,14 +11980,14 @@ ARK lejupielādēs šo mod no {2}, startējot serveri. Synix nekopē un nereģis
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve">
     <value>Saglabājiet katru satura paketi un filelist.xml kopā un iespējojiet pakotnes servera konfigurācijā. Publicētie ceļveži apzīmē no versijas atkarīgās detaļas; pārbaudīt pašreizējos ceļus.</value>
   </data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve">
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve">
     <value>Izmantojiet šo rokasgrāmatu, lai izveidotu savu pirmo serveri. Synix darbojas šajā datorā, tāpēc atstājiet datoru, kamēr cilvēki spēlē. Jums nav jāraksta palaišanas komanda normālai atbalstītai iestatīšanai.
 
-1. Atvērt Synix un ļaujiet SteamCMD atkarības pārbaudei pabeigt.
-2. Izvēlieties Pievienot serveri un pēc tam izveidojiet jaunu serveri. Ja servera faili jau eksistē, izvēlieties Importēt esošo serveri.
-3. Vispār, ievadiet unikālu servera nosaukumu un izvēlieties spēli. Izvēlieties izdevums, spēles versija, vai iekrāvējs, ja šīs izvēles parādās.
+1. Synix → Serveru vadības panelis → Minecraft    •    Cits — Atvērt Synix un ļaujiet SteamCMD atkarības pārbaudei pabeigt.
+2. Minecraft → New server / Import server    •    Cits — Izvēlieties Pievienot serveri un pēc tam izveidojiet jaunu serveri. Ja servera faili jau eksistē, izvēlieties Importēt esošo serveri.
+3. Minecraft → Server &amp; version (Servera nosaukums, Instalēšanas mape)    •    Cits — Vispār, ievadiet unikālu servera nosaukumu un izvēlieties spēli. Izvēlieties izdevums, spēles versija, vai iekrāvējs, ja šīs izvēles parādās.
 4. Saglabājiet ieteiktās vērtības, ja vien jums nav nepieciešams kaut kas cits. Pārskatiet iespējotās iestatīšanas lapas un atrisiniet nepieciešamo iestatījumu ziņojumu apakšā.
-5. Izvēlieties Saglabāt serveri. Tas pievieno ierakstu informācijas panelī; tas nenozīmē, ka spēle ir pabeigusi instalēšanu.
+5. Minecraft → Review → Install server    •    Cits — Izvēlieties Saglabāt serveri. Tas pievieno ierakstu informācijas panelī; tas nenozīmē, ka spēle ir pabeigusi instalēšanu.
 6. Izvēlieties šo ierakstu un izvēlieties Sākt. Atļaut lejupielādes un pirmās palaišanas sagatavošanu, lai pabeigtu, pēc jebkuras uzvednes Synix rāda.
 7. Pabeidziet jebkuru spēli piederošu iestatīšanu, piemēram, vienošanos, konta pierakstīšanos vai sesijas izveidi savā spēļu servera pārvaldniekā.
 8. Pievienojieties no šī datora vai citas ierīces jūsu mājas tīklā. Kad tas darbojas, izveidojiet rezerves kopiju pirms mods pievienošanas vai būtisku izmaiņu veikšanas.
@@ -12293,37 +12293,37 @@ Detalizētās informācijas aizvēršana vai resursa-monitora logs neaptur spēl
 
 3. Oficiālā dokumentācija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
-    <value>Izvēlieties Minecraft izdevumu, pirms izvēlaties modus vai savienojuma iestatījumus. Java un Bedrock ir atsevišķi serveru tipi; Bedrock nav Java iekrāvējs.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
+    <value>Serveru vadības panelis → Minecraft → Import server → Servera mape (Java → Start.bat, Bedrock → bedrock_server.exe). Izvēlieties Minecraft izdevumu, pirms izvēlaties modus vai savienojuma iestatījumus. Java un Bedrock ir atsevišķi serveru tipi; Bedrock nav Java iekrāvējs.
 
 IESTATIET SERVERI
-1. Izveidot Minecraft ierakstu un izvēlieties Java vai Bedrock.
-2. Java, izvēlieties Minecraft versiju, iekrāvēju un saderīgu iekrāvēja versiju, ko piedāvā atlasītāji.
-3. Pārskatiet pasauli, vietējo spēles režīmu, spēlētāja limitu, atmiņu, portus un iespējotos drošības laukus.
-4. Saglabāt un sākt caur Synix.
-5. Izlasiet jebkuru līgumu vai pirmā starta uzvedni pirms tā pieņemšanas.
-6. Pagaidiet, līdz pasaule pabeigs ielādi, pēc tam pievienojieties atbilstošajam klienta izdevumam un versijai.
+1. New server → Java / Bedrock
+2. Server &amp; version → Servera nosaukums, Instalēšanas mape. Java, izvēlieties Minecraft versiju, iekrāvēju un saderīgu iekrāvēja versiju, ko piedāvā atlasītāji.
+3. World &amp; network → Karte / pasaule, Pasaules sākumvērtība, Spēles režīms, Maksimālais spēlētāju skaits, Porti (Java → Servera RAM (GB), Query, RCON)
+4. Pēc izvēles — Automation (Rezerves kopijas, Restartēt) · Discord
+5. Review → Install server. Izlasiet jebkuru līgumu vai pirmā starta uzvedni pirms tā pieņemšanas.
+6. Palaist. Pagaidiet, līdz pasaule pabeigs ielādi, pēc tam pievienojieties atbilstošajam klienta izdevumam un versijai.
 7. Pirms modu pievienošanas dublējiet darba pasauli.
 
 JAVA UN BEDROCK
-Java izvēle ietver Vanilla, Fabric, Forge, NeoForge, Paper un Purpur, kur ir pieejami būvējumi. Izmantojiet versiju un veidot pārslēdzējus; Paper un Purpur izmanto spraudņus, savukārt Fabric, Forge un NeoForge izmanto savus atbilstošos modus. Synix lejupielādē izvēlēto izpildlaiku no sava oficiālā pakalpojumu sniedzēja.
+Java → Server &amp; version → Spēles versija + Ielādētājs. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Spraudņi. Pārbaudiet JAR metadatus un atkarības, pārvaldiet atsevišķus papildinājumus vai pārskatiet pilnu servera pakotni. Izmantojiet iepakojuma precīzu spēles versiju un iekrāvēja uzbūvi. Saderības pārbaudes ir konsultatīvas un nepierāda, ka kods ir drošs vai ka katrs mods darbosies.
 
 Bedrock izmanto oficiālo Bedrock izdalītā servera pakotni un neizmanto Java.
 
 SASKAŅOJIET MODIFIKĀCIJAS
 Izvēlieties iekrāvēju, ko pieprasa jūsu mods. Atrodiet Minecraft versiju, iekrāvēju, atkarības un jebkuras klienta puses prasības.
 
-Fabric, Forge, NeoForge un spraudņu servera pakotnes nav savstarpēji aizstājamas. Modu vai spraudņu mapes izveide neinstalē nepieciešamo iekrāvēju vai servera ietvaru. Pārlūkot katalogu nav automātiska modpack vai atkarības instalācija.
+Fabric / Quilt, Forge, NeoForge un spraudņu servera pakotnes nav savstarpēji aizstājamas. Modu vai spraudņu mapes izveide neinstalē nepieciešamo iekrāvēju vai servera ietvaru. Pārlūkot katalogu nav automātiska modpack vai atkarības instalācija.
 
 KONFIGURĀCIJA
-Konfigurēt pārvalda server.properties un izdevuma specifiskos iestatījumus. Java piedāvā arī Spectator režīmā. Tehniskās vērtības un komandas saglabā formu Minecraft sagaida.
+Servera iestatīšana → Izdevums (Java / Bedrock). Java piedāvā arī Spectator režīmā. Tehniskās vērtības un komandas saglabā formu Minecraft sagaida.
 
-No servera opcijām atveriet Minecraft vadības centru. Tā iestatījumu lapa uzskaita servera rediģējamos konfigurācijas failus. Edit File nodrošina teksta rediģēšanu; Structured Editor nodrošina esošo formātu apzinās redaktors. Abas saglabāt izmaiņas, kamēr serveris ir apturēts. Zināmas server.properties vērtības, piemēram, porti, spēlētāju ierobežojums, pasaule, sēklas, režīms un komandkanālu iestatījumi arī atjaunina Synix saglabāto ierakstu. Reklamētais nosaukums/MOTD atšķiras no vietējā ieraksta nosaukuma. Nezināmi mod iestatījumi paliek savos failos.
+Apturēt → Iestatījumi un faili → Rediģēt izvēlēto failu / Strukturēts redaktors. Rediģēt server.properties un mod / plugin konfigurācijas failus. Vērtības, ko izmanto Synix, tiek sinhronizētas, kad server.properties tiek saglabāts. Reklamētais vārds / MOTD ir atdalīta no šī ieraksta vietējo nosaukumu. Atsvaidzināt pārlādē ārējos konfigurācijas labojumus, kamēr tie ir apturēti.
 
 Synix atkārtoti nolasa šos iestatījumus pirms ieraksta rediģēšanas vai startēšanas, kā arī tad, kad atsvaidzināšana tiek izmantota, kamēr tā ir apturēta. Ja ārējs labojums ir nederīgs vai konfliktē ar citu ierakstu, izlabojiet nosaukto problēmu, nevis atkārtoti startējiet serveri. Redaktors atsakās pārrakstīt failu, kas mainīts kopš tā atvēršanas; atveriet to vēlreiz, lai ielādētu jauno saturu.
 
 SERVERA IZPILDVIDES MAIŅA
-Keep pilnu servera backup pirms mainot versijas vai iekrāvēji. Izvēlieties uzstādīšanas jauno izpildlaiku, saglabājiet pārskatīto ierakstu un pēc tam atlasiet Lietot izpildlaiku Minecraft vadības centrā. Synix sagatavo oficiālo runtime atsevišķi, saglabā server.properties un pasaules mapes, un ieraksti aizstāto runtime failus. Tas netiek automātiski startēts serveri. Starts ir bloķēts, kamēr reģistrēts izpildlaiks un izvēlētais profils nepiekrīt.
+Keep pilnu servera backup pirms mainot versijas vai iekrāvēji. Servera iestatīšana → Server &amp; version → Save changes → Pārskats → Install / update. Synix sagatavo oficiālo runtime atsevišķi, saglabā server.properties un pasaules mapes, un ieraksti aizstāto runtime failus. Tas netiek automātiski startēts serveri. Starts ir bloķēts, kamēr reģistrēts izpildlaiks un izvēlētais profils nepiekrīt.
 
 Faila atrite neatceļ pasaules izmaiņas, kas veiktas pēc servera palaišanas. Nekad pieņemt pasaule atvērta ar jaunāku Minecraft vai dažādu mods var droši ielādēt ar vecāku runtime; atgūt atbilstošu pilnu backup vietā.
 
@@ -12662,20 +12662,20 @@ Ja problēma joprojām pastāv, reģistrējiet darbību, precīzu kļūdu un īs
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Savienojuma testi un spēlētāju skaits</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve">
     <value>SERVERA MODIFIKĀCIJU PAKOTNES INSTALĒŠANA VAI ATJAUNINĀŠANA
 1. Izveidojiet pilna servera rezerves kopiju un apturiet serveri. Izmantojiet Synix ar parastajām Windows atļaujām.
-2. Vispirms uzstādiet un uzstādiet iepakojuma precīzu Minecraft versiju, iekrāvēju un iekrāvēju.
-3. In Minecraft Control Center → Modi un spraudņi, izvēlieties Importēt servera pakotni. Izvēlieties Modrinth .mrpack vai pilnu serveri ZIP, kas satur faktiskos mods / plugins un konfigurācijas failus.
+2. Vispirms uzstādiet un uzstādiet iepakojuma precīzu Minecraft versiju, iekrāvēju un iekrāvēju. Servera iestatīšana → Server &amp; version → Save changes → Pārskats → Install / update
+3. Minecraft kontroles centrs → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Neobligātie servera modi tiek izlaisti, ja nav atlasīts Iekļaut papildu servera modi. Tikai Modrinth ieraksti un klientu ignorēšanas netiek importēti.
 5. Pārskatiet skenēšanas rezultātu, metadatu pārbaudes, izlaisto saturu un katru pievienojamo, aizstājamo vai noņemamo failu. Apstipriniet tikai tad, ja avots un izmaiņas ir piemērotas.
 6. Pēc instalēšanas sāciet manuāli, izlasiet konsoli un pārbaudiet atbilstošu klienta savienojumu.
 
-Importētājs nepalaiž pakotnē iekļautos palaišanas skriptus, neaizstāj pasaules un nepārraksta saknes mapes failu server.properties. Lejupielādējiet autora pilno servera pakotni, ja CurseForge klienta eksports satur tikai lejupielādes manifestu. Privātām lejupielādēm, neatbalstītiem resursdatoriem vai ielādētājiem vajadzīgi autora atbalstītie servera faili; Synix neapiet pakalpojuma sniedzēja ierobežojumus.
+Importētājs nepalaiž pakotnē iekļautos palaišanas skriptus, neaizstāj pasaules un nepārraksta saknes mapes failu server.properties. Lejupielādējiet autora pilno servera pakotni, ja CurseForge klienta eksports satur tikai lejupielādes manifestu. Privātām lejupielādēm, neatbalstītiem resursdatoriem vai ielādētājiem vajadzīgi autora atbalstītie servera faili; Synix neapiet pakalpojuma sniedzēja ierobežojumus.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth lejupielādes ir jau pārbaudītas. Atbalstītie JAR metadati tiek pārbaudīti attiecībā uz iekrāvēju, tikai klienta saturu, ID dublikātiem un deklarētajām atkarībām, neizmantojot JAR. Nezināmi metadati un sarežģīti versiju diapazoni ir jāpārskata. Tīra skenēšana vai konstatētu konfliktu trūkums negarantē, ka mod ir drošs vai saderīgs. Trūkstošās atkarības netiek klusi lejupielādētas.
 
-Atkārtoti importējot vienu un to pašu nosaukto paku var noņemt tās iepriekš pārvaldīto JARs, kas vairs nav klāt, bet tikai tad, kad šie faili joprojām atbilst to ierakstīto jaukšana. Nepārvaldītās JAR un pasaules faili netiek noņemti. Jaunā iepakojuma piegādātie konfigurācijas faili var aizstāt vecākus failus; priekšskatījumā tie tiek rādīti pirms apstiprināšanas. Atjauninot šo pakotni, saglabājiet to pašu servera-ZIP faila nosaukumu, lai tas tiktu atpazīts kā tas pats iepakojums.
+Papildinājums ID  ·  1.0 → 1.1  ·  Noņemt mod-1.0.jar  ·  Pievienot mod-1.1.jar  ·  Izmaiņu atkopšana → Atsaukt / atgūt izmaiņas
 
 PASAUĻU PĀRVALDĪBA
 Atveriet Pasaules, lai skatītu atpazītās pasaules. Importēt pasaules ZIP kopē vienu atbilstoša izdevuma pasauli jaunā nosauktā mapē; tas nepārraksta esošu pasauli un nepārveido starp Java un Bedrock. Izvēlieties instalētu pasauli un Aktivizēt pasauli, lai vienlaikus mainītu level-name un Synix pasaules iestatījumu. Nākamajā palaišanas reizē tiek ielādēta izvēlētā pasaule. Sākumvērtības maiņa ietekmē jaunas pasaules ģenerēšanu, nevis esošo reljefu.
@@ -12812,13 +12812,12 @@ Saglabājiet vietējos neobligātos RCON vai administrēšanas galapunktus, ja v
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Šai servera versijai ir nepieciešams saderīgs Metamod:Source un SourceMod. Kompilēti .smx spraudņi iet ageofchivalry/addons/sourcemod/plugins; pievienotie tulkojumi, spēļu dati un paplašinājumi saglabā dokumentētās mapes.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROLES PANELIS LI IEROBEŽOTS PROPRIETĀRAIS AVOTS – PIEEJAMA LICENCE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROLES PANELIS LI IEROBEŽOTS PROPRIETĀRAIS AVOTS – PIEEJAMA LICENCE
 
-Licences versija 1.4 — 2026. gada 11. novembris
+Licences versija 1.5 — 2026-12-21
 
 Šī ir licences redakcija, nevis lietotnes Synix versija.
 Copyright © 2026 Jason Turner. Visas tiesības aizsargātas.
-ASV Autortiesību reģistrācijas pieteikums: Gaida
 
 Šī licence attiecas uz Synix vadības paneļa programmatūru, ieskaitot tās pirmkodu, apkopotus bināros failus, lietotāja interfeisu, dokumentāciju, mākslas darbus, logotipus un citus iekļautos materiālus (kopā "Programmatūra").
 
@@ -13207,7 +13206,7 @@ Pakalpojuma sniedzēja pārvaldītam ID darbība Noņemt izvēlēto noņem šo I
 
 Tukša tabula nozīmē, ka neviens atbalstītais papildinājums nesakrīt ar izvēlēto instalēšanas apgabalu un meklēšanu. Notīrīt meklēšanu un pārbaudīt profilu, mapi un ietvaru, pirms pieņemat, ka visi faili uz diska tika meklēti.</value>
   </data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve">
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve">
     <value>Atveriet Pievienot serveri → spēļu atbalsta katalogu, lai pārbaudītu, ko Synix zina par spēli, pirms izveidot ierakstu. Katalogā izmantotas definīcijas, kas iekļautas jūsu instalētajā lietojumprogrammā.
 
 1. Meklēt spēles nosaukumu.
@@ -13215,7 +13214,7 @@ Tukša tabula nozīmē, ka neviens atbalstītais papildinājums nesakrīt ar izv
 3. Izvēlieties spēli un atveriet tās detaļas, vai veiciet dubultklikšķi uz tās rindas.
 4. Izlasiet atbalstīto iestatīšanu, servera programmu, priekšnoteikumu un verifikācijas informāciju.
 
-Notīriet filtrus, ja spēle ir negaidīti klāt. Minecraft Java un Bedrock izvēles ir daļa no tā iestatīšanas darbplūsmas, nevis divas maināmas mod sistēmas.
+Notīrīt filtrus    •    Java / Bedrock → Serveru vadības panelis → Minecraft
 
 RŪPĪGI IZLASIET IESPĒJU APRAKSTU
 Profils var piedāvāt pārvaldītu konfigurāciju, vadītu iestatīšanu, palaišanas iestatījumus vai ierobežotu/pamata atbalstu. Uzskaitīts izpildāmais fails vai Steam AppID apraksta, kā darbojas instalācija; tas neapliecina katru spēles laidienu.
@@ -13872,18 +13871,18 @@ Saglabājiet sākotnējo rezerves kopiju, līdz esat pārbaudījis atjaunoto ser
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve">
     <value>Servera darbība šobrīd tiek veikta</value>
   </data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve">
+  <data name="Content.1227ED94316199015741" xml:space="preserve">
     <value>Import Existing Server reģistrē atbalstītu instalāciju, kas jau ir diskā. Tas nav pārinstalēt un atšķiras no importējot pilnu Synix pārsūtīšanas paketi.
 
 PIRMS IMPORTĒŠANAS
 Izveidojiet atsevišķu dublējumu, ieskaitot visus ietaupījumus ārpus instalācijas mapes. Apturiet serveri un atspējojiet citu pārvaldnieku vai plānotāju, kas to varētu startēt, kamēr Synix to pārvalda.
 
 REĢISTRĒJIET INSTALĀCIJU
-1. Izvēlieties Pievienot serveri → Importēt esošo serveri.
+1. Minecraft → Import server    •    Cits — Izvēlieties Pievienot serveri → Importēt esošo serveri.
 2. Atlasiet servera instalācijas faktisko mapi, nevis saīsni, ZIP failu vai mapi spēles klients.
 3. Ļaujiet Synix to pārbaudīt, pēc tam apstipriniet noteikto spēli, izdevumu, izpildāmo failu un iestatījumus.
 4. Dodiet ierakstam unikālu nosaukumu un aizpildiet trūkstošās vērtības.
-5. Pabeigt importu, atvērt Konfigurēt, un pārskatīt tās ceļus un portus.
+5. Minecraft → Servera iestatīšana → World &amp; network (Porti)    •    Cits — Pabeigt importu, atvērt Konfigurēt, un pārskatīt tās ceļus un portus.
 6. Palaist gatavību, pēc tam veiciet vienu kontrolētu startu. Pārbaudiet, vai paredzētā pasaule un konfigurācija ir ielādēta.
 
 KO IMPORTĒŠANA MAINA
@@ -14991,8 +14990,8 @@ Satisfactory live API iespējas pieder tās Control Center un ir atsevišķi no 
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve">
     <value>GATAVS</value>
   </data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve">
-    <value>Izvēlieties Konfigurēt esošam serverim, vai izmantojiet uzstādīšanas logu veidojot to. Mainiet tikai tos laukus, kas attiecas uz jūsu spēli.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve">
+    <value>Minecraft → Servera iestatīšana    •    Cits — Izvēlieties Konfigurēt esošam serverim, vai izmantojiet uzstādīšanas logu veidojot to. Mainiet tikai tos laukus, kas attiecas uz jūsu spēli.
 
 IESĀCĒJU UN PAPILDU REŽĪMI
 Iesācēja režīms uzsver kopējos iestatījumus un ieteicamo palaišanas komandu. Uzlabotais režīms atklāj papildu tehniskās kontroles, ieskaitot atbalstītās RCON un neapstrādātas palaišanas opcijas. Pārslēgšanās režīmi neizdzēš saglabātās vērtības. Discord paziņojumi ir pieejami jebkurā režīmā.

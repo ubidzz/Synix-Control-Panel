@@ -1,6 +1,18 @@
 # Hologram mode
 
-Hologram mode is an optional compact view of the existing control panel. Open it with the diamond button beside Help in the dashboard title bar, or **Ctrl+Shift+H**. Normal Minimize continues to work independently.
+The Windows installer and standalone EXE include the full dashboard. Hologram mode adds a compact 3D view as an optional plug-in. Normal Minimize works independently.
+
+## Install or remove the plug-in
+
+1. Open **Settings → General → Hologram mode** and select **Install Hologram**.
+2. Leave Settings open while Synix downloads the matching package from **synix.info**. Once verification finishes, choose folders or miniature servers.
+3. Close Settings. Click the diamond beside Help or press **Ctrl+Shift+H**. You can use the installed plug-in offline.
+
+If the site does not have a matching download yet, the full dashboard remains available. After an app update, use **Install Hologram** again if Synix needs a different build.
+
+Select **Settings → General → Hologram mode → Remove Hologram** and confirm. Synix disables the diamond and keyboard shortcut and removes installed versions for your Windows account. If a file is in use, close and reopen Synix to finish. Settings offers **Install Hologram** again after removal. Server files, backups and preferences stay in place.
+
+## Using the compact view
 
 Choose a floating folder or miniature server, or use the server picker. The information card offers Start, Stop, Restart, Update, Backup, and Status. Disabled actions explain why they are unavailable. Online is shown only after Synix's readiness check succeeds; a running process alone is not sufficient.
 
@@ -20,7 +32,7 @@ Miniature servers have a beveled enclosure, three drive bays, ventilation slots,
 
 ## Implementation
 
-The existing WinForms entry point, message loop, solution format, and .NET 11 target remain in use. The same UI project enables WPF and hosts one modeless `HologramWindow`, with `ElementHost.EnableModelessKeyboardInterop` for keyboard input. The dashboard is hidden only after the window renders successfully.
+The WinForms dashboard loads the plug-in on first use. It passes the plug-in a server command interface and the saved preferences. The plug-in hosts one modeless WPF window with keyboard interop. The dashboard hides after the window renders successfully.
 
 Folders use tabbed, extruded meshes in `Viewport3D`, with thick sides, an angled open front, inner leaves, RGB glass surfaces, and illuminated edges. A perspective camera, directional lighting, specular highlights, and a shaded core give the scene depth. The sphere has a reflective glass surface, RGB rim and bloom, and tilted arcs. Online/busy/stopped status retains a separate colored strip on each folder.
 
@@ -32,15 +44,35 @@ Server identity uses the same installation-path identity as server history and r
 
 `ServerPanelCommands` routes both dashboard and hologram actions through the existing Core operations. Authentication, validation, confirmations, and operation leases remain in that path. Busy status and per-server history supply progress; there is no separate server launcher or backup implementation. The compact view pauses its own rendering and refresh timers when hidden, minimized, or session-locked. Server monitoring remains in Core.
 
-Publishing still produces the single executable used by the existing MSI. WPF's mixed-mode graphics dependencies are bundled for extraction on launch. The publish smoke check now loads and lays out the WPF view without displaying a window or loading live servers.
+## Publishing
 
-Changed areas:
+The EXE and MSI contain the dashboard. When the private renderer is present, publishing the Synix Control Panel project also creates a separate `Website\plugins\hologram\<build>.zip` for the Synix website.
 
-- `SynixApp/UI/Hologram/`: window, scene meshes, perspective projection, motion, placement, shared commands, selection/session model, and feature text resources.
-- `SynixApp/UI/Dashboard/MainGUI.Hologram.cs` and `MainGUI.cs`: compact-view entry/restore and shared action routing.
-- `SynixApp/UI/Settings/GeneralSettingsPage.Hologram.cs`, existing settings layout, and `SynixApp/Properties/Settings.*`: persisted options in the existing settings window.
-- `SynixApp/Program.cs`, the app project, `ApplicationUiService.cs`, and `LocalizedMessageBox.cs`: DPI, WPF packaging/startup checks, and confirmation-dialog ownership.
-- `SynixApp/Tests/UI/HologramTests.cs` and `UserInterfaceResourceTests.cs`: compact-view regression coverage and WPF resource classification.
+1. Copy the contents of `Website` into the static assets of **synix.info**, keeping the filenames and folders intact. Keep older packages available for previous releases.
+2. Verify that `https://synix.info/plugins/hologram/<build>.zip` returns the ZIP directly over HTTPS. The build log prints the exact URL. Redirects, sign-in pages and unrelated archives are rejected.
+3. Distribute the EXE and MSI through the usual release channels. Keep plug-in ZIPs on the website only.
+
+The ZIP filename is its SHA-256 digest. Synix embeds the expected digest and per-file hashes at build time. Keep the original ZIP unchanged. Repacking it produces a different download. Development builds can also load the verified renderer from local build output for testing.
+
+- `Plugins/Hologram` contains the WPF window, meshes, animation, placement and selection code.
+- `Synix.PluginContracts` defines the dashboard interfaces, models and text resources.
+- `SynixApp/SynixEngine/Plugins` handles website downloads, installation, verification and loading for first-party plug-ins.
+- `SynixApp/UI/Hologram` connects the plug-in to server commands and preferences.
+- `SynixApp/Packaging/Hologram.targets` selects WPF files from the matching Windows Desktop runtime pack and embeds the expected file hashes in Synix. The loader checks them before executing the plug-in.
+
+Keep the root `Plugins/` folder and website packages out of Git. Back up this private folder separately. A successful local publish updates `SynixApp/Packaging/Hologram.files` with only the approved checksums and filenames. Commit that file with the dashboard code. A checkout without private sources uses these checksums to verify the website download. Its tests use an in-memory package with inert data. Local builds with the renderer also run the 3D tests.
+
+Publishing with the renderer checks installation from the generated website ZIP and renders the 3D view off-screen in a temporary folder. The dashboard has a separate startup check. The automated tests must pass before the MSI is built.
+
+## Security and future plug-ins
+
+Only ship reviewed Synix code. A loaded plug-in runs with the same permissions as the dashboard. The checks establish which files Synix loads. They cannot make untrusted third-party code safe.
+
+- Give each plug-in a fixed ID, a dedicated interface and an entry point selected in the app. Keep the interface limited to the operations the plug-in needs.
+- Build a separate ZIP and embed the approved archive and file hashes in Synix. Use the shared `SynixPluginPackage` and `SynixPluginLoader` for downloads and loading. A new or changed plug-in requires a matching app build.
+- The only download origin is `https://synix.info`. The website cannot select the plug-in type, entry point, native libraries, install folder or trusted hashes. Synix rejects redirects and checks the download size and digest before reading the ZIP.
+- Synix extracts only the names listed in the application, checks the extracted files in a temporary directory and moves the complete package into place. It rejects links and unexpected files and holds the verified DLLs open while they are in use.
+- The publisher should keep the source, build machine and EXE distribution channel protected. Never load arbitrary website or third-party DLLs in the dashboard. Use an isolated process and an OS-enforced security boundary for untrusted extensions.
 
 ## Initial implementation acceptance — 2026-11-27
 

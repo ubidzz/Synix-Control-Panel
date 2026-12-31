@@ -1815,13 +1815,13 @@ Geliştirme modu: otomatik önceden yapılandırılmış yapılandırma yazmalar
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD İndirmeler ve İlerleme</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java rcon.password&apos;ye sahiptir; Bedrock&apos;un Java RCON son noktası yoktur. UTF-8 konfigürasyon desteği her RCON istemcinin karakter işlemesini kurmuyor. Kesin sunucu ve istemciyi birlikte kontrol edin.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Her bir içerik paketini ve filelist.xml&apos;i bir arada tutun ve sunucu yapılandırmasında paketleri etkinleştirin. Yayınlanan kılavuz sürüm bağımlı ayrıntıları işaretler; mevcut yolları kontrol edin.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>İlk sunucunuzu oluşturmak için bu rehberi kullanın. Synix bu bilgisayarda çalışıyor, o yüzden insanlar oynarken bilgisayarı açık bırak. Normal desteklenen bir kurulum için bir başlatma komutu yazmaya ihtiyacınız yok.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>İlk sunucunuzu oluşturmak için bu rehberi kullanın. Synix bu bilgisayarda çalışıyor, o yüzden insanlar oynarken bilgisayarı açık bırak. Normal desteklenen bir kurulum için bir başlatma komutu yazmaya ihtiyacınız yok.
 
-1. Synix&apos;i açın ve SteamCMD bağımlılık kontrolünün bitmesini bekleyin.
-2. Sunucu Ekle&apos;yi seçin ve sonra yeni bir sunucu oluşturun. Eğer sunucu dosyaları zaten mevcutsa, bunun yerine Mevcut Sunucuyu İhraç Et&apos; i seçin.
-3. Genel&apos; de eşsiz bir sunucu adı gir ve oyunu seç. Bu seçenekler göründüğü takdirde editör, oyun sürümü veya yükleyiciyi seçin.
+1. Synix → Sunucu panosu → Minecraft    •    Diğerleri — Synix&apos;i açın ve SteamCMD bağımlılık kontrolünün bitmesini bekleyin.
+2. Minecraft → New server / Import server    •    Diğerleri — Sunucu Ekle&apos;yi seçin ve sonra yeni bir sunucu oluşturun. Eğer sunucu dosyaları zaten mevcutsa, bunun yerine Mevcut Sunucuyu İhraç Et&apos; i seçin.
+3. Minecraft → Server &amp; version (Sunucu adı, Kurulum klasörü)    •    Diğerleri — Genel&apos; de eşsiz bir sunucu adı gir ve oyunu seç. Bu seçenekler göründüğü takdirde editör, oyun sürümü veya yükleyiciyi seçin.
 4. Farklı bir şeye ihtiyacınız yoksa önerilen değerleri koruyun. Etkinleştirilmiş kurulum sayfalarını gözden geçirin ve alttaki tam gerekli-ayar mesajını çözün.
-5. Sunucuyu Kaydet&apos;i seçin. Bu, kontrol paneline bir giriş ekler; bu, oyunun yüklemeyi bitirdiği anlamına gelmez.
+5. Minecraft → Review → Install server    •    Diğerleri — Sunucuyu Kaydet&apos;i seçin. Bu, kontrol paneline bir giriş ekler; bu, oyunun yüklemeyi bitirdiği anlamına gelmez.
 6. Bu girdiyi seçin ve Başlat&apos;ı seçin. Synix&apos;in gösterdiği herhangi bir uyarıya uyarak, indirme ve ilk başlatma hazırlığının bitmesine izin verin.
 7. Anlaşma, hesap girişi veya oyun içi sunucu yöneticisinde bir oturum oluşturmak gibi oyuna ait herhangi bir kurulumu tamamlayın.
 8. Bu bilgisayardan veya ev ağınızdaki başka bir cihazdan katıl. Bu işe yaradığında, modlar eklemek veya büyük değişiklikler yapmaktan önce bir yedek oluşturun.
@@ -2038,36 +2038,36 @@ Bir detay veya kaynak-monitor penceresini kapatmak oyunu durdurmaz. İstediğini
 2. Harita seçim listeleri, tickers ve parolaları tanımlamak için sunucu ayarları scriptini düzenleyiniz.
 
 3. Resmi Belge: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Sunucu panosu → Minecraft → Import server → Sunucu Dizisi (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar veya bağlantı ayarlarını seçmeden önce Minecraft sürümünü seçin. Java ve Bedrock ayrı sunucu türleridir; Bedrock Java yükleyici değildir.
 
 Sunucuyu Ayarla
-1. Bir Minecraft girdisi oluşturun ve Java veya Bedrock&apos;u seçin.
-2. Java için, seçicilerin sunduğu Minecraft sürümünü, yükleyiciyi ve uyumlu yükleyici sürümünü seçin.
-3. Dünyayı, yerli oyun modunu, oyuncu limitini, belleği, portları ve etkin güvenlik alanlarını inceleyin.
-4. Kaydet ve Başlat Synix&apos;e kadar.
-5. Herhangi bir anlaşma veya ilk başlatma mesajını kabul etmeden önce okuyun.
-6. Dünyanın yüklenmeyi bitirmesini bekleyin, sonra eşleşen istemci sürümü ve sürümü ile katılın.
+1. New server → Java / Bedrock
+2. Server &amp; version → Sunucu adı, Kurulum klasörü. Java için, seçicilerin sunduğu Minecraft sürümünü, yükleyiciyi ve uyumlu yükleyici sürümünü seçin.
+3. World &amp; network → Harita / dünya, Dünya tohumu, Oyun modu, Azami oyuncu sayısı, Portlar (Java → Sunucu RAM'i (GB), Query, RCON)
+4. İsteğe bağlı — Automation (Yedekler, Yeniden başlat) · Discord
+5. Review → Install server. Herhangi bir anlaşma veya ilk başlatma mesajını kabul etmeden önce okuyun.
+6. Başlat. Dünyanın yüklenmeyi bitirmesini bekleyin, sonra eşleşen istemci sürümü ve sürümü ile katılın.
 7. Modlar eklemeden önce çalışma dünyasını yedekle.
 
 Java ve Bedrock
-Java seçenekleri Vanilla, Fabric, Forge, NeoForge, Paper ve Purpur&apos;u içerir. Versiyon ve yapı seçicilerini kullanın; Paper ve Purpur eklentileri kullanırken, Fabric, Forge ve NeoForge eşleşen modları kullanır. Synix, resmi sağlayıcısından seçilen çalışma süresini indirir.
+Java → Server &amp; version → Oyun sürümü + Yükleyici. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Eklentiler. JAR meta verilerini ve bağımlılıkları inceleyin, bireysel eklentileri yönetin veya tam bir sunucu paketini inceleyin. Paketin tam oyun versiyonunu ve yükleyici yapısını kullan. Uyumluluk kontrolleri tavsiye niteliğindedir ve kodun güvenli olduğunu veya her mod&apos;un çalışacağını kanıtlamaz.
 
 Bedrock, resmi Bedrock Dedicated Server paketini kullanır ve Java&apos;i kullanmaz.
 
 Modları eşle
 Modların istediği yükleyiciyi seçin. Minecraft sürümünü, yükleyiciyi, bağımlılıkları ve herhangi bir istemci tarafı gereksinimini karşılayın.
 
-Fabric, Forge, NeoForge, ve plugin-server paketleri değiştirilebilir değildir. Modlar veya eklentiler dizini oluşturmak gerekli yükleyici veya sunucu çerçevesini yüklemez. Kataloğu Gez otomatik modpack veya bağımlılık kurulumu değildir.
+Fabric / Quilt, Forge, NeoForge, ve plugin-server paketleri değiştirilebilir değildir. Modlar veya eklentiler dizini oluşturmak gerekli yükleyici veya sunucu çerçevesini yüklemez. Kataloğu Gez otomatik modpack veya bağımlılık kurulumu değildir.
 
 Yapılandırma
-Yapılandır server.properties ve sürüm-özel ayarları yönetir. Java ayrıca Gözlemci modunu da sunmaktadır. Teknik değerler ve komut form Minecraft beklenir.
+Sunucu kurulumu → Sürüm türü (Java / Bedrock). Java ayrıca Gözlemci modunu da sunmaktadır. Teknik değerler ve komut form Minecraft beklenir.
 
-Sunucu Seçenekleri&apos;nden, Minecraft Kontrol Merkezi&apos;ni açın. Ayarları sayfası, sunucunun düzenleyici yapılandırma dosyalarını listeler. Edit File metin düzenlemesi sağlar; Structured Editor mevcut format-aware editörü sağlar. Her ikisi de sunucu durdurulurken değişiklikleri kaydeder. Portlar, oyuncu limiti, dünya, tohum, mod ve komuta kanalı ayarları gibi bilinen server.properties değerleri de Synix&apos;nin kaydedilmiş girişini günceller. Reklamlanan isim / MOTD yerel giriş adından ayrıdır. Bilinmeyen mod ayarları kendi dosyalarında kalır.
+Durdur → Ayarlar ve dosyalar → Seçili dosyayı düzenle / Yapılandırılmış düzenleyici. server.properties ve mod/plugin yapılandırma dosyalarını düzenleyebilirsiniz. Synix tarafından kullanılan değerler, server.properties kaydedildiğinde senkronize edilir. Advertised name / MOTD, bu girişin yerel adından ayrıdır. Yenile, durdurulduğunda dış yapılandırma değişikliklerini yeniden yükler.
 
 Synix, bu ayarları girdiyi düzenlemeden veya başlatmadan önce tekrar okur ve Yenile durdurulduğunda kullanıldığında. Eğer bir dış düzenleme geçersizse veya başka bir girişle çelişiyorsa, sunucuyu tekrar başlatmak yerine adı verilen sorunu düzeltin. Bir editör, açıldığından beri değişen bir dosyanın üzerine yazmayı reddetti; yeni içeriği yüklemek için yeniden açın.
 
 Sunucu yürütme zamanını değiştirme
-Sürüm veya yükleyicileri değiştirmeden önce tam bir sunucu yedeklemesini tut. Kurulum&apos;da yeni bir yürütme zamanı seçin, incelenen girdiyi kaydedin, sonra Minecraft Kontrol Merkezi&apos;nde Uygula Runtime&apos;ı seçin. Synix, resmi yürütme sürecini ayrı olarak hazırlar, server.properties ve dünya klasörlerini korur ve değiştirilen yürütme süreci dosyalarını kaydeder. Sunucuyu otomatik olarak başlatmaz. Kayıtlı bir yürütme zamanı ve seçilen profil anlaşmazlık halindeyken başlatma engellenir.
+Sürüm veya yükleyicileri değiştirmeden önce tam bir sunucu yedeklemesini tut. Sunucu kurulumu → Server &amp; version → Save changes → Genel bakış → Install / update. Synix, resmi yürütme sürecini ayrı olarak hazırlar, server.properties ve dünya klasörlerini korur ve değiştirilen yürütme süreci dosyalarını kaydeder. Sunucuyu otomatik olarak başlatmaz. Kayıtlı bir yürütme zamanı ve seçilen profil anlaşmazlık halindeyken başlatma engellenir.
 
 Bir dosya geri döndürme, sunucu başlatıldıktan sonra yapılan dünya değişikliklerini geri çevirmez. Daha yeni Minecraft veya farklı modlarla açılan bir dünyanın daha eski bir runtime tarafından güvenli bir şekilde yüklenebileceğini asla varsaymayın; bunun yerine eşleşen tam yedeklemeyi geri getirin.
 
@@ -2285,19 +2285,19 @@ Sorun devam ederse, daha fazla ilişkisiz değişiklik yapmadan önce eylemi, ke
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Özel sunucu GameUserSettings.ini&apos;i oluşturur. Synix, oluşturulan dosyayı korur ve başlatma seçenekleri aracılığıyla sunulan sunucu ayarlarını yönetir.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bu sunucu sürümü için uyumlu bir Metamod:Source ve SourceMod yapı gerektirir. Derlenmiş.smx eklentileri fortressforever/addons/sourcemod/plugins&apos;e gider; eşlik eden çeviriler, gamedata ve eklentiler belgelenmiş klasörlerini korurlar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Bağlantı Testleri ve Oyuncu Sayıları</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Sunucu modpack&apos;ini yükle veya güncelleştir
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Sunucu modpack&apos;ini yükle veya güncelleştir
 1. Tüm sunucudan bir yedek yap ve sunucuyu durdur. Normal Windows izinleriyle Synix&apos;i kullanın.
-2. Paketin tam Minecraft sürümünü, yükleyicisini ve yükleyicisini önceden ayarlayın ve uygulayın.
-3. Minecraft Kontrol Merkezi → Modlar ve Eklentiler&apos;de, Import Server Pack&apos;i seçin. Modrinth.mrpack veya gerçek mods/plugins ve konfigürasyon dosyaları içeren tam bir sunucu ZIP seçiniz.
+2. Paketin tam Minecraft sürümünü, yükleyicisini ve yükleyicisini önceden ayarlayın ve uygulayın. Sunucu kurulumu → Server &amp; version → Save changes → Genel bakış → Install / update
+3. Minecraft kontrol merkezi → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Opsiyonel sunucu modları Opsiyonel sunucu modları dahil et seçilmedikçe atlatılmaktadır. Sadece istemci Modrinth girişleri ve istemci üstlenmeleri ithal edilmez.
 5. Tarama sonucunu, meta veri kontrollerini, atlatılmamış içeriği ve eklenecek, değiştirilecek veya kaldırılacak her dosyayı inceleyin. Sadece kaynak ve değişiklikler uygunsa doğrula.
 6. Kurulumdan sonra el ile başlatın, konsolu okuyun ve eşleşen bir istemci bağlantısını test edin.
 
-İhracatçı paket-temin edilmiş başlatma scriptlerini çalıştırmaz, dünyaları değiştirmez veya kök server.properties&apos;i değiştirmez. Bir CurseForge istemci ihracatında sadece bir indirme manifes bulunursa yazarın tam sunucu paketini indirin. Özel indirmeler, desteklenmeyen hostlar veya desteklenmeyen yükleyicilerin yazarın desteklenen sunucu dosyalarına ihtiyacı vardır; Synix sağlayıcı kısıtlamalarını atlamaz.
+İhracatçı paket-temin edilmiş başlatma scriptlerini çalıştırmaz, dünyaları değiştirmez veya kök server.properties&apos;i değiştirmez. Bir CurseForge istemci ihracatında sadece bir indirme manifes bulunursa yazarın tam sunucu paketini indirin. Özel indirmeler, desteklenmeyen hostlar veya desteklenmeyen yükleyicilerin yazarın desteklenen sunucu dosyalarına ihtiyacı vardır; Synix sağlayıcı kısıtlamalarını atlamaz.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth indirmeler hash-kontrol edildi. Desteklenen JAR meta verileri yükleyici, yalnızca istemci içeriği, çifte ID&apos;ler ve JAR&apos;ı çalıştırmadan ilan edilen bağımlılıklar için kontrol edilir. Bilinmeyen meta verileri ve karmaşık versiyon aralıkları gözden geçirilmelidir. Temiz bir tarama veya tanımlanmış çatışmaların eksikliği bir mod&apos;un güvenli veya uyumlu olduğunu garanti etmez. Kayıp bağımlılıklar sessizce indirilmez.
 
-Aynı isimli paketi yeniden ithal etmek, artık mevcut olmayan önceden yönetilen JAR&apos;larını kaldırabilir, ancak sadece bu dosyalar hala kaydedilmiş hash&apos;larına uyumlu olduğunda. Yönetilmeyen JAR&apos;lar ve dünya dosyaları silinmez. Yeni paket tarafından sağlanan yapılandırma dosyaları eskilerinin yerini alabilir; önizleme onları doğrulamadan önce gösterir. Bu paketi güncellerken aynı server-ZIP dosya adını tut, böylece aynı paket olarak tanınır.
+Eklenti kimliği  ·  1.0 → 1.1  ·  Kaldır mod-1.0.jar  ·  Ekle mod-1.1.jar  ·  Değişiklikleri kurtarma → Değişikliği geri al / kurtar
 
 DÜNYA İDARİSİ
 Tanınan dünyaları listelemek için Dünyaları kullanın. Import World ZIP, bir eşleşen sürüm dünyasını yeni adı verilen bir klasöre kopyalar; mevcut bir dünya üzerinde yazmaz veya Java ve Bedrock arasında dönüştürmez. Bir yüklü dünyayı seçin ve seviye-adını ve Synix&apos;in dünya ayarlarını birlikte değiştirmek için Dünyayı Etkinleştir&apos;i seçin. Bir sonraki başlatma seçilen dünyayı yükler. Tohumları değiştirmek yeni bir dünya yaratmayı etkiler, mevcut araziyi değil.
@@ -2395,13 +2395,12 @@ Güvenli bir uzaktan yönetim düzenlemesine sahip olmadıkça RCON veya yöneti
 
 3. Resmi Belge: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Bu sunucu sürümü için uyumlu bir Metamod:Source ve SourceMod yapı gerektirir. Derlenmiş.smx eklentileri ageofchivalry/addons/sourcemod/plugins&apos;e gider; eşlik eden çeviriler, gamedata ve eklentiler belgelenmiş klasörlerini korurlar.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROL PANELİ - Kısıtlı Özel Kaynak Lisansı
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROL PANELİ - Kısıtlı Özel Kaynak Lisansı
 
-Lisans revizyonu 1.4 — 11 Kasım 2026
+Lisans revizyonu 1.5 — 2026-12-21
 
 Bu, Synix uygulamasının sürümü değil, lisansın revizyonudur.
 Telif hakkı © 2026 Jason Turner. Tüm hakları saklıdır.
-U.S. Telif Hakları Kayıt Başvurusu: Bekleniyor
 
 Bu lisans, kaynak kodu, derlenmiş ikililer, kullanıcı arayüzü, belgeler, sanat eserleri, logolar ve diğer dahili materyaller (toplumsal olarak &quot;Software&quot;) dahil olmak üzere Synix Kontrol Paneli yazılımı için geçerlidir.
 
@@ -2752,14 +2751,14 @@ Kataloğu Gez, sağlayıcı web sitesini açar. Otomatik olarak bağımlılıkla
 Bir sağlayıcı tarafından yönetilen bir ID için, Seçileni kaldır bu ID&apos;yi Synix&apos;in desteklediği konfigürasyondan kaldırır; yerel bir paket rollback değildir. Synix, her manuel düzenlemeyi değil, yaptığı değişiklikleri kaydeder. Bağımsız tam sunucu yedeklemelerini koruyun: bir mod&apos;u kaldırmak, bir dünyayı yüklenemez ya da mod&apos;a ait içeriği kaldırabilir.
 
 Boş bir tablo, seçilen kurulum alanına ve aramalara uyan desteklenen eklentilerin olmadığı anlamına gelir. Diskteki tüm dosyaların araştırıldığını varsaymadan önce Arama&apos; yı temizle ve profil, dizin ve çerçeveyi kontrol et.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Giriş oluşturmadan önce Synix&apos;in bir oyun hakkında ne bildiğini kontrol etmek için Sunucu Ekle → Oyun Destek Kataloğu&apos;nu açın. Katalog, yüklü uygulamanızla birlikte gelen tanımları kullanır.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Giriş oluşturmadan önce Synix&apos;in bir oyun hakkında ne bildiğini kontrol etmek için Sunucu Ekle → Oyun Destek Kataloğu&apos;nu açın. Katalog, yüklü uygulamanızla birlikte gelen tanımları kullanır.
 
 1. Oyun adını ara.
 2. Listeyi daraltmak için yapılandırma, oyuncu verileri, crossplay, uyumluluk veya doğrulama filtrelerini kullanın.
 3. Oyunu seçin ve detaylarını açın veya satırına çift tıklayın.
 4. Desteklenen kurulum, sunucu-program, önkoşul ve doğrulama bilgilerini oku.
 
-Oyun beklenmedik bir şekilde yoksa filtreleri temizle. Minecraft&apos;in Java ve Bedrock seçimleri, iki değiştirilebilir mod sistemi yerine kurulum çalışma akışının bir parçasıdır.
+Filtreleri Sil    •    Java / Bedrock → Sunucu panosu → Minecraft
 
 Yetenekleri dikkatlice okuyun.
 Bir profil yönetilen yapılandırma, rehberli kurulum, başlatma ayarları veya sınırlı / temel destek sunabilir. Listelenmiş bir yürütülen dosya veya Steam uygulama kimliği, kurulumun nasıl çalıştığını açıklar; her oyun çıkışını onaylamaz.
@@ -3191,17 +3190,17 @@ Geri döndürülen sunucu ve istemci bağlantısını test edinceye kadar orijin
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Senaryolar</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Uyumlu derlenmiş modlar Mods/UserCode.&apos;e gidiyor. Eco&apos;in API sürümünü eşle ve gerekli eşlik eden varlıkları koru.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Şu anda bir sunucu işlemi devam etmektedir</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Mevcut Sunucuyu İhraç Et, diskte zaten bulunan desteklenen bir kurulumu kaydeder. Bu bir yeniden yükleme değildir ve tam bir Synix transfer paketini ithal etmekten farklıdır.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Mevcut Sunucuyu İhraç Et, diskte zaten bulunan desteklenen bir kurulumu kaydeder. Bu bir yeniden yükleme değildir ve tam bir Synix transfer paketini ithal etmekten farklıdır.
 
 İthalattan Önce
 Kurulum dizininin dışındaki herhangi bir kayda dahil olmak üzere ayrı bir yedek oluşturun. Sunucuyu durdurun ve Synix onu yönetiyorken onu başlatabilecek başka bir yönetici veya planlayıcıyı etkisiz hale getirin.
 
 Kurulumu kayıt et
-1. Sunucu Ekle → Mevcut Sunucuyu İhraç et&apos;i seçin.
+1. Minecraft → Import server    •    Diğerleri — Sunucu Ekle → Mevcut Sunucuyu İhraç et&apos;i seçin.
 2. Gerçek sunucu kurulum dizinini seçin, kısayol, ZIP dosyası veya oyun-istemci dizini değil.
 3. Synix&apos;e kontrol etmesini ve sonra tespit edilen oyunu, sürümünü, yürütülen dosyayı ve ayarları doğrulamasını sağla.
 4. Girişe eşsiz bir isim ver ve eksik değerleri tamamla.
-5. İthalatı tamamlayın, Konfigure&apos;yi açın ve yolları ve portları inceleyin.
+5. Minecraft → Sunucu kurulumu → World &amp; network (Portlar)    •    Diğerleri — İthalatı tamamlayın, Konfigure&apos;yi açın ve yolları ve portları inceleyin.
 6. Hazırlık&apos;ı çalıştırın, sonra kontrollü bir başlatma yapın. İstenilen dünyanın ve yapılandırmanın yüklendiğini kontrol et.
 
 Önemli olan ne?
@@ -3912,7 +3911,7 @@ Satisfactory&apos;in canlı API seçenekleri Kontrol Merkezi&apos;ne aittir ve d
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>-mods argümanı ile CurseForge proje ID&apos;lerini kullan. Cooked WindowsServer paketler ve sağlayıcı kimliği eşleşmeli; yalnızca bir.uplugin klasörü kopyalamak, sağlayıcı tarafından yönetilen bir mod kaydetmez.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Sadece gerekli kurulum adımlarını inceledikten sonra devam edin.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Hazır</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Mevcut bir sunucu için Yapılandır&apos;ı seçin, ya da yeni bir sunucu oluştururken kurulum penceresini kullanın. Sadece oyununuza uygun alanları değiştirin.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Sunucu kurulumu    •    Diğerleri — Mevcut bir sunucu için Yapılandır&apos;ı seçin, ya da yeni bir sunucu oluştururken kurulum penceresini kullanın. Sadece oyununuza uygun alanları değiştirin.
 
 Başlangıç ve İleri Modlar
 Başlangıç modu, ortak ayarları ve önerilen başlatma komutunu vurgular. İleri modu, desteklenen RCON ve ham başlatma seçenekleri de dahil olmak üzere ek teknik kontrolleri ortaya çıkarır. Modları değiştirmek kaydedilmiş değerleri silmez. Discord bildirimleri her iki modda da mevcuttur.
@@ -5765,7 +5764,7 @@ Erişim tarihi: 2008-08-05.  ^ &quot;{4} - Oyun bağlantı noktası {5} - Query
 Dünya: {7}
 Reklam adı / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft sunucu paketi (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Bu güvenilir sunucu paketini ihraç etmeli miyim? Bir Modrinth paketi onaylanmış HTTPS kaynaklarından referans dosyalarını indirebilir. Modlar ve oyun scriptleri oyun sunucusu içinde kod yürütür. Tasarım, hash, uyumluluk ve mevcut antivirüs kontrolleri güvenlik garantisi değildir. Uygulamadan önce tüm değişiklikleri inceleyin.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Bu güvenilir sunucu paketini ihraç etmeli miyim? Bir Modrinth / CurseForge paketi onaylanmış HTTPS kaynaklarından referans dosyalarını indirebilir. Modlar ve oyun scriptleri oyun sunucusu içinde kod yürütür. Tasarım, hash, uyumluluk ve mevcut antivirüs kontrolleri güvenlik garantisi değildir. Uygulamadan önce tüm değişiklikleri inceleyin.</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>Çevrimiçi isimler ve kaydedilmiş erişim listelerini görmek için yenile. Bir oyuncu adını seçin veya yazın, sonra eylemi gözden geçirin. Komutlar çalıştırılan bir sunucu ve çalışan bir konsol bağlantısı gerektirir. Bedrock Java ban komutlarını desteklemez.</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>Uygulamadan önce gözden geçirin: {0} new • {1} replaced • {2} removed. Önceki dosyalar geri kazanmak için tutulur. Sunucu başlatılmadı.</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>Hazır. Sunucu otomatik olarak başlatılmamıştır.</value></data>

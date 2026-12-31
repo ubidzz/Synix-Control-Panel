@@ -11256,7 +11256,7 @@ Java: {2} • RAM ကန့်သတ်ချက်: {3} GB
     <value>နောက်တစ်ကြိမ်မှာ ရွေးချယ်ထားတဲ့ ကမ္ဘာကို သုံးလား။ လက်ရှိကမ္ဘာက စကေးပေါ်မှာပဲ ကျန်နေတာပါ။ ဒီ server ရဲ့ edition, version နဲ့ mods တွေနဲ့ ကိုက်ညီတဲ့ world တစ်ခုကိုပဲ ရွေးပါ။</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>ဒီ ယုံကြည်ရတဲ့ ဆာဗာအိတ်ကို တင်သွင်းလား။ Modrinth pack တစ်ခုက HTTPS အရင်းအမြစ်များမှ ရည်ညွှန်းသော ဖိုင်များကို Download လုပ်နိုင်သည်။ Mods နဲ့ game script တွေက game server ထဲမှာ code ကို run လုပ်တယ်။ အသွင်အပြင်၊ ဟက်ရှ်၊ ကိုက်ညီမှုနဲ့ ရှိနိုင်တဲ့ အန်တီဗိုင်းရပ်စ် စစ်ဆေးမှုဟာ လုံခြုံရေး အာမခံချက် မဟုတ်ပါ။ အပြောင်းအလဲအားလုံးကို အသုံးမပြုခင် ပြန်လည်သုံးသပ်ပါ။</value>
+    <value>ဒီ ယုံကြည်ရတဲ့ ဆာဗာအိတ်ကို တင်သွင်းလား။ Modrinth / CurseForge pack တစ်ခုက HTTPS အရင်းအမြစ်များမှ ရည်ညွှန်းသော ဖိုင်များကို Download လုပ်နိုင်သည်။ Mods နဲ့ game script တွေက game server ထဲမှာ code ကို run လုပ်တယ်။ အသွင်အပြင်၊ ဟက်ရှ်၊ ကိုက်ညီမှုနဲ့ ရှိနိုင်တဲ့ အန်တီဗိုင်းရပ်စ် စစ်ဆေးမှုဟာ လုံခြုံရေး အာမခံချက် မဟုတ်ပါ။ အပြောင်းအလဲအားလုံးကို အသုံးမပြုခင် ပြန်လည်သုံးသပ်ပါ။</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>စစ်ဆေးမှုတွေက မော်ဒယ်ကုဒ်ကို မထည့်ဘဲ metadata ကိုဖတ်တယ်။ ရှုပ်ထွေးတဲ့ ဗားရှင်းအကွာအဝေးများ၊ အခြေအနေဆိုင်ရာ မှီခိုချက်များနှင့် ဘက်ဒရယ်/အမွေအနှစ် metadata အချို့သည် လက်နဲ့ စစ်ဆေးရန်လိုအပ်သည်။ ဒီစစ်ဆေးမှုတွေက malware တွေရဲ့ ကိုက်ညီမှု (သို့) မရှိမှုကို အာမခံမပေးပါဘူး။</value>
@@ -11636,13 +11636,13 @@ ARK က ဒီ Mod ကို {2} ကနေ ဆာဗာစတင်တဲ့အ�
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads နှင့် တိုးတက်မှု</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java တွင် rcon.password ရှိသည်။ Bedrock မှာ Java RCON အပြီးသတ်မှတ်ချက်မရှိပါ။ UTF-8 configuration support ကတော့ RCON client တစ်ခုစီရဲ့ character handling ကို သတ်မှတ်မထားပါဘူး။ Server နဲ့ Client ကို အတူတကွ စစ်ဆေးပါ။</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Content package တစ်ခုစီနဲ့ filelist.xml ကို အတူတူထားပြီး server ရဲ့ configuration မှာ packages တွေကို enable လုပ်ပါ။ ထုတ်ဝေထားသော လမ်းညွှန်ချက်များ၏ ဗားရှင်းအပေါ် မူတည်သည့် အသေးစိတ်အချက်အလက်များ လက်ရှိလမ်းကြောင်းတွေကို စစ်ဆေးပါ။</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>သင့်ရဲ့ ပထမဆုံး ဆာဗာကို ဖန်တီးဖို့ ဒီလမ်းညွှန်ကို သုံးပါ။ Synix က ဒါကို ဒီ PC မှာ လည်ပတ်တယ်၊ ဒီတော့ လူတွေ ကစားနေတုန်း PC ကို ဖွင့်ထားပါ။ ပုံမှန် ထောက်ပံ့တဲ့ setup အတွက် launch command ကို ရေးဖို့မလိုပါဘူး။
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>သင့်ရဲ့ ပထမဆုံး ဆာဗာကို ဖန်တီးဖို့ ဒီလမ်းညွှန်ကို သုံးပါ။ Synix က ဒါကို ဒီ PC မှာ လည်ပတ်တယ်၊ ဒီတော့ လူတွေ ကစားနေတုန်း PC ကို ဖွင့်ထားပါ။ ပုံမှန် ထောက်ပံ့တဲ့ setup အတွက် launch command ကို ရေးဖို့မလိုပါဘူး။
 
-1. Synix ကိုဖွင့်ပြီး SteamCMD မှီခိုမှု စစ်ဆေးမှုကို ပြီးအောင်လုပ်ပါ။
-2. Server ကို Add လုပ်ပြီး Server အသစ်တစ်ခု ဖန်တီးပါ။ Server ဖိုင်တွေ ရှိပြီးသားဆိုရင် Import Existing Server ကို ရွေးပါ။
-3. General မှာတော့ ထူးခြားတဲ့ ဆာဗာနာမည်တစ်ခုထည့်ပြီး ဂိမ်းကိုရွေးပါ။ ဒီရွေးချယ်စရာတွေပေါ်လာရင် ထုတ်ပြန်ချက်၊ ဂိမ်းဗားရှင်း (သို့) Loader ကို ရွေးပါ။
+1. Synix → Server Dashboard ကို → Minecraft    •    အခြား — Synix ကိုဖွင့်ပြီး SteamCMD မှီခိုမှု စစ်ဆေးမှုကို ပြီးအောင်လုပ်ပါ။
+2. Minecraft → New server / Import server    •    အခြား — Server ကို Add လုပ်ပြီး Server အသစ်တစ်ခု ဖန်တီးပါ။ Server ဖိုင်တွေ ရှိပြီးသားဆိုရင် Import Existing Server ကို ရွေးပါ။
+3. Minecraft → Server &amp; version (ဆာဗာနာမည်, Folder ကို Install လုပ်ပါ)    •    အခြား — General မှာတော့ ထူးခြားတဲ့ ဆာဗာနာမည်တစ်ခုထည့်ပြီး ဂိမ်းကိုရွေးပါ။ ဒီရွေးချယ်စရာတွေပေါ်လာရင် ထုတ်ပြန်ချက်၊ ဂိမ်းဗားရှင်း (သို့) Loader ကို ရွေးပါ။
 4. အခြားတစ်ခုခု မလိုရင် အကြံပြုထားတဲ့ တန်ဖိုးတွေကို ထိန်းထားပါ။ enable လုပ်ထားတဲ့ setup page တွေကို ကြည့်ပြီး အောက်ခြေမှာ လိုအပ်တဲ့ setting message ကို ဖြေရှင်းပါ။
-5. Save Server ကိုရွေးပါ။ ဒါက Dashboard ထဲမှာ entry တစ်ခု ထည့်ပေးတယ်။ ဒါက ဂိမ်းကို တပ်ဆင်ပြီးပြီလို့ မဆိုလိုပါဘူး။
+5. Minecraft → Review → Install server    •    အခြား — Save Server ကိုရွေးပါ။ ဒါက Dashboard ထဲမှာ entry တစ်ခု ထည့်ပေးတယ်။ ဒါက ဂိမ်းကို တပ်ဆင်ပြီးပြီလို့ မဆိုလိုပါဘူး။
 6. အဲဒီ entry ကို ရွေးပြီး Start ကို ရွေးပါ။ Synix ကပြသတဲ့ ညွှန်ကြားချက်တိုင်းကို လိုက်နာပြီး Download နဲ့ ပထမဦးဆုံးစတင်ပြင်ဆင်မှုကို ပြီးအောင်လုပ်ပါ။
 7. ဂိမ်းပိုင်ဆိုင်တဲ့ ဘယ် setup ကိုမဆို ပြီးစီးပါ၊ ဥပမာ သဘောတူညီချက်တစ်ခု၊ အကောင့်ဝင်ရောက်ခြင်း (သို့မဟုတ်) ဂိမ်းအတွင်းရှိ ဆာဗာ မန်နေဂျာမှာ အစည်းအဝေးတစ်ခု ဖန်တီးခြင်းပါ။
 8. ဒီကွန်ပျူတာ (သို့) အိမ်ကွန်ရက်ထဲက အခြားကိရိယာတစ်ခုကနေ ချိတ်ဆက်ပါ။ ဒါက အလုပ်ဖြစ်သွားတာနဲ့ မော်ဒယ်တွေ မဖြည့်ခင် (သို့) အဓိကအပြောင်းအလဲတွေ မလုပ်ခင် Backup ကို ဖန်တီးပါ။
@@ -11859,36 +11859,36 @@ Connection Information သည်လိပ်စာများ၊ဆိပ်က
 2. မြေပုံရွေးချယ်မှုစာရင်းများ၊ ticker များနှင့် စကားဝှက်များကို သတ်မှတ်ရန် Server Settings Script ကို တည်းဖြတ်ပါ။
 
 3. တရားဝင် မှတ်တမ်း: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Mods (သို့) Connection Settings များကို ရွေးရန်မတိုင်မီ Minecraft Edition ကိုရွေးပါ။ Java နှင့် Bedrock တို့သည် သီးခြား server အမျိုးအစားများဖြစ်ပါသည်။ Bedrock သည် Java Loader မဟုတ်ပါ။
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard ကို → Minecraft → Import server → Server Folder ကို (Java → Start.bat, Bedrock → bedrock_server.exe). Mods (သို့) Connection Settings များကို ရွေးရန်မတိုင်မီ Minecraft Edition ကိုရွေးပါ။ Java နှင့် Bedrock တို့သည် သီးခြား server အမျိုးအစားများဖြစ်ပါသည်။ Bedrock သည် Java Loader မဟုတ်ပါ။
 
 SERVER ကို SET UP လုပ်ပါ။
-1. Minecraft entry ကို ဖန်တီးပြီး Java သို့မဟုတ် Bedrock ကိုရွေးပါ။
-2. Java အတွက် ရွေးချယ်သူတွေက ပေးတဲ့ Minecraft ဗားရှင်း၊ Loader နဲ့ Compatible Loader ဗားရှင်းကို ရွေးပါ။
-3. ကမ္ဘာကြီး၊ ဒေသခံဂိမ်းပုံစံ၊ ကစားသမား အကန့်အသတ်၊ မှတ်ဉာဏ်၊ ဆိပ်ကမ်းများနဲ့ လုံခြုံရေး ကွင်းတွေကို ကြည့်ပါ။
-4. Save လုပ်ပြီး Synix ကနေ Start လုပ်ပါ။
-5. သဘောတူညီချက်တစ်ခုခုကို လက်ခံခင် ဖတ်ရှုပါ။
-6. ကမ္ဘာကြီး တင်ပြီးသွားတဲ့အထိ စောင့်ပါ၊ ပြီးရင် လိုက်ဖက်တဲ့ ဖောက်သည်ထုတ်ပြန်မှုနဲ့ ဗားရှင်းနဲ့ ပေါင်းလိုက်ပါ။
+1. New server → Java / Bedrock
+2. Server &amp; version → ဆာဗာနာမည်, Folder ကို Install လုပ်ပါ. Java အတွက် ရွေးချယ်သူတွေက ပေးတဲ့ Minecraft ဗားရှင်း၊ Loader နဲ့ Compatible Loader ဗားရှင်းကို ရွေးပါ။
+3. World &amp; network → မြေပုံ / ကမ္ဘာကြီး, ကမ္ဘာ့ မျိုးစေ့များ, ဂိမ်းပုံစံ, Max ကစားသမားများ, ဆိပ်ကမ်းများ (Java → Server RAM (GB), Query, RCON)
+4. ရွေးချယ်စရာ — Automation (Backup များ, ပြန်စတင်ခြင်း) · Discord
+5. Review → Install server. သဘောတူညီချက်တစ်ခုခုကို လက်ခံခင် ဖတ်ရှုပါ။
+6. စလိုက်ပါ. ကမ္ဘာကြီး တင်ပြီးသွားတဲ့အထိ စောင့်ပါ၊ ပြီးရင် လိုက်ဖက်တဲ့ ဖောက်သည်ထုတ်ပြန်မှုနဲ့ ဗားရှင်းနဲ့ ပေါင်းလိုက်ပါ။
 7. Mods မဖြည့်ခင် အလုပ်လောကကို back up လုပ်ပါ။
 
 JAVA နဲ့ BEDROCK
-Java ရွေးချယ်မှုများတွင် Vanilla, Fabric, Forge, NeoForge, Paper နှင့် Purpur တို့ပါဝင်သည်။ Version ကိုသုံးပြီး Selector တွေကို တည်ဆောက်ပါ။ Paper နှင့် Purpur တို့သည် plugins များကိုအသုံးပြုကြပြီး Fabric, Forge နှင့် NeoForge တို့သည်၎င်းတို့၏အဆင်တူသော mods များကိုသုံးသည်။ Synix က ၎င်း၏ တရားဝင်ပေးသွင်းသူမှ ရွေးချယ်သော runtime ကို download လုပ်သည်။
+Java → Server &amp; version → ဂိမ်းပုံစံ + ဝန်ဆောင်မှု. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins များ. JAR metadata နှင့် dependencies များကို စစ်ဆေးခြင်း၊ တစ်ဦးချင်း add-ons များကို စီမံခန့်ခွဲခြင်း၊ (သို့) server pack တစ်ခုလုံးကို စစ်ဆေးခြင်း။ Pack ရဲ့ တိကျတဲ့ ဂိမ်းဗားရှင်းနဲ့ Loader build ကို သုံးပါ။ လိုက်ဖက်မှု စစ်ဆေးမှုဟာ အကြံပြုချက်ဖြစ်ပြီး ကုဒ်ဟာ လုံခြုံတယ်လို့ (သို့) မော်ဒယ်တိုင်း အလုပ်ဖြစ်မယ်ဆိုတာ သက်သေမပြပါဘူး။
 
 Bedrock သည် တရားဝင် Bedrock Dedicated Server package ကိုအသုံးပြုပြီး Java ကိုမသုံးပါ။
 
 MOD တွေကို လိုက်ဖက်အောင်လုပ်ပါ။
 သင့်ရဲ့ mods တွေလိုတဲ့ Loader ကို ရွေးပါ။ Minecraft ဗားရှင်း၊ Loader၊ မှီခိုချက်များနှင့် Client ဘက်မှ လိုအပ်ချက်များနှင့် ကိုက်ညီပါ။
 
-Fabric, Forge, NeoForge နှင့် Plugin-server packages တို့ကို လဲလှယ်လို့မရပါ။ Mods (သို့) plugins folder ကိုဖန်တီးခြင်းသည်လိုအပ်သော loader သို့မဟုတ် server framework ကိုမတပ်ပါ။ Browse Catalog သည် အလိုအလျောက် Modpack သို့မဟုတ် မှီခိုမှု တပ်ဆင်ခြင်းမဟုတ်ပါ။
+Fabric / Quilt, Forge, NeoForge နှင့် Plugin-server packages တို့ကို လဲလှယ်လို့မရပါ။ Mods (သို့) plugins folder ကိုဖန်တီးခြင်းသည်လိုအပ်သော loader သို့မဟုတ် server framework ကိုမတပ်ပါ။ Browse Catalog သည် အလိုအလျောက် Modpack သို့မဟုတ် မှီခိုမှု တပ်ဆင်ခြင်းမဟုတ်ပါ။
 
 ဖွဲ့စည်းပုံ
-Configure က server.properties နဲ့ Edition-specific setting တွေကို စီမံပေးပါတယ်။ Java ဟာ Spectator mode ကိုလည်း ပေးထားပါတယ်။ Technical values နဲ့ commands တွေက Minecraft မျှော်လင့်ထားတဲ့အတိုင်းပဲ ရှိပါသေးတယ်။
+Server ကို Setup လုပ်ပေးခြင်း → ထုတ်ပြန်ချက် (Java / Bedrock). Java ဟာ Spectator mode ကိုလည်း ပေးထားပါတယ်။ Technical values နဲ့ commands တွေက Minecraft မျှော်လင့်ထားတဲ့အတိုင်းပဲ ရှိပါသေးတယ်။
 
-Server Options မှ Minecraft Control Center ကိုဖွင့်ပါ။ ၎င်း၏ Settings စာမျက်နှာတွင် server ၏ editable configuration files များကို ဖော်ပြထားသည်။ Edit File က စာသားကို ပြင်ဆင်ပေးတယ်။ Structured Editor ကတော့ ရှိနေတဲ့ Format-Aware Editor ကို ပေးပါတယ်။ ဆာဗာရပ်နေစဉ်မှာ နှစ်ခုစလုံးဟာ အပြောင်းအလဲတွေကို သိမ်းထားတယ်။ သိထားသော server.properties တန်ဖိုးများဖြစ်သည် ports, player limit, world, seed, mode နှင့် command-channel settings တို့သည်လည်း Synix ၏ သိမ်းဆည်းထားသော entry ကို update လုပ်သည်။ ကြော်ငြာထားတဲ့ နာမည်/MOTD ဟာ ဒေသတွင်းဝင်စာနာမည်နဲ့ သီးခြားပါ။ မသိတဲ့ Mod Settings တွေဟာ သူတို့ကိုယ်ပိုင် ဖိုင်တွေထဲမှာ ရှိနေပါသေးတယ်။
+ရပ်လိုက်ပါ → Settings &amp; files များ → ရွေးချယ်ထားသော ဖိုင်ကို တည်းဖြတ်ခြင်း / Structured editor ကို. server.properties နှင့် mod/plugin configuration files များကို ပြင်ဆင်ပါ။ Synix မှအသုံးပြုသောတန်ဖိုးများသည် server.properties ကို သိမ်းထားသည့်အခါ synchronized ဖြစ်ပါသည်။ ကြော်ငြာထားသော နာမည် / MOTD သည် ဤစာရင်း၏ ဒေသနာမည်နှင့် သီးခြားဖြစ်သည်။ Refresh သည်ရပ်နေစဉ်တွင် ပြင်ပ config တည်းဖြတ်ချက်များကို ပြန်လည်ထည့်သွင်းသည်။
 
 Synix သည် entry ကို editing သို့မဟုတ် start မလုပ်မီနှင့် Refresh ကိုရပ်စဲထားစဉ် အသုံးပြုရာတွင် ဤ settings များကိုပြန်ဖတ်သည်။ ပြင်ပ တည်းဖြတ်မှုတစ်ခုသည် မတည်ငြိမ်ပါက (သို့) အခြားစာရင်းနှင့် ပဋိပက္ခဖြစ်ပါက ဆာဗာကို အကြိမ်ကြိမ်စတင်ခြင်းအစား နာမည်တပ်ပြဿနာကို ပြင်ပါ။ စာရေးသူက ဖိုင်ဖွင့်ပြီးနောက် ပြောင်းလဲထားတဲ့ ဖိုင်ကို overwrite လုပ်ဖို့ ငြင်းဆန်တယ်။ အသစ်တွေ တင်ဖို့ ပြန်ဖွင့်ပါ။
 
 ဆာဗာ ပြေးဆွဲချိန်ကို ပြောင်းလဲခြင်း
-Versions (သို့) loader တွေကို မပြောင်းခင် server ကို backup လုပ်ပါ။ Setup ထဲမှာ Runtime အသစ်ကို ရွေးပြီး ပြန်လည်သုံးသပ်ထားတဲ့ entry ကို သိမ်းထားပြီး Minecraft Control Center မှာ Runtime Apply ကို ရွေးပါ။ Synix သည် တရားဝင် runtime ကို သီးခြားပြင်ဆင်ကာ server.properties နှင့်ကမ္ဘာလုံး folder များကိုသိမ်းဆည်းပြီး အစားထိုးထားသော runtime ဖိုင်များကို မှတ်တမ်းတင်သည်။ Server ကို အလိုအလျောက် မဖွင့်တော့ဘူး။ မှတ်တမ်းတင်ထားတဲ့ runtime နဲ့ ရွေးချယ်ထားတဲ့ profile က သဘောမတူတဲ့အခါ Start ကို ပိတ်ထားတယ်။
+Versions (သို့) loader တွေကို မပြောင်းခင် server ကို backup လုပ်ပါ။ Server ကို Setup လုပ်ပေးခြင်း → Server &amp; version → Save changes → ယေဘုယျရှုထောင့် → Install / update. Synix သည် တရားဝင် runtime ကို သီးခြားပြင်ဆင်ကာ server.properties နှင့်ကမ္ဘာလုံး folder များကိုသိမ်းဆည်းပြီး အစားထိုးထားသော runtime ဖိုင်များကို မှတ်တမ်းတင်သည်။ Server ကို အလိုအလျောက် မဖွင့်တော့ဘူး။ မှတ်တမ်းတင်ထားတဲ့ runtime နဲ့ ရွေးချယ်ထားတဲ့ profile က သဘောမတူတဲ့အခါ Start ကို ပိတ်ထားတယ်။
 
 ဖိုင်ကို ပြန်လည်ဖြုတ်ချခြင်းသည် ဆာဗာစတင်ပြီးနောက် ပြုလုပ်ထားသော ကမ္ဘာအပြောင်းအလဲများကို ဖျက်သိမ်းခြင်းမဟုတ်ပါ။ Minecraft အသစ်တွေနဲ့ ဖွင့်ထားတဲ့ ကမ္ဘာတစ်ခု (သို့) မတူတဲ့ mods တွေကို ပိုဟောင်း runtime က ဘေးကင်းစွာ load လုပ်နိုင်တယ်လို့ ဘယ်တော့မှ မယူဆပါနဲ့။ ဒီအစား လိုက်လျောညီထွေ အပြည့်အဝ backup ကိုပြန်ယူပါ။
 
@@ -12106,19 +12106,19 @@ Profile ရဲ့ အရည်အသွေးနဲ့ လက်ရှိအခ�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>ရည်စူးထားတဲ့ ဆာဗာက GameUserSettings.ini ကို ဖန်တီးတယ်။ Synix သည်ထုတ်လုပ်သောဖိုင်ကိုသိမ်းဆည်းထားပြီး အစပျိုးရေးရွေးချယ်မှုများမှတစ်ဆင့်ပေးပို့ထားသော ဆာဗာသတ်မှတ်ချက်များကို စီမံခန့်ခွဲသည်။</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>ဤ server version အတွက် Compatible Metamod:Source နှင့် SourceMod build ကိုလိုအပ်သည်။ compiled .smx plugins တွေကို fortressforever/addons/sourcemod/plugins ထဲမှာ ထည့်သွင်းထားပါတယ်။ စကားပြန်များ၊ ဂိမ်းဒေတာများနှင့် ဖြန့်ချိချက်များကို အထောက်အထားပြုစုထားသော folder များတွင် သိမ်းဆည်းထားသည်။</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>ချိတ်ဆက်မှု စမ်းသပ်မှုများနှင့် ကစားသမားအရေအတွက်များ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Server MODPACK ကို Install သို့မဟုတ် Update လုပ်ပါ
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Server MODPACK ကို Install သို့မဟုတ် Update လုပ်ပါ
 1. Server တစ်ခုလုံးကို backup လုပ်ပြီး server ကို ရပ်လိုက်ပါ ပုံမှန် Windows ခွင့်ပြုချက်တွေနဲ့ Synix ကိုအသုံးပြုပါ။
-2. pack ရဲ့ တိကျတဲ့ Minecraft ဗားရှင်း၊ loader နဲ့ loader build ကို စပြီး သတ်မှတ်ပြီး apply လုပ်ပါ။
-3. Minecraft Control Center → Mods &amp; Plugins တွင် Import Server Pack ကိုရွေးပါ။ Modrinth .mrpack (သို့မဟုတ်) စစ်မှန်သော mods/plugins နှင့် configuration files များပါဝင်သော server ZIP ကိုရွေးပါ။
+2. pack ရဲ့ တိကျတဲ့ Minecraft ဗားရှင်း၊ loader နဲ့ loader build ကို စပြီး သတ်မှတ်ပြီး apply လုပ်ပါ။ Server ကို Setup လုပ်ပေးခြင်း → Server &amp; version → Save changes → ယေဘုယျရှုထောင့် → Install / update
+3. Minecraft ထိန်းချုပ်ရေးစင်တာ → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. ရွေးချယ်စရာ Server Mods ကို Include ရွေးချယ်စရာ Server Mods ကို ရွေးချယ်မထားဘူးဆိုရင် skip လုပ်ပါ။ Client-only Modrinth entry များနှင့် client overrides များကို တင်သွင်းခြင်းမရှိပါ။
 5. Scan ရလဒ်၊ metadata စစ်ဆေးမှု၊ ရှောင်ရှားထားတဲ့ အကြောင်းအရာနဲ့ ထပ်ဖြည့်ဖို့၊ အစားထိုးဖို့ ဒါမှမဟုတ် ဖယ်ရှားဖို့ ရှိတဲ့ ဖိုင်တိုင်းကို ပြန်ကြည့်ပါ။ အရင်းအမြစ်နဲ့ အပြောင်းအလဲတွေ မှန်ကန်ရင်သာ အတည်ပြုပါ။
 6. တပ်ဆင်ပြီးနောက် လက်နဲ့စတင်ပါ၊ ကွန်စောကိုဖတ်ပြီး ကိုက်ညီတဲ့ ဖောက်သည် ချိတ်ဆက်မှုကို စမ်းသပ်ပါ။
 
-တင်သွင်းသူသည် pack-supplied launch scripts များကို run မလုပ်၊ worlds များကို အစားထိုးမလုပ်၊ root server.properties ကို overwrite မလုပ်ပါ။ CurseForge Client Export တွင် Download Manifesto တစ်ခုတည်းသာ ပါရှိပါက စာရေးသူ၏ Server Pack ကို Download လုပ်ပါ။ ပုဂ္ဂလိကဒေါင်းလုဒ်များ၊ မထောက်ပံ့သော host များ သို့မဟုတ် မထောက်ပံ့သော loaders များအတွက် စာရေးသူ၏ ထောက်ပံ့သော server ဖိုင်များလိုအပ်သည်။ Synix သည် ပေးသွင်းသူ၏ ကန့်သတ်ချက်များကို ကျော်လွှားခြင်းမရှိပါ။
+တင်သွင်းသူသည် pack-supplied launch scripts များကို run မလုပ်၊ worlds များကို အစားထိုးမလုပ်၊ root server.properties ကို overwrite မလုပ်ပါ။ CurseForge Client Export တွင် Download Manifesto တစ်ခုတည်းသာ ပါရှိပါက စာရေးသူ၏ Server Pack ကို Download လုပ်ပါ။ ပုဂ္ဂလိကဒေါင်းလုဒ်များ၊ မထောက်ပံ့သော host များ သို့မဟုတ် မထောက်ပံ့သော loaders များအတွက် စာရေးသူ၏ ထောက်ပံ့သော server ဖိုင်များလိုအပ်သည်။ Synix သည် ပေးသွင်းသူ၏ ကန့်သတ်ချက်များကို ကျော်လွှားခြင်းမရှိပါ။  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads တွေဟာ hash-check လုပ်ထားတာပါ။ ထောက်ပံ့ထားတဲ့ JAR metadata တွေကို JAR ကို run မလုပ်ဘဲ loader, client content, duplicate IDs နဲ့ declared dependencies တွေအတွက် စစ်ဆေးပါတယ်။ မသိရသေးတဲ့ metadata နဲ့ ရှုပ်ထွေးတဲ့ version range တွေကို review လုပ်ဖို့လိုပါတယ်။ သန့်ရှင်းတဲ့ စကင်တစ်ခု (သို့) ဖော်ထုတ်ထားတဲ့ ပဋိပက္ခတွေမရှိတာဟာ mod တစ်ခုရဲ့ လုံခြုံမှု (သို့) ကိုက်ညီမှုကို အာမခံမပေးပါဘူး။ ပျောက်ဆုံးနေတဲ့ အမှီအခိုမှုတွေဟာ တိတ်ဆိတ်စွာ ဒေါင်းလုဒ်မလုပ်ဘူး။
 
-အလားတူအမည်တပ်ထားတဲ့ pack ကိုပြန်သွင်းခြင်းအားဖြင့် အရင်က မတည်ရှိတော့တဲ့ JAR တွေကို ဖယ်ရှားနိုင်ပေမဲ့ ဒီဖိုင်တွေဟာ မှတ်တမ်းတင်ထားတဲ့ hash တွေနဲ့ ဆက်စပ်နေတုန်းပါ။ စီမံခန့်ခွဲမှုမရှိတဲ့ JAR တွေနဲ့ ကမ္ဘာ့ဖိုင်တွေကို ဖယ်ရှားမထားဘူး။ Pack အသစ်က ပေးသွင်းတဲ့ Configuration File တွေဟာ ပိုကြီးတဲ့ Pack တွေကို အစားထိုးနိုင်ပါတယ်။ အတည်ပြုမပေးခင် ကြိုတင်ကြည့်ပါ။ အဲဒီ pack ကို update လုပ်နေချိန်မှာ server-ZIP ဖိုင်နာမည်ကိုပဲ သိမ်းထားပါ။ ဒီတော့ pack တစ်ခုတည်းလို့ မှတ်မိသွားမှာပါ။
+Add-on ID  ·  1.0 → 1.1  ·  ဖယ်ရှားပါ mod-1.0.jar  ·  ပေါင်းထည့်ခြင်း mod-1.1.jar  ·  ပြန်လည်ထူထောင်ရေးကို ပြောင်းလဲပါ။ → အပြောင်းအလဲကို ဖျက်သိမ်း / ပြန်လည်ထူထောင်
 
 ကမ္ဘာ့စီမံခန့်ခွဲမှု
 အသိအမှတ်ပြုထားတဲ့ ကမ္ဘာတွေကို Worlds ကိုသုံးပြီး စာရင်းပေးပါ။ World ZIP ကို အသစ်အမည်ပေးထားတဲ့ folder တစ်ခုထဲသို့ match edition world တစ်ခုကို ကူးယူပါ။ Java နဲ့ Bedrock အကြားမှာ ရှိနေတဲ့ ကမ္ဘာကို overwritten မလုပ်ဘူး။ Installed world ကိုရွေးပြီး Level-name နဲ့ Synix ရဲ့ world setting ကို အတူတူပြောင်းဖို့ Activate World ကို Activate လုပ်ပါ။ နောက်စတင်မှုက ရွေးချယ်ထားတဲ့ ကမ္ဘာကို ထိုးသွင်းတယ်။ မျိုးစေ့ကို ပြောင်းလဲခြင်းဟာ တည်ဆဲမြေပြင်မဟုတ်ဘဲ ကမ္ဘာသစ်တစ်ခု ဖန်တီးမှုကို သက်ရောက်ပါတယ်။
@@ -12216,13 +12216,12 @@ Lifecycle အပြောင်းအလဲတွေအတွက် Dashboard �
 
 3. တရားဝင် မှတ်တမ်း: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>ဤ server version အတွက် Compatible Metamod:Source နှင့် SourceMod build ကိုလိုအပ်သည်။ compiled .smx plugins တွေဟာ ageofchivalry/addons/source mode/plugins တွေကို သုံးပါတယ်။ စကားပြန်များ၊ ဂိမ်းဒေတာများနှင့် ဖြန့်ချိချက်များကို အထောက်အထားပြုစုထားသော folder များတွင် သိမ်းဆည်းထားသည်။</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX ထိန်းချုပ်မှု Panel ကို - အဆုံးသတ်ပိုင်ဆိုင်မှုရင်းမြစ်-ရရှိနိုင်လိုင်စင်
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX ထိန်းချုပ်မှု Panel ကို - အဆုံးသတ်ပိုင်ဆိုင်မှုရင်းမြစ်-ရရှိနိုင်လိုင်စင်
 
-လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်း 1.4 — နိုဝင်ဘာလ 11, 2026
+လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်း 1.5 — 2026-12-21
 
 ဤသည်လိုင်စင်ပြန်လည်ဆန်းစစ်ခြင်းဖြစ်ပါသည်, Synix app ကိုဗားရှင်းမဟုတ်.
 မူပိုင်ခွင့် © 2026 ဂျက်ဆင် Turner. အားလုံးအခွင့်အရေး Reserved.
-အမေရိကန် မူပိုင်ခွင့်မှတ်ပုံတင်လျှောက်လွှာ: စောင့်ဆိုင်းနေ
 
 ဤလိုင်စင်ကို Synix Control Panel ကိုဆော့ဖ်ဝဲကိုသက်ရောက်, ၎င်း၏အရင်းအမြစ်ကုဒ်အပါအဝင်, binary ကို compiled, user interface ကို, စာရွက်စာတမ်းများ, အနုပညာ, လော့ဂ်အင်, နှင့်အခြားပါဝင်ပစ္စည်းများ (စုပေါင်း, the “Software”).
 
@@ -12573,14 +12572,14 @@ Import ကို Roll Back မတင်ခင် ဆာဗာကို ရပ်
 Provider-managed ID အတွက်, Remove Selected သည် Synix ၏ထောက်ပံ့ထားသော Configuration မှအဲဒီ ID ကိုဖယ်ရှားသည်။ ဒါက ဒေသတွင်း ပိတ်ရက် ပြန်လည်ဖြည့်တာမဟုတ်ဘူး။ Synix မှာ ပြုလုပ်တဲ့ ပြောင်းလဲမှုတွေ မှတ်တမ်းတင်ထားတယ်၊ လက်နဲ့ ပြုပြင်တာတိုင်း မဟုတ်ဘူး။ လွတ်လပ်တဲ့ Full-Server Backup တွေကို ထိန်းထားပါ။ Mod တစ်ခုကို ဖယ်ရှားခြင်းက ကမ္ဘာတစ်ခုကို download လုပ်မရအောင်ဖြစ်စေနိုင်တယ်၊ ဒါမှမဟုတ် Mod ပိုင်ဆိုင်တဲ့ အကြောင်းအရာတွေကို ဖယ်ရှားနိုင်တယ်။
 
 empty table ဆိုသည်မှာ ရွေးချယ်ထားသော install area နှင့် search ကိုမက်ညီသည့် supported add-ons မရှိခြင်းဖြစ်သည်။ Disk ပေါ်က ဖိုင်အားလုံးကို ရှာဖွေခဲ့တယ်လို့ ယူဆမယခင် Profile၊ Folder နဲ့ Framework ကို စစ်ဆေးပါ။</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Add Server → Game Support Catalog ကိုဖွင့်ပြီး entry မဖန်တီးခင် Synix က game တစ်ခုအကြောင်း ဘာသိလဲဆိုတာ စစ်ဆေးပါ။ Catalogue မှာ Install လုပ်ထားတဲ့ Application နဲ့အတူ ထည့်သွင်းထားတဲ့ အဓိပ္ပါယ်ဖွင့်ဆိုချက်တွေကို သုံးပါတယ်။
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Add Server → Game Support Catalog ကိုဖွင့်ပြီး entry မဖန်တီးခင် Synix က game တစ်ခုအကြောင်း ဘာသိလဲဆိုတာ စစ်ဆေးပါ။ Catalogue မှာ Install လုပ်ထားတဲ့ Application နဲ့အတူ ထည့်သွင်းထားတဲ့ အဓိပ္ပါယ်ဖွင့်ဆိုချက်တွေကို သုံးပါတယ်။
 
 1. ဂိမ်းအမည်ကို ရှာပါ။
 2. စာရင်းကို ကျဉ်းမြောင်းဖို့ ဖွဲ့စည်းမှု၊ ကစားသမား-ဒေတာ၊ crosssplay၊ ကိုက်ညီမှု (သို့) စစ်ဆေးမှု စစ်ဆေးမှု စစ်ဆေးမှုကို သုံးပါ။
 3. ဂိမ်းကို ရွေးပြီး အသေးစိတ်အချက်အလက်တွေကို ဖွင့်လိုက်ပါ။ (သို့) ၎င်းရဲ့ အတန်းကို နှစ်ကြိမ်နှိပ်ပါ။
 4. ထောက်ခံထားတဲ့ setup, server-program, pre-requirement နဲ့ verification information တွေကို ဖတ်ပါ။
 
-ဂိမ်းဟာ မမျှော်လင့်ဘဲ ပျောက်နေရင် စစ်ဆေးမှုကို ရှင်းလင်းပါ။ Minecraft ၏ Java နှင့် Bedrock ရွေးချယ်မှုများသည် ၎င်း၏ setup workflow ၏တစ်စိတ်တစ်ပိုင်းဖြစ်သည်။
+ရှင်းလင်းသော စစ်ဆေးချက်များ    •    Java / Bedrock → Server Dashboard ကို → Minecraft
 
 ကျွမ်းကျင်မှုများကို ဂရုတစိုက် ဖတ်ရှုပါ
 ပရိုဖိုင်တစ်ခုဟာ စီမံခန့်ခွဲထားတဲ့ ဖွဲ့စည်းမှု၊ လမ်းညွှန်ထားသော သတ်မှတ်ချက်များ၊ စတင်ချိန်ညှိချက်များ (သို့မဟုတ်) ကန့်သတ်ထားသော / အခြေခံထောက်ပံ့မှုကို ပေးနိုင်သည်။ Listed executable (သို့) Steam AppID သည် တပ်ဆင်မှု အလုပ်လုပ်ပုံကို သရုပ်ဖော်သည်။ ၎င်းဟာ ဂိမ်းထုတ်ဝေမှုတိုင်းကို အသိအမှတ်ပြုပေးခြင်း မဟုတ်ပါ။
@@ -13012,17 +13011,17 @@ GAME LOGS များ
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>ဇာတ်ညွှန်းများ</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Compatible compiled mods တွေကို Mods/UserCode ထဲမှာ ထည့်သွင်းထားပါတယ်။ Eco ရဲ့ API ဗားရှင်းနဲ့ ကိုက်ညီပြီး လိုအပ်တဲ့ လက်တွဲပစ္စည်းတွေကို ထိန်းသိမ်းပါ။</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>လက်ရှိတွင် ဆာဗာ လုပ်ဆောင်မှုတစ်ခု ဖြစ်ပေါ်နေသည်။</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Existing Server ကို Import လုပ်ပြီး Disc ပေါ်မှာ ရှိပြီးသား ထောက်ပံ့ထားတဲ့ Installation ကို မှတ်ပုံတင်ပါတယ်။ ဒါဟာ ပြန်လည်တပ်ဆင်ခြင်းမဟုတ်ဘဲ Synix လွှဲပြောင်းမှုအပြည့်အစုံကို တင်သွင်းခြင်းနဲ့ မတူပါဘူး။
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Existing Server ကို Import လုပ်ပြီး Disc ပေါ်မှာ ရှိပြီးသား ထောက်ပံ့ထားတဲ့ Installation ကို မှတ်ပုံတင်ပါတယ်။ ဒါဟာ ပြန်လည်တပ်ဆင်ခြင်းမဟုတ်ဘဲ Synix လွှဲပြောင်းမှုအပြည့်အစုံကို တင်သွင်းခြင်းနဲ့ မတူပါဘူး။
 
 မတင်သွင်းခင်
 Installation folder အပြင်မှာရှိတဲ့ save တွေအပါအဝင် သီးခြား backup လုပ်ပါ။ Synix ကို စီမံနေစဉ်မှာ ဆာဗာကို ရပ်တန့်ပြီး အခြားစီမံခန့်ခွဲသူ (သို့) အစီအစဉ်ချသူကို မဖွင့်နိုင်ပါ။
 
 တပ်ဆင်မှုကို မှတ်ပုံတင်ပါ
-1. Add Server → Import Existing Server ကိုရွေးပါ။
+1. Minecraft → Import server    •    အခြား — Add Server → Import Existing Server ကိုရွေးပါ။
 2. စစ်မှန်တဲ့ server installation folder ကိုရွေးပါ၊ shortcut၊ ZIP ဖိုင် (သို့) game-client folder မဟုတ်ပါ။
 3. Synix ကို စစ်ဆေးပေးပါ။ နောက်ပြီး တွေ့ရှိထားတဲ့ ဂိမ်း၊ ထုတ်ဝေမှု၊ လုပ်ဆောင်နိုင်မှု နဲ့ သတ်မှတ်ချက်တွေကို အတည်ပြုပါ။
 4. စာရင်းကို ထူးခြားတဲ့ နာမည်ပေးပြီး ပျောက်နေတဲ့ တန်ဖိုးတွေကို ဖြည့်ပါ။
-5. Import ကို ပြီးစီးပြီး Configure ကိုဖွင့်ပြီး Paths နဲ့ Port တွေကို ပြန်ကြည့်ပါ။
+5. Minecraft → Server ကို Setup လုပ်ပေးခြင်း → World &amp; network (ဆိပ်ကမ်းများ)    •    အခြား — Import ကို ပြီးစီးပြီး Configure ကိုဖွင့်ပြီး Paths နဲ့ Port တွေကို ပြန်ကြည့်ပါ။
 6. Readyness ကို Run လုပ်ပြီး Controlled Start တစ်ခုလုပ်ပါ။ ရည်ရွယ်ထားတဲ့ ကမ္ဘာနဲ့ ဖွဲ့စည်းပုံကို တင်ထားတာကို စစ်ဆေးပါ။
 
 အရေးပါသော ပြောင်းလဲမှုများ
@@ -13733,7 +13732,7 @@ Satisfactory ၏ API live options များသည် ၎င်း၏ Control 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>CurseForge ပရိုဂျက် ID တွေကို ဂိမ်းရဲ့ -mods အငြင်းပွားချက်နဲ့ အသုံးပြုပါ။ Cooked WindowsServer Packages နဲ့ Provider Identity တွေကို လိုက်ဖက်အောင် လုပ်ပေးရပါမယ်။ .uplugin folder တစ်ခုတည်းကို ကူးယူခြင်းအားဖြင့် Provider မှ စီမံခန့်ခွဲသော Mod ကို မှတ်ပုံတင်ခြင်းမရှိပါ။</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>လိုအပ်တဲ့ setup ခြေလှမ်းတွေကို ပြန်ကြည့်ပြီးနောက်ပဲ ဆက်လုပ်ပါ။</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>ပြင်ဆင်ထားပါ</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>ရှိနေတဲ့ ဆာဗာအတွက် Configure ကိုရွေးပါ၊ ဒါမှမဟုတ် တစ်ခုကို ဖန်တီးနေစဉ် Setup window ကို အသုံးပြုပါ။ သင့်ဂိမ်းအတွက် သက်ရောက်တဲ့ ကွင်းတွေကိုသာ ပြောင်းပါ။
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server ကို Setup လုပ်ပေးခြင်း    •    အခြား — ရှိနေတဲ့ ဆာဗာအတွက် Configure ကိုရွေးပါ၊ ဒါမှမဟုတ် တစ်ခုကို ဖန်တီးနေစဉ် Setup window ကို အသုံးပြုပါ။ သင့်ဂိမ်းအတွက် သက်ရောက်တဲ့ ကွင်းတွေကိုသာ ပြောင်းပါ။
 
 အစပိုင်းနှင့် အဆင့်မြင့်ပုံစံများ
 Starter mode မှာ Common Settings နဲ့ Recommended launch command ကို အလေးထားတယ်။ Advanced mode က RCON ကိုထောက်ပံ့ထားပြီး raw launch options တွေအပါအဝင် နောက်ထပ် နည်းပညာ ထိန်းချုပ်မှုများကို ဖော်ပြပါတယ်။ Mode ကိုပြောင်းခြင်းသည် သိမ်းထားသောတန်ဖိုးများကို ဖျက်ပစ်ခြင်းမဟုတ်ပါ။ Discord အကြောင်းကြားချက်များကို mode နှစ်ခုစလုံးတွင် ရရှိနိုင်ပါသည်။

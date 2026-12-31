@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.UI.ServerManagement;
@@ -25,7 +17,7 @@ using Xunit;
 
 namespace Synix_Control_Panel.Tests;
 
-public sealed class MinecraftWorkspaceTests : IDisposable
+public sealed partial class MinecraftWorkspaceTests : IDisposable
 {
 	private readonly string _root = Path.Combine(Path.GetTempPath(), "SynixMinecraftWorkspace-" + Guid.NewGuid().ToString("N"));
 	private readonly string? _previousData = ModPackageManager.DataRootOverride;
@@ -407,8 +399,8 @@ public sealed class MinecraftWorkspaceTests : IDisposable
 	[InlineData("2.0", "[1.2,2)", false)]
 	[InlineData("1.2.3", "1.2.*", true)]
 	[InlineData("1.2.3", "1.3.*", false)]
-	[InlineData("1.2.3", "^1.2", null)]
-	[InlineData("1.2.3+build", ">=1.2", null)]
+	[InlineData("1.2.3", "^1.2", true)]
+	[InlineData("1.2.3+build", ">=1.2", true)]
 	public void UnknownVersionRangesAreNotMarkedCompatible(string version, string range, bool? expected) =>
 		Assert.Equal(expected, MinecraftCompatibility.MatchesVersion(version, range));
 

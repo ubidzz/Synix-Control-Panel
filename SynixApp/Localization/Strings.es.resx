@@ -11211,7 +11211,7 @@ Actualizar antes del mantenimiento: {5}</value>
     <value>¿Usar el mundo seleccionado en el próximo inicio? El actual permanece en el disco. Elige solo uno compatible con la edición, versión y mods del servidor.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>¿Importar este pack de confianza? Modrinth puede descargar archivos desde fuentes HTTPS permitidas. Los mods y scripts ejecutan código dentro del servidor. Las comprobaciones de estructura, hash, compatibilidad y antivirus no garantizan seguridad. Revisa todos los cambios antes de aplicarlos.</value>
+    <value>¿Importar este pack de confianza? Modrinth / CurseForge puede descargar archivos desde fuentes HTTPS permitidas. Los mods y scripts ejecutan código dentro del servidor. Las comprobaciones de estructura, hash, compatibilidad y antivirus no garantizan seguridad. Revisa todos los cambios antes de aplicarlos.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Se leen metadatos sin cargar código. Revisa manualmente los rangos complejos, dependencias condicionales y metadatos antiguos o integrados. Estas comprobaciones no garantizan compatibilidad ni ausencia de malware.</value>
@@ -11591,13 +11591,13 @@ ARK descargará este mod de {2} al iniciar el servidor. Synix no copia ni regist
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Descargas y progreso</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java tiene rcon.password; Bedrock no tiene un extremo integrado Java RCON. El soporte de configuración de UTF-8 no establece el manejo de caracteres de cada cliente RCON. Verifique el servidor exacto y el cliente juntos.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Mantenga cada paquete de contenido y filelist.xml juntos y habilite los paquetes en la configuración del servidor. La guía publicada marca los detalles dependientes de la versión; verifique las rutas actuales.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Utilice esta guía para crear su primer servidor. Synix lo ejecuta en este PC, así que deje el PC encendido mientras la gente está jugando. No es necesario escribir un comando de lanzamiento para una configuración soportada normal.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Utilice esta guía para crear su primer servidor. Synix lo ejecuta en este PC, así que deje el PC encendido mientras la gente está jugando. No es necesario escribir un comando de lanzamiento para una configuración soportada normal.
 
-1. Abra Synix y deje que finalice la comprobación de dependencias SteamCMD.
-2. Selecciona Agregar servidor y, a continuación, crea un servidor nuevo. Si los archivos del servidor ya existen, elija Importar servidor existente.
-3. En General, ingresa un nombre de servidor único y selecciona el juego. Elige la edición, la versión del juego o el cargador si aparecen esas opciones.
+1. Synix → Panel de servidores → Minecraft    •    Otro — Abra Synix y deje que finalice la comprobación de dependencias SteamCMD.
+2. Minecraft → New server / Import server    •    Otro — Selecciona Agregar servidor y, a continuación, crea un servidor nuevo. Si los archivos del servidor ya existen, elija Importar servidor existente.
+3. Minecraft → Server &amp; version (Nombre del servidor, Carpeta de instalación)    •    Otro — En General, ingresa un nombre de servidor único y selecciona el juego. Elige la edición, la versión del juego o el cargador si aparecen esas opciones.
 4. Mantenga los valores sugeridos a menos que necesite algo diferente. Revise las páginas de configuración habilitadas y resuelva el mensaje de configuración requerida exacto en la parte inferior.
-5. Elija Guardar servidor. Esto agrega una entrada al panel de control; no significa que el juego haya terminado de instalarse.
+5. Minecraft → Review → Install server    •    Otro — Elija Guardar servidor. Esto agrega una entrada al panel de control; no significa que el juego haya terminado de instalarse.
 6. Seleccione esa entrada y elija Inicio. Deje que finalice la descarga y la preparación para el primer inicio, siguiendo cualquier indicación que muestre Synix.
 7. Completa cualquier configuración que sea propiedad del juego, como un acuerdo, inicio de sesión en la cuenta o creación de una sesión en el administrador de servidores del juego.
 8. Únete desde este PC u otro dispositivo en tu red doméstica. Una vez que esto funcione, crea una copia de seguridad antes de agregar mods o hacer cambios importantes.
@@ -11814,36 +11814,36 @@ Cerrar una ventana de detalles o de monitor de recursos no detiene el juego. Uti
 2. Edite el script de configuración del servidor para definir listas de selección de mapas, tickers y contraseñas.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Elija la edición Minecraft antes de elegir mods o configuraciones de conexión. Java y Bedrock son tipos de servidor distintos; Bedrock no es un cargador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Panel de servidores → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Elija la edición Minecraft antes de elegir mods o configuraciones de conexión. Java y Bedrock son tipos de servidor distintos; Bedrock no es un cargador Java.
 
 CONFIGURACIÓN DEL SERVIDOR
-1. Cree una entrada Minecraft y seleccione Java o Bedrock.
-2. Para Java, elija la versión Minecraft, el cargador y la versión de cargador compatible ofrecidos por los selectores.
-3. Revise el mundo, el modo de juego nativo, el límite de jugadores, la memoria, los puertos y los campos de seguridad habilitados.
-4. Guardar y empezar a través de Synix.
-5. Lea cualquier acuerdo o solicitud de primer inicio antes de aceptarlo.
-6. Espera a que el mundo termine de cargarse y únete con la edición y versión de cliente correspondiente.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nombre del servidor, Carpeta de instalación. Para Java, elija la versión Minecraft, el cargador y la versión de cargador compatible ofrecidos por los selectores.
+3. World &amp; network → Mapa / mundo, Semilla del mundo, Modo de juego, Máximo de jugadores, Puertos (Java → RAM del servidor (GB), Query, RCON)
+4. Opcional — Automation (Copias de seguridad, Reiniciar) · Discord
+5. Review → Install server. Lea cualquier acuerdo o solicitud de primer inicio antes de aceptarlo.
+6. Iniciar. Espera a que el mundo termine de cargarse y únete con la edición y versión de cliente correspondiente.
 7. Hacer una copia de seguridad del mundo de trabajo antes de añadir mods.
 
 Java y Bedrock
-Las opciones de Java incluyen Vanilla, Fabric, Forge, NeoForge, Paper y Purpur donde las compilaciones están disponibles. Usa los selectores de versión y compilación; Paper y Purpur usan plugins, mientras que Fabric, Forge y NeoForge usan sus mods correspondientes. Synix descarga el runtime seleccionado de su proveedor oficial.
+Java → Server &amp; version → Versión del juego + Cargador. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Inspecciona metadatos JAR y dependencias, administra complementos o revisa un pack de servidor. Usa su versión exacta del juego y cargador. Las comprobaciones orientan; no garantizan código seguro ni que todos los mods funcionen.
 
 Bedrock utiliza el paquete oficial de servidor dedicado Bedrock y no utiliza Java.
 
 COMPARAR LOS MODS
 Elige el cargador requerido por tus mods. Coincide con la versión Minecraft, cargador, dependencias y cualquier requisito del lado del cliente.
 
-Los paquetes Fabric, Forge, NeoForge y plugin-server no son intercambiables. La creación de una carpeta de mods o plugins no instala el cargador requerido o el framework del servidor. Ver catálogo no es un modpack automático ni una instalación de dependencias.
+Los paquetes Fabric / Quilt, Forge, NeoForge y plugin-server no son intercambiables. La creación de una carpeta de mods o plugins no instala el cargador requerido o el framework del servidor. Ver catálogo no es un modpack automático ni una instalación de dependencias.
 
 CONFIGURACIÓN
-Configurar administra server.properties y la configuración específica de la edición. Java también ofrece modo de espectador. Los valores técnicos y los comandos mantienen la forma que Minecraft espera.
+Configurar servidor → Edición (Java / Bedrock). Java también ofrece modo de espectador. Los valores técnicos y los comandos mantienen la forma que Minecraft espera.
 
-En Opciones del servidor, abra el Centro de control Minecraft. Su página de Configuración enumera los archivos de configuración editables del servidor. Edit File proporciona edición de texto; Structured Editor proporciona el editor de formato existente. Ambos guardan los cambios mientras el servidor está detenido. Los valores conocidos de server.properties como puertos, límite de jugador, mundo, semilla, modo y configuración de canal de comando también actualizan la entrada guardada de Synix. El name/MOTD anunciado está separado del nombre de la entrada local. Los ajustes de mod desconocidos permanecen en sus propios archivos.
+Detener → Ajustes y archivos → Editar archivo elegido / Editor estructurado. Edita server.properties y la configuración de mods/plugins. Al guardar server.properties, los valores usados por Synix también se actualizan. El MOTD y el nombre local son independientes. Actualizar lee los cambios externos con el servidor detenido.
 
 Synix vuelve a leer estos ajustes antes de editar la entrada o iniciarla, y cuando se utiliza Actualizar mientras está detenido. Si una edición externa no es válida o entra en conflicto con otra entrada, corrija el problema en lugar de iniciar el servidor repetidamente. Un editor se niega a sobrescribir un archivo que ha cambiado desde que se abrió; vuelva a abrirlo para cargar el nuevo contenido.
 
 CAMBIAR EL SERVER RUNTIME
-Mantenga una copia de seguridad completa del servidor antes de cambiar versiones o cargadores. Elija el nuevo tiempo de ejecución en Setup, guarde la entrada revisada y, a continuación, seleccione Aplicar tiempo de ejecución en Centro de control de Minecraft. Synix prepara el tiempo de ejecución oficial por separado, conserva server.properties y las carpetas de mundo, y registra los archivos de tiempo de ejecución reemplazados. No inicia automáticamente el servidor. El inicio se bloquea mientras un tiempo de ejecución grabado y el perfil seleccionado no coinciden.
+Mantenga una copia de seguridad completa del servidor antes de cambiar versiones o cargadores. Configurar servidor → Server &amp; version → Save changes → Resumen → Install / update. Synix prepara el tiempo de ejecución oficial por separado, conserva server.properties y las carpetas de mundo, y registra los archivos de tiempo de ejecución reemplazados. No inicia automáticamente el servidor. El inicio se bloquea mientras un tiempo de ejecución grabado y el perfil seleccionado no coinciden.
 
 Un rollback de archivo no deshace los cambios del mundo hechos después de que el servidor se inicie. Nunca asumas que un mundo abierto con el nuevo Minecraft o diferentes mods puede ser cargado de forma segura por un tiempo de ejecución más antiguo; en su lugar, recupera la copia de seguridad completa correspondiente.
 
@@ -12061,19 +12061,19 @@ Si el problema persiste, registre la acción, el error exacto y un breve extract
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>El servidor dedicado crea GameUserSettings.ini. Synix conserva el archivo generado y administra la configuración del servidor proporcionada a través de las opciones de inicio.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requiere una compilación compatible Metamod:Source y SourceMod para esta versión de servidor. Los complementos.smx compilados van a fortressforever/addons/sourcemod/plugins; las traducciones acompañantes, los datos del juego y las extensiones conservan sus carpetas documentadas.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Pruebas de conexión y conteo de jugadores</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALAR O ACTUALIZAR UN SERVIDOR MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALAR O ACTUALIZAR UN SERVIDOR MODPACK
 1. Haga una copia de seguridad completa del servidor y detenga el servidor. Utilice Synix con permisos normales Windows.
-2. Establezca y aplique primero la versión exacta Minecraft, el cargador y la compilación del cargador del paquete.
-3. En Centro de control de Minecraft → Mods &amp; Plugins, elija Import Server Pack. Seleccione un Modrinth.mrpack o un servidor completo ZIP que contenga los mods/plugins y archivos de configuración reales.
+2. Establezca y aplique primero la versión exacta Minecraft, el cargador y la compilación del cargador del paquete. Configurar servidor → Server &amp; version → Save changes → Resumen → Install / update
+3. Centro de control de Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Los mods de servidor opcionales se omiten a menos que Incluir mods de servidor opcionales esté seleccionado. No se importan las entradas Modrinth de solo cliente ni las anulaciones de cliente.
 5. Revise el resultado del análisis, las comprobaciones de metadatos, el contenido omitido y cada archivo que se debe agregar, reemplazar o eliminar. Confirme solo si la fuente y los cambios son apropiados.
 6. Inicie manualmente después de la instalación, lea la consola y pruebe una conexión de cliente coincidente.
 
-El importador no ejecuta scripts de inicio suministrados por el paquete, reemplaza mundos ni sobrescribe la raíz server.properties. Descargue el paquete de servidor completo del autor si una exportación de cliente CurseForge contiene solo un manifiesto de descarga. Las descargas privadas, los hosts no compatibles o los cargadores no compatibles necesitan los archivos del servidor compatible del autor; Synix no evita las restricciones del proveedor.
+El importador no ejecuta scripts de inicio suministrados por el paquete, reemplaza mundos ni sobrescribe la raíz server.properties. Descargue el paquete de servidor completo del autor si una exportación de cliente CurseForge contiene solo un manifiesto de descarga. Las descargas privadas, los hosts no compatibles o los cargadores no compatibles necesitan los archivos del servidor compatible del autor; Synix no evita las restricciones del proveedor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth descargas son hash-checked. Los metadatos JAR compatibles se inspeccionan en busca de cargador, contenido solo de cliente, ID duplicados y dependencias declaradas sin ejecutar el JAR. Los metadatos desconocidos y los rangos de versión complejos requieren revisión. Un análisis limpio o la falta de conflictos identificados no garantiza que un mod sea seguro o compatible. Las dependencias que faltan no se descargan silenciosamente.
 
-Al reimportar el mismo paquete con el mismo nombre, se pueden eliminar los archivos JAR administrados anteriormente que ya no están presentes, pero solo cuando esos archivos aún coinciden con sus hashes registrados. Los archivos JAR y archivos de mundo no administrados no se eliminan. Los archivos de configuración proporcionados por el nuevo paquete pueden reemplazar a los antiguos; la vista previa los muestra antes de confirmar. Mantenga el mismo nombre de archivo server-ZIP al actualizar ese paquete para que se reconozca como el mismo paquete.
+ID del complemento  ·  1.0 → 1.1  ·  Eliminar mod-1.0.jar  ·  Añadir mod-1.1.jar  ·  Recuperar cambios → Deshacer / recuperar cambio
 
 GESTIÓN DEL MUNDO
 Usa Mundos para listar los mundos reconocidos. Importar mundo ZIP copia un mundo de edición coincidente en una carpeta con nombre nuevo; no sobrescribe un mundo existente ni convierte entre Java y Bedrock. Selecciona un mundo instalado y Activate World para cambiar el nombre del nivel y la configuración del mundo de Synix juntos. El siguiente inicio carga el mundo seleccionado. Cambiar la semilla afecta a la generación de un nuevo mundo, no al terreno existente.
@@ -12171,13 +12171,12 @@ Mantener opcional RCON Los puntos finales de administración o administración l
 
 3. Documentación oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requiere una compilación compatible Metamod:Source y SourceMod para esta versión de servidor. Los plugins.smx compilados van a ageofchivalry/addons/sourcemod/plugins; las traducciones, los datos del juego y las extensiones conservan sus carpetas documentadas.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>PANEL DE CONTROL DE SYNIX — LICENCIA LIMITADA PROPIETARIA DISPONIBLE DE FUENTE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>PANEL DE CONTROL DE SYNIX — LICENCIA LIMITADA PROPIETARIA DISPONIBLE DE FUENTE
 
-Revisión de licencia 1.4 — 11 de noviembre de 2026
+Revisión de licencia 1.5 — 2026-12-21
 
 Esta es la revisión de la licencia, no la versión de la aplicación Synix.
 Copyright © 2026 Jason Turner. Todos los derechos reservados.
-U.S. Solicitud de Registro de Derechos de Autor: Pendiente
 
 Esta licencia se aplica al software Panel de control Synix, incluido su código fuente, binarios compilados, interfaz de usuario, documentación, ilustraciones, logotipos y otros materiales incluidos (colectivamente, el &quot;Software&quot;).
 
@@ -12528,14 +12527,14 @@ Detenga el servidor antes de revertir la importación. Esto invierte toda la imp
 Para un ID administrado por el proveedor, Eliminar selección quita ese ID de la configuración admitida de Synix; no es una devolución de paquete local. Synix registra los cambios que realiza, no cada edición manual. Mantener copias de seguridad independientes de todo el servidor: la eliminación de un mod puede hacer que un mundo sea descargable o eliminar el contenido del mod.
 
 Una tabla vacía significa que no hay complementos compatibles que coincidan con el área de instalación y búsqueda seleccionada. Desactive Buscar y compruebe el perfil, la carpeta y el marco antes de suponer que se buscaron todos los archivos en el disco.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Abre Agregar servidor → Catálogo de soporte de juegos para comprobar lo que Synix sabe sobre un juego antes de crear una entrada. El catálogo utiliza las definiciones incluidas con la aplicación instalada.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Abre Agregar servidor → Catálogo de soporte de juegos para comprobar lo que Synix sabe sobre un juego antes de crear una entrada. El catálogo utiliza las definiciones incluidas con la aplicación instalada.
 
 1. Busca el nombre del juego.
 2. Usa los filtros de configuración, datos del jugador, juego cruzado, compatibilidad o verificación para reducir la lista.
 3. Selecciona el juego y abre sus detalles o haz doble clic en su fila.
 4. Lea la información de configuración, programa de servidor, prerrequisito y verificación compatibles.
 
-Borra los filtros si el juego está ausente inesperadamente. Las opciones Java y Bedrock de Minecraft son parte de su flujo de trabajo de configuración en lugar de dos sistemas de mod intercambiables.
+Borrar filtros    •    Java / Bedrock → Panel de servidores → Minecraft
 
 LEA LAS CAPACIDADES CUIDADOSAMENTE
 Un perfil puede ofrecer configuración administrada, configuración guiada, configuración de inicio o soporte técnico de limited/basic. Un ejecutable o ID de aplicación de Steam que aparece en la lista describe cómo funciona la instalación; no certifica todos los lanzamientos de juegos.
@@ -12967,17 +12966,17 @@ Mantenga la copia de seguridad original hasta que haya probado el servidor resta
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Hipótesis</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Los mods compilados compatibles van en Mods/UserCode. Coincide con la versión API de Eco y preserva los activos de acompañamiento requeridos.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Actualmente hay una operación de servidor en curso.</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importar servidor existente registra una instalación compatible que ya está en el disco. No es una reinstalación y es diferente de importar un paquete de transferencia Synix completo.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importar servidor existente registra una instalación compatible que ya está en el disco. No es una reinstalación y es diferente de importar un paquete de transferencia Synix completo.
 
 ANTES DE IMPORTAR
 Haga una copia de seguridad independiente, incluyendo cualquier guardado fuera de la carpeta de instalación. Detenga el servidor y deshabilite otro administrador o programador que podría iniciarlo mientras Synix lo administra.
 
 REGISTRE LA INSTALACIÓN
-1. Elija Agregar servidor → Importar servidor existente.
+1. Minecraft → Import server    •    Otro — Elija Agregar servidor → Importar servidor existente.
 2. Seleccione la carpeta de instalación del servidor real, no un acceso directo, archivo ZIP o carpeta de cliente de juego.
 3. Deje que Synix lo inspeccione, luego confirme el juego detectado, la edición, el ejecutable y la configuración.
 4. Dale a la entrada un nombre único y completa cualquier valor que falte.
-5. Termine la importación, abra Configurar y revise sus rutas y puertos.
+5. Minecraft → Configurar servidor → World &amp; network (Puertos)    •    Otro — Termine la importación, abra Configurar y revise sus rutas y puertos.
 6. Ejecute Readiness, luego realice un inicio controlado. Compruebe que el mundo y la configuración deseados se hayan cargado.
 
 QUÉ CAMBIOS IMPORTAN
@@ -13688,7 +13687,7 @@ Las opciones de API en vivo de Satisfactory pertenecen a su Centro de control y 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Usa los ID de proyecto ordenados CurseForge con el argumento -mods del juego. Cooked WindowsServer Los paquetes y la identidad del proveedor deben coincidir; copiar una carpeta.uplugin por sí sola no registra un mod administrado por el proveedor.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continúe solo después de haber revisado los pasos de configuración requeridos.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>LISTO</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Elija Configurar para un servidor existente o utilice la ventana de configuración mientras crea uno. Cambie solo los campos que se aplican a su juego.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configurar servidor    •    Otro — Elija Configurar para un servidor existente o utilice la ventana de configuración mientras crea uno. Cambie solo los campos que se aplican a su juego.
 
 Modos principiante y avanzado
 El modo principiante enfatiza los ajustes comunes y el comando de lanzamiento recomendado. El modo avanzado revela controles técnicos adicionales, incluidos los compatibles RCON y las opciones de lanzamiento sin procesar. El cambio de modos no borra los valores guardados. Discord notificaciones están disponibles en cualquier modo.

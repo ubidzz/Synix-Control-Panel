@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.ComponentModel;
 using System.Drawing.Drawing2D;
 using Synix_Control_Panel.SynixApp.Design;
@@ -46,6 +38,11 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 		public Color SelectedItemBackColor { get; set; } =
 			SettingsPalette.Selection;
 
+		// Keep the selected value compact while allowing extra context in the open list.
+		[Browsable(false)]
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+		internal Func<string, string>? DropDownItemLabel { get; set; }
+
 		public ModernSettingsComboBox()
 		{
 			SetStyle(
@@ -76,6 +73,12 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 			}
 		}
 
+		private string ItemLabel(object? item, bool inList)
+		{
+			string value = GetItemText(item) ?? string.Empty;
+			return inList && DropDownItemLabel != null ? DropDownItemLabel(value) : value;
+		}
+
 		protected override void OnDrawItem(DrawItemEventArgs eventArgs)
 		{
 			Color itemBackColor;
@@ -100,11 +103,10 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 			using SolidBrush backgroundBrush = new(itemBackColor);
 			eventArgs.Graphics.FillRectangle(backgroundBrush, eventArgs.Bounds);
 
-			string itemText = (eventArgs.Index >= 0 && eventArgs.Index < Items.Count
-				? GetItemText(Items[eventArgs.Index])
-				: Text) ?? string.Empty;
-			bool drawingEditArea =
-				(eventArgs.State & DrawItemState.ComboBoxEdit) != 0;
+			bool drawingEditArea = (eventArgs.State & DrawItemState.ComboBoxEdit) != 0;
+			string itemText = eventArgs.Index >= 0 && eventArgs.Index < Items.Count
+				? ItemLabel(Items[eventArgs.Index], !drawingEditArea)
+				: Text;
 			int rightPadding = drawingEditArea ? 44 : 18;
 			bool rightToLeft = RightToLeft == RightToLeft.Yes;
 			Rectangle textBounds = new(
@@ -165,7 +167,7 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 			int height = Font.Height;
 			foreach (object item in Items)
 			{
-				Size measured = TextRenderer.MeasureText(GetItemText(item), Font, Size.Empty, TextFormatFlags.NoPrefix | TextFormatFlags.SingleLine);
+				Size measured = TextRenderer.MeasureText(ItemLabel(item, true), Font, Size.Empty, TextFormatFlags.NoPrefix | TextFormatFlags.SingleLine);
 				width = Math.Max(width, measured.Width + padding + SystemInformation.VerticalScrollBarWidth);
 				height = Math.Max(height, measured.Height);
 			}

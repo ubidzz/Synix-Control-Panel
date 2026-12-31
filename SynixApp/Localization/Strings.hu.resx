@@ -443,13 +443,13 @@ Fejlesztői mód: az automatikus előre elkészített konfigurációs írások l
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Letöltések és fejlődés</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>A Java a rcon.password-vel rendelkezik; a Bedrock nem rendelkezik beépített Java RCON végponttal. Az UTF-8 konfigurációs támogatás nem minden RCON ügyfél karakterkezelését állítja be. Ellenőrizze a pontos szervert és klienst együtt.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Tartsa együtt az egyes tartalomcsomagokat és a filelist.xml kódot, és engedélyezze a csomagokat a kiszolgáló konfigurációjában. A közzétett útmutató megjelöli a verziófüggő részleteket; ellenőrizze az aktuális útvonalakat.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Ezzel az útmutatóval létrehozhatod az első szervered. Synix futtatja ezen a számítógépen, így hagyja a számítógépet bekapcsolva, amíg mások játszanak. A normál, támogatott beállításokhoz nem kell indító parancsot írni.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Ezzel az útmutatóval létrehozhatod az első szervered. Synix futtatja ezen a számítógépen, így hagyja a számítógépet bekapcsolva, amíg mások játszanak. A normál, támogatott beállításokhoz nem kell indító parancsot írni.
 
-1. Nyissa meg a Synix fájlt, és várja meg a SteamCMD függőségellenőrzés befejezését.
-2. Válassza a Kiszolgáló hozzáadása lehetőséget, majd hozzon létre egy új kiszolgálót. Ha a kiszolgálófájlok már léteznek, válassza a Meglévő kiszolgáló importálása lehetőséget.
-3. A Általános területen adjon meg egy egyedi kiszolgálónevet, és válassza ki a játékot. Válassza ki a kiadást, a játékverziót vagy a betöltőt, ha ezek a lehetőségek megjelennek.
+1. Synix → A szerver irányítópultja → Minecraft    •    Egyéb — Nyissa meg a Synix fájlt, és várja meg a SteamCMD függőségellenőrzés befejezését.
+2. Minecraft → New server / Import server    •    Egyéb — Válassza a Kiszolgáló hozzáadása lehetőséget, majd hozzon létre egy új kiszolgálót. Ha a kiszolgálófájlok már léteznek, válassza a Meglévő kiszolgáló importálása lehetőséget.
+3. Minecraft → Server &amp; version (A szerver neve, Telepítési mappa telepítése)    •    Egyéb — A Általános területen adjon meg egy egyedi kiszolgálónevet, és válassza ki a játékot. Válassza ki a kiadást, a játékverziót vagy a betöltőt, ha ezek a lehetőségek megjelennek.
 4. Tartsa meg a javasolt értékeket, kivéve, ha valami másra van szüksége. Tekintse át az engedélyezett beállítási oldalakat, és oldja meg a pontosan szükséges beállítási üzenetet az alján.
-5. Válassza a Kiszolgáló mentése lehetőséget. Ez egy bejegyzést ad az irányítópulthoz, de nem jelenti azt, hogy a játék telepítése befejeződött.
+5. Minecraft → Review → Install server    •    Egyéb — Válassza a Kiszolgáló mentése lehetőséget. Ez egy bejegyzést ad az irányítópulthoz, de nem jelenti azt, hogy a játék telepítése befejeződött.
 6. Jelölje ki a bejegyzést, és válassza a Start. Hagyja, hogy a letöltés és az első indítás előkészítése befejeződjön, és kövesse a Synix számú hibaüzenetben megjelenő utasításokat.
 7. Fejezd be a játékhoz tartozó összes beállítást, például köss megállapodást, jelentkezz be a fiókodba, vagy hozz létre munkamenetet a játékbeli szerverkezelőben.
 8. Csatlakozzon erről a számítógépről vagy az otthoni hálózat egy másik eszközéről. Ha ez működik, készíts biztonsági mentést, mielőtt módosítanál vagy nagyobb változtatásokat hajtanál végre.
@@ -666,36 +666,36 @@ A részletek vagy az erőforrás-monitor ablak bezárása nem állítja le a já
 2. Szerkessze a kiszolgáló beállításainak parancsfájlját a leképezési kiválasztási listák, jelzők és jelszavak meghatározásához.
 
 3. Hivatalos dokumentáció: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>A szerver irányítópultja → Minecraft → Import server → A szerver mappa (Java → Start.bat, Bedrock → bedrock_server.exe). Válassza ki a Minecraft kiadást, mielőtt kiválasztaná a módokat vagy a kapcsolati beállításokat. A Java és a Bedrock különböző kiszolgálótípusok; a Bedrock nem Java betöltő.
 
 A szerver beállítása
-1. Hozzon létre egy Minecraft bejegyzést, és válassza a Java vagy a Bedrock lehetőséget.
-2. A Java esetében válassza ki a Minecraft verziót, a betöltőt és a kompatibilis betöltő verziót a választók által.
-3. Tekintse át a világot, a natív játékmódot, a játékosok korlátozását, a memóriát, a portokat és az engedélyezett biztonsági mezőket.
-4. Mentés és indítás Synix-en keresztül.
-5. Elfogadás előtt olvassa el a szerződést vagy az első indításra vonatkozó figyelmeztetést.
-6. Várd meg, amíg a világ betöltődik, majd csatlakozz a megfelelő klienskiadással és -verzióval.
+1. New server → Java / Bedrock
+2. Server &amp; version → A szerver neve, Telepítési mappa telepítése. A Java esetében válassza ki a Minecraft verziót, a betöltőt és a kompatibilis betöltő verziót a választók által.
+3. World &amp; network → Térkép / világ, A világ magja, A játék mód, Max játékosok száma, Kikötők (Java → Szerver RAM (GB), Query, RCON)
+4. Opcionális — Automation (Biztonsági mentések, Újraindítás) · Discord
+5. Review → Install server. Elfogadás előtt olvassa el a szerződést vagy az első indításra vonatkozó figyelmeztetést.
+6. Kezdés. Várd meg, amíg a világ betöltődik, majd csatlakozz a megfelelő klienskiadással és -verzióval.
 7. Készíts biztonsági másolatot a világról, mielőtt módosítanál.
 
 Java és Bedrock
-A Java lehetőségek közé tartozik a Vanilla, a Fabric, a Forge, a NeoForge, a Paper és a Purpur, ahol a buildek elérhetők. Használja a verzió és a build választókat; a Paper és a Purpur pluginokat használ, míg a Fabric, Forge és a NeoForge a megfelelő modokat használja. Synix Letölti a kiválasztott futtatókörnyezetet a hivatalos szolgáltatójától.
+Java → Server &amp; version → A játék verziója + Betöltő. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Bővítmények. Megvizsgálhatja a JAR metaadatokat és függőségeket, kezelheti az egyes bővítményeket, vagy áttekintheti a teljes szervercsomagot. Használd a csomag pontos játékverzióját és betöltő buildjét. A kompatibilitási ellenőrzések tanácsadó jellegűek, és nem bizonyítják, hogy a kód biztonságos, vagy hogy minden mod működni fog.
 
 A Bedrock a hivatalos Bedrock Dedicated Server csomagot használja, és nem használja a Java-et.
 
 Mérkőzés a mods
 Válaszd ki a modjaid által igényelt betöltőt. Megfelel a Minecraft verziónak, a betöltőnek, a függőségeknek és az ügyféloldali követelményeknek.
 
-A Fabric, a Forge, a NeoForge és a plugin-server csomagok nem cserélhetők fel. A mods vagy plugins mappa létrehozása nem telepíti a szükséges betöltőt vagy szerver keretrendszert. A Böngészés a katalógusban nem automatikus modpack vagy függőség telepítése.
+A Fabric / Quilt, a Forge, a NeoForge és a plugin-server csomagok nem cserélhetők fel. A mods vagy plugins mappa létrehozása nem telepíti a szükséges betöltőt vagy szerver keretrendszert. A Böngészés a katalógusban nem automatikus modpack vagy függőség telepítése.
 
 KONFIGURÁCIÓ
-A Beállítás a server.properties és a kiadásspecifikus beállításokat kezeli. A Java Spectator módot is kínál. A műszaki értékek és parancsok megtartják a Minecraft elvárt formát.
+A szerver beállítása → Kiadás (Java / Bedrock). A Java Spectator módot is kínál. A műszaki értékek és parancsok megtartják a Minecraft elvárt formát.
 
-A Kiszolgáló beállításai párbeszédpanelen nyissa meg a Minecraft Vezérlőközpontot. A Beállítások oldalon megtalálhatók a szerver szerkeszthető konfigurációs fájljai. A Fájl szerkesztése szövegszerkesztést biztosít; a Strukturált szerkesztő a meglévő formátum-tudatos szerkesztőt biztosítja. Mindkettő menti a módosításokat, miközben a szerver le van állítva. Az ismert server.properties értékek, mint például a portok, a játékos korlátja, a világ, a mag, a mód és a parancscsatorna beállításai is frissítik a Synix mentett bejegyzését. A meghirdetett név/MOTD különbözik a helyi bejegyzés nevétől. Az ismeretlen mod beállítások a saját fájljaikban maradnak.
+Állj! → Beállítások &amp; fájlok → A kijelölt fájl szerkesztése / A strukturált szerkesztő. Szerkessze a server.properties és a mod / plugin konfigurációs fájlokat. A Synix által használt értékek szinkronizálódnak a server.properties mentésekor. A meghirdetett név / MOTD különbözik a bejegyzés helyi nevétől. A frissítés újratölti a külső konfigurációs szerkesztéseket, miközben leállt.
 
 Synix A rendszer újra beolvassa ezeket a beállításokat a bejegyzés szerkesztése vagy indítása előtt, valamint a leállítás közbeni frissítéskor. Ha egy külső szerkesztés érvénytelen, vagy ütközik egy másik bejegyzéssel, javítsa ki a megnevezett problémát a kiszolgáló ismételt indítása helyett. A szerkesztő nem hajlandó felülírni a megnyitása óta megváltozott fájlt; nyissa meg újra az új tartalom betöltéséhez.
 
 A szerver futási idejének módosítása
-A verziók vagy betöltők módosítása előtt készítsen teljes szerver biztonsági másolatot. Válassza ki az új futtatókörnyezetet a Telepítőben, mentse el az áttekintett bejegyzést, majd válassza a Futtatókörnyezet alkalmazása lehetőséget. Minecraft Vezérlőközpont. A Synix külön készíti el a hivatalos futtatókörnyezetet, megőrzi a server.properties és a világmappákat, és rögzíti a cserélt futtatókörnyezeti fájlokat. Ez nem automatikusan elindítja a szervert. Az indítás le van tiltva, amíg a rögzített futásidejű és a kiválasztott profil nem egyezik.
+A verziók vagy betöltők módosítása előtt készítsen teljes szerver biztonsági másolatot. A szerver beállítása → Server &amp; version → Save changes → Áttekintés → Install / update. A Synix külön készíti el a hivatalos futtatókörnyezetet, megőrzi a server.properties és a világmappákat, és rögzíti a cserélt futtatókörnyezeti fájlokat. Ez nem automatikusan elindítja a szervert. Az indítás le van tiltva, amíg a rögzített futásidejű és a kiválasztott profil nem egyezik.
 
 A fájl visszavonása nem vonja vissza a szerver indítása után végrehajtott világmódosításokat. Soha ne feltételezd, hogy egy újabb Minecraft vagy más moddal megnyitott világ biztonságosan betölthető egy régebbi futtatókörnyezettel; helyette állítsd vissza a megfelelő teljes biztonsági mentést.
 
@@ -913,19 +913,19 @@ Ha a probléma továbbra is fennáll, rögzítse a műveletet, a pontos hibát �
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>A dedikált szerver létrehozza a GameUserSettings.ini. Synix Megőrzi a létrehozott fájlt, és kezeli az indítási opciókon keresztül megadott szerverbeállításokat.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ehhez a kiszolgálói verzióhoz kompatibilis Metamod:Source és SourceMod build szükséges. A lefordított.smx bővítmények a fortressforever/addons/sourcemod/plugins mappába kerülnek; a kísérő fordítások, játékadatok és bővítmények megtartják a dokumentált mappáikat.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Csatlakozási tesztek és játékosszámok</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Telepítse vagy frissítse a szerver ModPack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Telepítse vagy frissítse a szerver ModPack
 1. Készítsen teljes szerver biztonsági mentést, és állítsa le a szervert. Használja a Synix-et normál Windows engedélyekkel.
-2. Először állítsa be és alkalmazza a csomag pontos Minecraft verzióját, betöltőjét és betöltőjét.
-3. A Minecraft Vezérlőközpont → Mods &amp; Plugins menüpontban válassza az Import Server Pack lehetőséget. Válasszon egy Modrinth.mrpack vagy egy teljes szervert ZIP tartalmazó tényleges mods/plugins és konfigurációs fájlokat.
+2. Először állítsa be és alkalmazza a csomag pontos Minecraft verzióját, betöltőjét és betöltőjét. A szerver beállítása → Server &amp; version → Save changes → Áttekintés → Install / update
+3. Minecraft Vezérlő központ → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Az opcionális szervermodokat kihagyja a rendszer, hacsak az Opcionális szervermodokat tartalmaz beállítás nincs kiválasztva. A csak ügyféloldali Modrinth bejegyzéseket és ügyfélfelülírásokat a rendszer nem importálja.
 5. Tekintse át a beolvasási eredményt, a metaadat-ellenőrzéseket, a kihagyott tartalmat és minden hozzáadott, cserélt vagy eltávolított fájlt. Csak akkor erősítse meg, ha a forrás és a módosítások megfelelőek.
 6. A telepítés után manuálisan indítsa el, olvassa el a konzolt, és tesztelje a megfelelő ügyfélkapcsolatot.
 
-Az importáló nem futtatja a csomag által biztosított indító parancsfájlokat, nem cseréli le a világokat, és nem írja felül a root server.properties-et. Töltse le a szerző teljes kiszolgálói csomagját, ha a CurseForge ügyfélexport csak egy letöltési nyilvántartást tartalmaz. A privát letöltésekhez, nem támogatott gazdagépekhez vagy nem támogatott betöltőkhöz a szerző támogatott szerverfájljaira van szükség; a Synix nem kerüli meg a szolgáltatói korlátozásokat.
+Az importáló nem futtatja a csomag által biztosított indító parancsfájlokat, nem cseréli le a világokat, és nem írja felül a root server.properties-et. Töltse le a szerző teljes kiszolgálói csomagját, ha a CurseForge ügyfélexport csak egy letöltési nyilvántartást tartalmaz. A privát letöltésekhez, nem támogatott gazdagépekhez vagy nem támogatott betöltőkhöz a szerző támogatott szerverfájljaira van szükség; a Synix nem kerüli meg a szolgáltatói korlátozásokat.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth letöltések hash-ellenőrzött. A támogatott JAR metaadatok ellenőrzése a betöltő, az ügyfél-tartalom, a duplikált azonosítók és a deklarált függőségek szempontjából a JAR futtatása nélkül. Az ismeretlen metaadatok és összetett verziótartományok felülvizsgálatot igényelnek. A tiszta ellenőrzés vagy az azonosított ütközések hiánya nem garantálja, hogy a mod biztonságos vagy kompatibilis. A hiányzó függőségek nem lesznek csendesen letöltve.
 
-Az azonos nevű csomag újbóli importálásával eltávolíthatja a korábban kezelt, már nem létező JAR fájlokat, de csak akkor, ha ezek a fájlok még mindig megfelelnek a rögzített kivonatoknak. A nem kezelt JAR-ok és világfájlok nem kerülnek eltávolításra. Az új csomag által biztosított konfigurációs fájlok lecserélhetik a régebbieket; az előnézet megmutatja őket, mielőtt megerősítené. A csomag frissítésekor tartsa meg ugyanazt a server-ZIP fájlnevet, hogy a rendszer azonos csomagként ismerje fel.
+A Kiegészítő azonosítója  ·  1.0 → 1.1  ·  Eltávolítás mod-1.0.jar  ·  Hozzáadás mod-1.1.jar  ·  Módosítsa a helyreállítást → Módosítás visszavonása / visszaállítása
 
 WORLD MANAGEMENT Kft.
 Használd a Worlds-t a felismerhető világok listázásához. A ZIP-es világ importálása egy egyező kiadású világot másol egy új névvel ellátott mappába; nem ír felül egy meglévő világot, és nem konvertál a Java és a Bedrock között. Válassz ki egy telepített világot és az Activate World gombot, hogy megváltoztasd a pálya nevét és a Synix világ beállításait együtt. A következő indítás betölti a kiválasztott világot. A mag megváltoztatása egy új világ létrejöttét befolyásolja, nem a meglévő terepet.
@@ -1023,13 +1023,12 @@ Tartsa helyileg az opcionális RCON vagy adminisztrációs végpontokat, hacsak 
 
 3. Hivatalos dokumentáció: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Ehhez a kiszolgálói verzióhoz kompatibilis Metamod:Source és SourceMod build szükséges. A lefordított.smx bővítmények az ageofchivalry/addons/sourcemod/plugins mappába kerülnek; a kísérő fordítások, játékadatok és bővítmények megtartják a dokumentált mappáikat.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL – KORLÁTOZOTT, VÁLLALATI FORRÁSÚ, ELÉRHETŐ LICENC
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL – KORLÁTOZOTT, VÁLLALATI FORRÁSÚ, ELÉRHETŐ LICENC
 
-Licenc 1.4-es verzió – 2026. november 11.
+Licenc 1.5 — 2026-12-21
 
 Ez a licenc felülvizsgálati száma, nem a Synix alkalmazás verziója.
 Szerzői jog © 2026 Jason Turner. Minden jog fenntartva.
-U.S. Szerzői jogi regisztrációs kérelem: Függőben
 
 Ez a licenc a Synix Vezérlőpult szoftverre vonatkozik, beleértve a forráskódját, a lefordított bináris fájlokat, a felhasználói felületet, a dokumentációt, a grafikát, a logókat és az egyéb mellékelt anyagokat (együttesen a „Szoftver”).
 
@@ -1380,14 +1379,14 @@ A Katalógus böngészése megnyitja a szolgáltató webhelyét. Nem oldja meg a
 Szolgáltató által kezelt azonosító esetén a A kiválasztott eltávolítása parancs eltávolítja az azonosítót a Synix támogatott konfigurációjából; ez nem helyi csomag-visszaállítás. Synix rögzíti a végrehajtott módosításokat, nem minden kézi szerkesztést. Tarts független teljes szerver biztonsági mentéseket: egy mod eltávolítása kitölthetetlenné teheti a világot, vagy eltávolíthatja a mod tulajdonában lévő tartalmat.
 
 Az üres táblázat azt jelenti, hogy nincs támogatott bővítmény a kiválasztott telepítési területen és keresésben. Törölje a Keresés jelölőnégyzet jelölését, és ellenőrizze a profilt, a mappát és a keretrendszert, mielőtt feltételezné, hogy a lemezen lévő összes fájlban keresést végzett.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Nyisd meg a Szerver hozzáadása → Játéktámogatási katalógus menüpontot, hogy ellenőrizd, mit tud a Synix egy játékról, mielőtt létrehoznál egy bejegyzést. A katalógus a telepített alkalmazáshoz tartozó definíciókat használja.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Nyisd meg a Szerver hozzáadása → Játéktámogatási katalógus menüpontot, hogy ellenőrizd, mit tud a Synix egy játékról, mielőtt létrehoznál egy bejegyzést. A katalógus a telepített alkalmazáshoz tartozó definíciókat használja.
 
 1. Keresd meg a játék nevét.
 2. Használja a konfiguráció, a játékosadatok, a crossplay, a kompatibilitás vagy az ellenőrzés szűrőit a lista szűkítéséhez.
 3. Válassza ki a játékot, és nyissa meg a részleteket, vagy kattintson duplán a sorra.
 4. Olvassa el a támogatott telepítési, szerverprogram-, előfeltétel- és ellenőrzési információkat.
 
-Törölje a szűrőket, ha a játék váratlanul hiányzik. A Minecraft Java és a Bedrock választások a beállítási munkafolyamat részei, nem pedig két cserélhető mod rendszer.
+A szűrők törlése    •    Java / Bedrock → A szerver irányítópultja → Minecraft
 
 Olvassa el figyelmesen a képességeket
 A profilok kínálhatnak felügyelt konfigurációt, vezetett telepítést, indítási beállításokat vagy korlátozott/alapvető támogatást. A felsorolt végrehajtható fájl vagy a Steam AppID leírja, hogyan működik a telepítés; nem minden játékkiadást tanúsít.
@@ -1819,17 +1818,17 @@ Tartsa meg az eredeti biztonsági másolatot, amíg tesztelte a visszaállított
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Forgatókönyvek</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>A kompatibilis lefordított módok a Mods/UserCode.-be mennek Egyezik a Eco verzió API verziójával, és megőrzi a szükséges kísérő eszközöket.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Jelenleg egy szerverművelet van folyamatban</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>A Meglévő kiszolgáló importálása egy olyan támogatott telepítést regisztrál, amely már a lemezen található. Ez nem újratelepítés, és különbözik a teljes Synix átviteli csomag importálásától.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>A Meglévő kiszolgáló importálása egy olyan támogatott telepítést regisztrál, amely már a lemezen található. Ez nem újratelepítés, és különbözik a teljes Synix átviteli csomag importálásától.
 
 Mielőtt importálna
 Készítsen külön biztonsági másolatot, beleértve a telepítési mappában nem található mentéseket is. Állítsa le a kiszolgálót, és tiltson le egy másik kezelőt vagy ütemezőt, amely elindíthatja azt, miközben a Synix kezeli.
 
 Regisztrálja a telepítést
-1. Válassza a Szerver hozzáadása → Meglévő szerver importálása lehetőséget.
+1. Minecraft → Import server    •    Egyéb — Válassza a Szerver hozzáadása → Meglévő szerver importálása lehetőséget.
 2. Válassza ki a tényleges kiszolgáló telepítési mappáját, ne egy parancsikont, ZIP fájlt vagy game-client mappát.
 3. Hagyja, hogy a Synix ellenőrizze, majd erősítse meg az észlelt játékot, kiadást, végrehajtható fájlt és beállításokat.
 4. Adjon egyedi nevet a bejegyzésnek, és töltse ki a hiányzó értékeket.
-5. Fejezze be az importálást, nyissa meg a Beállítás alkalmazást, és tekintse át az elérési utakat és a portokat.
+5. Minecraft → A szerver beállítása → World &amp; network (Kikötők)    •    Egyéb — Fejezze be az importálást, nyissa meg a Beállítás alkalmazást, és tekintse át az elérési utakat és a portokat.
 6. Futtassa a Readiness programot, majd hajtson végre egy vezérelt indítást. Ellenőrizd, hogy a kívánt világ és konfiguráció be lett-e töltve.
 
 Mi a fontos változás?
@@ -2540,7 +2539,7 @@ A Satisfactory élő API beállításai a Vezérlőközpontba tartoznak, és kü
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Használja a rendelt CurseForge projekt azonosítókat a játék -mods argumentumával. Cooked WindowsServer A csomagoknak és a szolgáltató identitásának meg kell egyeznie; az.uplugin mappa másolása önmagában nem regisztrálja a szolgáltató által kezelt módot.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Csak a szükséges beállítási lépések áttekintése után folytassa a műveletet.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>KÉSZ</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Válassza a Beállítás (Konfigurálás) lehetőséget egy meglévő kiszolgálóhoz, vagy használja a beállítási ablakot egy új kiszolgáló létrehozásakor. Csak azokat a mezőket módosítsa, amelyek a játékra vonatkoznak.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → A szerver beállítása    •    Egyéb — Válassza a Beállítás (Konfigurálás) lehetőséget egy meglévő kiszolgálóhoz, vagy használja a beállítási ablakot egy új kiszolgáló létrehozásakor. Csak azokat a mezőket módosítsa, amelyek a játékra vonatkoznak.
 
 Kezdő és haladó mód
 A kezdő mód hangsúlyozza a közös beállításokat és az ajánlott indítási parancsot. A speciális mód további műszaki vezérlőket tár fel, beleértve a támogatott RCON és a nyers indítási lehetőségeket. Az üzemmódok közötti váltás nem törli a mentett értékeket. A Discord jelű értesítések mindkét módban elérhetők.
@@ -4479,7 +4478,7 @@ Játékosok: {4} • Játék port: {5} • Lekérdezés / IPv6 port: {6}
 Világ: {7}
 Hirdett név / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft szerver csomag (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importálja ezt a megbízható kiszolgáló csomagot? A Modrinth jelű csomag jóváhagyott HTTPS-forrásokból képes hivatkozott fájlokat letölteni. A modok és a játékszkriptek kódot futtatnak a játékszerveren belül. Az elrendezés, a kivonatolás, a kompatibilitás és a rendelkezésre álló vírusellenőrzések nem garantálják a biztonságot. Az alkalmazás előtt tekintse át az összes módosítást.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importálja ezt a megbízható kiszolgáló csomagot? A Modrinth / CurseForge jelű csomag jóváhagyott HTTPS-forrásokból képes hivatkozott fájlokat letölteni. A modok és a játékszkriptek kódot futtatnak a játékszerveren belül. Az elrendezés, a kivonatolás, a kompatibilitás és a rendelkezésre álló vírusellenőrzések nem garantálják a biztonságot. Az alkalmazás előtt tekintse át az összes módosítást.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>A folyamat erőforrásai</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>A játékos neve</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Engedélyezési lista: add</value></data>

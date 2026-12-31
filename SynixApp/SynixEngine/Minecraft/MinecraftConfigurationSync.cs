@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixEngine.ModManagement;
 using System.Globalization;
@@ -103,6 +95,21 @@ internal static class MinecraftConfigurationSync
 		Core.Instance.UpdateGridStatus();
 	}
 
+	// Read the selected server's settings into its unsaved profile. Import never rewrites the existing world.
+	internal static (bool GamePort, bool SecondaryPort) LoadForImport(GameServer server)
+	{
+		if (MinecraftRuntimeUpdater.ReadInstalled(server) is { } runtime &&
+			runtime.Edition == server.MinecraftEdition)
+			runtime.Apply(server);
+		string path = ModPathSafety.Resolve(server.InstallPath, "server.properties");
+		if (!File.Exists(path)) return (false, false);
+		if (new FileInfo(path).Length > 4 * 1024 * 1024) throw MinecraftContentTransactions.Error("Size");
+		var settings = ReadProperties(ConfigurationTextSnapshot.Read(path).Text);
+		ReadState(server, settings).Apply(server);
+		return (settings.ContainsKey("server-port"),
+			settings.ContainsKey(MinecraftControlProfile.IsBedrock(server) ? "server-portv6" : "query.port"));
+	}
+
 	internal static bool Synchronize(GameServer server, Func<bool> persist)
 	{
 		if (!MinecraftControlProfile.IsJava(server) && !MinecraftControlProfile.IsBedrock(server)) return false;
@@ -155,9 +162,10 @@ internal static class MinecraftConfigurationSync
 			value.Replace("\\", "\\\\").Replace("\r", "\\r").Replace("\n", "\\n") + newline;
 	}
 
-	private static State ReadState(GameServer server, string text)
+	private static State ReadState(GameServer server, string text) => ReadState(server, ReadProperties(text));
+
+	private static State ReadState(GameServer server, IReadOnlyDictionary<string, string> values)
 	{
-		IReadOnlyDictionary<string, string> values = ReadProperties(text);
 		State old = State.Capture(server);
 		bool bedrock = MinecraftControlProfile.IsBedrock(server);
 		static Exception Invalid(string key) => new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.InvalidValue", key));

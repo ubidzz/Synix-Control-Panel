@@ -11256,7 +11256,7 @@ Nganyari sadurunge pangopènan: {5}</value>
     <value>Gunakake donya sing dipilih ing wiwitan sabanjure? Donya saiki tetep ana ing disk. Mung pilih donya kompatibel karo edisi server iki, versi, lan mods.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Import paket server sing dipercaya iki? Paket Modrinth bisa ndownload file referensi saka sumber HTTPS sing disetujoni. Mod lan skrip game mbukak kode ing njero server game. Layout, hash, kompatibilitas, lan mriksa antivirus sing kasedhiya ora njamin keamanan. Priksa kabèh owah-owahan sakdurungé ditrapké.</value>
+    <value>Import paket server sing dipercaya iki? Paket Modrinth / CurseForge bisa ndownload file referensi saka sumber HTTPS sing disetujoni. Mod lan skrip game mbukak kode ing njero server game. Layout, hash, kompatibilitas, lan mriksa antivirus sing kasedhiya ora njamin keamanan. Priksa kabèh owah-owahan sakdurungé ditrapké.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Cek maca metadata tanpa mbukak kode mod. Jangkauan versi sing kompleks, ketergantungan kondhisi, lan sawetara metadata bundled / warisan mbutuhake review manual. Priksa kasebut ora njamin kompatibilitas utawa ora ana malware.</value>
@@ -11636,13 +11636,13 @@ ARK bakal ndownload mod iki saka {2} nalika sampeyan miwiti server. Synix ora ny
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Download lan kemajuan</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java duwé rcon.password; Bedrock ora duwe terminal Java RCON sing dibangun ing njero. Dhukungan konfigurasi UTF-8 ora netepake penanganan karakter saben klien RCON. Verifikasi server lan klien sing tepat bebarengan.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Tansah saben paket isi lan filelist.xml bebarengan lan ngaktifake paket ing konfigurasi server. Rincian sing gumantung karo versi tandha pandhuan sing diterbitake; verifikasi jalur saiki.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Gunakake pandhuan iki kanggo nggawe server pisanan. Synix mlaku ing PC iki, supaya ninggalake PC nalika wong lagi muter. Sampeyan ora perlu nulis perintah peluncuran kanggo setelan normal sing didhukung.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Gunakake pandhuan iki kanggo nggawe server pisanan. Synix mlaku ing PC iki, supaya ninggalake PC nalika wong lagi muter. Sampeyan ora perlu nulis perintah peluncuran kanggo setelan normal sing didhukung.
 
-1. Bukak Synix lan supaya check gumantung SteamCMD rampung.
-2. Pilih Tambah Server, banjur gawe server anyar. Yen file server wis ana, pilih Impor Server sing Ana.
-3. Ing Umum, ketik jeneng server unik lan pilih game. Pilih edisi, versi game, utawa loader yen pilihan kasebut katon.
+1. Synix → Dashboard Server → Minecraft    •    Liyane — Bukak Synix lan supaya check gumantung SteamCMD rampung.
+2. Minecraft → New server / Import server    •    Liyane — Pilih Tambah Server, banjur gawe server anyar. Yen file server wis ana, pilih Impor Server sing Ana.
+3. Minecraft → Server &amp; version (Jeneng server, Instal folder)    •    Liyane — Ing Umum, ketik jeneng server unik lan pilih game. Pilih edisi, versi game, utawa loader yen pilihan kasebut katon.
 4. Tetep nilai-nilai sing disaranake kajaba sampeyan butuh sing beda. Priksa kaca setelan sing diaktifake lan ngatasi pesen setelan sing dibutuhake ing ngisor iki.
-5. Pilih Save Server. Iki nambah entri kanggo dashboard; iki ora ateges game wis rampung nginstal.
+5. Minecraft → Review → Install server    •    Liyane — Pilih Save Server. Iki nambah entri kanggo dashboard; iki ora ateges game wis rampung nginstal.
 6. Pilih entri lan pilih Mulai. Ngidini download lan persiapan wiwitan rampung, ngetutake pitunjuk apa wae sing ditampilake Synix.
 7. Rampungake setelan sing diduweni dening game, kayata perjanjian, mlebu akun, utawa nggawe sesi ing manajer server ing game.
 8. Gabung saka PC iki utawa piranti liya ing jaringan omah. Sawise bisa, gawe serep sadurunge nambah mod utawa nggawe owah-owahan utama.
@@ -11859,36 +11859,36 @@ Tutup jendhela rincian utawa monitor sumber daya ora mungkasi game. Gunakake tum
 2. Sunting skrip setelan server kanggo nemtokake dhaptar pilihan peta, tiker, lan sandhi.
 
 3. Dokumen resmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilih edisi Minecraft sadurunge milih mod utawa setelan sambungan. Java lan Bedrock minangka jinis server sing kapisah; Bedrock dudu loader Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard Server → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sadurunge milih mod utawa setelan sambungan. Java lan Bedrock minangka jinis server sing kapisah; Bedrock dudu loader Java.
 
 Ngatur Server
-1. Nggawe entri Minecraft lan pilih Java utawa Bedrock.
-2. Kanggo Java, pilih versi Minecraft, loader, lan versi loader sing kompatibel sing ditawakake selektor.
-3. Priksa donya, mode game asli, watesan pamuter, memori, port, lan lapangan keamanan sing diaktifake.
-4. Simpen lan miwiti liwat Synix.
-5. Waca persetujuan apa wae utawa miwiti langsung sadurunge nampa.
-6. Ngenteni donya kanggo ngrampungake loading, banjur gabung karo edisi klien cocog lan versi.
+1. New server → Java / Bedrock
+2. Server &amp; version → Jeneng server, Instal folder. Kanggo Java, pilih versi Minecraft, loader, lan versi loader sing kompatibel sing ditawakake selektor.
+3. World &amp; network → Peta / donya, Wiji donya, Mode game, Pemain Max, Pelabuhan (Java → Server RAM (GB), Query, RCON)
+4. Opsional — Automation (Backup, Miwiti maneh) · Discord
+5. Review → Install server. Waca persetujuan apa wae utawa miwiti langsung sadurunge nampa.
+6. Miwiti. Ngenteni donya kanggo ngrampungake loading, banjur gabung karo edisi klien cocog lan versi.
 7. Ndhukung donya kerja sadurunge nambah mod.
 
 JAVA lan BEDROCK
-Pilihan Java kalebu Vanilla, Fabric, Forge, NeoForge, Paper, lan Purpur ing ngendi mbangun kasedhiya. Gunakake versi lan mbangun selektor; Paper lan Purpur nggunakake plugin, dene Fabric, Forge, lan NeoForge nggunakake mod sing cocog. Synix ndownload wektu mbukak sing dipilih saka panyedhiya resmi.
+Java → Server &amp; version → Versi game + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Priksa metadata JAR lan gumantung, ngatur add-on individu, utawa mriksa paket server lengkap. Gunakake versi game sing tepat lan build loader. Priksa kompatibilitas minangka saran lan ora mbuktekake yen kode aman utawa manawa saben mod bakal bisa digunakake.
 
 Bedrock nggunakake paket Bedrock Dedicated Server resmi lan ora nggunakake Java.
 
 NGARINGAN MODES
 Pilih loader sing dibutuhake dening mod sampeyan. Cocog karo versi Minecraft, loader, ketergantungan, lan syarat sisih klien.
 
-Paket Fabric, Forge, NeoForge, lan plugin-server ora bisa diganti. Nggawe folder mod utawa plugin ora nginstal loader utawa kerangka server sing dibutuhake. Browse Catalog ora otomatis modpack utawa dependence instalasi.
+Paket Fabric / Quilt, Forge, NeoForge, lan plugin-server ora bisa diganti. Nggawe folder mod utawa plugin ora nginstal loader utawa kerangka server sing dibutuhake. Browse Catalog ora otomatis modpack utawa dependence instalasi.
 
 Konfigurasi
-Konfigurasi ngatur server.properties lan setelan khusus edisi. Java uga nawakake mode Spectator. Nilai teknis lan perintah tetep wangun Minecraft nyana.
+Setelan server → Édisi (Java / Bedrock). Java uga nawakake mode Spectator. Nilai teknis lan perintah tetep wangun Minecraft nyana.
 
-Saka Pilihan Server, bukak Pusat Kontrol Minecraft. Kaca Setelan kasebut ndhaptar file konfigurasi sing bisa diowahi server. Edit File nyedhiyakake suntingan teks; Structured Editor nyedhiyakake editor format sing wis ana. Loro-lorone nyimpen pangowahan nalika server mandheg. Nilai server.properties sing dikenal kayata port, watesan pamuter, jagad, wiji, mode, lan setelan saluran perintah uga nganyari entri Synix sing disimpen. Jeneng sing diiklanake/MOTD kapisah saka jeneng entri lokal. Setelan mod sing ora dingerteni tetep ing file dhewe.
+Mungkasi → Setelan &amp; file → Sunting file sing dipilih / Editor terstruktur. Sunting server.properties lan mod / plugin file konfigurasi. Nilai sing digunakake dening Synix disinkronake nalika server.properties disimpen. Jeneng sing diiklanake / MOTD kapisah saka jeneng lokal entri iki. Refresh mbukak ulang suntingan konfigurasi eksternal nalika mandheg.
 
 Synix maca maneh setelan kasebut sadurunge nyunting entri utawa miwiti, lan nalika Refresh digunakake nalika mandheg. Yen suntingan eksternal ora valid utawa konflik karo entri liyane, mbenerake masalah sing dijenengi tinimbang miwiti server bola-bali. Editor nolak nulis ulang file sing wis diganti wiwit dibukak; mbukak maneh kanggo mbukak isi anyar.
 
 Ganti RUNTIME Server
-Tetep serep server lengkap sadurunge ngganti versi utawa loader. Pilih wektu mbukak anyar ing Setup, simpen entri sing ditinjau, banjur pilih Aplikasi Wektu mbukak ing Pusat Kontrol Minecraft. Synix nyiapake runtime resmi kanthi kapisah, njaga server.properties lan folder donya, lan ngrekam file runtime sing diganti. Ora otomatis miwiti server. Miwiti diblokir nalika wektu mbukak sing direkam lan profil sing dipilih ora setuju.
+Tetep serep server lengkap sadurunge ngganti versi utawa loader. Setelan server → Server &amp; version → Save changes → Ringkesan → Install / update. Synix nyiapake runtime resmi kanthi kapisah, njaga server.properties lan folder donya, lan ngrekam file runtime sing diganti. Ora otomatis miwiti server. Miwiti diblokir nalika wektu mbukak sing direkam lan profil sing dipilih ora setuju.
 
 A rollback file ora mbatalake owah-owahan donya digawe sawise server diwiwiti. Aja nganggep donya sing dibukak karo Minecraft anyar utawa mod beda bisa kanthi aman dimuat dening runtime lawas; mbalekaken backup lengkap cocog tinimbang.
 
@@ -12106,19 +12106,19 @@ Yen masalah terus, cathetake tumindak, kesalahan sing tepat, lan potongan log si
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server khusus nggawe GameUserSettings.ini. Synix ngreksa file sing digawe lan ngatur setelan server sing diwenehake liwat opsi peluncuran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Mbutuhake Metamod:Source lan SourceMod sing kompatibel kanggo versi server iki. Plugins .smx sing dikompilasi mlebu ing fortressforever/addons/sourcemod/plugins; terjemahan, gamedata lan ekstensi sing diiringi njaga folder sing didokumentasikake.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tes sambungan lan cacahe pemain</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALL utawa nganyari MODPACK Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALL utawa nganyari MODPACK Server
 1. Nggawe serep server lengkap lan mungkasi server. Gunakake Synix karo ijin normal Windows.
-2. Setel lan aplikasi versi Minecraft sing tepat saka paket, loader, lan build loader pisanan.
-3. Ing Minecraft Control Center → Mods &amp; Plugins, pilih Import Server Pack. Pilih Modrinth .mrpack utawa server ZIP lengkap sing ngemot mod / plugin lan file konfigurasi nyata.
+2. Setel lan aplikasi versi Minecraft sing tepat saka paket, loader, lan build loader pisanan. Setelan server → Server &amp; version → Save changes → Ringkesan → Install / update
+3. Pusat Kontrol Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mod server opsional dilebokake kajaba kalebu mod server opsional dipilih. Entri Modrinth lan overrides klien mung ora diimpor.
 5. Priksa asil scan, mriksa metadata, isi sing ora ana, lan saben file sing bakal ditambahake, diganti, utawa dicopot. Mbuktekake mung yen sumber lan owah-owahan sing cocog.
 6. Miwiti kanthi manual sawise instalasi, maca konsol, lan nyoba sambungan klien sing cocog.
 
-Pengimpor ora mbukak skrip peluncuran sing diwenehake ing paket, ngganti jagad, utawa nulis ulang root server.properties. Ngundhuh paket server lengkap penulis yen ekspor klien CurseForge mung ngemot manifest download. Download pribadi, host sing ora didhukung, utawa loader sing ora didhukung mbutuhake file server sing didhukung dening penulis; Synix ora ngliwati watesan panyedhiya.
+Pengimpor ora mbukak skrip peluncuran sing diwenehake ing paket, ngganti jagad, utawa nulis ulang root server.properties. Ngundhuh paket server lengkap penulis yen ekspor klien CurseForge mung ngemot manifest download. Download pribadi, host sing ora didhukung, utawa loader sing ora didhukung mbutuhake file server sing didhukung dening penulis; Synix ora ngliwati watesan panyedhiya.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Download Modrinth wis dicenthang kanthi hash. Metadata JAR sing didhukung dipriksa kanggo loader, konten mung klien, ID duplikat, lan ketergantungan sing diklaim tanpa mbukak JAR. Metadata sing ora dingerteni lan kisaran versi sing kompleks kudu ditinjau. Sken sing resik utawa kurang konflik sing diidentifikasi ora njamin mod aman utawa kompatibel. Ketahanan sing ilang ora diundhuh kanthi diam-diam.
 
-Ngimpor maneh paket kanthi jeneng sing padha bisa mbusak JAR sing wis dikelola sadurunge sing ora ana maneh, nanging mung nalika file kasebut isih cocog karo hash sing direkam. JAR lan file donya sing ora dikelola ora dicopot. file konfigurasi sing diwenehake dening paket anyar bisa ngganti sing lawas; Pratinjau nuduhake sadurunge sampeyan konfirmasi. Tetep jeneng file server-ZIP sing padha nalika nganyari paket kasebut supaya diakoni minangka paket sing padha.
+ID tambahan  ·  1.0 → 1.1  ·  Mbusak mod-1.0.jar  ·  Tambahake mod-1.1.jar  ·  Owah-owahan Recovery → Mbusak / mbalekake owah-owahan
 
 PANGERAN DUNIA
 Gunakake Worlds kanggo dhaptar donya sing diakoni. Import World ZIP nyalin siji donya edisi cocog menyang folder jeneng anyar; ora overwrites donya ana utawa ngowahi antarane Java lan Bedrock. Pilih donya sing diinstal lan Aktifake Donya kanggo ngganti jeneng level lan setelan donya Synix bebarengan. Wiwitane sabanjure mbukak jagad sing dipilih. Ngganti wiji mengaruhi generasi donya anyar, ora wilayah sing ana.
@@ -12216,13 +12216,12 @@ Tansah RCON opsional utawa endpoint administrasi lokal kajaba sampeyan duwe peng
 
 3. Dokumen resmi: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Mbutuhake Metamod:Source lan SourceMod sing kompatibel kanggo versi server iki. Plugins .smx sing dikompilasi mlebu ing ageofchivalry/addons/sourcemod/plugins; terjemahan, gamedata lan ekstensi sing diiringi njaga folder sing didokumentasikake.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? Lisensi properti sumber terbatas
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? Lisensi properti sumber terbatas
 
-Pembaharuan lisensi 1.4  ?? November 11, 2026
+Pembaharuan lisensi 1.5 — 2026-12-21
 
 Iki minangka revisi lisensi, dudu versi aplikasi Synix.
 Hak cipta © 2026 Jason Turner. Kabeh hak dilindhungi undhang-undhang.
-Amérika Sarékat Aplikasi Pendaftaran Hak Cipta: Ditunggu
 
 Lisensi iki ditrapake kanggo piranti lunak Panel Kontrol Synix, kalebu kode sumber, binary sing dikompilasi, antarmuka panganggo, dokumentasi, karya seni, logo, lan bahan liyane sing kalebu (sambungan,  ?? Software ??).
 
@@ -12573,14 +12572,14 @@ Mungkasi server sadurunge Roll Back Import. Iki mbatalake kabeh impor sing dipil
 Kanggo ID sing dikelola panyedhiya, Remove Selected mbusak ID kasebut saka konfigurasi Synix sing didhukung; iku ora rollback paket lokal. Synix nyathet owah-owahan sing ditindakake, ora saben suntingan manual. Tetep cadangan server lengkap sing independen: mbusak mod bisa nggawe jagad ora bisa dimuat utawa mbusak konten sing diduweni mod.
 
 Tabel kosong tegese ora ana add-on sing didhukung cocog karo area instalasi lan telusuran sing dipilih. Mbusak Telusuran lan priksa profil, folder, lan framework sadurunge nganggep kabeh file ing disk wis digoleki.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Bukak Tambah Server → Katalog Dhukungan Game kanggo mriksa apa sing dingerteni Synix babagan game sadurunge nggawe entri. Katalog migunakake definisi sing kalebu karo aplikasi sing diinstal.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Bukak Tambah Server → Katalog Dhukungan Game kanggo mriksa apa sing dingerteni Synix babagan game sadurunge nggawe entri. Katalog migunakake definisi sing kalebu karo aplikasi sing diinstal.
 
 1. Goleki jeneng game.
 2. Gunakake konfigurasi, data pamuter, crossplay, kompatibilitas, utawa filter verifikasi kanggo nyuda dhaptar.
 3. Pilih game lan mbukak rincian, utawa klik pindho baris.
 4. Waca setelan sing didhukung, program server, prasyarat, lan informasi verifikasi.
 
-Mbusak filter yen game ora ana sing ora dikarepake. Pilihan Minecraft Java lan Bedrock minangka bagean saka alur kerja konfigurasi tinimbang rong sistem mod sing bisa diganti.
+Filter sing cetha    •    Java / Bedrock → Dashboard Server → Minecraft
 
 Wacanen Kabisa kanthi Ati-ati
 Profil bisa nawakake konfigurasi sing dikelola, setelan sing dipandu, setelan peluncuran, utawa dhukungan minimal / dhasar. AppID sing bisa dieksekusi utawa Steam sing didhaptar nggambarake cara operasi instalasi; iku ora menehi sertifikat saben release game.
@@ -13012,17 +13011,17 @@ Tetep serep asli nganti sampeyan wis nyoba server sing dibalekake lan sambungan 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skenario</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mod sing kompatibel dikompilasi nganggo Mods/UserCode. Cocog karo versi Eco API lan njaga aset sing dibutuhake.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Operasi server saiki lagi ditindakake</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Ngimpor Server sing Ana ndhaptar instalasi sing didhukung sing wis ana ing disk. Ora reinstall lan beda karo ngimpor paket transfer lengkap Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Ngimpor Server sing Ana ndhaptar instalasi sing didhukung sing wis ana ing disk. Ora reinstall lan beda karo ngimpor paket transfer lengkap Synix.
 
 Sadurunge sampeyan ngimpor
 Nggawe serep kapisah, kalebu nyimpen njaba folder instalasi. Mungkasi server lan mateni manajer utawa gawe jadwal liyane sing bisa miwiti nalika Synix ngatur.
 
 REGISTER INSTALASI
-1. Pilih Tambah Server → Impor Server sing Ana.
+1. Minecraft → Import server    •    Liyane — Pilih Tambah Server → Impor Server sing Ana.
 2. Pilih folder instalasi server nyata, dudu shortcut, file ZIP, utawa folder klien game.
 3. Ayo Synix mriksa, banjur konfirmasi game sing dideteksi, edisi, bisa dieksekusi, lan setelan.
 4. Menehi entri jeneng unik lan isi nilai sing ilang.
-5. Rampungake import, bukak Konfigurasi, lan mriksa path lan port.
+5. Minecraft → Setelan server → World &amp; network (Pelabuhan)    •    Liyane — Rampungake import, bukak Konfigurasi, lan mriksa path lan port.
 6. Bukak Siap, banjur nglakoni siji wiwitan dikontrol. Priksa yen donya lan konfigurasi sing dimaksud wis dimuat.
 
 PANGERAN PANGERAN
@@ -13733,7 +13732,7 @@ Pilihan Satisfactory live API kalebu ing Pusat Kontrol lan kapisah saka nyunting
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Gunakake ID proyek CurseForge sing diurutake karo argumen game -mods. Paket WindowsServer sing dimasak lan identitas panyedhiya kudu cocog; nyalin folder .uplugin mung ora ndhaptar mod sing dikelola panyedhiya.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Terusake mung sawise sampeyan wis ditinjau langkah setelan sing dibutuhake.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Siap</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Pilih Konfigurasi kanggo server sing ana, utawa gunakake jendela setup nalika nggawe siji. Ganti mung lapangan sing ditrapake kanggo game sampeyan.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Setelan server    •    Liyane — Pilih Konfigurasi kanggo server sing ana, utawa gunakake jendela setup nalika nggawe siji. Ganti mung lapangan sing ditrapake kanggo game sampeyan.
 
 Wangun Awal lan Lanang
 Mode pamula negesake setelan umum lan perintah peluncuran sing disaranake. Modus canggih nuduhake kontrol teknis tambahan, kalebu RCON sing didhukung lan opsi peluncuran mentah. Ngganti mode ora mbusak nilai disimpen. Notifikasi Discord kasedhiya ing loro mode.

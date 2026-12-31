@@ -11256,7 +11256,7 @@ Actualització abans del manteniment: {5}</value>
     <value>Useu el món seleccionat en el següent inici? El món actual es manté al disc. Només escolliu un món compatible amb l’edició d’aquest servidor, versions i modificacions.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importa aquesta manada de servidors de confiança? Un paquet Modrinth pot descarregar fitxers referenciats des de les fonts d’aprovada HTTPS. Mods i scripts de joc executant codi dintre del servidor del joc. Disposició, resum, compatibilitat, i les comprovacions antivirus disponibles no són una garantia de seguretat. Reviseu tots els canvis abans d’aplicar- los.</value>
+    <value>Importa aquesta manada de servidors de confiança? Un paquet Modrinth / CurseForge pot descarregar fitxers referenciats des de les fonts d’aprovada HTTPS. Mods i scripts de joc executant codi dintre del servidor del joc. Disposició, resum, compatibilitat, i les comprovacions antivirus disponibles no són una garantia de seguretat. Reviseu tots els canvis abans d’aplicar- los.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Comprova les metadades sense carregar codi. Els intervals de versions complexes, dependències condicionals i algunes metadades bundled/legacy requereixen revisió manual. Aquestes comprovacions no garanteix compatibilitat o absència de malware.</value>
@@ -11636,13 +11636,13 @@ ARK descarregarà aquesta prova des de {2} quan engegueu el servidor. Synix no c
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>Baixades SteamCMD i progrés</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java té rcon.password; Bedrock no té cap Java RCON endpoint. La configuració UTF-8 no estableix la gestió de caràcters de cada client RCON. Verifiqueu el servidor i el client exacte junts.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Mantén cada paquet de continguts i filelist.xml junt i habiliteu els paquets en la configuració del servidor. La guia publicada dels detalls de la versió dependent de la versió; verifiqueu les rutes actuals.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Useu aquesta guia per a crear el vostre primer servidor. Synix l’executa en aquest PC, així que deixeu el PC mentre la gent està jugant. No necessiteu escriure una ordre de llançament per a una configuració implementada normal.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Useu aquesta guia per a crear el vostre primer servidor. Synix l’executa en aquest PC, així que deixeu el PC mentre la gent està jugant. No necessiteu escriure una ordre de llançament per a una configuració implementada normal.
 
-1. Obre Synix i deixa que la dependència SteamCMD acabi.
-2. Escolliu Afegeix servidor, després creeu un nou servidor. Si els fitxers del servidor ja existeixen, escolliu Importa el servidor existent.
-3. El General, introduïu un nom del servidor únic i seleccioneu la partida. Escolliu la versió de l’edició, la versió del joc o el carregador si aquestes opcions apareixen.
+1. Synix → Tauler del servidor → Minecraft    •    Altres — Obre Synix i deixa que la dependència SteamCMD acabi.
+2. Minecraft → New server / Import server    •    Altres — Escolliu Afegeix servidor, després creeu un nou servidor. Si els fitxers del servidor ja existeixen, escolliu Importa el servidor existent.
+3. Minecraft → Server &amp; version (Nom del servidor, Carpeta d’instal·lació)    •    Altres — El General, introduïu un nom del servidor únic i seleccioneu la partida. Escolliu la versió de l’edició, la versió del joc o el carregador si aquestes opcions apareixen.
 4. Mantingueu els valors suggerits a menys que necessiteu quelcom diferent. Reviseu les pàgines de configuració habilitats i resoleu el missatge d’arranjament exacte a la part inferior.
-5. Escolliu Desa servidor. Això afegeix una entrada al tauler; no vol dir que la partida acabi d’instal·lar.
+5. Minecraft → Review → Install server    •    Altres — Escolliu Desa servidor. Això afegeix una entrada al tauler; no vol dir que la partida acabi d’instal·lar.
 6. Seleccioneu aquesta entrada i escolliu Inici. Permet la preparació de baixada i primer inici per acabar, seguint qualsevol indicatiu Synix.
 7. Completa qualsevol configuració propietat del joc, com un acord, signe de comptes o crear una sessió en el seu gestor de servidors de joc.
 8. Uneix- te des d’aquest PC o un altre dispositiu a la xarxa inici. Un cop això funcioni, creeu una còpia de seguretat abans d’afegir modificacions o fent grans canvis.
@@ -11859,36 +11859,36 @@ Tancant els detalls o la finestra de control de recursos no s’atura el joc. Us
 2. Edita l’script d’arranjament del servidor per a definir llistes de selecció del mapa, marques i contrasenyes.
 
 3. Documentació oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Escolliu l’edició Minecraft abans d’escollir les modificacions o els paràmetres de connexió. Java i Bedrock són tipus de servidor separats; Bedrock no és un carregador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tauler del servidor → Minecraft → Import server → Carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolliu l’edició Minecraft abans d’escollir les modificacions o els paràmetres de connexió. Java i Bedrock són tipus de servidor separats; Bedrock no és un carregador Java.
 
 CONFIGURA EL SERVIDOR
-1. Creeu una entrada Minecraft i seleccioneu Java o Bedrock.
-2. Per a Java, escolliu la versió Minecraft, carregador i versió compatible dels selectors.
-3. Revisió del món, mode natiu de joc, límit de jugador, memòria, ports i camps de seguretat habilitats.
-4. Desa i comença a través de Synix.
-5. Llegiu qualsevol acord o abans d'acceptar- lo.
-6. Espera que el món acabi de carregar, s'uneixi a l'edició del client i versió coincident.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nom del servidor, Carpeta d’instal·lació. Per a Java, escolliu la versió Minecraft, carregador i versió compatible dels selectors.
+3. World &amp; network → Mapa / món, llavor mundial, Mode de joc, Màxim de jugadors, Ports (Java → RAM del servidor (GB), Query, RCON)
+4. Opcional — Automation (Còpies de seguretat, Reinicia) · Discord
+5. Review → Install server. Llegiu qualsevol acord o abans d'acceptar- lo.
+6. Inicia. Espera que el món acabi de carregar, s'uneixi a l'edició del client i versió coincident.
 7. Enrere al món de treball abans d'afegir modificacions.
 
 JAVA I BEDROCK
-Les opcions de Java inclouen Vanilla, Fabric, Forge, NeoForge, Paper i Purpur, quan hi ha compilacions disponibles. Fes servir els selectors de versió i compilació; Paper i Purpur fan servir connectors, mentre que Fabric, Forge i NeoForge fan servir els mods corresponents. Synix descarrega l’entorn d’execució seleccionat del seu proveïdor oficial.
+Java → Server &amp; version → Versió del joc + Carregador. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Connectors. Inspeccioneu les metadades JAR i les dependències, gestioneu individuals add-ons, o reviseu un paquet complet de servidors. Useu la versió exacta del joc i la construcció del paquet. Les comprovacions de compatibilitat són assessors i no proveu que el codi sigui segur o que totes les modificacions funcionaran.
 
 Beckro utilitza el paquet oficial del servidor Bedrock Dedicat i no usa el Java.
 
 FES COINCIDIR ELS MODS
 Escolliu el carregador requerit per les vostres modificacions. Coincideix amb la versió Minecraft, carregador, dependències i qualsevol condició client.
 
-Fabric, Forge, NeoForge, i els paquets del servidor del connector no es poden intercanviar. No es pot crear una carpeta de modificacions o connectors no instal·lar l’entorn de càrrega requerit o servidor. L’exploració del catàleg no és una instal·lació automàtica de modificacions o dependències.
+Fabric / Quilt, Forge, NeoForge, i els paquets del servidor del connector no es poden intercanviar. No es pot crear una carpeta de modificacions o connectors no instal·lar l’entorn de càrrega requerit o servidor. L’exploració del catàleg no és una instal·lació automàtica de modificacions o dependències.
 
 CONFIGURACIÓ
-Configuració gestiona server.properties i arranjament específic d’edició. El Java també ofereix mode Specttor. Els valors tècnics i les ordres mantenen el formulari Minecraft espera.
+Configuració del servidor → Edició (Java / Bedrock). El Java també ofereix mode Specttor. Els valors tècnics i les ordres mantenen el formulari Minecraft espera.
 
-Des d’Opcions del servidor, obre el Centre de control de Minecraft. La pàgina Configuració mostra els fitxers de configuració editables del servidor. Edita el fitxer permet editar el text; l’Editor estructurat ofereix l’editor existent que respecta el format. Tots dos desen els canvis amb el servidor aturat. Els valors coneguts de server.properties, com ara els ports, el límit de jugadors, el món, la llavor, el mode i la configuració del canal d’ordres, també actualitzen l’entrada desada a Synix. El nom/MOTD anunciat és independent del nom de l’entrada local. Els paràmetres de mods desconeguts es mantenen als seus propis fitxers.
+Atura → Arranjament dels &amp; fitxers → Edita el fitxer seleccionat / Editor estructurat. Editeu server.properties i mod/plugin fitxers de configuració. Els valors usats per Synix estan sincronitzats quan es desa server.properties. El nom Advertitzat / MOTD està separat del nom local d’aquesta entrada. Refresca els canvis de configuració externs quan s’aturi.
 
 Synix reanomena aquests paràmetres abans d’editar l’entrada o iniciar- lo, i quan s’ha usat Refresca. Si un edició extern no és vàlid o conflictes amb una altra entrada, correcte el problema anomenat en comptes de començar repetidament el servidor. Un editor refusa sobreescriure un fitxer canviat des que s’ha obert; es reobrirà per a carregar els nous continguts.
 
 CANVI DE L’ENTORN D’EXECUCIÓ DEL SERVIDOR
-Mantén una còpia de seguretat completa del servidor abans de canviar versions o carregadors. Escolliu el nou temps d’execució a Arranjament, deseu l’entrada revisada, aleshores seleccioneu Aplica l’execució al Centre de control Minecraft. Synix prepara l’hora d’execució oficial per separat, preserva les carpetes server.properties i món, i registreu els fitxers d’execució reemplaçats automàticament. No engegarà automàticament el servidor. Inicia mentre s’executa una hora i el perfil seleccionat d’execució.
+Mantén una còpia de seguretat completa del servidor abans de canviar versions o carregadors. Configuració del servidor → Server &amp; version → Save changes → Resum → Install / update. Synix prepara l’hora d’execució oficial per separat, preserva les carpetes server.properties i món, i registreu els fitxers d’execució reemplaçats automàticament. No engegarà automàticament el servidor. Inicia mentre s’executa una hora i el perfil seleccionat d’execució.
 
 Un rotllo de fitxers no desfà canvis al món fets després d’iniciar el servidor. No assumeix mai que un món obert amb el nou Minecraft o diferents modificacions es poden carregar amb una hora d’execució antiga; es recupera la còpia de seguretat completa.
 
@@ -12106,19 +12106,19 @@ Si el problema persisteix, registra l'acció, l'error exacte, i un petit extract
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>El servidor dedicat crea GameUserSettings.ini. Synix preserva el fitxer generat i gestiona les opcions de llançament proporcionades pel servidor.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requereix un metamod compatible:Font i SourceMod construir per a aquesta versió del servidor. Compilat els connectors .smx van en fortressforever/addons/sourcemod/plugins; acompanyat de traduccions, jocdata i extensions mantinguen les seves carpetes documentades.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Proves de connexió i comptadors del jugador</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTAL·LA O ACTUALITZA UN PAQUET DE MODS DEL SERVIDOR
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTAL·LA O ACTUALITZA UN PAQUET DE MODS DEL SERVIDOR
 1. Feu una còpia de seguretat completa del servidor i atureu el servidor. Useu Synix amb permisos normal Windows.
-2. Establiu i apliqueu la versió exacta de Minecraft, carregador i carregador primer.
-3. En Minecraft Centre de control → Mods i Connectors, escolliu Importa la paquet del servidor. Seleccioneu una Modrinth .mrpack o un servidor complet ZIP que conté els fitxers de configuració actuals mods/plugins i.
+2. Establiu i apliqueu la versió exacta de Minecraft, carregador i carregador primer. Configuració del servidor → Server &amp; version → Save changes → Resum → Install / update
+3. Centre de control Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 S’ometen quatre modificacions opcionals del servidor excepte que s’inclouen modificacions opcionals del servidor. No s’importen les entrades Modrinth del client i el client no importa.
 5. Revisió del resultat de l’exploració, comprovacions de metadades, contingut saltat, i tots els fitxers a afegir, substituïts o eliminats. Confirmat només si la font i els canvis són apropiats.
 6. Comença manualment després de la instal·lació, llegeix la consola i proveu una connexió amb client coincident.
 
-El importer no executa scripts de llançament de paquets, reemplaçar mons, o sobreescriure l’administrador server.properties. Descarrega la paquet completa del servidor de l’autor si un client CurseForge només conté un manifest. Les descàrregues privades, les màquines no implementades, o els carregadors no implementats necessiten els fitxers de servidor acceptats de l’autor; Synix no elimina restriccions de proveïdor.
+El importer no executa scripts de llançament de paquets, reemplaçar mons, o sobreescriure l’administrador server.properties. Descarrega la paquet completa del servidor de l’autor si un client CurseForge només conté un manifest. Les descàrregues privades, les màquines no implementades, o els carregadors no implementats necessiten els fitxers de servidor acceptats de l’autor; Synix no elimina restriccions de proveïdor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Les baixades Modrinth estan comprovades de resum. Funcionades amb JAR les metadades de metadades de l’àlbum, contingut de només client, ID duplicat, i han declarat dependències sense executar el JAR. Les metadades desconegudes i els intervals de versions complexes requereixen revisar. Una comprovació neta o una manca de conflictes identificats no garanteix un mòdul segur o compatible. Les dependències que falten no es poden descarregar en silenci.
 
-Reimportar la mateixa manada anomenada pot eliminar les seves JaARs prèviament gestionades que ja no hi són presents, però només quan aquests fitxers encara coincideixen amb els seus pics gravats. No gestionades JaARs i els fitxers mundials no s’eliminaran. Els fitxers de configuració proporcionats per la nova manada poden substituir- los més antics; la vista prèvia mostra abans de confirmar- los. Mantingueu el mateix nom del servidorZIP quan s’actualitza el paquet de manera que es reconeix com la mateixa manada.
+Afegeix ID  ·  1.0 → 1.1  ·  Elimina mod-1.0.jar  ·  Afegeix mod-1.1.jar  ·  Canvia la recuperació → Desfés / recupera el canvi
 
 GESTIÓ DELS MONS
 Useu Worlds per a llistar els mons reconeguts. Importa World ZIP copia un món d’edició coincident en una nova carpeta anomenada; no sobreescriurà un món existent o converteix entre Java i Bedrock. Seleccioneu un món instal·lat i Activa World per canviar el nom del nivell i l’arranjament del món Synix. El següent inici carrega el món seleccionat. Canviar la generació de llavors afecta a un nou món, no un terreny existent.
@@ -12216,13 +12216,12 @@ Manté opcional RCON o els punts finals d’administració locals a menys que ti
 
 3. Documentació oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requereix un metamod compatible:Font i SourceMod construir per a aquesta versió del servidor. Compilat els connectors .smx van en ageofchivalry/addons/sourcemod/plugins; acompanyat de traduccions, jocdata i extensions mantinguen les seves carpetes documentades.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LLICÈNCIA PROPIETÀRIA LIMITADA AMB CODI FONT DISPONIBLE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LLICÈNCIA PROPIETÀRIA LIMITADA AMB CODI FONT DISPONIBLE
 
-Revisió de la llicència 1.4 — 11 de novembre de 2026
+Revisió de la llicència 1.5 — 2026-12-21
 
 Aquesta és la revisió de la llicència, no la versió de l’aplicació Synix.
 Copyright © 2026 Jason Turner. Tots els drets reservats.
-Sol·licitud de registre de drets d’autor als EUA: pendent
 
 Aquesta llicència s’aplica al programari Synix Control Panel, inclosos el codi font, els binaris compilats, la interfície d’usuari, la documentació, les il·lustracions, els logotips i la resta de materials inclosos (conjuntament, el &quot;Programari&quot;).
 
@@ -12573,14 +12572,14 @@ Atura el servidor abans de Reverteix la importació. Això desfà tota la import
 Per a un ID gestionat pel proveïdor, Elimina la selecció elimina l’ID de la configuració compatible de Synix; no reverteix un paquet local. Synix registra els canvis que fa, no totes les edicions manuals. Conserva còpies independents de tot el servidor: eliminar un mod pot impedir carregar un món o eliminar contingut del mod.
 
 Una taula buida indica que cap complement compatible coincideix amb l’àrea d’instal·lació i la cerca seleccionades. Neteja la cerca i comprova el perfil, la carpeta i l’entorn de treball abans d’assumir que s’han examinat tots els fitxers del disc.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Obre un servidor → El catàleg de la implementació del joc per a comprovar el que Synix sap sobre un joc abans de crear una entrada. El catàleg usa les definicions incloses amb la vostra aplicació instal·lada.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Obre un servidor → El catàleg de la implementació del joc per a comprovar el que Synix sap sobre un joc abans de crear una entrada. El catàleg usa les definicions incloses amb la vostra aplicació instal·lada.
 
 1. Cerca pel nom de la partida.
 2. Useu la configuració, el jugador- data, el guió, la compatibilitat, o els filtres de verificació per a reduir la llista.
 3. Seleccioneu la partida i obriu els detalls, o feu doble clic sobre la seva fila.
 4. Llegiu la configuració suportada, programa de servidors, prerequisit i informació de verificació.
 
-Neteja els filtres si el joc està absent inesperadament. Minecraft’s Java i les opcions Bedrock són part del seu flux de treball d’arranjament en comptes de dos sistemes de modificacions intercanviables.
+Neteja els filtres    •    Java / Bedrock → Tauler del servidor → Minecraft
 
 LLEGEIX AMB ATENCIÓ LES FUNCIONS DISPONIBLES
 Un perfil pot oferir la configuració gestionada, configuració guiada, arranjament de llançament o funcionament limited/basic. Un executable llistat o Steam AppID descriu com funciona la instal·lació; no certifica cada versió del joc.
@@ -13012,17 +13011,17 @@ Mantén la còpia de seguretat original fins que hàgiu provat el servidor resta
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenariospuertorico. kgm</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Les modificacions compilables van en Mods/UserCode. que coincideixen amb la versió Eco del API i es conserva amb els actius que l’acompanya.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Actualment hi ha una operació del servidor en curs</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importa una instal·lació del servidor existent que ja està implementada al disc. No és una reinstal·lació i és diferent d’importar un paquet complet de transferència Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importa una instal·lació del servidor existent que ja està implementada al disc. No és una reinstal·lació i és diferent d’importar un paquet complet de transferència Synix.
 
 ABANS D’IMPORTAR
 Feu una còpia de seguretat separada, incloent qualsevol estalvia fora de la carpeta d’instal·lació. Atura el servidor i desactiva un altre gestor o planificador que el pugui iniciar mentre el Synix l’està gestionant.
 
 REGISTRA LA INSTAL·LACIÓ
-1. Escolliu Afegeix servidor → Importa un servidor existent.
+1. Minecraft → Import server    •    Altres — Escolliu Afegeix servidor → Importa un servidor existent.
 2. Seleccioneu la carpeta d’instal·lació del servidor actual, no una drecera, fitxer ZIP, o carpeta del joc-client.
 3. Deixeu que Synix inspeccioni- lo, després confirmi el joc detectat, edició, executable, i arranjament.
 4. Doneu l’entrada un nom únic i completeu qualsevol valor que falta.
-5. Acaba la importació, es configura i revisa els seus camins i ports.
+5. Minecraft → Configuració del servidor → World &amp; network (Ports)    •    Altres — Acaba la importació, es configura i revisa els seus camins i ports.
 6. Executació de lectura, aleshores realitza un començament controlat. Comproveu que el món i la configuració desitjada es van carregar.
 
 QUÈ CANVIA AMB LA IMPORTACIÓ
@@ -13733,7 +13732,7 @@ Les opcions Satisfactory viuen API pertanyen al centre de control i estan separa
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Usa els ID del projecte CurseForge amb l’argument -mods del joc. Cooked WindowsServer i la identitat del proveïdor ha de coincidir; copiar una carpeta .uplugin sola no registra una mòdul gestionada del proveïdor.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continua només després d’haver revisat els passos de configuració requerits.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>A PUNT</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Escolliu Configura per a un servidor existent, o useu la finestra de configuració mentre es crea una. Canvieu només els camps que s’apliquen a la vostra partida.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configuració del servidor    •    Altres — Escolliu Configura per a un servidor existent, o useu la finestra de configuració mentre es crea una. Canvieu només els camps que s’apliquen a la vostra partida.
 
 MODES PRINCIPIANT I AVANÇAT
 El mode d’inici emfatitza els paràmetres comuns i l’ordre de llançament recomanat. El mode avançat revela controls tècnics addicionals, incloent les opcions d’execució RCON i en brut. El canvi dels modes no esborra els valors desats. Les notificacions Discord estan disponibles en qualsevol mode.

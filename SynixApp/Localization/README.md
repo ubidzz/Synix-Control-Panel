@@ -73,9 +73,9 @@ its translations to every catalog when adding or changing the source. Use
 `FormatContent` for templates and pass variable values as arguments, rather
 than building a different source key for each server.
 
-Edit the catalogs directly for languages without a generator. PowerShell
-files are development tools only: users do not need PowerShell, an internet
-connection, an AI model, or a translation service to change languages.
+Edit the catalogs directly for languages without a generator. Synix switches
+languages offline using bundled text resources. Only developers who run the
+catalog generators need PowerShell.
 Run the maintenance generators with PowerShell 7 on Windows so their UTF-8
 source text is read correctly.
 

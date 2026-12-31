@@ -1,0 +1,106 @@
+<Project>
+  <!-- Synix shares a small, WPF-free contract with the optional view. Build the view
+       separately, never as a runtime reference of the dashboard. -->
+  <PropertyGroup>
+    <BuildLocalHologram Condition="Exists('$(MSBuildProjectDirectory)\..\Plugins\Hologram\Synix.Hologram.csproj')">true</BuildLocalHologram>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Synix.PluginContracts\Synix.PluginContracts.csproj" />
+    <!-- A source checkout includes the approved website checksums only. -->
+    <EmbeddedResource Include="Packaging\Hologram.files" LogicalName="Synix.Hologram.files" Condition="'$(BuildLocalHologram)' != 'true'" />
+    <ProjectReference Include="..\Plugins\Hologram\Synix.Hologram.csproj"
+                      Condition="'$(BuildLocalHologram)' == 'true'" ReferenceOutputAssembly="false" Private="false" OutputItemType="_HologramBinary" />
+  </ItemGroup>
+
+  <!-- The base runtime ships a WindowsBase 4.0 facade. If bundled, it wins
+       assembly resolution over the plug-in's actual WPF WindowsBase. -->
+  <Target Name="ExcludeHologramFacade" AfterTargets="ResolveRuntimePackAssets" Condition="'$(SelfContained)' == 'true'">
+    <ItemGroup>
+      <_WindowsBaseFacade Include="@(RuntimePackAsset)" Condition="'%(Filename)%(Extension)' == 'WindowsBase.dll'" />
+      <RuntimePackAsset Remove="@(_WindowsBaseFacade)" />
+      <ReferenceCopyLocalPaths Remove="@(_WindowsBaseFacade)" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="PrepareHologramPlugin" BeforeTargets="PrepareResourceNames"
+          DependsOnTargets="ResolveProjectReferences;ResolveFrameworkReferences"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildLocalHologram)' == 'true'">
+    <Error Condition="'@(_HologramBinary)' == ''" Text="Synix.Hologram.dll was not built." />
+    <!-- Use the host SDK's matching Windows Desktop pack, including native graphics
+         components and satellite resources. Never ship a second copy of CoreCLR. -->
+    <ItemGroup>
+      <_HologramDesktop Include="@(ResolvedRuntimePack)" Condition="'%(FrameworkName)' == 'Microsoft.WindowsDesktop.App'" />
+    </ItemGroup>
+    <PropertyGroup>
+      <_HologramPack>@(_HologramDesktop->'%(PackageDirectory)')</_HologramPack>
+    </PropertyGroup>
+    <Error Condition="'$(SelfContained)' == 'true' and '$(_HologramPack)' == ''"
+           Text="Could not locate the Windows Desktop runtime pack for the Hologram plug-in." />
+    <XmlPeek Condition="'$(SelfContained)' == 'true'" XmlInputPath="$(_HologramPack)\data\RuntimeList.xml"
+             Query="/FileList/File[@Profile='WPF' or starts-with(@AssemblyName,'WindowsFormsIntegration')]/@Path">
+      <Output TaskParameter="Result" ItemName="_HologramRuntimePath" />
+    </XmlPeek>
+    <ItemGroup>
+      <_HologramFile Include="@(_HologramBinary);@(_HologramRuntimePath->'$(_HologramPack)\%(Identity)')" />
+      <_HologramFile>
+        <Subpath>%(Filename)%(Extension)</Subpath>
+        <Subpath Condition="$([System.String]::Copy('%(Filename)').EndsWith('.resources'))">$([System.IO.Path]::GetFileName($([System.IO.Path]::GetDirectoryName('%(FullPath)'))))\%(Filename)%(Extension)</Subpath>
+      </_HologramFile>
+    </ItemGroup>
+
+    <!-- Pin this build's plug-in and dependencies inside the EXE. No editable
+         sidecar manifest or scanning other DLLs in the installation directory. -->
+    <GetFileHash Files="@(_HologramFile)" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="_HologramVerified" />
+    </GetFileHash>
+    <!-- Authenticate the complete download before the ZIP reader ever sees it. -->
+    <PropertyGroup>
+      <_HologramSource>$([System.IO.Path]::GetFullPath('$(IntermediateOutputPath)package-$([System.Guid]::NewGuid())'))</_HologramSource>
+      <_HologramZip>$(IntermediateOutputPath)synix-hologram.zip</_HologramZip>
+    </PropertyGroup>
+    <Copy SourceFiles="@(_HologramFile)" DestinationFiles="@(_HologramFile->'$(_HologramSource)\%(Subpath)')" />
+    <ZipDirectory SourceDirectory="$(_HologramSource)" DestinationFile="$(_HologramZip)" Overwrite="true" />
+    <RemoveDir Directories="$(_HologramSource)" />
+    <GetFileHash Files="$(_HologramZip)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_HologramBuild" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(IntermediateOutputPath)synix-hologram.files" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="$(_HologramBuild);@(_HologramVerified->'%(FileHash) %(Subpath)')" />
+    <ItemGroup>
+      <ContentWithTargetPath Include="@(_HologramFile)" Condition="'$(SynixBuildChannel)' != 'Stable'">
+        <TargetPath>Plugins\hologram\$(_HologramBuild.ToLowerInvariant())\%(_HologramFile.Subpath)</TargetPath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ContentWithTargetPath>
+      <FileWrites Include="$(IntermediateOutputPath)synix-hologram.files;$(_HologramZip)" />
+      <ContentWithTargetPath Include="$(_HologramZip)" Condition="'$(SynixBuildChannel)' != 'Stable'"
+                             TargetPath="PluginPackages\hologram.zip" CopyToOutputDirectory="Always"
+                             CopyToPublishDirectory="Never" ExcludeFromSingleFile="true" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="PublishHologramPackage" BeforeTargets="BuildMsiAfterPublish" DependsOnTargets="PrepareHologramPlugin"
+          Condition="'$(BuildLocalHologram)' == 'true'">
+    <PropertyGroup>
+      <_HologramArchive>$(_HologramBuild.ToLowerInvariant()).zip</_HologramArchive>
+      <_HologramWebDir>$([System.IO.Path]::Combine('$(PublishDir)', 'Website', 'plugins', 'hologram'))</_HologramWebDir>
+      <_HologramProbeId>$([System.Guid]::NewGuid())</_HologramProbeId>
+      <_HologramScratch>$([System.IO.Path]::Combine('$([System.IO.Path]::GetTempPath())', 'Synix-Hologram-$(_HologramProbeId)'))</_HologramScratch>
+    </PropertyGroup>
+    <Copy SourceFiles="$(_HologramZip)" DestinationFiles="$(_HologramWebDir)\$(_HologramArchive)" />
+    <Message Text="Checking Hologram installation and rendering for https://synix.info/plugins/hologram/$(_HologramArchive)" Importance="high" />
+    <Exec Command="&quot;$(PublishDir)\$(AssemblyName).exe&quot; --synix-hologram-smoke-test"
+          EnvironmentVariables="SYNIX_HOLOGRAM_PROBE=$(_HologramProbeId)" Timeout="30000" />
+    <RemoveDir Directories="$(_HologramScratch)" />
+    <OnError ExecuteTargets="CleanSynixPublishStage" />
+  </Target>
+
+  <!-- Keep public builds pinned to the last successfully packaged website ZIP.
+       Only the hashes and relative filenames belong in source control. -->
+  <Target Name="RecordHologramChecksums" AfterTargets="WriteSynixReleaseManifest"
+          Condition="'$(BuildLocalHologram)' == 'true'">
+    <Copy SourceFiles="$(IntermediateOutputPath)synix-hologram.files"
+          DestinationFiles="$(MSBuildProjectDirectory)\Packaging\Hologram.files" />
+  </Target>
+</Project>

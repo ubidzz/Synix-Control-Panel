@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
@@ -21,14 +13,14 @@ using static Synix_Control_Panel.SynixEngine.Core;
 
 namespace Synix_Control_Panel.SynixApp.UI.ServerManagement;
 
-internal sealed class MinecraftControlCenter : Form
+internal sealed partial class MinecraftControlCenter : Form
 {
 	private readonly GameServer _initialServer;
 	private readonly TabControl _tabs;
 	private readonly FlowLayoutPanel _navigation;
 	private readonly Label _summary;
 	private readonly Label _status;
-	private readonly Label _overview;
+	private readonly Label _subtitle = new(), _state = new();
 	private readonly ModernSettingsButton _cancel;
 	private readonly Dictionary<string, DataGridView> _grids = [];
 	private readonly List<(string Key, ModernSettingsButton Button)> _actions = [];
@@ -42,21 +34,29 @@ internal sealed class MinecraftControlCenter : Form
 	private GameServer? _consoleServer;
 	private Label _schedule = null!;
 	private bool _busy;
+	internal bool IsWorking => _busy;
+	internal event Action? BusyChanged;
+	internal event Action<bool>? SetupRequested;
+	internal string? CurrentPage => _tabs.SelectedTab?.Name;
 	private bool _disposing;
 	private CancellationTokenSource? _cancellation;
 	private bool Unavailable => _disposing || Disposing || IsDisposed;
 	private GameServer Server => ServerRegistry.Servers.FirstOrDefault(server =>
+		GameDatabase.IsMinecraft(server.Game) &&
 		server.InstallPath.Equals(_initialServer.InstallPath, StringComparison.OrdinalIgnoreCase)) ?? _initialServer;
 	internal static string TextFor(string key, params object[] args) => LocalizationManager.Get("MinecraftWorkspace." + key, args);
 
-	internal MinecraftControlCenter(GameServer server)
+	internal MinecraftControlCenter(GameServer server) : this(server, openLibrary: false) { }
+
+	internal MinecraftControlCenter(GameServer server, bool openLibrary, string? initialPage = null, bool embedded = false)
 	{
 		if (!GameDatabase.IsMinecraft(server.Game)) throw new ArgumentException(nameof(server));
 		_initialServer = server;
+		if (embedded) FormBorderStyle = FormBorderStyle.None;
 		Text = TextFor("Title");
 		StartPosition = FormStartPosition.CenterParent;
 		ShowInTaskbar = false;
-		ClientSize = new Size(1200, 830);
+		ClientSize = new Size(1220, 810);
 		MinimumSize = new Size(1020, 760);
 		Font = new Font("Segoe UI", 10);
 		BackColor = SettingsPalette.Window;
@@ -64,17 +64,19 @@ internal sealed class MinecraftControlCenter : Form
 
 		TableLayoutPanel layout = new() { Dock = DockStyle.Fill, Padding = new Padding(22), ColumnCount = 1, RowCount = 3 };
 		layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 72));
+		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 82));
 		layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
 		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 58));
-		_summary = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 12, FontStyle.Bold), AutoEllipsis = true };
-		layout.Controls.Add(_summary, 0, 0);
+		_summary = new Label { Name = "minecraftServerTitle", Dock = DockStyle.Fill, Font = new Font("Segoe UI", 18, FontStyle.Bold),
+			AutoEllipsis = true, TextAlign = ContentAlignment.MiddleLeft, UseMnemonic = false };
+		layout.Controls.Add(BuildHeader(), 0, 0);
 		TableLayoutPanel body = new() { Dock = DockStyle.Fill, ColumnCount = 2, RowCount = 1, Margin = Padding.Empty };
 		body.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-		body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 192));
+		body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 214));
 		body.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
 		_navigation = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown,
-			WrapContents = false, AutoScroll = true, Padding = new Padding(0, 4, 8, 0), Margin = Padding.Empty };
+			WrapContents = false, AutoScroll = true, Padding = new Padding(6, 8, 6, 8), Margin = new Padding(0, 0, 14, 0),
+			BackColor = SettingsPalette.Sidebar };
 		_tabs = new WorkspacePages { Name = "minecraftWorkspaceTabs", Dock = DockStyle.Fill, Margin = Padding.Empty, Multiline = true };
 		body.Controls.Add(_navigation, 0, 0); body.Controls.Add(_tabs, 1, 0);
 		layout.Controls.Add(body, 0, 1);
@@ -97,27 +99,7 @@ internal sealed class MinecraftControlCenter : Form
 		layout.Controls.Add(footer, 0, 2);
 		Controls.Add(layout);
 
-		(TabPage overviewPage, TableLayoutPanel overviewLayout, FlowLayoutPanel overviewActions) = Page("Overview", "OverviewHelp");
-		_overview = new Label { Dock = DockStyle.Fill, Padding = new Padding(16), Font = new Font("Segoe UI", 12),
-			ForeColor = SettingsPalette.PrimaryText, AutoEllipsis = true };
-		overviewLayout.Controls.Add(_overview, 0, 1);
-		overviewActions.Controls.AddRange([
-			Button("Start", async () =>
-			{
-				if (Server.Status == StatusManager.GetStatus(ServerState.Crashed) && !await Core.Instance.StopServerAndReport(Server))
-					throw MinecraftContentTransactions.Error("StartFailed");
-				if (!await Core.Instance.ExecuteStartSequence(Server)) throw MinecraftContentTransactions.Error("StartFailed");
-			}),
-			Button("Stop", async () => { if (Confirm("ConfirmStop")) await Core.Instance.StopServerAndReport(Server); }),
-			Button("Restart", async () => { if (Confirm("ConfirmRestart")) await Core.Instance.ExecuteStartSequence(Server, "RESTART"); }),
-			Button("Setup", async () => { await Core.Instance.EditServerAndReport(Server); _console?.Dispose(); _console = null; }),
-			Button("ApplyRuntime", async () =>
-			{
-				if (Confirm("RuntimeNotice")) await MinecraftRuntimeUpdater.ApplyAsync(Server, FileHandler.SaveServers, Progress());
-			}),
-			Button("Readiness", () => { using TroubleshooterDialog dialog = new(Server); dialog.ShowDialog(this); return Task.CompletedTask; }),
-			Button("Connection", () => { using ConnectionInformationDialog dialog = new(Server); dialog.ShowDialog(this); return Task.CompletedTask; })
-		]);
+		BuildHome();
 
 		TabPage consolePage = new(TextFor("Console")) { Name = "Console", BackColor = SettingsPalette.Window };
 		_tabs.TabPages.Add(consolePage);
@@ -146,7 +128,7 @@ internal sealed class MinecraftControlCenter : Form
 				return Task.CompletedTask;
 			}),
 			Button("StructuredEditor", () => { Core.Instance.OpenConfigEditor(Server); return Task.CompletedTask; }),
-			Button("Setup", async () => await Core.Instance.EditServerAndReport(Server))
+			Button("Setup", () => RequestSetup(false), wrap: false)
 		]);
 
 		(_, TableLayoutPanel worldsLayout, FlowLayoutPanel worldsActions) = Page("Worlds", "WorldsHelp");
@@ -160,18 +142,7 @@ internal sealed class MinecraftControlCenter : Form
 				return Task.CompletedTask;
 			})]);
 
-		(_, TableLayoutPanel modsLayout, FlowLayoutPanel modsActions) = Page("Mods", "ModsHelp");
-		_optionalMods = new CheckBox { AutoSize = true, Text = TextFor("IncludeOptional"), Margin = new Padding(8, 15, 8, 4) };
-		modsLayout.Controls.Add(Grid("Mods", "File", "AddOnId", "Version", "Loader", "Status"), 0, 1);
-		modsActions.Controls.AddRange([
-			Button("ManageAddOns", () =>
-			{
-				if (!ModSystemCatalog.CanManageAddOns(Server)) throw MinecraftContentTransactions.Error("JavaOnly");
-				using ModPluginManager dialog = new(Server); dialog.ShowDialog(this); return Task.CompletedTask;
-			}),
-			Button("ImportPack", ImportPackAsync, cancellable: true),
-			Button("Checks", ShowCompatibilityAsync), _optionalMods
-		]);
+		BuildLibrary();
 
 		(_, TableLayoutPanel backupsLayout, FlowLayoutPanel backupActions) = Page("Backups", "BackupsHelp");
 		backupsLayout.Controls.Add(Grid("Backups", "File", "Created", "Size", "Status"), 0, 1);
@@ -189,7 +160,7 @@ internal sealed class MinecraftControlCenter : Form
 		(_, TableLayoutPanel scheduleLayout, FlowLayoutPanel scheduleActions) = Page("Schedules", "ScheduleHelp");
 		_schedule = new Label { Dock = DockStyle.Fill, Padding = new Padding(16), Font = new Font("Segoe UI", 12), ForeColor = SettingsPalette.PrimaryText };
 		scheduleLayout.Controls.Add(_schedule, 0, 1);
-		scheduleActions.Controls.Add(Button("EditSchedule", async () => await Core.Instance.EditServerAndReport(Server, openAutomation: true)));
+		scheduleActions.Controls.Add(Button("EditSchedule", () => RequestSetup(true), wrap: false));
 
 		(_, TableLayoutPanel recoveryLayout, FlowLayoutPanel recoveryActions) = Page("Recovery", "RecoveryHelp");
 		recoveryLayout.Controls.Add(Grid("Recovery", "Change", "Created", "Files", "Status"), 0, 1);
@@ -203,14 +174,26 @@ internal sealed class MinecraftControlCenter : Form
 		}), Button("Checks", ShowCompatibilityAsync), Button("Performance", () =>
 		{
 			using ResourceMonitorGUI dialog = new(Server); dialog.ShowDialog(this); return Task.CompletedTask;
-		})]);
+		}), Button("History", () =>
+		{
+			using ServerActivityDialog dialog = new(Server);
+			dialog.ShowDialog(this);
+			return Task.CompletedTask;
+		}, caption: LocalizationManager.Get("History.Title"))]);
 
+		if (openLibrary) _tabs.SelectedTab = _tabs.TabPages["Mods"];
+		else if (initialPage != null && _tabs.TabPages.ContainsKey(initialPage))
+			_tabs.SelectedTab = _tabs.TabPages[initialPage];
 		_tabs.Selecting += (_, e) => { if (_busy) e.Cancel = true; };
 		foreach (TabPage page in _tabs.TabPages)
 		{
-			ModernSettingsButton navigation = new() { Name = "minecraftNav" + page.Name, Text = page.Text,
-				Width = 174, Height = 40, Margin = new Padding(0, 0, 0, 8), Tag = page,
-				UseAccentStyle = page == _tabs.SelectedTab };
+			if (page.Name is "Overview" or "Settings" or "Backups")
+				_navigation.Controls.Add(new Label { Text = MinecraftAddOnText.Get("Section" + page.Name),
+					ForeColor = SettingsPalette.MutedText, Font = new Font("Segoe UI", 8, FontStyle.Bold),
+					Size = new Size(160, 24), Margin = new Padding(13, page.Name == "Overview" ? 3 : 13, 0, 0) });
+			ModernSettingsNavButton navigation = new() { Name = "minecraftNav" + page.Name, Text = page.Text,
+				Width = 186, Height = 41, Margin = new Padding(0, 0, 0, 3), Tag = page, IconGlyph = SectionIcon(page.Name),
+				Selected = page == _tabs.SelectedTab };
 			navigation.Click += (_, _) => { if (!_busy) _tabs.SelectedTab = page; };
 			_navigation.Controls.Add(navigation);
 			_tips.SetToolTip(navigation, page.Text);
@@ -240,8 +223,8 @@ internal sealed class MinecraftControlCenter : Form
 	private void UpdateNavigation()
 	{
 		if (Unavailable) return;
-		foreach (ModernSettingsButton item in _navigation.Controls.OfType<ModernSettingsButton>())
-			item.UseAccentStyle = ReferenceEquals(item.Tag, _tabs.SelectedTab);
+		foreach (ModernSettingsNavButton item in _navigation.Controls.OfType<ModernSettingsNavButton>())
+			item.Selected = ReferenceEquals(item.Tag, _tabs.SelectedTab);
 	}
 
 	protected override void Dispose(bool disposing)
@@ -265,7 +248,7 @@ internal sealed class MinecraftControlCenter : Form
 		layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
 		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 68));
 		layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, key == "Overview" ? 110 : 106));
+		layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 106));
 		layout.Controls.Add(new Label { Text = TextFor(guidance), Dock = DockStyle.Fill, ForeColor = SettingsPalette.SecondaryText }, 0, 0);
 		FlowLayoutPanel actions = new() { Dock = DockStyle.Fill, WrapContents = true, AutoScroll = true, Padding = new Padding(0, 6, 0, 0) };
 		layout.Controls.Add(actions, 0, 2);
@@ -286,7 +269,7 @@ internal sealed class MinecraftControlCenter : Form
 		grid.Paint += (_, e) =>
 		{
 			if (grid.Rows.Count == 0)
-				TextRenderer.DrawText(e.Graphics, TextFor("Empty"), Font,
+				TextRenderer.DrawText(e.Graphics, name == "Mods" ? LibraryEmptyText() : TextFor("Empty"), Font,
 					new Rectangle(14, grid.ColumnHeadersHeight + 24, Math.Max(0, grid.ClientSize.Width - 28), 90),
 					SettingsPalette.MutedText, TextFormatFlags.WordBreak);
 		};
@@ -343,9 +326,9 @@ internal sealed class MinecraftControlCenter : Form
 		return card;
 	}
 
-	private ModernSettingsButton Button(string key, Func<Task> action, bool wrap = true, bool cancellable = false)
+	private ModernSettingsButton Button(string key, Func<Task> action, bool wrap = true, bool cancellable = false, string? caption = null)
 	{
-		ModernSettingsButton button = new() { Name = "minecraft" + key, Text = TextFor(key), Width = 162, Height = 42, Margin = new Padding(4) };
+		ModernSettingsButton button = new() { Name = "minecraft" + key, Text = caption ?? TextFor(key), Width = 162, Height = 42, Margin = new Padding(4) };
 		_actions.Add((key, button));
 		_tips.SetToolTip(button, button.Text);
 		button.Click += async (_, _) => { if (wrap) await RunAsync(action, cancellable); else await action(); };
@@ -356,13 +339,15 @@ internal sealed class MinecraftControlCenter : Form
 	{
 		if (_busy || Unavailable) return;
 		_busy = true;
+		BusyChanged?.Invoke();
+		_completion = null;
 		using CancellationTokenSource cancellation = new();
 		_cancellation = cancellation;
 		_cancel.Visible = cancellable;
 		_status.Text = TextFor("Working");
 		UseWaitCursor = true;
 		UpdateActionAvailability();
-		try { await action(); if (!Unavailable) { UpdateSummary(); _status.Text = TextFor("Ready"); } }
+		try { await action(); if (!Unavailable) { UpdateSummary(); _status.Text = _completion ?? TextFor("Ready"); } }
 		catch (OperationCanceledException) { if (!Unavailable) _status.Text = TextFor("Cancelled"); }
 		catch (Exception exception)
 		{
@@ -376,8 +361,9 @@ internal sealed class MinecraftControlCenter : Form
 			if (!Unavailable)
 			{
 				_cancel.Visible = false;
-				UseWaitCursor = false;
 				UpdateActionAvailability();
+				UseWaitCursor = false;
+				BusyChanged?.Invoke();
 			}
 		}
 	}
@@ -385,19 +371,18 @@ internal sealed class MinecraftControlCenter : Form
 	private bool Confirm(string key) => LocalizedMessageBox.Show(this, TextFor(key), Text,
 		MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
 
+	private MinecraftInstallProgress TrackInstall(GameServer server, string? initial = null) => new(server, message =>
+	{
+		if (message != null && !Unavailable) _status.Text = message;
+	}, initial);
+
 	private IProgress<string> Progress() => new Progress<string>(message => { if (!Unavailable) _status.Text = SecretRedactor.Redact(message); });
 
 	private void UpdateSummary()
 	{
 		if (Unavailable) return;
 		GameServer server = Server;
-		_summary.Text = server.ServerName + "  •  Minecraft " + server.MinecraftEdition + "  •  " + server.GameVersion +
-			"  •  " + LocalizationManager.TranslateRuntimeText(server.Status) + Environment.NewLine +
-			server.MinecraftLoader + " " + server.MinecraftLoaderVersion;
-		_overview.Text = TextFor("OverviewValues", server.MinecraftLoader, server.MinecraftLoaderVersion,
-			server.RequiredJavaVersion, server.MaxRam, server.PlayerCount, server.Port, server.QueryPort,
-			server.WorldName, server.MinecraftAdvertisedName ?? server.ServerName) +
-			Environment.NewLine + Environment.NewLine + TextFor("ScheduleHelp");
+		UpdateHome(server);
 		UpdateActionAvailability();
 	}
 
@@ -415,8 +400,9 @@ internal sealed class MinecraftControlCenter : Form
 				"Setup" or "ApplyRuntime" or "EditSchedule" or "ImportWorld" or "CreateBackup" or "StructuredEditor" => stopped,
 				"Stop" => running || crashed,
 				"Restart" => running,
-				"ImportPack" => stopped && MinecraftControlProfile.IsJava(Server),
-				"ManageAddOns" => ModSystemCatalog.CanManageAddOns(Server),
+				"ImportPack" or "ImportDirectory" or "Catalog" => CanInstallSelection(),
+				"ContentToggle" => stopped && CanToggleJar(),
+				"ManageAddOns" => MinecraftAddOnTarget.For(Server) != null,
 				"EditFile" => stopped && Selected<string>("Settings") != null,
 				"ActivateWorld" => stopped && Selected<MinecraftWorld>("Worlds") is { Active: false },
 				"UndoChange" => stopped && Selected<MinecraftChangeReceipt>("Recovery") is { State: "Applied" or "Prepared" },
@@ -425,6 +411,7 @@ internal sealed class MinecraftControlCenter : Form
 				_ => true
 			});
 		}
+		UpdateLibraryAvailability();
 	}
 
 	private async Task RefreshPageAsync()
@@ -483,16 +470,11 @@ internal sealed class MinecraftControlCenter : Form
 					AddRow(page, world, world.Name, TextFor(world.Active ? "Active" : "Available"), world.RelativePath);
 				break;
 			case "Mods":
-				_grids[page].Rows.Clear();
-				MinecraftCompatibilityReport report = await Task.Run(() => MinecraftCompatibility.Scan(server));
-				foreach (MinecraftAddOn addon in report.AddOns.Where(addon => !addon.Bundled))
-					AddRow(page, addon, addon.File, addon.Id, addon.Version, addon.Loader,
-						string.Join("; ", report.Findings.Where(finding => finding.Area == addon.File || finding.Area == addon.Id).Select(finding => finding.Detail)));
-				foreach (MinecraftFinding finding in report.Findings.Where(finding => !report.AddOns.Any(addon => addon.File == finding.Area || addon.Id == finding.Area)))
-					AddRow(page, finding, finding.Area, "?", "?", "?", finding.Detail);
+				await LoadLibraryAsync();
 				break;
 			case "Backups":
 				_grids[page].Rows.Clear();
+
 				foreach (ServerBackupArchive backup in await Core.Instance.GetServerBackupsAsync(server))
 					AddRow(page, backup, backup.FileName, backup.CreatedLocal, Core.FormatBytes(backup.CompressedBytes), backup.IntegrityText);
 				break;
@@ -561,28 +543,6 @@ internal sealed class MinecraftControlCenter : Form
 		using MinecraftChangePreview preview = new(TextFor("ImportWorld"), changes, []);
 		if (preview.ShowDialog(this) != DialogResult.OK) return;
 		await Task.Run(() => MinecraftContentTransactions.Apply(server, name, "world", changes));
-		await RefreshPageAsync();
-	}
-
-	private async Task ImportPackAsync()
-	{
-		ModPackageManager.EnsureStopped(Server);
-		if (ModSecurityScanner.IsCurrentProcessElevated()) throw new InvalidOperationException(LocalizationManager.Get("ModManager.Error.ElevatedProcess"));
-		using OpenFileDialog picker = new() { Filter = TextFor("PackFilter"), CheckFileExists = true };
-		if (picker.ShowDialog(this) != DialogResult.OK || !Confirm("PackNotice")) return;
-		GameServer server = Server;
-		IProgress<string> progress = Progress();
-		bool optional = _optionalMods.Checked;
-		string fileName = picker.FileName;
-		using MinecraftPreparedPack pack = await Task.Run(() => MinecraftModpacks.PrepareAsync(server, fileName, progress, _cancellation!.Token, optional));
-		string antivirus = await ModSecurityScanner.ReviewMinecraftContentAsync(pack.Staging.Root, _cancellation!.Token);
-		MinecraftCompatibilityReport report = await Task.Run(() => MinecraftCompatibility.Scan(server, pack.Changes));
-		List<string> notes = report.Findings.Select(finding => finding.Area + ": " + finding.Detail).ToList();
-		notes.Insert(0, antivirus);
-		notes.AddRange(pack.Notes.Select(file => TextFor("Skipped", file)));
-		using MinecraftChangePreview preview = new(pack.Name + " " + pack.Version, pack.Changes, notes, !report.Findings.Any(finding => finding.DefiniteProblem));
-		if (preview.ShowDialog(this) != DialogResult.OK) return;
-		await Task.Run(() => MinecraftContentTransactions.Apply(server, pack.Name + " " + pack.Version, "pack:" + pack.Name, pack.Changes));
 		await RefreshPageAsync();
 	}
 

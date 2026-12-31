@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.Drawing;
 using System.Globalization;
 using System.Net;
@@ -41,7 +33,7 @@ public sealed class WorldSeedSetupTests
 			{
 				bool supported = GameFix.GetManagementCapabilities(game).HasFlag(GameManagementCapability.WorldSeed);
 				Assert.Equal(supported, GameServerInputValidator.CanGenerateWorldSeed(game));
-				page.ConfigureForGame(game, isMinecraftBedrock: false);
+				page.ConfigureForGame(game);
 				page.ApplyAvailability(hasGame: true);
 				Assert.Equal(supported, page.btnGenerateSeed.Visible);
 				Assert.Equal(supported, page.btnGenerateSeed.Enabled);
@@ -65,12 +57,15 @@ public sealed class WorldSeedSetupTests
 					Assert.Empty(page.WorldSeed);
 				}
 			}
-			page.ConfigureForGame(GameDatabase.GetGame("Minecraft"), isMinecraftBedrock: true);
-			page.ApplyAvailability(hasGame: true);
-			page.txtWorldSeed.Text = string.Empty;
-			page.EnsureRandomSeedForNewServer();
-			Assert.True(page.btnGenerateSeed.Visible);
-			AssertValidGeneratedSeed(page.WorldSeed);
+
+			using var bedrock = new SynixApp.UI.ServerManagement.MinecraftServerSetup("Bedrock");
+			ShowOffscreen(bedrock);
+			Find<Button>(bedrock, "minecraftStepWorld").PerformClick();
+			var seed = Find<TextBox>(bedrock, "minecraftSeed");
+			AssertValidGeneratedSeed(seed.Text);
+			seed.Text = "replace-on-click";
+			Find<Button>(bedrock, "minecraftGenerateSeed").PerformClick();
+			AssertValidGeneratedSeed(seed.Text);
 		});
 	}
 
@@ -109,9 +104,16 @@ public sealed class WorldSeedSetupTests
 		RunOnSta(() =>
 		{
 			GameServer saved = new() { Game = game, WorldSeed = seed };
+			if (GameDatabase.IsMinecraft(game))
+			{
+				using var editor = new SynixApp.UI.ServerManagement.MinecraftServerSetup(saved, automation: false);
+				Assert.Equal(seed, Find<TextBox>(editor, "minecraftSeed").Text);
+				Assert.Equal(seed, saved.WorldSeed);
+				return;
+			}
 			using ServerSettingsWorldPage page = new();
 			page.LoadServer(saved, GameDatabase.GetGame(game));
-			page.ConfigureForGame(GameDatabase.GetGame(game), false);
+			page.ConfigureForGame(GameDatabase.GetGame(game));
 			Assert.Equal(seed, page.WorldSeed);
 			Assert.Equal(seed, saved.WorldSeed);
 		});

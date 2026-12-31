@@ -1,15 +1,7 @@
-﻿// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+﻿// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.ComponentModel;
 using System.Drawing.Drawing2D;
 
@@ -154,16 +146,30 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 				Math.Max(0, Width - Padding.Horizontal),
 				Math.Max(0, Height - Padding.Vertical));
 
+			TextFormatFlags textFlags = TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter |
+				TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix |
+				(RightToLeft == RightToLeft.Yes ? TextFormatFlags.RightToLeft : 0);
 			if (Image != null)
 			{
-				int iconSize = Math.Min(Image.Width, Math.Max(16, Height - 18));
-				int combinedWidth = iconSize + 8 + TextRenderer.MeasureText(Text, Font).Width;
-				int iconX = Math.Max(8, (Width - combinedWidth) / 2);
-				int iconY = (Height - iconSize) / 2;
+				// Keep the icon and caption centered as one unit when Windows scales the title bar.
+				textFlags |= TextFormatFlags.SingleLine | TextFormatFlags.NoPadding;
+				int iconSize = Math.Min(Image.Width, contentBounds.Height * 3 / 5);
+				int gap = string.IsNullOrEmpty(Text) ? 0 : iconSize / 3;
+				int labelWidth = TextRenderer.MeasureText(graphics, Text, Font, Size.Empty,
+					TextFormatFlags.SingleLine | TextFormatFlags.NoPadding | TextFormatFlags.NoPrefix).Width;
+				int inset = Math.Max(0, (contentBounds.Width - iconSize - gap - labelWidth) / 2);
+				contentBounds.Inflate(-inset, 0);
+				bool rtl = RightToLeft == RightToLeft.Yes;
+				int iconX = rtl ? contentBounds.Right - iconSize : contentBounds.Left;
+				int iconY = contentBounds.Top + (contentBounds.Height - iconSize) / 2;
+				graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+				graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
 				graphics.DrawImage(Image, new Rectangle(iconX, iconY, iconSize, iconSize));
-				contentBounds.X = iconX + iconSize + 8;
-				contentBounds.Width = Math.Max(0, Width - contentBounds.X - 8);
+				if (!rtl) contentBounds.X += iconSize + gap;
+				contentBounds.Width = Math.Max(0, contentBounds.Width - iconSize - gap);
 			}
+			else
+				textFlags |= TextFormatFlags.WordBreak;
 
 			TextRenderer.DrawText(
 				graphics,
@@ -171,11 +177,7 @@ namespace Synix_Control_Panel.SynixApp.Design.Controls
 				Font,
 				contentBounds,
 				textColor,
-				TextFormatFlags.HorizontalCenter |
-				(RightToLeft == RightToLeft.Yes ? TextFormatFlags.RightToLeft : 0) |
-				TextFormatFlags.VerticalCenter |
-				TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis |
-				TextFormatFlags.NoPrefix);
+				textFlags);
 			if (Focused && ShowFocusCues && Enabled)
 				ControlPaint.DrawFocusRectangle(graphics, Rectangle.Inflate(ClientRectangle, -5, -5), textColor, fillColor);
 		}

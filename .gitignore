@@ -3,12 +3,18 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
-# User-specific files
-# Local assistant attachments, workspace state, and caches are not application files.
-.codex/
-.codex-*
+# Private plug-in implementations, local renderer tests and website payloads.
+# The dashboard contracts, package verification and UI stay in source control.
+/[Pp]lugins/
+**/[Ww]ebsite/[Pp]lugins/
+**/PluginPackages/
+**/synix-hologram.zip
+
+# Local attachments and caches
+.*-attachments/
 .cache/
 
+# User-specific files
 *.rsuser
 *.suo
 *.user

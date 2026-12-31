@@ -11256,7 +11256,7 @@ Ažuriranje prije održavanja: {5}</value>
     <value>Koristi odabrani svijet na sledećem početku? Trenutni svijet ostaje na disku. Samo izaberite svijet kompatibilan sa izdanjem, verzijom i modovima ovog servera.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importovati ovaj pouzdan server paket? Modrinth paket može preuzeti referentne datoteke iz odobrenih izvora HTTPS. Modovi i skripti igara pokreću kod unutar igračkog servera. Layout, hash, kompatibilnost i dostupne antiviruse nisu garancija sigurnosti. Pregledajte sve promene pre nego što ih primenite.</value>
+    <value>Importovati ovaj pouzdan server paket? Modrinth / CurseForge paket može preuzeti referentne datoteke iz odobrenih izvora HTTPS. Modovi i skripti igara pokreću kod unutar igračkog servera. Layout, hash, kompatibilnost i dostupne antiviruse nisu garancija sigurnosti. Pregledajte sve promene pre nego što ih primenite.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Čeki čitaju metapodatke bez upotrebe mod koda. Kompleksni raspon verzija, uslovne zavisnosti i neki metapodatki koji su prikupljeni ili ostavljeni zahtijevaju ručni pregled. Ova provjera ne garantuje kompatibilnost ili odsustvo malvera.</value>
@@ -11636,13 +11636,13 @@ ARK će preuzeti ovaj mod sa {2} kada pokrenete server. Synix ne kopira ili regi
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Preuzimanja i napredak</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ima rcon.password; Bedrock nema ugrađenu završnu tačku Java RCON. UTF-8 podrška konfiguracije ne utvrđuje rukovanje karakterima svakog RCON klijenta. Proveri tačan server i klijent zajedno.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Držite svaki paket sadržaja i filelist.xml zajedno i omogućite pakete u konfiguraciji servera. Objavljeni podaci o vodičima za označavanje, koji zavise od verzije; provjeravanje trenutnih staza.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Koristite ovaj vodič za kreiranje svog prvog servera. Synix ga pokreće na ovom računaru, tako da ostavi računar uključen dok ljudi igraju. Ne morate da napišete naredbu za pokretanje za normalnu podršku.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Koristite ovaj vodič za kreiranje svog prvog servera. Synix ga pokreće na ovom računaru, tako da ostavi računar uključen dok ljudi igraju. Ne morate da napišete naredbu za pokretanje za normalnu podršku.
 
-1. Otvorite Synix i dopustite da provjera zavisnosti SteamCMD završi.
-2. Izaberite Dodajte server, a zatim kreirajte novi server. Ako već postoje datoteke servera, umjesto toga izaberite Import Existing Server.
-3. U General, unesite jedinstveno ime servera i izaberite igru. Izaberite izdanje, verziju igre ili uređaj za punjenje ako su navedeni.
+1. Synix → Server Nadzorna ploča → Minecraft    •    Ostalo — Otvorite Synix i dopustite da provjera zavisnosti SteamCMD završi.
+2. Minecraft → New server / Import server    •    Ostalo — Izaberite Dodajte server, a zatim kreirajte novi server. Ako već postoje datoteke servera, umjesto toga izaberite Import Existing Server.
+3. Minecraft → Server &amp; version (Server, Instaliraj direktorij)    •    Ostalo — U General, unesite jedinstveno ime servera i izaberite igru. Izaberite izdanje, verziju igre ili uređaj za punjenje ako su navedeni.
 4. Sačuvaj predložene vrijednosti osim ako ti treba nešto drugo. Pregledajte omogućene stranice postavke i riješite tačnu obaveznu poruku postavke na dnu.
-5. Izaberite Save Server. Ovo dodaje upis na kontrolnu ploču; To ne znači da je igra završila instalaciju.
+5. Minecraft → Review → Install server    •    Ostalo — Izaberite Save Server. Ovo dodaje upis na kontrolnu ploču; To ne znači da je igra završila instalaciju.
 6. Izaberite taj upis i izaberite Start. Dozvolite da preuzimanje i priprema za prvi start završe, slijedeći bilo koje upute koje prikazuje Synix.
 7. Ispuni bilo kakvu konfiguraciju koja je u vlasništvu igre, kao što je sporazum, prijavljivanje računa ili kreiranje sesije u njenom menadžeru servera u igri.
 8. Pridruži se sa ovog računara ili drugog uređaja na svojoj kućnoj mreži. Kada to funkcioniše, kreirajte rezervu pre dodavanja modova ili velikih promjena.
@@ -11859,36 +11859,36 @@ Zatvaranje detalja ili prozora resursa ne zaustavlja igru. Koristite akciju Stop
 2. Redigirajte skript postavki servera kako biste definisali liste za izbor mape, oznake i lozinke.
 
 3. Zvanična dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Izaberite izdanje Minecraft prije odabir modova ili podešavanja veze. Java i Bedrock su zasebni tipovi servera; Bedrock nije punjač Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Nadzorna ploča → Minecraft → Import server → Server direktorij (Java → Start.bat, Bedrock → bedrock_server.exe). Izaberite izdanje Minecraft prije odabir modova ili podešavanja veze. Java i Bedrock su zasebni tipovi servera; Bedrock nije punjač Java.
 
 Postavite server
-1. Kreirajte ulaz Minecraft i izaberite Java ili Bedrock.
-2. Za Java, izaberite verziju Minecraft-a, loader i kompatibilnu verziju loader-a koju nude selektori.
-3. Pregledajte svijet, domaći način igre, ograničenje igrača, memoriju, luke i omogućene sigurnosne polje.
-4. Sačuvati i pokrenuti kroz Synix.
-5. Pročitajte bilo koji dogovor ili prvo počnite odmah pre nego što ga prihvatite.
-6. Čekaj da svijet završi punjenje, a onda se pridruži odgovarajućem izdanju klijenta i verziji.
+1. New server → Java / Bedrock
+2. Server &amp; version → Server, Instaliraj direktorij. Za Java, izaberite verziju Minecraft-a, loader i kompatibilnu verziju loader-a koju nude selektori.
+3. World &amp; network → Map / world, Svjetsko prvenstvo, Režim igre, Igrači, Ports (Java → Server RAM (GB), Query, RCON)
+4. Neobavezno — Automation (Sigurnosne kopije, Ponovo pokreni) · Discord
+5. Review → Install server. Pročitajte bilo koji dogovor ili prvo počnite odmah pre nego što ga prihvatite.
+6. Početak. Čekaj da svijet završi punjenje, a onda se pridruži odgovarajućem izdanju klijenta i verziji.
 7. Zaustavi radni svijet pre dodavanja modova.
 
 JAVA I BEDROCK
-Izbora Java uključuju vanilu, Fabric, Forge, NeoForge, Paper i Purpur gdje su dostupne konstrukcije. Koristite verziju i izgradite selektor; Paper i Purpur koriste plugine, dok Fabric, Forge i NeoForge koriste svoje odgovarajuće modove. Synix preuzima odabrani radni period od svog službenog provajdera.
+Java → Server &amp; version → Verzija igre + Učitavač. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Priključci. Pregledajte metapodatke i zavisnosti JAR-a, upravljate pojedinačnim dodatcima ili pregledate kompletan paket servera. Koristi tačnu verziju igre i konstrukciju loadera. Provere kompatibilnosti su savjetne i ne dokazuju da je kod bezbedan ili da će svaki mod raditi.
 
 Bedrock koristi službenu Bedrock Dedicated Server paket i ne koristi Java.
 
 Match the Mods
 Izaberite punjač koji zahtevaju vaši modovi. U skladu sa Minecraft verzijom, učitačem, zavisnostima i bilo kakvim zahtevima od strane klijenta.
 
-Paketi Fabric, Forge, NeoForge i plugin-server nisu zamenljivi. Stvaranje modsa ili dodataka dosje ne instalira potreban učitač ili server okvir. Browse Catalog nije automatska instalacija modpacka ili zavisnosti.
+Paketi Fabric / Quilt, Forge, NeoForge i plugin-server nisu zamenljivi. Stvaranje modsa ili dodataka dosje ne instalira potreban učitač ili server okvir. Browse Catalog nije automatska instalacija modpacka ili zavisnosti.
 
 KONFIGURACIJA
-Configure upravlja server.properties i postavkama specifičnih za izdanje. Java takođe nudi režim Spectator. Tehničke vrednosti i komande zadržavaju oblik koji Minecraft očekuje.
+Postavljanje servera → Izdanje (Java / Bedrock). Java takođe nudi režim Spectator. Tehničke vrednosti i komande zadržavaju oblik koji Minecraft očekuje.
 
-Iz serverskih opcija, otvorite Minecraft kontrolni centar. Na stranici Postavke nalazi se spisak serverskih konfiguracijskih datoteka koje se mogu uređivati. Uređivanje datoteka omogućava uređivanje teksta; Structured Editor pruža postojeći format-svijestan editor. Oboje spremaju promjene dok je server zaustavljen. Poznate server.properties vrijednosti kao što su ports, player limit, world, seed, mode i command-channel postavke također ažuriraju Synix-ov spremljeni unos. Oglašeno ime/MOTD je odvojeno od lokalnog imena za upis. Nepoznate postavke mod-a ostaju u vlastitim datotekama.
+Stani! → Postavke datoteke → Izmijeni odabranu datoteku / Strukturirani uređivač. Redigirati server.properties i mod/plugin konfiguracije datoteke. Vrednosti koje koristi Synix se sinhronizuju kada je server.properties sačuvano. Reklamirano ime / MOTD je odvojeno od lokalnog imena ovog ulaska. Refresh preuploads spoljne konfigure redige dok je zaustavljen.
 
 Synix ponovo čita ove podešavanja pre uređivanja unosa ili pokretanja, i kada se Upgrade koristi dok je zaustavljeno. Ako je vanjski uređaj nevažeći ili u sukobu sa drugim unesenjem, ispravite pomenuti problem umesto ponovnog pokretanja servera. Redaktor odbija da prepiše datoteku koja je promenjena nakon otvaranja; ponovo ga otvori kako bi naložio novi sadržaj.
 
 Promjena servera
-Sačuvati kompletnu rezervu servera pre promene verzija ili loadera. Izaberite novi runtime u Setup, sačuvati preispitani upis, a zatim odaberite Aplikovati Runtime u Minecraft Kontrolnom centru. Synix odvojeno priprema zvanični runtime, čuva server.properties i svetske datoteke i snima zamjenjene runtime datoteke. Ne pokreće server automatski. Pokret je blokiran dok se snimljeni radni čas i odabrani profil ne slažu.
+Sačuvati kompletnu rezervu servera pre promene verzija ili loadera. Postavljanje servera → Server &amp; version → Save changes → Pregled → Install / update. Synix odvojeno priprema zvanični runtime, čuva server.properties i svetske datoteke i snima zamjenjene runtime datoteke. Ne pokreće server automatski. Pokret je blokiran dok se snimljeni radni čas i odabrani profil ne slažu.
 
 Povlačenje datoteke ne poništava promene koje su izvršene nakon pokretanja servera. Nikada ne pretpostavljajte da svijet otvoren sa novim Minecraft ili različitim modovima može biti bezbedno naložen sa starijim radnim vremenom; Umesto toga, vratite odgovarajuću potporu.
 
@@ -12106,19 +12106,19 @@ Ako problem i dalje traje, zabilježite radnju, točnu grešku i kratak izredač
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Posebni server kreira GameUserSettings.ini. Synix čuva generisanu datoteku i upravlja postavkama servera koje se pružaju putem opcija pokretanja.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Potrebna je kompatibilna Metamod:Source i SourceMod build za ovu verziju servera. Kompilirani .smx plugini idu u fortressforever/addons/sourcemod/plugins; prateći prevodove, datoteke za igru i proširenja zadržavaju svoje dokumentovane mape.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testovi povezivanja i brojevi igrača</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instaliraj ili ažuriraj serverski modpack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Instaliraj ili ažuriraj serverski modpack
 1. Napravi kompletnu rezervu i zaustavi server. Koristite Synix sa normalnim Windows dozvolama.
-2. Prvo postavite i primijenite tačnu verziju Minecraft paketa, naključnik i konstrukciju naključnika.
-3. U Minecraft Kontrolnom centru → Mods &amp; Plugins, izaberite Import Server Pack. Izberite Modrinth .mrpack ili kompletan server ZIP koji sadrži stvarne modove/plugine i konfiguracijske datoteke.
+2. Prvo postavite i primijenite tačnu verziju Minecraft paketa, naključnik i konstrukciju naključnika. Postavljanje servera → Server &amp; version → Save changes → Pregled → Install / update
+3. Minecraft Kontrolni centar → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Opcionalni modovi servera se preskačuju osim ako nije izabran uključivanje opcionalnih modova servera. Uveze Modrinth-a za samo klijente i overrides za klijente se ne uvoze.
 5. Pregledajte rezultat skeniranja, provjere metadata, preskočen sadržaj i svaku datoteku koja treba dodati, zamijeniti ili ukloniti. Potvrdi samo ako je izvor i promene odgovarajuće.
 6. Pokrenite ručno nakon instalacije, pročitajte konzolu i testirajte odgovarajuću vezu klijenta.
 
-Uvoznik ne pokreće skripte za pokretanje paketa, ne zamjenjuje svjetove ili ne preklapa root server.properties. Prikupite kompletan server paket autora ako izvoz klijenta CurseForge sadrži samo manifest preuzimanja. Privatnim preuzimanjima, nepodržanim hostovima ili nepodržanim loaderijima su potrebni dosjeovi servera podržani od autora; Synix ne obilazi ograničenja dobavljača.
+Uvoznik ne pokreće skripte za pokretanje paketa, ne zamjenjuje svjetove ili ne preklapa root server.properties. Prikupite kompletan server paket autora ako izvoz klijenta CurseForge sadrži samo manifest preuzimanja. Privatnim preuzimanjima, nepodržanim hostovima ili nepodržanim loaderijima su potrebni dosjeovi servera podržani od autora; Synix ne obilazi ograničenja dobavljača.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth preuzimanja su hash-provjerene. Podržani metapodatki JAR-a proveravaju se za učitač, sadržaj isključivo za klijente, duplicirane ID-ove i deklarisane zavisnosti bez pokretanja JAR-a. Nepoznati metapodatki i kompleksni raspon verzija zahtijevaju pregled. Čisti sken ili nedostatak identifikovanih sukoba ne garantuje da je mod siguran ili kompatibilan. Nedostajuće zavisnosti se ne preuzimaju tiho.
 
-Ponovno uvođenje istih imenovanih paketa može ukloniti prethodno upravljane JAR-ove koje više nisu prisutne, ali samo kada te datoteke i dalje odgovaraju njihovim snimljenim hashovima. Neadministratovani JAR-ovi i svetske datoteke se ne uklanjaju. konfiguracijske datoteke koje dobavlja novi paket mogu zamijeniti starije datoteke; Prethodni pregled ih prikazuje pre nego što potvrđujete. Držite isto ime datoteke server-ZIP pri ažuriranju paketa tako da se prepozna kao isti paket.
+ID dodatka  ·  1.0 → 1.1  ·  Ukloni mod-1.0.jar  ·  Dodaj mod-1.1.jar  ·  Promijeni oporavak → Poništi / Ponovi promjenu
 
 Svjetski menadžment
 Koristi svetove za spisak prepoznatog sveta. Import World ZIP kopira jedan svijet u odgovarajućem izdanju u novu imenovanu mapi; ne preklapa postojeći svet ili ne konvertuje između Java i Bedrock. Izaberite instalirani svet i aktivirajte svet kako biste promijenili naziv nivoa i postavke sveta Synix zajedno. Sljedeći početak otvara odabrani svijet. Promjena sjeme utiče na stvaranje novog sveta, a ne na postojećeg terena.
@@ -12216,13 +12216,12 @@ Držite opcionalne RCON ili administracione krajnje tačke lokalne, osim ako nem
 
 3. Zvanična dokumentacija: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Potrebna je kompatibilna Metamod:Source i SourceMod build za ovu verziju servera. Kompilirani .smx plugini idu u Ageofchivalry/addons/sourcemod/plugins; prateći prevodove, datoteke za igru i proširenja zadržavaju svoje dokumentovane mape.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
 
-Revizija licence 1.4 November 11, 2026
+Revizija licence 1.5 — 2026-12-21
 
 Ovo je licencna revizija, a ne Synix verzija aplikacije.
 Copyright © 2026 Jason Turner. Sva prava pridržana.
-US Copyright Registration Application: Pending
 
 Ova licenca se odnosi na Synix Control Panel softver, uključujući njegov izvorni kod, kompilirane binarne datoteke, korisnički interfejs, dokumentaciju, umjetnička djela, logotipe i druge uključene materijale (zajedno, "Softver").
 
@@ -12573,14 +12572,14 @@ Zaustavi server pre povratka uvoza. Na ovaj način se obrne cijeli odabrani uvoz
 Za ID koji upravlja provajder, Remove Selected uklanja taj ID iz podržane konfiguracije Synix-a; To nije lokalni povratak paketa. Synix zapisuje promjene koje obavlja, a ne svaki ručni uređenje. Držite nezavisne rezervne kopije na punom serveru: uklanjanje mod-a može učiniti svijet neputljivim ili ukloniti sadržaj u vlasništvu mod-a.
 
 Prazna tabela znači da nijedan podržani dodatak ne odgovara odabranoj oblasti instalacije i pretraživanja. Otvorite pretragu i provjerite profil, mapi i okvir pre nego što pretpostavite da su sve datoteke na disku pretražene.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Otvorite Add Server → Game Support Catalog da provjerite šta Synix zna o igri pre nego što kreirate ulaz. Katalog koristi definicije uključene u instaliranu aplikaciju.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Otvorite Add Server → Game Support Catalog da provjerite šta Synix zna o igri pre nego što kreirate ulaz. Katalog koristi definicije uključene u instaliranu aplikaciju.
 
 1. Traži ime igre.
 2. Koristite filtre konfiguracije, player-data, crosssplay, kompatibilnosti ili verifikacije da sužete listu.
 3. Izaberite igru i otvorite detalje ili dvostruko kliknite na red.
 4. Pročitajte podržanu konfiguraciju, server-program, preduslov i informacije o verifikaciji.
 
-Očisti filter ako utakmica neočekivano nije prisutna. Minecraft Java i Bedrock izbori su dio njegovog nastavnog radnog procesa, a ne dva međusobno zamenljiva mod sistema.
+Očisti filtre    •    Java / Bedrock → Server Nadzorna ploča → Minecraft
 
 Pažljivo pročitajte mogućnosti.
 Profil može ponuditi upravljenu konfiguraciju, vođenu konfiguraciju, postavke za pokretanje ili ograničeno / osnovnu podršku. Prikazan izvršljiv ili Steam AppID opisuje funkcionisanje instalacije; ne potvrđuje svaku izdavanje igara.
@@ -13012,17 +13011,17 @@ Zadrži originalnu sigurnosnu kopiju dok ne testiraš obnovljeni server i klijen
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarij</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatibilni kompilirani modovi idu u Mods/UserCode. U skladu sa Eco verzija API i očuvanje potrebnih pratećih sredstava.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Operacija servera je trenutno u toku</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server registruje podržanu instalaciju koja je već na disku. To nije reinstalacija i razlikuje se od uvoza kompletnog paketa za prenos Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server registruje podržanu instalaciju koja je već na disku. To nije reinstalacija i razlikuje se od uvoza kompletnog paketa za prenos Synix.
 
 Prije nego što uvozite
 Napravite zasebnu rezervu, uključujući sve štednje izvan instalacijske mape. Zaustavi server i isključi drugog menadžera ili programera koji bi ga mogao pokrenuti dok ga Synix upravlja.
 
 REGISTRIRAJ INSTALACIJU
-1. Izaberite dodavanje servera → uvoz postojećeg servera.
+1. Minecraft → Import server    •    Ostalo — Izaberite dodavanje servera → uvoz postojećeg servera.
 2. Izaberite stvarni folder za instalaciju servera, a ne skraćenu stazu, ZIP datoteku ili folder za igru-klijenta.
 3. Neka Synix ga pregleda, a zatim potvrdi otkrivenu igru, izdanje, izvršitelju i postavke.
 4. Dajte ulazu jedinstveno ime i popunite sve nedostajuće vrednosti.
-5. Završi uvoz, otvori Konfiguraciju i pregledaj njene staze i luke.
+5. Minecraft → Postavljanje servera → World &amp; network (Ports)    •    Ostalo — Završi uvoz, otvori Konfiguraciju i pregledaj njene staze i luke.
 6. Pokrenite spremnost, a zatim izvršite jedan kontrolisan početak. Proveri da li je namijenjeni svet i konfiguracija upaljeni.
 
 Šta je važno?
@@ -13733,7 +13732,7 @@ Satisfactory-ove live API opcije pripadaju njegovom Kontrolnom centru i odvojene
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Koristite zapovjedene CurseForge ID-ove za projekat sa -mods argumentom igre. Paketi WindowsServer-a koji su kupljeni i identiteta provajdera moraju se poklopiti; Kopiranje .uplugin mape samo ne registruje mod koji upravlja provajder.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Nastavite tek nakon što ste pregledali potrebne korake za podešavanje.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Spreman.</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Izaberite Konfiguriraj za postojeći server, ili koristite prozor za podešavanje prilikom stvaranja novog. Promijenite samo polja koja se odnose na vašu igru.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Postavljanje servera    •    Ostalo — Izaberite Konfiguriraj za postojeći server, ili koristite prozor za podešavanje prilikom stvaranja novog. Promijenite samo polja koja se odnose na vašu igru.
 
 POČETNIK I NAPRJEDNI MODOVI
 Način rada za početnike naglašava zajedničke postavke i preporučenu naredbu za pokretanje. Napredni način rada otkriva dodatne tehničke kontrole, uključujući podržane RCON i sirove opcije pokretanja. Prebacivanje načina rada ne briše spremljene vrijednosti. Obavijesti o Discord dostupne su u oba načina rada.

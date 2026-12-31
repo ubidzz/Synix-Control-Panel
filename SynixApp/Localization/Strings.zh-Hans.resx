@@ -1836,13 +1836,13 @@ Synix 将保留它所替换的每个配置文件的.synix.bak 副本。</value><
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD 下载和进度</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java 具有 rcon.password;Bedrock 没有内置 Java RCON 端点。 UTF-8 配置支持不会建立每个 RCON 客户端的字符处理。 一起验证确切的服务器和客户端。</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>将每个内容包和 filelist.xml 放在一起,并在服务器配置中启用包。 已发布的指南标记版本相关的详细信息;验证当前路径。</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>使用此指南创建您的第一台服务器。 Synix 在这台电脑上运行,所以在人们玩游戏时,请将电脑保持开启。 您无需为正常支持的设置编写启动命令。
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>使用此指南创建您的第一台服务器。 Synix 在这台电脑上运行,所以在人们玩游戏时,请将电脑保持开启。 您无需为正常支持的设置编写启动命令。
 
-1. 打开 Synix 并让 SteamCMD 依赖关系检查完成。
-2. 选取&quot;添加服务器 &quot;, 然后创建新服务器。 如果服务器文件已经存在,请选择导入现有服务器 。
-3. 在&quot;常规&quot;中,输入唯一的服务器名称并选择游戏。 如果显示选项,请选择版本、游戏版本或加载程序。
+1. Synix → 服务器面板 → Minecraft    •    其他 — 打开 Synix 并让 SteamCMD 依赖关系检查完成。
+2. Minecraft → New server / Import server    •    其他 — 选取&quot;添加服务器 &quot;, 然后创建新服务器。 如果服务器文件已经存在,请选择导入现有服务器 。
+3. Minecraft → Server &amp; version (服务器名称, 安装文件夹)    •    其他 — 在&quot;常规&quot;中,输入唯一的服务器名称并选择游戏。 如果显示选项,请选择版本、游戏版本或加载程序。
 4. 保留建议的值,除非您需要不同的值。 查看已启用的设置页面,并解决底部的确切所需设置消息。
-5. 选择保存服务器。 这将在仪表板中添加一个条目;这并不意味着游戏已完成安装。
+5. Minecraft → Review → Install server    •    其他 — 选择保存服务器。 这将在仪表板中添加一个条目;这并不意味着游戏已完成安装。
 6. 选择该条目,然后选择开始。 允许下载和首次启动准备完成,按照 Synix 显示的任何提示。
 7. 完成游戏所拥有的任何设置,例如协议、帐户登录或在游戏服务器管理器中创建会话。
 8. 从此 PC 或家庭网络上的其他设备加入。 一旦成功,在添加模组或进行重大更改之前创建备份。
@@ -2059,36 +2059,36 @@ Synix 发送 server.GenerateAPIToken,读取完整的新输出,验证本地 API,�
 2. 编辑服务器设置脚本以定义映射选择列表、标记和密码。
 
 3. 正式文件：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>服务器面板 → Minecraft → Import server → 服务器文件夹 (Java → Start.bat, Bedrock → bedrock_server.exe). 在选择模组或连接设置之前选择 Minecraft 版本。 Java 和 Bedrock 是不同的服务器类型;Bedrock 不是 Java 加载程序。
 
 设置服务器
-1. 创建 Minecraft 条目,然后选择 Java 或 Bedrock。
-2. 对于 Java,请选择选择器提供的 Minecraft 版本、加载程序和兼容加载程序版本。
-3. 查看世界、原生游戏模式、玩家限制、内存、端口和启用的安全字段。
-4. 保存并开始通过Synix.
-5. 在接受之前,请阅读任何协议或初始提示。
-6. 等待世界加载完成,然后使用匹配的客户端版本加入。
+1. New server → Java / Bedrock
+2. Server &amp; version → 服务器名称, 安装文件夹. 对于 Java,请选择选择器提供的 Minecraft 版本、加载程序和兼容加载程序版本。
+3. World &amp; network → 地图 / 世界, 世界种子, 游戏模式, 最大玩家数, 港口 (Java → 服务器内存 (GB), Query, RCON)
+4. 可选 — Automation (备份, 重启) · Discord
+5. Review → Install server. 在接受之前,请阅读任何协议或初始提示。
+6. 启动. 等待世界加载完成,然后使用匹配的客户端版本加入。
 7. 在添加模组之前备份工作世界。
 
 爪哇和贝德罗克
-Java 选项包括 Vanilla、Fabric、Forge、NeoForge、Paper 和 Purpur(可用构建 ) 。 使用版本和构建选择器;Paper 和 Purpur 使用插件,而 Fabric、Forge 和 NeoForge 使用其匹配的模组。 Synix 从其官方提供商下载选定的运行时。
+Java → Server &amp; version → 游戏版本 + 加载器. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → 插件. 检查 JAR 元数据和依赖关系,管理单个附加组件,或审查完整的服务器包。 使用包的确切游戏版本和加载器构建。 兼容性检查是建议性的,并不证明代码是安全的,也不证明每个模组都能正常工作。
 
 Bedrock 使用官方 Bedrock 专用服务器包,而不使用 Java。
 
 匹配模块
 选择您的模组所需的加载器。 匹配 Minecraft 版本、加载程序、依赖项和任何客户端要求。
 
-Fabric、Forge、NeoForge 和 plugin-server 包不能互换。 创建 mods 或插件文件夹不会安装所需的加载程序或服务器框架。 浏览目录不是自动modpack或依赖安装。
+Fabric / Quilt、Forge、NeoForge 和 plugin-server 包不能互换。 创建 mods 或插件文件夹不会安装所需的加载程序或服务器框架。 浏览目录不是自动modpack或依赖安装。
 
 配置
-配置 管理 server.properties 和版本特定设置。 Java 还提供观众模式。 技术值和命令保持形式Minecraft期望。
+服务器设置 → 版本类型 (Java / Bedrock). Java 还提供观众模式。 技术值和命令保持形式Minecraft期望。
 
-从服务器选项中,打开 Minecraft 控制中心。 其设置 页面列出了服务器的可编辑配置文件。 编辑文件提供文本编辑;结构化编辑器提供现有的格式感知编辑器。 在服务器停止时,两者都会保存更改。 已知的 server.properties 值,如端口、玩家限制、世界、种子、模式和命令通道设置,也会更新 Synix 的保存条目。 广告中的 name/MOTD 与本地条目名称分开。 未知的mod设置保留在它们自己的文件中。
+停止 → 设置与文件 → 编辑所选文件 / 结构化编辑器. 编辑 server.properties 和 mod/plugin 配置文件。 在保存 server.properties 时,Synix 使用的值将同步。 广告名称/MOTD与此条目的本地名称分开。 刷新 重新加载停止时的外部配置编辑。
 
 Synix 在编辑条目或启动条目之前以及在停止时使用刷新时重新读取这些设置。 如果外部编辑无效或与其他条目冲突,则修复指定的问题,而不是重复启动服务器。 编辑器拒绝覆盖自打开以来已更改的文件;重新打开文件以加载新内容。
 
 更改服务器运行时
-在更改版本或加载程序之前保留完整的服务器备份。 在安装程序中选择新运行时,保存查看的条目,然后在 Minecraft 控制中心 中选择应用运行时。 Synix 单独准备官方运行时,保留 server.properties 和 world 文件夹,并记录替换的运行时文件。 它不会自动启动服务器。 当记录的运行时和选定的配置文件不一致时,启动将被阻止。
+在更改版本或加载程序之前保留完整的服务器备份。 服务器设置 → Server &amp; version → Save changes → 概览 → Install / update. Synix 单独准备官方运行时,保留 server.properties 和 world 文件夹,并记录替换的运行时文件。 它不会自动启动服务器。 当记录的运行时和选定的配置文件不一致时,启动将被阻止。
 
 文件回滚不会撤销服务器启动后所做的世界更改。 切勿假设使用较新的 Minecraft 或不同模组打开的世界可以安全地由较旧的运行时加载;而是恢复匹配的完整备份。
 
@@ -2306,19 +2306,19 @@ Synix 验证本地端点属于所选服务器,并对其证书进行绑定。 不
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>专用服务器创建 GameUserSettings.ini。 Synix 保留生成的文件并管理通过启动选项提供的服务器设置。</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>对于此服务器版本,需要兼容的 Metamod:Source 和 SourceMod 构建。 编译后的.smx 插件放在 fortressforever/addons/sourcemod/plugins 中;伴随的翻译、游戏数据和扩展保留其文档文件夹。</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>连接测试和玩家计数</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>安装或更新服务器 MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>安装或更新服务器 MODPACK
 1. 制作全服务器备份并停止服务器。 使用 Synix 与正常的 Windows 权限。
-2. 首先设置并应用包的准确版本 Minecraft、加载程序和加载程序构建。
-3. 在 Minecraft 控制中心 → 模组和插件 中,选择导入服务器包。 选择 Modrinth.mrpack 或包含实际 mods/plugins 和配置文件的完整服务器 ZIP。
+2. 首先设置并应用包的准确版本 Minecraft、加载程序和加载程序构建。 服务器设置 → Server &amp; version → Save changes → 概览 → Install / update
+3. Minecraft 控制中心 → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. 除非选择 包括可选的服务器模组,否则可选服务器模组将被跳过。 仅客户端 Modrinth 条目和客户端覆盖不会导入。
 5. 查看扫描结果、元数据检查、跳过的内容以及要添加、替换或删除的每个文件。 只有当源代码和更改是合适的时候才确认。
 6. 安装后手动启动,读取控制台,并测试匹配的客户端连接。
 
-导入程序不会运行包提供的启动脚本、替换世界或覆盖 root server.properties。 如果 CurseForge 客户端导出仅包含下载清单,则下载作者的完整服务器包。 私有下载、不受支持的主机或不受支持的加载程序需要作者支持的服务器文件;Synix 不会绕过提供商限制。
+导入程序不会运行包提供的启动脚本、替换世界或覆盖 root server.properties。 如果 CurseForge 客户端导出仅包含下载清单,则下载作者的完整服务器包。 私有下载、不受支持的主机或不受支持的加载程序需要作者支持的服务器文件;Synix 不会绕过提供商限制。  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth 下载是哈希检查。 在不运行 JAR 的情况下检查 JAR 元数据是否包含加载程序、仅客户端内容、重复 ID 和声明的依赖项。 未知元数据和复杂的版本范围需要审查。 干净的扫描或没有发现冲突并不能保证模组是安全或兼容的。 缺失的依赖项不会默认下载。
 
-重新导入相同名称的包可以删除其先前管理的不再存在的 JAR,但仅限这些文件仍然与其记录的哈希值匹配的情况。 未管理的 JAR 和世界文件不会被删除。 新包提供的配置文件可以替换旧文件;预览在您确认之前显示这些文件。 更新该包时,保留相同的 server-ZIP 文件名,以便将其识别为相同的包。
+扩展 ID  ·  1.0 → 1.1  ·  移除 mod-1.0.jar  ·  添加 mod-1.1.jar  ·  更改恢复 → 撤销 / 恢复更改
 
 世界管理
 使用 Worlds 列出已识别的世界。 导入世界 ZIP 将一个匹配版本的世界复制到新命名的文件夹中;它不会覆盖现有世界,也不会在世界 Java 和 Bedrock 之间进行转换。 选择一个已安装的世界并激活世界来改变水平名称和Synix的世界设置一起。 下次启动时会加载选定的世界。 改变种子影响新世界的生成,而不是现有地形。
@@ -2416,13 +2416,12 @@ Modrinth 下载是哈希检查。 在不运行 JAR 的情况下检查 JAR 元数
 
 3. 正式文件：https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>对于此服务器版本,需要兼容的 Metamod:Source 和 SourceMod 构建。 编译后的.smx 插件放在 ageofchivalry/addons/sourcemod/plugins 中;伴随的翻译、游戏数据和扩展保留其文档文件夹。</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX 控制面板 — 有限的专有源可用许可证
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX 控制面板 — 有限的专有源可用许可证
 
-许可证修订版 1.4 — 2026 年 11 月 11 日
+许可证修订版 1.5 — 2026-12-21
 
 此编号是许可修订版号，不是 Synix 应用版本号。
 版权所有©2026 杰森·特纳. 版权所有 保留所有权利
-U.S. 版权注册申请:待定
 
 本许可适用于 Synix 控制面板 软件,包括其源代码、编译的二进制文件、用户界面、文档、艺术作品、徽标和其他包含的材料(统称为&quot;软件 &quot; ) 。
 
@@ -2773,14 +2772,14 @@ Defender 扫描不可用或无法确定是警告,而不是恶意软件的证据�
 对于提供程序管理的 ID,删除选定 将从 Synix 的支持配置中删除该 ID;这不是本地包回滚。 Synix 记录它执行的更改,而不是每个手动编辑。 保持独立的全服务器备份:移除模组可以使世界无法加载或移除模组所拥有的内容。
 
 空白表格表示没有支持的附加组件与选定的安装区域和搜索匹配。 在假设磁盘上的所有文件都已搜索之前,清除搜索 并检查配置文件、文件夹和框架。</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>打开添加服务器 → 游戏支持目录,在创建条目之前检查 Synix 对游戏的了解。 目录使用安装的应用程序中包含的定义。
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>打开添加服务器 → 游戏支持目录,在创建条目之前检查 Synix 对游戏的了解。 目录使用安装的应用程序中包含的定义。
 
 1. 搜索游戏名称。
 2. 使用配置、玩家数据、交叉播放、兼容性或验证过滤器缩小列表。
 3. 选择游戏并打开其详细信息,或双击其行。
 4. 阅读支持的设置、服务器程序、先决条件和验证信息。
 
-如果游戏意外缺席,请清除过滤器。 Minecraft 的 Java 和 Bedrock 选项是其设置工作流程的一部分,而不是两个可互换的模组系统。
+清除过滤器    •    Java / Bedrock → 服务器面板 → Minecraft
 
 仔细阅读功能
 配置文件可以提供托管配置、引导式设置、启动设置或 limited/basic 支持。 列出的可执行文件或 Steam 应用程序ID 描述了安装的工作原理;它并不认证每个游戏版本。
@@ -3212,17 +3211,17 @@ C:\Synix\SynixData\logs
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>设想方案</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>兼容的编译模组进入 Mods/UserCode. 匹配 Eco 的 API 版本并保留所需的随附资产。</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>服务器操作正在进行</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>导入现有服务器 注册磁盘上已有的受支持安装。 这不是重新安装,并且不同于导入完整的 Synix 传输包。
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>导入现有服务器 注册磁盘上已有的受支持安装。 这不是重新安装,并且不同于导入完整的 Synix 传输包。
 
 您进口之前
 制作单独的备份,包括安装文件夹之外的任何保存。 停止服务器并禁用在 Synix 管理服务器时可能启动服务器的其他管理器或调度程序。
 
 注册安装
-1. 选择添加服务器 → 导入现有服务器。
+1. Minecraft → Import server    •    其他 — 选择添加服务器 → 导入现有服务器。
 2. 选择实际的服务器安装文件夹,而不是快捷方式、ZIP 文件或游戏客户端文件夹。
 3. 让 Synix 检查它,然后确认检测到的游戏、版本、可执行文件和设置。
 4. 给条目一个唯一的名称,并填补任何缺失的值。
-5. 完成导入,打开 配置,并查看其路径和端口。
+5. Minecraft → 服务器设置 → World &amp; network (港口)    •    其他 — 完成导入,打开 配置,并查看其路径和端口。
 6. 运行&quot;准备状态 &quot;, 然后执行一次控制启动。 检查是否加载了预期的世界和配置。
 
 什么重要变化
@@ -3933,7 +3932,7 @@ Satisfactory 的实时 API 选项属于其控制中心,并且与编辑其磁盘�
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>在游戏的参数 -mods 中使用有序的 CurseForge 项目 ID。 Cooked WindowsServer 软件包和提供商身份必须匹配;仅复制.uplugin 文件夹不会注册提供商管理的模块。</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>只有在您查看了所需的设置步骤后才继续。</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>就绪</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>为现有服务器选择配置,或在创建服务器时使用设置窗口。 只更改适用于您游戏的字段。
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → 服务器设置    •    其他 — 为现有服务器选择配置,或在创建服务器时使用设置窗口。 只更改适用于您游戏的字段。
 
 初学者和高级模式
 初学者模式强调常见设置和推荐的启动命令。 高级模式显示其他技术控件,包括支持的 RCON 和原始启动选项。 切换模式不会删除保存的值。 Discord 通知在这两种模式中均可用。
@@ -5765,7 +5764,7 @@ Java: {2} • RAM 限制： {3} GB 英镑
 世界：{7}
 广告名称/MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft 服务器包 (; ) 文件格式 (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>导入此受信任服务器包? Modrinth 包可以从经批准的 HTTPS 源下载引用的文件。 模组和游戏脚本在游戏服务器内运行代码。 布局、散列、兼容性和可用的防病毒检查并非安全保证。 应用之前,请检查所有更改。</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>导入此受信任服务器包? Modrinth / CurseForge 包可以从经批准的 HTTPS 源下载引用的文件。 模组和游戏脚本在游戏服务器内运行代码。 布局、散列、兼容性和可用的防病毒检查并非安全保证。 应用之前,请检查所有更改。</value></data>
   <data name="MinecraftWorkspace.PlayersHelp" xml:space="preserve"><value>刷新以查看在线名称和保存的访问列表。 选择或键入玩家名称,然后查看操作。 命令需要运行的服务器和正常工作的控制台连接。 Bedrock 不支持 Java 禁用命令。</value></data>
   <data name="MinecraftWorkspace.PreviewSummary" xml:space="preserve"><value>申请前审查: {0} 新 • {1} 替换 • {2} 删除。 以前的文件保留用于恢复。 没有服务器启动。</value></data>
   <data name="MinecraftWorkspace.Ready" xml:space="preserve"><value>准备 没有服务器会自动启动。</value></data>

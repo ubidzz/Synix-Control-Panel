@@ -1,27 +1,21 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.ServerHandler;
+using Synix_Control_Panel.SynixEngine.Minecraft;
 using Synix_Control_Panel.SynixEngine.ModManagement;
+using static Synix_Control_Panel.SynixApp.UI.ServerManagement.MinecraftAddOnText;
 using System.Diagnostics;
 using static Synix_Control_Panel.SynixEngine.Core;
 
 namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 {
-	internal sealed class ModPluginManager : Form
+	internal sealed partial class ModPluginManager : Form
 	{
 		private readonly GameServer _server;
 		private IReadOnlyList<ModSystemProfile> _profiles;
@@ -57,6 +51,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 		{
 			_server = server ?? throw new ArgumentNullException(nameof(server));
 			_profiles = ModSystemCatalog.GetProfiles(server);
+			_minecraftTarget = MinecraftModInstaller.InstalledTarget(server);
 			// Bind the plain title directly; a translated menu caption can contain
 			// mnemonic escapes and can otherwise be matched again during localization.
 			LocalizationManager.BindText(this, "Content.A2C5320A033A0FA69DFC");
@@ -85,7 +80,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			supportGuide.Click += (_, _) => { using GameModSupportDialog guide = new(_server.Game); guide.ShowDialog(this); };
 			Controls.Add(supportGuide);
 			Controls.Add(Body(
-				LocalizationManager.Get("ModManager.Subtitle"),
+				_minecraftTarget != null ? Get("ManagerGuide") : LocalizationManager.Get("ModManager.Subtitle"),
 				30, 62, 890, 42));
 			Controls.Add(FieldLabel(
 				LocalizationManager.Get("ModManager.Field.Server"),
@@ -95,16 +90,17 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				Text = LocalizationManager.Get(
 					"ModManager.ServerSummary",
 					_server.ServerName,
-					_server.Game),
+					_minecraftTarget == null ? _server.Game : $"{_server.Game} {_server.GameVersion}"),
 				Location = new Point(30, 130),
+				AutoEllipsis = true, UseMnemonic = false,
 				Size = new Size(360, 30),
 				Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold),
 				ForeColor = SettingsPalette.PrimaryText
 			});
 
 			Controls.Add(FieldLabel(
-				LocalizationManager.Get("ModManager.Field.System"),
-				404, 108, 160));
+				_minecraftTarget != null && _profiles.Count == 1 ? MinecraftControlCenter.TextFor("Loader").ToUpperInvariant() : LocalizationManager.Get("ModManager.Field.System"),
+				404, 108, 245));
 			_profileBox = new ModernSettingsComboBox
 			{
 				Name = "modSystemSelector",
@@ -118,8 +114,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			{
 				if (eventArgs.ListItem is ModSystemProfile profile)
 				{
-					eventArgs.Value = LocalizationManager.TranslateKnownText(
-						profile.DisplayName);
+					eventArgs.Value = LocalizationManager.TranslateKnownText(profile.DisplayName);
 				}
 			};
 			foreach (ModSystemProfile profile in _profiles)
@@ -128,7 +123,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			Controls.Add(_profileBox);
 
 			Controls.Add(FieldLabel(
-				LocalizationManager.Get("ModManager.Field.InstallArea"),
+				_minecraftTarget != null ? Get("Destination") : LocalizationManager.Get("ModManager.Field.InstallArea"),
 				668, 108, 150));
 			_targetBox = new ModernSettingsComboBox
 			{
@@ -331,7 +326,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				LocalizationManager.Get("ModManager.Button.BrowseCatalog"),
 				368, 702, 150);
 			_browseCatalog.Name = "browseAddOnCatalog";
-			_browseCatalog.Click += (_, _) => BrowseCatalog();
+			_browseCatalog.Click += async (_, _) =>
+			{
+				if (UsesMinecraftManager) await ImportMinecraftAsync(browse: true);
+				else BrowseCatalog();
+			};
 			_openFolder = Button(
 				LocalizationManager.Get("ModManager.Button.OpenFolder"),
 				528, 702, 172);
@@ -358,6 +357,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				_installFile, _readArkPackage, _installFramework, _browseCatalog, _openFolder,
 				_refresh, _remove, _close]);
 			CancelButton = _close;
+			if (_minecraftTarget != null) ConfigureMinecraftControls(workflow, supportCard);
 
 			if (_profiles.Count > 0)
 				_profileBox.SelectedIndex = 0;
@@ -402,6 +402,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 						_targetBox.Items.Add(target);
 					int recommended = Math.Max(0, profile.Targets.FindIndex(target =>
 						target.Id.Equals(_detection?.RecommendedTarget.Id, StringComparison.OrdinalIgnoreCase)));
+					if (UsesMinecraftManager)
+						recommended = Math.Max(0, profile.Targets.FindIndex(target => target.Id == _minecraftTarget!.Folder));
 					if (_targetBox.Items.Count > 0)
 						_targetBox.SelectedIndex = recommended;
 				}
@@ -440,8 +442,16 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			{
 				SetBusy(true, "ModManager.Inventory.Scanning");
 				using ServerOperationLease operation = ModPackageManager.BeginOperation(_server);
-				var result = await Task.Run(() => (Detection: ModSystemCatalog.Detect(_server, profile),
-					Items: ModPackageManager.Scan(_server, profile)));
+				bool minecraft = UsesMinecraftManager;
+				_lastImport = null;
+				var result = await Task.Run(() =>
+				{
+					var items = ModPackageManager.Scan(_server, profile);
+					if (minecraft) items = ReadMinecraftVersions(items);
+					return (Detection: ModSystemCatalog.Detect(_server, profile), Items: items,
+						Receipt: minecraft ? LatestMinecraftImport() : null);
+				});
+				_lastImport = result.Receipt;
 				_detection = result.Detection;
 				_items = result.Items;
 				_scanFailed = false;
@@ -484,7 +494,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			string search = _search.Text.Trim();
 			ModInventoryItem[] visible = _items.Where(item =>
 				item.TargetId.Equals(targetId, StringComparison.OrdinalIgnoreCase) &&
-				(search.Length == 0 || new[] { item.Name, item.Type, item.Source, item.RelativePath }
+				(search.Length == 0 || new[] { item.Name, item.Type, item.Version, item.Source, item.RelativePath }
 					.Any(value => value.Contains(search, StringComparison.CurrentCultureIgnoreCase)))).ToArray();
 			_renderingInventory = true;
 			try
@@ -513,7 +523,9 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			}
 			finally { _renderingInventory = false; }
 			_inventorySummary.ForeColor = SettingsPalette.SecondaryText;
-			_inventorySummary.Text = search.Length > 0
+			_inventorySummary.Text = UsesMinecraftManager
+				? (visible.Length == 0 && search.Length == 0 ? Get("Empty") : Get("Count", _items.Count(item => item.TargetId == targetId), visible.Length))
+				: search.Length > 0
 				? LocalizationManager.Get("ModManager.Inventory.Filtered", visible.Length,
 					_items.Count(item => item.TargetId.Equals(targetId, StringComparison.OrdinalIgnoreCase)))
 				: visible.Length == 0 ? LocalizationManager.Get("ModManager.Inventory.Empty")
@@ -530,6 +542,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 				return;
 			}
 
+			if (ShowMinecraftInstructions()) return;
 			_supportTitle.Text = GetSupportText(_detection);
 			_supportTitle.ForeColor = _detection.Profile.SupportLevel == ModSystemSupportLevel.DetectedOnly
 				? SettingsPalette.Warning
@@ -622,6 +635,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 			_installFramework.Enabled = !_busy && !_scanFailed && stopped && standardUser &&
 				(isScenario ? canManage : isRustFramework && !(_detection?.FrameworkDetected ?? false));
 
+			UpdateMinecraftControls(stopped);
 			if (_safetyItems.Length == 0)
 				return;
 			SetSafety(0, stopped, LocalizationManager.Get(stopped
@@ -666,9 +680,14 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 		private async void InstallFile_Click(object? sender, EventArgs eventArgs)
 		{
 			if (_busy) return;
-			using ModImportWizard wizard = new(_server);
 			try
 			{
+				if (IsMinecraftProfile)
+				{
+					await ImportMinecraftAsync();
+					return;
+				}
+				using ModImportWizard wizard = new(_server);
 				if (wizard.ShowDialog(this) != DialogResult.OK || wizard.Selection is not ModImportChoice selected) return;
 				ModSystemProfile profile = selected.Profile;
 				ModInstallTarget target = selected.Target;
@@ -854,6 +873,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerManagement
 
 		private async void RemoveSelected_Click(object? sender, EventArgs eventArgs)
 		{
+			if (!_busy && UsesMinecraftManager && _lastImport is { } receipt)
+			{
+				await UndoMinecraftAsync(receipt);
+				return;
+			}
 			ModInventoryItem? item = SelectedItem();
 			if (_busy || item?.InstallationId == null || !item.CanRemove)
 				return;

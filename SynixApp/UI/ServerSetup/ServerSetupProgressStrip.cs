@@ -1,22 +1,14 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using System.ComponentModel;
 using System.Drawing.Drawing2D;
 using Synix_Control_Panel.SynixApp.Design.Controls;
 
 namespace Synix_Control_Panel.SynixApp.UI.ServerSetup;
 
-/// <summary>Setup checkpoints only; installation progress belongs to the dashboard.</summary>
+/// <summary>Shows the steps up to the final save or install action.</summary>
 public sealed class ServerSetupProgressStrip : UserControl
 {
 	internal enum StepState { Waiting, Attention, Complete, Next, Ready, Current }

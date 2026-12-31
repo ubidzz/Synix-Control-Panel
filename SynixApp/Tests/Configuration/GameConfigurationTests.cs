@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
@@ -2066,7 +2058,7 @@ public sealed class GameConfigurationTests : IDisposable
 		Assert.Equal(new[] { 27021, 27022, 27023 }, Core.GetRequiredServerPorts(server, game).Select(port => port.Port));
 		Assert.Equal(26903, ExistingServerImport.FindAvailablePort(26900, [new GameServer { Port = 26902 }], 3));
 		using ServerSettingsNetworkPage page = new();
-		page.ConfigureForGame(game, false, true);
+		page.ConfigureForGame(game, true);
 		page.ApplyAvailability(true);
 		page.LoadServer(server, game);
 		Assert.Equal(27022, page.QueryPort);

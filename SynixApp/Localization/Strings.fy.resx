@@ -11256,7 +11256,7 @@ Bywurkje foar ûnderhâld: {5}</value>
     <value>De selektearre wrâld brûke by it folgjende begjin? De hjoeddeiske wrâld bliuwt op skiif. Selektearje allinne in wrâld dy't kompatibel is mei de edysje, ferzje en mods fan dizze tsjinner.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Dit fertroude tsjinnerpakket ymportearje? A-M_BAR_Arabysk Modrinth pack can download referred files from approved HTTPS Boarnen. Mods en spylskripts draaie koade yn de spyltsjinner. De yndieling, hash, kompatibiliteit en beskikbere antyfiruskontrôles binne gjin feilichheidsgarantie. Alle wizigings besjen foardat jo se tapasse.</value>
+    <value>Dit fertroude tsjinnerpakket ymportearje? A-M_BAR_Arabysk Modrinth / CurseForge pack can download referred files from approved HTTPS Boarnen. Mods en spylskripts draaie koade yn de spyltsjinner. De yndieling, hash, kompatibiliteit en beskikbere antyfiruskontrôles binne gjin feilichheidsgarantie. Alle wizigings besjen foardat jo se tapasse.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontrolearret de lêzen metadata sûnder mod- koade te laden. De foarm fan it byld, de kleuren en de yndieling fan de metadata binne ek wichtich. Dizze kontrôles garandearje net de kompatibiliteit of it ôfwêzich wêzen fan malware.</value>
@@ -11636,13 +11636,13 @@ ARK sil dizze mod ynladen fan {2} as jo de tsjinner starte. Synix kopiearret of 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Ynladen en foargong</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java hat rcon.password; Bedrock hat gjin ynboude Java RCON einpunt. De UTF-8 konfiguraasjestipe stelt net de tekenbehanneling fan alle RCON-kliïnten fêst. Kontrolearje de krekte tsjinner en kliïnt tegearre.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Elk ynhâldpakket en filelist.xml byinoar hâlde en pakketten ynskeakelje yn de konfiguraasje fan de tsjinner. De publisearre gids markearret ferzje- ôfhinklike details; Aktive paden kontrolearje.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Brûk dizze gids om jo earste tsjinner oan te meitsjen. Synix draait it op dizze PC, dus lit de PC oan wylst minsken spylje. Jo hoege gjin startkommando te skriuwen foar in normaal stipe ynstelling.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Brûk dizze gids om jo earste tsjinner oan te meitsjen. Synix draait it op dizze PC, dus lit de PC oan wylst minsken spylje. Jo hoege gjin startkommando te skriuwen foar in normaal stipe ynstelling.
 
-1. Iepenje Synix en lit de SteamCMD ôfhinklikheidskontrôle foltôge wurde.
-2. Kies Tsjinner taheakje en meitsje in nije tsjinner oan. As de tsjinnertriemmen al besteane, kies dan ynstee foar Besteande tsjinner ymportearje.
-3. Fier by Algemien in unyk tsjinnernamme yn en selektearje it spul. Kies de edysje, spul ferzje of lader as dy keazen wurde.
+1. Synix → Tsjinner Dashboard → Minecraft    •    Oare — Iepenje Synix en lit de SteamCMD ôfhinklikheidskontrôle foltôge wurde.
+2. Minecraft → New server / Import server    •    Oare — Kies Tsjinner taheakje en meitsje in nije tsjinner oan. As de tsjinnertriemmen al besteane, kies dan ynstee foar Besteande tsjinner ymportearje.
+3. Minecraft → Server &amp; version (Tsjinnernamme, Map ynstallearje)    •    Oare — Fier by Algemien in unyk tsjinnernamme yn en selektearje it spul. Kies de edysje, spul ferzje of lader as dy keazen wurde.
 4. Bewarje de foarstelde wearden, behalve as jo wat oars nedich binne. Beoardielje de ynskeakele konfiguraasjepagina' s en beäntwurdzje it berjocht oer de fereaske ynstellings ûnderoan.
-5. Kies Tsjinner bewarje. Dit foeget in item ta oan it dashboard; it betsjut net dat it spultsje klear is mei ynstallearjen.
+5. Minecraft → Review → Install server    •    Oare — Kies Tsjinner bewarje. Dit foeget in item ta oan it dashboard; it betsjut net dat it spultsje klear is mei ynstallearjen.
 6. Selektearje dy yngong en kies Begjin. Lit it ynladen en de foarbereiding op it earste begjin ôfslute, nei alle fragen dy' t Synix jout.
 7. Foltôgje alle ynstellings dy't eigendom binne fan it spul, lykas in oerienkomst, akkount oanmelde, of in sesje oanmeitsje yn de yn-spul tsjinnerbehearder.
 8. Meidwaan fanôf dizze PC of in oar apparaat op jo thúsnetwurk. As dat wurket, meitsje dan in reservekopy foardat jo mods tafoegje of grutte feroarings meitsje.
@@ -11859,36 +11859,36 @@ It sluten fan in details- of boarnemonitorfinster stopt it spul net. Brûk de St
 2. Bewurkje it tsjinner ynstellings skript om kaart seleksje list, tickers en wachtwurden te definiearjen.
 
 3. Offisjele dokumintaasje https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Kies de Minecraft-edisje foardat jo mods of ferbiningsynstellings kieze. Java en Bedrock binne aparte tsjinnertypen; Bedrock is net in Java lader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tsjinner Dashboard → Minecraft → Import server → Tsjinnermap (Java → Start.bat, Bedrock → bedrock_server.exe). Kies de Minecraft-edisje foardat jo mods of ferbiningsynstellings kieze. Java en Bedrock binne aparte tsjinnertypen; Bedrock is net in Java lader.
 
 De tsjinner ynstelle
-1. Aanmeitsje in Minecraft ynfier en selektearje Java of Bedrock&amp; Ferstjoere
-2. Foar Java, selektearje de Minecraft ferzje, lader en kompatibele laderferzje oanbean troch de seleksje.
-3. Sjoch nei de wrâld, native spulmodus, spilerlimyt, ûnthâld, poarten en ynskeakele befeiligingsfjilden.
-4. Bewarje en begjinne mei Synix&amp; Ferstjoere
-5. Lês alle oerienkomsten of earste startprompts foardat jo se akseptearje.
-6. Wachtsje oant de wrâld klear is mei laden, en dan meidwaan mei de oerienkommende kliïnt edysje en ferzje.
+1. New server → Java / Bedrock
+2. Server &amp; version → Tsjinnernamme, Map ynstallearje. Foar Java, selektearje de Minecraft ferzje, lader en kompatibele laderferzje oanbean troch de seleksje.
+3. World &amp; network → Map / wrâld, Wrâldseed, Spulmodus, Maksimum oantal spilers, Poarten (Java → Tsjinner RAM (GB), Query, RCON)
+4. Opsjoneel — Automation (Reservekopy, Op 'e nij begjinne) · Discord
+5. Review → Install server. Lês alle oerienkomsten of earste startprompts foardat jo se akseptearje.
+6. Begjin. Wachtsje oant de wrâld klear is mei laden, en dan meidwaan mei de oerienkommende kliïnt edysje en ferzje.
 7. Meitsje in reservekopy fan de wurkwrâld foardat jo mods tafoegje.
 
 JAVA EN BEDROCK
-Foar Java kinne jo kieze út Vanilla, Fabric, Forge, NeoForge, Paper en Purpur as der bouferzjes beskikber binne. Brûk de kiezers foar ferzje en bouferzje; Paper en Purpur brûke plugins, wylst Fabric, Forge en NeoForge de mods brûke dy’t dêrby passe. Synix downloadt de keazen runtime fan de offisjele oanbieder.
+Java → Server &amp; version → Spul ferzje + Lader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Ynspektearje JAR metadata en ôfhinklikheden, beheare individuele taheaksels, of besjen in folslein tsjinnerpakket. Brûk de krekte spulferzje fan it pakje en laderbuild. Kompatibiliteitskontrôles binne advisearjende en bewize net dat de koade feilich is of dat elke mod wurkje sil.
 
 Bedrock brûk de offisjele Bedrock Dedicated Server pakket en brûkt it net Java&amp; Ferstjoere
 
 DE MODS OVEREENKOMMEN
 Kies de lader dy' t nedich is foar jo mods. Kom oerien mei de Minecraft ferzje, lader, ôfhinklikheden en alle kliïnt easken.
 
-Fabric, Forge, NeoForge, en plugin-server pakketten binne net útwikselber. It oanmeitsjen fan in mods of plugins map ynstallearret net de fereaske lader of tsjinner framework. Browse Catalog is gjin automatyske modpack of ôfhinklikens ynstallaasje.
+Fabric / Quilt, Forge, NeoForge, en plugin-server pakketten binne net útwikselber. It oanmeitsjen fan in mods of plugins map ynstallearret net de fereaske lader of tsjinner framework. Browse Catalog is gjin automatyske modpack of ôfhinklikens ynstallaasje.
 
 KONFIGURAasje
-Behearder ynstelle server.properties en edysje- spesifike ynstellings. Java Biedt ek de taskôgermodus oan. Technyske wearden en kommando's behâlde de foarm Minecraft ferwachtet.
+Tsjinner ynstelle → Utjefte (Java / Bedrock). Java Biedt ek de taskôgermodus oan. Technyske wearden en kommando's behâlde de foarm Minecraft ferwachtet.
 
-Fanút tsjinneropsjes, iepenje Minecraft Kontrole-sintrum. Op de webside fan de organisaasje stiet in oersjoch fan de útjeften. Triem bewurkje biedt tekstbewurking; De redaksje fan it tydskrift is yn hannen fan de útjouwer. Beide bewarje wizigingen wylst de tsjinner stoppe is. Bekend server.properties wearden lykas poarten, spilerlimyt, wrâld, seed, modus en kommando-kanaal ynstellings wurde ek bywurke SynixDe bewarre yngong fan 'e brûker. De namme fan it plak is ôflaat fan de namme fan de stêd. Unbekende mod- ynstellings bliuwe yn har eigen triemmen.
+Stopje → Ynstellings &amp; triemmen → Selektearre triem bewurkje / Structured editor. server.properties en mod/plugin konfiguraasjetriemmen bewurkje. De wearden dy't brûkt wurde troch Synix wurde syngronisearre as server.properties bewarre wurdt. De namme fan it plak is ôflaat fan de eardere namme fan de stêd. Ferfarskje ladet eksterne konfiguraasjebewurkings opnij wylst stopt.
 
 Synix Lêst dizze ynstellings op 'e nij foardat it item bewurke of úteinset wurdt, en as Ferfarskje brûkt wurdt wylst it stopt is. As in eksterne bewurking ûnjildich is of yn konflikt is mei in oare yngong, ferbetterje dan it neamde probleem ynstee fan de tsjinner wer op te starten. In editor wegeret in triem te oerskriuwen dy' t feroare is sûnt it iepene waard; opnij iepenje om de nije ynhâld te laden.
 
 De tsjinner rûntiid feroarje
-Meitsje in folsleine reservekopy fan de tsjinner foardat jo ferzjes of laders feroarje. Kies de nije runtime yn Setup, bewarje it besjoene item en selektearje Runtime tapasse yn Minecraft Control Center. Synix Bereidt de offisjele runtime apart foar, behâldt server.properties en wrâldmappen, en nimt de ferfongen runtime- triemmen op. It begjint de tsjinner net automatysk. Opstarten wurdt blokkearre as in opnommen runtime en it selektearre profyl net oerienkomme.
+Meitsje in folsleine reservekopy fan de tsjinner foardat jo ferzjes of laders feroarje. Tsjinner ynstelle → Server &amp; version → Save changes → Oersicht → Install / update. Synix Bereidt de offisjele runtime apart foar, behâldt server.properties en wrâldmappen, en nimt de ferfongen runtime- triemmen op. It begjint de tsjinner net automatysk. Opstarten wurdt blokkearre as in opnommen runtime en it selektearre profyl net oerienkomme.
 
 In triem weromsetten makket de feroarings yn de wrâld dy makke binne nei it begjinnen fan de tsjinner net ûngedien. Gean der nea fan út dat in wrâld iepene is mei in nijere Minecraft or different mods can be safely loaded by a older runtime; De oerienkommende folsleine reservekopy ynstee weromsette.
 
@@ -12106,19 +12106,19 @@ As it probleem oanhâldt, notearje dan de aksje, de krekte flater en in koart ú
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>De spesjale tsjinner makket oan GameUserSettings.ini. Synix bewarret de oanmakke triem en beheart de tsjinnerynstellings dy' t fia de opstartopsjes levere binne.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>It is in foarm fan metafoar, en wurdt ek wol brûkt foar it útdrukken fan emoasjes. Kompilearre.smx plugins gean yn fortressforever/addons/sourcemod/plugins; Byhearrende oersettingen, spulgegevens en taheaksels behâlde har dokumintearre mappen.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ferbiningstests en spilertellingen</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Ynstallearje of bywurkje in tsjinner MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Ynstallearje of bywurkje in tsjinner MODPACK
 1. Meitsje in folsleine reservekopy fan de tsjinner en stopje de tsjinner. Brûk Synix mei normaal Windows Tagongsrjochten.
-2. Stel de eksakte Minecraft-ferzje, lader en laderbuild fan it pakket earst yn en pas dy ta.
-3. Kies yn Minecraft Control Center → Mods &amp; Plugins foar Import Server Pack. Selektearje in Modrinth .mrpack of in folsleine server ZIP mei de echte mods/plugins en konfiguraasjebestannen.
+2. Stel de eksakte Minecraft-ferzje, lader en laderbuild fan it pakket earst yn en pas dy ta. Tsjinner ynstelle → Server &amp; version → Save changes → Oersicht → Install / update
+3. Minecraft Konfiguraasjesintrum → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Opsjonele tsjinnermods wurde oerslaan, útsein as de opsje Opsjonele tsjinnermods ynslute selektearre is. Kliïnt- allinne Modrinth- yngongen en kliïnt- oerskriuwings wurde net ymportearre.
 5. Beoardielje it skânsresultaat, metadata kontroles, oerslein ynhâld, en alle triemmen dy taheakke, ferfongen of fuortsmiten wurde. Allinne befêstigje as de boarne en feroarings oerienkomme.
 6. Mei de hân begjinne nei de ynstallaasje, de konsole lêze en in oerienkommende kliïntferbining teste.
 
-De ymporter rint gjin opstartskripts út dy't troch it pakketsje oanbean wurde, ferfangt wrâlden of oerskriuwt root server.properties. It folsleine tsjinnerpakket fan de skriuwer ynlade as in CurseForge- kliïnt eksport allinnich in ynlaadmanifest befettet. Private ynladen, net stipe hosts, of net stipe laders hawwe de triemmen fan de skriuwer nedich dy' t troch de tsjinner stipe wurde; Synix giet net foarby oan fersoargersbeskoattering.
+De ymporter rint gjin opstartskripts út dy't troch it pakketsje oanbean wurde, ferfangt wrâlden of oerskriuwt root server.properties. It folsleine tsjinnerpakket fan de skriuwer ynlade as in CurseForge- kliïnt eksport allinnich in ynlaadmanifest befettet. Private ynladen, net stipe hosts, of net stipe laders hawwe de triemmen fan de skriuwer nedich dy' t troch de tsjinner stipe wurde; Synix giet net foarby oan fersoargersbeskoattering.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth ynladen binne hash- kontrolearre. Understeunde JAR metadata wurde kontrolearre op lader, kliïnt- allinne ynhâld, dûbele id's en oankundige ôfhinklikheden sûnder de JAR út te fieren. Unbekende metadata en komplekse ferzjeberekkens moatte besjoen wurde. In skjinne scan of it ûntbrekken fan identifisearre konflikten garandeart net dat in mod feilich of kompatibel is. Untbrekkende ôfhinklikheden wurde net stillein ynladen.
 
-It opnij ymportearjen fan it pakket mei deselde namme kin de earder behearde JAR's fuortsmite dy't net mear oanwêzich binne, mar allinne as dy triemmen noch oerienkomme mei har opnommen hashes. Net behearde JAR's en wrâldtriemmen wurde net fuorthelle. Konfiguraasjetriemmen levere troch it nije pakket kinne âldere triemmen ferfange; It foarbyld lit se sjen foardat jo befêstigje. Behâld deselde server-ZIP triemnamme by it bywurkjen fan dat pakket sadat it erkend wurdt as itselde pakket.
+Taheaksel-ID  ·  1.0 → 1.1  ·  Ferwiderje mod-1.0.jar  ·  Taheakje mod-1.1.jar  ·  Werhelling feroarje → Wizigings ûngedien meitsje / weromsette
 
 Wrâldbehear
 Brûk Wrâld om de erkende wrâlden te sjen. Wrâld ZIP ymportearje kopiearret ien oerienkommende edysje wrâld nei in nije map mei in namme; it oerskriuwt gjin besteande wrâld of konvertearret net tusken Java en Bedrock. Selektearje in ynstallearre wrâld en aktivearje de wrâld om de nivonamme te feroarjen en SynixDe wrâld komt byinoar. De folgjende start ladet de selektearre wrâld. De stêd is in wichtich sintrum fan de nije wrâld.
@@ -12216,13 +12216,12 @@ Hâld opsjonele RCON of administraasje einpunten lokaal, behalve as jo in feilig
 
 3. Offisjele dokumintaasje https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>It is in foarm fan metafoar, en wurdt ek wol brûkt foar it útdrukken fan emoasjes. Kompilearre.smx plugins gean yn ageofchivalry/addons/sourcemod/plugins; Byhearrende oersettingen, spulgegevens en taheaksels behâlde har dokumintearre mappen.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROLLEPANEEL - BEGROTE PROPRIETAIR BOARN- BESKIKBARE LISINSJE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROLLEPANEEL - BEGROTE PROPRIETAIR BOARN- BESKIKBARE LISINSJE
 
-Lisinsjerevyzje 1.4 novimber 11, 2026
+Lisinsjerevyzje 1.5 — 2026-12-21
 
 Dit is de lisinsje-revyzje, net de Synix app-ferzje.
 Copyright © 2026 Ynterview mei Jason Turner. Alle rjochten foarbehâlden.
-U. S. Copyright registraasje oanfraach: yn behanneling
 
 Dizze lisinsje is fan tapassing op de software fan it Synix-kontrôlepaniel, ynklusyf de boarnekoade, kompileare binêre bestannen, brûkersinterface, dokumintaasje, artysten, logo's en oare ynbegrepen materialen (mei-inoar de "Software").
 
@@ -12573,14 +12572,14 @@ De tsjinner stopje foar it weromsetten fan de ymport. Dit keart de selektearre y
 Foar in ID dy' t troch in oanbieder beheard wurdt, ferwiist Remove Selected dat ID út de konfiguraasje dy' t stipe wurdt troch Synix; it is net in lokaal pakket weromsette. Synix registrearret de feroarings dy' t it útfiert, net elke manueel bewurking. De organisaasje fan de skoallen is net dúdlik, mar der kin wol sprake wêze fan in bestjoerlike gearwurking of in mienskiplik bestjoer.
 
 In lege tabel betsjut dat der gjin stipe taheaksels oerienkomme mei it selektearre ynstallaasjegebiet en sykjen. Wiskje de opsje Sykje út en kontrolearje it profyl, de map en it framework foardat jo oannimme dat alle triemmen op de skiif trochsocht binne.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Iepenje Tsjinner taheakje → Katalogus foar spultsjestipe om te kontrolearjen wat Synix wit oer in spul foardat it in ynfier oanmakke hat. De katalogus brûkt de definysjes dy' t mei jo ynstallearre tapassing komme.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Iepenje Tsjinner taheakje → Katalogus foar spultsjestipe om te kontrolearjen wat Synix wit oer in spul foardat it in ynfier oanmakke hat. De katalogus brûkt de definysjes dy' t mei jo ynstallearre tapassing komme.
 
 1. Sykje nei de namme fan it spul.
 2. Brûk de ynstellings, spilergegevens, crossplay, kompatibiliteit of ferifikaasjefilters om de list te ferminderjen.
 3. Selektearje it spul en iepenje de details, of dûbelklik op de rige.
 4. Lês de stipe ynstellings, tsjinner- programma' s, easken en ferifikaasje ynformaasje.
 
-Wiskje de filters as it spul ûnferwacht ôfwêzich is. Minecraft's Java en Bedrock De opsjes binne ûnderdiel fan de ynstellingswurkstream ynstee fan twa útwikselbere mod-systemen.
+Filters wiskje    •    Java / Bedrock → Tsjinner Dashboard → Minecraft
 
 Mooglikheden foarsichtich lêze
 In profyl kin behearde konfiguraasje, begelaat ynstellen, startynstellings of beheinde/basearre stipe oanbiede. In opjûn útfierber of Steam AppID beskriuwt hoe't de ynstallaasje wurket; it sertifisearret net elke spul útjefte.
@@ -13012,17 +13011,17 @@ Bewarje de orizjinele reservekopy oant jo de weromsette tsjinner en in kliïntfe
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skripten</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>De stêd leit oan de rivieren de Moezel en de Wezer. Oerienkomst Eco's API ferzje en bewarje de fereaske byhearrende assets.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Der is op it stuit in tsjinneroperaasje yn beweging</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Besteande tsjinner ymportearje registrearret in stipe ynstallaasje dy al op skiif stiet. It is gjin opnij ynstallaasje en is oars as it ymportearjen fan in folslein Synix oerdrachtpakket.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Besteande tsjinner ymportearje registrearret in stipe ynstallaasje dy al op skiif stiet. It is gjin opnij ynstallaasje en is oars as it ymportearjen fan in folslein Synix oerdrachtpakket.
 
 Foardat jo ymportearje
 Meitsje in aparte reservekopy, ynklusyf alle bewarre triemmen bûten de ynstallaasjemap. De tsjinner stopje en in oare behearder of planner útskeakelje dy' t it begjinne kin wylst Synix it beheart.
 
 REGISTREER DE INSTALLATION
-1. Kies Tsjinner taheakje - &gt; Besteande tsjinner ymportearje.
+1. Minecraft → Import server    •    Oare — Kies Tsjinner taheakje - &gt; Besteande tsjinner ymportearje.
 2. Selektearje de eigentlike ynstallaasjemap fan de tsjinner, net in fluchkeppeling, ZIP-triem of map fan de spulkliïnt.
 3. Leech Synix kontrolearje it, en befêstigje dan de ûntdutsen spul, edysje, útfierbere triem en ynstellings.
 4. Jou de ynfier in unyk namme en folje alle ûntbrekkende wearden oan.
-5. Beëinje it ymportearjen, iepenje Konfigurearje en kontrolearje de paden en poarten.
+5. Minecraft → Tsjinner ynstelle → World &amp; network (Poarten)    •    Oare — Beëinje it ymportearjen, iepenje Konfigurearje en kontrolearje de paden en poarten.
 6. De stêd waard oprjochte yn de 1e iuw. Kontrolearje oft de bedoelde wrâld en konfiguraasje laden binne.
 
 Wêrom wizigings ymportearje
@@ -13733,7 +13732,7 @@ SatisfactoryNiveau API Dizze opsjes hearre by it Konfiguraasjesintrum en binne �
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Brûk oardere CurseForge- projekt- id's mei it -mods- argumint fan it spul. Cooked WindowsServer pakketten en leveransier identiteit moatte oerienkomme; it kopiearjen fan in.uplugin map registrearret gjin provider-behearde mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Gean allinne troch as jo de fereaske ynstellingsstappen besjoen hawwe.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Klaar</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Kies Konfigurearje foar in besteande tsjinner, of brûk it ynstellingsfinster by it oanmeitsjen fan ien. Wizigje allinne de fjilden dy' t fan tapassing binne op jo spul.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Tsjinner ynstelle    •    Oare — Kies Konfigurearje foar in besteande tsjinner, of brûk it ynstellingsfinster by it oanmeitsjen fan ien. Wizigje allinne de fjilden dy' t fan tapassing binne op jo spul.
 
 BEGINNER EN ADVANCED MODES
 De begjinnermodus benadrukt de algemiene ynstellings en it oanrikkemandearre startkommando. Avansearre modus lit ekstra technyske kontrôles sjen, ynklusyf stipe RCON en rauwe opstartopsjes. It wikseljen fan modus wisket net de bewarre wearden. Discord Notifikaasjes binne beskikber yn beide modus.

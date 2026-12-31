@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 {
 	partial class MainGUI
@@ -64,6 +56,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			serversCard = new Synix_Control_Panel.SynixApp.Design.Controls.ModernSettingsCard();
 			lblServersTitle = new Label();
 			lblServersCount = new Label();
+			btnMinecraft = new Synix_Control_Panel.SynixApp.Design.Controls.ModernSettingsButton();
 			btnAddServer = new Synix_Control_Panel.SynixApp.Design.Controls.SynixButton();
 			searchPanel = new Panel();
 			lblSearchIcon = new Label();
@@ -554,6 +547,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			serversCard.BorderColor = Color.FromArgb(38, 52, 77);
 			serversCard.Controls.Add(lblServersTitle);
 			serversCard.Controls.Add(lblServersCount);
+			serversCard.Controls.Add(btnMinecraft);
 			serversCard.Controls.Add(btnAddServer);
 			serversCard.Controls.Add(searchPanel);
 			serversCard.Controls.Add(cmbStatusFilter);
@@ -608,6 +602,15 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			btnAddServer.UseMnemonic = false;
 			btnAddServer.UseVisualStyleBackColor = false;
 			btnAddServer.Click += btnAddServer_Click;
+			// btnMinecraft
+			btnMinecraft.AccessibleName = LocalizationManager.Get("MinecraftWorkspace.Title");
+			btnMinecraft.Font = btnAddServer.Font;
+			btnMinecraft.Location = new Point(682, 10);
+			btnMinecraft.Name = "btnMinecraft";
+			btnMinecraft.Size = new Size(132, 38);
+			btnMinecraft.TabIndex = 1;
+			btnMinecraft.Text = MinecraftAddOnText.Get("DashboardButton");
+			btnMinecraft.Click += btnMinecraft_Click;
 			// 
 			// searchPanel
 			// 
@@ -1313,6 +1316,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 		private SynixApp.Design.Controls.ModernSettingsCard serversCard;
 		private Label lblServersTitle;
 		private Label lblServersCount;
+		private SynixApp.Design.Controls.ModernSettingsButton btnMinecraft;
 		private SynixApp.Design.Controls.SynixButton btnAddServer;
 		private Panel searchPanel;
 		private Label lblSearchIcon;

@@ -1,20 +1,14 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixEngine;
+using Synix_Control_Panel.SynixApp.Database;
+using Synix_Control_Panel.SynixEngine.ModManagement;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
+using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using System.Diagnostics;
-using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Channels;
 
@@ -27,22 +21,66 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 		// exit code 8 for unrelated problems, so the exit code alone isn't enough.
 		internal const int MissingSteamLicense = -2;
 		internal const int MissingSharedContent = -3;
+		internal const int MissingServerProgram = -4;
 
 		// SteamCMD can report a complete server tool while its shared game depot is empty.
 		internal static string[] GetMissingSteamInstallFiles(GameServer server, GameInfo game)
 		{
 			string[] missing = game.RequiresSharedSteamContent ? Core.GetMissingLaunchFiles(server, game) : [];
-			return File.Exists(Path.Combine(server.InstallPath, game.ExeName)) ? missing : [game.ExeName, .. missing];
+			var program = new FileInfo(Path.Combine(server.InstallPath, game.ExeName));
+			return program.Exists && program.Length > 0 && !BundledServerDownload.IsRetiredLauncher(game, program)
+				? missing : [game.ExeName, .. missing];
+		}
+
+		internal static int VerifySteamServer(GameServer server, GameInfo game, Action<string> log)
+		{
+			string[] missing = GetMissingSteamInstallFiles(server, game);
+			if (missing.Length > 0)
+			{
+				int code = game.RequiresSharedSteamContent ? MissingSharedContent : MissingServerProgram;
+				log(LocalizationManager.Get("RequiredFiles.Activity.Missing",
+					string.Join(", ", missing), GetSteamError(code, game)));
+				return code;
+			}
+
+			// The Red Orchestra base server supplies UCC. Darkest Hour's runtime
+			// identity belongs in System, never in a SteamCMD app_update command.
+			if (game.BaseServerAppId != null)
+			{
+				string marker = ModPathSafety.Resolve(server.InstallPath, @"System\steam_appid.txt");
+				string id = game.LaunchBehavior.SteamAppId;
+				if (!File.Exists(marker))
+				{
+					using FileStream created = new(marker, FileMode.CreateNew);
+					created.Write(Encoding.ASCII.GetBytes(id));
+				}
+				else if (File.ReadAllText(marker).Trim() != id)
+				{
+					ModPathSafety.EnsureNoLinks(marker + ".synix.bak");
+					ConfigurationFileWriter.WriteAtomically(marker, Encoding.ASCII.GetBytes(id));
+				}
+			}
+			return 0;
 		}
 
 		public static int Install(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
+			=> InstallAsync(server, blueprint, logCallback, onPidStarted).GetAwaiter().GetResult();
+
+		// Start on a worker even on cache hits. Extraction, verification and launching Java
+		// may do substantial synchronous work before or between awaits.
+		internal static Task<int> InstallAsync(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted = null)
 		{
 			ArgumentNullException.ThrowIfNull(logCallback);
-			if (blueprint.AppID == "0" || blueprint.AppID.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase))
-			{
-				return InstallDirectDownloadAsync(server, blueprint, logCallback).GetAwaiter().GetResult();
-			}
+			// Keep legacy callers of the public installer on the dedicated runtime path.
+			if (GameCapabilityResolver.UsesMinecraftLifecycle(blueprint) || GameCapabilityResolver.UsesMinecraftLifecycle(server))
+				return MinecraftServerInstaller.InstallAsync(server, logCallback);
+			return blueprint.AppID == "0"
+				? Task.Run(() => InstallDirectDownloadAsync(server, blueprint, logCallback))
+				: Task.Run(() => InstallSteam(server, blueprint, logCallback, onPidStarted));
+		}
 
+		private static int InstallSteam(GameServer server, GameInfo blueprint, Action<string> logCallback, Action<int>? onPidStarted)
+		{
 			ProcessStartInfo startInfo;
 			int? downloadThrottleKbps = GetConfiguredDownloadThrottleKbps();
 			try
@@ -231,6 +269,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					Volatile.Read(ref hasInternalError) == 1
 						? 99
 						: process.ExitCode;
+				if (resultCode == 0)
+					resultCode = VerifySteamServer(server, blueprint, logCallback!);
 			}
 			catch (Exception ex)
 			{
@@ -297,6 +337,10 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			ArgumentNullException.ThrowIfNull(server);
 			ArgumentNullException.ThrowIfNull(blueprint);
 			TrustedGameDefinitionCatalog.ValidateSteamBranch(blueprint.SteamBranch, blueprint.Game);
+			if (blueprint.DefinitionId == "terraria" || blueprint.AppID is "105600" or "105610" or "1247090")
+				throw new InvalidOperationException(LocalizationManager.Get("Validator.GameFilesMissing"));
+			if (BundledServerDownload.For(blueprint) is { } bundled && !bundled.Matches(blueprint, blueprint.RequiredArgs))
+				throw new InvalidOperationException(bundled.InvalidLaunchMessage(blueprint));
 
 			if (blueprint.RequiresSteamLogin &&
 				string.IsNullOrWhiteSpace(server.SteamAccountName))
@@ -335,6 +379,12 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 			{
 				startInfo.ArgumentList.Add("+app_set_config");
 				startInfo.ArgumentList.Add(blueprint.SteamAppConfig);
+			}
+			if (blueprint.BaseServerAppId is string baseServer)
+			{
+				startInfo.ArgumentList.Add("+app_update");
+				startInfo.ArgumentList.Add(baseServer);
+				startInfo.ArgumentList.Add("validate");
 			}
 			startInfo.ArgumentList.Add("+app_update");
 			startInfo.ArgumentList.Add(blueprint.AppID);
@@ -524,27 +574,12 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					consoleLogStart);
 
 				int? logResult = GetAuthenticatedInstallLogResult(newConsoleLog, blueprint.AppID);
+				if (blueprint.BaseServerAppId is string baseServer &&
+					GetAuthenticatedInstallLogResult(newConsoleLog, baseServer) is int baseResult &&
+					baseResult != 0 && logResult != MissingSteamLicense)
+					logResult = baseResult;
 				if (logResult == MissingSteamLicense)
 					return MissingSteamLicense;
-
-				if (blueprint.RequiresSharedSteamContent &&
-					(logResult == 0 || (logResult == null && process.ExitCode == 0)))
-				{
-					string[] missing = GetMissingSteamInstallFiles(server, blueprint);
-					if (missing.Length > 0)
-					{
-						logCallback?.Invoke(LocalizationManager.Get("RequiredFiles.Activity.Missing",
-							string.Join(", ", missing), Core.GetLaunchFileInstructions(blueprint)));
-						return MissingSharedContent;
-					}
-				}
-
-				if (logResult == 0)
-				{
-					logCallback?.Invoke(
-						LocalizationManager.Get("Installer.Activity.AuthenticatedDownloadComplete", blueprint.Game));
-					return 0;
-				}
 
 				if (logResult == 98)
 				{
@@ -553,22 +588,16 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 					return 98;
 				}
 
-				if (process.ExitCode != 0)
+				if (logResult == null && process.ExitCode != 0)
 					return process.ExitCode;
 
-				string installedExecutable = Path.Combine(
-					server.InstallPath,
-					blueprint.ExeName);
-				if (File.Exists(installedExecutable))
-				{
-					logCallback?.Invoke(
-						LocalizationManager.Get("Installer.Activity.ExecutablePresentWithoutCompletion"));
-					return 0;
-				}
-
-				logCallback?.Invoke(
-					LocalizationManager.Get("Installer.Activity.InstallationUnverified"));
-				return 98;
+				int verified = VerifySteamServer(server, blueprint, logCallback!);
+				if (verified != 0)
+					return verified;
+				logCallback?.Invoke(logResult == 0
+					? LocalizationManager.Get("Installer.Activity.AuthenticatedDownloadComplete", blueprint.Game)
+					: LocalizationManager.Get("Installer.Activity.ExecutablePresentWithoutCompletion"));
+				return 0;
 			}
 			catch (Exception ex)
 			{
@@ -655,125 +684,16 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 		{
 			string downloadUrl = "";
 			string fileName = "";
-			int requiredJava = 8;
-			string javaExeCmd = "java";
-			string javaExecutable = "java";
-			string minecraftLoader = MinecraftMetadataService.VanillaLoader;
-			string minecraftLoaderVersion = "Official";
-			string forgeArtifactVersion = "";
-			string neoForgeArtifactVersion = "";
-			string expectedDownloadSha1 = "";
-			MinecraftRuntimeArtifact? pluginArtifact = null;
-			MinecraftMetadataService.MinecraftVersionMetadata? minecraftMetadata = null;
-			bool isBedrock = MinecraftControlProfile.IsBedrock(server);
-
-			if (blueprint.Game.Equals("Minecraft", StringComparison.OrdinalIgnoreCase))
+			bool isTerraria = blueprint.DefinitionId == "terraria";
+			if (isTerraria)
 			{
 				try
 				{
-					if (MinecraftControlProfile.IsBedrock(server))
-					{
-						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.QueryingBedrock"));
-						MinecraftMetadataService.BedrockServerMetadata bedrockMetadata =
-							await MinecraftMetadataService.GetBedrockServerMetadataAsync();
-						server.MinecraftEdition = MinecraftControlProfile.BedrockEdition;
-						server.GameVersion = bedrockMetadata.Version;
-						server.MinecraftLoader = MinecraftMetadataService.VanillaLoader;
-						server.MinecraftLoaderVersion = "Official";
-						server.RequiredJavaVersion = 0;
-						downloadUrl = bedrockMetadata.DownloadUri.AbsoluteUri;
-						fileName = $"bedrock-server-{bedrockMetadata.Version}.zip";
-						logCallback?.Invoke(
-							LocalizationManager.Get("Installer.Activity.ResolvedBedrock", bedrockMetadata.Version));
-					}
-					else
-					{
-						minecraftLoader = MinecraftMetadataService.NormalizeLoader(server.MinecraftLoader);
-						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.QueryingMinecraftJava", minecraftLoader));
-					minecraftMetadata = await MinecraftMetadataService.GetVersionMetadataAsync(server.GameVersion);
-					server.MinecraftEdition = MinecraftControlProfile.JavaEdition;
-					server.GameVersion = minecraftMetadata.Version;
-					requiredJava = minecraftMetadata.JavaMajorVersion;
-					server.RequiredJavaVersion = requiredJava;
-					server.MinecraftLoader = minecraftLoader;
-
-					minecraftLoaderVersion = await MinecraftMetadataService.ResolveLoaderVersionAsync(
-						minecraftLoader,
-						server.GameVersion,
-						server.MinecraftLoaderVersion);
-					server.MinecraftLoaderVersion = minecraftLoaderVersion;
-
-					if (MinecraftPluginRuntime.IsPluginRuntime(minecraftLoader))
-					{
-						pluginArtifact = await MinecraftPluginRuntime.GetArtifactAsync(minecraftLoader, server.GameVersion, minecraftLoaderVersion);
-						downloadUrl = pluginArtifact.Url.AbsoluteUri;
-						fileName = "server.jar";
-					}
-					else if (minecraftLoader == MinecraftMetadataService.FabricLoader)
-					{
-						downloadUrl = (await MinecraftMetadataService.GetFabricServerJarUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion)).AbsoluteUri;
-						fileName = "server.jar";
-					}
-					else if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
-					{
-						Uri forgeInstallerUri = await MinecraftMetadataService.GetForgeInstallerUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion);
-						downloadUrl = forgeInstallerUri.AbsoluteUri;
-						forgeArtifactVersion = Uri.UnescapeDataString(
-							forgeInstallerUri.Segments[^2].TrimEnd('/'));
-						fileName = "forge-installer.jar";
-						try
-						{
-							expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
-								.Trim()
-								.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
-						}
-						catch (Exception suppressedException)
-						{
-							ApplicationLogService.WriteSuppressedException(suppressedException);
-							logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeChecksumUnavailable"));
-						}
-					}
-					else if (minecraftLoader == MinecraftMetadataService.NeoForgeLoader)
-					{
-						Uri neoForgeInstallerUri = await MinecraftMetadataService.GetNeoForgeInstallerUriAsync(
-							server.GameVersion,
-							minecraftLoaderVersion);
-						downloadUrl = neoForgeInstallerUri.AbsoluteUri;
-						neoForgeArtifactVersion = Uri.UnescapeDataString(
-							neoForgeInstallerUri.Segments[^2].TrimEnd('/'));
-						fileName = "neoforge-installer.jar";
-						try
-						{
-							expectedDownloadSha1 = (await _httpClient.GetStringAsync(downloadUrl + ".sha1"))
-								.Trim()
-								.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries)[0];
-						}
-						catch (Exception suppressedException)
-						{
-							ApplicationLogService.WriteSuppressedException(suppressedException);
-							logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeChecksumUnavailable"));
-						}
-					}
-					else
-					{
-						downloadUrl = minecraftMetadata.ServerDownloadUrl;
-						expectedDownloadSha1 = minecraftMetadata.ServerSha1;
-						fileName = "server.jar";
-					}
-
-					logCallback?.Invoke(
-						LocalizationManager.Get(
-							"Installer.Activity.ResolvedMinecraftJava",
-							server.GameVersion,
-							minecraftLoader,
-							minecraftLoaderVersion,
-							requiredJava));
-
-					}
+					if (blueprint.DownloadUrl != TerrariaServerPackage.IndexUrl || blueprint.ExeName != "TerrariaServer.exe")
+						throw new InvalidDataException(LocalizationManager.Get("Validator.GameFilesMissing"));
+					string index = await TerrariaServerPackage.Client.GetStringAsync(TerrariaServerPackage.IndexUrl);
+					downloadUrl = TerrariaServerPackage.ResolveArchive(index);
+					fileName = Path.GetFileName(new Uri(downloadUrl).AbsolutePath);
 				}
 				catch (Exception ex)
 				{
@@ -786,11 +706,6 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				downloadUrl = blueprint.DownloadUrl;
 				fileName = Path.GetFileName(new Uri(downloadUrl).AbsolutePath);
 				if (string.IsNullOrWhiteSpace(fileName)) fileName = "server_files.zip";
-
-				if (blueprint.Game.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase))
-				{
-					requiredJava = 21;
-				}
 			}
 			else
 			{
@@ -807,72 +722,19 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				fullFilePath = Path.Combine(server.InstallPath, fileName);
 				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.DownloadStarting", fileName));
 
-				using (HttpRequestMessage request = new(HttpMethod.Get, downloadUrl))
+				if (isTerraria)
 				{
-					request.Version = new Version(1, 1);
-					using HttpResponseMessage response = await _httpClient.SendAsync(
-						request,
-						HttpCompletionOption.ResponseHeadersRead);
-					response.EnsureSuccessStatusCode();
-					long? totalBytes = response.Content.Headers.ContentLength;
-
-					await using Stream contentStream = await response.Content.ReadAsStreamAsync();
-					await using FileStream fileStream = new(
-						fullFilePath,
-						FileMode.Create,
-						FileAccess.Write,
-						FileShare.None);
-					byte[] buffer = new byte[8192];
-					long totalRead = 0;
-					int bytesRead;
-					int lastReportedPercent = -1;
-
-					while ((bytesRead = await contentStream.ReadAsync(buffer, 0, buffer.Length)) > 0)
-					{
-						await fileStream.WriteAsync(buffer, 0, bytesRead);
-						totalRead += bytesRead;
-
-						if (totalBytes.HasValue)
-						{
-							int percent = (int)((double)totalRead / totalBytes.Value * 100);
-							if (percent > lastReportedPercent)
-							{
-								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.Downloading", fileName, percent));
-								lastReportedPercent = percent;
-							}
-						}
-					}
+					await using var archive = new FileStream(Path.Combine(Path.GetTempPath(), Path.GetRandomFileName()), FileMode.CreateNew,
+						FileAccess.ReadWrite, FileShare.None, 81920, FileOptions.DeleteOnClose);
+					await ServerPackageDownload.CopyAsync(TerrariaServerPackage.Client, downloadUrl, archive, fileName, logCallback!, TerrariaServerPackage.MaxArchiveSize);
+					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.Extracting", fileName));
+					archive.Position = 0;
+					TerrariaServerPackage.ExtractWindows(archive, fileName, server.InstallPath);
+					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ExtractionComplete"));
+					return 0;
 				}
-
-				if (minecraftMetadata != null &&
-					minecraftLoader == MinecraftMetadataService.VanillaLoader &&
-					minecraftMetadata.ServerSize > 0 &&
-					new FileInfo(fullFilePath).Length != minecraftMetadata.ServerSize)
-				{
-					File.Delete(fullFilePath);
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.MinecraftSizeMismatch"));
-					return -1;
-				}
-
-				if (pluginArtifact != null)
-				{
-					using FileStream artifactStream = File.OpenRead(fullFilePath);
-					using IncrementalHash hasher = IncrementalHash.CreateHash(pluginArtifact.Algorithm);
-					byte[] hashBuffer = new byte[81920];
-					int hashRead;
-					while ((hashRead = artifactStream.Read(hashBuffer)) > 0) hasher.AppendData(hashBuffer, 0, hashRead);
-					if (!Convert.ToHexString(hasher.GetHashAndReset()).Equals(pluginArtifact.Hash, StringComparison.OrdinalIgnoreCase))
-						throw new InvalidDataException(LocalizationManager.Get("Installer.Activity.ChecksumFailed"));
-				}
-
-				if (!string.IsNullOrWhiteSpace(expectedDownloadSha1) &&
-					!VerifyFileSha1(fullFilePath, expectedDownloadSha1))
-				{
-					File.Delete(fullFilePath);
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ChecksumFailed"));
-					return -1;
-				}
-
+				await using (var output = new FileStream(fullFilePath, FileMode.Create, FileAccess.Write, FileShare.None))
+					await ServerPackageDownload.CopyAsync(_httpClient, downloadUrl, output, fileName, logCallback!);
 				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.DownloadComplete", fullFilePath));
 			}
 			catch (Exception ex)
@@ -887,11 +749,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				{
 					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.Extracting", fileName));
 
-					if (isBedrock)
-						ExtractBedrockArchive(fullFilePath, server.InstallPath);
-					else
-						System.IO.Compression.ZipFile.ExtractToDirectory(fullFilePath, server.InstallPath, overwriteFiles: true);
-
+					System.IO.Compression.ZipFile.ExtractToDirectory(fullFilePath, server.InstallPath, overwriteFiles: true);
 					File.Delete(fullFilePath);
 					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ExtractionComplete"));
 				}
@@ -902,422 +760,8 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				return -1;
 			}
 
-			try
-			{
-				if (isBedrock &&
-					!File.Exists(Path.Combine(
-						server.InstallPath,
-						MinecraftControlProfile.BedrockExecutableName)))
-				{
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.BedrockExecutableMissing"));
-					return -1;
-				}
-
-				if (blueprint.Game.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase) && !isBedrock)
-				{
-					string runtimeFolder = Path.Combine(Core.RuntimesPath, $"Java{requiredJava}");
-
-					string[] existingExecutables = Directory.Exists(runtimeFolder)
-						? Directory.GetFiles(runtimeFolder, "java.exe", SearchOption.AllDirectories)
-						: Array.Empty<string>();
-
-					if (existingExecutables.Length > 0)
-					{
-						javaExecutable = existingExecutables[0];
-						javaExeCmd = QuoteCommandArgument(javaExecutable);
-						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.UsingCachedJava", requiredJava));
-					}
-					else
-					{
-						int systemJava = Core.GetSystemJavaVersion();
-
-						if (systemJava < requiredJava)
-						{
-							string javaStatus = systemJava == 0
-								? LocalizationManager.Get("Installer.JavaStatus.None")
-								: LocalizationManager.Get("Installer.JavaStatus.Version", systemJava);
-
-							System.Windows.Forms.DialogResult result = System.Windows.Forms.DialogResult.No;
-
-							if (ApplicationUiService.IsAvailable)
-							{
-								result = ApplicationUiService.Invoke(() =>
-									LocalizedMessageBox.Show(
-										ApplicationUiService.DialogOwner,
-										LocalizationManager.Get(
-											"Installer.JavaMismatch.Body",
-											requiredJava,
-											javaStatus),
-										LocalizationManager.Get(
-											"Installer.JavaMismatch.Title"),
-										System.Windows.Forms.MessageBoxButtons.YesNo,
-										System.Windows.Forms.MessageBoxIcon.Question));
-							}
-
-							if (result == System.Windows.Forms.DialogResult.Yes)
-							{
-								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.DownloadingJava", requiredJava));
-
-								string jreUrl = $"https://api.adoptium.net/v3/binary/latest/{requiredJava}/ga/windows/x64/jre/hotspot/normal/eclipse?project=jdk";
-								string zipPath = Path.Combine(Core.RuntimesPath, $"java{requiredJava}_temp.zip");
-								Directory.CreateDirectory(runtimeFolder);
-
-								using (HttpRequestMessage req = new HttpRequestMessage(HttpMethod.Get, jreUrl))
-								{
-									req.Version = new Version(1, 1);
-									using (HttpResponseMessage resp = await _httpClient.SendAsync(req, HttpCompletionOption.ResponseHeadersRead))
-									{
-										resp.EnsureSuccessStatusCode();
-										using (Stream cStream = await resp.Content.ReadAsStreamAsync())
-										using (FileStream fStream = new FileStream(zipPath, FileMode.Create, FileAccess.Write, FileShare.None))
-										{
-											await cStream.CopyToAsync(fStream);
-										}
-									}
-								}
-
-								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ExtractingJava"));
-								System.IO.Compression.ZipFile.ExtractToDirectory(zipPath, runtimeFolder, overwriteFiles: true);
-								File.Delete(zipPath);
-
-								string[] newlyExtracted = Directory.GetFiles(runtimeFolder, "java.exe", SearchOption.AllDirectories);
-								if (newlyExtracted.Length > 0)
-								{
-									javaExecutable = newlyExtracted[0];
-									javaExeCmd = QuoteCommandArgument(javaExecutable);
-									logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.JavaInstalled"));
-								}
-							}
-							else
-							{
-								logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.JavaSkipped"));
-							}
-						}
-					}
-
-					if (minecraftLoader == MinecraftMetadataService.ForgeLoader)
-					{
-						if (Core.GetSystemJavaVersion() < requiredJava &&
-							javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
-						{
-							logCallback?.Invoke(
-								LocalizationManager.Get("Installer.Activity.ForgeJavaRequired", requiredJava));
-							return -1;
-						}
-
-						int forgeResult = await InstallForgeServerAsync(
-							server,
-							javaExecutable,
-							fullFilePath,
-							forgeArtifactVersion,
-							logCallback!);
-						if (forgeResult != 0)
-							return forgeResult;
-					}
-					else if (minecraftLoader == MinecraftMetadataService.NeoForgeLoader)
-					{
-						if (Core.GetSystemJavaVersion() < requiredJava &&
-							javaExecutable.Equals("java", StringComparison.OrdinalIgnoreCase))
-						{
-							logCallback?.Invoke(
-								LocalizationManager.Get("Installer.Activity.NeoForgeJavaRequired", requiredJava));
-							return -1;
-						}
-
-						int neoForgeResult = await InstallNeoForgeServerAsync(
-							server,
-							javaExecutable,
-							fullFilePath,
-							neoForgeArtifactVersion,
-							logCallback!);
-						if (neoForgeResult != 0)
-							return neoForgeResult;
-					}
-
-					if (MinecraftPluginRuntime.IsPluginRuntime(minecraftLoader))
-					{
-						Directory.CreateDirectory(Path.Combine(server.InstallPath, "plugins"));
-					}
-					else if (minecraftLoader != MinecraftMetadataService.VanillaLoader)
-					{
-						Directory.CreateDirectory(Path.Combine(server.InstallPath, "mods"));
-						logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ModsFolderReady"));
-					}
-
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.GeneratingLauncher", minecraftLoader));
-					string batPath = Path.Combine(server.InstallPath, "Start.bat");
-
-					string launchCommand = minecraftLoader switch
-					{
-						MinecraftMetadataService.ForgeLoader =>
-							BuildForgeLaunchCommand(server, javaExeCmd, forgeArtifactVersion),
-						MinecraftMetadataService.NeoForgeLoader =>
-							BuildNeoForgeLaunchCommand(server, javaExeCmd, neoForgeArtifactVersion),
-						_ => $"{javaExeCmd} %*"
-					};
-					File.WriteAllText(
-						batPath,
-						$"@echo off\r\n{launchCommand}\r\nexit /b %errorlevel%\r\n");
-				}
-			}
-			catch (Exception ex)
-			{
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.PostInstallFailed", ex.Message));
-				if (blueprint.Game.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase))
-					return -1;
-			}
-
-			if (blueprint.Game.Equals("Minecraft", StringComparison.OrdinalIgnoreCase))
-				Synix_Control_Panel.SynixEngine.Minecraft.MinecraftRuntimeUpdater.WriteInstalled(server);
 			Core.Instance.UpdateGridStatus();
 			return 0;
-		}
-
-		private static void ExtractBedrockArchive(string archivePath, string installPath)
-		{
-			Dictionary<string, byte[]> protectedFiles = new(StringComparer.OrdinalIgnoreCase);
-			foreach (string relativePath in new[]
-			{
-				"server.properties",
-				"allowlist.json",
-				"permissions.json"
-			})
-			{
-				string fullPath = Path.Combine(installPath, relativePath);
-				if (File.Exists(fullPath))
-					protectedFiles[relativePath] = File.ReadAllBytes(fullPath);
-			}
-
-			System.IO.Compression.ZipFile.ExtractToDirectory(
-				archivePath,
-				installPath,
-				overwriteFiles: true);
-			foreach ((string relativePath, byte[] content) in protectedFiles)
-				File.WriteAllBytes(Path.Combine(installPath, relativePath), content);
-		}
-
-		private static async Task<int> InstallForgeServerAsync(
-			GameServer server,
-			string javaExecutable,
-			string installerPath,
-			string forgeArtifactVersion,
-			Action<string> logCallback)
-		{
-			if (!File.Exists(installerPath))
-			{
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeInstallerMissing"));
-				return -1;
-			}
-
-			logCallback?.Invoke(
-				LocalizationManager.Get("Installer.Activity.InstallingForge", server.MinecraftLoaderVersion, server.GameVersion));
-			ProcessStartInfo startInfo = new()
-			{
-				FileName = javaExecutable,
-				WorkingDirectory = server.InstallPath,
-				UseShellExecute = false,
-				CreateNoWindow = true,
-				RedirectStandardOutput = true,
-				RedirectStandardError = true
-			};
-			startInfo.ArgumentList.Add("-jar");
-			startInfo.ArgumentList.Add(installerPath);
-			startInfo.ArgumentList.Add("--installServer");
-
-			try
-			{
-				using Process installer = new() { StartInfo = startInfo };
-				if (!installer.Start())
-					throw new InvalidOperationException(LocalizationManager.Get("Installer.Error.ForgeStart"));
-
-				Task<string> outputTask = installer.StandardOutput.ReadToEndAsync();
-				Task<string> errorTask = installer.StandardError.ReadToEndAsync();
-				using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(10));
-				try
-				{
-					await installer.WaitForExitAsync(timeout.Token);
-				}
-				catch (OperationCanceledException)
-				{
-					try { installer.Kill(entireProcessTree: true); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-					throw new TimeoutException(LocalizationManager.Get("Installer.Error.ForgeTimeout"));
-				}
-
-				string output = await outputTask;
-				string errors = await errorTask;
-				LogProcessOutput(output, "FORGE", logCallback!);
-				LogProcessOutput(errors, "FORGE", logCallback!);
-
-				if (installer.ExitCode != 0)
-				{
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeExitCode", installer.ExitCode));
-					return installer.ExitCode;
-				}
-
-				_ = BuildForgeLaunchCommand(server, QuoteCommandArgument(javaExecutable), forgeArtifactVersion);
-				try { File.Delete(installerPath); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeInstalled"));
-				return 0;
-			}
-			catch (Exception ex)
-			{
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.ForgeFailed", ex.Message));
-				return -1;
-			}
-		}
-
-		private static async Task<int> InstallNeoForgeServerAsync(
-			GameServer server,
-			string javaExecutable,
-			string installerPath,
-			string neoForgeArtifactVersion,
-			Action<string> logCallback)
-		{
-			if (!File.Exists(installerPath))
-			{
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeInstallerMissing"));
-				return -1;
-			}
-
-			logCallback?.Invoke(
-				LocalizationManager.Get("Installer.Activity.InstallingNeoForge", server.MinecraftLoaderVersion, server.GameVersion));
-			ProcessStartInfo startInfo = new()
-			{
-				FileName = javaExecutable,
-				WorkingDirectory = server.InstallPath,
-				UseShellExecute = false,
-				CreateNoWindow = true,
-				RedirectStandardOutput = true,
-				RedirectStandardError = true
-			};
-			startInfo.ArgumentList.Add("-jar");
-			startInfo.ArgumentList.Add(installerPath);
-			startInfo.ArgumentList.Add("--installServer");
-
-			try
-			{
-				using Process installer = new() { StartInfo = startInfo };
-				if (!installer.Start())
-					throw new InvalidOperationException(LocalizationManager.Get("Installer.Error.NeoForgeStart"));
-
-				Task<string> outputTask = installer.StandardOutput.ReadToEndAsync();
-				Task<string> errorTask = installer.StandardError.ReadToEndAsync();
-				using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(10));
-				try
-				{
-					await installer.WaitForExitAsync(timeout.Token);
-				}
-				catch (OperationCanceledException)
-				{
-					try { installer.Kill(entireProcessTree: true); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-					throw new TimeoutException(LocalizationManager.Get("Installer.Error.NeoForgeTimeout"));
-				}
-
-				LogProcessOutput(await outputTask, "NEOFORGE", logCallback!);
-				LogProcessOutput(await errorTask, "NEOFORGE", logCallback!);
-				if (installer.ExitCode != 0)
-				{
-					logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeExitCode", installer.ExitCode));
-					return installer.ExitCode;
-				}
-
-				_ = BuildNeoForgeLaunchCommand(
-					server,
-					QuoteCommandArgument(javaExecutable),
-					neoForgeArtifactVersion);
-				try { File.Delete(installerPath); } catch (Exception suppressedException) { Synix_Control_Panel.SynixEngine.ApplicationLogService.WriteSuppressedException(suppressedException); }
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeInstalled"));
-				return 0;
-			}
-			catch (Exception ex)
-			{
-				logCallback?.Invoke(LocalizationManager.Get("Installer.Activity.NeoForgeFailed", ex.Message));
-				return -1;
-			}
-		}
-
-		private static string BuildNeoForgeLaunchCommand(
-			GameServer server,
-			string javaExeCmd,
-			string neoForgeArtifactVersion)
-		{
-			string argsPath = Path.Combine(
-				server.InstallPath,
-				"libraries",
-				"net",
-				"neoforged",
-				"neoforge",
-				neoForgeArtifactVersion,
-				"win_args.txt");
-			if (!File.Exists(argsPath))
-			{
-				throw new FileNotFoundException(
-					LocalizationManager.Get("Installer.Error.NeoForgeArgumentsMissing"),
-					argsPath);
-			}
-
-			string relativeArgsPath = Path.GetRelativePath(server.InstallPath, argsPath);
-			return $"{javaExeCmd} %* @\"{relativeArgsPath}\" nogui";
-		}
-
-		private static string BuildForgeLaunchCommand(
-			GameServer server,
-			string javaExeCmd,
-			string forgeArtifactVersion)
-		{
-			string modernArgsPath = Path.Combine(
-				server.InstallPath,
-				"libraries",
-				"net",
-				"minecraftforge",
-				"forge",
-				forgeArtifactVersion,
-				"win_args.txt");
-
-			if (File.Exists(modernArgsPath))
-			{
-				string relativeArgsPath = Path.GetRelativePath(server.InstallPath, modernArgsPath);
-				return $"{javaExeCmd} %* @\"{relativeArgsPath}\" nogui";
-			}
-
-			string? legacyJar = Directory
-				.EnumerateFiles(server.InstallPath, "forge-*.jar", SearchOption.TopDirectoryOnly)
-				.Where(path => !path.EndsWith("-installer.jar", StringComparison.OrdinalIgnoreCase))
-				.OrderByDescending(path => Path.GetFileName(path).Contains(
-					forgeArtifactVersion,
-					StringComparison.OrdinalIgnoreCase))
-				.FirstOrDefault();
-
-			if (legacyJar != null)
-				return $"{javaExeCmd} %* -jar {QuoteCommandArgument(Path.GetFileName(legacyJar))} nogui";
-
-			throw new InvalidOperationException(
-				LocalizationManager.Get("Installer.Error.ForgeLauncherMissing"));
-		}
-
-		private static void LogProcessOutput(
-			string output,
-			string source,
-			Action<string> logCallback)
-		{
-			foreach (string rawLine in output.Split(['\r', '\n'], StringSplitOptions.RemoveEmptyEntries))
-			{
-				string line = rawLine.Trim();
-				if (line.Length > 0)
-					logCallback?.Invoke($"[{source}] {line}");
-			}
-		}
-
-		private static string QuoteCommandArgument(string value)
-		{
-			return $"\"{value.Replace("\"", "\"\"")}\"";
-		}
-
-		private static bool VerifyFileSha1(string filePath, string expectedSha1)
-		{
-			using FileStream stream = File.OpenRead(filePath);
-			string actualSha1 = Convert.ToHexString(SHA1.HashData(stream));
-			return actualSha1.Equals(expectedSha1.Trim(), StringComparison.OrdinalIgnoreCase);
 		}
 
 		private static async Task PumpStreamAsync(StreamReader reader, Action<string> queueLine)
@@ -1381,6 +825,7 @@ namespace Synix_Control_Panel.SynixApp.SteamCMDHandler
 				MissingSteamLicense when game != null => LocalizationManager.Get(
 					"Installer.SteamError.NoSubscription", game.Game, game.AppID),
 				MissingSharedContent when game != null => Core.GetLaunchFileInstructions(game),
+				MissingServerProgram => LocalizationManager.Get("Validator.GameFilesMissing"),
 				96 => LocalizationManager.Get("Installer.SteamError.AuthorizationFailed"),
 				97 => LocalizationManager.Get("Installer.SteamError.AccountRequired"),
 				98 => LocalizationManager.Get("Installer.SteamError.LoginFailed"),

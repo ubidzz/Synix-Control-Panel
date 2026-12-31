@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Design;
 using Synix_Control_Panel.SynixApp.FileFolderHandler;
 using Synix_Control_Panel.SynixApp.MonitoringHandler;
@@ -24,6 +16,7 @@ using static Synix_Control_Panel.SynixEngine.Core;
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.UI.Hologram;
+using Synix_Control_Panel.SynixApp.UI.Firewall;
 
 namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 {
@@ -72,6 +65,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 			FileHandler.LoadServers();
 			Shown += (_, _) => RemoteManagerService.Resume();
+			Shown += InitializeFirewallMode;
 			AddGuidanceMenuItems();
 			PopulateStatusFilters();
 			LocalizationManager.LanguageChanged += InterfaceLanguageChanged;
@@ -101,7 +95,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.ApplyDashboardTheme(dataGridView1);
 			InitializeActivityHistory();
 			foreach (Button button in new Button[] { btnHelp, btnSettings, btnGithub, btnDiscord, btnMinimize, btnClose,
-				btnAddServer, btnReadiness, btnServerOptions, btnConfigure, btnStart, btnRestart, btnStop, btnDownloadUpdate })
+				btnMinecraft, btnAddServer, btnReadiness, btnServerOptions, btnConfigure, btnStart, btnRestart, btnStop, btnDownloadUpdate })
 				button.TabStop = true;
 			UpdateDashboardAccessibleNames();
 			GridStyler.EnableServerDetailsInteraction(dataGridView1);
@@ -112,7 +106,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.StyleIconButton(btnSettings, Properties.Resources.gear_icon, Color.FromArgb(200, 200, 200));
 			GridStyler.StyleIconButton(btnHelp, Properties.Resources.help, Color.FromArgb(200, 200, 200));
 			InitializeBusyStatusAnimation();
-			InitializeHologramMode();
+			RefreshHologramMode();
 			ApplyServerFilter();
 
 			IntPtr roundedRegionHandle = CreateRoundRectRgn(0, 0, Width, Height, 15, 15);
@@ -131,6 +125,10 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 		private void MainGUI_Disposed(object? sender, EventArgs eventArgs)
 		{
+			FirewallPluginLoader.InstallationChanged -= RefreshFirewallMode;
+			_firewallChecks.Cancel();
+			_firewallChecks.Dispose();
+			DisposeFirewallMode();
 			DisposeHologramMode();
 			LocalizationManager.LanguageChanged -= InterfaceLanguageChanged;
 			ApplicationUiService.LogRequested -= ApplicationLogRequested;
@@ -186,7 +184,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 				GameServer? server = GetSelectedServer();
 				if (server == null || !ModSystemCatalog.CanOpenManager(server))
 					return;
-				using ModPluginManager dialog = new(server);
+				using Form dialog = CreateAddOnManager(server);
 				dialog.ShowDialog(this);
 			};
 
@@ -213,8 +211,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 				GameServer? server = GetSelectedServer();
 				if (server == null || !GameDatabase.IsMinecraft(server.Game))
 					return;
-				using MinecraftControlCenter dialog = new(server);
-				dialog.ShowDialog(this);
+				OpenMinecraft(server);
 			};
 
 			_connectionInformationMenuItem = new ToolStripMenuItem(
@@ -589,7 +586,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			rtbLog.SelectionLength = 0;
 			rtbLog.SelectionColor = ResolveLogColor(textColor);
 
-			if (rtbLog.Lines.Length > 500)
+			if (rtbLog.GetLineFromCharIndex(rtbLog.TextLength) >= 500)
 			{
 				rtbLog.ReadOnly = false;
 				rtbLog.Select(0, rtbLog.GetFirstCharIndexFromLine(100));
@@ -601,7 +598,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			rtbLog.SelectionFont = isBold ? boldFont : regularFont;
 			rtbLog.AppendText(
 				timeStamp + displayedMessage + Environment.NewLine);
-			rtbLog.SelectionStart = rtbLog.Text.Length;
+			rtbLog.SelectionStart = rtbLog.TextLength;
 			rtbLog.ScrollToCaret();
 		}
 
@@ -789,7 +786,13 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 
 			if (btnReadiness != null) btnReadiness.Enabled = hasSelection;
 			if (btnServerOptions != null) btnServerOptions.Enabled = hasSelection;
-			if (btnConfigure != null) btnConfigure.Enabled = hasSelection;
+			if (btnConfigure != null)
+			{
+				btnConfigure.Enabled = hasSelection;
+				string title = server != null && GameDatabase.IsMinecraft(server.Game)
+					? MinecraftAddOnText.Get("OpenPanel") : LocalizationManager.Get("Text.6DEFAFA2CAA653041739");
+				if (btnConfigure.Text != title) LocalizationManager.SetDataText(btnConfigure, title);
+			}
 			if (btnStart != null) btnStart.Enabled = hasSelection;
 			if (btnRestart != null) btnRestart.Enabled = hasSelection;
 			if (btnStop != null) btnStop.Enabled = hasSelection;
@@ -1003,6 +1006,19 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			return selectedServer;
 		}
 
+		private void btnMinecraft_Click(object? sender, EventArgs e)
+		{
+			if (isInitializing) return;
+			var selected = dataGridView1.CurrentRow?.DataBoundItem as GameServer;
+			OpenMinecraft(selected != null && GameDatabase.IsMinecraft(selected.Game) ? selected : null);
+		}
+
+		private void OpenMinecraft(GameServer? server)
+		{
+			using MinecraftControlPanel panel = new(server);
+			panel.ShowDialog(this);
+		}
+
 		private async void btnAddServer_Click(object sender, EventArgs e)
 		{
 			if (isInitializing)
@@ -1033,6 +1049,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			if (isInitializing) return;
 			GameServer? selectedServer = GetSelectedServer();
 			if (selectedServer == null) return;
+			if (GameDatabase.IsMinecraft(selectedServer.Game))
+			{
+				OpenMinecraft(selectedServer);
+				return;
+			}
 			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "EditConfig"))
 			{
 				AppendLog(lockMsg, Color.Orange);
@@ -1316,6 +1337,10 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			}
 		}
 
+		internal static Form CreateAddOnManager(GameServer server) => GameDatabase.IsMinecraft(server.Game)
+			? new MinecraftControlPanel(server, openLibrary: true)
+			: new ModPluginManager(server);
+
 		internal static void UpdateModPluginManagerMenuItem(ToolStripMenuItem item, GameServer? server)
 		{
 			bool supported = ModSystemCatalog.CanOpenManager(server);
@@ -1439,6 +1464,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			versionTimer.Interval = 20 * 60 * 1000;
 			versionTimer.Tick += async (sender, e) =>
 			{
+				CheckFirewallUpdates();
 				await VersionCheck();
 			};
 
@@ -1462,9 +1488,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			try
 			{
 				using CancellationTokenSource timeout = new(TimeSpan.FromSeconds(25));
-				_updateCheckResult = await Core.CheckForUpdatesAsync(
-					currentVersion,
-					timeout.Token);
+				_updateCheckResult = await Task.Run(() =>
+					Core.CheckForUpdatesAsync(currentVersion, timeout.Token), timeout.Token);
+				if (IsDisposed || Disposing) return;
 
 				if (_updateCheckResult.UpdateAvailable)
 				{
@@ -1498,6 +1524,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			}
 			catch (Exception exception)
 			{
+				if (IsDisposed || Disposing) return;
 				_updateCheckResult = null;
 				LocalizationManager.BindText(
 					lblUpdateStatus,
@@ -1547,6 +1574,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			{
 				Progress<SynixUpdateDownloadProgress> progress = new(download =>
 				{
+					if (IsDisposed || Disposing || _updateShutdownRequested) return;
 					LocalizationManager.BindText(
 						lblUpdateStatus,
 						"Dashboard.Update.Downloading",
@@ -1554,9 +1582,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 					btnDownloadUpdate.Text = $"{download.Percent}%";
 				});
 
-				SynixPreparedUpdate prepared = await Core.PrepareUpdateAsync(
-					_updateCheckResult,
-					progress);
+				// Keep payload verification, disk flushes and the updater copy off
+				// the message loop. Progress<T> posts back to the dashboard.
+				var update = _updateCheckResult;
+				SynixPreparedUpdate prepared = await Task.Run(() =>
+					Core.PrepareUpdateAsync(update, progress));
 
 				LocalizedMessageBox.Show(
 					this,
@@ -1568,8 +1598,8 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 					MessageBoxIcon.Information);
 
 				await FileHandler.FlushLogsAsync();
+				await Task.Run(() => Core.LaunchPreparedUpdate(prepared));
 				BackgroundServiceManager.SuppressStartForCurrentProcess();
-				Core.LaunchPreparedUpdate(prepared);
 				_updateShutdownRequested = true;
 				Core.Instance.isDownloadActive = false;
 				Application.Exit();
@@ -1719,6 +1749,11 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			using (AppSettings SynixSettings = new AppSettings())
 			{
 				SynixSettings.ShowDialog(this);
+			}
+			if (!IsDisposed && !Disposing)
+			{
+				RefreshHologramMode();
+				RefreshFirewallMode();
 			}
 		}
 

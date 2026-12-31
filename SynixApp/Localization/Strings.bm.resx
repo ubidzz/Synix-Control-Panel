@@ -11256,7 +11256,7 @@ Fɛɛrɛ min bɛ wele ko {5}</value>
     <value>I bɛ diɲɛ sugandi min na, i ka o ta fan dɔ la wa? Bi diɲɛ bɛ to diski kan. Diɲɛ kelen dɔrɔn de sugandi min bɛnnen don nin baarada in ka sɛbɛn, a bayɛlɛmani, ani a cogoyaw la.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Aw bɛ nin baara kɛli kɛ ka baara kɛ ni a ye wa? Modrinth pakɛti bɛ se ka sɛbɛn ɲɛfuraw bila ka bɔ HTTPS sɛbɛn ɲɛsiraw la. Mods ni game scriptw bɛ code bila game server kɔnɔ. A labɛncogo, hashing, bɛnbaliya, ani banakisɛfagalan lajɛ minnu bɛ yen, olu tɛ sigida ɲuman ye. A' ye o yɛlɛmaniw bɛɛ lajɛ sani i ka u kɛ.</value>
+    <value>Aw bɛ nin baara kɛli kɛ ka baara kɛ ni a ye wa? Modrinth / CurseForge pakɛti bɛ se ka sɛbɛn ɲɛfuraw bila ka bɔ HTTPS sɛbɛn ɲɛsiraw la. Mods ni game scriptw bɛ code bila game server kɔnɔ. A labɛncogo, hashing, bɛnbaliya, ani banakisɛfagalan lajɛ minnu bɛ yen, olu tɛ sigida ɲuman ye. A' ye o yɛlɛmaniw bɛɛ lajɛ sani i ka u kɛ.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Sɛgɛsɛgɛli bɛ metadata kalan n'o tɛ mod code bila. Diɲɛ suguya minnu ka gɛlɛn, danfaraw, ani metadata dɔw lajɛlen / kɔrɔmanw ye, olu ka kan ka sɛgɛsɛgɛli kɛ u bolo. Nin sɛgɛsɛgɛli ninnu t'a jira k'a jɛyalen don ko malware tɛ yen wala a tɛ yen.</value>
@@ -11636,13 +11636,13 @@ ARK bɛ nin mod in ja bɔ {2} la ni aw ye a baara daminɛ. Synix t'i ka sɛbɛn 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads ani ɲɛtaga</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java bɛ rcon.password fɛ; Bedrock tɛ Java RCON laban yɔrɔ la. UTF-8 labɛnni dɛmɛ tɛ RCON client bɛɛ ka character handling ɲɛfɔ. A' ye a sèbènni ni a baarakɛla lajɛ ɲɔgɔn fɛ.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Aw bɛ fɛn bɛɛ mara ni filelist.xml ye ɲɔgɔn fɛ ani aw bɛ fɛn dɔw bila sen kan u ka baara kɛcogo la. Fɛɛrɛ min kofɔlen don ɲɛsin sɛbɛn ɲɛ B. ka siraw sɛgɛsɛgɛ.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>I bɛ baara kɛ ni gafe in ye k'i ka baaradaba fɔlɔ dilan. Synix bɛ baara kɛ n'o ye nin kɔmpiyɔri kan, o de la a to o k'a to mɔgɔw b'a ɲɛnajɛ. Aw man kan ka fɔlifɛn dɔ sɛbɛn walasa ka a labɛn ka ɲɛ.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>I bɛ baara kɛ ni gafe in ye k'i ka baaradaba fɔlɔ dilan. Synix bɛ baara kɛ n'o ye nin kɔmpiyɔri kan, o de la a to o k'a to mɔgɔw b'a ɲɛnajɛ. Aw man kan ka fɔlifɛn dɔ sɛbɛn walasa ka a labɛn ka ɲɛ.
 
-1. Aw bɛ Synix dayɛlɛ ani aw bɛ a to SteamCMD lafili sɛgɛsɛgɛli ka dafa.
-2. Aw bɛ Server fara a kan, o kɔ, aw bɛ baarada kura dilan. N'a sɔrɔ aw bɛ a ɲini ka kunnafoniw di u ma, aw bɛ a ɲini ka kunnafoniw di u ma.
-3. Jɛkulu la, i ka tɔgɔ kɛrɛnkɛrɛnnen dɔ sɛbɛn k'i ka game ɲɛnatɔmɔ. N'o tɛ, aw bɛ gafe ɲɛ lajɛ, game version wala loader.
+1. Synix → Sɛnɛkɛlaw ka tablɛti → Minecraft    •    Fɛɛrɛ wɛrɛw — Aw bɛ Synix dayɛlɛ ani aw bɛ a to SteamCMD lafili sɛgɛsɛgɛli ka dafa.
+2. Minecraft → New server / Import server    •    Fɛɛrɛ wɛrɛw — Aw bɛ Server fara a kan, o kɔ, aw bɛ baarada kura dilan. N'a sɔrɔ aw bɛ a ɲini ka kunnafoniw di u ma, aw bɛ a ɲini ka kunnafoniw di u ma.
+3. Minecraft → Server &amp; version (Sɔrɔdasi tɔgɔ, Aw bɛ sɛbɛn ɲɛ Sigi)    •    Fɛɛrɛ wɛrɛw — Jɛkulu la, i ka tɔgɔ kɛrɛnkɛrɛnnen dɔ sɛbɛn k'i ka game ɲɛnatɔmɔ. N'o tɛ, aw bɛ gafe ɲɛ lajɛ, game version wala loader.
 4. I bɛ fɛn minnu fɔ, i ka olu mara, n'i mago tɛ fɛn wɛrɛ la. Aw bɛ kunnafoniw sigi senfɛ yɔrɔ dɔw lajɛ ka kunnafoni minnu kofɔlen don, aw ye olu lajɛ duguma.
-5. Aw bɛ a sugandi ko aw bɛ "Server mara". O bɛ sɛbɛn dɔ fara a kan tablɛti la; o tɛ a jira ko ɲɔgɔndan in labɛnna ka ban.
+5. Minecraft → Review → Install server    •    Fɛɛrɛ wɛrɛw — Aw bɛ a sugandi ko aw bɛ "Server mara". O bɛ sɛbɛn dɔ fara a kan tablɛti la; o tɛ a jira ko ɲɔgɔndan in labɛnna ka ban.
 6. Aw bɛ o sɛbɛn ɲɛ sugandi ka Start sugandi. Aw bɛ a to a labɛnni ka dafa, ni aw bɛ a ɲini a fɛ Synix A bɛ jira.
 7. Aw bɛ kunnafonidi fɛn o fɛn labɛn k'a dafa, i n'a fɔ bɛnkan, ka sɛbɛnin kɛ, walima ka session dɔ dilan a ka kunnafonidigabaga kɔnɔ.
 8. I ka telefɔni walima telefɔni wɛrɛ fɛ, i bɛ se k'a lajɛ. Ni o ye baara kɛ, a' ye backup dilan sani aw ka modificationw fara u kan wala ka yɛlɛmanibaw kɛ.
@@ -11859,36 +11859,36 @@ N'i bɛ kunnafoni dɔw datugu wala i bɛ baara kɛ ni fɛɛrɛw ye, o tɛ jɔyɔ
 2. Aw bɛ baara kɛ ka saratiw sigi senfɛ walasa ka lɛtɛrɛw, tagamasiyɛnw ani kumalabanaw sugandi.
 
 3. Fɛɛrɛ min bɛ wele ko https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Aw bɛ Minecraft sɛbɛnni sugandi sani aw ka modw wala jɛmukanw sugandi. Java ni Bedrock ye server suguyaw ye; Bedrock tɛ Java bagabaga ye.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Sɛnɛkɛlaw ka tablɛti → Minecraft → Import server → Servɛr folda (Java → Start.bat, Bedrock → bedrock_server.exe). Aw bɛ Minecraft sɛbɛnni sugandi sani aw ka modw wala jɛmukanw sugandi. Java ni Bedrock ye server suguyaw ye; Bedrock tɛ Java bagabaga ye.
 
 K'i ka baara kɛyɔrɔ sigi
-1. A' ye Minecraft sɛbɛn dɔ dilan ka Java walima Bedrock sugandi.
-2. Java kama, aw bɛ Minecraft version, loader ani loader compatible version sugandibagaw fɛ.
-3. A' ye diɲɛ lajɛ, a' ye ɲɛnɛmaya kɛcogo ye, a' ye ɲɔgɔndankɛla dan na, a' ye hakili to a la, a' ye yɔrɔ dɔw lajɛ ani a' ye yɔrɔ dɔw lajɛ minnu siratigɛ la.
-4. Aw bɛ sɛbɛnni kɛ ka Synix bila.
-5. Aw bɛ aw ka bɛnbaliyaw kalan sani aw ka sɔn u ma.
-6. Aw bɛ kɔnɔni kɛ sani diɲɛ ka tila ka a bila, o kɔ, aw bɛ taa ni kunnafoni min ye, ani a bayɛlɛmani.
+1. New server → Java / Bedrock
+2. Server &amp; version → Sɔrɔdasi tɔgɔ, Aw bɛ sɛbɛn ɲɛ Sigi. Java kama, aw bɛ Minecraft version, loader ani loader compatible version sugandibagaw fɛ.
+3. World &amp; network → Karte / diɲɛ, Diɲɛ kisɛ, Ɲɛnamaya cogoya, Mɔgɔ minnu bɛ ɲɔgɔndan na, Jɛkuluw (Java → Serviseur RAM (GB), Query, RCON)
+4. Fɛɛrɛ min bayɛlɛmana — Automation (Kɔlɔsiliw, Aw bɛ a daminɛ kura) · Discord
+5. Review → Install server. Aw bɛ aw ka bɛnbaliyaw kalan sani aw ka sɔn u ma.
+6. A daminɛ. Aw bɛ kɔnɔni kɛ sani diɲɛ ka tila ka a bila, o kɔ, aw bɛ taa ni kunnafoni min ye, ani a bayɛlɛmani.
 7. I ka baara kɛcogo lajɛ sani i ka modw fara u kan.
 
 Java ani BEDROCK
-Java sugandiliw ye Vanilla, Fabric, Forge, NeoForge, Paper, ani Purpur yɔrɔ minnu na, olu bɛ sɔrɔ. Aw bɛ nin version in ta ani aw bɛ a sugandili fɛn dɔw dilan; Paper ni Purpur bɛ plugins kɛ, k'a sɔrɔ Fabric, Forge, ani NeoForge bɛ u ka modɔnw kɛ. Synix bɛ baara waati sugandili bila a ka baarakɛla la.
+Java → Server &amp; version → Dɔgɔndɔnna + Kɔnɔnajɛ. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. JAR ka metadataw ni a laadaliw lajɛ, ka fɛn wɛrɛw mara, walima ka baara kɛ ni baaradenw ye. I ka kan ka a kɛ i yɛrɛ la. Ɲiniɲini kɛcogo bɛ ladili di ani a tɛ dalilu di k'a jɛya ko code bɛ se ka baara kɛ walima ko mod bɛɛ bɛ se ka baara kɛ.
 
 Bedrock bɛ baara kɛ ni Bedrock Dedicated Server pakɛti ye ani a tɛ baara kɛ ni Java ye.
 
 I KA ƝƐNƆW LA
 Aw bɛ aw ka modw ɲini min na. A bɛ bɛn Minecraft waleya ma, a bɛ tali kɛ, a bɛ tali kɛ, ani a bɛ kanminɛli ɲini fɛn o fɛn.
 
-Fabric, Forge, NeoForge ani plugin-server pakɛtiw tɛ falenfalen ye. Mods walima plugins ka fɔlifɛn dilanni tɛ laadaladon wala serfɛri jɔyɔrɔ ɲini. Browse Catalog tɛ modpack wala dependency installation automatic ye.
+Fabric / Quilt, Forge, NeoForge ani plugin-server pakɛtiw tɛ falenfalen ye. Mods walima plugins ka fɔlifɛn dilanni tɛ laadaladon wala serfɛri jɔyɔrɔ ɲini. Browse Catalog tɛ modpack wala dependency installation automatic ye.
 
 FASOKAN
-Configure bɛ server.properties ni sɛbɛnni kɛrɛnkɛrɛnnen taabolow mara. Java fana bɛ Spectator cogoya di. Fɛɛrɛsiraw ni fɔlenw bɛ Minecraft kɔnɔna cogo kelen na.
+Sɛnɛkɛyɔrɔ labɛn → Dɔnkilila (Java / Bedrock). Java fana bɛ Spectator cogoya di. Fɛɛrɛsiraw ni fɔlenw bɛ Minecraft kɔnɔna cogo kelen na.
 
-K'i to Server Options kan, i ka Minecraft fanga sigi yɔrɔ dayɛlɛ. A ka siginiden labɛncogo ɲɛɛ bɛ kunnafonidɔnni kɛlenw kofɔ. Edit File bɛ sɛbɛn ɲɛsɛbɛn di; Structured Editor bɛ fɛn min na sisan, o ye sɛbɛnnikɛla ye min b'a dɔn cogo min na. U fila bɛɛ bɛ yɛlɛmaniw mara k'a sɔrɔ u ye baara bila. server.properties nafa dɔnnenw i n'a fɔ jɔyɔrɔw, ɲɔgɔndankɛla dan, diɲɛ, kisɛ, cogoya, ani kuma-kansɛli laadaliw fana bɛ Synix ka sɛbɛnni bolokɔrɔ. Tɔgɔ min kofɔra/MOTD kɔnɔ, o faranna ni yɔrɔ tɔgɔ ye. Mod dɔnbaliw bɛ to u yɛrɛ ka sɛbɛnw kɔnɔ.
+Aw ye aw jɔ. → Fɛlɛyaw &amp; kunnafoniw → Aw bɛ aw ka sɛbɛn ɲɛ lajɛ / Fɛɛrɛ min labɛnnen don. Aw bɛ server.properties ni mod/plugin labɛnni sɛbɛnw yɛlɛma. Synix bɛ waleya minnu kɛ, olu bɛ sinkronize ni u ye server.properties mara. tɔgɔ min kofɔra / MOTD bɛ faranfasi ka bɔ nin sɛbɛn ɲɛ yɔrɔ tɔgɔ la. Refresh bɛ external configuration modification bila a la tuma min na a jɔra.
 
 Synix bɛ nin layiridenw kalan tuguni sani a ka sɛbɛn ɲɛ walima k'a daminɛ, ani tuma min na Refresh bɛ baara kɛ tuma min na a jɔlen don. N'a kɛra ko yɔrɔ dɔ labɛncogo tɛ tiɲɛ walima a bɛ bɛn ni fɛn wɛrɛ ye, aw bɛ a tɔgɔ fɔlen ɲɛmɔgɔya ɲɛnabɔ ka sɔrɔ ka baarada bila siɲɛ caman. Sɛbɛnkɛla dɔ b'a bali ka sɛbɛnni kɛ kunnafoni wɛrɛ kan min yɛlɛmana kabini a dayɛlɛlen; Aw bɛ a dayɛlɛ ko kura walisa ka a kɔnɔkow don.
 
 KƐNƐNƐ DƆGƆW KA TILEN
-Aw bɛ banakisɛ fagalan dafalen mara ka ɲɛ sani aw ka versionw yɛlɛma walima aw ka ladatɛriw. Aw bɛ baara waati kura sugandi Seteli la, aw bɛ sɛbɛn ɲɛ lajɛlen mara, o kɔ, aw bɛ Minecraft Kunnafoni yɔrɔ la baara waati ta. Synix bɛ baara kɛ waati min na, o labɛnnen don a dan na, a bɛ server.properties ni diɲɛ sɛbɛnikalanw mara, ani a ye baara kɛ waati sɛbɛnikalanw bila. A tɛ baara bila a yɛrɛ ma. A daminɛni balilen don, k'a sɔrɔ a sɛbɛnna waati ni a sugandicogo tɛ bɛn.
+Aw bɛ banakisɛ fagalan dafalen mara ka ɲɛ sani aw ka versionw yɛlɛma walima aw ka ladatɛriw. Sɛnɛkɛyɔrɔ labɛn → Server &amp; version → Save changes → Jɛkulu lajɛ → Install / update. Synix bɛ baara kɛ waati min na, o labɛnnen don a dan na, a bɛ server.properties ni diɲɛ sɛbɛnikalanw mara, ani a ye baara kɛ waati sɛbɛnikalanw bila. A tɛ baara bila a yɛrɛ ma. A daminɛni balilen don, k'a sɔrɔ a sɛbɛnna waati ni a sugandicogo tɛ bɛn.
 
 Sɛbɛnni bilali tɛ diɲɛ yɛlɛma minnu kɛ a kɔfɛ, olu tɛ yɛlɛma. Aw kana a jate ko diɲɛ min dayɛlɛlen don ni Minecraft kura ye walima modɛlɔnni suguya wɛrɛw bɛ se ka farali kɛ waati kɔrɔ dɔ la; Aw bɛ a lajɛ k'a sɔrɔ o tɛ foyi ɲɛ aw la.
 
@@ -12106,19 +12106,19 @@ Ni gɛlɛya bɛ tɔ, ka baarakɛcogo sɛbɛn, fili kɛcɔgɔ, ani ka jatɛminɛ 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sɛnɛkɛla kɛrɛnkɛrɛnnen bɛ GameUserSettings.ini dilan. Synix b'o kunnafonidila min dilan, a bɛ o mara ani a bɛ baara kɛ ni baaradenw ka layiridenw ye.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>A ka kan ni Metamod:Source ani SourceMod jɔyɔrɔ bɛnnen ye nin baarada in kɔnɔ. Compiled .smx plugins go in fortressforever/addons/sourcemod/plugins; Sɛbɛw bayɛlɛmaniw, game dataw ani a kɔrɔɲɔgɔnmaw bɛ u ka sɛbɛninw mara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kɔrɔbɔli sɛgɛsɛgɛli ni ɲɔgɔndantigɛlaw jateminɛ</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>SÉRƐBƐRA MODPACK KƆNƆ walima ka a yɛlɛ
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>SÉRƐBƐRA MODPACK KƆNƆ walima ka a yɛlɛ
 1. A' ye backup kɛ k'a bali ka baara kɛ. Aw bɛ Synix ta ni Windows labɛnw ye.
-2. Minecraft version, loader, ani loader build bɛ kɛ fɔlɔ ka o labɛn.
-3. Minecraft Control Center → Mods &amp; Plugins kɔnɔ, aw bɛ Import Server Pack sugandi. Aw bɛ Modrinth .mrpack sugandi walima baarada ZIP dafalen min bɛ sɔrɔ modi/plugins tiɲɛniw ani konfigirasiɔn sɛbɛninw na.
+2. Minecraft version, loader, ani loader build bɛ kɛ fɔlɔ ka o labɛn. Sɛnɛkɛyɔrɔ labɛn → Server &amp; version → Save changes → Jɛkulu lajɛ → Install / update
+3. Minecraft Kɔrɔbɔyɔrɔ → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Aw bɛ aw tɛgɛsɛgɛri kɛ ka kunnafoniw di u ma. Modrinth sɛbɛnniw ni kunnafoni minnu bɛ sɔrɔ kantigɛliden dɔrɔn na, olu tɛ se ka di.
 5. A' ye sɛgɛsɛgɛli kɛ, ka metadata lajɛ, ka kɔnɔna min kofɔlen tɛ, ani a' ye sɛbɛnw bɛɛ lajɛ minnu ka kan ka fara, k'u falenfalen, walima k'u bɔ. Aw bɛ a fɔ ko aw ye sɛbɛn ɲɛ nin ye:
 6. Aw bɛ a bila ni bolo ye, aw bɛ konsoli kalan, ani aw bɛ a lajɛ ko a bɛnnen don ni a ye.
 
-Dɔgɔtɔrɔ tɛ se ka fɛn bila senfɛ ni a tɛ se ka fɛn bila senfɛ. server.properties. Aw bɛ sɛbɛnnikɛla ka baaradafura bɛɛ jabi n'o ye CurseForge client export dɔ ye min kɔnɔna ye jabilibolo dɔrɔn de ye. Diɲɛ min bɛ kunnafoni bila mɔgɔ dɔ kan, a tigi tɛ se ka o kunnafoni bila mɔgɔ wɛrɛ fɛ. Synix t'a to a tɛ se ka bali ka baara kɛ ni a tigi ye.
+Dɔgɔtɔrɔ tɛ se ka fɛn bila senfɛ ni a tɛ se ka fɛn bila senfɛ. server.properties. Aw bɛ sɛbɛnnikɛla ka baaradafura bɛɛ jabi n'o ye CurseForge client export dɔ ye min kɔnɔna ye jabilibolo dɔrɔn de ye. Diɲɛ min bɛ kunnafoni bila mɔgɔ dɔ kan, a tigi tɛ se ka o kunnafoni bila mɔgɔ wɛrɛ fɛ. Synix t'a to a tɛ se ka bali ka baara kɛ ni a tigi ye.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth binkanniw ye hash-segin. JAR ka metadata minnu bɛ dɛmɛ don, olu lajɛlen don ni jɔrɔbaa ye, ni kunnafoni sɔrɔyɔrɔ dɔrɔn tɛ, ni ID fila tɛ, ani ni u y'a jira ko u lafililen don ni JAR tɛ baara kɛ. Metadata dɔnnenw ni sɛbɛnni suguya gɛlɛmanw bɛ kan ka sɛgɛsɛgɛ. Sɛgɛsɛgɛli jɛlen walima bɛnbaliya minnu tɛ yen, olu tɛ se k'a jira ko mod bɛ se ka bali wala ko a bɛ bɛn. Fanga min bɛ yen, o tɛ bila sen na.
 
-N'i bɛ segin ka na ni a tɔgɔ kelen ye, o bɛ se ka a ka JAR minnu mara ka kɔrɔ, olu tɛ yen tugun, nka n'o faliw bɛ bɛn u ka hash sɛbɛnnenw ma dɔrɔn. JAR ni diɲɛ kunnafoni minnu ma mara, olu tɛ bɔ yen. Fɛɛrɛ minnu bɛ kɛ ka ɲɛsin sigida kuraw ma, olu bɛ se ka kɔrɔlenw sigi sen kan. Aw bɛ u lajɛ ɲɛfɛ sani aw ka a jɛya. Aw bɛ a tɔgɔ kelen mara ni aw bɛ a sɛbɛn ɲɛ ZIP la walasa a ka dɔn ko o ye sɛbɛn ɲɛ kelen ye.
+Fɛɛrɛ wɛrɛ:  ·  1.0 → 1.1  ·  Aw bɛ a labɔ mod-1.0.jar  ·  Ka fara o kan mod-1.1.jar  ·  Fɛɛrɛ minnu na aw bɛ a yɛlɛma ka segin → Fɛɛrɛ min na aw bɛ se ka a yɛlɛma
 
 DUNI ƝƐNAMAYA
 Aw bɛ diɲɛw kofɔ minnu dɔnnen don. Ka diɲɛ ZIP sɛbɛri kɛ ka diɲɛ kɛlɛn ɲɔgon-dɔnni kɛ folda kura dɔ la min tɔgɔ bɔra; a tɛ sɛbɛnni kɛ diɲɛ kan min bɛ yen walima ka yɛlɛma Java ni Bedrock cɛ. Aw bɛ diɲɛ sigi yɔrɔ dɔ sugandi ani ka diɲɛ kɛcogo yɛlɛma walisa aw ka Synix tɔgɔ ni diɲɛ sigi yɔrɔ yɛlɛma ɲɔgɔn fɛ. O kɔ, u ye diɲɛ min sugandi, o bɛ daminɛ. Ka kisɛ yɛlɛma, o bɛ kɛ sababu ye ka diɲɛ kura sɔrɔ, a tɛ kɛ yɔrɔ kɔrɔlen na.
@@ -12216,13 +12216,12 @@ Aw bɛ aw ka RCON walima aw ka baara laban yɔrɔ minnu na, aw ka olu mara yɔr�
 
 3. Fɛɛrɛ min bɛ wele ko https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>A ka kan ni Metamod:Source ani SourceMod jɔyɔrɔ bɛnnen ye nin baarada in kɔnɔ. .smx plugins labɛnnenw bɛ taa ɲɔgonw/sɛbɛnniw/source mod/plugins waati la; Sɛbɛw bayɛlɛmaniw, game dataw ani a kɔrɔɲɔgɔnmaw bɛ u ka sɛbɛninw mara.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX KONTROLI PANƐLI - LIMITED PROPRIARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX KONTROLI PANƐLI - LIMITED PROPRIARY SOURCE-AVAILABLE LICENSE
 
-Lisensi yelemalen 1.4 Kɔkan 11, 2026
+Lisensi yelemalen 1.5 — 2026-12-21
 
 Nin ye lizensi yɛlɛmali ye, a tɛ Synix ka baarakɛcogo yɛlɛmali ye.
 Copyright © 2026 Jason Turner. Hakilina bɛ maralen.
-Etazini Hakilina sɛbɛni labaarali: min bɛ datugu
 
 Nin lizensi bɛ Synix Control Panel porogaramu la waleya, ka farakan a ka sariyasun, binari miniw farala ɲɔgɔn kan, labaaralikɛlaw ka kɛnɛ, sɛbɛni, ɲɛgɛn, logow, ani fɛn wɛrɛw (ka fara ɲɔgɔn kan, "porogaramu").
 
@@ -12573,14 +12572,14 @@ Baarakɛla dabila ka kɔno ka ɲɛsin sigiyoromali ma. Nin bɛ sugandili ka donn
 ID min maralen do ni dilanikɛla yɛ, Dɔrɔli min sugandira bɛ o ID dɔrɔli kɛ ka bɔ Synix ka labɛni la min dɛmɛdɛmɛlin dɔ; A tɛ pakasitɛ sigiyoromali ye. Synix bɛ yɛlɛmaw mara a bɛ min kɛ, a tɛ baarakɛmansin labɛni bɛ la. A bɛ se ka kɛ a yɛrɛma hɔrɔnyalen ye: mod do bilali bɛ se ka diɲatigè laben walima ka mod min bɛ a bolo do bila.
 
 Tabali lankolon bɛ a jira ko farafinfuraw tɛ sɔn ka bɛn ni sigili yɔrɔ sugandilen ye ani ɲinini. Sɛgɛsɛgɛli jɔlen ani ka sɛbɛn ɲɛ lajɛ, sɛbɛn ɲɛ, ani baara kɛcogo sani i ka a miiri ko sɛbɛnw bɛɛ bɛ disiki la.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Aw bɛ kunnafonidila dɔ fara a kan → Game Support Catalog walasa ka Synix ka dɔnni dɔn farikoloɲɛnajɛ dɔ ko la sani aw ka sɛbɛn dɔ dilan. I ka waleyali min sigi sen kan, o ɲɛfɔliw bɛ sɔrɔ gafe in kɔnɔ.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Aw bɛ kunnafonidila dɔ fara a kan → Game Support Catalog walasa ka Synix ka dɔnni dɔn farikoloɲɛnajɛ dɔ ko la sani aw ka sɛbɛn dɔ dilan. I ka waleyali min sigi sen kan, o ɲɛfɔliw bɛ sɔrɔ gafe in kɔnɔ.
 
 1. A ɲini ka a tɔgɔ dɔn.
 2. Aw bɛ baara kɛ ni fɛɛrɛ suguya dɔw ye i n'a fɔ laadacogo, kunnafonidila-kalansɛgɛsɛgɛri, ɲɔgɔnnajɛ, bɛnbaliya, walima sɛgɛsɛgɛli filɛtiriw ye ka sɛbɛn ɲɛ dɔgɔya.
 3. Walisa k'a lajɛ, aw bɛ a lajɛ.
 4. Aw bɛ siginiden sigicogo dɛmɛni kalan, baarada-kalan, kɔrɔɲɔgɔnmaya, ani sɛgɛsɛgɛli kunnafoniw.
 
-Aw bɛ filɛriw bɔ yen n'o tɛ se ka kɛ. Minecraft ka Java ani Bedrock sugandili ye a ka baara kɛcogo sigi yɔrɔ dɔ ye, a ma kɛ mod sisitɛmu fila ye.
+Filɛri jɛlenw    •    Java / Bedrock → Sɛnɛkɛlaw ka tablɛti → Minecraft
 
 K'i sekow kalan koɲuman
 Sɛbɛn dɔ bɛ se ka labɛnni mara, ɲɛgɛnda sigi, jɔyɔrɔ sigi, walima dɛmɛ kɛrɛnkɛrɛnnen/sisan. Fɛɛrɛ min kofɔlen don Steam AppID kɔnɔ, o bɛ a ɲɛfɔ cogo min na installasiɔn bɛ baara kɛ. a tɛ game bɛɛ bilali waleya.
@@ -13012,17 +13011,17 @@ Aw bɛ sɛbɛn ɲɛ fɔlɔw mara sani aw ka baara kɛ ni baaradenw ye.</value></
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Sɛnɛriw</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods labɛnnen bɛ taa Mods/UserCode kɔnɔ. Eco ka version API ka bɛn ni a ye, ani ka fɛn minnu ka kan ka fara a kan, olu mara.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Sɛnɛkɛla dɔ bɛ baara la sisan</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>A bɛ baara kɛ ka dɛmɛ don min bɛ sɔrɔ diski la. A tɛ sigi kura ye ani a tɛ kelen ye ni Synix kunnafoni dafalen donni ye.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>A bɛ baara kɛ ka dɛmɛ don min bɛ sɔrɔ diski la. A tɛ sigi kura ye ani a tɛ kelen ye ni Synix kunnafoni dafalen donni ye.
 
 Sani aw ka na ni fɛn nafamaw ye
 Aw bɛ a segin ka bɔ yɔrɔ dɔ la, aw bɛ a bolokɔrɔ fana bila yɔrɔ wɛrɛ la. A' ye baara jɔ k'a bila a la, k'a to Synix b'a mara.
 
 N'i bɛ baara kɛ yɔrɔ min na, i ka a sɛbɛn
-1. Aw bɛ a sugandi ka Server dɔ fara a kan → ka Server dɔ fara a kan.
+1. Minecraft → Import server    •    Fɛɛrɛ wɛrɛw — Aw bɛ a sugandi ka Server dɔ fara a kan → ka Server dɔ fara a kan.
 2. Aw bɛ a sugandi ko aw bɛ baara kɛ ni baaradenw ye, aw kana a ɲini k'a fɔ yɔrɔ min na ko aw bɛ baara kɛ n'o ye, wala aw tɛ a ɲini ka baara kɛ n'o ye.
 3. A to Synix k'a sɛgɛsɛgɛ, o kɔ, aw bɛ a jira ko aw ye game, edition, executable, ani settings sɔrɔ.
 4. A' ye tɔgɔ kɛrɛnkɛrɛnnen di sɛbɛ ma ka fɛn o fɛn sumalenw dafa.
-5. Aw bɛ a ta ka ban, aw bɛ a yɛlɛ, ani aw bɛ a siraw ni a jɔyɔrɔw lajɛ.
+5. Minecraft → Sɛnɛkɛyɔrɔ labɛn → World &amp; network (Jɛkuluw)    •    Fɛɛrɛ wɛrɛw — Aw bɛ a ta ka ban, aw bɛ a yɛlɛ, ani aw bɛ a siraw ni a jɔyɔrɔw lajɛ.
 6. Aw bɛ labɛnni kɛ, o kɔ, aw bɛ a daminɛ ni fanga ye. Sɛgɛsɛgɛli kɛ k'a filɛ yala ni diɲɛ n'a labɛncogo kofɔlen tun bɛ yen.
 
 FALEN minnu bɛ yɛlɛma
@@ -13733,7 +13732,7 @@ Satisfactory ka ɲɛnama API fɛɛrɛw bɛ a ka Kɛnɛya Jɛkulu kɔnɔ ani u t�
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Aw bɛ baara kɛ ni CurseForge baara tagamasiɲɛw ye min labɛnnen don ni -mods kuma ye. WindowsServer pakɛti minnu labɛnnen don, olu ka kan ka kɛ kelen ye ni baarakɛla tɔgɔ ye; ka .uplugin folda dɔ kopi kɛ a kelen na, o tɛ mod dɔ sɛbɛn min labɛnna baarakɛla fɛ.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Aw bɛ to ka a kɛ ni aw ye fɛɛrɛw lajɛ ka ban.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>A labɛnnen don</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Walisa k'a jira ko i bɛ kunnafonidila dɔ dilan, i ka kan ka a sigi sen kan. Fanga minnu bɛ ɲɛsin aw ka ɲɔgɔndan na, olu dɔrɔn de yɛlɛma.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Sɛnɛkɛyɔrɔ labɛn    •    Fɛɛrɛ wɛrɛw — Walisa k'a jira ko i bɛ kunnafonidila dɔ dilan, i ka kan ka a sigi sen kan. Fanga minnu bɛ ɲɛsin aw ka ɲɔgɔndan na, olu dɔrɔn de yɛlɛma.
 
 FASOKOLƐW KA ƝƐNƆW
 Dɔnnikɛla cogoya bɛ fɔrɔmasɔn kɛrɛnkɛrɛnnenw sigi sen kan ani a ka fɔrɔmasɔn kofɔlen. advanced mode bɛ kunnafonidila wɛrɛw jira, i n'a fɔ RCON min bɛ dɛmɛ don ani ɲɔgon bilali fɛɛrɛw. Ni aw bɛ yɛlɛma fɛɛrɛw la, o tɛ a bali k'a kɛ aw ye aw ka jatiminɛ kɛ. Discord kunnafoniw bɛ sɔrɔ fɛɛrɛ fila bɛɛ la.

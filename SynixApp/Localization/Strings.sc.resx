@@ -11256,7 +11256,7 @@ Atualizatzione prima de su mantenimentu: {5}</value>
     <value>Usare su mundu ispetadu in su pròpiu cumintzu? Su mundu atuale restat in disco. S'ùnicu chi si podet fàghere est de iscollire unu mundu cumpatibile cun s'editzione, sa versione e sos mod de custu serbidore.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importa custu pacchettu de servìtzios cunfidadu? Unu pacchettu Modrinth podet iscarrigare archivos de riferimentu dae fontes aprovadas HTTPS. Mods e script de giogu currant su còdighe in intro de su serbidore de giogu. Sa dispositzione, s'hash, sa cumpatibilidade e sas chircas antivirus disponìbiles non sunt una garanzia de seguresa. In antis de aplicare totu sos càmbios.</value>
+    <value>Importa custu pacchettu de servìtzios cunfidadu? Unu pacchettu Modrinth / CurseForge podet iscarrigare archivos de riferimentu dae fontes aprovadas HTTPS. Mods e script de giogu currant su còdighe in intro de su serbidore de giogu. Sa dispositzione, s'hash, sa cumpatibilidade e sas chircas antivirus disponìbiles non sunt una garanzia de seguresa. In antis de aplicare totu sos càmbios.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Sos assegos leant metadados sena carrigare su còdighe mod. Sos intervalos de versiones cumplessos, sas dipendèntzias condizionales e carchi metadàtu bundled/legacy rechen revisione manuale. Custas verificatziones non garantint sa cumpatibilidade o s'assenza de malware.</value>
@@ -11636,13 +11636,13 @@ S'ARK at a iscarrigare custu mod dae {2} cando cumintzat su serbidore. Synix non
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads e Progressu</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java tenet rcon.password; Bedrock non tenet unu puntu de fine integradu in Java RCON. Su supportu pro sa cunfigurazione de UTF-8 non estableit su manìgiu de caràteres de cada cliente de RCON. Verificare su serbidore e su cliente impreados.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Tènnere cada pacu de cuntenutu e filelist.xml paris e ativare pacos in sa cunfigurazione de su serbidore. Sos detzitos publicados de sas banderas de guida dipendentes dae sa versione; verificare sos caminos currentes.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Utilizende custa ghiada pro creare su primu servidore tuo. Synix l'agatat in custu PC, duncas lassat su PC ligadu mentras sa gente giughet. Non bisòngiat iscrìere unu cumandu de lanciamentu pro una impostazione normale suportada.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Utilizende custa ghiada pro creare su primu servidore tuo. Synix l'agatat in custu PC, duncas lassat su PC ligadu mentras sa gente giughet. Non bisòngiat iscrìere unu cumandu de lanciamentu pro una impostazione normale suportada.
 
-1. Abèrrere Synix e lassare finire sa chirca de dipendèntzia SteamCMD.
-2. Iscolliere Aggiungiare servire, a pustis creare unu servidore nou. Si sos archìvios de su serbidore esistent giai, scelghet Importu Serbidore esistente in càmbiu.
-3. In generale, inserre unu nùmene de servidore ùnicu e seleccione su giogu. S'editzione, sa versione de su giogu o su carregadore si custas opziones sunt presentadas.
+1. Synix → S' ufitziale de su serbidore → Minecraft    •    Àteros — Abèrrere Synix e lassare finire sa chirca de dipendèntzia SteamCMD.
+2. Minecraft → New server / Import server    •    Àteros — Iscolliere Aggiungiare servire, a pustis creare unu servidore nou. Si sos archìvios de su serbidore esistent giai, scelghet Importu Serbidore esistente in càmbiu.
+3. Minecraft → Server &amp; version (Nòmene de su servìtziu, Installare sa carcasa)    •    Àteros — In generale, inserre unu nùmene de servidore ùnicu e seleccione su giogu. S'editzione, sa versione de su giogu o su carregadore si custas opziones sunt presentadas.
 4. Tenet sos balores sugeridos, a meno chi non bisòngiat carchi cosa diferente. Revisare sas pàginas de impostazione ativadas e risòlvere su messàgiu de impostazione pretzisu in sa parte inferiore.
-5. Iscolhi su Servidore de salvamentu. Custu agiunghet una iscritzione a sa tabella de controllu; non cheret nàrrere chi su giogu at finidu s'installazione.
+5. Minecraft → Review → Install server    •    Àteros — Iscolhi su Servidore de salvamentu. Custu agiunghet una iscritzione a sa tabella de controllu; non cheret nàrrere chi su giogu at finidu s'installazione.
 6. Seleccione cussa iscritzione e seleccione Cumintzare. Permitit chi su download e sa preparatzione de su primu cumintzu acaben, sighende totu sas informatziones chi Synix ammustrat.
 7. Completare cale si siat impostazione possedida dae su giogu, comente un'accordu, s'iscritura de s'account, o sa creatzione de una sessione in su gestore de su serbidore suo in su giogu.
 8. Unire dae custu PC o un'àteru dispositivu in sa retza de domo sua. Una borta chi custu funtzionat, fatu unu backup prima de agiunghere mods o fàghere cambiamentos mannos.
@@ -11859,36 +11859,36 @@ Ferrende una finestra de detàllios o de monitoru de sas risorsas no fermat su g
 2. Editat su script de sas imposturas de su serbidore pro definire listas de seletzione de sa mapa, tickers e paràulas.
 
 3. Documentatzione ufitziale: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Iscolhe s'editzione Minecraft prima de bogare mod o impostaziones de connessione. Java e Bedrock sunt tipos de serbidore separados; Bedrock no est unu cargadore Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>S' ufitziale de su serbidore → Minecraft → Import server → Cartulare de su serbidore (Java → Start.bat, Bedrock → bedrock_server.exe). Iscolhe s'editzione Minecraft prima de bogare mod o impostaziones de connessione. Java e Bedrock sunt tipos de serbidore separados; Bedrock no est unu cargadore Java.
 
 Installare su servìtziu
-1. Creare una iscritzione Minecraft e selezionare Java o Bedrock.
-2. Pro su Java, si podet iscrìere sa versione de su Minecraft, su cargadore e sa versione cumpatibile de su cargadore offerta dae sos seletores.
-3. Revistare su mundu, sa modalidade natzionale de su giogu, su lìmite de su giogadore, sa memòria, sos portos e sos campos de seguràntzia ativados.
-4. Salvu e cumintzare dae Synix.
-5. Leghe cale si siat acòrdiu o cumintzu prima de l'acceptare.
-6. Aspetare chi su mundu acabiat de carrigare, a pustis unire cun s'editzione e sa versione de su cliente abbinados.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nòmene de su servìtziu, Installare sa carcasa. Pro su Java, si podet iscrìere sa versione de su Minecraft, su cargadore e sa versione cumpatibile de su cargadore offerta dae sos seletores.
+3. World &amp; network → Mapa / mundu, Sementi de su mundu, Modu de giogu, Giogadores Max, Portos (Java → Servidore RAM (GB), Query, RCON)
+4. Opzionale — Automation (Backups, Torrat a cumintzare) · Discord
+5. Review → Install server. Leghe cale si siat acòrdiu o cumintzu prima de l'acceptare.
+6. Comintzare. Aspetare chi su mundu acabiat de carrigare, a pustis unire cun s'editzione e sa versione de su cliente abbinados.
 7. Torra a su mundu de su traballu prima de agiunghere mod.
 
 Java e BEDROCK
-Sas opziones de Java includent Vanilla, Fabric, Forge, NeoForge, Paper e Purpur in ue sunt disponìbiles sas costrutziones. Utilizare sa versione e costrùere seletores; Paper e Purpur impreant plugins, mentras Fabric, Forge e NeoForge impreant sas modas issoro. Synix iscarrat su tempus de funtzionamentu seletzionadu dae su providore ufitziale suo.
+Java → Server &amp; version → Sa versione de su giogu + Carregadore. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Ispetare sos metadados e sas dipendèntzias de JAR, gestire add-ons individuales, o revisare unu pacchettu servìtziu cumpletu. Utilizat sa versione esatta de su giogu e sa costrutzione de su caricatore. Sas verificatziones de cumpatibilidade sunt cunsigliàrias e non dimustrant chi su còdighe siat seguru o chi ogni mòdulu funtzionat.
 
 Bedrock impreat su pacchettu ufitziale Bedrock Server dedicadu e non impreat Java.
 
 Cumpare cun sas modalidades
 Iscolhi su carregadore chi cherent sos mod tuos. Compare sa versione Minecraft, su cargadore, sas dipendèntzias, e eventuales rechisitos de parte de su cliente.
 
-Sos pachetes Fabric, Forge, NeoForge e plugin-server non sunt intercambiàbiles. Creare una carpeta de mod o plugins non installa su càrrigu o su servìtziu netzessàriu. Browse Catalog no est un'installazione automàtica de modpack o dipendèntzia.
+Sos pachetes Fabric / Quilt, Forge, NeoForge e plugin-server non sunt intercambiàbiles. Creare una carpeta de mod o plugins non installa su càrrigu o su servìtziu netzessàriu. Browse Catalog no est un'installazione automàtica de modpack o dipendèntzia.
 
 Cunfigurazione
-Configure gestit server.properties e impostaziones ispetzificas de sa editzione. Sa Java at fintzas su modu Spectator. Sos balores tècnicos e sos cumandos sighint sa forma chi Minecraft at a pretènnere.
+Configurazione de su serbidore → Edizione (Java / Bedrock). Sa Java at fintzas su modu Spectator. Sos balores tècnicos e sos cumandos sighint sa forma chi Minecraft at a pretènnere.
 
-Dae s'opzione de su serbidore, aberta su tzentru de controllu Minecraft. Sa pàgina Impostaziones de su servìtziu faghet una lista de sos archìvios de cunfigurazione editàbiles. Edit File faghet editzione de testu; S'editore istruturadu provint s'editore esistente chi connoschet su formatu. Ambos salvant mudamentos mentras su serbidore est interradu. Sos balores connotos de server.properties comente a portos, su lìmite de su giogadore, su mundu, sa semente, su modu e s'impostazione de su canale de cumandu fintzas aggiornant s'entrata salvada de Synix. Su nùmene annuntziadu/MOTD est separadu dae su nùmene de iscritzione locale. Sas impostaziones de su mod non connotas restant in sos archìvios issoro.
+Ferma su chi at fatu → Impostamentos e archìvios → Editare su documentu selezionadu / S'editore istruturadu. Editare sos archìvios de cunfigurazione server.properties e mod/plugin. Sos balores impreados dae Synix sunt sincronizados cando server.properties est agatadu. Su nùmene annuntziadu / MOTD est separadu dae su nùmene locale de custa iscritzione. S'aggiornamentu torradu a carrigare sas modificatziones de cunfigurazione esterna mentras est interradu.
 
 Synix at torradu a leare custas impostaziones prima de editare s'entrata o cumintzare, e cando s'impreu de Refresh est interradu. Si una editzione esterna est inàlida o cunflitzat cun un'àtera iscritura, corret su problema de nùmene in imbetzes de cumintzare a manera repetida su serbidore. Un'editore refudat de iscarrigare unu documentu modificadu dae cando est istadu abertu; torrat a abèrrere pro carrigare su cuntenutu nou.
 
 CHANGING THE SERVER RUNTIME (S' oràriu de su servìtziu)
-Tènnere unu backup cumpletu de su serbidore prima de cambiare sas versiones o sos cargadores. Iscolhe su tempus de esecutzione nou in s'imposta, salvu sa iscritzione revisada, e poi seleccione Aplicare su tempus de esecutzione in su tzentru de controllu Minecraft. Synix preparat su tempus de esecutzione ufitziale in manera separada, conservat su server.properties e sas carpetas mundiales, e registrat sos archìvios de esecutzione sostituidos. Non cumintzat automaticamente su serbidore. Su cumintzu est bloccadu mentras un'oràriu de curretzione registradu e su profilu selezionadu non sunt acòrdios.
+Tènnere unu backup cumpletu de su serbidore prima de cambiare sas versiones o sos cargadores. Configurazione de su serbidore → Server &amp; version → Save changes → Cuntrollu generale → Install / update. Synix preparat su tempus de esecutzione ufitziale in manera separada, conservat su server.properties e sas carpetas mundiales, e registrat sos archìvios de esecutzione sostituidos. Non cumintzat automaticamente su serbidore. Su cumintzu est bloccadu mentras un'oràriu de curretzione registradu e su profilu selezionadu non sunt acòrdios.
 
 Un'arretzamentu de unu documentu non annulla sos cambiamentos mundiales fatos a pustis chi su serbidore at cumintzadu. Mai suppone chi unu mundu abertu cun una Minecraft prus noa o mod diferentes podent èssere carrigados in manera segura dae unu tempus de curretzione prus antigu; recuperare su rispetu cumpletu in càmbiu.
 
@@ -12106,19 +12106,19 @@ Si su problema continuat, registrare s'atividade, s'errore esattu e unu breve is
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Su serbidore dedicadu creat GameUserSettings.ini. Synix conservat su documentu generadu e gestit sas impostaziones de su serbidore fornidas pro mèdiu de s'opzione de cumintzare.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requerit una costruzione cumpatibile de Metamod:Source e SourceMod pro custa versione de servìtziu. Sos plugins .smx compilados funt in fortressforever/addons/sourcemod/plugins; Sas tradutziones, sos datos de giogu e sas estensiones chi sighint mantent sas carpetas documentadas issoro.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tests de connessione e contos de su giogadore</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installare o aggiornare unu MODPACK de su serbidore
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Installare o aggiornare unu MODPACK de su serbidore
 1. Faghe unu backup de su servìtziu cumpletu e arresta su servìtziu. Utilizzare Synix cun permissos normales Windows.
-2. Impostare e aplicare sa versione esatta de su pacchettu Minecraft, cargadore, e cargadore costruire prima.
-3. In su Minecraft Control Center → Mods &amp; Plugins, sceti Import Server Pack. Select a Modrinth .mrpack o a unu servidore cumpletu ZIP chi cuntenet mod/plugins reales e archìvios de cunfigurazione.
+2. Impostare e aplicare sa versione esatta de su pacchettu Minecraft, cargadore, e cargadore costruire prima. Configurazione de su serbidore → Server &amp; version → Save changes → Cuntrollu generale → Install / update
+3. Minecraft tzentru de controllu → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Sas modes opcionales de su serbidore sunt saltadas a meno chi includere modes opcionales de su serbidore non siat selezionadu. S'importatzione de sas iscritziones e de sos overrides Modrinth pro su cliente solu non est fata.
 5. Revisare su resurtadu de sa scansione, sas verificatziones de sos metadados, su cuntenutu saltadu, e totu sos archìvios a agiunghere, sostituire o eliminare. Confirmat solu si sa fonte e sas mudas sunt apropriadas.
 6. Comintzare manualmente a pustis de s'installazione, leare sa console, e testare una connessione client correspondente.
 
-S'importadore non esecutat script de lanciamentu fornidos in su pacchettu, no sostituit mundos o non iscriet subra su root server.properties. Iscarrigare su pacchettu servìtziu cumpletu de s'autore si un'esportatzione de cliente CurseForge cuntenet solu unu manifestu de iscarrigamentu. Is descargas privadas, hosts non suportados o cargadores non suportados tenent bisòngiu de sos archìvios servire suportados dae s'autore; Sa Synix non at a bìdere sas restritziones de su prestadore.
+S'importadore non esecutat script de lanciamentu fornidos in su pacchettu, no sostituit mundos o non iscriet subra su root server.properties. Iscarrigare su pacchettu servìtziu cumpletu de s'autore si un'esportatzione de cliente CurseForge cuntenet solu unu manifestu de iscarrigamentu. Is descargas privadas, hosts non suportados o cargadores non suportados tenent bisòngiu de sos archìvios servire suportados dae s'autore; Sa Synix non at a bìdere sas restritziones de su prestadore.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Sos downloads de Modrinth sunt verificados cun hash. Sos metadados JAR suportados sunt ispezionados pro su carregadore, su cuntenutu solu pro su cliente, sos identificadores duplicados e sas dipendèntzias declaradas sena esecutare su JAR. Sos metadados non connoschidos e sos intervalos de versione cumplessos depent èssere revistos. Una scansione pulita o s'assenza de cunflitos identificados non garantit chi unu mod siat seguru o cumpatibile. Sas dipendèntzias mancantes non sunt iscarrigadas in silèntzia.
 
-Importare su matessi pacchettu cun su matessi nùmene podet rimuovere sos JAR gestidos in antis chi non sunt prus presentes, ma solu cando custos archìvios sighiant coincidende cun sos hash registrados issoro. Sas JAR e sos archìvios mundiales non sunt manigados. Sos archìvios de cunfiguratzione fornidos dae su pacchettu nou podent sostituire sos antigos; sa previsu los ammustrat prima de cunfirmare. Mantent su matessi nùmene de archivu server-ZIP cando actualitzat su pacchettu pro èssere reconnotu comente su matessi pacchetu.
+Identificatzione add-on  ·  1.0 → 1.1  ·  Iscarrigare mod-1.0.jar  ·  Aghidare mod-1.1.jar  ·  Cambiare sa recuperatzione → Annullare / recuperare su cambiamentu
 
 GANAGEMENTU de su mundu
 Utilizende mundos pro annotare mundos reconnoschidos. Importa World ZIP còpiat unu mundu de editatzione abbinada in una carpeta cun nùmene nou; non iscriet unu mundu esistente o cunvertit intre Java e Bedrock. Selezionare unu mundu installadu e ativare su mundu pro cambiare su nùmene de livellu e SynixSu mundu si ponet paris. Su prossimu cumintzu cargat su mundu ispetadu. Su cambiamentu de sa semina influentzat sa generatzione de unu mundu nou, non su terrenu esistentziale.
@@ -12216,13 +12216,12 @@ Tènnere sas puntas de fine de s'amministratzione opzionale RCON o locales, a me
 
 3. Documentatzione ufitziale: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requerit una costruzione cumpatibile de Metamod:Source e SourceMod pro custa versione de servìtziu. Sos plugins .smx compilados ant a andare in s'edade de su chivaleri/addons/sourcemod/plugins; Sas tradutziones, sos datos de giogu e sas estensiones chi sighint mantent sas carpetas documentadas issoro.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL
 
-Revisione de sa lìcèntzia 1.4  ?? Novembre 11, 2026
+Revisione de sa lìcèntzia 1.5 — 2026-12-21
 
 Custa est sa revisione de sa licenza, no sa versione de s'app Synix.
 Copyright © 2026 Jason Turner Totus sos deretos riservados.
-Istados Unidos Sa domanda de iscritzione de su deretu de autore: in attesa
 
 Custa licenza s'aplicat a su programma de controllu Synix, includende su còdighe fonte suo, binarios compilados, interfaccia utente, documentatzione, òpera artìstica, logos e àteros materiales incluidos (in manera collettiva, su "Software").
 
@@ -12573,14 +12572,14 @@ Fermat su serbidore prima de torrare a importare. Custu invertit totu s'importaz
 Pro un'identificadore gestidu dae su providore, Remove Selected eliminat cussu ID dae sa cunfigurazione suportada de Synix; non est unu pacchettu de retzessu locale. Synix registrat mudas chi faghet, no totu sas editziones manuales. Tènnere backup indipendentes de su servìtziu cumpletu: eliminare unu mod podet fàghere unloadable a su mundu o eliminare su cuntenutu possedidu dae su mod.
 
 Una tabella lìbera cheret nàrrere chi non bi sunt add-ons suportados chi correspondent a s'àrea de installazione e a sa chirca selezionadas. Clasificare sa chirca e verificare su profilu, sa carpeta e s'àmbitu prima de assumere chi totus sos archìvios in disco sunt istados chircados.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Abèrrere Add Server → Game Support Catalog pro verificare su chi Synix connoschet subra de unu giogu prima de creare una iscritzione. Su catàlu impreat sas definitziones incluidas cun s'aplicatzione installada.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Abèrrere Add Server → Game Support Catalog pro verificare su chi Synix connoschet subra de unu giogu prima de creare una iscritzione. Su catàlu impreat sas definitziones incluidas cun s'aplicatzione installada.
 
 1. Pro chircare su nùmene de su giogu.
 2. Utilizende sos filtros de cunfigurazione, player-data, crossplay, cumpatibilidade o verificatzione pro atzetare sa lista.
 3. Seleccione su giogu e aberta sos detàllios suos, o clicca duas bortas in sa fila sua.
 4. Leghe s'impostazione sustentada, su programma de su serbidore, su prètzisu e sas informatziones de verificatzione.
 
-Limpare sos filtros si su giogu est assente in manera inesperada. Sas opziones Minecraft de Java e Bedrock faghent parte de su flussu de traballu de s'impostazione, in prus chi duos sistemas de mod intercambiàbiles.
+Filtros limpos    •    Java / Bedrock → S' ufitziale de su serbidore → Minecraft
 
 Leghe sas capatzidades cun atentzione
 Unu profilu podet offrire una cunfigurazione gestida, una impostazione guidada, impostaziones de lanzamentu, o suportu limitadu/base. Un'esecutàbile iscritta o AppID Steam descriet comente funtzionat s'installazione; non certificat totu sas editziones de su giogu.
@@ -13012,17 +13011,17 @@ Tènnere su backup originale finas a cando has testadu su serbidore restauradu e
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Szenàrios</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods compilados cumpatibles andant in Mods/UserCode. Cumpare sa versione de Eco de su API e preservare sos benes chi sighint.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Un'operatzione de su serbidore est in cursu</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importare su Servidore esistente registrat una installazione suportada chi est giai in disco. Non est una reinstallazione e est diferente dae s'importare unu pacu de trasferimentu cumpletu Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importare su Servidore esistente registrat una installazione suportada chi est giai in disco. Non est una reinstallazione e est diferente dae s'importare unu pacu de trasferimentu cumpletu Synix.
 
 In antis de importare
 Faghe unu backup separadu, includende totu sos salvamentos a l'esternu de sa carpeta de installazione. Fermat su serbidore e disabilitat un'àteru gestore o programmadore chi diat pòdere cumintzare mentras Synix lu gestit.
 
 Registratzione de s'installazione
-1. Selezionare Aggiungi Server → Importare Servidore esistente.
+1. Minecraft → Import server    •    Àteros — Selezionare Aggiungi Server → Importare Servidore esistente.
 2. Selezionare sa carpeta de installazione de su serbidore, no un'acurtzamentu, unu documentu ZIP o sa carpeta de su cliente de su giogu.
 3. Lassamus chi su Synix l'ispetzificat, a pustis cunfirmat su giogu, s'editzione, s'esecutàbile e sas imposturas detetadas.
 4. Dat a s'intrada unu nùmene ùnicu e cumpleta sos balores mancantes.
-5. Finire s'importatzione, abèrrere Configurare e torrare a bìdere sos caminos e sos portos.
+5. Minecraft → Configurazione de su serbidore → World &amp; network (Portos)    •    Àteros — Finire s'importatzione, abèrrere Configurare e torrare a bìdere sos caminos e sos portos.
 6. Faghe su prontu, e poi faghe unu cumintzu cun controllu. Verificare chi su mundu e sa cunfigurazione pretzidentales fiant carrigados.
 
 Su chi càmbiat de importu
@@ -13733,7 +13732,7 @@ S'opzione Satisfactory live de API faghet parte de su tzentru de controllu suo e
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Utilizzare ID pro su progetu CurseForge cun s'argumentu -mods de su giogu. Is paccheddos de WindowsServer colados e s'identidade de su providore depent corrispondere; copiare una carpeta .uplugin sola non registrat unu mod gestidu dae su providore.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continua solu a pustis de averiguare sos passos de impreu netzessàrios.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Preparadu</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>S'isletzione Configurare pro unu serbidore esistente, o impreare sa finestra de impreu cando nde creas unu. Cambiat solu sos campos chi si aplicant a su giogu tuo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configurazione de su serbidore    •    Àteros — S'isletzione Configurare pro unu serbidore esistente, o impreare sa finestra de impreu cando nde creas unu. Cambiat solu sos campos chi si aplicant a su giogu tuo.
 
 Modos de cumintzu e avanzados
 Sa modalidade de cumintzare enfatizat sas imposturas comunes e su cumandamentu de lanciamentu cunsigliadu. Sa modalidade avanzada rivelat controles tècnicos agiuntivos, incluidos sos RCON suportados e sas opziones de lanciamentu crus. Su cambiamentu de modos non cancella sos balores salvos. Sas notificatziones Discord sunt disponìbiles in is duos modos.

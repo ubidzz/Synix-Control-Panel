@@ -1,15 +1,6 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
 
 using System.Reflection;
 using System.ComponentModel;
@@ -98,9 +89,6 @@ public sealed class UserInterfaceResourceTests
 				name,
 				"Synix_Control_Panel.Properties.Resources.resources",
 				StringComparison.Ordinal))
-			// WPF markup and the compact view's text catalog are not WinForms designer resources.
-			.Where(name => !string.Equals(name, "Synix Control Panel.g.resources", StringComparison.Ordinal))
-			.Where(name => !string.Equals(name, "Synix_Control_Panel.UI.Hologram.HologramStrings.resources", StringComparison.Ordinal))
 			.ToArray();
 
 		foreach (string resourceName in formResourceNames)

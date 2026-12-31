@@ -11256,7 +11256,7 @@ Aktualiséiert virum Ënnerhalt: {5}</value>
     <value>Den ausgewielte Welt op der nächster Start ze benotzen? Déi aktuell Welt bleift op Disk. Wielt nëmmen eng Welt kompatibel mat der Editioun, Versioun an Mods vun dësem Server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Dëse vertrauenswürdege Serverpaket importéieren? E Modrinth Pack kann Referenzdateien aus genehmegte HTTPS Quellen eroflueden. Mods an Spill Skript lafen Code bannent de Spiller Server. Layout, Hash, Kompatibilitéit an verfügbare Antiviruskontrollen sinn keng Sécherheetsgarantie. Iwwerpréift all Ännerungen ier Dir se ufänkt ze benotzen.</value>
+    <value>Dëse vertrauenswürdege Serverpaket importéieren? E Modrinth / CurseForge Pack kann Referenzdateien aus genehmegte HTTPS Quellen eroflueden. Mods an Spill Skript lafen Code bannent de Spiller Server. Layout, Hash, Kompatibilitéit an verfügbare Antiviruskontrollen sinn keng Sécherheetsgarantie. Iwwerpréift all Ännerungen ier Dir se ufänkt ze benotzen.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>D'Checks liesen Metadaten ouni Modcode ze laden. Komplexe Versiounsbereiche, bedingte Abhängegkeeten an e puer gebündelt/gebuer Metadaten brauchen eng manuell Iwwerpréiwung. Dës Kontrollen garantéieren net d'Kompatibilitéit oder d'Absenz vu Malware.</value>
@@ -11636,13 +11636,13 @@ ARK wäert dëse Mod aus {2} eroflueden wann Dir de Server starten. Synix kopéi
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads a Fortschrëtt</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java huet rcon.password; Bedrock huet kee gebaut Java RCON Endpunkt. UTF-8 Konfiguratioun Ënnerstëtzung stellt net d'Charakter Handling vun all RCON Client fest. Verifizéiert den exakte Server an de Client zesummen.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Maacht all Inhaltpaket an filelist.xml zesummen a aktivéiert Pakete an der Konfiguratioun vum Server. Déi publizéiert Guide-Flaggen Detailer, déi vun der Versioun ofhängeg sinn; Kontrolléiert aktuell Weeër.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Benotzt dëse Guide fir Ären éischten Server ze kreéieren. Synix leeft et op dësem PC, also loosst de PC ugeschalt wann d'Leit spillen. Dir braucht kee Startbefehl ze schreiwen fir normal ënnerstëtzt Setup.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Benotzt dëse Guide fir Ären éischten Server ze kreéieren. Synix leeft et op dësem PC, also loosst de PC ugeschalt wann d'Leit spillen. Dir braucht kee Startbefehl ze schreiwen fir normal ënnerstëtzt Setup.
 
-1. Maacht den Synix op a loosst den SteamCMD Abhängegkeetscheck fäerdeg kommen.
-2. Wielt Add Server, dann eng nei Server erstellen. Wann d'Serverdateien scho existéieren, wielt amplaz Import Existent Server.
-3. Am General, gitt e eenzegaartege Server Numm an wielt d'Spill. Wielt d'Editioun, d'Spillversioun oder de Loader wann dës Optiounen sinn.
+1. Synix → Server Dashboard → Minecraft    •    aner — Maacht den Synix op a loosst den SteamCMD Abhängegkeetscheck fäerdeg kommen.
+2. Minecraft → New server / Import server    •    aner — Wielt Add Server, dann eng nei Server erstellen. Wann d'Serverdateien scho existéieren, wielt amplaz Import Existent Server.
+3. Minecraft → Server &amp; version (Server Numm, Installéiert Ordner)    •    aner — Am General, gitt e eenzegaartege Server Numm an wielt d'Spill. Wielt d'Editioun, d'Spillversioun oder de Loader wann dës Optiounen sinn.
 4. Bleift mat de proposéierte Wäerter, ausser Dir braucht eppes anescht. Iwwerpréift déi aktivéiert Setup Säiten a léisst d'exakt erfuerderlech Set-Message ënnendrënner.
-5. Wielt Save Server. Dëst addéiert eng Eintrag zum Dashboard; et heescht net datt d'Spill d'Installatioun fäerdeg ass.
+5. Minecraft → Review → Install server    •    aner — Wielt Save Server. Dëst addéiert eng Eintrag zum Dashboard; et heescht net datt d'Spill d'Installatioun fäerdeg ass.
 6. Wielt den Entrée an wielt Start. Loosst de Download an d'éischt Start-Präparatioun ofgeschloss ginn, no all Instruktiounen déi Synix weist.
 7. Komplett all Installatioun, déi vum Spill gehéiert, wéi eng Vereinbarung, Kontanmeldung, oder eng Sessioun am In-Game Server Manager erstellen.
 8. Gitt vun dësem PC oder engem aneren Apparat op Ärem Heemnetz mat. Wann dat funktionnéiert, maacht eng Backup ier Dir Mods addéiert oder grouss Ännerunge maacht.
@@ -11859,36 +11859,36 @@ E Detail oder e Ressourcen-Monitorfenster ze schléissen stoppt d'Spill net. Ben
 2. Ännert de Server-Settings-Skript fir Karten-Auswahllëschten, Tickers an Passwierder ze definéieren.
 
 3. Offiziell Dokumentatioun: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Ordner (Java → Start.bat, Bedrock → bedrock_server.exe). Wielt d'Minecraft Editioun ier Dir Mods oder Verbindungseinstellunge wielt. Java an Bedrock sinn separat Servertypen; Bedrock ass kee Java Loader.
 
 Installéiert den Server
-1. Erstellt eng Minecraft Entrée a wielt Java oder Bedrock.
-2. Fir Java wielt d'Minecraft Versioun, Loader an kompatibel Loader Versioun déi vun de Sélectoren ugebueden gëtt.
-3. Iwwerpréift d'Welt, natierlecht Spillmodus, Spiller Limit, Gedächtnis, Porte, an aktivéiert Sécherheetsfäll.
-4. Save an Start duerch Synix.
-5. Liest all Accord oder éischt Start prompt ier Dir et akzeptéiert.
-6. Waart op d'Welt fir de Loading ze fäerdeg ze maachen, dann mat der passender Client Editioun an Versioun.
+1. New server → Java / Bedrock
+2. Server &amp; version → Server Numm, Installéiert Ordner. Fir Java wielt d'Minecraft Versioun, Loader an kompatibel Loader Versioun déi vun de Sélectoren ugebueden gëtt.
+3. World &amp; network → Kaart / Welt, Weltfrüchte, Spillmodus, Max Spiller, Hafen (Java → Server RAM (GB), Query, RCON)
+4. Optional — Automation (Backups, Nei Start) · Discord
+5. Review → Install server. Liest all Accord oder éischt Start prompt ier Dir et akzeptéiert.
+6. Start. Waart op d'Welt fir de Loading ze fäerdeg ze maachen, dann mat der passender Client Editioun an Versioun.
 7. Gitt d'Aarbechtswelt zréck ier Dir Mods addéiert.
 
 Java an BEDROCK
-Java Optiounen sinn Vanilla, Fabric, Forge, NeoForge, Paper, an Purpur wou Builds verfügbar sinn. Benotzt d'Versioun an bauen Selectoren; Paper an Purpur benotzen Plugins, wärend Fabric, Forge a NeoForge hir matmaachen Mods benotzen. Synix downloadt déi gewielt Laufzäit vun hirem offiziellen Provider.
+Java → Server &amp; version → Spillversioun + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Inspektéiert JAR Metadaten an Ofhängegkeeten, verwalt individuell Add-ons oder iwwerpréift e komplette Serverpaket. Benotzt déi exakt Spillversioun vum Pack an de Loader Build. D'Kompatibilitéitskontrollen sinn recommandéiert an beweisen net datt de Code sécher ass oder datt all Mod funktionnéiert.
 
 Bedrock benotzt den offiziellen Bedrock Dedicated Server Package a benotzt net Java.
 
 D'Mode passen
 Wielt de Loader deen Är Mods erfuerderen. Passt mat der Minecraft Versioun, Loader, Abhängegkeeten, an all Client-Säit Ufuerderunge.
 
-Fabric, Forge, NeoForge, an Plugin-Server Packagen sinn net austauschbar. Eng Mods oder Plugins Ordner ze kreéieren installéiert net den erfuerderleche Loader oder Server Framework. Browse Catalog ass net automatesch Modpack oder Ofhängegkeet Installatioun.
+Fabric / Quilt, Forge, NeoForge, an Plugin-Server Packagen sinn net austauschbar. Eng Mods oder Plugins Ordner ze kreéieren installéiert net den erfuerderleche Loader oder Server Framework. Browse Catalog ass net automatesch Modpack oder Ofhängegkeet Installatioun.
 
 Konfiguratioun
-Configure verwalt server.properties an Editioun-spezifesch Astellungen. Java bitt och de Spectator Modus. Technesch Wäerter a Kommandoen halen d'Form déi Minecraft erwaart.
+Server Installatioun → Editioun (Java / Bedrock). Java bitt och de Spectator Modus. Technesch Wäerter a Kommandoen halen d'Form déi Minecraft erwaart.
 
-Vun Server Optiounen op Minecraft Kontrollzentrum. D'Settings Säit léiert d'Redigéierbar Konfiguratiounsdateien vum Server. Edit Datei gëtt Text änneren; Structured Editor ass den existent Format-bewusst Editor. Beide späicheren Ännerunge wann de Server gestoppt ass. Bekannt server.properties Wäerter wéi Ports, Spiller Limit, Welt, Sammelen, Modus, a Kommando-Kanal Einstellungen aktualiséieren och de gespäicherte Entrée vum Synix. Den ugekënnegte Numm/MOTD ass getrennt vun der lokaler Entrée. Onbekannte Mod-Astellungen bleiwen an hiren eegene Fichieren.
+Halt op → Einstellungen &amp; Dateien → Erweidert Datei änneren / Strukturéiert Redakteur. Edit server.properties an Mod / Plugin Konfiguratiounsdateien. D'Werte vun Synix ginn synchroniséiert wann server.properties gespäichert gëtt. Reklaméiert Numm / MOTD ass getrennt vum lokalen Numm vun dësem Betrib. Refresh lädt externen Konfiguratiounsmodifikatiounen während der Stopp.
 
 Synix liest dës Astellungen nach eng Kéier virum Redaktioun vun der Entrée oder dem Start, an wann Refresh während der Stopp benotzt gëtt. Wann en externen Edit onrechtméisseg ass oder mat enger anerer Eintrag konfliktéiert, korrigéiert de benannte Problem anstatt den Server ëmmer erëm ze starten. E Redakteur refuséiert eng geännert Datei ze iwwerschreiwen zënter se opgemaach gouf; opmaachen fir den neie Inhalt ze laden.
 
 D'Zäit vum Server änneren
-Maacht eng komplett Server Backup ier Dir Versiounen oder Loader ännert. Wielt déi nei Laufzäit am Setup, späichert den iwwerpréiften Eintrag, dann wielt Apply Runtime am Minecraft Control Center. Synix preparéiert den offiziellen Laufzäit separat, bewaart server.properties an Weltmappen a registréiert déi ersat Lafzäitdateien. Den Server gëtt net automatesch gestart. Start ass blockéiert wann eng opgeholl Laufzäit an de gewielte Profil net averstanen sinn.
+Maacht eng komplett Server Backup ier Dir Versiounen oder Loader ännert. Server Installatioun → Server &amp; version → Save changes → Iwwersiicht → Install / update. Synix preparéiert den offiziellen Laufzäit separat, bewaart server.properties an Weltmappen a registréiert déi ersat Lafzäitdateien. Den Server gëtt net automatesch gestart. Start ass blockéiert wann eng opgeholl Laufzäit an de gewielte Profil net averstanen sinn.
 
 Eng Dateibréck annuléiert net d'Weltännerungen déi gemaach goufen nodeems de Server gestart gouf. Vergiesst net datt eng Welt mat engem neieren Minecraft opgemaach gëtt oder verschidde Mods vun enger méi aler Laufzeit sécher geladen kënne ginn; recuperéieren déi matmaachen voll Backup amplaz.
 
@@ -12106,19 +12106,19 @@ Wann de Problem nach ëmmer bleift, schreift d'Aktioun, den exakte Feeler an e k
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Den speziellen Server schafft GameUserSettings.ini. Synix behält déi generéiert Datei a verwalt d'Serverinstellungen déi duerch Startoptiounen geliwwert ginn.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Erfuerdert eng kompatibel Metamod:Source an SourceMod Build fir dës Serverversioun. Kompiliéiert .smx Plugins ginn an FortressForever/Addons/Sourcemod/Plugins; déi begleitend iwwersetzungen, gamedaten an extensiounen halen hir dokumentéiert folders.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbindungsprobleemer a Spillerzäite</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Installéiert oder aktualiséiert e Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Installéiert oder aktualiséiert e Server MODPACK
 1. Maacht eng voll-Server Backup a stoppen den Server. Benotzt Synix mat normale Windows Berechtigungen.
-2. Setzt an ufänkt déi exakt Minecraft Versioun vum Package, Loader a Loader Build als éischt.
-3. Am Minecraft Kontrollzentrum → Mods &amp; Plugins, wielt Import Server Pack. Wielt e Modrinth .mrpack oder e komplette Server ZIP deen tatsächlech Mods / Plugins an Konfiguratiounsdateien enthält.
+2. Setzt an ufänkt déi exakt Minecraft Versioun vum Package, Loader a Loader Build als éischt. Server Installatioun → Server &amp; version → Save changes → Iwwersiicht → Install / update
+3. Minecraft Kontrollzentrum → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Optional Server Mods ginn iwwersprangen, ausser wann optional Server Mods Include ausgewielt ass. D'Modrinth-Entscheedungen an d'Client-overrides ginn net importéiert.
 5. Iwwerpréift d'Scanresultater, Metadatenkontrollen, verpasst Inhalt an all Dateie déi bäigefüügt, ersat oder geläscht ginn. Bestätegt nëmmen, wann d'Quell an d'Ännerunge passend sinn.
 6. Start manuell no der Installatioun, liest d'Konsole an probéiert eng passend Clientverbindung.
 
-Den Importeur leeft net Pack-Lieferung Startskripter aus, ersetzt Welten oder iwwerschreift Root server.properties. Download de komplette Serverpakket vum Auteur wann en CurseForge Client Export nëmmen e Download Manifest enthält. Private Downloads, net ënnerstëtzt Hosts oder net ënnerstëtzt Loaders brauchen den Autor ënnerstëtzt Server Fichieren; Synix ëmgehéiert d'Beschränkungen vum Provider net.
+Den Importeur leeft net Pack-Lieferung Startskripter aus, ersetzt Welten oder iwwerschreift Root server.properties. Download de komplette Serverpakket vum Auteur wann en CurseForge Client Export nëmmen e Download Manifest enthält. Private Downloads, net ënnerstëtzt Hosts oder net ënnerstëtzt Loaders brauchen den Autor ënnerstëtzt Server Fichieren; Synix ëmgehéiert d'Beschränkungen vum Provider net.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth Downloads sinn hash-checkéiert. Ënnerstëtzt JAR Metadaten ginn op Loader, Client-nëmmen Inhalt, duplizéiert ID'en an deklaréiert Ofhängegkeeten kontrolléiert ouni de JAR ze lafen. Onbekannt Metadaten an komplex Versiounsbereichen brauchen Iwwerpréiwung. E klenge Scan oder e Mangel u identifizéierten Konflikter garantéiert net datt e Mod sécher oder kompatibel ass. Vermisst Abhängegkeeten ginn net roueg erofgelueden.
 
-D'Wiederimport vum selwechte genannt Pack kann seng virdru verwaltete JARs entfernen, déi net méi präsent sinn, awer nëmmen wann dës Dateien nach ëmmer mat hiren opgehollte Hash matmaachen. Net verwaltete JARs a Weltdateien ginn net geläscht. Konfiguratiounsdateien, déi vum neie Package zur Verfügung gestallt ginn, kënnen déi eelere ersetzen; d'View weist se ier Dir bestätegt. Den selwechten Server-ZIP Dateiennumm bei der Aktualiséierung vun deem Pack ze halen, sou datt et als déiselwecht Pack erkannt gëtt.
+Add-on ID  ·  1.0 → 1.1  ·  Entfernt mod-1.0.jar  ·  Addéieren mod-1.1.jar  ·  Ännerung vun der Erhuelung → Ännerungen annuléieren / recuperéieren
 
 D'Weltverwaltung
 Benotzt Welten fir anerkannt Welten ze léieren. Import Welt ZIP kopéiert eng matmaachen-Editioun Welt an en neie genannt Ordner; et iwwerschreift keng existent Welt oder gëtt net tëscht Java an Bedrock konvertéiert. Wielt eng installéiert Welt a Aktivéiert Welt fir den Niveau-Numm an d'Weltinstellunge vu Synix zesummen ze änneren. De nächste Start laadt d'gewielte Welt. D'Ännerung vum Samen beaflosst d'Generatioun vun enger neier Welt, net existent Terrain.
@@ -12216,13 +12216,12 @@ Maacht opziell RCON oder Administratioun Endpunkte lokal, ausser Dir hutt eng s�
 
 3. Offiziell Dokumentatioun: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Erfuerdert eng kompatibel Metamod:Source an SourceMod Build fir dës Serverversioun. Kompiliéiert .smx Plugins ginn am Alter vun Chivalry/Addons/Sourcemod/Plugins; déi begleitend iwwersetzungen, gamedaten an extensiounen halen hir dokumentéiert folders.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
 
-Lizenzrevisioun 1.4  ?? November 11, 2026
+Lizenzrevisioun 1.5 — 2026-12-21
 
 Dëst ass d'Lizenzrevisioun, net d'Synix Appversioun.
 Copyright © 2026 Jason Turner All Rechter reservéiert.
-D'USA Copyright Registratioun Uwendung: Ausgesat
 
 Dës Lizenz gëllt fir d'Synix Control Panel Software, inklusiv säin Quellcode, kompiliéiert Binären, Benotzerinterface, Dokumentatioun, Kunstwerk, Logos an aner enthalen Materialien (kollektiv, d'  ??Software ??).
 
@@ -12573,14 +12572,14 @@ Stoppt de Server ier Dir d'Import zréckbréngt. Doduerch gëtt de ganze ausgewi
 Fir eng vum Provider verwaltet ID, de Remove Selected entfernt dës ID aus der ënnerstëtzer Konfiguratioun vun Synix; et ass net e lokalen Package-Rollback. Synix Rekord Ännerungen et mécht, net all manuell Editioun. Maacht onofhängeg voll-Server Backups: wann Dir e Mod entfernt, kënnt Dir eng Welt onladen oder Mod-besëtzt Inhalt entfernen.
 
 Eng leer Tabell bedeit datt keng ënnerstëtzt Add-ons mat dem ausgewielten Installatiounsberäich an der Sich passen. Loosst de Profil, de Ordner an d'Framework kontrolléieren ier Dir ugitt datt all Dateien op der Disk gesicht goufen.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Open Add Server → Game Support Catalog fir ze kontrolléieren wat Synix iwwer e Spill weess ier Dir en Entrée erstallt. De Katalog benotzt d'Definitiounen déi mat der installéierter Applikatioun enthalen.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Open Add Server → Game Support Catalog fir ze kontrolléieren wat Synix iwwer e Spill weess ier Dir en Entrée erstallt. De Katalog benotzt d'Definitiounen déi mat der installéierter Applikatioun enthalen.
 
 1. Sicht den Numm vum Spill.
 2. Benotzt d'Konfiguratioun, Player-Daten, Crosssplay, Kompatibilitéit oder Verifikatiounsfilter fir d'Lëscht ze verkierzen.
 3. Wielt d'Spill an opmaacht d'Detailer, oder dréckt op d'Rei.
 4. Liest de ënnerstëtzte Setup, Server-Programm, Viraussetzung an Verifikatiounsinformatioun.
 
-Maacht d'Filter kloer wann d'Spill onerwaart ass. Minecraft's Java an Bedrock Choix sinn Deel vu sengem Setup Workflow anstatt zwee austauschbar Modsystemer.
+Liichtfilter    •    Java / Bedrock → Server Dashboard → Minecraft
 
 Liest d'Fäegkeeten sorgfälteg
 E Profil kann eng verwaltet Konfiguratioun, guidéiert Setup, Startinstellungen oder limitéiert/basesch Ënnerstëtzung ubidden. Eng opgelëscht Exekutabel oder Steam AppID beschreift wéi d'Installatioun funktionnéiert; et certifizéiert net all Spillverëffentlechung.
@@ -13012,17 +13011,17 @@ Halt d'Original Backup bis Dir den restauréierte Server an eng Clientverbindung
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Szenarien</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatibel kompiliéiert Mods ginn an Mods/UserCode. Mat der Eco-Versioun vum API passt a behält déi néideg begleitend Verméigen.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Eng Serveroperatioun ass aktuell amgaang</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existent Server registréiert eng ënnerstëtzt Installatioun déi scho op Disk ass. Et ass net eng nei Installatioun an ass anescht wéi den Import vun engem komplette Synix Transferpaket.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existent Server registréiert eng ënnerstëtzt Installatioun déi scho op Disk ass. Et ass net eng nei Installatioun an ass anescht wéi den Import vun engem komplette Synix Transferpaket.
 
 Ier Dir importéiert
 Maacht eng separat Backup, inklusiv all Saves ausserhalb vum Installatiounsordner. Stop den Server an deaktivéiert en anere Manager oder Scheduler deen et starten kann, während Synix et managt.
 
 Registréiert d'Installatioun
-1. Wielt Add Server → Import existent Server.
+1. Minecraft → Import server    •    aner — Wielt Add Server → Import existent Server.
 2. Wielt den aktuellen Server Installatiounsordner, net e Verkéier, ZIP Datei oder Spill Clientordner.
 3. Loosst Synix et kontrolléieren, dann bestätegt de festgestallt Spill, Editioun, ausféierbar an Astellungen.
 4. Gitt den Entrée en eenzegaartegen Numm an fëllt eventuell fehlende Wäerter aus.
-5. Fënnt den Import of, öffnet Konfiguratioun an iwwerpréift seng Weeër a Porte.
+5. Minecraft → Server Installatioun → World &amp; network (Hafen)    •    aner — Fënnt den Import of, öffnet Konfiguratioun an iwwerpréift seng Weeër a Porte.
 6. Fannt d'Readiness aus a maacht dann e kontrolléierte Start. Kontrolléiert, ob d'bestimmte Welt an d'Konfiguratioun geladen waren.
 
 DAT IMPORT Ännerungen
@@ -13733,7 +13732,7 @@ Satisfactory live API Optiounen gehéieren zu sengem Kontrollzentrum a si getren
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Benotzt bestallt CurseForge Projet ID mat dem -mods Argument vum Spill. Cooked WindowsServer Package an d'Provideridentitéit mussen entspriechen; Kopéiert e .uplugin Ordner eleng net eng vun de Provider verwaltet Mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Gitt nëmmen weider nodeems Dir déi néideg Installatiounsschrëtt iwwerpréift hutt.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>GRAW</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Wielt Konfiguratioun fir en existent Server, oder benotzt de Setupfenster wann Dir en erstellt. Ännert nëmmen d'Felder déi fir Äert Spill gëeegent sinn.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server Installatioun    •    aner — Wielt Konfiguratioun fir en existent Server, oder benotzt de Setupfenster wann Dir en erstellt. Ännert nëmmen d'Felder déi fir Äert Spill gëeegent sinn.
 
 Ufanklech a fortgeschratt Modus
 Den Ufängermodus betont allgemeng Astellungen an den empfohlenen Startbefehl. De fortgeschrattem Modus weist zousätzlech technesch Kontrollen, dorënner ënnerstëtzt RCON an roh Startoptiounen. De Modus ze schalten läscht net gespäichert Wäerter. Discord Notifikatioune sinn an entweder Modus verfügbar.

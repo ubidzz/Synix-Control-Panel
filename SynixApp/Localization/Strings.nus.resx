@@ -11256,7 +11256,7 @@ Mi̱ ci̱ ɣöthpi̱e̱e̱l ɛ ŋot /kenɛ la̱t: {5}</value>
     <value>Ji̱i̱ muɔ̱ɔ̱n mi̱ ca kuany la̱t kɛ gua̱a̱th in dɔ̱ŋ? Ɛn ɣɔw in te thi̱n ŋotdɛ kɛ ta̱a̱diɛn. Luɔ̱tdɛ ni̱ jɛn ɣɔw mi̱ ro̱ŋ kɛ ta̱a̱ kä server ɛmɛ, version, kɛnɛ modni̱.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ji̱i̱ kä ɣöö ba kɔmpi̱e̱e̱r mi̱ ŋa̱th? Kä Modrinth pa̱k mi̱ de̱e̱ rɔ̱ luäŋ kɛ ka̱m raar ti̱ ca gɔ̱a̱r piny kä HTTPS tin ca nhɔk. Modni̱ kɛnɛ game scriptni̱ laa la̱tkɛ ko̱di̱ rɛy game server. Layout,hash,compatibility, kɛnɛ antivirus check tëë thi̱n /cikɛ luäk kɛ kui̱ ga̱ŋä. Guicni̱ ti̱ ci̱ rɔ̱ gɛr kɛ nhiam kä bi̱i̱ kɛ lät.</value>
+    <value>Ji̱i̱ kä ɣöö ba kɔmpi̱e̱e̱r mi̱ ŋa̱th? Kä Modrinth / CurseForge pa̱k mi̱ de̱e̱ rɔ̱ luäŋ kɛ ka̱m raar ti̱ ca gɔ̱a̱r piny kä HTTPS tin ca nhɔk. Modni̱ kɛnɛ game scriptni̱ laa la̱tkɛ ko̱di̱ rɛy game server. Layout,hash,compatibility, kɛnɛ antivirus check tëë thi̱n /cikɛ luäk kɛ kui̱ ga̱ŋä. Guicni̱ ti̱ ci̱ rɔ̱ gɛr kɛ nhiam kä bi̱i̱ kɛ lät.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kä thɛkni̱ guickɛ metadata̱ a /ka̱n ko̱d mi̱ cɔali̱ mod läth. Kä ta̱a̱ versionni̱ ti̱ di̱i̱t, ta̱a̱ in te thi̱n, kɛnɛ tha̱a̱ŋ metadata̱ mi̱ ci̱ rɔ̱ mat/ci̱e̱e̱e̱e̱e̱ rɔ̱ riali̱kä kɛ gɔ̱a̱r. Kɛn theki̱cni̱ ti̱ti̱ /cikɛ luäk kɛ ɣöö bi̱ kɛn rɔ̱ mat kiɛ /thiɛl malware.</value>
@@ -11636,13 +11636,13 @@ ARK bɛ duɔ̱ɔ̱p ɛmɛ luäk piny kä {2} mëë ci̱i̱ thërbɛr tok. Synix 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Luɔ̱l piny kɛnɛ wä nhiam</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java tekɛ rcon.password; Bedrock thilɛ mi̱ caa la̱t ɛ Java RCON. Kä ta̱a̱ in caa la̱t kɛ UTF-8 /ci̱kɛ ta̱a̱ in laa lätkɛ kɛ ta̱a̱ ta̱a̱ in tä kä RCON. Ŋi̱i̱cni̱ server kɛnɛ client kɛɛl.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Cuaa pa̱a̱k tin te thi̱n kɛnɛ filelist.xml pa̱a̱k kɛɛl kä bi̱ pa̱a̱kni̱ la̱t rɛy ta̱a̱ serverä. Kä guir tin ca la̱t ɛ nɛy ti̱ tä kɛ gua̱a̱th mi̱ di̱i̱t ɛlɔ̱ŋ guic duɔ̱ɔ̱p tin te thi̱n.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Lätni̱ gua̱a̱th ɛmɛ kɛ ɣöö bi̱ ji̱e̱e̱e̱ server in nhiam. Synix cuɛ jɛ la̱t rɛy kɔmpi̱e̱e̱e̱th ɛmɛ, kɛ kui̱ ɛmɔ ba kɔmpi̱e̱e̱e̱e̱th mi̱ ci̱ naath ŋar. /Cuarɛ ɣöö bi̱ ji̱ luäŋ kɛ gɔ̱a̱r ruac mi̱ ba la̱t kɛ kui̱i̱ mi̱ caa go̱o̱r.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Lätni̱ gua̱a̱th ɛmɛ kɛ ɣöö bi̱ ji̱e̱e̱e̱ server in nhiam. Synix cuɛ jɛ la̱t rɛy kɔmpi̱e̱e̱e̱th ɛmɛ, kɛ kui̱ ɛmɔ ba kɔmpi̱e̱e̱e̱e̱th mi̱ ci̱ naath ŋar. /Cuarɛ ɣöö bi̱ ji̱ luäŋ kɛ gɔ̱a̱r ruac mi̱ ba la̱t kɛ kui̱i̱ mi̱ caa go̱o̱r.
 
-1. Jiɛc Synix kä bi̱ guic mi̱ ca la̱t ɛ SteamCMD thuɔ̱k.
-2. Yi̱e̱e̱k Add Server, kɛ kɔrɛ la̱tdɛ server mi̱ pay tuɔɔk. Mi̱ ci̱ kɛn kɔmpi̱i̱e̱l thërbɛr te thi̱n, kuany Import Existing Server gua̱a̱thdɛ.
-3. Rɛy General, cu ciöt thërbɛr mi̱ dɔ̱ŋ la̱t kä bi̱ ŋar. Yi̱e̱e̱e̱ edition, game version, kiɛ loader mi̱ ci̱ rɔ̱ jɔɔc kä ti̱ti̱.
+1. Synix → Server Dashboard → Minecraft    •    Ti̱ kɔ̱kiɛn — Jiɛc Synix kä bi̱ guic mi̱ ca la̱t ɛ SteamCMD thuɔ̱k.
+2. Minecraft → New server / Import server    •    Ti̱ kɔ̱kiɛn — Yi̱e̱e̱k Add Server, kɛ kɔrɛ la̱tdɛ server mi̱ pay tuɔɔk. Mi̱ ci̱ kɛn kɔmpi̱i̱e̱l thërbɛr te thi̱n, kuany Import Existing Server gua̱a̱thdɛ.
+3. Minecraft → Server &amp; version (Cäät kä Server, Mi̱ ca la̱t la̱t)    •    Ti̱ kɔ̱kiɛn — Rɛy General, cu ciöt thërbɛr mi̱ dɔ̱ŋ la̱t kä bi̱ ŋar. Yi̱e̱e̱e̱ edition, game version, kiɛ loader mi̱ ci̱ rɔ̱ jɔɔc kä ti̱ti̱.
 4. Duundɛ ɣöö guirɛ luɔt tin ca la̱t ɛ ji̱, mi /ciɛ ɣöö deri duɔ̱ɔ̱r dɔ̱diɛn go̱r. Kä guicɛ gua̱a̱th mi̱ ci̱ rɔ̱ riali̱kä thi̱n kä guicɛ ruac in go̱o̱r kɛ kui̱i̱ mi̱ ci̱ rɔ̱ riali̱kä piny
-5. Kääri̱ Save Server. Nɛmɛ cuɛ la̱t mi̱ caa gɔ̱a̱r rɛy ta̱a̱dɛ; /cɛ lot ni̱ ɣöö ci̱ ŋar thuɔ̱k.
+5. Minecraft → Review → Install server    •    Ti̱ kɔ̱kiɛn — Kääri̱ Save Server. Nɛmɛ cuɛ la̱t mi̱ caa gɔ̱a̱r rɛy ta̱a̱dɛ; /cɛ lot ni̱ ɣöö ci̱ ŋar thuɔ̱k.
 6. Yi̱e̱e̱ wäc ɛmɔ kä yi̱e̱e̱ Start. Luɔ̱ŋni̱ ɣöö bi̱ läth piny kɛnɛ tok kɛ ta̱a̱ riali̱kä kɛ nhiam kɛ thuɔ̱k, kɛ guɔ̱ɔ̱r mi̱ ca la̱t ɛ Synix.
 7. Lätni̱ ta̱a̱ mi̱ caa la̱t ɛ game, ce̱tkɛ gua̱a̱th mi̱ ci̱ rɔ̱ mat thi̱n, mi̱ ci̱ ko̱o̱ri̱ rɔ̱ mat thi̱n, kiɛ la̱tdɛ mi̱ ci̱ rɔ̱ mat thi̱n rɛy game server manager.
 8. Mi̱ ci̱ rɔ̱ mat kä kɔmpi̱e̱e̱e̱t ɛmɛ kiɛ mi̱ dɔ̱ŋ rɛy nämbäri̱du. Mi̱ ci̱ jɛn lät, la̱t ni̱ backup kɛ nhiam mi̱ ci̱i̱ modi̱thni̱ mat kiɛ lätni̱ ti̱ di̱t.
@@ -11859,36 +11859,36 @@ Mi̱ ci̱kɛ details kiɛ ri̱thɔ̱ɔ̱r-monitor window thi̱n /ci̱kɛ ŋar. L
 2. Lätni̱ ta̱a̱ ca̱ri̱ ti̱ ca la̱t ɛ server kɛ ɣöö bi̱ kɛn map mi̱ ca kuany, tickers, kɛnɛ pa̱i̱drɔni̱ lat.
 
 3. Rɛy ruaacni̱kiɛn: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Yi̱e̱e̱e̱ kä Minecraft edition kɛ nhiam mi̱ ci̱e̱ modni̱ kiɛ ca̱a̱p matä. Kä Java kɛnɛ Bedrock kɛ ta̱a̱ serverni̱ ti̱ gööl; Bedrock /ciɛ Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server folder (Java → Start.bat, Bedrock → bedrock_server.exe). Yi̱e̱e̱e̱ kä Minecraft edition kɛ nhiam mi̱ ci̱e̱ modni̱ kiɛ ca̱a̱p matä. Kä Java kɛnɛ Bedrock kɛ ta̱a̱ serverni̱ ti̱ gööl; Bedrock /ciɛ Java loader.
 
 Cäät kä SERVER
-1. Lätni̱ Minecraft mi̱ gɔ̱a̱r kä kuanyni̱ Java kiɛ Bedrock.
-2. Kɛ kui̱ Java, nhɔakɛ kä Minecraft version, loader, kɛnɛ compatible loader version mi̱ ca thɛlɛktör.
-3. Guicɛ gua̱a̱th in te thi̱n, gua̱a̱th ŋarä mi̱ ci̱ tuɔɔk, gua̱a̱th mi̱ ci̱ ŋar, ca̱a̱p ti̱ti̱, ci̱e̱ni̱, kɛnɛ gua̱a̱th tin ci̱e̱ thi̱a̱k.
-4. Ji̱i̱ni̱ kä Ji̱i̱ni̱ kɛ Synix.
-5. Ŋi̱i̱c ruac kiɛ la̱tdiɛn kɛ nhiam kɛ nhiam kä /ci̱ɛ bi nhɔk.
-6. Ciaa li̱w kɛ ɣöö bi ɣɔw ɛ la thuɔ̱k, kä cuarɛ jɛ mat kɛ ta̱a̱ mi̱ ce̱tkɛ mi̱ ci̱ luäk kɛnɛ ta̱a̱ in ci̱ rɔ lot.
+1. New server → Java / Bedrock
+2. Server &amp; version → Cäät kä Server, Mi̱ ca la̱t la̱t. Kɛ kui̱ Java, nhɔakɛ kä Minecraft version, loader, kɛnɛ compatible loader version mi̱ ca thɛlɛktör.
+3. World &amp; network → Map / ɣɔw, Kuay wecmuɔ̱n, Mi̱ la̱t ŋarä, Max Players, Kua̱a̱r (Java → Server RAM (GB), Query, RCON)
+4. Mi̱ /ci̱ rɔ lot — Automation (Backupni̱, Lätdɛ jɛ nyɔk kɛ tok) · Discord
+5. Review → Install server. Ŋi̱i̱c ruac kiɛ la̱tdiɛn kɛ nhiam kɛ nhiam kä /ci̱ɛ bi nhɔk.
+6. Cuaa jɛ tok. Ciaa li̱w kɛ ɣöö bi ɣɔw ɛ la thuɔ̱k, kä cuarɛ jɛ mat kɛ ta̱a̱ mi̱ ce̱tkɛ mi̱ ci̱ luäk kɛnɛ ta̱a̱ in ci̱ rɔ lot.
 7. Ji̱i̱muɔ̱ɔ̱n lätni̱ kɛ nhiam mëë /ka̱nɛ modi̱tni̱ la̱t.
 
 Java kɛnɛ BEDROCK
-Java nhökni̱ cu määni̱ Vanilla, Fabric, Forge, NeoForge, Paper, kɛnɛ Purpur gua̱a̱th in te thi̱n. La̱t ni̱ version kɛnɛ la̱tni̱ thɛlɛktöri̱; Paper kɛnɛ Purpur la̱tkɛ plugini̱, kä Fabric, Forge, kɛnɛ NeoForge la̱tkɛ modni̱kiɛn ti̱ gööl. Synix cuɛ gua̱a̱th la̱t mi̱ ca kuany luäŋ kɛ yuɔr piny kä läätdɛ.
+Java → Server &amp; version → Luɔ̱ɔ̱t ŋarä + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugini̱. Nɛnɛ metadata JAR kɛnɛ ta̱a̱ in te thi̱n, la̱thɛ rɔ̱ add-ɔnni̱, kiɛ guicɛ pa̱k mi̱ ci̱ cop. Läätni̱ ta̱a̱ ŋarä mi̱ thuɔ̱k kɛnɛ ta̱a̱ la̱t loader. Kä theki̱rɔ̱ pa̱a̱mbi̱li̱ti̱ laa la̱tkɛ kä /ci̱kɛ nyuɔ̱th jɛ ɛn ɣöö ko̱öd ɛ mi̱ ro̱ŋ kiɛ ɛn ɣöö mod diaal bi̱ lät.
 
 Bedrock la̱tdɛ kɛ Bedrock Dedicated Server pa̱kdɛ kä /cɛ Java la̱t.
 
 Lätni̱ Rɛy Cäätni̱
 Kääri̱ loader in go̱o̱r ji̱ modi̱. Cäätdɛ kɛ Minecraft version, loader, dependency, kɛnɛ ŋɔaani̱ tin go̱o̱r kɛn ɛ gua̱n la̱t.
 
-Fabric, Forge, NeoForge, kɛnɛ plugin-server pa̱kni̱ /cikɛ rɔ̱ gɛr. Mi̱ ca ta̱a̱ modi̱ni̱ kiɛ pi̱li̱gi̱ni̱ pa̱ldɛr /ci̱kɛ luäŋ kɛ la̱th mi̱ go̱o̱r mi̱ la lo̱o̱r kiɛ thërbi̱ra̱m. Browse Catalog /ci̱ɛ mo̱dpack kiɛ dependency installation mi̱ caa la̱t kärɔa.
+Fabric / Quilt, Forge, NeoForge, kɛnɛ plugin-server pa̱kni̱ /cikɛ rɔ̱ gɛr. Mi̱ ca ta̱a̱ modi̱ni̱ kiɛ pi̱li̱gi̱ni̱ pa̱ldɛr /ci̱kɛ luäŋ kɛ la̱th mi̱ go̱o̱r mi̱ la lo̱o̱r kiɛ thërbi̱ra̱m. Browse Catalog /ci̱ɛ mo̱dpack kiɛ dependency installation mi̱ caa la̱t kärɔa.
 
 Rɛy ca̱a̱p
-Configure bɛ server.properties kɛnɛ edition-specific settings la̱t. Java cuɛ la̱t mi̱ cɔali̱ Spectator. Kä pek kuakni̱ kɛnɛ ŋuɔ̱tni̱ tin caa la̱t ɛ Minecraft
+Läät kä serbi̱r → Rɛy gɔ̱rä (Java / Bedrock). Java cuɛ la̱t mi̱ cɔali̱ Spectator. Kä pek kuakni̱ kɛnɛ ŋuɔ̱tni̱ tin caa la̱t ɛ Minecraft
 
-Kä Server Options, lëëp Minecraft Control Center. Kä gua̱a̱th mi̱ tä thi̱n ɛ la gua̱a̱th mi̱ ca riali̱kä kɛ ta̱a̱ in tä thi̱n kä server. Edit File cuɛ gɔ̱a̱r kɛ ruaacni; Structured Editor cuɛ la̱t kɛ ta̱a̱ in te thi̱n mi̱ ŋa̱ckɛ ta̱a̱dɛ. Kɛn da̱ŋ rɛw ti̱ ca gɛr guic kɛ gua̱a̱th in ci̱ thërbɛr te thi̱n. Ŋäc server.properties ti̱ ca ŋa̱c ce̱tkɛ porti̱, player limit, wi̱i̱ muɔ̱ɔ̱n, seed, mode, kɛnɛ command-channel settings cu kɛn Synix guic bä. Ɛn ciöt in ca lat/MOTD cɛ te raar kä ciöt mi̱ caa gɔ̱a̱r thi̱n. Mi̱ /ci̱ ŋa̱c ɛn ta̱a̱ in ca la̱t ɛ mɔd cuɛ te rɛydɛ kärɔa.
+Cäŋɛ cuɔ̱ŋ → Mi̱ ca la̱t /ca la̱t → Ja̱a̱k mi̱ ca kuany / Rɛy ruaacni̱ ti̱ caa täth. Lätdɛ server.properties kɛnɛ mod/plugin ta̱a̱ in tä thi̱n. Kɛn luɔt tin caa la̱t ɛ Synix cua kɛ yiath piny mi̱ ca server.properties tɔ̱w. Ci̱öt mi̱ ca la̱t / MOTD ɛ te raar kä ci̱öt gua̱thni̱ ti̱ gööl. Mi̱ ci̱ ri̱thtɛrji̱th rɔ nyɔk kɛ la̱th raar mi̱ caa riali̱kä mi̱ ca cuɔ̱ŋ.
 
 Synix la̱thkɛ rɔ̱ tin ca riali̱kä kɛ nhiam kɛ kɔr kä mëë cɛ gɔ̱a̱r kiɛ mëë cɛ tok, kɛnɛ gua̱a̱th ëë ci̱ Refresh la̱t kɛ gua̱a̱th mi̱ ci̱e̱ jɛ cuɔ̱ŋ. Mi̱ ci̱ duɔ̱ɔ̱p mi̱ caa riali̱kä raar ɛ /ci̱ thuɔ̱k kiɛ mi̱ ci̱ rɔ̱ riɛk kɛ mi̱ dɔ̱diɛn, cuɔ̱ŋ ni̱ rik mi̱ cɔali̱ ciötdɛ gua̱a̱th in bi̱ serbɛr la̱t ni̱ wal. Rɛy gua̱a̱th mi̱ ci̱e̱ thi̱a̱k, ɛ jɛn gua̱a̱th in ci̱e̱ thi̱a̱k. lɛ nyɔk kɛ lɛp kɛ ɣöö ba ŋɔaani̱ tin pay tuɔɔk la̱t.
 
 CHANGING THE SERVER RUNTIME
-Duundɛ ɣöö bi̱i̱ mi̱ ci̱e̱ rɔ̱ riali̱kä kɛ kui̱i̱ kä min ca la̱t ɛ ji̱ kɔmpi̱e̱e̱e̱r mi̱ di̱i̱t mëë /ci̱i̱ versionni̱ kiɛ lo̱derni̱ gɛr. Yi̱i̱ runtime in pay tuɔɔk rɛy Setup, guuri̱ röm in ca guic, kä cuɛɛ wä la̱t runtime rɛy Minecraft Control Center. Synix cuɛ gua̱a̱th la̱t in caa rialikä la̱t kɛ puɔ̱nydɛ, cuɛ server.properties kɛnɛ gua̱a̱th mi̱ tä thi̱n la̱t thi̱n, kä cuɛ tha̱a̱ŋ gua̱a̱th la̱t ëë ca loc thi̱n la̱t. Jɛn /ci̱kɛ serbi̱r bi̱ la̱t ɛ lɔ̱ŋ. Mi̱ ci̱ runtime mi̱ ca gɔ̱a̱r kɛnɛ pröfil mi̱ ca kuany /ci̱kɛ mat.
+Duundɛ ɣöö bi̱i̱ mi̱ ci̱e̱ rɔ̱ riali̱kä kɛ kui̱i̱ kä min ca la̱t ɛ ji̱ kɔmpi̱e̱e̱e̱r mi̱ di̱i̱t mëë /ci̱i̱ versionni̱ kiɛ lo̱derni̱ gɛr. Läät kä serbi̱r → Server &amp; version → Save changes → Guäcdɛ → Install / update. Synix cuɛ gua̱a̱th la̱t in caa rialikä la̱t kɛ puɔ̱nydɛ, cuɛ server.properties kɛnɛ gua̱a̱th mi̱ tä thi̱n la̱t thi̱n, kä cuɛ tha̱a̱ŋ gua̱a̱th la̱t ëë ca loc thi̱n la̱t. Jɛn /ci̱kɛ serbi̱r bi̱ la̱t ɛ lɔ̱ŋ. Mi̱ ci̱ runtime mi̱ ca gɔ̱a̱r kɛnɛ pröfil mi̱ ca kuany /ci̱kɛ mat.
 
 Mi̱ ci̱ fi̱i̱li̱ rɔ nyɔk kɛ loc jɔk /ci̱kɛ ri̱e̱t ŋɔaani̱ tin ca la̱t kɛ kɔr kä mi̱ ci̱ server ɛ tok. /Cuarɛ jɛ car ɛn ɣöö ɣɔw mi̱ ca lɛp kɛ Minecraft mi̱ pay tuɔɔk kiɛ modi̱ ti̱ gööl dëë la̱t ɛ runtime mi̱ ci̱ di̱t. Lätni̱ nɛy tin ci̱ rɔ̱ pa̱a̱r kɛ ɣöö bi̱ kɛn rɔ̱ rep.
 
@@ -12106,19 +12106,19 @@ Mi̱ ci̱ rik ŋot thi̱n, gɔ̱a̱ri̱ min ca la̱t, mi̱ cɔali̱ error in thu
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Kä kɔmpi̱e̱e̱r mi̱ ca la̱t la̱tdɛ GameUserSettings.ini. Synix cuɛ ta̱a̱dɛ la̱th piny kä cuɛ la̱tdɛ la̱t kɛ ta̱a̱ serverä mi̱ caa ka̱m raar.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Go̱o̱rɛ ɣöö ba Metamod:Source kɛnɛ SourceMod la̱t kɛ kui̱i̱ kä server version ɛmɛ. Pi̱l-gi̱ni̱ .smx ti̱ ca gɔ̱a̱r laa wäkɛ rɛy pi̱l-gi̱ni̱ /addons/sourcemod/plugins; kä latkɛ jɛ kɛɛl, gamedata kɛnɛ ta̱a̱ mi̱ ca la̱t ɛ nɛy ti̱ gööl.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kɛn ɣɔ̱ɔ̱n ti̱ ca mat kɛnɛ pek ŋarä</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>läth kiɛ la̱t modpack kä thärbɛr
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>läth kiɛ la̱t modpack kä thärbɛr
 1. La̱tdɛ mi̱ ca la̱t ɛ la̱a̱t mi̱ di̱i̱t kä cuɔ̱ŋkɛ jɛ. Läätdɛ Synix kɛ ŋuɔ̱t Windows ti̱ ca la̱t.
-2. Ŋi̱i̱c kä la̱thkɛ jɛ kä ta̱a̱ in thuɔ̱k Minecraft version, loader, kɛnɛ loader build nhiam.
-3. Rɛy Minecraft Control Center → Mods &amp; Plugins, kuany Import Server Pack. Yi̱e̱e̱k Modrinth .mrpack kiɛ server ZIP mi̱ cu te thi̱n mi̱ tä kɛɛ modi̱/plugini̱ tin thuɔ̱ɔ̱k kɛnɛ fa̱i̱li̱ ta̱a̱dɛ.
+2. Ŋi̱i̱c kä la̱thkɛ jɛ kä ta̱a̱ in thuɔ̱k Minecraft version, loader, kɛnɛ loader build nhiam. Läät kä serbi̱r → Server &amp; version → Save changes → Guäcdɛ → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mi̱ /ka̱n mi̱ ci̱ lot ni̱ ɣöö ba la̱t mi̱ ci̱ lot ni̱ ɣöö ba la̱t mi̱ ci̱ lot ni̱ ɣöö ba la̱t mi̱ ci̱ lot ni̱ ɣöö ba la̱t la̱t mi̱ ci̱ lot ni̱ ɣöö ba la̱t mi̱ ci̱ lot ni̱ ɣöö bi̱ la̱t la̱t la̱t mi̱ ci̱ lot ni̱ jɛn. Mi̱ caa la̱t ɛ ji̱ ŋäthä kärɔa Modrinth mi̱ /ci̱kɛ gɔ̱a̱r kɛnɛ mi̱ /ci̱kɛ gɔ̱a̱r kä mi̱ /ci̱kɛ gɔ̱a̱r.
 5. Guicni̱ raar thanyä, metadata guicni̱, thi̱a̱k ŋɔaani̱, kɛnɛ fa̱i̱l diaal tin bi̱kɛ mat, loc, kiɛ woc. Ŋi̱i̱cdɛ kärɔa mi̱ ci̱ gua̱a̱th kɛnɛ ta̱a̱ in ca gɛr ɛ gɔaa.
 6. Ji̱i̱ni̱ käp ɛ la̱t mi̱ ci̱ rɔ̱ rialikä kɛ kɔr kä min ca la̱th thi̱n, läri̱ kɔmpi̱e̱l, kä ɣɔ̱ɔ̱n i̱di̱ ɛn ɣöö bi̱ duɔ̱ɔ̱p mi̱ ci̱ rɔ̱ pa̱a̱r.
 
-Ɛn ram in kɔk ŋɔak piny /cɛ la̱a̱t tin caa la̱th thi̱n la̱th lät, /cɛ wi̱cmuɔ̱ɔ̱n gɛr, kiɛ /cɛ root server.properties gɔ̱a̱r piny. Mi̱ ci̱ CurseForge mi̱ la̱thkɛ raar kä kɔmpie̱e̱n te ni̱ jɛn kärɔa kä min ca ka̱m raar. Kɛn ti̱ /ka̱n la̱th piny, tin /ka̱n luäk kiɛ tin /ka̱n ku lɛ luäk laa go̱o̱r kɛn ni̱ tɔ̱ɔ̱w ti̱ caa kuëŋ gua̱a̱th kɛl. Synix /cɛ luäŋ kɛ yor piny kä min la̱tkɛ.
+Ɛn ram in kɔk ŋɔak piny /cɛ la̱a̱t tin caa la̱th thi̱n la̱th lät, /cɛ wi̱cmuɔ̱ɔ̱n gɛr, kiɛ /cɛ root server.properties gɔ̱a̱r piny. Mi̱ ci̱ CurseForge mi̱ la̱thkɛ raar kä kɔmpie̱e̱n te ni̱ jɛn kärɔa kä min ca ka̱m raar. Kɛn ti̱ /ka̱n la̱th piny, tin /ka̱n luäk kiɛ tin /ka̱n ku lɛ luäk laa go̱o̱r kɛn ni̱ tɔ̱ɔ̱w ti̱ caa kuëŋ gua̱a̱th kɛl. Synix /cɛ luäŋ kɛ yor piny kä min la̱tkɛ.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloadni̱ cua kɛ yiath piny. Kä metadata JAR mi̱ caa luäk cua guic kɛ gua̱a̱th la̱tdiɛn, kɛ ta̱a̱ mi̱ ci̱ rɔ lot kärɔa, kɛ dupli̱ IDni̱, kɛnɛ ta̱a̱ in ca lat cieeŋ mi̱ /ca JAR bi̱ lät. Kä metadata tin /ca ŋa̱c kɛnɛ ta̱a̱ versionni̱ ti̱ gööl la görkɛ ɣöö ba kɛ guic. Mi̱ ci̱ ca̱a̱p kiɛ mi̱ ci̱ thiɛl ŋaknɔmni̱ ti̱ ca ŋa̱c /ci̱kɛ jɛ lar ɛn ɣöö mod ɛ mi̱ ro̱ŋ kiɛ mi̱ ro̱ŋ. Kä ta̱a̱ in ci̱ bath /ca jɛ bi luäŋ kɛ yuɔr piny.
 
-Mi̱ ca pa̱a̱k mi̱ cɔali̱ ɛ kɛl nyɔk kɛ ka̱m raar, derɛ JARni̱ tëë caa la̱t thi̱n tin /ka̱n ŋot thi̱n, duŋni̱ ɣöö bi̱ kɛn fa̱i̱li̱ tɔ̱tɔ̱ ŋot kɛ matdiɛn kɛ ti̱ ca gɔ̱r. JARni̱ ti̱ /ka̱n la̱t kɛnɛ fa̱i̱li̱ wi̱i̱muɔ̱ɔ̱n /ka̱n kɛ woc. Kä ta̱a̱ in tä thi̱n kɛ ta̱a̱ in tä thi̱n kɛ ta̱a̱ in di̱i̱t kɛ ta̱a̱ in tä thi̱n Ɛn guäc in nhiam cuɛ kɛ nyuɔ̱th ɛ ŋot /ka̱n jɛ luäk. Duundɛ ɣöö bi̱ ciöt mi̱ cäät kä server-ZIP mi̱ ci̱ rɔ̱ nyɔk kɛ la̱t mëë ca pa̱a̱k ɛmɔ jakä ŋa̱c i̱ ɛ jɛn pa̱a̱k ɛmɔ.
+Ŋi̱i̱c mi̱ dɔ̱ŋ  ·  1.0 → 1.1  ·  Ka̱m raar mod-1.0.jar  ·  Kuɛ la̱t mod-1.1.jar  ·  Gɛ̈ɛ̈r ni̱ ɣöö bi̱ kɛn rɔ̱ riali̱kä → Lätni̱ / luäkni̱ ti̱ ca gɛr
 
 NJƆM DUNYALä
 Läätni̱ wi̱i̱ muɔ̱ɔ̱n kɛ ɣöö bi̱ kɛn wi̱i̱ muɔ̱ɔ̱n ti̱ ca ŋa̱c gɔ̱r. Ji̱i̱n World ZIP copkɛ ɣɔw kɛl mi̱ ci̱ rɔ̱ mat kɛ ta̱a̱ in ca gɔ̱r rɛy bo̱o̱th mi̱ pay cɔali̱; /cɛ ɣɔw mi̱ te thi̱n gɔ̱a̱r nhial kiɛ gɛr kam Java kɛnɛ Bedrock. Yi̱e̱e̱e̱ wi̱i̱ muɔ̱ɔ̱n mi̱ ca yi̱k kä Activate World kɛ ɣöö bi̱ ciöt wi̱i̱ muɔ̱ɔ̱n kɛnɛ Synix guic kɛɛl. Kä min dɔ̱ŋ bɛ ben raar ɛ jɛn piny in ca kuany. Mi̱ ca kuay gɛr cuɛ tekɛ luɔt kɛ ɣöö bi̱ ɣɔw mi̱ pay tuɔɔk ben, kä /ci̱ɛ gua̱a̱th ëë wal.
@@ -12216,13 +12216,12 @@ Ji̱i̱ni̱ RCON kiɛ ti̱ caa riali̱kä la̱t kɛ gua̱a̱th in te thi̱n, ɛ 
 
 3. Rɛy ruaacni̱kiɛn: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Go̱o̱rɛ ɣöö ba Metamod:Source kɛnɛ SourceMod la̱t kɛ kui̱i̱ kä server version ɛmɛ. Pi̱l-gi̱ni̱ .smx ti̱ ca gɔ̱a̱r laa wäkɛ rɛy runi̱ ti̱ gööl/mi̱ ca la̱t/ri̱e̱e̱e̱e̱e̱l/pi̱l-gi̱ni̱; kä latkɛ jɛ kɛɛl, gamedata kɛnɛ ta̱a̱ mi̱ ca la̱t ɛ nɛy ti̱ gööl.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERITARY SOURCE-AVAILABLE LICENSE
 
-Lithɛni̱cin ri̱e̱t 1.4 Kɛn da̱ŋ wäl 11, 2026
+Lithɛni̱cin ri̱e̱t 1.5 — 2026-12-21
 
 Nɛmɛ ɛ mi̱ ca riali̱kä li̱e̱e̱e̱e̱kä, /ciɛ min ci̱ tuɔɔk kä Synix.
 Copyright © 2026 Jason Turner Kɛn ŋuɔ̱t diaal tɔ̱tɔ̱.
-United States Rɛy gɔ̱rä ŋuɔ̱tni ti̱ caa gɔ̱a̱r kɛ kui̱i̱ ŋuɔ̱tni tin caa gɔ̱a̱r:
 
 Ɛn li̱thɛni̱ ɛmɛ lotdɛ rɔ kɛ kui̱ kä Synix Control Panel software, amäni̱ ko̱o̱o̱r in bëë thi̱n, binari̱ tin ca gɔ̱a̱r, user interface, da̱ktɔri̱, artwork, logöni̱, kɛnɛ ŋɔaani̱ kɔ̱kiɛn ti̱ caa mat thi̱n (kɛ kɛɛl,  ??Software ??).
 
@@ -12573,14 +12572,14 @@ Thi̱i̱k thärbɛr ɛ ŋot /ka̱nɛ ni̱ luɔ̱c jɔk. Nɛmɛ bɛ yi̱o̱w diaa
 Kɛ kui̱ kä ID mi̱ ca la̱t ɛ luäk, Remove Selected bɛ ID ɛmɔ woc kä ta̱a̱ in caa luäk kɛ Synix; ɛ /ci̱ɛ mi̱ ci̱ rɔ̱ rialikä rɛy gua̱thni̱ ti̱ ŋuan. Synix gɔ̱a̱r ta̱a̱ gɛrädɛ, /ciɛ ta̱a̱ gɛrä diaal. Luäkɛ kä ta̱a̱ kɔ̱kä mi̱ /ci̱ te thi̱n: mi̱ ca duɔ̱ɔ̱p mi̱ ci̱ rɔ̱ riali̱kä raar derɛ ɣɔaa jakä /ca jɛ bi̱ luäŋ kɛ läth piny kiɛ derɛ ŋɔaani̱ ti̱ ci̱ rɔ̱ riali̱kä raar.
 
 Ta̱böl mi̱ /thiɛl duɔ̱ɔ̱r lotdɛ ni̱ ɣöö /thiɛlɛ add-ɔnni̱ ti̱ caa luäŋ kɛ mat rɛy gua̱a̱th mi̱ ca kuany mi̱ caa la̱th thi̱n kɛnɛ min go̱o̱rɛ. Mi̱ ci̱ ji̱e̱e̱k Ji̱e̱e̱e̱e̱e̱e̱, guicni̱ pröfil, folder, kɛnɛ ram mi̱ ca la̱t kɛ nhiam kɛ ɣöö bi̱di̱ki̱ diaal tin te wi̱i̱ diski̱ wä guic.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Jiek Add Server → Game Support Catalog kɛ ɣöö bi guic min ŋäc Synix kɛ kui̱ ŋarä mi̱ /ci̱kɛ gɔ̱a̱r. Kä katalögak cuɛ la̱t kɛ latdɛ min ca gɔ̱a̱r rɛy app mi̱ ci̱ täth thi̱n
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Jiek Add Server → Game Support Catalog kɛ ɣöö bi guic min ŋäc Synix kɛ kui̱ ŋarä mi̱ /ci̱kɛ gɔ̱a̱r. Kä katalögak cuɛ la̱t kɛ latdɛ min ca gɔ̱a̱r rɛy app mi̱ ci̱ täth thi̱n
 
 1. Guic ciöt ŋarä.
 2. Läätdɛ kɛ ta̱a̱ in tä thi̱n (configuration), player-data, crossplay, compatibility, kiɛ verification filters kɛ ɣöö ba li̱e̱e̱t jakä thi̱a̱k.
 3. Yi̱e̱e̱e̱ ŋar kä lɛp ŋɔaani̱, kiɛ yi̱e̱e̱e̱e̱ dup rɛw.
 4. Ŋi̱e̱e̱e̱ kä ta̱a̱ in caa luäk, server-prɔgram, mi̱ go̱o̱r naath, kɛnɛ ŋäc ŋɔaani̱.
 
-Mi̱ /ka̱n gua̱a̱th la̱t ŋa̱c, bi̱ yiit kulɛ woc. Java kɛnɛ Bedrock tin ca mɛk ɛ Minecraft la̱thkɛ rɛy la̱tdiɛn ɛ /ci̱kɛ mod mi̱ dëë gɛɛr.
+Kɛn Filteri̱ ti̱ Ca̱a̱r    •    Java / Bedrock → Server Dashboard → Minecraft
 
 Ŋa̱a̱thni̱ Kɛn kɛ Di̱t
 Pöri̱l dɔ̱ŋ derɛ luäk kɛ ta̱a̱ mi̱ ca la̱t, guir mi̱ caa la̱t, la̱t mi̱ ca la̱t, kiɛ thi̱a̱k/thi̱a̱k mi̱ caa luäk. Kä ta̱a̱ la̱t mi̱ ca gɔ̱a̱r kiɛ Steam AppID cuɛ lat kɛ ta̱a̱ la̱t la̱tdiɛn; /ci̱kɛ ŋar gua̱a̱th diaal tin ca la̱t.
@@ -13012,17 +13011,17 @@ Duundɛ ɣöö guicni̱ ta̱a̱ ëë wal amäni̱ mi̱ ci̱i̱ thërbi̱r mi̱ c
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Cär tin ca la̱t</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mi̱ ci̱ rɔ̱ mat kɛ ta̱a̱ mi̱ ca riali̱kä cuɛ wä rɛy Mods/UserCode. Cäätdɛ kɛ Eco version API kä guirɛ kuak tin go̱o̱rɛ.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Kä la̱t thërbi̱r mi̱ te thi̱n jɛn täämɛ</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server gɔ̱a̱rɛ ta̱th mi̱ caa luäk kä tëë thi̱n rɛy diski̱. Jɛn /ci̱ɛ mi̱ ca nyɔk kɛ la̱t kä cuɛ dääk kɛ ɣöö ba duɔ̱ɔ̱p mi̱ caa ka̱m raar kä Synix nööŋ.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server gɔ̱a̱rɛ ta̱th mi̱ caa luäk kä tëë thi̱n rɛy diski̱. Jɛn /ci̱ɛ mi̱ ca nyɔk kɛ la̱t kä cuɛ dääk kɛ ɣöö ba duɔ̱ɔ̱p mi̱ caa ka̱m raar kä Synix nööŋ.
 
 Mëë /kenɛ ji̱ nööŋ
 La̱tdɛ backup mi̱ gööl, amäni̱ ti̱ ca tɔ̱ɔ̱c raar gua̱a̱th mi̱ ca la̱t thi̱n. Yi̱e̱e̱e̱ kä thërbi̱r kä bi̱i̱ni̱ mi̱ dɔ̱diɛn kiɛ ta̱a̱ gua̱th la̱t in dɔ̱ŋ bi̱kɛ jɛ tok kɛ gua̱a̱th mi̱ ci̱ Synix ɛ la̱t.
 
 Rɛjithtɔr INSTALATION
-1. Yi̱i̱k Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Ti̱ kɔ̱kiɛn — Yi̱i̱k Add Server → Import Existing Server.
 2. Yi̱e̱e̱e̱ni̱ pa̱ldɛr mi̱ ca la̱th thi̱n ɛ thuɔ̱k, /ci̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱e̱.
 3. A Synix guic jɛ, kɛ kɔrɛ ŋääcni̱ ɣöö ca ŋar ɛ game, edition, executable, kɛnɛ ta̱a̱dɛ.
 4. Ka̱mkɛ ciöt mi̱ /ci̱ rɔ lot kɛnɛ ɣöö bi̱ kɛn kuak tin ci̱ jɔc gɔ̱r.
-5. Lätni̱ ɣöö ba ji̱ nööŋ, lëp Configure, kä guicɛ duɔ̱ɔ̱p kɛnɛ porthdɛ.
+5. Minecraft → Läät kä serbi̱r → World &amp; network (Kua̱a̱r)    •    Ti̱ kɔ̱kiɛn — Lätni̱ ɣöö ba ji̱ nööŋ, lëp Configure, kä guicɛ duɔ̱ɔ̱p kɛnɛ porthdɛ.
 6. Läthni̱ riali̱kä, kɛ kɔrɛ la̱t ni̱ tuk kɛl mi̱ ca guic. Guic ni̱ ɣɔw in görkɛ kɛnɛ ta̱a̱ in ca riali̱kä.
 
 KƐ NƐ LƐ GƆR RƆ
@@ -13733,7 +13732,7 @@ Mi̱ ci̱ ta̱a̱ in dɔ̱ŋ kiɛ ŋar duɔ̱ɔ̱p mi̱ gɛr kɛ gua̱a̱th in t
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Läätni̱ ɣöö ba CurseForge la̱t i̱thti̱dni̱ kɛ ta̱a̱ ŋaknɔmni̱ kä -mods. Pa̱kni̱ WindowsServer ti̱ ca riali̱kä kɛnɛ ta̱a̱ la̱a̱tdiɛn ba mat; mi̱ ci̱ .uplugin folder kärɔa cop /ci̱ɛ mod mi̱ caa la̱t ɛ läthbi̱r.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ji̱i̱ni̱ kɛ kɔr kä mi̱ ci̱ rɔ̱ guic kɛ gua̱a̱th in ca go̱r.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Läätdɛ</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Yi̱e̱e̱e̱ ɣöö ba kɔmpi̱e̱e̱l mi̱ te thi̱n la̱t, kiɛ lätni̱ yi̱e̱e̱e̱e̱e̱e̱ mi̱ ca cak. Ji̱i̱ni̱ kɛ gua̱a̱th mi̱ ci̱ rɔ lot kɛ ŋar.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Läät kä serbi̱r    •    Ti̱ kɔ̱kiɛn — Yi̱e̱e̱e̱ ɣöö ba kɔmpi̱e̱e̱l mi̱ te thi̱n la̱t, kiɛ lätni̱ yi̱e̱e̱e̱e̱e̱e̱ mi̱ ca cak. Ji̱i̱ni̱ kɛ gua̱a̱th mi̱ ci̱ rɔ lot kɛ ŋar.
 
 MƆ̱thni̱ ti̱ Cäŋkɛ Rɛy kä Ti̱ Ci̱ Rɛy
 Wi̱i̱ mi̱ caa tok kɛ la̱t ɛ la mi̱ ci̱ rɔ̱ riali̱kä ɛlɔ̱ŋ kɛnɛ min ca lar i̱ bi̱ ben raar. Rɔ̱ɔ̱n in di̱i̱t cuɛ nyoth ni̱ ti̱ ŋuan ti̱ gööl, amäni̱ RCON mi̱ caa luäk kɛnɛ ta̱a̱ in la̱tkɛ raar. Mi̱ ci̱ duɔ̱ɔ̱p gɛr /ci̱kɛ luɔt ti̱ ca tɔ̱w bi̱ lɛ car. Lät Discord tekɛ lua̱ŋ kɛ duɔ̱ɔ̱p in rɛwdɛ.

@@ -11256,7 +11256,7 @@ Ta'mirlanishdan oldin yangilanish: {5}</value>
     <value>Keyingi boshlang'ichda tanlangan dunyodan foydalanasizmi? Hozirgi dunyo diskda qoladi. Faqat ushbu serverning nashri, versiyasi va modiga mos keladigan dunyoni tanlang.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ushbu ishonchli server paketini import qilasizmi? Modrinth paketi tasdiqlangan HTTPS manbalaridan ma'lum fayllarni yuklab olish mumkin. Modlar va o'yin skriptlari o'yin serverida kodni ishlaydi. Layout, hash, moslashuvchanlik va mavjud antivirus tekshiruvlari xavfsizlik kafolatini bermaydi. O'zgarishlarni qo'llashdan oldin ularni qayta ko'rib chiqing.</value>
+    <value>Ushbu ishonchli server paketini import qilasizmi? Modrinth / CurseForge paketi tasdiqlangan HTTPS manbalaridan ma'lum fayllarni yuklab olish mumkin. Modlar va o'yin skriptlari o'yin serverida kodni ishlaydi. Layout, hash, moslashuvchanlik va mavjud antivirus tekshiruvlari xavfsizlik kafolatini bermaydi. O'zgarishlarni qo'llashdan oldin ularni qayta ko'rib chiqing.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Tekshirishlar metadatalarni mod kodini yuklamasdan o'qiydi. Murakkab versiyalar doirasi, shartli bog'liqliklar va ba'zi bir to'plamlangan / meros bo'lgan metadatalar qo'lda qayta ko'rib chiqilishini talab qiladi. Ushbu tekshirishlar zararli dasturlarning barqarorligini yoki yo'qligini kafolatlamaydi.</value>
@@ -11636,13 +11636,13 @@ Serverni ishga tushirganingizda ARK ushbu modni {2}-dan yuklaydi. Synix yuklanga
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Yuklab olish va rivojlanish</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Javada rcon.password mavjud; Bedrockda Java RCON tugma punkti o'rnatilmagan. UTF-8 konfiguratsiya qo'llab-quvvatlash har bir RCON mijozining xarakterlarni boshqarish tartibini belgilamaydi. Server va mijozni birgalikda tekshirib ko'ring.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Har bir tarkib paketini va filelist.xml-ni birgalikda saqlang va serverning konfiguratsiyasida paketlarni yoqing. nashr etilgan qo'llanma bayroqlarining versiyasiga bog'liq tafsilotlari; joriy yo'nalishlarni tekshirish.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Birinchi serveringizni yaratish uchun ushbu qo'llanmani ishlating. Synix uni ushbu kompyuterda ishlaydi, shuning uchun odamlar o'ynash paytida kompyuterni yoqib qo'ying. Oddiy qo'llab-quvvatlanadigan o'rnatish uchun ishga tushirish buyruqini yozishingiz shart emas.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Birinchi serveringizni yaratish uchun ushbu qo'llanmani ishlating. Synix uni ushbu kompyuterda ishlaydi, shuning uchun odamlar o'ynash paytida kompyuterni yoqib qo'ying. Oddiy qo'llab-quvvatlanadigan o'rnatish uchun ishga tushirish buyruqini yozishingiz shart emas.
 
-1. Synixni oching va SteamCMD bog'liqlik tekshiruvini tugatishga ruxsat bering.
-2. Serverni qo'shishni tanlang, so'ngra yangi serverni yarating. Agar server fayllari allaqachon mavjud bo'lsa, uning o'rniga mavjud Serverni import qilishni tanlang.
-3. General-da maxsus server nomini kiriting va o'yinni tanlang. Agar bu tanlovlar ko'rinsa, nashr, o'yin versiyasini yoki yuklovchi qismini tanlang.
+1. Synix → Serverlar paneli → Minecraft    •    Boshqalar — Synixni oching va SteamCMD bog'liqlik tekshiruvini tugatishga ruxsat bering.
+2. Minecraft → New server / Import server    •    Boshqalar — Serverni qo'shishni tanlang, so'ngra yangi serverni yarating. Agar server fayllari allaqachon mavjud bo'lsa, uning o'rniga mavjud Serverni import qilishni tanlang.
+3. Minecraft → Server &amp; version (Server nomi, Jildni oʻrnatish)    •    Boshqalar — General-da maxsus server nomini kiriting va o'yinni tanlang. Agar bu tanlovlar ko'rinsa, nashr, o'yin versiyasini yoki yuklovchi qismini tanlang.
 4. Agar boshqa narsa kerak bo'lmasa, taklif etilgan qadriyatlarni saqlang. Qo'llanilgan o'rnatish sahifalarini ko'rib chiqing va pastda kerakli moslama xabarini aniqlang.
-5. Serverni saqlashni tanlang. Bu dashbordga yozuv qo'shadi; bu o'yin o'rnatishni tugatganligini anglatmaydi.
+5. Minecraft → Review → Install server    •    Boshqalar — Serverni saqlashni tanlang. Bu dashbordga yozuv qo'shadi; bu o'yin o'rnatishni tugatganligini anglatmaydi.
 6. Ushbu yozuvni tanlang va boshlang tanlang. Synix ko'rsatadigan har qanday ko'rsatmalarga amal qilib, yuklab olish va dastlabki ishga tushirish tayyorgarligini tugatishga ruxsat bering.
 7. O'yinga tegishli bo'lgan har qanday o'rnatishni to'ldiring, masalan, kelishuv, hisobga kirish yoki o'yindagi server menejerida seans yaratish.
 8. Ushbu kompyuterdan yoki uy tarmoqingizdagi boshqa qurilmadan qo'shiling. Bu ishlaganidan so'ng, o'zgartirishlar kiritishdan yoki katta o'zgarishlar kiritishdan oldin nusxa yarating.
@@ -11859,36 +11859,36 @@ Ma'lumotlar yoki resurslarni nazorat qilish oynasini yopish o'yinni to'xtatmaydi
 2. Xaritani tanlash ro'yxatlari, tikerlar va maxfiy so'zlarni belgilash uchun server sozlamalarini tahrirlang.
 
 3. Rasmiy hujjatlar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Serverlar paneli → Minecraft → Import server → Server jildlari (Java → Start.bat, Bedrock → bedrock_server.exe). Modlar yoki aloqa sozlamalarini tanlashdan oldin Minecraft nashrini tanlang. Java va Bedrock alohida server turlari; Bedrock Java yuklagichi emas.
 
 Serverni oʻrnating
-1. Minecraft yozuvini yaratish va Java yoki Bedrock tanlang.
-2. Java uchun tanlovchilar tomonidan taqdim etiladigan Minecraft versiyasi, yuklovchi va moslashtirilgan yuklovchi versiyasini tanlang.
-3. Dunyo, mahalliy o'yin rejimi, o'yinchi chegarasi, xotira, portlar va qo'llanilgan xavfsizlik maydonlarini ko'rib chiqing.
-4. Synix orqali saqlash va boshlash.
-5. Har qanday kelishuvni qabul qilishdan oldin o'qing.
-6. Dunyo yuklanishni tugatishini kuting, so'ngra moslashtirilgan mijoz nashri va versiyasi bilan qo'shiling.
+1. New server → Java / Bedrock
+2. Server &amp; version → Server nomi, Jildni oʻrnatish. Java uchun tanlovchilar tomonidan taqdim etiladigan Minecraft versiyasi, yuklovchi va moslashtirilgan yuklovchi versiyasini tanlang.
+3. World &amp; network → Xaritasi / dunyo, Jahon urug'lari, O'yin rejimi, Max o'yinchilari, Portlar (Java → Server RAM (GB), Query, RCON)
+4. Opsional — Automation (Nishonchalar, Qayta boshlash) · Discord
+5. Review → Install server. Har qanday kelishuvni qabul qilishdan oldin o'qing.
+6. Boshlang. Dunyo yuklanishni tugatishini kuting, so'ngra moslashtirilgan mijoz nashri va versiyasi bilan qo'shiling.
 7. Modlarni qo'shishdan oldin ish dunyosini tiklang.
 
 JAVA va BEDROCK
-Java variantlariga Vanilla, Fabric, Forge, NeoForge, Paper va Purpur kabi variantlar kiradi. Versiyadan foydalaning va tanlovchilarni yarating; Paper va Purpur plaginlardan foydalanadi, Fabric, Forge va NeoForge o'zlarining moslashtirilgan modlaridan foydalanadi. Synix o'z rasmiy provayderidan tanlangan ishga tushirish vaqtini yuklaydi.
+Java → Server &amp; version → O'yin versiyasi + Yuklovchi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Qo'shimchalar. JAR metadatalari va bog'liqliklarini tekshiring, alohida qo'shimchalarni boshqarish yoki to'liq server paketini ko'rib chiqish. To'g'ri o'yin versiyasi va yuklagichdan foydalaning. Qo'shishchanlik tekshiruvlari maslahatga javob beradi va kod xavfsizligini yoki har bir modning ishlayotganligini isbotlamaydi.
 
 Bedrock rasmiy Bedrock Bag'ishlangan Server paketidan foydalanadi va Javadan foydalanmaydi.
 
 Modlarga moslashing
 Modlar uchun zarur bo'lgan yuklagichni tanlang. Minecraft versiyasi, yuklovchi, bog'liqliklar va mijoz tomonidagi har qanday talablarga mos keladi.
 
-Fabric, Forge, NeoForge va plagin-server paketlari bir-biriga almashtirilishi mumkin emas. Mods yoki plaginlar jildini yaratish kerakli yuklovchi yoki server tuzilmasini o'rnatmaydi. Browse Catalog avtomatik modpack yoki bog'liqlik o'rnatish emas.
+Fabric / Quilt, Forge, NeoForge va plagin-server paketlari bir-biriga almashtirilishi mumkin emas. Mods yoki plaginlar jildini yaratish kerakli yuklovchi yoki server tuzilmasini o'rnatmaydi. Browse Catalog avtomatik modpack yoki bog'liqlik o'rnatish emas.
 
 Konfiguratsiya
-Konfiguratsiya server.properties va nashrga moslamalarni boshqaradi. Java ham spektakl rejimi bilan ta'minlanadi. Texnik qiymatlar va buyruqlar Minecraft kutgan shaklda saqlanadi.
+Server oʻrnatish → nashr (Java / Bedrock). Java ham spektakl rejimi bilan ta'minlanadi. Texnik qiymatlar va buyruqlar Minecraft kutgan shaklda saqlanadi.
 
-Server variantlaridan Minecraft boshqaruv markazini oching. Uning "Setting" sahifasida serverning tahrirlanadigan konfiguratsiya fayllarining ro'yxati mavjud. Faylni tahrirlash matnni tahrirlashni taʼminlaydi; Strukturli muharrir mavjud formatni biluvchi muharrirni taqdim etadi. Ikkalasi ham server to'xtatilganda o'zgarishlarni saqlaydi. Ma'lum server.properties qiymatlari, masalan portlar, o'yinchi chegarasi, dunyo, urug', rejim va buyruq-kanal sozlamalari ham Synixning saqlangan kirishini yangilaydi. Reklama qilingan nom/MOTD mahalliy kirish nomidan ajralib turadi. Noma'lum mod moslamalari o'z fayllarida qoladi.
+Toʻxtating → Oʻrnatish va fayllar → Tanlangan faylni tahrirlash / Strukturli muharrir. server.properties va mod/plugin konfiguratsiya fayllarini tahrirlash. Synix tomonidan ishlatiladigan qiymatlar server.properties saqlanganda sinxronizatsiya qilinadi. Reklama qilingan nom / MOTD ushbu yozuvning mahalliy nomi bilan ajralib turadi. Oʻchirish toʻxtatilganda tashqi konfiguratsiya tahrirlarini qayta yuklaydi.
 
 Synix yozuvni tahrirlashdan yoki boshlashdan oldin va to'xtatilganda yangilanish ishlatilganda ushbu sozlamalarni qayta o'qiydi. Agar tashqi tahrir haqiqiy emas yoki boshqa yozuv bilan zid bo'lsa, serverni qayta-qayta boshlashning o'rniga nomlangan muammoni tuzating. tahrirchi oʻzgargan faylni ochilgandan beri qayta yozishni rad etadi; yangi tarkibni yuklash uchun uni qayta oching.
 
 Serverning ish vaqti oʻzgarib turadi
-Versiyalarni yoki yuklovchilarni o'zgartirishdan oldin serverning to'liq ehtiyot qismini saqlang. O'rnatishda yangi ishga tushirish vaqtini tanlang, qayta ko'rib chiqilgan yozuvni saqlang va keyin Minecraft boshqaruv markazida ishga tushirish vaqtini tanlang. Synix rasmiy ishga tushirish vaqtini alohida tayyorlaydi, server.properties va dunyo jildlarini saqlaydi va almashtirilgan ishga tushirish vaqti fayllarini yozib oladi. Server avtomatik ravishda ishga tushirilmaydi. Yozib olingan ishga tushirish vaqti va tanlangan profil kelishmovchiliklarga duch kelganda boshlang'ich bloklanadi.
+Versiyalarni yoki yuklovchilarni o'zgartirishdan oldin serverning to'liq ehtiyot qismini saqlang. Server oʻrnatish → Server &amp; version → Save changes → Koʻrib chiqish → Install / update. Synix rasmiy ishga tushirish vaqtini alohida tayyorlaydi, server.properties va dunyo jildlarini saqlaydi va almashtirilgan ishga tushirish vaqti fayllarini yozib oladi. Server avtomatik ravishda ishga tushirilmaydi. Yozib olingan ishga tushirish vaqti va tanlangan profil kelishmovchiliklarga duch kelganda boshlang'ich bloklanadi.
 
 Faylni qayta tiklash server ishga tushgandan so'ng sodir bo'lgan dunyo o'zgarishlarini bekor qilmaydi. Hech qachon yangi Minecraft yoki boshqa modlar bilan ochilgan dunyo eski ish vaqti bilan xavfsiz ravishda yuklanishi mumkin deb tasavvur qilmang; Buning o'rniga moslashtirilgan to'liq qo'llab-quvvatlashni tiklang.
 
@@ -12106,19 +12106,19 @@ Agar muammo davom etsa, keyingi o'zgarishlarni amalga oshirishdan oldin amalni, 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>O'ziga bag'ishlangan server GameUserSettings.ini yaratadi. Synix hosil qilingan faylni saqlab qoladi va ishga tushirish variantlari orqali taqdim etilgan server sozlamalarini boshqaradi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ushbu server versiyasi uchun moslashtirilgan Metamod:Source va SourceMod qurilmasini talab qiladi. Qo'shilgan .smx plaginlari fortressforever/addons/sourcemod/pluginsda ishlaydi; Qo'shma tarjimalar, o'yin ma'lumotlari va kengaytmalar hujjatlashtirilgan jildlarini saqlab qoladi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Aloqa sinovlari va o'yinchilar soni</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Server MODPACK-ni oʻrnatish yoki yangilash
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Server MODPACK-ni oʻrnatish yoki yangilash
 1. To'liq serverni qo'llab-quvvatlash va serverni to'xtatish. Synixdan normal Windows ruxsatnomalari bilan foydalaning.
-2. Avval paketning to'g'ri Minecraft versiyasini, yuklovchi va yuklovchi qurilishini o'rnating va qo'llash.
-3. Minecraft boshqaruv markazi → Mods &amp; Plugins-da Import Server Packni tanlang. Modrinth .mrpack yoki haqiqiy modlar / plaginlar va konfiguratsiya fayllarini o'z ichiga olgan to'liq server ZIP tanlang.
+2. Avval paketning to'g'ri Minecraft versiyasini, yuklovchi va yuklovchi qurilishini o'rnating va qo'llash. Server oʻrnatish → Server &amp; version → Save changes → Koʻrib chiqish → Install / update
+3. Minecraft boshqaruv markazi → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Opsional server modlari o'tkazib yuboriladi, agar "Include optional server mods" tanlanmagan bo'lsa. Faqat mijoz uchun ishlatiladigan Modrinth yozuvlari va mijozlarni o'zgartirishlar import qilinmaydi.
 5. Scan natijasini, metadatalarni tekshirishni, o'tkazib yuborilgan tarkibni va qo'shilishi, almashtirilishi yoki olib tashlanishi kerak bo'lgan har bir faylni ko'rib chiqing. Ilova va o'zgarishlar tegishli bo'lsa, faqat tasdiqlang.
 6. O'rnatilgandan so'ng qo'lda ishga tushiring, konsolni o'qing va moslashadigan mijoz aloqalarini sinab ko'ring.
 
-Import qiluvchi paketda taqdim etilgan ishga tushirish skriptlarini ishga tushirmaydi, olamlarni o'zgartirmaydi yoki server.properties root-ni qayta yozmaydi. Agar CurseForge mijoz eksportida faqat yuklab olish manifesti mavjud bo'lsa, muallifning to'liq server paketini yuklab oling. Xususiy yuklab olishlar, qo'llab-quvvatlanmagan xostlar yoki qo'llab-quvvatlanmagan yuklovchilarga muallifning qo'llab-quvvatlanadigan server fayllari kerak; Synix provayderlar cheklovlarini chetga surmaydi.
+Import qiluvchi paketda taqdim etilgan ishga tushirish skriptlarini ishga tushirmaydi, olamlarni o'zgartirmaydi yoki server.properties root-ni qayta yozmaydi. Agar CurseForge mijoz eksportida faqat yuklab olish manifesti mavjud bo'lsa, muallifning to'liq server paketini yuklab oling. Xususiy yuklab olishlar, qo'llab-quvvatlanmagan xostlar yoki qo'llab-quvvatlanmagan yuklovchilarga muallifning qo'llab-quvvatlanadigan server fayllari kerak; Synix provayderlar cheklovlarini chetga surmaydi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth yuklab olishlari hash-kontrollangan. Qo'llab-quvvatlanadigan JAR metadatalari JARni ishga tushirmasdan yuklovchi, faqat mijoz tarkibi, takrorlangan identifikatorlar va deklaratsiyalangan bog'liqliklar uchun tekshiriladi. Noma'lum metadotlar va murakkab versiyalar o'lchamlari qayta ko'rib chiqish kerak. To'g'ri skan qilish yoki aniqlangan ziddiyatlar yo'qligi modning xavfsiz yoki moslashuvchanligiga kafolat bermaydi. Yo'q bo'lgan bog'liqliklarni ovozsiz yuklab olish mumkin emas.
 
-Xuddi shu nomlangan paketni qayta import qilish ilgari boshqariladigan JAR-larni olib tashlashi mumkin, ammo faqat ushbu fayllar hali ham o'zlarining qayd etilgan hashlariga mos kelganda. Boshqaruvsiz JARlar va dunyo fayllari olib tashlanmaydi. Yangi paketda taqdim etilgan konfiguratsiya fayllar eski fayllarni almashtirishi mumkin; tasdiqlashdan oldin oldindan ko'rish ularni ko'rsatadi. Ushbu paketni yangilash paytida server-ZIP fayl nomini bir xil saqlang, shunda u xuddi shu paket sifatida tan olinadi.
+Qo'shimcha identifikatsiya  ·  1.0 → 1.1  ·  Oʻchirish mod-1.0.jar  ·  Qoʻshish mod-1.1.jar  ·  Qayta tiklanish oʻzgarishi → Oʻzgarishni bekor qilish / tiklash
 
 DUNYONNI boshqarish
 Tan olingan olamlarni ro'yxatga olish uchun Dunyolardan foydalaning. World ZIP-ni import qilish uchun bitta moslashuvchan nashrdagi dunyoni yangi nomlangan jildga nusxa olish; u mavjud dunyoni qayta yozmaydi yoki Java va Bedrock o'rtasida o'zgartirmaydi. Synix-ning darajali nomi va dunyo sozlamalarini birlashtirish uchun o'rnatilgan dunyoni tanlang va dunyoni faollashtiring. Keyingi boshlang'ichda tanlangan dunyo yuklanadi. Urug'ni o'zgartirish mavjud hudud emas, balki yangi dunyo yaratilishiga ta'sir qiladi.
@@ -12216,13 +12216,12 @@ RCON yoki boshqaruv oxirgi nuqtalarini joyida saqlang, agar sizda xavfsiz masofa
 
 3. Rasmiy hujjatlar: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Ushbu server versiyasi uchun moslashtirilgan Metamod:Source va SourceMod qurilmasini talab qiladi. Qo'shilgan .smx plaginlari chivalry/addons/source mod/pluginsning yoshiga kiradi; Qo'shma tarjimalar, o'yin ma'lumotlari va kengaytmalar hujjatlashtirilgan jildlarini saqlab qoladi.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX nazorat paneli  ?? cheklangan mulkiy manbadan foydalanish mumkin boʻlgan litsenziya
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX nazorat paneli  ?? cheklangan mulkiy manbadan foydalanish mumkin boʻlgan litsenziya
 
-Litsenziyani qayta ko'rib chiqish 1.4  ?? Noyabr 11, 2026
+Litsenziyani qayta ko'rib chiqish 1.5 — 2026-12-21
 
 Bu litsenziyani qayta ko'rib chiqish, Synix dasturining versiyasi emas.
 Mualliflik huquqi © 2026 Jason Turner. Barcha huquqlar himoyalangan.
-Qoʻshma Shtatlar Mualliflik huquqi ro'yxatidan o'tish uchun ariza: Bekatlandi
 
 Ushbu litsenziya Synix boshqaruv paneli dasturiy ta'minotiga, shu jumladan uning manba kodi, yig'ilgan ikkilamchiliklar, foydalanuvchi interfeysi, hujjatlar, san'at asarlari, logotipi va boshqa kiritilgan materiallarga (qo'shma ravishda  ??Dasturiy ta'minot) amal qiladi.
 
@@ -12573,14 +12572,14 @@ Serveri importni qaytarishdan oldin to'xtating. Bu butun tanlangan importni o'zg
 Provayder tomonidan boshqariladigan identifikator uchun "Ochirish tanlangan" Synixning qo'llab-quvvatlanadigan konfiguratsiyasidan ushbu identifikatorni olib tashlaydi; bu mahalliy paketni qaytarish emas. Synix o'zgarishlar ro'yxatini bajaradi, har bir qo'lda tahrirlanmaydi. Mustaqil to'liq serverda nusxalar saqlang: modni olib tashlash dunyoni yuklab bo'lmaydigan yoki modga ega bo'lgan tarkibni olib tashlash mumkin.
 
 Bo'sh jadval tanlangan o'rnatish maydoni va qidiruvga mos keladigan qo'shimchalar mavjud emasligini anglatadi. Diskdagi barcha fayllar qidirilgan deb taxmin qilishdan oldin profil, jild va ramkani o'chirib ko'ring.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>O'yinni yaratishdan oldin Synix o'yin haqida nimalarni bilishini tekshirish uchun Add Server → Game Support Katalogini oching. Katalogda sizning o'rnatilgan dasturingiz bilan birga bo'lgan ta'riflar ishlatiladi.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>O'yinni yaratishdan oldin Synix o'yin haqida nimalarni bilishini tekshirish uchun Add Server → Game Support Katalogini oching. Katalogda sizning o'rnatilgan dasturingiz bilan birga bo'lgan ta'riflar ishlatiladi.
 
 1. O'yin nomini qidiring.
 2. Ro'yxatni torlashtirish uchun konfiguratsiya, o'yinchi-ma'lumotlar, o'ynash, moslashuvchanlik yoki tasdiqlash filtrlaridan foydalaning.
 3. O'yinni tanlang va uning tafsilotlarini oching yoki qatorini ikki marta bosing.
 4. Qo'llab-quvvatlanadigan o'rnatish, server dasturlari, talablar va tasdiqlash ma'lumotlarini o'qing.
 
-Agar o'yin kutilmaganda yo'q bo'lsa, filtrlarni tozalash. Minecraftning Java va Bedrock variantlari o'zaro almashtiriladigan ikkita mod tizimlaridan ko'ra, o'rnatish ish oqimining bir qismi hisoblanadi.
+Ochiq filtrlar    •    Java / Bedrock → Serverlar paneli → Minecraft
 
 Qobiliyatlarni diqqat bilan oʻqing
 Profil boshqariladigan konfiguratsiyani, yo'naltirilgan o'rnatishni, ishga tushirish sozlamalarini yoki cheklangan / asosiy qo'llab-quvvatlashni taklif qilishi mumkin. Ko'rsatilgan ijro etilishi mumkin bo'lgan yoki Steam AppID o'rnatishning qanday ishlashini tasvirlaydi; u har bir o'yin chiqarilishini tasdiqlamaydi.
@@ -13012,17 +13011,17 @@ Qayta tiklangan server va mijoz aloqasini sinovdan o'tkazmaguningizcha asl nusxa
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ssenariylar</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Qo'llanilgan modlar Mods/UserCode-da ishlatiladi. Econing API versiyasi bilan moslashing va kerakli qo'shish aktivlarini saqlang.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Hozirda server operatsiyasi olib borilmoqda</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Mavjud serverni import qilish allaqachon diskda mavjud bo'lgan qo'llab-quvvatlanadigan o'rnatishni qayd etadi. Bu qayta o'rnatilmagan va to'liq Synix transfer paketini import qilishdan farq qiladi.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Mavjud serverni import qilish allaqachon diskda mavjud bo'lgan qo'llab-quvvatlanadigan o'rnatishni qayd etadi. Bu qayta o'rnatilmagan va to'liq Synix transfer paketini import qilishdan farq qiladi.
 
 Siz import qilishdan oldin
 O'ziga xos ehtiyot qismini yaratish, shu jumladan o'rnatish jildidan tashqarida saqlanishini. Serverni to'xtatish va Synix uni boshqarayotganda uni boshlash mumkin bo'lgan boshqa menejer yoki rejalashtiruvchini o'chirib tashlash.
 
 Oʻrnatishni roʻyxatdan oʻtkazish
-1. Serverni qo'shish → mavjud serverni import qilishni tanlang.
+1. Minecraft → Import server    •    Boshqalar — Serverni qo'shish → mavjud serverni import qilishni tanlang.
 2. Serverni o'rnatish jildini tanlang, qisqartma, ZIP fayli yoki o'yin mijozi jildini emas.
 3. Synix uni tekshirib ko'rsin, so'ngra aniqlangan o'yinni, nashrni, ijro etilishini va sozlamalarni tasdiqlasin.
 4. Kirishnomaga noyob nom berish va yo'qolgan qiymatlarni to'ldirish.
-5. Importni tugating, Konfigurani oching va uning yo'nalishlari va portlarini ko'rib chiqing.
+5. Minecraft → Server oʻrnatish → World &amp; network (Portlar)    •    Boshqalar — Importni tugating, Konfigurani oching va uning yo'nalishlari va portlarini ko'rib chiqing.
 6. Tayyorlikni ishga tushiring, so'ngra bir marta boshqariladigan ishga tushirishni bajaring. Maqsadli dunyo va konfiguratsiya yuklanganligini tekshiring.
 
 MUQADDAS Oʻzgarishlar
@@ -13733,7 +13732,7 @@ Satisfactory-ning API variantlari uning boshqaruv markazida mavjud va diskdagi k
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>O'yinning -mods argumenti bilan buyurtma qilingan CurseForge loyihalari identifikatorlaridan foydalaning. Qizilgan WindowsServer paketlari va provayder identifikatsiyasi mos kelishi kerak; Faqatgina .uplugin faylini nusxalash provayder tomonidan boshqariladigan modni ro'yxatga olmaydi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Kerakli o'rnatish bosqichlarini ko'rib chiqgandan so'ng davom eting.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Tayyor</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Mavjud serverni moslashni tanlang yoki uni yaratish paytida o'rnatish oynasidan foydalaning. O'yiningizga tegishli bo'lgan maydonlarni o'zgartiring.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server oʻrnatish    •    Boshqalar — Mavjud serverni moslashni tanlang yoki uni yaratish paytida o'rnatish oynasidan foydalaning. O'yiningizga tegishli bo'lgan maydonlarni o'zgartiring.
 
 Boshlang'ich va ilg'or usullar
 Boshlang'ich rejimida umumiy sozlamalar va tavsiya etilgan ishga tushirish qo'mondoni ta'kidlanadi. Avvansiyalashgan rejimda qo'shimcha texnik nazoratlar, shu jumladan qo'llab-quvvatlanadigan RCON va xom ishga tushirish variantlari mavjud. Modlarni o'zgartirish saqlangan qiymatlarni o'chirmaydi. Discord bildirishnomalari har ikkala rejimda ham mavjud.

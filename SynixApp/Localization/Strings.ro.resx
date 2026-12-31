@@ -443,13 +443,13 @@ Modul de dezvoltare: scrierile automate de configurare premade sunt dezactivate,
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Descărcări și progres</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java are rcon.password; Bedrock nu are built-in Java RCON endpoint. Suportul de configurare UTF-8 nu stabilește manipularea caracterelor fiecărui client RCON. Verificați serverul exact și clientul împreună.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Păstraţi fiecare pachet de conţinut şi filelist.xml împreună şi activaţi pachete în configurarea serverului. Ghidul publicat semnalează detaliile dependente de versiune; verificați căile curente.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Folosiți acest ghid pentru a crea primul server. Synix rulează pe acest PC, așa că lăsați PC-ul pornit în timp ce oamenii se joacă. Nu trebuie să scrieți o comandă de lansare pentru o configurare normală suportată.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Folosiți acest ghid pentru a crea primul server. Synix rulează pe acest PC, așa că lăsați PC-ul pornit în timp ce oamenii se joacă. Nu trebuie să scrieți o comandă de lansare pentru o configurare normală suportată.
 
-1. Deschideți Synix și lăsați verificarea dependenței SteamCMD să se termine.
-2. Alege Adaugă server, apoi creează un server nou. Dacă fișierele serverului există deja, alegeți Import server existent în schimb.
-3. Pe General, introduceți un nume unic de server și selectați jocul. Alegeți ediția, versiunea jocului sau încărcătorul dacă apar aceste opțiuni.
+1. Synix → Tabloul de bord al serverului → Minecraft    •    Altele — Deschideți Synix și lăsați verificarea dependenței SteamCMD să se termine.
+2. Minecraft → New server / Import server    •    Altele — Alege Adaugă server, apoi creează un server nou. Dacă fișierele serverului există deja, alegeți Import server existent în schimb.
+3. Minecraft → Server &amp; version (Numele serverului, Folder de instalare)    •    Altele — Pe General, introduceți un nume unic de server și selectați jocul. Alegeți ediția, versiunea jocului sau încărcătorul dacă apar aceste opțiuni.
 4. Păstrați valorile sugerate, cu excepția cazului în care aveți nevoie de altceva. Revizuiți paginile de configurare activate și rezolvați mesajul exact de setare necesară din partea de jos.
-5. Alegeți Salvare server. Acest lucru adaugă o intrare în tabloul de bord; nu înseamnă că jocul a terminat instalarea.
+5. Minecraft → Review → Install server    •    Altele — Alegeți Salvare server. Acest lucru adaugă o intrare în tabloul de bord; nu înseamnă că jocul a terminat instalarea.
 6. Selectaţi acea intrare şi alegeţi Start. Lăsați descărcarea și pregătirea pentru prima pornire să se termine, urmând orice solicitări pe care le afișează Synix.
 7. Finalizează orice configurare deținută de joc, cum ar fi un acord, conectarea la cont sau crearea unei sesiuni în managerul de server din joc.
 8. Asociați-vă de pe acest PC sau de pe alt dispozitiv din rețeaua dvs. de domiciliu. Odată ce funcționează, creați o copie de rezervă înainte de a adăuga moduri sau de a face modificări majore.
@@ -666,36 +666,36 @@ Utilizaţi monitorul de resurse pentru a inspecta serverul CPU şi istoricul de 
 2. Editați scriptul de setări server pentru a defini listele de selecție a hărții, tickerele și parolele.
 
 3. Documentație oficială: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Tabloul de bord al serverului → Minecraft → Import server → Folder de server (Java → Start.bat, Bedrock → bedrock_server.exe). Alegeți ediția Minecraft înainte de a alege modurile sau setările de conectare. Java și Bedrock sunt tipuri separate de server; Bedrock nu este un încărcător Java.
 
 Configurarea serverului
-1. Creaţi o intrare Minecraft şi selectaţi Java sau Bedrock.
-2. Pentru Java, alegeți versiunea Minecraft, încărcătorul și versiunea compatibilă a încărcătorului oferite de selectori.
-3. Revizuiți lumea, modul de joc nativ, limita jucătorului, memoria, porturile și câmpurile de securitate activate.
-4. Salvați și începeți prin Synix.
-5. Citiţi orice acord sau solicitare de pornire înainte de a-l accepta.
-6. Așteaptă ca lumea să se încarce, apoi alătură-te cu ediția și versiunea clientului corespunzătoare.
+1. New server → Java / Bedrock
+2. Server &amp; version → Numele serverului, Folder de instalare. Pentru Java, alegeți versiunea Minecraft, încărcătorul și versiunea compatibilă a încărcătorului oferite de selectori.
+3. World &amp; network → Hartă / lume, Sămânță mondială, Modul de joc, Număr maxim de jucători, Porturi (Java → Server RAM (RO), Query, RCON)
+4. Opțional — Automation (Copii de siguranță, Repornește) · Discord
+5. Review → Install server. Citiţi orice acord sau solicitare de pornire înainte de a-l accepta.
+6. Începe. Așteaptă ca lumea să se încarce, apoi alătură-te cu ediția și versiunea clientului corespunzătoare.
 7. Faceți o copie de rezervă a lumii de lucru înainte de a adăuga moduri.
 
 Java și Bedrock
-Alegerile Java includ Vanilla, Fabric, Forge, NeoForge, Paper și Purpur unde sunt disponibile construcții. Utilizați selectoarele de versiune și de construcție; Paper și Purpur folosesc pluginuri, în timp ce Fabric, Forge și NeoForge folosesc modurile lor potrivite. Synix descarcă runtime-ul selectat de la furnizorul său oficial.
+Java → Server &amp; version → Versiunea de joc + Încărcător. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugin-uri. Inspectați metadatele și dependențele JAR, gestionați add-on-uri individuale sau revizuiți un pachet complet de server. Folosiți versiunea exactă a jocului și a încărcătorului din pachet. Verificările de compatibilitate sunt consultative și nu dovedesc că codul este sigur sau că fiecare mod va funcționa.
 
 Bedrock utilizează pachetul oficial Bedrock Dedicated Server și nu utilizează Java.
 
 Potriviți modurile
 Alegeți încărcătorul necesar pentru modurile dvs. Potriviți versiunea Minecraft, încărcătorul, dependențele și orice cerințe de partea clientului.
 
-Fabric, Forge, NeoForge, şi plugin-server pachete nu sunt interschimbabile. Crearea unui dosar mods sau plugins nu instalează încărcătorul necesar sau cadrul serverului. Răsfoiți catalogul nu este o instalare automată a modpack-ului sau a dependenței.
+Fabric / Quilt, Forge, NeoForge, şi plugin-server pachete nu sunt interschimbabile. Crearea unui dosar mods sau plugins nu instalează încărcătorul necesar sau cadrul serverului. Răsfoiți catalogul nu este o instalare automată a modpack-ului sau a dependenței.
 
 CONFIGURAREA
-Configurare gestionează server.properties și setări specifice ediției. Java oferă, de asemenea, modul Spectator. Valorile tehnice și comenzile păstrează forma Minecraft așteptată.
+Configurarea serverului → Ediție (Java / Bedrock). Java oferă, de asemenea, modul Spectator. Valorile tehnice și comenzile păstrează forma Minecraft așteptată.
 
-Din Opţiuni Server, deschideţi Minecraft Centru de control. Pagina de Setări listează fișierele de configurare editabile ale serverului. Edit File oferă editarea textului; Structured Editor oferă editorul existent format-aware. Ambele salvează modificările în timp ce serverul este oprit. Valorile cunoscute server.properties, cum ar fi porturile, limita jucătorului, lumea, semințele, modul și setările canalului de comandă, actualizează, de asemenea, intrarea salvată a lui Synix. Numele/MOTD-ul publicat este separat de numele de intrare local. Setările necunoscute ale modului rămân în propriile fișiere.
+Opreşte-te. → Setări &amp; fișiere → Editează fișierul selectat / Editor de text structurat. Editați fișierele de configurare server.properties și mod / plugin. Valorile utilizate de Synix sunt sincronizate atunci când server.properties este salvat. Numele afișat / MOTD este separat de numele local al acestei intrări. Reîmprospătarea reîncarcă editările externe de configurare în timp ce este oprită.
 
 Synix re-citeşte aceste setări înainte de a edita intrarea sau porniţi-l, şi atunci când Reîmprospătează este utilizat în timp ce oprit. Dacă o editare externă este nevalidă sau intră în conflict cu o altă intrare, corectați problema numită în loc să porniți serverul în mod repetat. Un editor refuză să suprascrie un fișier modificat de când a fost deschis; redeschideți-l pentru a încărca noul conținut.
 
 Schimbarea serverului RUNTIME
-Păstrați o copie de rezervă completă a serverului înainte de a schimba versiunile sau încărcătoarele. Alegeți noul runtime în Setup, salvați intrarea revizuită, apoi selectați Apply Runtime în Minecraft Centrul de control. Synix pregătește separat timpul de execuție oficial, păstrează folderele server.properties și world și înregistrează fișierele runtime înlocuite. Acesta nu pornește automat serverul. Start este blocat în timp ce un runtime înregistrat și profilul selectat nu sunt de acord.
+Păstrați o copie de rezervă completă a serverului înainte de a schimba versiunile sau încărcătoarele. Configurarea serverului → Server &amp; version → Save changes → Prezentare generală → Install / update. Synix pregătește separat timpul de execuție oficial, păstrează folderele server.properties și world și înregistrează fișierele runtime înlocuite. Acesta nu pornește automat serverul. Start este blocat în timp ce un runtime înregistrat și profilul selectat nu sunt de acord.
 
 Un rollback de fișier nu anulează modificările lumii făcute după ce serverul pornește. Nu presupuneți niciodată că o lume deschisă cu Minecraft mai nouă sau cu moduri diferite poate fi încărcată în siguranță de un runtime mai vechi; recuperați în schimb backupul complet corespunzător.
 
@@ -913,19 +913,19 @@ Dacă problema persistă, înregistrați acțiunea, eroarea exactă și un scurt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serverul dedicat creează GameUserSettings.ini. Synix păstrează fişierul generat şi gestionează setările serverului furnizate prin opţiunile de lansare.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Necesită o construcție compatibilă Metamod:Source și SourceMod pentru această versiune de server. Plugin-urile.smx compilate merg în fortressforever/addons/sourcemod/plugins; traducerile însoțitoare, gamedata și extensiile își păstrează folderele documentate.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Teste de conexiune şi numărarea jucătorilor</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Instalarea sau actualizarea unui server ModPack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Instalarea sau actualizarea unui server ModPack
 1. Faceți o copie de rezervă completă a serverului și opriți serverul. Utilizați Synix cu permisiuni normale Windows.
-2. Setați și aplicați mai întâi versiunea exactă Minecraft a pachetului, încărcătorul și construcția încărcătorului.
-3. În Minecraft Centrul de control → Mods &amp; Plugins, alegeți Import Server Pack. Selectați un Modrinth.mrpack sau un server complet ZIP care conține mods / pluginuri reale și fișiere de configurare.
+2. Setați și aplicați mai întâi versiunea exactă Minecraft a pachetului, încărcătorul și construcția încărcătorului. Configurarea serverului → Server &amp; version → Save changes → Prezentare generală → Install / update
+3. Minecraft Centrul de control → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Modurile opționale de server sunt ignorate dacă nu este selectată opțiunea Include modurile serverului opționale. Client-numai Modrinth intrări şi suprascrieri client nu sunt importate.
 5. Revizuiți rezultatul scanării, verificările metadatelor, conținutul sărit și fiecare fișier care trebuie adăugat, înlocuit sau eliminat. Confirmați numai dacă sursa și modificările sunt adecvate.
 6. Pornește manual după instalare, citește consola și testează o conexiune client potrivită.
 
-Importatorul nu rulează scripturi de lansare furnizate de pachet, înlocuiește lumi sau suprascrie rădăcina server.properties. Descărcați pachetul de server complet al autorului dacă un export de client CurseForge conține doar un manifest de descărcare. Descărcările private, gazdele neacceptate sau încărcătoarele neacceptate necesită fișierele de server acceptate ale autorului; Synix nu ocolește restricțiile furnizorilor.
+Importatorul nu rulează scripturi de lansare furnizate de pachet, înlocuiește lumi sau suprascrie rădăcina server.properties. Descărcați pachetul de server complet al autorului dacă un export de client CurseForge conține doar un manifest de descărcare. Descărcările private, gazdele neacceptate sau încărcătoarele neacceptate necesită fișierele de server acceptate ale autorului; Synix nu ocolește restricțiile furnizorilor.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth descărcările sunt verificate cu hash. Metadatele JAR acceptate sunt inspectate pentru încărcător, conținut numai pentru clienți, ID-uri duplicate și dependențe declarate fără a rula JAR. Metadatele necunoscute și intervalele de versiuni complexe necesită revizuire. O scanare curată sau lipsa conflictelor identificate nu garantează că un mod este sigur sau compatibil. Dependențele lipsă nu sunt descărcate în mod silențios.
 
-Reimportarea aceluiași pachet numit poate elimina fișierele JAR gestionate anterior care nu mai sunt prezente, dar numai atunci când aceste fișiere se potrivesc încă cu hash-urile înregistrate. Fișierele JAR și fișierele mondiale negestionate nu sunt eliminate. Fișierele de configurare furnizate de noul pachet le pot înlocui pe cele mai vechi; previzualizarea le arată înainte de a confirma. Păstrați același nume de fișier server-ZIP atunci când actualizați acel pachet, astfel încât să fie recunoscut ca același pachet.
+ID-ul suplimentului  ·  1.0 → 1.1  ·  Eliminare mod-1.0.jar  ·  Adăugați mod-1.1.jar  ·  Recuperare prin schimbare → Anulați / recuperați modificarea
 
 MANAGEMENTUL LUMII
 Folosește Lumea pentru a lista lumile recunoscute. Import World ZIP copiază o lume de ediție potrivită într-un folder nou numit; nu suprascrie o lume existentă sau nu convertește între Java și Bedrock. Selectați o lume instalată și Activați lumea pentru a schimba numele nivelului și setarea lumii Synix împreună. Următoarea pornire încarcă lumea selectată. Schimbarea seminței afectează generarea unei noi lumi, nu a terenului existent.
@@ -1023,13 +1023,12 @@ Păstrați opțional RCON sau administrarea punctelor finale locale, cu excepți
 
 3. Documentație oficială: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Necesită o construcție compatibilă Metamod:Source și SourceMod pentru această versiune de server. Plugin-urile.smx compilate merg în ageofchivalry/addons/sourcemod/plugins; traducerile însoțitoare, gamedata și extensiile își păstrează folderele documentate.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>Panoul de control SYNIX — licenţă limitată proprietar-sursă disponibilă
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>Panoul de control SYNIX — licenţă limitată proprietar-sursă disponibilă
 
-Revizuirea licenței 1.4 — 11 noiembrie 2026
+Revizuirea licenței 1.5 — 2026-12-21
 
 Aceasta este revizuirea licenței, nu versiunea aplicației Synix.
 Drepturi de autor © 2026 Jason Turner. Toate drepturile rezervate.
-U.S. Cerere de înregistrare a drepturilor de autor: În aşteptare
 
 Această licenţă se aplică software-ului Synix Panou de control, inclusiv codului sursă, fişierelor binare compilate, interfeţei cu utilizatorul, documentaţiei, ilustraţiilor, siglelor şi altor materiale incluse (denumite colectiv „Software”).
 
@@ -1380,14 +1379,14 @@ Opriți serverul înainte de Roll Back import. Aceasta inversează întregul imp
 Pentru un ID gestionat de furnizor, Eliminați elementele selectate elimină acel ID din configurația acceptată a Synix; nu este o rollback de pachet local. Synix înregistrează modificările efectuate, nu fiecare editare manuală. Păstrați backup-uri independente pentru serverul complet: eliminarea unui mod poate face o lume descărcabilă sau poate elimina conținutul deținut de mod.
 
 Un tabel gol înseamnă că nu există suplimente acceptate care să corespundă zonei de instalare și căutării selectate. Ștergeți Căutare și verificați profilul, folderul și cadrul înainte de a presupune că toate fișierele de pe disc au fost căutate.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Deschide Adaugă server → Catalog de suport pentru jocuri pentru a verifica ce știe Synix despre un joc înainte de a crea o intrare. Catalogul utilizează definiţiile incluse în aplicaţia instalată.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Deschide Adaugă server → Catalog de suport pentru jocuri pentru a verifica ce știe Synix despre un joc înainte de a crea o intrare. Catalogul utilizează definiţiile incluse în aplicaţia instalată.
 
 1. Caută numele jocului.
 2. Utilizați filtrele de configurare, date despre jucători, crossplay, compatibilitate sau verificare pentru a restrânge lista.
 3. Selectează jocul și deschide detaliile sale sau fă dublu clic pe rândul său.
 4. Citiți configurarea acceptată, programul serverului, cerințele preliminare și informațiile de verificare.
 
-Goliți filtrele dacă jocul este absent în mod neașteptat. Alegerile Java și Bedrock ale lui Minecraft fac parte din fluxul său de configurare, mai degrabă decât două sisteme de mod interschimbabile.
+Ștergeți filtrele    •    Java / Bedrock → Tabloul de bord al serverului → Minecraft
 
 CITIȚI CU ATENȚIE CAPACITĂȚILE
 Un profil poate oferi configurare gestionată, configurare ghidată, setări de lansare sau suport limitat/de bază. Un executabil listat sau Steam AppID descrie modul în care funcționează instalarea; nu certifică fiecare lansare de joc.
@@ -1819,17 +1818,17 @@ Păstrați copia de rezervă originală până când ați testat serverul restau
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarii</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Modurile compilate compatibile merg în Mods/UserCode. Potriviți versiunea Eco a versiunii API și păstrați activele însoțitoare necesare.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>O operațiune de server este în curs de desfășurare</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importă serverul existent înregistrează o instalare acceptată care este deja pe disc. Nu este o reinstalare şi este diferită de importul unui pachet de transfer Synix complet.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importă serverul existent înregistrează o instalare acceptată care este deja pe disc. Nu este o reinstalare şi este diferită de importul unui pachet de transfer Synix complet.
 
 Înainte de a importa
 Faceți o copie de rezervă separată, inclusiv orice salvări din afara folderului de instalare. Opriți serverul și dezactivați un alt manager sau programator care ar putea porni în timp ce Synix îl gestionează.
 
 ÎNREGISTRAREA INSTALĂRII
-1. Alegeți Adăugare server → Import server existent.
+1. Minecraft → Import server    •    Altele — Alegeți Adăugare server → Import server existent.
 2. Selectați folderul de instalare server real, nu o comandă rapidă, fișierul ZIP, sau folderul game-client.
 3. Lăsați Synix să o inspecteze, apoi confirmați jocul detectat, ediția, executabilul și setările.
 4. Dați intrării un nume unic și completați orice valori lipsă.
-5. Finalizați importul, deschideți Configurează și examinați căile și porturile sale.
+5. Minecraft → Configurarea serverului → World &amp; network (Porturi)    •    Altele — Finalizați importul, deschideți Configurează și examinați căile și porturile sale.
 6. Rulați Readiness, apoi efectuați o pornire controlată. Verificați că lumea și configurația dorită au fost încărcate.
 
 Ce schimbări importante
@@ -2540,7 +2539,7 @@ Opțiunile live API ale lui Satisfactory aparțin Centrului de control și sunt 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Utilizați ID-urile de proiect ordonate CurseForge cu argumentul -mods al jocului. Cooked WindowsServer pachetele și identitatea furnizorului trebuie să se potrivească; copierea unui folder.uplugin singur nu înregistrează un mod gestionat de furnizor.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continuaţi numai după ce aţi parcurs paşii de configurare necesari.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>PREGĂTIT</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Alegeți Configurare pentru un server existent sau utilizați fereastra de configurare în timp ce creați unul. Modifică doar câmpurile care se aplică jocului tău.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configurarea serverului    •    Altele — Alegeți Configurare pentru un server existent sau utilizați fereastra de configurare în timp ce creați unul. Modifică doar câmpurile care se aplică jocului tău.
 
 MODURI DE ÎNCEPĂTOR ȘI AVANSATE
 Modul începător subliniază setările comune și comanda de lansare recomandată. Modul avansat dezvăluie controale tehnice suplimentare, inclusiv opțiunile de lansare RCON și brute acceptate. Comutarea modurilor nu şterge valorile salvate. Discord notificări sunt disponibile în oricare dintre moduri.
@@ -4479,7 +4478,7 @@ Jucători: {4} • Port joc: {5} • Port interogare / IPv6: {6}
 World: {7}
 Numele anunţului / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Pachet de server Minecraft (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importați acest pachet de server de încredere? Un pachet Modrinth poate descărca fișiere de referință din surse HTTPS aprobate. Modurile și scripturile de joc rulează cod în interiorul serverului de joc. Aspectul, hash-ul, compatibilitatea și verificările antivirus disponibile nu sunt o garanție a siguranței. Revizuiți toate modificările înainte de a le aplica.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Importați acest pachet de server de încredere? Un pachet Modrinth / CurseForge poate descărca fișiere de referință din surse HTTPS aprobate. Modurile și scripturile de joc rulează cod în interiorul serverului de joc. Aspectul, hash-ul, compatibilitatea și verificările antivirus disponibile nu sunt o garanție a siguranței. Revizuiți toate modificările înainte de a le aplica.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>Resurse de proces</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>Numele jucătorului</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Lista de permisiuni: add</value></data>

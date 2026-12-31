@@ -11256,7 +11256,7 @@ Pag-update sa wala pa ang maintenance: {5}</value>
     <value>Paggamit sa gipili nga kalibotan sa sunod nga pagsugod? Ang karon nga kalibotan magpabilin sa disk. Pilia lamang ang usa ka kalibutan nga nahiuyon sa edisyon, bersyon, ug mods niini nga server.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Pag-import niini nga kasaligan nga server pack? Ang usa ka pack sa Modrinth mahimong mag-download sa mga file nga gihulagway gikan sa gitugotan nga mga pinagmulan sa HTTPS. Ang mga mod ug mga script sa dula nagapadagan sa code sulod sa server sa dula. Ang layout, hash, pagkumpatibilidad, ug ang magamit nga mga antivirus check dili garantiya sa kahilwasan. Hunahunaa ang tanang kausaban sa dili pa kini gamiton.</value>
+    <value>Pag-import niini nga kasaligan nga server pack? Ang usa ka pack sa Modrinth / CurseForge mahimong mag-download sa mga file nga gihulagway gikan sa gitugotan nga mga pinagmulan sa HTTPS. Ang mga mod ug mga script sa dula nagapadagan sa code sulod sa server sa dula. Ang layout, hash, pagkumpatibilidad, ug ang magamit nga mga antivirus check dili garantiya sa kahilwasan. Hunahunaa ang tanang kausaban sa dili pa kini gamiton.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ang mga tseke nagbasa sa metadata nga wala mag-load sa mod code. Ang komplikado nga mga ranggo sa bersyon, kondisyonal nga mga dependency, ug ang pipila ka bundled/ legacy metadata nagkinahanglan og manual nga pag-review. Ang maong mga pagkontrol dili motuo sa pagkahiuyon o wala'y malware.</value>
@@ -11636,13 +11636,13 @@ Ang ARK mag-download niini nga mod gikan sa {2} sa diha nga magsugod ka sa serve
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads ug Progress</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Ang Java adunay rcon.password; Ang Bedrock walay gitukod nga Java RCON endpoint. Ang suporta sa pag-configure sa UTF-8 wala magpasundayag sa pagdumala sa karakter sa matag client sa RCON. Palihug susiha ang eksakto nga server ug client.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Ipadayon ang matag package sa sulod ug ang filelist.xml nga magkahiusa ug ipahigayon ang mga package sa configuration sa server. Ang gipatik nga mga detalye sa giya sa mga bandera depende sa bersyon; pag-verify sa karon nga mga dalan.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Gamita kining giya sa paghimo sa imong unang server. Ang Synix nagpadagan niini diha sa kini nga PC, busa pabiya ang PC samtang ang mga tawo nag-play. Dili nimo kinahanglan isulat ang usa ka sugo sa paglunsad alang sa normal nga gisuportahan nga pag-setup.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Gamita kining giya sa paghimo sa imong unang server. Ang Synix nagpadagan niini diha sa kini nga PC, busa pabiya ang PC samtang ang mga tawo nag-play. Dili nimo kinahanglan isulat ang usa ka sugo sa paglunsad alang sa normal nga gisuportahan nga pag-setup.
 
-1. Buksan ang Synix ug himoa nga matapos ang SteamCMD dependency check.
-2. Pilia ang Add Server, dayon paghimo og bag-ong server. Kon ang mga file sa server anaa na, pilia ang Import Existing Server.
-3. Sa General, isulod ang usa ka talagsaon nga ngalan sa server ug pili ang dula. Pilia ang edisyon, bersyon sa dula, o loader kon makita kining mga kapilian.
+1. Synix → Dashboard sa Server → Minecraft    •    Ang uban — Buksan ang Synix ug himoa nga matapos ang SteamCMD dependency check.
+2. Minecraft → New server / Import server    •    Ang uban — Pilia ang Add Server, dayon paghimo og bag-ong server. Kon ang mga file sa server anaa na, pilia ang Import Existing Server.
+3. Minecraft → Server &amp; version (Ngalan sa server, I-install ang folder)    •    Ang uban — Sa General, isulod ang usa ka talagsaon nga ngalan sa server ug pili ang dula. Pilia ang edisyon, bersyon sa dula, o loader kon makita kining mga kapilian.
 4. Padayon ang gisugyot nga mga sukdanan gawas kon kamo nagkinahanglan ug laing butang. Pag-usisa sa gitugotan nga mga panid sa pag-setup ug sultihi ang eksakto nga gikinahanglan nga mensahe sa ubos.
-5. Pilia ang Save Server. Kini nagdugang usa ka entry sa dashboard; wala kini magpasabot nga natapos na ang pag-install sa dula.
+5. Minecraft → Review → Install server    •    Ang uban — Pilia ang Save Server. Kini nagdugang usa ka entry sa dashboard; wala kini magpasabot nga natapos na ang pag-install sa dula.
 6. Pilia ang entry ug pilia ang Start. Tugoti nga matapos ang pag-download ug pagpangandam sa una nga pagsugod, pagsunod sa bisan unsang mga gisugo sa Synix.
 7. Pagkompleto sa bisan unsang pag-setup nga tag-iya sa dula, sama sa usa ka kasabutan, pag-sign-in sa account, o paghimo og sesyon sa server manager niini sa dula.
 8. Mag-apil gikan niining PC o laing aparato sa imong panimalay nga network. Sa dihang kini molihok, himoa ang usa ka backup sa dili pa mag-add mods o maghimo ug dagkong mga kausaban.
@@ -11859,36 +11859,36 @@ Ang pagsira sa usa ka detalye o bintana sa pagmonitor sa mga kabtangan dili mohu
 2. I-edit ang script sa mga setting sa server aron matino ang mga lista sa pagpili sa mapa, tickers, ug password.
 
 3. Opisyal nga Dokumentasyon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilia ang edisyon sa Minecraft sa dili pa mopili sa mga mod o mga setting sa koneksyon. Ang Java ug Bedrock nagkalainlain nga mga matang sa server; Ang Bedrock dili usa ka Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Dashboard sa Server → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Pilia ang edisyon sa Minecraft sa dili pa mopili sa mga mod o mga setting sa koneksyon. Ang Java ug Bedrock nagkalainlain nga mga matang sa server; Ang Bedrock dili usa ka Java loader.
 
 I-SET UP ang SERVER
-1. Paghimo og entry sa Minecraft ug pagpili sa Java o Bedrock.
-2. Alang sa Java, pili ang bersyon sa Minecraft, loader, ug compatible loader nga bersyon nga gitanyag sa mga tigpili.
-3. Tagda ang kalibotan, modyo sa dula, limitasyon sa magdudula, memorya, mga port, ug mga security field.
-4. Pagluwas ug Pagsugod pinaagi sa Synix.
-5. Basaha ang bisan unsang kasabutan o una nga pagsugod dayon sa dili pa kini modawat.
-6. Paghulat sa tibuok kalibotan aron matapos ang pag-load, unya mag-apil uban sa katumbas nga client edisyon ug bersyon.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ngalan sa server, I-install ang folder. Alang sa Java, pili ang bersyon sa Minecraft, loader, ug compatible loader nga bersyon nga gitanyag sa mga tigpili.
+3. World &amp; network → Mapa / kalibutan, Ang binhi sa kalibotan, Mode sa dula, Mga Magdudula sa Max, Mga puerto (Java → Server RAM (GB), Query, RCON)
+4. Optional — Automation (Mga Backup, Pag-usab sa pagsugod) · Discord
+5. Review → Install server. Basaha ang bisan unsang kasabutan o una nga pagsugod dayon sa dili pa kini modawat.
+6. Pagsugod. Paghulat sa tibuok kalibotan aron matapos ang pag-load, unya mag-apil uban sa katumbas nga client edisyon ug bersyon.
 7. Pag-back up sa kalibotan sa pagtrabaho sa dili pa magpadugang sa mga mod.
 
 Java AND BEDROCK
-Ang mga kapilian sa Java naglakip sa Vanilla, Fabric, Forge, NeoForge, Paper, ug Purpur diin ang mga build magamit. Paggamit sa bersyon ug pagtukod sa mga selector; Ang Paper ug Purpur naggamit mga plug-in, samtang ang Fabric, Forge, ug NeoForge naggamit sa ilang parehas nga mod. Ang Synix nag-download sa gipili nga runtime gikan sa iyang opisyal nga provider.
+Java → Server &amp; version → Ang bersyon sa dula + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Pagsusi sa JAR metadata ug mga dependency, pagdumala sa indibidwal nga mga add-on, o pag-review sa usa ka kompleto nga server pack. Gamita ang eksakto nga bersyon sa dula ug pagtukod sa loader. Ang mga pagsusi sa pagkumpatibilidad maoy tambag ug wala magpamatuod nga ang code luwas o nga ang matag mod molihok.
 
 Ang Bedrock naggamit sa opisyal nga Bedrock Dedicated Server package ug wala maggamit sa Java.
 
 MAG-UMAY SA MODES
 Pilia ang loader nga gikinahanglan sa imong mga mod. Ipakita ang bersyon sa Minecraft, loader, mga dependency, ug bisan unsang mga kinahanglanon sa kiliyente.
 
-Ang mga pakete sa Fabric, Forge, NeoForge, ug plugin-server dili mausab. Ang paghimog folder sa mods o plugins dili mag-install sa gikinahanglan nga loader o framework sa server. Ang Browse Catalog dili awtomatikong modpack o dependency installation.
+Ang mga pakete sa Fabric / Quilt, Forge, NeoForge, ug plugin-server dili mausab. Ang paghimog folder sa mods o plugins dili mag-install sa gikinahanglan nga loader o framework sa server. Ang Browse Catalog dili awtomatikong modpack o dependency installation.
 
 CONFIGURATION
-Pag-configure nagmanages sa server.properties ug edisyon-specific nga mga setting. Ang Java nagtanyag usab sa mode sa Spectator. Ang teknikal nga mga kantidad ug mga sugo magpabilin sa porma nga gilauman sa Minecraft.
+Pag-setup sa server → Edisyon (Java / Bedrock). Ang Java nagtanyag usab sa mode sa Spectator. Ang teknikal nga mga kantidad ug mga sugo magpabilin sa porma nga gilauman sa Minecraft.
 
-Gikan sa Server Options, buksan ang Minecraft Control Center. Ang panid sa Pagsul-ob niini naglista sa mga file sa configuration sa server. Edit File naghatag text editing; Ang Structured Editor naghatag sa naglungtad nga format-aware editor. Ang duha mag-save sa mga kausaban samtang ang server nahunong. Nahibal-an nga mga kantidad sa server.properties sama sa mga port, limit sa player, kalibutan, binhi, mode, ug mga setting sa command-channel usab nga magbag-o sa natago nga entry sa Synix. Ang gipahibalo nga ngalan/MOTD bulag sa lokal nga ngalan sa pagsulod. Ang mga setting sa wala mailhan nga mod magpabilin diha sa ilang kaugalingong mga file.
+Paghunong → Mga setting &amp; file → I-edit ang gipili nga file / Structured editor. Pag-edit sa server.properties ug mod / plugin configuration files. Ang mga kantidad nga gigamit sa Synix gi-synchronize sa dihang ang server.properties gitago. Ang gipahibalo nga ngalan / MOTD bulag sa lokal nga ngalan niini nga entry. Ang Refresh nag- reload sa mga pag-edit sa gawas nga pag-config samtang gihunong.
 
 Ang Synix nagbasa pag-usab niining mga setting sa dili pa mag-edit sa entry o magsugod niini, ug sa dihang gamiton ang Refresh samtang gihunong. Kon ang usa ka eksternal nga pag-edit dili mabilugan o nakigtambayayong sa laing entry, i-correct ang ginganlan nga problema imbes magbalik-balik sa pag-start sa server. Ang usa ka editor nagdumili sa pag-overwrite sa usa ka file nga gibag-o sukad kini gibuksan; pag-abli pag-usab aron ma-load ang bag-ong sulod.
 
 Pagbag-o sa Operating Time sa Server
-Himoa ang bug-os nga backup sa server sa dili pa magbag-o sa mga bersyon o loaders. Pilia ang bag-ong runtime sa Setup, i-save ang gisusi nga entry, dayon pilion ang Apply Runtime sa Minecraft Control Center. Ang Synix nag-andam sa opisyal nga runtime nga linain, nagtipig sa server.properties ug world folders, ug nagrekord sa gipulihan nga mga file sa runtime. Dili kini awtomatikong mag-boot sa server. Ang pagsugod giblokir samtang ang nagrekord nga runtime ug ang gipili nga profile dili mouyon.
+Himoa ang bug-os nga backup sa server sa dili pa magbag-o sa mga bersyon o loaders. Pag-setup sa server → Server &amp; version → Save changes → Panukiduki → Install / update. Ang Synix nag-andam sa opisyal nga runtime nga linain, nagtipig sa server.properties ug world folders, ug nagrekord sa gipulihan nga mga file sa runtime. Dili kini awtomatikong mag-boot sa server. Ang pagsugod giblokir samtang ang nagrekord nga runtime ug ang gipili nga profile dili mouyon.
 
 Ang pag-back-up sa file dili mobalik sa mga kausaban sa kalibotan nga gihimo human magsugod ang server. Ayaw paghunahuna nga ang usa ka kalibutan nga gibuksan uban sa bag-o nga Minecraft o lain-laing mga mod mahimong luwas nga ma-load pinaagi sa usa ka mas karaan nga runtime; Ibalik ang bug-os nga backup.
 
@@ -12106,19 +12106,19 @@ Kon magpadayon ang problema, isulat ang lihok, eksakto nga sayop, ug usa ka mubo
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ang dedikadong server naghimo sa GameUserSettings.ini. Ang Synix nagpreserbar sa nabuhat nga file ug nag-manage sa mga setting sa server nga gihatag pinaagi sa mga kapilian sa paglansad.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Nagkinahanglan sa usa ka compatible Metamod:Source ug SourceMod build alang niini nga bersyon sa server. Ang mga .smx nga plug-in nga gi-compile moadto sa fortressforever/addons/source mod/plugins; ang nag-upod nga mga hubad, gamedata ug extension magtipig sa ilang gidokumentado nga mga folder.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Mga Panukiduki sa Pagkonektar ug Pag-isip sa mga Magdudula</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>I-INSTALL O UPDATE ang MODPACK sa Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>I-INSTALL O UPDATE ang MODPACK sa Server
 1. Paghimog bug-os nga backup sa server ug ihunong ang server. Gamita ang Synix uban sa normal nga mga permiso sa Windows.
-2. I-set ug i-apply ang eksakto nga bersyon sa pack sa Minecraft, loader, ug loader build una.
-3. Sa Minecraft Control Center → Mods &amp; Plugins, pili Import Server Pack. Pilia ang Modrinth .mrpack o usa ka kompleto nga server ZIP nga naglangkob sa tinuod nga mga mod/plugins ug mga file sa konfigurasyon.
+2. I-set ug i-apply ang eksakto nga bersyon sa pack sa Minecraft, loader, ug loader build una. Pag-setup sa server → Server &amp; version → Save changes → Panukiduki → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ang pagpipilion nga mga mod sa server gilipat gawas kon ang Paglakip sa pagpipilion nga mga mod sa server gipili. Ang mga entry sa Modrinth alang sa kliyente lamang ug ang mga overrides sa kliyente dili i-import.
 5. Pag-analisar sa resulta sa pag-scan, pagsusi sa mga metadata, sulod nga gilipat, ug matag file nga idugang, gipulihan, o gikuha. Pamatud-i lamang kon ang tinubdan ug ang mga kausaban angay.
 6. Pagsugod sa manually human sa pag-install, basaha ang console, ug sulayi ang katugbang nga koneksyon sa kliyente.
 
-Ang importador dili magpadagan sa mga script sa pagsugod nga gihatag sa pack, magpuli sa mga kalibutan, o mag-overwrite sa root server.properties. I-download ang bug-os nga server pack sa magsusulat kon ang usa ka client export sa CurseForge naglangkob lamang sa download manifest. Ang pribadong mga pag-download, dili suportado nga mga host, o dili suportado nga mga loaders nagkinahanglan sa mga file sa server nga gisuportahan sa magsusulat; Ang Synix dili makalikay sa mga pagdili sa provider.
+Ang importador dili magpadagan sa mga script sa pagsugod nga gihatag sa pack, magpuli sa mga kalibutan, o mag-overwrite sa root server.properties. I-download ang bug-os nga server pack sa magsusulat kon ang usa ka client export sa CurseForge naglangkob lamang sa download manifest. Ang pribadong mga pag-download, dili suportado nga mga host, o dili suportado nga mga loaders nagkinahanglan sa mga file sa server nga gisuportahan sa magsusulat; Ang Synix dili makalikay sa mga pagdili sa provider.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Ang mga pag-download sa Modrinth gisusi sa hash. Ang gisuportahan nga JAR metadata gisusi alang sa loader, sulud sa kliyente lamang, duplicate IDs, ug gipahayag nga mga dependency nga wala magpadagan sa JAR. Ang dili nailhan nga metadata ug komplikado nga mga ranggo sa bersyon nagkinahanglan og pag-usab. Ang usa ka limpyo nga pag-scan o ang kakulang sa nakasinati nga mga panagbangi wala maggarantiya nga ang mod luwas o kompatibleng. Ang nawala nga mga dependency dili hilom nga i-download.
 
-Ang pag-import pag-usab sa parehas nga pakete nga ginganlan makawagtang sa mga JAR nga gipadagan kaniadto nga wala na, apan lamang kon kini nga mga file parehas gihapon sa ilang nahisulat nga hashes. Ang dili-managed nga mga JAR ug mga file sa kalibotan dili kuhaon. Ang mga file sa pag-configure nga gihatag sa bag-ong pakete mahimong magpuli sa mas karaan; Gipakita kini sa preview sa wala pa nimo kini ikumpirma. Hinumdomi ang parehas nga ngalan sa file sa server-ZIP sa dihang ma-update ang maong pakete aron kini mailhan ingong parehas nga pakete.
+Add-on ID  ·  1.0 → 1.1  ·  Pagwagtang mod-1.0.jar  ·  Pagdaghan mod-1.1.jar  ·  Pagbag-o sa pagbawi → Pagbawi / pagbawi sa kausaban
 
 GAMANAGEMENTasyon sa Kalibotan
 Gamita ang mga Kalibutan sa paglista sa nailhan nga mga kalibutan. Import World ZIP mga kopya sa usa ka matching-edisyon nga kalibutan ngadto sa usa ka bag-ong nailhan nga folder; wala kini mag-overwrite sa naglungtad nga kalibutan o mag-convert sa taliwala sa Java ug Bedrock. Pilia ang na-install world ug Activate World aron mausab ang level name ug world setting sa Synix. Ang sunod nga pagsugod nag-load sa gipili nga kalibotan. Ang pagbag-o sa binhi makaapekto sa pagtubo sa bag-ong kalibotan, dili sa naglungtad nga yuta.
@@ -12216,13 +12216,12 @@ Ipadayon ang optional RCON o mga endpoint sa administrasyon nga lokal gawas kon 
 
 3. Opisyal nga Dokumentasyon: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Nagkinahanglan sa usa ka compatible Metamod:Source ug SourceMod build alang niini nga bersyon sa server. Ang mga .smx nga plug-in nga gi-compile naa sa edad sa kinatibuk-an/addons/source mode/plugins; ang nag-upod nga mga hubad, gamedata ug extension magtipig sa ilang gidokumentado nga mga folder.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERTARY SOURCE-AVIABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LIMITED PROPERTARY SOURCE-AVIABLE LICENSE
 
-Pagbag-o sa lisensya 1.4  ?? Nobyembre 11, 2026
+Pagbag-o sa lisensya 1.5 — 2026-12-21
 
 Kini ang pag-usab sa lisensya, dili ang bersyon sa Synix app.
 Copyright © 2026 Jason Turner. Tanan nga Katungod Nagpanalipdan.
-Estados Unidos Pagrehistro sa Copyright Application: Naghulat
 
 Kini nga lisensya magamit sa software sa Synix Control Panel, lakip na ang source code niini, binary compiled, user interface, dokumentasyon, artwork, logos, ug uban pang mga materyales nga nalakip (ha katilingban, ang  ??Software ??).
 
@@ -12573,14 +12572,14 @@ Ihunong ang server sa dili pa mag-roll back import. Kini nagbalik sa tibuok gipi
 Alang sa usa ka ID nga gidumala sa provider, gikuha sa Remove Selected ang ID gikan sa gisuportahan nga configuration sa Synix; dili kini usa ka lokal nga pagbalik sa pakete. Ang Synix nagrekord sa mga kausaban nga iyang gihimo, dili matag manual nga pag-edit. Pagpadayon sa independente nga bug-os-server nga mga backup: ang pagwagtang sa mod mahimong maghimo sa usa ka kalibutan nga dili ma-load o pagwagtang sa sulud nga gipanag-iya sa mod.
 
 Ang walay sulod nga lamesa nagpasabut nga wala'y gisuportahan nga mga add-on nga katumbas sa gipili nga lugar sa pag-install ug pagpangita. I-klik ang Pagpangita ug susiha ang profile, folder, ug framework sa dili pa magtuo nga ang tanan nga mga file sa disk gipangita.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Buksan ang Add Server → Game Support Catalog aron susihon kung unsa ang nahibal-an sa Synix bahin sa usa ka dula sa wala pa makahimo usa ka entry. Ang katalogo naggamit sa mga kahulogan nga anaa sa imong na-install nga aplikasyon.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Buksan ang Add Server → Game Support Catalog aron susihon kung unsa ang nahibal-an sa Synix bahin sa usa ka dula sa wala pa makahimo usa ka entry. Ang katalogo naggamit sa mga kahulogan nga anaa sa imong na-install nga aplikasyon.
 
 1. Pagpangita sa ngalan sa dula.
 2. Gamita ang mga filter sa konfigurasyon, player-data, crosssplay, pagkumpatibilidad, o pag-verify aron mabug-at ang lista.
 3. Pilia ang dula ug buksan ang mga detalye niini, o doble-klik sa linya niini.
 4. Basaha ang gisuportahan nga pag-setup, programa sa server, kinahanglanon, ug impormasyon sa pagpamatud-an.
 
-Pagwagtang sa mga filter kon ang dula dili gilauman nga wala. Ang mga kapilian sa Minecraft sa Java ug Bedrock bahin sa pag-setup sa workflow niini inay duha ka interchangeable mod systems.
+Tin-aw nga mga Filter    •    Java / Bedrock → Dashboard sa Server → Minecraft
 
 Basaha ang KAPILITASYO SA MAG-amping
 Ang usa ka profile mahimong magtagana sa pinamandoan nga pag-configuration, gitudlo nga pag-setup, pagsugod sa mga setting, o limitado / basic support. Ang usa ka gitakda nga executable o Steam AppID naghulagway sa paglihok sa pag-instalar; dili kini magsertipikado sa matag pagpagawas sa dula.
@@ -13012,17 +13011,17 @@ Ipadayon ang orihinal nga backup hangtod nga imong gisulayan ang gipahiuli nga s
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Mga Scenario</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatible compiled mods moadto sa Mods / UserCode. Ipasundayag ang bersyon sa Eco sa API ug magtipig sa gikinahanglan nga pag-upod nga mga kabtangan.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ang usa ka operasyon sa server karon nagpadayon</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server nagrekord sa usa ka gisuportahan nga pag-install nga anaa na sa disk. Dili kini usa ka reinstall ug lahi sa pag-import sa kompleto nga Synix transfer package.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server nagrekord sa usa ka gisuportahan nga pag-install nga anaa na sa disk. Dili kini usa ka reinstall ug lahi sa pag-import sa kompleto nga Synix transfer package.
 
 Sa Wala pa Ikaw Mag-import
 Paghimog linain nga backup, lakip ang bisan unsang mga pagtipig gawas sa folder sa pag-instalar. I-stop ang server ug i-deactivate ang laing manager o scheduleer nga mahimong magsugod niini samtang ang Synix nag-manage niini.
 
 I-register ang INSTALASION
-1. Pilia ang Pagdaghan sa Server → Import sa Naglungtad nga Server.
+1. Minecraft → Import server    •    Ang uban — Pilia ang Pagdaghan sa Server → Import sa Naglungtad nga Server.
 2. Pilia ang tinuud nga folder sa pag-install sa server, dili usa ka shortcut, ZIP file, o folder sa kliyente sa dula.
 3. Tugoti ang Synix sa pagsusi niini, dayon kumpirmahi ang nakit-an nga dula, edisyon, executable, ug mga setting.
 4. Hatagi ang entry ug talagsaong ngalan ug pun-a ang kulang nga mga kantidad.
-5. Kataposon ang pag-import, buksan ang Configure, ug susihon ang mga dalan ug mga port niini.
+5. Minecraft → Pag-setup sa server → World &amp; network (Mga puerto)    •    Ang uban — Kataposon ang pag-import, buksan ang Configure, ug susihon ang mga dalan ug mga port niini.
 6. Magpadagan sa Pag-andam, dayon magbuhat ug usa ka kontrolado nga pagsugod. Susiha kon ang gitinguha nga kalibotan ug konfigurasyon gi-load.
 
 KUNO ang Importansya Nagbag-o
@@ -13733,7 +13732,7 @@ Ang Satisfactory's live API nga mga kapilian naa sa Control Center niini ug bula
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Gamita ang gisugo nga mga ID sa proyekto sa CurseForge uban sa argumento sa dula nga -mods. Ang nagluto nga mga pakete sa WindowsServer ug pag-ila sa provider kinahanglan magkatugma; Ang pagkopya sa usa ka .uplugin folder lamang dili magrekord sa usa ka mod nga gidumala sa provider.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Padayon lamang human nimo susihon ang gikinahanglan nga mga lakang sa pag-setup.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Handam</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Pilia ang Pag- configure alang sa naa na nga server, o gamita ang window sa pag-setup samtang maghimo usa. Pagbag-o lamang sa mga natad nga may kalabutan sa imong dula.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Pag-setup sa server    •    Ang uban — Pilia ang Pag- configure alang sa naa na nga server, o gamita ang window sa pag-setup samtang maghimo usa. Pagbag-o lamang sa mga natad nga may kalabutan sa imong dula.
 
 Ang mga Modus nga Nagsugod ug Nag-uswag
 Ang mode sa beginner nagpunting sa komon nga mga setting ug ang girekomendar nga sugo sa paglunsad. Ang advanced mode nagpadayag og dugang nga teknikal nga mga kontrol, lakip ang gisuportahan nga RCON ug raw launch options. Ang pag-switch sa mga modyo dili magwagtang sa natigom nga mga kantidad. Ang mga pahibalo sa Discord anaa sa duha ka paagi.

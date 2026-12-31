@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixEngine.ModManagement;
 using System.IO.Compression;
@@ -19,16 +11,19 @@ using System.Text.Json;
 
 namespace Synix_Control_Panel.SynixEngine.Minecraft;
 
-internal sealed class MinecraftPreparedPack : IDisposable
+internal sealed class MinecraftPreparedPack : IDisposable, IAsyncDisposable
 {
 	internal MinecraftStaging Staging { get; } = new();
 	internal string Name { get; set; } = "";
 	internal string Version { get; set; } = "";
+	internal bool LooseFiles { get; set; }
+	internal string Kind => LooseFiles ? "mods" : "pack:" + Name;
 	internal List<string> Notes { get; } = [];
 	internal List<MinecraftFileChange> Changes { get; } = [];
 	internal void Freeze(GameServer server)
 	{
 		Changes.AddRange(Staging.Changes(server));
+		if (LooseFiles) return;
 		// A repeat import updates only the same pack's previously managed JARs.
 		// Never remove custom configs, worlds, or files modified outside this transaction.
 		MinecraftChangeReceipt? previous = MinecraftContentTransactions.History(server)
@@ -45,9 +40,10 @@ internal sealed class MinecraftPreparedPack : IDisposable
 		}
 	}
 	public void Dispose() => Staging.Dispose();
+	public ValueTask DisposeAsync() => new(Task.Run(Dispose));
 }
 
-internal static class MinecraftModpacks
+internal static partial class MinecraftModpacks
 {
 	private static readonly HashSet<string> ContentRoots = new(StringComparer.OrdinalIgnoreCase)
 		{ "mods", "plugins", "config", "defaultconfigs", "kubejs", "scripts" };
@@ -70,22 +66,79 @@ internal static class MinecraftModpacks
 		return extension is not (".jar" or ".class");
 	}
 
-	internal static async Task<MinecraftPreparedPack> PrepareAsync(GameServer server, string path,
+	internal static Task<MinecraftPreparedPack> PrepareAsync(GameServer server, string path,
+		IProgress<string>? progress = null, CancellationToken token = default, bool includeOptional = false) =>
+		PrepareFilesAsync(server, [path], progress, token, includeOptional);
+
+	internal static async Task<MinecraftPreparedPack> PrepareFilesAsync(GameServer server, IReadOnlyList<string> paths,
 		IProgress<string>? progress = null, CancellationToken token = default, bool includeOptional = false)
 	{
 		if (!MinecraftControlProfile.IsJava(server)) throw MinecraftContentTransactions.Error("JavaOnly");
-		ModPathSafety.EnsureNoLinks(path);
-		if (new FileInfo(path).Length > MinecraftStaging.MaxTotalBytes) throw MinecraftContentTransactions.Error("Size");
-		using ZipArchive zip = ZipFile.OpenRead(path);
-		MinecraftStaging.ValidateArchive(zip);
-		MinecraftPreparedPack pack = new() { Name = Path.GetFileNameWithoutExtension(path) };
+		if (paths.Count is 0 or > 5000) throw MinecraftContentTransactions.Error("Size");
+		if (paths.Count == 1 && Directory.Exists(paths[0]))
+		{
+			// Only direct add-ons. Never recurse into worlds, backups or server libraries.
+			string folder = Path.TrimEndingDirectorySeparator(Path.GetFullPath(paths[0]));
+			ModPathSafety.EnsureNoLinks(folder);
+			string child = ModPathSafety.Resolve(folder, MinecraftAddOnTarget.Require(server).Folder);
+			if (Directory.Exists(child)) folder = child;
+			paths = Directory.EnumerateFiles(folder, "*.jar", SearchOption.TopDirectoryOnly).Take(5001).ToArray();
+			if (paths.Count == 0) throw MinecraftContentTransactions.Error("PackEmpty");
+			if (paths.Count > 5000) throw MinecraftContentTransactions.Error("Size");
+		}
+		bool jars = paths.All(path => path.EndsWith(".jar", StringComparison.OrdinalIgnoreCase));
+		if (paths.Count > 1 && paths.Any(path => Path.GetExtension(path).ToLowerInvariant() is not (".zip" or ".jar")))
+			throw MinecraftContentTransactions.Error("Layout");
+		string file = paths[0];
+		MinecraftPreparedPack pack = new() { Name = paths.Count > 1 ? $"{paths.Count} JARs" : Path.GetFileNameWithoutExtension(file) };
 		try
 		{
-			ZipArchiveEntry? index = zip.GetEntry("modrinth.index.json");
-			if (index != null)
-				await ReadMrpackAsync(server, zip, index, pack, progress, token, includeOptional).ConfigureAwait(false);
+			if (jars || paths.Count > 1)
+			{
+				// A batch has one dependency review and one undo record. It cannot
+				// remove files from a previously managed pack.
+				pack.LooseFiles = true;
+				int entries = 0;
+				foreach (string source in paths)
+				{
+					token.ThrowIfCancellationRequested();
+					ModPathSafety.EnsureNoLinks(source);
+					using var input = File.OpenRead(source);
+					if (source.EndsWith(".jar", StringComparison.OrdinalIgnoreCase))
+					{
+						AddLooseJar(server, pack, Path.GetFileName(source), input, input.Length);
+						continue;
+					}
+					if (input.Length > MinecraftStaging.MaxTotalBytes) throw MinecraftContentTransactions.Error("Size");
+					using var zip = new ZipArchive(input, ZipArchiveMode.Read);
+					MinecraftStaging.ValidateArchive(zip);
+					entries += zip.Entries.Count;
+					if (entries > MinecraftStaging.MaxFiles) throw MinecraftContentTransactions.Error("Size");
+					if (MinecraftPackTarget.Index(zip) != null || zip.GetEntry("pack.mcmeta") != null)
+						throw MinecraftContentTransactions.Error("Layout");
+					int before = pack.Staging.Files.Count;
+					ReadServerZip(server, zip, pack, token, addOnsOnly: true);
+					if (pack.Staging.Files.Count == before) throw MinecraftContentTransactions.Error("PackEmpty");
+				}
+				if (paths.Count > 1) pack.Name = $"{pack.Staging.Files.Count} JARs";
+			}
 			else
-				ReadServerZip(server, zip, pack, token);
+			{
+				ModPathSafety.EnsureNoLinks(file);
+				if (new FileInfo(file).Length > MinecraftStaging.MaxTotalBytes) throw MinecraftContentTransactions.Error("Size");
+				using ZipArchive zip = ZipFile.OpenRead(file);
+				MinecraftStaging.ValidateArchive(zip);
+				ZipArchiveEntry? index = MinecraftPackTarget.Index(zip);
+				if (index?.Name == "modrinth.index.json")
+					await ReadMrpackAsync(server, zip, index, pack, progress, token, includeOptional).ConfigureAwait(false);
+				else if (index != null)
+					await ReadCurseForgeAsync(server, zip, index, pack, progress, token, includeOptional).ConfigureAwait(false);
+				else if (file.EndsWith(".mrpack", StringComparison.OrdinalIgnoreCase))
+					throw MinecraftContentTransactions.Error("Layout");
+				else
+					ReadServerZip(server, zip, pack, token);
+			}
+			token.ThrowIfCancellationRequested();
 			if (pack.Staging.Files.Count == 0) throw MinecraftContentTransactions.Error("PackEmpty");
 			pack.Freeze(server);
 			return pack;
@@ -93,36 +146,76 @@ internal static class MinecraftModpacks
 		catch { pack.Dispose(); throw; }
 	}
 
+	private static void AddLooseJar(GameServer server, MinecraftPreparedPack pack, string name, Stream input, long length)
+	{
+		string path = MinecraftAddOnTarget.Require(server).Folder + "/" + name;
+		if (!IsContentPath(path)) throw MinecraftContentTransactions.Error("Layout");
+		CheckTarget(server, path);
+		pack.Staging.Add(path, input, length);
+		// A server distribution can contain installer and launcher JARs beside the real mods.
+		// Inspect metadata only, without executing the JAR or trusting its filename.
+		string staged = pack.Staging.Files[path];
+		bool recognized;
+		using (var jar = ZipFile.OpenRead(staged))
+			recognized = MinecraftCompatibility.HasMetadata(jar);
+		if (!recognized)
+		{
+			pack.Staging.Files.Remove(path);
+			File.Delete(staged);
+			pack.Notes.Add(name);
+		}
+	}
+
 	private static void CheckTarget(GameServer server, string path)
 	{
-		if (path.StartsWith("mods/", StringComparison.OrdinalIgnoreCase) &&
-			(MinecraftPluginRuntime.IsPluginRuntime(server.MinecraftLoader) || server.MinecraftLoader == "Vanilla"))
-			throw MinecraftContentTransactions.Error("LoaderMismatch");
-		if (path.StartsWith("plugins/", StringComparison.OrdinalIgnoreCase) && !MinecraftPluginRuntime.IsPluginRuntime(server.MinecraftLoader))
+		if ((path.StartsWith("mods/", StringComparison.OrdinalIgnoreCase) ||
+			path.StartsWith("plugins/", StringComparison.OrdinalIgnoreCase)) &&
+			!path.StartsWith(MinecraftAddOnTarget.Require(server).Folder + "/", StringComparison.OrdinalIgnoreCase))
 			throw MinecraftContentTransactions.Error("LoaderMismatch");
 	}
 
-	private static void ReadServerZip(GameServer server, ZipArchive zip, MinecraftPreparedPack pack, CancellationToken token)
+	private static void ReadServerZip(GameServer server, ZipArchive zip, MinecraftPreparedPack pack, CancellationToken token,
+		bool addOnsOnly = false)
 	{
-		string[] names = zip.Entries.Where(entry => entry.Name.Length > 0).Select(entry => entry.FullName.Replace('\\', '/')).ToArray();
+		string[] names = zip.Entries.Where(entry => entry.Name.Length > 0).Select(entry => entry.FullName.Replace('\\', '/'))
+			.Where(path => !path.StartsWith("__MACOSX/", StringComparison.Ordinal) && !path.EndsWith(".DS_Store", StringComparison.Ordinal)).ToArray();
 		if (names.Length == 0) throw MinecraftContentTransactions.Error("PackEmpty");
-		string? wrapper = names.Select(name => name.Split('/')[0]).Distinct(StringComparer.OrdinalIgnoreCase).Count() == 1
-			? names[0].Split('/')[0] + "/" : null;
-		if (wrapper != null && ContentRoots.Contains(wrapper.TrimEnd('/'))) wrapper = null;
-		if (zip.Entries.Any(entry => entry.Name == "manifest.json") &&
-			!names.Any(name => name.EndsWith(".jar", StringComparison.OrdinalIgnoreCase)))
-			throw MinecraftContentTransactions.Error("CurseForgeManifest");
+		string[] roots = names.Where(name => name.Contains('/')).Select(name => name.Split('/')[0])
+			.Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+		string wrapper = roots.Length == 1 && !ContentRoots.Contains(roots[0]) &&
+			roots[0] is not ("world" or "libraries" or "versions" or "client-overrides" or "overrides" or "server-overrides")
+			? roots[0] + "/" : "";
+		string Normalize(string name) => name.StartsWith(wrapper, StringComparison.OrdinalIgnoreCase) ? name[wrapper.Length..] : name;
+		bool structured = names.Select(Normalize).Any(path => path.StartsWith("mods/", StringComparison.OrdinalIgnoreCase)
+			|| path.StartsWith("plugins/", StringComparison.OrdinalIgnoreCase));
+		pack.LooseFiles = addOnsOnly || !structured;
+		// Server ZIPs can also contain an unwrapped overrides tree.
+		bool overrides = names.Select(Normalize).Any(path => path.StartsWith("overrides/", StringComparison.Ordinal) ||
+			path.StartsWith("server-overrides/", StringComparison.Ordinal));
+		if (addOnsOnly && overrides) throw MinecraftContentTransactions.Error("Layout");
 		foreach (ZipArchiveEntry entry in zip.Entries)
 		{
 			token.ThrowIfCancellationRequested();
 			if (entry.Name.Length == 0) continue;
-			string path = entry.FullName.Replace('\\', '/');
-			if (wrapper != null) path = path[wrapper.Length..];
+			string path = Normalize(entry.FullName.Replace('\\', '/'));
+			if (path.StartsWith("overrides/") || path.StartsWith("server-overrides/")) continue;
+			if (!structured && !path.Contains('/') && path.EndsWith(".jar", StringComparison.OrdinalIgnoreCase))
+			{
+				using Stream jar = entry.Open();
+				AddLooseJar(server, pack, path, jar, entry.Length);
+				continue;
+			}
 			if (!IsContentPath(path)) { pack.Notes.Add(path); continue; }
 			CheckTarget(server, path);
 			using Stream input = entry.Open();
-			pack.Staging.Add(path, input, entry.Length);
+			if (addOnsOnly)
+			{
+				if (!path.EndsWith(".jar", StringComparison.OrdinalIgnoreCase)) throw MinecraftContentTransactions.Error("Layout");
+				AddLooseJar(server, pack, Path.GetFileName(path), input, entry.Length);
+			}
+			else pack.Staging.Add(path, input, entry.Length);
 		}
+		if (overrides) ReadOverrides(server, zip, pack, token, wrapper + "overrides/", wrapper + "server-overrides/");
 	}
 
 	private static async Task ReadMrpackAsync(GameServer server, ZipArchive zip, ZipArchiveEntry index,
@@ -137,6 +230,7 @@ internal static class MinecraftModpacks
 		if (pack.Name.Length is 0 or > 200 || pack.Version.Length > 100) throw MinecraftContentTransactions.Error("Layout");
 		ValidateDependencies(server, root.GetProperty("dependencies"));
 		if (root.GetProperty("files").GetArrayLength() > 10000) throw MinecraftContentTransactions.Error("Size");
+		List<Download> downloads = [];
 		foreach (JsonElement file in root.GetProperty("files").EnumerateArray())
 		{
 			token.ThrowIfCancellationRequested();
@@ -158,18 +252,46 @@ internal static class MinecraftModpacks
 				.Select(value => Uri.TryCreate(value.GetString(), UriKind.Absolute, out Uri? uri) ? uri : null)
 				.FirstOrDefault(uri => uri != null && IsAllowedDownload(uri));
 			if (url == null) throw MinecraftContentTransactions.Error("DownloadSource");
-			progress?.Report(path);
-			string downloaded = ModPathSafety.Resolve(pack.Staging.Root, "download");
-			try
-			{
-				await DownloadAsync(url, downloaded, length, hash, token).ConfigureAwait(false);
-				using FileStream input = File.OpenRead(downloaded);
-				pack.Staging.Add(path, input, input.Length);
-			}
-			finally { if (File.Exists(downloaded)) File.Delete(downloaded); }
+			downloads.Add(new(path, url, length, hash));
 		}
+		await DownloadAllAsync(pack, downloads, progress, token).ConfigureAwait(false);
+		string prefix = index.FullName[..^index.Name.Length];
+		ReadOverrides(server, zip, pack, token, prefix + "overrides/", prefix + "server-overrides/");
+	}
+
+	internal sealed record Download(string Path, Uri Url, long Size, string Hash, bool CurseForge = false);
+
+	internal static async Task DownloadAllAsync(MinecraftPreparedPack pack, List<Download> files,
+		IProgress<string>? progress, CancellationToken token, HttpClient? client = null)
+	{
+		HashSet<string> paths = new(StringComparer.OrdinalIgnoreCase);
+		long size = 0;
+		foreach (var file in files)
+		{
+			if (file.Size is <= 0 or > MinecraftStaging.MaxFileBytes ||
+				(size += file.Size) > MinecraftStaging.MaxTotalBytes) throw MinecraftContentTransactions.Error("Size");
+			if (!paths.Add(file.Path.Replace('\\', '/'))) throw MinecraftContentTransactions.Error("Layout");
+		}
+		await Parallel.ForEachAsync(files, new ParallelOptions { MaxDegreeOfParallelism = 4, CancellationToken = token },
+			async (file, cancellation) =>
+			{
+				progress?.Report(file.Path);
+				string temp = ModPathSafety.Resolve(pack.Staging.Root, Guid.NewGuid().ToString("N"));
+				try
+				{
+					await DownloadAsync(file.Url, temp, file.Size, file.Hash, cancellation, client, curseForge: file.CurseForge)
+						.ConfigureAwait(false);
+					lock (pack.Staging) pack.Staging.AdoptDownload(file.Path, temp, file.Size);
+				}
+				finally { if (File.Exists(temp)) File.Delete(temp); }
+			}).ConfigureAwait(false);
+	}
+
+	private static void ReadOverrides(GameServer server, ZipArchive zip, MinecraftPreparedPack pack,
+		CancellationToken token, params string[] layers)
+	{
 		// Server overrides win over common files. Client overrides are never imported.
-		foreach (string layer in new[] { "overrides/", "server-overrides/" })
+		foreach (string layer in layers)
 			foreach (ZipArchiveEntry entry in zip.Entries)
 			{
 				token.ThrowIfCancellationRequested();
@@ -183,37 +305,21 @@ internal static class MinecraftModpacks
 			}
 	}
 
-	internal static void ValidateDependencies(GameServer server, JsonElement dependencies)
-	{
-		if (dependencies.GetProperty("minecraft").GetString() != server.GameVersion)
-			throw MinecraftContentTransactions.Error("PackVersion");
-		int loaderCount = 0;
-		foreach (JsonProperty dependency in dependencies.EnumerateObject())
-		{
-			if (dependency.Name == "minecraft") continue;
-			string loader = dependency.Name switch
-			{
-				"fabric-loader" => "Fabric", "forge" => "Forge", "neoforge" => "NeoForge", _ => ""
-			};
-			if (++loaderCount > 1 || loader.Length == 0 || loader != server.MinecraftLoader ||
-				dependency.Value.GetString() != server.MinecraftLoaderVersion)
-				throw MinecraftContentTransactions.Error("PackVersion");
-		}
-		if (loaderCount == 0 && server.MinecraftLoader != "Vanilla") throw MinecraftContentTransactions.Error("PackVersion");
-	}
+	internal static void ValidateDependencies(GameServer server, JsonElement dependencies) =>
+		MinecraftPackTarget.Modrinth(dependencies).Validate(server);
 
 	internal static bool IsAllowedDownload(Uri uri) =>
 		uri.Scheme == "https" && uri.IsDefaultPort && uri.UserInfo.Length == 0 &&
 		uri.Host is "cdn.modrinth.com" or "github.com" or "raw.githubusercontent.com" or "gitlab.com" or
 			"release-assets.githubusercontent.com" or "objects.githubusercontent.com";
 
-	internal static async Task DownloadAsync(Uri url, string path, long length, string sha512, CancellationToken token, HttpClient? client = null)
+	internal static async Task DownloadAsync(Uri url, string path, long length, string expectedHash, CancellationToken token, HttpClient? client = null, bool curseForge = false)
 	{
 		using CancellationTokenSource deadline = CancellationTokenSource.CreateLinkedTokenSource(token);
 		deadline.CancelAfter(TimeSpan.FromMinutes(3));
 		for (int redirects = 0; redirects <= 5; redirects++)
 		{
-			if (!IsAllowedDownload(url)) throw MinecraftContentTransactions.Error("DownloadSource");
+			if (!(curseForge ? IsCurseForgeDownload(url) : IsAllowedDownload(url))) throw MinecraftContentTransactions.Error("DownloadSource");
 			using HttpResponseMessage response = await (client ?? Client).GetAsync(url, HttpCompletionOption.ResponseHeadersRead, deadline.Token).ConfigureAwait(false);
 			if ((int)response.StatusCode is >= 300 and < 400 && response.Headers.Location != null)
 			{ url = new Uri(url, response.Headers.Location); continue; }
@@ -221,7 +327,7 @@ internal static class MinecraftModpacks
 			if (response.Content.Headers.ContentLength is long declared && declared != length) throw MinecraftContentTransactions.Error("Size");
 			using Stream input = await response.Content.ReadAsStreamAsync(deadline.Token).ConfigureAwait(false);
 			using FileStream output = new(path, FileMode.CreateNew, FileAccess.Write);
-			using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA512);
+			using IncrementalHash hash = IncrementalHash.CreateHash(curseForge ? HashAlgorithmName.SHA1 : HashAlgorithmName.SHA512);
 			byte[] buffer = new byte[81920];
 			long received = 0;
 			int count;
@@ -231,7 +337,7 @@ internal static class MinecraftModpacks
 				hash.AppendData(buffer, 0, count);
 				await output.WriteAsync(buffer.AsMemory(0, count), deadline.Token).ConfigureAwait(false);
 			}
-			if (received != length || !Convert.ToHexString(hash.GetHashAndReset()).Equals(sha512, StringComparison.OrdinalIgnoreCase))
+			if (received != length || !Convert.ToHexString(hash.GetHashAndReset()).Equals(expectedHash, StringComparison.OrdinalIgnoreCase))
 				throw MinecraftContentTransactions.Error("DownloadHash");
 			return;
 		}

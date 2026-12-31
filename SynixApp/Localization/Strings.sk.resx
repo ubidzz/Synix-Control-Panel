@@ -11280,7 +11280,7 @@ Aktualizácia pred údržbou: {5}</value>
     <value>Použiť vybraný svet pri ďalšom štarte? Súčasný svet zostáva na disku. Vyberte si len svet kompatibilný s edíciou, verziou a mods tohto servera.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importovať tento dôveryhodný serverový balík? Balík Modrinth si môže stiahnuť referencované súbory zo schválených zdrojov HTTPS. Mods a herné skripty bežia kód vnútri herného servera. Usporiadanie, hašiš, kompatibilita a dostupné antivírusové kontroly nie sú zárukou bezpečnosti. Pred ich uplatnením prehodnoťte všetky zmeny.</value>
+    <value>Importovať tento dôveryhodný serverový balík? Balík Modrinth / CurseForge si môže stiahnuť referencované súbory zo schválených zdrojov HTTPS. Mods a herné skripty bežia kód vnútri herného servera. Usporiadanie, hašiš, kompatibilita a dostupné antivírusové kontroly nie sú zárukou bezpečnosti. Pred ich uplatnením prehodnoťte všetky zmeny.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kontroluje čítanie metadát bez načítavania modového kódu. Komplexné rozsahy verzií, podmienené závislosti a niektoré metaúdaje bundled/legacy vyžadujú manuálne preskúmanie. Tieto kontroly nezaručujú kompatibilitu alebo neprítomnosť malwaru.</value>
@@ -11980,14 +11980,14 @@ ARK si tento modul stiahne z {2} pri spustení servera. Synix nekopíruje ani ne
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve">
     <value>Udržujte každý obsah balíčka a filelist.xml dohromady a povoliť balíčky v konfigurácii servera. Zverejnená príručka vlajok závislá od verzie detaily; overiť aktuálne cesty.</value>
   </data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve">
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve">
     <value>Pomocou tejto príručky vytvoriť svoj prvý server. Synix spustí na tomto PC, takže nechajte PC zapnuté, zatiaľ čo ľudia hrajú. Nemusíte písať príkaz na spustenie pre normálne podporované nastavenie.
 
-1. Otvorte Synix a nechajte SteamCMD kontrolu závislosti dokončiť.
-2. Vyberte Add Server a potom vytvoriť nový server. Ak súbory servera už existujú, vyberte namiesto toho Importovať existujúci server.
-3. Vo General, zadajte jedinečné meno servera a vyberte hru. Vyberte si vydanie, verziu hry alebo loader, ak sa tieto voľby objavia.
+1. Synix → Prehľad serverov → Minecraft    •    Iné — Otvorte Synix a nechajte SteamCMD kontrolu závislosti dokončiť.
+2. Minecraft → New server / Import server    •    Iné — Vyberte Add Server a potom vytvoriť nový server. Ak súbory servera už existujú, vyberte namiesto toho Importovať existujúci server.
+3. Minecraft → Server &amp; version (Názov servera, Inštalačný priečinok)    •    Iné — Vo General, zadajte jedinečné meno servera a vyberte hru. Vyberte si vydanie, verziu hry alebo loader, ak sa tieto voľby objavia.
 4. Udržujte navrhované hodnoty, ak nepotrebujete niečo iné. Prezrite povolené stránky nastavenia a v spodnej časti rozriešte presnú požadovanú správu.
-5. Vyberte uložiť server. To pridáva položku do prístrojovej dosky; to neznamená, že hra dokončila inštaláciu.
+5. Minecraft → Review → Install server    •    Iné — Vyberte uložiť server. To pridáva položku do prístrojovej dosky; to neznamená, že hra dokončila inštaláciu.
 6. Vyberte túto položku a vyberte položku Štart. Povoliť sťahovanie a prvý-štart prípravy dokončiť, po akýchkoľvek výzvach Synix ukazuje.
 7. Dokončiť akékoľvek nastavenie vo vlastníctve hry, ako je dohoda, účet prihlásenie, alebo vytvorenie relácie v jeho in-game správcu servera.
 8. Pripojte sa z tohto počítača alebo iného zariadenia na domácej sieti. Akonáhle to funguje, vytvoriť zálohu pred pridaním mods alebo robiť hlavné zmeny.
@@ -12293,37 +12293,37 @@ Uzavretie detailov alebo okno strážcu zdroja nezastaví hru. Použite palubnú
 
 3. Oficiálna dokumentácia: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve">
-    <value>Vyberte si vydanie Minecraft pred výberom mods alebo nastavenia pripojenia. Java a Bedrock sú samostatné typy serverov; Bedrock nie je Java nakladač.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve">
+    <value>Prehľad serverov → Minecraft → Import server → Priečinok servera (Java → Start.bat, Bedrock → bedrock_server.exe). Vyberte si vydanie Minecraft pred výberom mods alebo nastavenia pripojenia. Java a Bedrock sú samostatné typy serverov; Bedrock nie je Java nakladač.
 
 NASTAVENIE SERVERA
-1. Vytvorte položku Minecraft a vyberte položku Java alebo Bedrock.
-2. Pre Java si vyberte verziu Minecraft, nakladač a kompatibilnú verziu loader ponúkanú voličmi.
-3. Preskúmajte svet, natívne herný režim, hráčsky limit, pamäť, porty a povolené bezpečnostné polia.
-4. Uložiť a začať cez Synix.
-5. Pred prijatím si prečítajte akúkoľvek dohodu alebo prvý začiatok.
-6. Počkajte na svet dokončiť načítanie, potom sa pripojiť k zodpovedajúceho klienta vydania a verzie.
+1. New server → Java / Bedrock
+2. Server &amp; version → Názov servera, Inštalačný priečinok. Pre Java si vyberte verziu Minecraft, nakladač a kompatibilnú verziu loader ponúkanú voličmi.
+3. World &amp; network → Mapa / svet, Semeno sveta, Herný režim, Maximum hráčov, Porty (Java → RAM servera (GB), Query, RCON)
+4. Voliteľné — Automation (Zálohy, Reštartovať) · Discord
+5. Review → Install server. Pred prijatím si prečítajte akúkoľvek dohodu alebo prvý začiatok.
+6. Spustiť. Počkajte na svet dokončiť načítanie, potom sa pripojiť k zodpovedajúceho klienta vydania a verzie.
 7. Podporte pracovný svet pred pridaním mods.
 
 JAVA A PODNOŽ
-Pre Java sú podľa dostupných zostavení k dispozícii Vanilla, Fabric, Forge, NeoForge, Paper a Purpur. Použite výber verzie a zostavenia; Paper a Purpur používajú doplnky, zatiaľ čo Fabric, Forge a NeoForge používajú zodpovedajúce mody. Synix stiahne vybrané prostredie od jeho oficiálneho poskytovateľa.
+Java → Server &amp; version → Verzia hry + Načítavač. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Doplnky. Skontrolujte JAR metaúdaje a závislosti, spravovať jednotlivé doplnky, alebo preskúmať kompletný server balíček. Použite balíček je presná verzia hry a nakladač stavať. Kontroly zlučiteľnosti sú poradenstvom a nedokazujú, že kód je bezpečný alebo že každý modul bude fungovať.
 
 Bedrock používa oficiálny balík Bedrock dedikovaný Server a nepoužíva Java.
 
 ZÁPAS MODS
 Vyberte si nakladač požadovaný vašimi modulmi. Zápas verzia Minecraft, loader, závislé, a všetky požiadavky na strane klienta.
 
-Fabric, Forge, NeoForge a plugin-server balenia nie sú zameniteľné. Vytvorenie priečinku modov alebo modulov nenainštaluje požadovaný nakladač alebo rámec servera. Prehliadanie katalógu nie je automatický modul alebo inštalácia závislosti.
+Fabric / Quilt, Forge, NeoForge a plugin-server balenia nie sú zameniteľné. Vytvorenie priečinku modov alebo modulov nenainštaluje požadovaný nakladač alebo rámec servera. Prehliadanie katalógu nie je automatický modul alebo inštalácia závislosti.
 
 NASTAVENIE
-Nastaviť správu server.properties a špecifické nastavenia pre edíciu. Java ponúka aj režim Spectator. Technické hodnoty a príkazy udržať formu Minecraft očakáva.
+Nastavenie servera → Edícia (Java / Bedrock). Java ponúka aj režim Spectator. Technické hodnoty a príkazy udržať formu Minecraft očakáva.
 
-Z možností servera, otvoriť Riadiace centrum Minecraft. Jeho Nastavenia stránky uvádzajú editovateľné konfiguračné súbory servera. Editovať súbor poskytuje úpravu textu; Štruktúrovaný editor poskytuje existujúci editor formátu. Obaja uložiť zmeny, zatiaľ čo server je zastavený. Známe hodnoty server.properties, ako sú porty, hráčsky limit, svet, seed, režim, a príkazový kanál nastavenia tiež aktualizovať uložené položky Synix. Inzerovaný name/MOTD je oddelený od miestneho názvu položky. Neznáme mod nastavenia zostávajú vo svojich vlastných súboroch.
+Zastaviť → Nastavenia a súbory → Upraviť vybraný súbor / Štruktúrovaný editor. Upraviť konfiguračné súbory server.properties a mod/plugin. Hodnoty použité Synix sú synchronizované, keď je uložené server.properties. Advertised name / MOTD je oddelený od miestneho názvu tejto položky. Obnoviť znovu načíta externé konfiguračné editácie počas zastavenia.
 
 Synix znovu prečíta tieto nastavenia pred úpravou položky alebo spustením, a keď je Refresh použitý počas zastavenia. Ak je externá editácia neplatná alebo je v rozpore s inou položkou, opravte pomenovaný problém namiesto opakovaného spustenia servera. Editor odmieta prepísať súbor zmenený od jeho otvorenia; znovu ho načítať nový obsah.
 
 ZMENA ČASU SPUSTENIA SERVERA
-Udržujte plnú zálohu servera pred zmenou verzie alebo nakladače. Vyberte nový čas spustenia v Setup, uložte recenzovanú položku a potom vyberte Použiť Runtime v Riadiace centrum Minecraft. Synix pripravuje oficiálny beh samostatne, zachováva server.properties a svetové priečinky, a zaznamenáva nahradené runtime súbory. To nie je automaticky spustiť server. Štart je blokovaný, zatiaľ čo zaznamenaný čas bežania a vybraný profil nesúhlasí.
+Udržujte plnú zálohu servera pred zmenou verzie alebo nakladače. Nastavenie servera → Server &amp; version → Save changes → Prehľad → Install / update. Synix pripravuje oficiálny beh samostatne, zachováva server.properties a svetové priečinky, a zaznamenáva nahradené runtime súbory. To nie je automaticky spustiť server. Štart je blokovaný, zatiaľ čo zaznamenaný čas bežania a vybraný profil nesúhlasí.
 
 Return file does not undo world changes made after the server starts. Nikdy nepredpokladajte, že svet otvorený novší Minecraft alebo rôzne mody môžu byť bezpečne načítané starším časom; obnoviť zodpovedajúce plnú zálohu miesto.
 
@@ -12662,20 +12662,20 @@ Ak problém pretrváva, zaznamenajte akciu, presnú chybu a krátky červený v�
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Testy pripojenia a počet hráčov</value>
   </data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve">
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve">
     <value>INŠTALOVAŤ ALEBO AKTUALIZOVAŤ SERVER MODPACK
 1. Urobiť plnú zálohu servera a zastaviť server. Použite Synix s normálnymi Windows oprávnenia.
-2. Nastaviť a použiť balenie je presné Minecraft verzia, nakladač, a nakladač stavať prvý.
-3. V Riadiace centrum Minecraft → Moduly a moduly, vyberte import Server Pack. Vyberte Modrinth .mrpack alebo kompletný server ZIP obsahujúci aktuálne mods/plugins a konfiguračné súbory.
+2. Nastaviť a použiť balenie je presné Minecraft verzia, nakladač, a nakladač stavať prvý. Nastavenie servera → Server &amp; version → Save changes → Prehľad → Install / update
+3. Riadiace centrum Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Voliteľné moduly servera sú preskočené, pokiaľ nie je vybraný voliteľný modul servera. Len klient Modrinth položky a klient prepíše nie sú importované.
 5. Preskúmajte výsledky skenovania, kontroly metaúdajov, preskočený obsah a každý súbor, ktorý má byť pridaný, nahradený alebo odstránený. Potvrďte len vtedy, ak je zdroj a zmeny vhodné.
 6. Začnite ručne po inštalácii, prečítajte si konzolu a otestujte zodpovedajúce pripojenie klienta.
 
-Dovozca nespúšťa skripty na spustenie, nenahrádza svety ani neprepisuje koreň server.properties. Stiahnite si plnú balíček serverov autora, ak CurseForge klient export obsahuje len zoznam sťahovania. Súkromné sťahovanie, nepodporované hostiteľov alebo nepodporované nakladače potrebujú autorove podporované súbory servera; Synix neobíde obmedzenia poskytovateľa.
+Dovozca nespúšťa skripty na spustenie, nenahrádza svety ani neprepisuje koreň server.properties. Stiahnite si plnú balíček serverov autora, ak CurseForge klient export obsahuje len zoznam sťahovania. Súkromné sťahovanie, nepodporované hostiteľov alebo nepodporované nakladače potrebujú autorove podporované súbory servera; Synix neobíde obmedzenia poskytovateľa.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Sťahovanie Modrinth je kontrolované hash. Podporované metaúdaje JAR sú kontrolované pre načítanie, obsah iba klienta, duplicitné ID a deklarované závislosti bez spustenia JAR. Neznáme metaúdaje a komplexné rozsahy verzií vyžadujú preskúmanie. Čistý sken alebo nedostatok zistených konfliktov nezaručuje, že mod je bezpečný alebo kompatibilný. Chýbajúce závislosti nie sú ticho stiahnuté.
 
-Reimportácia rovnakého pomenovaného balenia môže odstrániť jeho predtým riadené JAR, ktoré už nie sú prítomné, ale len vtedy, keď tieto súbory stále zodpovedajú ich nahraným hashes. Neriadené JAR a svetové súbory nie sú odstránené. Konfiguračné súbory dodávané novým balíkom môžu nahradiť staršie; náhľad ich zobrazí pred potvrdením. Udržujte rovnaký server-ZIP názov súboru pri aktualizácii tohto balenia, takže je rozpoznaný ako rovnaké balenie.
+ID doplnku  ·  1.0 → 1.1  ·  Odstrániť mod-1.0.jar  ·  Pridať mod-1.1.jar  ·  Obnova zmien → Vrátiť / obnoviť zmenu
 
 RIADENIE SVETA
 Použi svety na zoznam uznávaných svetov. Import World ZIP skopíruje jeden zodpovedajúci-edition svet do nového pomenovaného priečinka; neprepisuje existujúci svet alebo previesť medzi Java a Bedrock. Vyberte nainštalovaný svet a Aktivovať svet zmeniť level-name a Synix svet nastavenia dohromady. Nasledujúci štart načíta vybraný svet. Zmena semena ovplyvňuje generáciu nového sveta, nie existujúceho terénu.
@@ -12812,13 +12812,12 @@ Udržujte voliteľné RCON alebo koncové body správy lokálne, pokiaľ nemáte
   <data name="Content.394E79896072E49A70E9" xml:space="preserve">
     <value>Vyžaduje sa kompatibilné zostavenie Metamod:Source a SourceMod pre túto verziu servera. Skompilované doplnky .smx patria do ageofchivalry/addons/sourcemod/plugins; sprievodné preklady, gamedata a rozšírenia zostávajú v priečinkoch určených dokumentáciou.</value>
   </data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIXOVÝ OVLÁDACÍ PANEL - OBMEDZENÁ LICENCIA NA VLASTNÝ ZDROJ
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIXOVÝ OVLÁDACÍ PANEL - OBMEDZENÁ LICENCIA NA VLASTNÝ ZDROJ
 
-Revízia licencie 1.4 – 11. novembra 2026
+Revízia licencie 1.5 — 2026-12-21
 
 Toto je revízia licencie, nie verzia aplikácie Synix.
 Copyright © 2026 Jason Turner. Všetky práva vyhradené.
-U.S. Registrácia autorských práv Aplikácia: Čakanie
 
 Táto licencia sa vzťahuje na softvér Synix Control Panel vrátane jeho zdrojového kódu, zostavených binárnych súborov, užívateľského rozhrania, dokumentácie, umeleckých diel, log a ďalších zahrnutých materiálov (kolektívne &quot;softvér&quot;).
 
@@ -13207,7 +13206,7 @@ Pre poskytovateľa riadené ID, Odstrániť vybrané odstráni, že ID z podporo
 
 Prázdna tabuľka znamená, že žiadne podporované doplnky sa nezhodujú s vybranou inštalačnou oblasťou a vyhľadávaním. Vymazať vyhľadávanie a skontrolovať profil, priečinok a rámec pred preberaním všetkých súborov na disku boli vyhľadávané.</value>
   </data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve">
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve">
     <value>Open Add Server → Katalóg podpory hry na kontrolu toho, čo Synix vie o hre pred vytvorením položky. Katalóg používa definície zahrnuté v nainštalovanej aplikácii.
 
 1. Hľadať názov hry.
@@ -13215,7 +13214,7 @@ Prázdna tabuľka znamená, že žiadne podporované doplnky sa nezhodujú s vyb
 3. Vyberte hru a otvorte jej detaily, alebo kliknite na jej riadok.
 4. Prečítajte si podporované nastavenie, program servera, predpoklady a verifikačné informácie.
 
-Vyčistiť filtre, ak je hra nečakane chýba. Minecraft je Java a Bedrock voľby sú súčasťou jeho nastavenie pracovného toku skôr než dva vzájomne zameniteľné mod systémy.
+Vyčistiť filtre    •    Java / Bedrock → Prehľad serverov → Minecraft
 
 POZORNE SI PREČÍTAJTE SCHOPNOSTI
 Profil môže ponúknuť riadenú konfiguráciu, usmerňované nastavenie, nastavenia spustenia alebo podporu limited/basic. Zoznam spustiteľných alebo Steam AppID opisuje, ako inštalácia funguje; nepotvrdzuje každé vydanie hry.
@@ -13872,18 +13871,18 @@ Udržujte pôvodnú zálohu, kým neotestujete obnovený server a klientske prip
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve">
     <value>V súčasnosti prebieha operácia servera</value>
   </data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve">
+  <data name="Content.1227ED94316199015741" xml:space="preserve">
     <value>Importovať existujúci server registruje podporovanú inštaláciu, ktorá je už na disku. Nie je to reinštalácia a líši sa od importu kompletného Synix transfer balíčka.
 
 PRED IMPORTOM
 Vytvorte samostatnú zálohu, vrátane akýchkoľvek šetrí mimo inštalačného priečinka. Zastaviť server a zakázať iného manažéra alebo plánovač, ktorý by mohol spustiť, zatiaľ čo Synix je riadenie.
 
 ZAREGISTRUJTE ZARIADENIE
-1. Vyberte Add Server → Importovať existujúci server.
+1. Minecraft → Import server    •    Iné — Vyberte Add Server → Importovať existujúci server.
 2. Vyberte aktuálny inštalačný priečinok servera, nie skratku, súbor ZIP alebo priečinok herného klienta.
 3. Nechajte Synix ho skontrolovať, potom potvrdiť detekovanú hru, vydanie, spustiteľné a nastavenia.
 4. Uveďte jedinečný názov a doplňte všetky chýbajúce hodnoty.
-5. Dokončiť import, otvoriť Konfigurovať, a skontrolovať jeho cesty a porty.
+5. Minecraft → Nastavenie servera → World &amp; network (Porty)    •    Iné — Dokončiť import, otvoriť Konfigurovať, a skontrolovať jeho cesty a porty.
 6. Spustiť pripravenosť, potom vykonať jeden riadený štart. Skontrolujte, či bol naložený určený svet a konfigurácia.
 
 AKÉ ZMENY V DOVOZE
@@ -14991,8 +14990,8 @@ Ak iný editor alebo hra zmení súbor počas jeho otvorenia, znovu načítať a
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve">
     <value>PRIPRAVENÉ</value>
   </data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve">
-    <value>Zvoľte Konfiguráciu existujúceho servera alebo použite okno nastavenia pri jeho vytváraní. Zmeňte len polia, ktoré sa vzťahujú na vašu hru.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve">
+    <value>Minecraft → Nastavenie servera    •    Iné — Zvoľte Konfiguráciu existujúceho servera alebo použite okno nastavenia pri jeho vytváraní. Zmeňte len polia, ktoré sa vzťahujú na vašu hru.
 
 ZAČIATOČNÉ A POKROČILÉ REŽIMY
 Začiatočný režim zdôrazňuje spoločné nastavenia a odporúčaný príkaz na spustenie. Pokročilý režim odhaľuje ďalšie technické kontroly, vrátane podporovaných RCON a možností štartu. Režimy prepínania nevymažú uložené hodnoty. Oznámenia Discord sú k dispozícii v oboch režimoch.

@@ -11256,7 +11256,7 @@ Kũhingũra mbere ya kũmenyeria: {5}</value>
     <value>Hihi no ũhũthĩre thĩ ĩrĩa ũthuurĩte kĩambĩrĩria-inĩ? Thĩ ĩrĩa tũratũũra nayo rĩu no ĩtũũre ĩrĩ o thĩinĩ wa thĩ. Thuura thĩ ĩrĩa ĩrutaga wĩra na mũhiano wa mũhiano ũyũ, mũhiano, na macokio.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Gũtwarithia mũbira ũyũ wa server? Pakiti ya Modrinth no ĩherie marũa marĩa magwetetwo kuuma kũrĩ indo iria ciathĩrĩirio cia HTTPS. Macini cia gũthondeka macini cia macini na cia gũthondeka macini cia macini nĩ ciathondekaga macini thĩinĩ wa macini ya macini. Gũtaarĩria wega, kũhingia maũndũ, na gũthuthuria marakara ma antiviruses ti ũgitĩri. Wĩrorere mogarũrũku mothe mbere ya kũmarũmĩrĩra.</value>
+    <value>Gũtwarithia mũbira ũyũ wa server? Pakiti ya Modrinth / CurseForge no ĩherie marũa marĩa magwetetwo kuuma kũrĩ indo iria ciathĩrĩirio cia HTTPS. Macini cia gũthondeka macini cia macini na cia gũthondeka macini cia macini nĩ ciathondekaga macini thĩinĩ wa macini ya macini. Gũtaarĩria wega, kũhingia maũndũ, na gũthuthuria marakara ma antiviruses ti ũgitĩri. Wĩrorere mogarũrũku mothe mbere ya kũmarũmĩrĩra.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Tekinoronjĩ nĩ ĩthomaga metadata itekũhutia kodhi ya mod. Mĩtaratara mĩingĩ ya macokio, kũrũgamĩrĩra maũndũ, na metadata imwe iria ciathondekwo nĩ ũndũ wa mũtaratara wa macokio nĩ ciendaga gũcokio na njĩra ya gwĩtwarithia. Mĩtaratara ĩyo ndĩonanagia atĩ nĩ ĩrũmagĩrĩra mũtaratara ũcio kana gũtirĩ mũtaratara ũcio.</value>
@@ -11636,13 +11636,13 @@ ARK nĩ ĩgũthondekera mod ĩyo kuuma {2} rĩrĩa ũgĩthondeka server. Synix n
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Kũharũrũkio na Ũhoro</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java nĩ ĩrĩ na rcon.password; Bedrock ndĩrĩ na mũthia wa gũthondeka wa Java RCON. Ũteithio wa gũthondeka UTF-8 ndũmenyagĩrĩra mũtaratara wa kwandĩkithia marũa ma macini ciothe cia RCON. Reke tũthuthurie server na mũtungatĩri.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Rũmia pakiti o yothe ya ũhoro na filelist.xml hamwe na ũhote pakiti thĩinĩ wa mũtaratara wa server. Maũndũ marĩa maronania mũtaratara ũrĩa ũheanĩtwo kũringana na mũtaratara; gwĩthuthuria njĩra cia mahinda maya.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Hũthĩra ũtaaro ũyũ gũthondeka server yaku ya mbere. Synix nĩ ĩrarũma kompiuta-inĩ ĩno, kwoguo reke kompiuta ĩyo ĩgĩe na hinya rĩrĩa andũ marakina. Ndũbataire kwandĩka mũtabarĩre wa kwambĩrĩria nĩ ũndũ wa kũũmbwo kwa mũtaratara.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Hũthĩra ũtaaro ũyũ gũthondeka server yaku ya mbere. Synix nĩ ĩrarũma kompiuta-inĩ ĩno, kwoguo reke kompiuta ĩyo ĩgĩe na hinya rĩrĩa andũ marakina. Ndũbataire kwandĩka mũtabarĩre wa kwambĩrĩria nĩ ũndũ wa kũũmbwo kwa mũtaratara.
 
-1. Hingũra Synix na ũreke ũthuthuria wa wĩyathi wa gwĩthuurĩra wa SteamCMD ũhinge.
-2. Thuura Add Server, na ũhingie server njerũ. Angĩkorũo faili cia server nĩ irarĩ kuo, thuura Import Existing Server handũ ha ũguo.
-3. Thĩinĩ wa General, hũra rĩĩtwa rĩa server na ũthuure mũbira. Thuura mbica, mũtaratara wa ng'ano, kana mũtaratara wa gũthikĩrĩria, angĩkorũo nĩ ũkuona maũndũ macio.
+1. Synix → Ngathĩti ya Gũtaarĩria → Minecraft    •    Ũrĩa ũngĩ — Hingũra Synix na ũreke ũthuthuria wa wĩyathi wa gwĩthuurĩra wa SteamCMD ũhinge.
+2. Minecraft → New server / Import server    •    Ũrĩa ũngĩ — Thuura Add Server, na ũhingie server njerũ. Angĩkorũo faili cia server nĩ irarĩ kuo, thuura Import Existing Server handũ ha ũguo.
+3. Minecraft → Server &amp; version (Rĩĩtwa rĩa server, Gĩthondekithia folda)    •    Ũrĩa ũngĩ — Thĩinĩ wa General, hũra rĩĩtwa rĩa server na ũthuure mũbira. Thuura mbica, mũtaratara wa ng'ano, kana mũtaratara wa gũthikĩrĩria, angĩkorũo nĩ ũkuona maũndũ macio.
 4. Rũmia ithimi iria ciarĩrĩirio tiga atĩ nĩ ũrabatara kĩndũ kĩngĩ. Wĩrorere ũhoro ũrĩa ũrĩ thĩinĩ wa gĩcunjĩ kĩrĩa kĩrĩkoragwo ho na ũmenye atĩ nĩ harĩ ũndũ mũna wagĩrĩire kũhingĩrio.
-5. Thuura Save Server. Ũndũ ũcio nĩ ũratũma kĩhũngĩro gĩthondekwo thĩinĩ wa kabati; ũguo ti kuuga atĩ mũbira ũcio nĩ warĩkirie gũthondeka.
+5. Minecraft → Review → Install server    •    Ũrĩa ũngĩ — Thuura Save Server. Ũndũ ũcio nĩ ũratũma kĩhũngĩro gĩthondekwo thĩinĩ wa kabati; ũguo ti kuuga atĩ mũbira ũcio nĩ warĩkirie gũthondeka.
 6. Thuura gĩcunjĩ kĩu na ũthuure Kĩambĩrĩria. Tigana na maũndũ marĩa mothe Synix ĩkuonania.
 7. Ũhingia mũbango o wothe ũrĩa ũkoragwo thĩinĩ wa mũbira, ta kũgĩa na kĩrĩkanĩro, kwĩingĩra thĩinĩ wa akaunti, kana kũũmba gĩcunjĩ thĩinĩ wa mũmenyereri wake wa server thĩinĩ wa mũbira.
 8. Ũrũmagĩrĩra kĩhũngĩro kĩu kuuma kompiuta-inĩ ĩno kana kĩndũ kĩngĩ thĩinĩ wa Intaneti yaku ya mũciĩ. Rĩrĩa ũndũ ũcio wahingia-rĩ, ĩka backup mbere ya kũongerera macokio kana gwĩka mogarũrũku manene.
@@ -11859,36 +11859,36 @@ Kũhingũra gĩcagi kĩa ũhoro kana ũthuthuria wa indo ti kuuga atĩ nĩ tũra
 2. Hũra mũtaratara wa kũmenyeria mũbango wa server nĩguo ũhote gũtaarĩria ithandũkũ rĩa gũthuura mepu, marũa ma kũmenyeria, na ciugo cia kũhũthagĩra.
 
 3. Maũndũ marĩa maronekaga hatarĩ nganja: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Thuura mbica ya Minecraft mbere ya gũthuura macokio kana mĩhang'o ya kwaranĩria. Java na Bedrock nĩ mĩthemba ya servers ngũrani; Bedrock ti loader ya Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Ngathĩti ya Gũtaarĩria → Minecraft → Import server → Mbogo ya Servers (Java → Start.bat, Bedrock → bedrock_server.exe). Thuura mbica ya Minecraft mbere ya gũthuura macokio kana mĩhang'o ya kwaranĩria. Java na Bedrock nĩ mĩthemba ya servers ngũrani; Bedrock ti loader ya Java.
 
 GĨCUNJĨ GĨA KŨRUTANA
-1. Hũra gĩcunjĩ gĩa Minecraft na ũthuure Java kana Bedrock.
-2. Nĩ ũndũ wa Java, thuura mũtaratara wa Minecraft, loader, na mũtaratara wa loader ũrĩa ũrutagwo nĩ arĩa mathuuraga.
-3. Rora maũndũ marĩa marekĩka thĩinĩ wa thĩ, mũtaratara ũrĩa ũrutagwo wega, mũtaratara wa arĩa marakinyagĩra, meciria, icigo cia kũruta wĩra, na mĩgũnda ya kwĩgitĩra ĩrĩa ĩhingĩirũo.
-4. Rekereria na wambĩrĩrie na Synix.
-5. Thoma kĩrĩkanĩro o gĩothe kana wĩthuthurĩrie mbere ya gwĩtĩkĩra.
-6. Ngweterera nginya thĩ yothe ĩrĩkĩre gũthondeka, na thutha ũcio ũrũmĩrĩre mũtabarĩre ũrĩa ũhutanĩtie na mũtabarĩre ũcio.
+1. New server → Java / Bedrock
+2. Server &amp; version → Rĩĩtwa rĩa server, Gĩthondekithia folda. Nĩ ũndũ wa Java, thuura mũtaratara wa Minecraft, loader, na mũtaratara wa loader ũrĩa ũrutagwo nĩ arĩa mathuuraga.
+3. World &amp; network → Mapa / thĩ, Mbegũ cia thĩ, Njĩra ya Gĩthingithia, Arĩa Mathagathaga Max, Ciikaro cia Iria (Java → Servers RAM (GB), Query, RCON)
+4. Gũthuura — Automation (Kũrekereria, Ĩcokia rĩngĩ) · Discord
+5. Review → Install server. Thoma kĩrĩkanĩro o gĩothe kana wĩthuthurĩrie mbere ya gwĩtĩkĩra.
+6. Ambĩrĩria. Ngweterera nginya thĩ yothe ĩrĩkĩre gũthondeka, na thutha ũcio ũrũmĩrĩre mũtabarĩre ũrĩa ũhutanĩtie na mũtabarĩre ũcio.
 7. Hũra mũbango wa kũruta wĩra mbere ya kũongerera macokio.
 
 JAVA NA BEDROCK
-Mĩbango ya Java nĩ Vanilla, Fabric, Forge, NeoForge, Paper, na Purpur harĩa mĩbango ĩrĩ ho. Hũthĩra mũtaratara na ũrute macokio ma macokio; Paper na Purpur ciĩhũthagĩra plugins, rĩrĩa Fabric, Forge, na NeoForge ciĩhũthagĩra mods ciao cia kũigana. Synix nĩ ĩgũthondekithia runtime ĩrĩa ĩthuurĩtwo kuuma kũrĩ mũheani wayo.
+Java → Server &amp; version → Ngathĩti ya Gĩgĩkũyũ + Mũrori wa indo. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Mĩthako. Gũthuthuria metadata ya JAR na ũritũ, kũmenyeria mĩbango ĩmwe kwa ĩmwe, kana gũthuthuria gĩthondeka kĩa server. Hũthĩra mũtaratara ũrĩa ũrĩ thĩinĩ wa mũbira ũcio na ũhũthĩre mũtaratara ũrĩa ũrĩ thĩinĩ wa mũbira ũcio. Kũmenyeria arĩa marũmagĩrĩra mũtaratara ũcio nĩ ũndũ wa ũtaaro, na gũtionanagia atĩ mũtaratara ũcio nĩ wa kwĩhokeka kana atĩ mũtaratara o wothe nĩ ũrutaga wĩra.
 
 Bedrock nĩ ĩhũthagĩra mũtaratara wa kĩama wa Bedrock Dedicated Server na ndĩhũthagĩra Java.
 
 RINGANIA ŨHORO ŨRŨ
 Thuura mũrori ũrĩa ũrabatara nĩ macokio maku. Kũgerekania na mũtaratara wa Minecraft, loader, ũritũ, na mabataro mothe ma mũthoomi.
 
-Fabric, Forge, NeoForge, na plug-server paketi ti kũgarũrũka. Kũũmbwo kwa folda ya mods kana plugins ti kũhingia loader ĩrĩa ĩrabatarania kana mũthingi wa server. Browse Catalog ti mũtaratara wa macini ya macini kana wa kũhingia maũndũ.
+Fabric / Quilt, Forge, NeoForge, na plug-server paketi ti kũgarũrũka. Kũũmbwo kwa folda ya mods kana plugins ti kũhingia loader ĩrĩa ĩrabatarania kana mũthingi wa server. Browse Catalog ti mũtaratara wa macini ya macini kana wa kũhingia maũndũ.
 
 ŨHORO MUONGERERE
-Configure ĩtongoragia server.properties na mĩbango ya mũhiano. Ningĩ Java nĩ ĩkoragwo na mũtaratara wa Spectator. Thĩĩna wa gũthondeka na kũruta wĩra nĩ ũkoragwo ta ũrĩa Minecraft erĩgagĩrĩra.
+Kũhingũra Servers → Gũtaarĩrio (Java / Bedrock). Ningĩ Java nĩ ĩkoragwo na mũtaratara wa Spectator. Thĩĩna wa gũthondeka na kũruta wĩra nĩ ũkoragwo ta ũrĩa Minecraft erĩgagĩrĩra.
 
-Kũgerera Servers Options, hũra Centrum ya Gũtongoria ya Minecraft. Ibuku rĩake rĩa Mĩbango nĩ rĩonanagia mĩbango ya mũbango ĩrĩa ĩhũthagĩrũo kũhingũra. Thiganĩrie Faili nĩ ĩheanaga ũtaũri wa kwandĩka; Mũharĩrĩria ũrĩa wĩtagwo Structured Editor nĩ ũheaga mũhariri ũrĩa ũrĩ kuo wĩtagwo format-aware. Ciĩga icio cierĩ nĩ ciigaga mogarũrũku macio rĩrĩa mũtungatĩri arũgamĩte. Mĩhaka ya server.properties ĩrĩa ĩĩtagwo ta icigo, mũico wa mũrori, thĩ, mbeũ, mũtaratara, na mĩtaratara ya ũtongoria-naĩ nĩ ĩcokagĩria kũhũthagĩra Synix. Rĩĩtwa rĩrĩa rĩmenyithĩtwo/MOTD nĩ rĩgayũkanĩte na rĩĩtwa rĩa kũingĩra kũu. Mĩbango ya mod ĩrĩa itamenyekete ĩikaraga thĩinĩ wa marũa mao.
+Ĩka ũguo. → Mĩbango na mĩbango → Rũngariai faili ĩrĩa ĩthuurĩtwo / Mũharĩrĩria wa mĩbango. Rũngarũ server.properties na mod/plugin mĩbango files. Mĩigana ĩrĩa ĩhũthĩrĩtwo nĩ Synix nĩ ĩringithanio rĩrĩa server.properties ĩcinwo. Rĩĩtwa rĩmenyithĩtwo / MOTD nĩ rĩgayũkanĩte na rĩĩtwa rĩa gĩcigo kĩa mũtaratara ũyũ. Ũhoro wa kũmenyeria nĩ gũthondeka maũndũ ma kũmenyeria arĩa angĩ rĩrĩa ũrarũgama.
 
 Synix nĩ ĩrathoma rĩngĩ mĩbango ĩyo mbere ya gũthondeka kana kwambĩrĩria gĩcunjĩ kĩu, na rĩrĩa ũrarĩkia kũhũthĩra Refresh. Angĩkorũo ũthuthuria wa nja ndũrĩ wa bata kana nĩ ũcemanagia na gĩcunjĩ kĩngĩ-rĩ, hũra thĩna ũrĩa wĩtagwo handũ ha kwambĩrĩria server maita maingĩ. Mũhariri nĩ aregete kwandĩka mũtaratara ũrĩa wacenjirio kuuma rĩrĩa wahingũrirwo; Ũhingũre rĩngĩ nĩguo ũheane ũhoro ũrĩa mwerũ.
 
 GŨCINJIA KĨHINJĨ GĨA KŨRUTANA
-Thiĩ na mũrango wa kũiga mũbango wa kwĩrorera mbere ya kũgarũra macokio kana gũthondeka macokio. Thuura runtime njerũ thĩinĩ wa Setup, ũige gĩcunjĩ kĩrĩa kĩrĩkĩtie gũcokio, na thutha ũcio wĩthuthurie Apply Runtime thĩinĩ wa Minecraft Control Center. Synix ĩrũmbũyagia runtime ya mũingĩ na ĩmwe kwa ĩmwe, ĩgĩtũũria server.properties na folda cia thĩ, na ĩgĩkaandĩkithia mafaili ma runtime marĩa macokio. Ndĩrambĩrĩria server ĩyo na njĩra ya ũtaratara. Kĩambĩrĩria nĩ kĩhingĩtio rĩrĩa ihinda rĩa kũruta wĩra rĩrekagĩrũo na ũhoro ũrĩa ũthuurĩtwo ũtaringithania.
+Thiĩ na mũrango wa kũiga mũbango wa kwĩrorera mbere ya kũgarũra macokio kana gũthondeka macokio. Kũhingũra Servers → Server &amp; version → Save changes → Wĩrorero → Install / update. Synix ĩrũmbũyagia runtime ya mũingĩ na ĩmwe kwa ĩmwe, ĩgĩtũũria server.properties na folda cia thĩ, na ĩgĩkaandĩkithia mafaili ma runtime marĩa macokio. Ndĩrambĩrĩria server ĩyo na njĩra ya ũtaratara. Kĩambĩrĩria nĩ kĩhingĩtio rĩrĩa ihinda rĩa kũruta wĩra rĩrekagĩrũo na ũhoro ũrĩa ũthuurĩtwo ũtaringithania.
 
 Kũgarũrũka ũhoro wa tene na tene ti kũgarũragia mogarũrũku ma thĩ marĩa mekĩirũo thutha wa server kwambĩrĩria. Ndũgakue atĩ thĩ ĩrĩa ĩhingũrĩtwo na Minecraft njerũ kana modũ itiganĩte no ĩtwarwo na ũgitĩri nĩ runtime ya tene; Rekei tũcokie indo ciothe iria irĩ kuo ithondeketwo.
 
@@ -12106,19 +12106,19 @@ Angĩkorũo thĩna ũcio nĩ ũrathiĩ na mbere-rĩ, thomaga ũrĩa wagĩrĩire 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seva ya kwĩyamũrĩra nĩ ĩrutaga GameUserSettings.ini. Synix nĩ ĩgitagĩra faili ĩyo na ĩgathondeka mĩbango ya server ĩrĩa ĩheanĩtwo kũgerera mĩbango ya kwambĩrĩria.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Nĩ ũbataraga mũtaratara wa Metamod:Source na SourceMod kũringana na mũtaratara ũyũ. Plugins cia .smx iria ciathondekwo nĩ ikoragwo na hinya tene na tene / addons/source mod/plugins; Mĩtaũri ya Bibilia, data cia magemu na ũhoro wa kwandĩkwo iria irũmagĩrĩra nĩ ciĩkaga na mabuku mao ma kwandĩkwo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Mĩtaratara ya Kũgerekania na Kũmenyeria Ciĩga</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>gwĩkĩra kana gũthondekithia modpack ya server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>gwĩkĩra kana gũthondekithia modpack ya server
 1. Hũra icunjĩ cia mũbira na ũrũgamie icunjĩ icio. Hũthĩra Synix na mĩhaka ya Windows.
-2. Rora na ũhũthĩre mũtaratara ũrĩa wagĩrĩire wa pakiti ya Minecraft, loader, na loader build mbere.
-3. Thĩinĩ wa Minecraft Control Center → Mods &amp; Plugins, thuura Import Server Pack. Thuura .mrpack ya Modrinth kana ZIP ya mũtungatĩri ĩrĩa ĩrĩ na macokio ma macokio/mahingũrĩo na marũa ma kũũmbũra.
+2. Rora na ũhũthĩre mũtaratara ũrĩa wagĩrĩire wa pakiti ya Minecraft, loader, na loader build mbere. Kũhingũra Servers → Server &amp; version → Save changes → Wĩrorero → Install / update
+3. Kĩhũngĩro gĩa Gũtongoria gĩa Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mathondekithia ma server matingĩtumĩrwo tiga no gũthuurwo "Include optional server mods". Kũingĩra kwa Modrinth gwa mũtungatĩri tu na kũhĩtũkĩra kwa mũtungatĩri gũtiathondekagwo.
 5. Wĩrorere mũico wa gũthuthuria, ũthuthuria wa metadata, indo iria ciathutũkirio, o hamwe na faili ciothe iria igĩrĩire kũongererũo, kũgarũrũo, kana kũrutwo. Rekereria tu angĩkorũo kĩhumo na mogarũrũku nĩ magĩrĩire.
 6. Ambĩrĩria na guoko thutha wa gũthondeka, ũthome kombiuta ĩyo, na ũgerie ũhoro wa mũrata ũcio.
 
-Mũheani ndathondekaga marũa ma kwambĩrĩria marĩa marutagwo nĩ pakiti, kana kũgarũra thĩ, kana kwandĩka mũhianĩre wa mũthingi wa server.properties. Hũra mũrango wothe wa server wa mwandĩki angĩkorũo mũthoomi wa CurseForge akoragwo na ibuku rĩa gũthondeka tu. Kũhũthagĩra macokio ma mwene nyũmba, host iria itanyitagwo mbaru, kana icunjĩ iria itanyitwo mbaru nĩ ciendaga marũa ma mũrutani marĩa marũmĩtio nĩ mũrutani; Synix ndiregana na mawatho ma mũheani.
+Mũheani ndathondekaga marũa ma kwambĩrĩria marĩa marutagwo nĩ pakiti, kana kũgarũra thĩ, kana kwandĩka mũhianĩre wa mũthingi wa server.properties. Hũra mũrango wothe wa server wa mwandĩki angĩkorũo mũthoomi wa CurseForge akoragwo na ibuku rĩa gũthondeka tu. Kũhũthagĩra macokio ma mwene nyũmba, host iria itanyitagwo mbaru, kana icunjĩ iria itanyitwo mbaru nĩ ciendaga marũa ma mũrutani marĩa marũmĩtio nĩ mũrutani; Synix ndiregana na mawatho ma mũheani.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Macookio ma Modrinth nĩ marongoretio na njĩra ya hash. Metadata cia JAR iria iranyitwo mbaru nĩ ciathuthĩka nĩ ũndũ wa loader, gĩcunjĩ kĩa mũrori wiki, ID cia gũcokia ũhoro na ũritũ wa kũhĩtũkĩra rĩrĩa itarĩ na JAR. Ũmenyo wa metadata na mĩtaratara mĩingĩ ya macokio nĩ ũbataraga kũgarũrũo. Gũthuthuria wega kana kwaga kũgĩa na ngũrani itionanagia atĩ mod nĩ njagĩrĩru kana nĩ ĩrũmagĩrĩra. Gũtirĩ ũndũ ũngĩringithanio ũtarĩ ho.
 
-Gũcoka kũruta mũtaratara o ta ũcio no kũherie JAR iria ciathondekwo mbere ĩyo iria itarĩ kuo, ĩndĩ no hĩndĩ ĩrĩa mĩtaratara ĩyo ĩrĩkĩtie kũiganania na hash iria ciathondekirũo. Macokio ma JAR na marũa ma thĩ matirehetwo. Macokio ma macokio marĩa marekwo nĩ mũtaratara ũrĩa mwerũ no magie macokio ma macokio marĩa ma tene; Kĩonereria kĩa mbere nĩ kĩonanagia maũndũ macio mbere ya kũmamenyithia. Rũmia rĩĩtwa o rĩu rĩa server-ZIP rĩrĩa ũrarũnga pakiti ĩyo nĩgetha ĩtuĩke pakiti o ĩyo.
+Rĩĩtwa rĩa kũingĩra  ·  1.0 → 1.1  ·  Kũruta mod-1.0.jar  ·  Kũongerera mod-1.1.jar  ·  Ũgarũrũku wa ũhonokio → Kũgarũra / gũcokia mũgarũ
 
 ŨHUTUKANIA WA Thĩ
 Hũthĩra maũndũ ma thĩ gũtaarĩria maũndũ marĩa metĩkĩrĩkĩte. Import World ZIP kopia thĩ ĩmwe ya mũhianĩre-mũhianĩre thĩinĩ wa folda njerũ ĩtagwo; ndirandĩkaga thĩ ĩrĩa ĩrĩ kuo kana ĩgĩcenjia gatagatĩ ka Java na Bedrock. Thuura thĩ ĩrĩa ĩhingĩtio na Activate World nĩguo ũgarũre rĩĩtwa rĩa level na mũbango wa thĩ wa Synix hamwe. Kĩambĩrĩria kĩrĩa kĩrũmĩrĩire nĩ gĩgatũma thĩ ĩthuure. Kũgarũra mbeũ ĩyo nĩ kũrehaga thĩ njerũ, no ti bũrũri ũrĩa ũrĩ kuo.
@@ -12216,13 +12216,12 @@ Rũmia gĩcunjĩ gĩa RCON kana gĩcunjĩ kĩa mũico wa ũtongoria handũ harĩ
 
 3. Maũndũ marĩa maronekaga hatarĩ nganja: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Nĩ ũbataraga mũtaratara wa Metamod:Source na SourceMod kũringana na mũtaratara ũyũ. Plugins cia .smx iria ciathondekwo nĩ ikoragwo irĩ na mĩaka ya kũhingia mĩhaka/maũndũ ma kwĩongerera/kĩhumo kĩa indo/maũndũ ma kwĩongerera; Mĩtaũri ya Bibilia, data cia magemu na ũhoro wa kwandĩkwo iria irũmagĩrĩra nĩ ciĩkaga na mabuku mao ma kwandĩkwo.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>GĨCUNJĨ GĨA KŨRUTANA GĨTŨRIA GĨTŨRIA KĨRĨA KĨRĨA KĨRĨA KĨRĨA KĨRĨA KĨRĨA
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>GĨCUNJĨ GĨA KŨRUTANA GĨTŨRIA GĨTŨRIA KĨRĨA KĨRĨA KĨRĨA KĨRĨA KĨRĨA KĨRĨA
 
-Kũgarũrũka kwa rĩhitho 1.4 ?? Mweri wa ikũmi na ũmwe 11, 2026
+Kũgarũrũka kwa rĩhitho 1.5 — 2026-12-21
 
 Ũyũ nĩ ũgarũrũku wa rĩhoto, ti mũtaratara wa Synix.
 Copyright © 2026 Jason Turner. Mawatho mothe nĩ mahingio.
-Amerika (U.S.) Ihooya rĩa Kũandĩkithia Ciugo cia Wĩa wa Gũthondeka: Rĩgakorũo Rĩkĩrutanĩtio
 
 License ĩno ĩhũthagĩrũo harĩ software ya Control Panel ya Synix, kũgerera code yake ya kĩhumo, macini cia kũũmbwo, interface ya mũhũthĩri, marũa ma gwĩthondekithia, wũmbi, marogo, na indo ingĩ iria ciarĩ kuo (na hamwe,  ??Software ??).
 
@@ -12573,14 +12572,14 @@ Hũthĩra seva mbere ya gũcokia indo. Ũndũ ũcio nĩ ũgarũragia indo ciothe
 Nĩ ũndũ wa ID ĩrĩa ĩratongorio nĩ mũheani, Remove Selected nĩ ĩkũeheria ID ĩyo mũbango-inĩ wa Synix ũrĩa ũteithagĩrĩrio; ti kũgarũrũka gwa kĩbungo kĩa mũciĩ. Synix ĩandĩkaga ũgarũrũku ũrĩa ĩreka, no ti ũgarũrũku o wothe wa moko. Gũthiĩ na mbere na gwĩthondeka backups cia server ciothe: kweheria mod no gũtũme thĩ ĩtuĩke ĩtarĩ ya kũrutwo kana kweheria indo iria irĩ cia mod.
 
 Tabulĩ ĩtarĩ na kĩndũ nĩ kuuga atĩ gũtirĩ namba cia kũongerera iria iratwarana na gĩcigo kĩrĩa kĩthuurĩtwo gĩa gũthondeka na gũcaria. Thiĩ ũthuthuria na ũthuthurie ũhoro wa mũtaratara, folda, na mũbango mbere ya gũtua atĩ faili ciothe iria irĩ thĩinĩ wa diski nĩ ciathuthurĩtwo.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Hingũra Add Server → Game Support Catalog nĩgetha wone ũrĩa Synix oĩ ũhoro-inĩ wĩgiĩ kĩharo mbere ya kũũmba gĩcunjĩ. Ibuku rĩu rĩhũthagĩra ũtaarĩria ũrĩa ũrĩ thĩinĩ wa gĩcunjĩ kĩrĩa ũigĩte.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Hingũra Add Server → Game Support Catalog nĩgetha wone ũrĩa Synix oĩ ũhoro-inĩ wĩgiĩ kĩharo mbere ya kũũmba gĩcunjĩ. Ibuku rĩu rĩhũthagĩra ũtaarĩria ũrĩa ũrĩ thĩinĩ wa gĩcunjĩ kĩrĩa ũigĩte.
 
 1. Rora rĩĩtwa rĩa kaũndũ kau.
 2. Hũthĩra ũthondekithia, player-data, crossplay, ũiguano, kana ũthuthuria filtrate kũhenia rũthiomi.
 3. Thuura mũbira ũcio na ũhingũre ũhoro waguo, kana ũthondeke rũrenda rũrũ maita merĩ.
 4. Thoma ũhoro wa kũhaarĩria, programu ya mũtungatĩri, maũndũ marĩa magĩrĩire gwĩkwo, na ũthuthuria.
 
-Hũra gĩcũhĩro kĩu angĩkorũo mũbira ũcio ndũrĩ kuo. Minecraft's Java na Bedrock macokio nĩ gĩcunjĩ kĩa wĩra wa kũũmbũra handũ ha gũthondeka macini igĩrĩ cia kũgarũrĩra.
+Mĩtaratara ya Kũmenyeria    •    Java / Bedrock → Ngathĩti ya Gũtaarĩria → Minecraft
 
 Thoma Ũhoti Waku na Ũthuthuria
 Ũhoro wa kwandĩka no ũhote kũheana ũhoro wa gũthondeka na njĩra ya ũtongoria, gũthondeka na njĩra ya ũtaaro, kũhingia maũndũ, kana kũheana ũteithio mũritũ. Kĩhũngĩro gĩa kũhingia kĩrĩa kĩandĩkĩtwo kana Steam AppID nĩ kĩaragĩrĩria ũrĩa ũreki ũrutaga wĩra; ndĩraheanaga ũira wa atĩ mĩthako yothe nĩ ĩrekererio.
@@ -13012,17 +13011,17 @@ Rũmia icunjĩ cia kĩambĩrĩria nginya rĩrĩa ũgũcokia ũhoro wa server na 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Maũndũ marĩa marekĩka</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods iria ciathondekwo nĩ igũthiĩ na Mods/UserCode. Kũiganania EcoNĩ niĩ API kũhingũra na gũtũũria indo iria ciathondekwo.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Kũruta wĩra wa mũruti wĩra rĩu nĩ kũrathiĩ na mbere</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server nĩ ĩgũthondeka gĩthondekithia kĩrĩa kĩrĩkĩtie gũkorwo kĩrĩ diskinĩ. Ti gũthondeka rĩngĩ na nĩ ngũrani na kũruta gĩthondekithia kĩa Synix kĩiyũrĩte.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server nĩ ĩgũthondeka gĩthondekithia kĩrĩa kĩrĩkĩtie gũkorwo kĩrĩ diskinĩ. Ti gũthondeka rĩngĩ na nĩ ngũrani na kũruta gĩthondekithia kĩa Synix kĩiyũrĩte.
 
 MŨTŨRĨA KŨHUTIA
 Hũra icokio rĩa mwanya, o hamwe na icokio rĩrĩa rĩothe rĩtarĩ thĩinĩ wa folda ya gũthondeka. Nĩ wega kũrũgamia server ĩyo na ũniine mũtongoria ũngĩ kana mũmenyereri ũngĩhota kũmĩambĩrĩria rĩrĩa Synix ĩgĩthondeka.
 
 GĨCUNJĨ KĨA KŨHUTIA
-1. Thuura Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Ũrĩa ũngĩ — Thuura Add Server → Import Existing Server.
 2. Thuura folda ya kũhingũra servers, ti shortcut, faili ya ZIP, kana folda ya mũrata wa macini.
 3. Reke Synix ĩrore, na thutha ũcio ĩmenyithie mũbira ũrĩa wonekete, mũhiano, ũhingĩrio, na mĩbango.
 4. He mũndũ rĩĩtwa rĩake na ũhingie maũndũ marĩa mangĩaga.
-5. Rĩkia gũthondeka, hingũra Configure, na ũthuthurie njĩra na icigo.
+5. Minecraft → Kũhingũra Servers → World &amp; network (Ciikaro cia Iria)    •    Ũrĩa ũngĩ — Rĩkia gũthondeka, hingũra Configure, na ũthuthurie njĩra na icigo.
 6. Rũmia Gwĩhaarĩria, na thutha ũcio ũthiĩ na mbere kũrũgamĩrĩra. Rora wone kana thĩ na mũbango ũrĩa ũrabatarania nĩ wahingĩirũo.
 
 GĨTŨMI GĨA Kũgarũrũka
@@ -13733,7 +13732,7 @@ Mĩbango ya Satisfactory ya gũtũũra ya API ĩkoragwo gĩcigo-inĩ gĩake gĩa
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Hũthĩra marũũri ma wĩra ma CurseForge marĩ na kĩhooto kĩa mũbira wa -mods. Macini cia WindowsServer iria ciathondekwo na ũhoro wa mũheani wacio no mũhaka ikorũo iringanĩte; Gũcaba .uplugin ndũngĩhota kwandĩka mod ĩrĩa ĩtongoragio nĩ mũheani.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Thiĩ na mbere no thutha wa gũthuthuria maũndũ marĩa wagĩrĩirũo nĩ kũhingia.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>ĨRĨTŨRA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Thuura Configure for an existing server, kana ũhũthĩre gĩcango gĩa kũhingũra rĩrĩa ũgĩthondeka gĩcango. Ũgarũrĩre mĩgũnda ĩrĩa ĩhũthagĩrũo mũbira-inĩ waku tu.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Kũhingũra Servers    •    Ũrĩa ũngĩ — Thuura Configure for an existing server, kana ũhũthĩre gĩcango gĩa kũhingũra rĩrĩa ũgĩthondeka gĩcango. Ũgarũrĩre mĩgũnda ĩrĩa ĩhũthagĩrũo mũbira-inĩ waku tu.
 
 ŨHORO MUONGERERE NA ŨHORO MUONGERERE
 Njĩra ya kwambĩrĩria nĩ ĩringithanagia maũndũ marĩa mahũthagĩrũo hamwe na ũtaaro wa kwambĩrĩria. Njĩra ya kũhingĩria nĩ yonanagia maũndũ mangĩ ma ũthuthuria, ta RCON ĩrĩa ĩrũmagĩrĩrio na mĩeke ya kwambĩrĩria. Kũgarũrũka mĩikarĩre ti kũheria ithimi iria ciigĩtwo. Kũmenyithia kwa Discord nĩ kũhotekaga na njĩra icio igĩrĩ.

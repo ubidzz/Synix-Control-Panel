@@ -11256,7 +11256,7 @@ Wà fún àwọn òṣèré: {3}
     <value>Ṣé wàá máa lo ayé tó o yàn fún ìbẹ̀rẹ̀ ọ̀hún? Ayé tá a wà yìí kò lè kúrò lórí disiki. Yan ayé kan ṣoṣo tí ó bá ìdàkọ, ìtumọ̀ àti ìyípadà olupin yìí mu.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Ṣe o máa ń kó ìsọfúnni yìí wá? A paaki Modrinth le ṣe igbasilẹ awọn faili ti a tọka si lati awọn orisun HTTPS ti a fọwọsi. Àwọn mods àti àwọn ìwé ìkọ̀wé eré máa ń fi kọ́ọ̀ṣì ṣiṣẹ́ nínú ìkànnì eré náà. Àwọn ohun tó wà nínú rẹ̀, bí wọ́n ṣe ń ṣe é, bí wọ́n ṣe ń ṣe é àti bí wọ́n ṣe ń ṣàyẹ̀wò àwọn kòkòrò tó ń fa àrùn kòkòrò tó wà níbẹ̀ kì í jẹ́ kó dáàbò bò wá. Ṣàgbéyẹ̀wò gbogbo àyípadà tó o bá ṣe kó o tó fi wọ́n sílò.</value>
+    <value>Ṣe o máa ń kó ìsọfúnni yìí wá? A paaki Modrinth / CurseForge le ṣe igbasilẹ awọn faili ti a tọka si lati awọn orisun HTTPS ti a fọwọsi. Àwọn mods àti àwọn ìwé ìkọ̀wé eré máa ń fi kọ́ọ̀ṣì ṣiṣẹ́ nínú ìkànnì eré náà. Àwọn ohun tó wà nínú rẹ̀, bí wọ́n ṣe ń ṣe é, bí wọ́n ṣe ń ṣe é àti bí wọ́n ṣe ń ṣàyẹ̀wò àwọn kòkòrò tó ń fa àrùn kòkòrò tó wà níbẹ̀ kì í jẹ́ kó dáàbò bò wá. Ṣàgbéyẹ̀wò gbogbo àyípadà tó o bá ṣe kó o tó fi wọ́n sílò.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Àwọn àyẹ̀wò máa ń ka metadata láì lo kọ́ọ̀dì mod. Àwọn àlàfo àwọn ìtumọ̀ tí ó ṣòroó lóye, àwọn ohun tí wọ́n ń ṣe lábẹ́ ààlà, àtàwọn metadata kan tí wọ́n pa pọ̀ mọ́/tí wọ́n ti jogún nílò àgbéyẹ̀wò ọwọ́. Àwọn ìwádìí wọ̀nyí kì í ṣe ìdánilójú pé malware kò sí tàbí pé ó bára mu.</value>
@@ -11636,13 +11636,13 @@ ARK á mú ìyípadà yìí kúrò ní {2} nígbà tó o bá bẹ̀rẹ̀ sí í l
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Àwọn Àtúnṣe àti Ìtẹ̀síwájú</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ní rcon.password; Bedrock kò ní ìsọfúnni òpin tí a fi sínú Java RCON. Iṣakoso iṣeto UTF-8 ko ṣeto iṣakoso awọn ohun kikọ ti gbogbo alabara RCON. Máa ṣàyẹ̀wò ojúlówó ohun ìsọfúnni àti ẹni tó ń lò ó pa pọ̀.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Paaki akoonu kọọkan ati filelist.xml pọ ki o si mu awọn apoti ṣiṣẹ ni iṣeto olupin. Àwọn ìsọfúnni tó dá lórí àwọn ìwé ìtọ́sọ́nà tí wọ́n tẹ̀ jáde ní ìbámu pẹ̀lú ẹ̀dà; ṣàyẹ̀wò àwọn ọ̀nà tó ń lọ.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Lo ìwé ìtọ́sọ́nà yìí láti dá ọ̀kan lára àwọn ohun èlò ìkànnì rẹ sílẹ̀. Synix máa ń darí rẹ̀ lórí kọ̀ǹpútà yìí, torí náà jẹ́ kí kọ̀ǹpútà náà wálẹ̀ nígbà táwọn èèyàn bá ń ṣeré. O ò nílò láti kọ àṣẹ ìfilọ̀ kan fún ètò tí wọ́n ń tì í lẹ́yìn.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Lo ìwé ìtọ́sọ́nà yìí láti dá ọ̀kan lára àwọn ohun èlò ìkànnì rẹ sílẹ̀. Synix máa ń darí rẹ̀ lórí kọ̀ǹpútà yìí, torí náà jẹ́ kí kọ̀ǹpútà náà wálẹ̀ nígbà táwọn èèyàn bá ń ṣeré. O ò nílò láti kọ àṣẹ ìfilọ̀ kan fún ètò tí wọ́n ń tì í lẹ́yìn.
 
-1. Ṣii Synix ki o si jẹ ki iṣayẹwo igbẹkẹle SteamCMD pari.
-2. Yan Ṣafikun Olùpèsè, lẹhinna ṣẹda Olùpèsè tuntun. Tó o bá ti rí àwọn faili aṣàmúlò, yan Ṣiṣàmúlò aṣàmúlò tí ó wà dípò rẹ.
-3. Nínú ìkànnì General, tẹ orúkọ oníṣẹ́ kan tó yàtọ̀ síra, kó o sì yan eré náà. Tó bá rí bẹ́ẹ̀, yan ìtúmọ̀ náà, ìtumọ̀ eré náà, tàbí ohun tó ń gbé e jáde.
+1. Synix → Ẹrọ Iṣakoso Olùṣẹ → Minecraft    •    Àwọn mìíràn — Ṣii Synix ki o si jẹ ki iṣayẹwo igbẹkẹle SteamCMD pari.
+2. Minecraft → New server / Import server    •    Àwọn mìíràn — Yan Ṣafikun Olùpèsè, lẹhinna ṣẹda Olùpèsè tuntun. Tó o bá ti rí àwọn faili aṣàmúlò, yan Ṣiṣàmúlò aṣàmúlò tí ó wà dípò rẹ.
+3. Minecraft → Server &amp; version (Orukọ olupin, Fi sori ẹrọ folda)    •    Àwọn mìíràn — Nínú ìkànnì General, tẹ orúkọ oníṣẹ́ kan tó yàtọ̀ síra, kó o sì yan eré náà. Tó bá rí bẹ́ẹ̀, yan ìtúmọ̀ náà, ìtumọ̀ eré náà, tàbí ohun tó ń gbé e jáde.
 4. Má ṣe jẹ́ kí àwọn ìlànà tí wọ́n gbé kalẹ̀ bà ọ́ nínú jẹ́, àyàfi tó o bá nílò nǹkan míì. Ṣàgbéyẹ̀wò àwọn ojúewé ìseto tó ṣeé ṣe, kó o sì yanjú ìsọfúnni pàtó tí a fẹ́ kí ó wà nísàlẹ̀.
-5. Yan Ìránṣẹ́ Àpamọ. èyí á mú kí wọ́n fi àkọsílẹ̀ kan kún àkájọ ìsọfúnni; ìyẹn ò túmọ̀ sí pé eré náà ti parí fífi sori ẹrọ.
+5. Minecraft → Review → Install server    •    Àwọn mìíràn — Yan Ìránṣẹ́ Àpamọ. èyí á mú kí wọ́n fi àkọsílẹ̀ kan kún àkájọ ìsọfúnni; ìyẹn ò túmọ̀ sí pé eré náà ti parí fífi sori ẹrọ.
 6. Yan àkọsílẹ̀ náà, kó o sì yan Bẹrẹ. Jẹ́ kí ìmúrasílẹ̀ ìkọ̀sílẹ̀ àti ìbẹ̀rẹ̀ ìkọ́nilẹ́kọ̀ọ́ parí, ní ìbámu pẹ̀lú àwọn ìsọfúnni yòókù tí Synix fi hàn.
 7. Ṣẹ́ ìtọ́jú èyíkéyìí tó jẹ́ ti ere náà, bí àdéhùn kan, lílọ́wọ́ sí àkọọ́lẹ̀ kan, tàbí kí o dá àpéjọ kan sílẹ̀ nínú olùdarí iṣẹ́ òjíṣẹ́ inú eré náà.
 8. Máa bá a lọ láti orí kọ̀ǹpútà yìí tàbí ohun èlò míì tó wà lórí ìkànnì ilé rẹ. Tó bá rí bẹ́ẹ̀, kọ́kọ́ ṣe àdàkọ ìdìpọ̀ kó o tó fi àwọn ìyípadà kan kún un tàbí kó o ṣe àwọn àtúnṣe pàtàkì.
@@ -11859,36 +11859,36 @@ Tá a bá pa àwọn ìsọfúnni kan tàbí wíwo àwọn ohun èlò náà mó�
 2. Ṣàtúnṣe àdàkọ ìtọ́sọ́nà ìkànnì láti ṣàyẹ̀wò àwọn àkọsílẹ̀ yíyẹ àwòrán, àwọn àmì àti àwọn ọrọ̀ àṣírí.
 
 3. Àkọsílẹ̀ Ìjọba: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Yan ìṣàmúlò-ètò Minecraft láti inú àwọn àtòjọ-ẹ̀yàn. Java ati Bedrock ní àwọn ìṣàmúlò-ètò tí a fi pamọ́; Bedrock kò jẹ́ oluṣàfihàn Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Ẹrọ Iṣakoso Olùṣẹ → Minecraft → Import server → Àtẹ́ńtán Ìsọfúnni (Java → Start.bat, Bedrock → bedrock_server.exe). Yan ìṣàmúlò-ètò Minecraft láti inú àwọn àtòjọ-ẹ̀yàn. Java ati Bedrock ní àwọn ìṣàmúlò-ètò tí a fi pamọ́; Bedrock kò jẹ́ oluṣàfihàn Java.
 
 Ṣàfikún Sáfíìlì
-1. Ṣẹ̀dá àtòjọ-ìpamọ́ Minecraft láti yan Java tàbí Bedrock.
-2. Fún Java, yan ìṣàmúlò-ètò Minecraft, ìṣàmúlò-ètò náà, àti ìṣàmúlò-ètò náà tí àwọn ìṣàfilọ́lẹ̀ náà fi hàn.
-3. Ṣayẹwo ìṣàmúlò-ètò agbaye, àwọn móòdù ere-ìgbà, àwọn ìpamọ́, àwọn ojú-ìwé, àti àwọn ààyè-iṣẹ́ aabo tí a bá jẹ́.
-4. Fi pamọ́ &amp; Ṣí nípa Synix.
-5. Ka àwọn ìṣàmúlò-ètò àti àwọn ìṣàmúlò-ètò ìṣàmúlò-ètò nígbà tí o bá fẹ́.
-6. Àkójútó àwọn ìṣàmúlò-ètò àti àwọn ìṣàmúlò-ètò
+1. New server → Java / Bedrock
+2. Server &amp; version → Orukọ olupin, Fi sori ẹrọ folda. Fún Java, yan ìṣàmúlò-ètò Minecraft, ìṣàmúlò-ètò náà, àti ìṣàmúlò-ètò náà tí àwọn ìṣàfilọ́lẹ̀ náà fi hàn.
+3. World &amp; network → Mapa / ayé, Àwọn irúgbìn àgbáyé, Ìṣirò ere, Àwọn Tó Ń Ṣèrànwọ́, Àwọn ibùdó (Java → Server RAM (GB), Query, RCON)
+4. Ojú ààlà — Automation (Àwọn àtúnṣe, Tẹ́lẹ̀ Síwájú) · Discord
+5. Review → Install server. Ka àwọn ìṣàmúlò-ètò àti àwọn ìṣàmúlò-ètò ìṣàmúlò-ètò nígbà tí o bá fẹ́.
+6. Wá ìbẹ̀rẹ̀. Àkójútó àwọn ìṣàmúlò-ètò àti àwọn ìṣàmúlò-ètò
 7. Fi ojú-ìwé àwọn ìṣàmúlò-ètò lọ́wọ́lọ́wọ́ lọ́wọ́lọ́wọ́ nígbà tí a bá fi àwọn módì sípò.
 
 JAVA ati BEDROCK
-Java Àwọn ìṣàfilọ́lẹ̀ ni Vanilla, Fabric, Forge, NeoForge, Paper, ati Purpur Ààyè tí àwọn ìṣàfarawé kọ̀ǹpútà náà bá wa. Lo ìṣàmúlò-ètò náà àti àwọn awáròyìn ìṣàfilọ́lẹ̀; Paper àti Purpur Lo àwọn ìṣàmúlò-ètò, nígbà Fabric, Forge, ati NeoForge Lo àwọn módì tí wọ́n fẹ́. Synix ṣàfihàn runtime tí a yàn láti ààyè-iṣẹ́ rẹ̀.
+Java → Server &amp; version → Ẹ̀dà eré + Ẹ̀rọ ìrù. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Àwọn àfikún. Ṣayẹwo metadata JAR ati awọn igbẹkẹle, ṣakoso awọn afikun kọọkan, tabi ṣe atunyẹwo package olupin pipe kan. Lo ìtumọ̀ pàtó ti eré náà àti ohun tí wọ́n fi ń kó ẹrù. Àwọn àyẹ̀wò ìfọkànbalẹ̀ kì í fi hàn pé kò séwu tàbí pé gbogbo mod ló máa ṣiṣẹ́.
 
 Bedrock ló àtòjọ-ẹ̀yàn Bedrock Pákìtì Sáfíìlì Tí A Fẹ́ Nínú Tí Kò Lo JavaÀwọn Ìṣàmúlò-ètò
 
 Ṣàfikún àwọn Módìfìlì
 Yan oluṣàfilọ́lẹ̀ tí àwọn módì rẹ̀ fẹ́. Àkóónú ìṣàmúlò-ètò Minecraft, ìṣàmúlò-ètò, àwọn ìpèwọ̀n, àti àwọn ìṣàmúlò-ètò tí a fẹ́.
 
-Fabric, Forge, NeoForge, àti àwọn pákìtì sáà ìṣàmúlò-ètò kò lè yipada. Ṣẹ̀dá àtòjọ-ẹ̀yàn àwọn módìfún tàbí àwọn ìṣàmúlò-ètò kò fi ìṣàmúlò-ètò ìṣàmúlò-ètò tí a fẹ́ fún ìṣàmúlò-ètò tàbí àtòjọ-ẹ̀yàn sáà. Àtòjọ-ẹ̀yàn ìṣàmúlò-ètò àwọn ìṣàmúlò-ètò módífáìlì tàbí ìṣàfilọ́lẹ̀ ìpele.
+Fabric / Quilt, Forge, NeoForge, àti àwọn pákìtì sáà ìṣàmúlò-ètò kò lè yipada. Ṣẹ̀dá àtòjọ-ẹ̀yàn àwọn módìfún tàbí àwọn ìṣàmúlò-ètò kò fi ìṣàmúlò-ètò ìṣàmúlò-ètò tí a fẹ́ fún ìṣàmúlò-ètò tàbí àtòjọ-ẹ̀yàn sáà. Àtòjọ-ẹ̀yàn ìṣàmúlò-ètò àwọn ìṣàmúlò-ètò módífáìlì tàbí ìṣàfilọ́lẹ̀ ìpele.
 
 Àtòjọ-ẹ̀yàn
-Àtòjọ-ẹ̀yàn ń ṣakoso àwọn ìṣàmúlò-ètò server.properties àti àwọn ìṣàmúlò-ètò àìfihàn. Java tun nfun ọna Spectator. Àwọn fáàlì àti àwọn àṣẹ tí a fi pamọ́ nínú ìṣàmúlò-ètò Minecraft.
+Ṣiṣeto olupin → Àdàkọ (Java / Bedrock). Java tun nfun ọna Spectator. Àwọn fáàlì àti àwọn àṣẹ tí a fi pamọ́ nínú ìṣàmúlò-ètò Minecraft.
 
-Lati inú àwọn ìkúndùń sáà, ṣí Ààyè-iṣẹ́ Iṣakoso Minecraft. Ojú-ìwé àwọn Àtòjọ-ẹ̀yàn rẹ̀ ṣàfihàn àwọn fáìlì ìṣàmúlò-ètò tí a lè kọ̀ọ̀kan. Àtòjọ-ẹ̀yàn Fáìlì Aṣàfilọ́lẹ̀ Ìṣàmúlò-ètò Ìṣàmúlò-ètò Ìṣàfilọ́lẹ̀ Ìṣàmúlò-ètò Fi àwọn ìṣàmúlò-ètò mìíràn pamọ́ nígbà tí sáà náà kù. Àwọn fálù server.properties tí a mọ̀ bíi àwọn ìṣàmúlò-ètò ààyè-iṣẹ́, ààyè-iṣẹ́ oṣere, ojú-aye, ààyè-ìṣàmúlò-ètò, móòdù, àti ààyè-ìṣàmúlò-ètò àṣẹ-kanẹ́ẹ̀lì ní pàtó lágbára ìṣàmúlò-ètò Synix tí a fi pamọ́. Orúkọ/MOTD tí a sọ̀rọ̀ ní pàtó láti inú orúkọ àtòjọ-ẹ̀yàn ààyè-iṣẹ́. Àwọn ìṣàmúlò-ètò módì tí a kò mọ̀ kù nínú àwọn fáìlì wọn.
+Dúró → Àwọn ìtọ́jú &amp; àwọn faili → Ṣatunkọ faili ti a yan / Olùṣẹ̀dá Ìṣàtúnṣe. Ṣatunkọ server.properties ati awọn faili iṣeto mod / plugin. Awọn iye ti a lo nipasẹ Synix ni a ṣepọ nigbati a ba fipamọ server.properties. Orukọ ti a polongo / MOTD yatọ si orukọ agbegbe ti titẹ yii. Ṣàtúnṣe àtúnṣe ìsọfúnni tó wà níta nígbà tí wọ́n ti dúró.
 
 Synix kọ́ àwọn ààtò yìí lẹ́nú ìṣàmúlò-ètò yìí ṣaajú ìṣàmúlò-ètò náà tàbí ìṣàmúlò-ètò náà. Tó bá jẹ́ pé ìṣàmúlò-ètò inú kò bá jẹ́ òótọ́ tàbí àwọn ìṣàmúlò-ètò mìíràn, lágbára ìṣàmúlò-ètò náà lọ́wọ́lọ́wọ́. Àwọn ìṣàmúlò-ètò náà kò fẹ́ lágbára pánẹ́ẹ̀lì fáìlì tí a yíṣẹ̀ lọ́wọ́lọ́wọ́; Ṣí rẹ̀ lẹ́nú ìṣàmúlò-ètò tuntun náà.
 
 Ṣàfikún Ìjánu-ìṣàmúlò-ètò
-Fi ààtòjọ-ẹ̀yàn sáà kí o lè yipada àwọn ìṣàmúlò-ètò tàbí àwọn ìṣàfilọ́lẹ̀. Yan runtime tuntun nínú Ìṣàmúlò-ètò, fipamọ́ àgbèwọlé tí a gbọ́, ki o si yan Ìṣàmúlò-ètò Runtime nínú Minecraft Control Center. Synix ṣé ìṣàmúlò-ètò aládábòójútó ní pàpọ̀, fi server.properties àti àwọn fáìlì agbaye pamọ́, àti àwòrán àwọn fáìlì ìṣàmúlò-ètò tí a yipada. O kò bẹrẹ sáà nípa ìṣàfarawé. Ìṣàmúlò-ètò náà nígbà tí àwọn ìṣàmúlò-ètò àti àwọn profáìlì tí a yàn kò jọ.
+Fi ààtòjọ-ẹ̀yàn sáà kí o lè yipada àwọn ìṣàmúlò-ètò tàbí àwọn ìṣàfilọ́lẹ̀. Ṣiṣeto olupin → Server &amp; version → Save changes → Àpilẹ̀kọ → Install / update. Synix ṣé ìṣàmúlò-ètò aládábòójútó ní pàpọ̀, fi server.properties àti àwọn fáìlì agbaye pamọ́, àti àwòrán àwọn fáìlì ìṣàmúlò-ètò tí a yipada. O kò bẹrẹ sáà nípa ìṣàfarawé. Ìṣàmúlò-ètò náà nígbà tí àwọn ìṣàmúlò-ètò àti àwọn profáìlì tí a yàn kò jọ.
 
 Àtòjọ-ẹ̀yàn àwọn fáìlì kò fi àwọn ìṣàmúlò-ètò tí a ṣẹ̀dà láti inú ojú-ìwé kọ̀ǹpútà náà padà sípò. Kò gbọ́wọ́lú pé ojú-aye tí a ṣí nípa Minecraft tuntun tabi àwọn módì mìíràn lè gbékalẹ̀ nípa ìṣàmúlò-ètò tíwa; Ṣàdà àwọn ìṣàmúlò-ètò tó dájú nípa.
 
@@ -12106,19 +12106,19 @@ Tó bá jẹ́ pé aṣiṣe náà, fi àwọn ìṣàmúlò-ètò k
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Májẹ̀mú ìkànnì tí a yà sọ́tọ̀ yìí ló ń dá GameUserSettings.ini sílẹ̀. Synix pa faili ti a ṣẹda ati ṣakoso awọn eto olupin ti a pese nipasẹ awọn aṣayan ifilọlẹ.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ó nílò ìdàgbàsókè Metamod:Source àti SourceMod tí ó bára mu fún ìdàgbàsókè olupin yìí. àwọn ohun tó wà nínú ìkànnì .smx tí wọ́n ṣe kókó náà máa ń lọ sínú fortressforever/addons/sourcemod/plugins; Àwọn ìtumọ̀, àwọn ìsọfúnni nípa eré ìdárayá àti àwọn ìmúṣẹ tó wà pẹ̀lú wọn máa ń pa àwọn àlàfo tí wọ́n fi ẹ̀rí hàn tì.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Àwọn Àdánwò Ìdarí àti Iye Àwọn Òṣèré</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>GBOGBO tabi ṣe imudojuiwọn MODPACK Server kan
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>GBOGBO tabi ṣe imudojuiwọn MODPACK Server kan
 1. Ṣe afẹyinti olupin kikun ki o si dẹkun olupin naa. Lo Synix pẹlu awọn igbanilaaye Windows deede.
-2. Ṣeto ki o si lo awọn gangan Minecraft version ti apoti, loader, ati loader kọkọ.
-3. Nínú Minecraft Control Center → Mods &amp; Plugins, yan Ẹ̀dà Àkọsílẹ̀ Olùpèsè. Yan Modrinth .mrpack tabi olupin ZIP pipe ti o ni awọn mods / awọn afikun ati awọn faili iṣeto gangan.
+2. Ṣeto ki o si lo awọn gangan Minecraft version ti apoti, loader, ati loader kọkọ. Ṣiṣeto olupin → Server &amp; version → Save changes → Àpilẹ̀kọ → Install / update
+3. Minecraft Àárín Gbùngbùn Iṣakoso → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. A kì í lo àwọn mod ìṣẹ̀ǹbáyé tí wọ́n yàn láàyò, àyàfi tí a bá ti yan àwọn mod ìṣẹ́ǹbáyé tí wọ́n yàn láàyò. A kì í ṣe wọlé si àwọn àkọsílẹ̀ Modrinth tí ó jẹ́ ti oníbàárà nìkan àti àwọn àkọsílẹ̀ àtúnṣe oníbàárà.
 5. Ṣàgbéyẹ̀wò àbájáde ìwádìí náà, ṣàyẹ̀wò àwọn metadata, ohun tó wà nínú rẹ̀, àti gbogbo fíìmù tó yẹ kó o fi kún un, rọ́pò rẹ̀ tàbí kó o mú kúrò. Ṣàkíyèsí ara rẹ tó bá jẹ́ pé ohun tó wà nínú rẹ̀ àti àwọn àyípadà tó wáyé ló yẹ.
 6. Bẹrẹ ni ọwọ lẹhin fifi sori ẹrọ, ka ibojuwo naa, ki o si ṣe idanwo asopọ alabara ti o baamu.
 
-Olùgbéejáde náà kì í lo àwọn àdàkọ ìfilọ̀ tí wọ́n ń pèsè nínú paákẹ́, kì í rọ́pò ayé, kì í sì í túbọ̀ ṣàkọsílẹ̀ root server.properties. Ṣe igbasilẹ olupin olupin olupin ti onkọwe naa ti o ba jẹ pe gbigbe jade alabara CurseForge kan nikan ni atẹjade igbasilẹ. Àwọn ìjápọ̀ àkànṣe, àwọn ilé-iṣẹ́ aláàbò tí a kò fi sí ìtìlẹyìn tàbí àwọn tó ń gbé àwọn ohun èlò tí a kò fi sí ìtìlẹyìn nílò àwọn faili oníṣẹ́ tí olùkọ́ ń tì lẹ́yìn; Synix kò yí ààlà tó wà fún àwọn oníṣẹ́ náà ká.
+Olùgbéejáde náà kì í lo àwọn àdàkọ ìfilọ̀ tí wọ́n ń pèsè nínú paákẹ́, kì í rọ́pò ayé, kì í sì í túbọ̀ ṣàkọsílẹ̀ root server.properties. Ṣe igbasilẹ olupin olupin olupin ti onkọwe naa ti o ba jẹ pe gbigbe jade alabara CurseForge kan nikan ni atẹjade igbasilẹ. Àwọn ìjápọ̀ àkànṣe, àwọn ilé-iṣẹ́ aláàbò tí a kò fi sí ìtìlẹyìn tàbí àwọn tó ń gbé àwọn ohun èlò tí a kò fi sí ìtìlẹyìn nílò àwọn faili oníṣẹ́ tí olùkọ́ ń tì lẹ́yìn; Synix kò yí ààlà tó wà fún àwọn oníṣẹ́ náà ká.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 A ti ṣayẹwo awọn igbasilẹ Modrinth pẹlu hash. A ṣayẹwo metadata JAR ti o ni atilẹyin fun loader, akoonu alabara nikan, awọn ID duplicate, ati awọn igbẹkẹle ti a kede laisi ṣiṣe JAR. Àwọn metadata tí a kò mọ̀ àti àwọn àlàfo ìtumọ̀ tó ṣòroó lóye nílò àtúnṣe. Ṣíṣàyẹ̀wò àyẹ̀wò tó mọ́ tàbí wíwà tí kò sí èdèkòyédè tó hàn kò lè jẹ́ kó dá wa lójú pé ohun tó wà nínú ìkànnì náà kò léwu tàbí pé ó bára mu. A kì í fi bẹ́ẹ̀ sọ àwọn ohun tó ń dì múlẹ̀ nù di alágbèéká.
 
-Ṣíṣe àtúnṣe paaki ti a pe ni kanna le yọ awọn JAR ti o ṣakoso tẹlẹ ti ko si mọ, ṣugbọn nikan nigbati awọn faili wọnyẹn tun baamu awọn hash wọn ti a ṣe igbasilẹ. A kì í mú àwọn JAR tí a kò ṣakoso àti àwọn àkọsílẹ̀ ayé kúrò. Awọn faili iṣeto ti a pese nipasẹ apoti tuntun le rọpo awọn ti tẹlẹ; A óò rí wọn ní ìmúṣẹ kó o tó sọ fún wọn pé ó ṣeé ṣe. Má ṣe fi orúkọ faili-server-ZIP kan náà sílẹ̀ nígbà tó o bá ń ṣe àtúnṣe paaki yẹn kí a lè mọ̀ pé paaki kan náà ni.
+Àfikún Àkọsílẹ̀  ·  1.0 → 1.1  ·  Yí i kúrò mod-1.0.jar  ·  Ṣafikun mod-1.1.jar  ·  Ṣe àtúnṣe àtúnṣe → Ṣe àtúnṣe / gba àtúnṣe
 
 ÌGBÉSÍ AYÉ ÀWỌN
 Lo ayé láti ṣàkọsílẹ̀ àwọn àgbáyé tí wọ́n mọ̀. Ṣiṣowo Aaye ZIP fọwọsi agbaye ti o baamu kan sinu folda tuntun ti a pe ni orukọ; O ko kọ agbaye ti o wa tẹlẹ tabi yipada laarin Java ati Bedrock. Yan ayé ti a fi sori ẹrọ ki o si Ṣiṣẹ́ Agbaye lati yi orukọ ipele ati eto agbaye ti Synix pada. Ìbẹ̀rẹ̀ tó tẹ̀ lé e ló máa gbé ayé tí wọ́n yàn. Tá a bá yí irúgbìn náà pa dà, ayé tuntun á máa wà, kì í ṣe ilẹ̀ tó ti wà tẹ́lẹ̀.
@@ -12216,13 +12216,12 @@ Má ṣe jẹ́ kí àwọn òpin RCON tàbí ìtọ́jú ìtòlẹ́sẹẹsẹ 
 
 3. Àkọsílẹ̀ Ìjọba: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Ó nílò ìdàgbàsókè Metamod:Source àti SourceMod tí ó bára mu fún ìdàgbàsókè olupin yìí. àwọn ohun ìdíwọ́ .smx tí wọ́n ṣètò ń lọ sí oríṣiríṣi ìdíwọ́/àwọn àfikún/àbájáde/àwọn ohun ìdíwọ́/àwọn ohun ìdíwọ́; Àwọn ìtumọ̀, àwọn ìsọfúnni nípa eré ìdárayá àti àwọn ìmúṣẹ tó wà pẹ̀lú wọn máa ń pa àwọn àlàfo tí wọ́n fi ẹ̀rí hàn tì.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LIMITED PROPRIARY SOURCE-AVAILABLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LIMITED PROPRIARY SOURCE-AVAILABLE LICENSE
 
-Àkóónú ìṣàmúlò-ètò 1.4 Kọ̀ǹpútà 11, 2026
+Àkóónú ìṣàmúlò-ètò 1.5 — 2026-12-21
 
 Ó jẹ́ ìṣàmúlò-ètò ìṣàmúlò-ètò, kò jẹ́ ìṣàmúlò-ètò Synix.
 Àwọn Àkọsílẹ̀ 2026 Jason Turner. Gbogbo àwọn ẹ̀yàn ní pàtó.
-Àwọn Ìṣàmúlò-ètò Àwọn Ìṣàmúlò-ètò Ìṣàmúlò-ètò
 
 Láìsílẹ̀ yìí lo ní pánẹ́ẹ̀lì ìṣàmúlò-ètò Synix Control Panel, láti inú àkóónú ìṣàmúlò-ètò rẹ̀ lọ́wọ́lọ́wọ́, àwọn bánẹ́ẹ̀lì tí a fi kọ̀ǹpútà pamọ́, ojú-ìṣàmúlò-ètò, àkọsílẹ̀, àwọn ẹ̀yàn, àti àwọn ààyè-iṣẹ́ mìíràn mìíràn.
 
@@ -12573,14 +12572,14 @@ Tí ààyè-iṣẹ́ náà lọ́wọ́lọ́wọ́ Yí àwọn ìṣa
 Fún ID tí a kọ̀ nínú ìṣàmúlò-ètò náà, Ṣàfikún Àwọn Tí A Yan láti inú àtòjọ-ẹ̀yàn Synix; Ó kò jẹ́ ìṣàfarawé pákìtì ààyè-iṣẹ́. Synix fi àwọn ìṣàmúlò-ètò tí o ṣè pamọ́, kò ní gbogbo ìṣàmúlò-ètò ọwọ́. Fi àwọn ìṣàmúlò-ètò fún àwọn sáà tí a fi pamọ́ kọ̀ǹpútà lọ́wọ́lọ́wọ́: láti yọ módì kùnà lè mú ojú-ìṣàmúlò-ètò kọ̀ǹpútà kùnà tàbí yọ àwọn àkóónú tí módì ní.
 
 Àtòjọ-ẹ̀yàn tí kò ní àwọn ìṣàmúlò-ètò tí a fọwọ́sì láti dáju ààyè-iṣẹ́ àti ìṣàfihàn tí a yàn. Pa Àwọn Ìṣàmúlò-ètò Rẹ̀ ki o si ṣayẹwo àwọn ìṣàmúlò-ètò, àwọn àkọsílẹ̀, àti àwọn ààyè-ìwé láti inú àwọn fáìlì tí a ṣìṣàfihàn.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Ṣí Ṣàfikún Sáfíìlì → Àtòjọ-ẹ̀yàn Ìtúnbánú Àtòjọ-ẹ̀yàn Àtòjọ-ètò láti ṣayẹwo ohun ti Synix mọ̀ láti inú àtòjọ-ẹ̀yàn náà ṣaajú ìṣàmúlò-ètò. Àtòjọ-ẹ̀yàn náà lo àwọn ìṣàmúlò-ètò tí a fi pamọ́ nínú ìṣàmúlò-ètò rẹ.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Ṣí Ṣàfikún Sáfíìlì → Àtòjọ-ẹ̀yàn Ìtúnbánú Àtòjọ-ẹ̀yàn Àtòjọ-ètò láti ṣayẹwo ohun ti Synix mọ̀ láti inú àtòjọ-ẹ̀yàn náà ṣaajú ìṣàmúlò-ètò. Àtòjọ-ẹ̀yàn náà lo àwọn ìṣàmúlò-ètò tí a fi pamọ́ nínú ìṣàmúlò-ètò rẹ.
 
 1. Wá àwọn àmì-ìwé àtòjọ-ẹ̀yàn
 2. Lo àtòjọ-ẹ̀yàn, àwọn ìṣàmúlò-ètò, àwọn ìṣàmúlò-ètò, àwọn pánẹ́ẹ̀lì ìṣàmúlò-ètò tàbí àwọn pánẹ́ẹ̀lì ìṣàmúlò-ètò láti fi àtòjọ náà pamọ́.
 3. Yan ere náà láti ṣí àwọn ìṣàmúlò-ètò rẹ̀, tàbí tẹ̀ àyọkà náà lẹ́ẹ̀kan.
 4. Ka àwọn ìṣàmúlò-ètò, ìṣàmúlò-ètò sáà, àwọn ìrísí-lẹ́tà, àti àwọn ìròyìn ìṣàmúlò-ètò.
 
-Pa àwọn ìṣàmúlò-ètò sílẹ̀ tí ere náà kò bá jẹ́. MinecraftÀwọn ààyè-iṣẹ́ Java àti Bedrock àwọn ìṣàmúlò-ètò jẹ́ ààyè-iṣẹ́ ìṣàmúlò-ètò rẹ̀ jú àwọn ìṣàmúlò-ètò módì mejì tí a lè yipadà.
+Àwọn Fìlítì Tó Wà Lára    •    Java / Bedrock → Ẹrọ Iṣakoso Olùṣẹ → Minecraft
 
 Ka àwọn ìṣàmúlò-ètò náà ní pàtó
 Àtòjọ-ẹ̀yàn náà lè gba ìṣàmúlò-ètò tí a ṣakoso, àtòjọ-ẹ̀yàn tí a kọ́, àwọn ìṣàmúlò-ètò ìṣàmúlò-ètò, tàbí ìfaramọ́/ìdára. Ẹ̀yàn ìṣàmúlò-ètò àti Steam AppID tí a kọ́ nípa bi ààtòjọ-ẹ̀yàn ṣe n ṣiṣẹ́; O kò bá jẹ́ àwọn ìṣàmúlò-ètò gbogbo.
@@ -13012,17 +13011,17 @@ Máa pa àkọsílẹ̀ àbáyọ ìpilẹ̀ṣẹ́ náà mọ́ títí tí wà�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Àwọn ìṣẹ̀lẹ̀</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Awọn mods ti a ṣajọpọ ti o baamu lọ ni Mods / UserCode. Ẹ̀dà Eco ti API bára mu, ẹ sì pa àwọn ohun ìní tó yẹ kí wọ́n máa lò mọ́.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Iṣẹ́ ìsọfúnni kan ń lọ lọwọ́ báyìí</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server máa ń fi àfikún ìsọfúnni kan sílẹ̀ tó ti wà lórí disiki. Kì í ṣe àtúnfi sori ẹrọ, ó sì yàtọ̀ sí fífi package gbigbe Synix tó pé pérépéré wọlé.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server máa ń fi àfikún ìsọfúnni kan sílẹ̀ tó ti wà lórí disiki. Kì í ṣe àtúnfi sori ẹrọ, ó sì yàtọ̀ sí fífi package gbigbe Synix tó pé pérépéré wọlé.
 
 Kí O ṢE YÍ WÀ
 Ṣe afẹyinti ti o yàtọ̀, pẹlu gbogbo awọn idaduro ti o wa ni ita folda fifi sori ẹrọ. Duro olupin naa ki o si fagilee oludari miiran tabi olutọju eto ti o le bẹrẹ rẹ lakoko ti Synix n ṣakoso rẹ.
 
 Ṣàkọsílẹ̀ ÀWỌN ÌWÉ
-1. Yan Ṣafikun Olùpèsè → Ṣafikun Olùpèsè Tó Wà.
+1. Minecraft → Import server    •    Àwọn mìíràn — Yan Ṣafikun Olùpèsè → Ṣafikun Olùpèsè Tó Wà.
 2. Yan folda fifi sori ẹrọ olupin gangan, kii ṣe ọna opopona, faili ZIP, tabi folda alabara ere.
 3. Jẹ́ kí Synix ṣàyẹ̀wò rẹ̀, lẹ́yìn náà jẹ́ kó dá ẹ lójú pé eré tí wọ́n rí, ẹ̀dà, ohun tó ṣeé ṣe láti ṣe àti àwọn àtúnṣe wà.
 4. Fún àkọsílẹ̀ náà ní orúkọ àkànṣe, kó o sì fi àwọn iye tó kù kún un.
-5. Tú àṣejù ìléwó náà, ṣí Ṣeto, kí o sì ṣàyẹ̀wò àwọn òpópónà àti àwọn ibùdó rẹ̀.
+5. Minecraft → Ṣiṣeto olupin → World &amp; network (Àwọn ibùdó)    •    Àwọn mìíràn — Tú àṣejù ìléwó náà, ṣí Ṣeto, kí o sì ṣàyẹ̀wò àwọn òpópónà àti àwọn ibùdó rẹ̀.
 6. Ṣiṣẹ́ Ìmúratán, kó o sì tún ṣe ìbẹ̀rẹ̀ kan tí wọ́n ń darí. Ṣàyẹ̀wò bóyá ayé àti ìmúra tí a fẹ́ fi sílò ti wà ní pàtó.
 
 OHUN TÓ YÍ ÌYÀN sí i
@@ -13733,7 +13732,7 @@ Awọn aṣayan Satisfactory laaye ti API wa ninu Ile-iṣẹ Iṣakoso rẹ ati
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Lo awọn ID iṣẹ CurseForge ti a paṣẹ pẹlu ariyanjiyan -mods ti ere naa. Awọn apoti WindowsServer ti a ṣe ounjẹ ati idanimọ olupese gbọdọ baamu; fífi folda .uplugin kọ́ nìkan kì í ṣe kíkọ́ mod tí olùpèsè ń lò.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Máa bá a lọ lẹ́yìn tó o bá ti ṣe àgbéyẹ̀wò àwọn ìgbésẹ̀ tó yẹ kó o gbé.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>WỌ́N ti múra tán</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Yan Ṣeto fun olupin kan ti o wa tẹlẹ, tabi lo window iṣeto nigba ti o ba n ṣẹda ọkan. Àwọn pápá tó bá kan eré rẹ nìkan ni kó o yí pa dà.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Ṣiṣeto olupin    •    Àwọn mìíràn — Yan Ṣeto fun olupin kan ti o wa tẹlẹ, tabi lo window iṣeto nigba ti o ba n ṣẹda ọkan. Àwọn pápá tó bá kan eré rẹ nìkan ni kó o yí pa dà.
 
 Àwọn Ọ̀nà Àtèyí Tí Wọ́n Gbà Ń Ṣe
 Ìṣètò ìbẹ̀rẹ̀ tẹnu mọ́ àwọn àyípadà tó wọ́pọ̀ àti àṣẹ ìfilọ̀ tí a gbà níyànjú. Ọna ti o ni ilọsiwaju ṣe afihan awọn iṣakoso imọ-ẹrọ afikun, pẹlu atilẹyin RCON ati awọn aṣayan ifilọlẹ aise. Ṣii awọn ipo ko paarẹ awọn iye ti a fipamọ. Àwọn ìsọfúnni nípa Discord wà nínú àwọn ọ̀nà méjèèjì.

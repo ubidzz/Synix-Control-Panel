@@ -1,8 +1,20 @@
 # Steam dedicated-server download audit
 
-## December 12, 2026
+## December 13, 2026 — Windows server downloads
 
-The [catalog](../../../docs/Game-List.md) has **300 profiles**, including 298 SteamCMD profiles and two independent installers. Synix now uses Steam sign-in for 29 profiles. An account must have access to the requested server tool.
+The [catalog](../../../docs/Game-List.md) contains **300 profiles**. Of these, **295** select a Steam server package, **three** use direct server downloads and **two** have to download game files with the server. Of the 297 SteamCMD profiles, 29 require a Steam account. Access to a server tool can depend on owning the game even when the client is never downloaded.
+
+| Profile | Download and launch behavior |
+| --- | --- |
+| Terraria | Synix resolves the current [standalone PC server](https://terraria.wiki.gg/wiki/Server) through [Terraria.org](https://terraria.org/api/get/dedicated-servers-names). The 1462 package supplied the Windows server and four DLLs. An installation check preserved an existing configuration and sample world. |
+| Minecraft and BeamMP | The direct installers download their respective server distributions. |
+| Counter-Strike 2 | [App 730](https://steamdb.info/app/730/depots/) includes the client and server. Synix requires `game\bin\win64\cs2.exe` with `-dedicated` as the first argument. |
+| Stormworks | [App 573090](https://steamcommunity.com/sharedfiles/filedetails/?id=1995371855) includes the game and `server64.exe`. A fresh install of [tool 1247090](https://steamdb.info/depot/1247091/) supplied two 13 KiB programs that display a relocation notice. Synix rejects that obsolete launcher. |
+| Darkest Hour | Following the [developer instructions](https://github.com/Darklight-Games/DarkestHour/wiki/Dedicated-Server-Installation), Synix installs Windows server 223240 followed by server mod 1290. It starts `System\ucc.exe server` with the mod settings. ID 1280 identifies the running mod only. |
+
+The [review record](steam-download-audit.json) tracks the package, login, branch, configuration and Windows program of every profile. Of 297 SteamCMD profiles, 269 had matching Windows file manifests and another 17 matched Steam launch entries. The remaining 11 used depot listings and server documentation. These checks also corrected the launch paths for Killing Floor, Red Orchestra 2, Painkiller Hell & Damnation, Monday Night Combat and The Haunted. Setup and catalog details flag both shared game downloads. A metadata match alone cannot confirm a live multiplayer session.
+
+## December 12, 2026
 
 The first pass repaired 19 existing profiles. Windows depot file lists identified 17 launcher changes. These include CryoFall's .NET entry point and Out of Reach's Java launcher. Anonymous access failed for [Assetto Corsa Competizione](https://steamdb.info/sub/245453/apps/) and [Serious Sam HD: The Second Encounter](https://steamdb.info/app/41015/subs/). Both now use the Steam sign-in flow.
 
@@ -30,7 +42,7 @@ The original review covered 227 built-in profiles and 217 distinct positive Stea
 
 ### Corrected downloads and selectors
 
-- **Terraria:** 105610 → **105600**. The old server Tool is a 2012 package. The current dedicated executable, `TerrariaServer.exe`, is bundled with the owned game download. Steam login/ownership is required. [Old package](https://steamdb.info/app/105610/depots/), [current package](https://steamdb.info/app/105600/depots/), [official server guide](https://terraria.wiki.gg/wiki/Guide:Setting_up_a_Terraria_server).
+- **Terraria** moved from obsolete [tool 105610](https://steamdb.info/app/105610/depots/) to game package 105600 in September. The December review replaced this route with the standalone PC server.
 - **Stormworks:** 1247090 → **573090**, requiring Steam login/ownership. The separate Tool's public content consists of two 13 KiB launchers; the developer documents running `server64.exe` from the game installation. [Tool content](https://steamdb.info/depot/1247091/), [current game package](https://steamdb.info/app/573090/depots/), [developer guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1995371855).
 - **The Isle:** both profiles correctly use **412680**. Legacy now explicitly selects `public`; Evrima selects `evrima`. Legacy's map list no longer offers Evrima maps. [SteamDB branches](https://steamdb.info/app/412680/depots/).
 - **GoldSrc:** all eight profiles correctly use **90**. Each supplies its game-specific `90 mod ...` setting before the update. Half-Life now explicitly selects `valve` rather than inheriting a previously used game's setting. [SteamDB shared game depots](https://steamdb.info/app/90/depots/).
@@ -53,7 +65,7 @@ These removals do **not** mean the games have no dedicated servers on any platfo
 
 ## Distribution and test limits
 
-- BeamMP and Minecraft remain because they have official dedicated servers outside Steam. AppID `0` is a non-Steam marker, not a SteamCMD download request.
+- BeamMP, Minecraft and Terraria use direct downloads. AppID `0` identifies a non-Steam installer.
 - A `Tool` label alone is insufficient evidence; a `Game` label alone does not rule out a bundled dedicated server.
 - No historical manifest is pinned and no private branch or entitlement is bypassed.
 - Catalog removals preserve saved server records, but a removed profile is no longer available for creating/installing a server and its previous built-in management behavior is not guaranteed.

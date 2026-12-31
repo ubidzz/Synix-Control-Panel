@@ -11256,7 +11256,7 @@ Nkrataa a wɔde di dwuma ansa na wɔretie: {5}</value>
     <value>Fa wiase a wɔapaw no di dwuma wɔ mfiase a edi hɔ no mu? Wiase a ɛwɔ hɔ nnɛ no da so wɔ disk so. Paw wiase bi a ɛne saa dwumadifoɔ yi nhyehyeɛ, nkyerɛaseɛ, ne mods hyia nko ara.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Wode saa adansifo a wɔde wɔn ho to wo so yi bae? Modrinth pac bɛtumi atwe file a wɔaka ho asɛm afiri HTTPS nsonsonoeɛ mu. Mods ne game scripts yɛ code wɔ game server no mu. Nhyehyɛe, hash, ɛne nhyehyeɛ, ne antivirus a ɛwɔ hɔ no nyɛ ahobammɔ ho bɔborɔ. Hwehwɛ nsakrae nyinaa mu ansa na wode adi dwuma.</value>
+    <value>Wode saa adansifo a wɔde wɔn ho to wo so yi bae? Modrinth / CurseForge pac bɛtumi atwe file a wɔaka ho asɛm afiri HTTPS nsonsonoeɛ mu. Mods ne game scripts yɛ code wɔ game server no mu. Nhyehyɛe, hash, ɛne nhyehyeɛ, ne antivirus a ɛwɔ hɔ no nyɛ ahobammɔ ho bɔborɔ. Hwehwɛ nsakrae nyinaa mu ansa na wode adi dwuma.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Nhwehwɛmu no kenkan metadata a wonni mod code. Nhwɛso ahorow a emu yɛ den, gyinabea ahorow a wɔhyɛ ho nkuran, ne metadata bi a wɔakyekyɛ/wɔahyɛ mu no hwehwɛ nsaano nhwehwɛmu. Nhwehwɛmu yi nnyɛ adanseɛ sɛ malware no nni hɔ.</value>
@@ -11636,13 +11636,13 @@ ARK bɛtwe saa mod yi afi {2} mu bere a woayi server no adi dwuma no. Synix ntwe
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads ne nkɔanim</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java wɔ rcon.password; Bedrock nni gyinapɛn a ɛwɔ Java RCON awiei pon mu. UTF-8 nhyehyeɛ ntoasoɔ mmɛkyerɛ nkyerɛaseɛ a wɔde di dwuma wɔ RCON agyinatufoɔ biara mu. Hwehwɛ ɔsomfo ne odwumayɛni no mu pɛpɛɛpɛ.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Kɔ so de nsɛm nketenkete biara ne filelist.xml bom na fa nsɛm nketenkete di dwuma wɔ nkatabo no mu. Nhoma a wɔato din "Guide flags" no mu nsɛm a egyina nkyerɛase so; hu akwan a ɛrekɔ so seesei.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Fa saa akwankyerɛ yi di dwuma na w'abɔ wo somfo a odi kan. Synix de di dwuma wɔ kɔmputa yi so, enti ma PC no nyɛ adwuma bere a nkurɔfo redi agorɔ no. Ɛho nhia sɛ wobɛtwerɛ ahyɛdeɛ a wode bɛhyɛ aseɛ de asiesie biribi.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Fa saa akwankyerɛ yi di dwuma na w'abɔ wo somfo a odi kan. Synix de di dwuma wɔ kɔmputa yi so, enti ma PC no nyɛ adwuma bere a nkurɔfo redi agorɔ no. Ɛho nhia sɛ wobɛtwerɛ ahyɛdeɛ a wode bɛhyɛ aseɛ de asiesie biribi.
 
-1. Bue Synix na ma SteamCMD gyinapɛn ho nhwehwɛmu awie.
-2. Paw Add Server, na afei yɛ server foforo. Sɛ server files no wɔ hɔ dedaw a, paw Import Existing Server mmom.
-3. Wɔ Ɔman no so, fa baabi soronko a server din wɔ na paw game no. Paw nhoma no, game no nkyerɛase, anaa loader, sɛ saa nneɛma yi da adi a.
+1. Synix → Server Dashboard → Minecraft    •    Adesuadeɛ a ɛtɔ nnum — Bue Synix na ma SteamCMD gyinapɛn ho nhwehwɛmu awie.
+2. Minecraft → New server / Import server    •    Adesuadeɛ a ɛtɔ nnum — Paw Add Server, na afei yɛ server foforo. Sɛ server files no wɔ hɔ dedaw a, paw Import Existing Server mmom.
+3. Minecraft → Server &amp; version (Server din, Fa adaka no si hɔ)    •    Adesuadeɛ a ɛtɔ nnum — Wɔ Ɔman no so, fa baabi soronko a server din wɔ na paw game no. Paw nhoma no, game no nkyerɛase, anaa loader, sɛ saa nneɛma yi da adi a.
 4. Kɔ so kura nea wɔreka ho asɛm no gye sɛ wohia biribi foforo. Hwɛ nhyehyɛe nkitahodie nkrataa a wɔde ma no mu na yi nkrataa a ɛho hia ankasa a ɛwɔ ase hɔ no adi.
-5. Paw Save Server. Eyi de asɛm bi ka dashboard no ho; ɛnkyerɛ sɛ agodie no asiesie awie.
+5. Minecraft → Review → Install server    •    Adesuadeɛ a ɛtɔ nnum — Paw Save Server. Eyi de asɛm bi ka dashboard no ho; ɛnkyerɛ sɛ agodie no asiesie awie.
 6. Paw saa krataa no na paw Start. Ma download no ne ntetee a edi kan a wobesiesie awie, di akwankyerɛ biara a Synix kyerɛ no akyi.
 7. Kɔ so yɛ nhyehyɛeɛ biara a ɛwɔ agodie no mu, te sɛ apam, adwenkyerɛmu, anaa nhyiamu a wobɛtumi de adi dwuma wɔ agodie no mu.
 8. Fi kɔmputa yi anaa afiri foforo a ɛwɔ wo fie intanɛt so mu na kɔ. Sɛ ɛba saa a, di backup kan ansa na wode modif anaa woyɛ nsakrae akɛse.
@@ -11859,36 +11859,36 @@ Nkrataabu anaa agyinatufo ho nhwehwɛmu hwɛɛfo mfɛnsere no to ban a, ɛrensi 
 2. Twe krataafa a wɔde di dwuma wɔ nkataho no so de kyerɛ nsrahwɛ a wobɛtumi ayɛ, nkataho, ne nsaano nkyerɛwee.
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Paw Minecraft edition ansa na woayi mods anaa connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Adwumayɛfoɔ Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Paw Minecraft edition ansa na woayi mods anaa connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
 
 SET UP THE SERVER
-1. Wobenya Minecraft na wobenya Java anaa Bedrock.
-2. Na Java, họrọ Minecraft version, loader, ne compatible loader version a ɛto so abiɛsa.
-3. Wobesusuw asase no ho, native game mode, player limit, memory, ports, ne enabled security fields.
-4. Save ne Start wɔ Synix.
-5. Wubetumi akenkan nea ɛto so abiɛsa anaa nea ɛto so abiɛsa a ɛto so abiɛsa no ansa na woayi no.
-6. Wobegye bere a asase no bɛda so, na wobegye nea ɛto so abiɛsa a ɛto so abiɛsa.
+1. New server → Java / Bedrock
+2. Server &amp; version → Server din, Fa adaka no si hɔ. Na Java, họrọ Minecraft version, loader, ne compatible loader version a ɛto so abiɛsa.
+3. World &amp; network → Map / wiase, Wiase aba, Agodie a edi agorɔ, Max Players, Apɔnkɔ (Java → Server RAM (GB), Query, RCON)
+4. Fa nwa awie Fa nwa awie — Automation (Nsakrae, Firi ase bio) · Discord
+5. Review → Install server. Wubetumi akenkan nea ɛto so abiɛsa anaa nea ɛto so abiɛsa a ɛto so abiɛsa no ansa na woayi no.
+6. Fi ase. Wobegye bere a asase no bɛda so, na wobegye nea ɛto so abiɛsa a ɛto so abiɛsa.
 7. Yɛ adwuma wiase no ho backup ansa na wode mods aka ho.
 
 Java ne Bedrock
-Java hwehwɛɛ Vanilla, Fabric, Forge, NeoForge, Paper, ne Purpur wɔ hɔ a wobedi. Wubetumi akenkan nea ɛto so abiɛsa no. Paper ne Purpur fa plugins, na Fabric, Forge, ne NeoForge fa wɔn matching mods. Synix de n'asɛmti a wɔhyew no kyekyere no wɔ n'asɛmti a wɔhyew no mu.
+Java → Server &amp; version → Agodi nhyehyeɛ + Adwumayɛfoɔ. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Hwehwɛ JAR metadata ne gyinapɛn ahorow no mu, di add-on nketewa ho dwuma, anaa hwɛ server package a etwa to. Bɔ mmɔden fa game version ne loader no di dwuma pɛpɛɛpɛ. Nhwɛso ahorow a wɔde di dwuma no yɛ nyansahyɛ na ɛnkyerɛ sɛ code no wɔ ahobammɔ anaa sɛ mod biara bɛtumi ayɛ adwuma.
 
 Bedrock de official Bedrock Dedicated Server package na ɛnyɛ Java.
 
 Ɛfa Mods
 Yi loader a wo mods hia no. Hwehwɛ Minecraft version, loader, dependencies, ne client-side ahwehwɛde biara.
 
-Fabric, Forge, NeoForge, ne plugin-server pakiti no yɛ asɛkyee. Sɛ woyɛ mods anaa plugins folder a, ɛmfa ho sɛ wobekum loader anaa server framework. Browse Catalog a ɛto so abiɛsa no yɛ modpack anaa dependency installation.
+Fabric / Quilt, Forge, NeoForge, ne plugin-server pakiti no yɛ asɛkyee. Sɛ woyɛ mods anaa plugins folder a, ɛmfa ho sɛ wobekum loader anaa server framework. Browse Catalog a ɛto so abiɛsa no yɛ modpack anaa dependency installation.
 
 Nsɛmti:
-Configure hwɛ server.properties ne edition-specific parameters so. Java nso wɔ Spectator mode. Technical values and controls retain the form expected by Minecraft.
+Adwumayɛfoɔ setup → Nhwɛsoɔ (Java / Bedrock). Java nso wɔ Spectator mode. Technical values and controls retain the form expected by Minecraft.
 
-Sɛ w'ahwehwɛ yɛn korabea a, bue control center Minecraft no. N'ahyehyɛɛ kratafa no kyerɛ nea wobɛtumi asesa no. Sesa fael no ma text editing; Structured Editor no de format editor a ɛwɔ hɔ no ma. Emu mmienu nyinaa kora nsakraeɛ no so bere a wɔagyae adwumayɛbea no. server.properties nnoɔma te sɛ ports, player boundary, world, seed, mode ne control channel parameters nso twe Synix input no so. Din/DMOT a w'abɔ no dawuro no yɛ soronko firi din a wɔde refa ɔman no mu. Adansedie a wɔnnim no wɔ wɔn ankasa nkrataafa mu.
+Gyae → Nhyehyɛɛ &amp; files → Twe faelo a woapaw no / Nhyehyɛeɛ editor. Hwɛ server.properties ne mod/plugin configuration files. Akwan a wɔde di dwuma Synix wɔhyehyɛ bere a server.properties wɔagye nkwa. Advertised name / MOTD yɛ soronko wɔ saa entry yi din mu. Refresh re-loads external configuration edits berɛ a egyae.
 
 Synix san kenkan saa nhyehyɛeɛ yi ansa na w'asesa twerɛtohɔ no anaa w'ahyehyɛ ase, ne bere a w'asan de Refresh adi dwuma bere a w'agyae. Sɛ external edit no nyɛ adwuma anaa ɛne ɔfã foforo no bɔ abira a, siesie ɔhaw no mmom sen sɛ wobɛsan abɔ server no bio. Ɔhwɛfoɔ no ampene so sɛ ɔbɛtwerɛ file a wɔasesa no afiri berɛ a wɔbueeɛ no; bue no bio na fa nneɛma foforo no hyɛ mu.
 
 Nkwampaefo
-Ma w'afidie no nyinaa ho backup ansa na woasesa version anaa loaders. Paw runtime foforo no wɔ Setup mu, kora nea woasesa no so, na afei yi Apply Runtime in Minecraft Control Center. Synix siesie official runtime no, sie server.properties ne world folders no, na twerɛ runtime files a wɔasesa no. Ɛnkeka ne ho sɛ server no bɛhyɛ aseɛ. Mfiase no, wɔ siw kwan bere a asɛm a w'akyerɛw no ne profile a w'ayi no nhyia.
+Ma w'afidie no nyinaa ho backup ansa na woasesa version anaa loaders. Adwumayɛfoɔ setup → Server &amp; version → Save changes → Nkyerɛkyerɛmu → Install / update. Synix siesie official runtime no, sie server.properties ne world folders no, na twerɛ runtime files a wɔasesa no. Ɛnkeka ne ho sɛ server no bɛhyɛ aseɛ. Mfiase no, wɔ siw kwan bere a asɛm a w'akyerɛw no ne profile a w'ayi no nhyia.
 
 File rollback botum a ɛto so abiɛsa no, ɛno ne sɛ, wobegye nea ɛto so abiɛsa no adi, na wobegye nea ɛto so abiɛsa no adi. Womma woahu sɛ asase bi a wɔde Minecraft a ɛberɛ a ɛto so abiɛsa anaa mods a ɛto so abiɛsa reyɛ no, ɛho hia sɛ wobekum nea ɛto so abiɛsa; retrieve the matching full backup instead.
 
@@ -12106,19 +12106,19 @@ Sɛ ɔhaw no da so ara wɔ hɔ a, kyerɛw adeyɛ no, mfomso pɔtee no, ne kyerɛ
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Adwumayɛfoɔ a wɔde wɔn ho ahyɛ adwuma no yɛ GameUserSettings.ini. Synix di faeloo a ɛwowɔ no so na ɛhwɛ server agyinatuo a wɔde ma wɔ twetiatwa dwumadie mu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Yehia Metamod:Source ne SourceMod a ɛne nhyehyɛeɛ hyia ma saa adwumakuo yi. .smx plugins a wɔahyehyɛ no kɔ fortressforever/addons/sourcemod/plugins mu; Nkyerɛkyerɛmu, game data ne extension a ɛka ho no de wɔn documented folders di dwuma.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Asomdwoeɛ ho sɔhwɛ ne agyinatufoɔ akontaabu</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Nkwampaefo a wɔwɔ Serwer ModPack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Nkwampaefo a wɔwɔ Serwer ModPack
 1. Wobeyi full-server backup na wobeyi server no adi. Wobeyɛ Synix ne normal Windows permissions.
-2. Sete na fa pack no exact Minecraft version, loader, ne loader build di kan.
-3. Wɔ Minecraft Control Center → Mods &amp; Plugins mu no, yi Import Server Pack. Paw Modrinth .mrpack anaa server ZIP a ɛwie pɛyɛ a emu wɔ mods/plugins ne configuration files ankasa.
+2. Sete na fa pack no exact Minecraft version, loader, ne loader build di kan. Adwumayɛfoɔ setup → Server &amp; version → Save changes → Nkyerɛkyerɛmu → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Wɔayi Server Mods a wontua ho ka biara asi nkyɛn, gye sɛ wɔayi Server Mods a wontua ho ka bi. W'ahwɛ ɔmofoɔ no nko ara Modrinth Nkrataa ahodoɔ a w'akyerew so nneema a ɛwɔ sɛ awofoɔ hunu wɔ wɔn nsa ano
 5. Hwɛ scan no ho nsunsuanso, metadata nhwehwɛmu, nsɛm a wɔayi afi mu, ne ɔfã biara a ɛsɛ sɛ wode ka ho, sesa, anaa yi fi hɔ. Sɛ mfitiase ne nsesaeɛ yi fata a, ɛnde gye tom.
 6. Wobekum nea ɛto so abiɛsa akyi no, ka konsole no ho, na wobegye n'asɛmti a ɛto so abiɛsa no.
 
-Nnipa a wonni no, wobegye n'asɛmti no so, na wobegye n'asɛmti so, na wobegye n'asɛmti so server.properties. Wusuasua ɔkyerɛwfo's full server pack sɛ CurseForge klienti a ɛto so abiɛsa yɛ download manifest. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix ntumi nnya nea ɔbea no bɛhyɛ no so.
+Nnipa a wonni no, wobegye n'asɛmti no so, na wobegye n'asɛmti so, na wobegye n'asɛmti so server.properties. Wusuasua ɔkyerɛwfo's full server pack sɛ CurseForge klienti a ɛto so abiɛsa yɛ download manifest. Private downloads, unsupported hosts, or unsupported loader need the author's supported server files; Synix ntumi nnya nea ɔbea no bɛhyɛ no so.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth downloads no yɛ hash-check. Wɔhwɛ JAR metadata a wɔgye tom no so hwehwɛ nea ɛrehyehyɛ ade, nea ɛwɔ client-only mu, ID ahorow a wɔakyɛ, ne dependencies a wɔaka ho asɛm no bere a wɔnam JAR no so. Meta-data a wonnim ne nkyerɛase ahorow a emu yɛ den hia nhwehwɛmu. Nhwehwɛmu a emu da hɔ anaa nsonsonoe biara a wonhu mma wonhu sɛ mod bi di mu. Wɔmfa dependencies a ayera no ntwe ase wɔ kommyɛ mu.
 
-Sɛ wo san de pack koro no ara di dwuma bio a, wobɛtumi ayi JARs a w'adi so dada a ɛnni hɔ bio no, nanso sɛ saa files no da so ne wɔn hashes a wɔatwerɛ no di nsɛ a. Wɔmfa JARs ne world files a wɔnhwɛ so nni dwuma no. Configuration files a new pack no de ma no betumi abesi nea atwam no ananmu; Mfonini no kyerɛ wɔn ansa na w'ahyɛ mu den. Fa server-ZIP fael din koro no ara di dwuma bere a woreyɛ saa pack no na ama wɔahu sɛ ɛyɛ pack koro no ara.
+Nkyerɛkyerɛmu foforo  ·  1.0 → 1.1  ·  Yi no mod-1.0.jar  ·  Ka ho mod-1.1.jar  ·  Nsakrae a ɛbɛba mu → Twe/san twe nsakrae no
 
 WORLD MANAGEMENT
 Fa Worlds ma kyerɛw akenkanfo no. Import World ZIP copy one matching-edition world into a new named folder; nea ɛto so abiɛsa no, ɛno nti, ɛnsɛ sɛ wogye adawurubɔfo a wɔwɔ asase so ho adi, na ɛnsɛ sɛ wokɔfa Java ne Bedrock ho. Choose an installed world and Activate World to change level-name and Synix's world setting together. Nneɛma a ɛto so abiɛsa no bɛtow nea wɔhyew no. Nkurɔfo a wɔasra wɔn no yɛ nnipa a wɔwɔ asase so nyinaa, na ɛnyɛ nnipa a wɔwɔ asase so nyinaa.
@@ -12216,13 +12216,12 @@ Fa RCON anaa administration endpoints no di dwuma wɔ hɔ gye sɛ wowɔ akyiriky
 
 3. Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ wɔ kasa ahodoɔ mu https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Yehia Metamod:Source ne SourceMod a ɛne nhyehyɛeɛ hyia ma saa adwumakuo yi. .smx plugins a wɔayɛ no kɔ ageofchivalry/addons/sourcemod/plugins mu; Nkyerɛkyerɛmu, game data ne extension a ɛka ho no de wɔn documented folders di dwuma.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LIMITED PROPRIETARY SOURCE-DISPONIBLE LICENSE
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LIMITED PROPRIETARY SOURCE-DISPONIBLE LICENSE
 
-License revision 1.4 November 11, 2026
+License revision 1.5 — 2026-12-21
 
 Eyi yɛ tumi krataa no mu nsakrae, ɛnyɛ Synix app no mu nsakrae.
 Copyright © 2026 Jason Turner. All rights reserved.
-United States Copyright Registration Application: Ahyiam
 
 Nsɛmti a ɛto so abiɛsa: Synix Control Panel software, wɔmu ne source code, kompiled binaries, user interface, documentation, artwork, logos, ne nea ɛto so abiɛsa a ɛwɔ mu no (wɔkɔsɛm, “Software”).
 
@@ -12573,14 +12572,14 @@ Siesie server no ansa na w'atwe nneɛma akɔ akyiri. Eyi sesaa import a w'ayi no
 Sɛ woyɛ ID a, Remove Selected botum ID no so wɔ Synix's supported configuration; nea ɛto so abiɛsa. Synix kyerɛwnsɛm a ɛto so abiɛsa no yɛ nsɔe, na ɛnyɛ nea ɛto so abiɛsa. Wɔde nea ɛto so abiɛsa a ɛwɔ hɔ no kyekyere: sɛ wotwa mod bi a, ɛbɛma woanya asase bi a ɛto so abiɛsa a ɛto so abiɛsa anaa wotwa mod-owned content.
 
 Nkrataafa a enni mu kyerɛ sɛ add-ons biara nni hɔ a ɛne nhyehyeɛ beaɛ a woapaw no hyia na hwehwɛ. Yi Search na hwɛ profile, folder, ne framework ansa na woagye ato mu sɛ wɔhwehwɛɛ files nyinaa a ɛwɔ disk no so.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Bue Add Server → Game Support Catalog na hwɛ nea Synix nim fa agodie ho ansa na w'atwe bi. Nkyerɛkyerɛmu no de nsɛmfua a w'ayi no adi wɔ afidie no so na edi dwuma.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Bue Add Server → Game Support Catalog na hwɛ nea Synix nim fa agodie ho ansa na w'atwe bi. Nkyerɛkyerɛmu no de nsɛmfua a w'ayi no adi wɔ afidie no so na edi dwuma.
 
 1. Nkwampaefo
 2. Fa konfirim, player-data, crossplay, compatibility, anaa verifiation filters ma wonya list.
 3. Wubetumi ahwɛ nea ɛto so abiɛsa, anaa wubetumi ahwɛ nea ɛto so abiɛsa.
 4. Wubetumi akenkan nea ehia no, server-program, prerequisite, ne verifiation information.
 
-Dwe suadwɛmfo no so sɛ ɔkyena no wɔ hɔ. Minecraft's Java ne Bedrock Nneɛma a wopɛ no yɛ adwuma wɔ ne setup workflow no mu, na ɛnyɛ mod systems a ɛto so abien.
+Nsuo a Ɛteɛ    •    Java / Bedrock → Server Dashboard → Minecraft
 
 ƆWƐN-ABAN NEA ƐSƐ ADESUA A ƐSƐ ADESUA
 Profile bi bɛtumi de managed configuration, guided setup, launch settings, or limited/basic support. A listed executable or Steam AppID descripts how installation works; nea ɛto so abiɛsa
@@ -13012,17 +13011,17 @@ Kɔ so hwɛ original backup no kɔsi sɛ woasɔ server a wɔasan de asi hɔ no a
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Nhwɛso ahorow</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods a ɛne nhyehyeɛ no yɛ adwuma wɔ Mods/UserCode mu. Fa Eco no di dwuma wɔ API nkyerɛaseɛ mu, na hwɛ sɛ wo nsa bɛka nnoɔma a ɛho hia.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Server dwumadie rekɔ so seesei</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Deɛ Ɛwɔ hɔ Asisifoɔ no di nhyehyeɛ a wɔaboa so a ɛwɔ disk no so dedaw. Ɛnyɛ reinstall na ɛsono sɛ wɔde Synix transfer package a etwa to no bɛtɔ.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Deɛ Ɛwɔ hɔ Asisifoɔ no di nhyehyeɛ a wɔaboa so a ɛwɔ disk no so dedaw. Ɛnyɛ reinstall na ɛsono sɛ wɔde Synix transfer package a etwa to no bɛtɔ.
 
 Ansa na Worebɛfa
 Yɛ backup soronko bi, a ɛfa savings biara a ɛwɔ installation folder no akyi. Twe server no na yi manager anaa scheduler foforo a obetumi adi dwuma bere a Synix redi dwuma no afiri.
 
 Twerɛtohɔ Nkyerɛkyerɛmu
-1. Paw Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Adesuadeɛ a ɛtɔ nnum — Paw Add Server → Import Existing Server.
 2. Paw nkuraaseɛ a wɔde si hɔ no ankasa, na ɛnyɛ mmrɛaseɛ, ZIP file, anaa game-client folder.
 3. Ma Synix nhwehwɛ no mu, na afei hwɛ sɛ woahunu agodie, edition, executable, ne asetena.
 4. Fa din soronko bi ma krataafa no, na fa nneɛma a ɛresɛe no hyɛ mu.
-5. Wie import no wie, bue Configure, na hwɛ ne kwan ne pon no.
+5. Minecraft → Adwumayɛfoɔ setup → World &amp; network (Apɔnkɔ)    •    Adesuadeɛ a ɛtɔ nnum — Wie import no wie, bue Configure, na hwɛ ne kwan ne pon no.
 6. Kɔ so yɛ Readyness, na afei yɛ controlled start baako. Hwɛ sɛ wiase ne nhyehyeɛ a wopɛ sɛ wode di dwuma no ayɛ adwuma anaa.
 
 NEA ƐSƐ SƐ ƐSesa
@@ -13733,7 +13732,7 @@ Satisfactory's live API options wɔ ne Control Center mu na ɛyɛ soronko wɔ ed
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Fa CurseForge nhyehyɛeɛ ID no di dwuma wɔ agodie no mu -mods nsɛmbisa. WindowsServer nkrataa a wɔde ayɛ aduane no ne baabifoɔ no din bɛgyina hɔ; .uplugin folda nko a wokopue no mfa mod a ɔhwɛfoɔ no di dwuma no nto mu.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Kɔ so kɔ akyiri bere a woasusuw nneɛma a wobɛtumi de asi hɔ no ho.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>YƐYƐ KYERƐ</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Paw Configure for an existing server, anaa fa setup window no di dwuma bere a worebɔ bi. Sesa nsase a ɛfa w'adwumam nkutoo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Adwumayɛfoɔ setup    •    Adesuadeɛ a ɛtɔ nnum — Paw Configure for an existing server, anaa fa setup window no di dwuma bere a worebɔ bi. Sesa nsase a ɛfa w'adwumam nkutoo.
 
 ASƐM A Mfiaseɛ NE ASƐM A ƐDA SO
 Adesuadeɛ a ɛdi kan no hyɛ asetena mu nhyehyeɛ ne ahyɛdeɛ a wɔhyɛ ho nkuran a wɔde firi. Ɔkwan a ɛkɔ anim no ma yɛhu nnwinnade foforo a wɔde di dwuma, a ebi ne mmoa wɔ RCON ne nnwinnadeɛ a wɔde hyɛ agyinatuo mu. Akwan a wɔsesa no mfa nsesaw a wɔakora so. Discord amanneɛbɔ wɔ akwan mmienu biara so.

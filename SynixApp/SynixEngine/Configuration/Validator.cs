@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
@@ -637,7 +629,7 @@ namespace Synix_Control_Panel.SynixEngine
 			return true;
 		}
 
-		public static int GetSystemJavaVersion()
+		internal static async Task<int> GetSystemJavaVersionAsync()
 		{
 			try
 			{
@@ -653,8 +645,19 @@ namespace Synix_Control_Panel.SynixEngine
 				using Process proc = Process.Start(psi) ??
 					throw new InvalidOperationException(
 						LocalizationManager.Get("Validator.Java.StartFailed"));
-				string output = proc.StandardError.ReadToEnd();
-				proc.WaitForExit();
+				using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+				string output;
+				try
+				{
+					var stderr = proc.StandardError.ReadToEndAsync(timeout.Token);
+					await Task.WhenAll(stderr, proc.WaitForExitAsync(timeout.Token)).WaitAsync(timeout.Token).ConfigureAwait(false);
+					output = await stderr.ConfigureAwait(false);
+				}
+				catch (OperationCanceledException) when (timeout.IsCancellationRequested)
+				{
+					if (!proc.HasExited) proc.Kill();
+					return 0;
+				}
 
 				if (output.Contains("version \"1.8")) return 8;
 				if (output.Contains("version \"1.7")) return 7;

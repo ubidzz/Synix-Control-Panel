@@ -11256,7 +11256,7 @@ Kemas kini sebelum penyelenggaraan: {5}</value>
     <value>Guna dunia yang dipilih pada permulaan seterusnya? Dunia semasa kekal pada cakera. Hanya pilih dunia yang serasi dengan edisi, versi, dan mod pelayan ini.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Import paket pelayan dipercayai ini? Pakej Modrinth boleh muat turun fail rujukan dari sumber HTTPS yang diluluskan. Mod dan skrip permainan jalankan kod dalam pelayan permainan. Bentangan, hash, keserasian, dan semakan antivirus yang ada bukanlah jaminan keselamatan. Tinjau semua perubahan sebelum melaksanakannya.</value>
+    <value>Import paket pelayan dipercayai ini? Pakej Modrinth / CurseForge boleh muat turun fail rujukan dari sumber HTTPS yang diluluskan. Mod dan skrip permainan jalankan kod dalam pelayan permainan. Bentangan, hash, keserasian, dan semakan antivirus yang ada bukanlah jaminan keselamatan. Tinjau semua perubahan sebelum melaksanakannya.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Semak baca metadata tanpa memuatkan kod mod. Julat versi kompleks, ketergantungan bersyarat, dan beberapa metadata terbundel/legenda memerlukan tinjauan manual. Pemeriksaan ini tidak menjamin keserasian atau ketiadaan malware.</value>
@@ -11636,13 +11636,13 @@ ARK akan memuat turun mod ini dari {2} bila anda mulakan pelayan. Synix tidak me
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>Muat Turun dan Kemajuan SteamCMD</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java mempunyai rcon.password; Bedrock tidak mempunyai titik akhir Java RCON terbenam. Sokongan konfigurasi UTF-8 tidak menetapkan pengendalian aksara bagi setiap klien RCON. Pastikan pelayan dan klien betul bersama-sama.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Kekalkan setiap pakej kandungan dan filelist.xml bersama-sama dan benarkan pakej dalam konfigurasi pelayan. Panduan yang diterbitkan bendera perincian bergantung-versi; semak laluan semasa.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Guna panduan ini untuk mencipta pelayan pertama anda. Synix menjalankannya pada PC ini, jadi tinggalkan PC ini semasa orang bermain. Anda tidak perlu menulis arahan melancarkan untuk seting normal yang disokong.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Guna panduan ini untuk mencipta pelayan pertama anda. Synix menjalankannya pada PC ini, jadi tinggalkan PC ini semasa orang bermain. Anda tidak perlu menulis arahan melancarkan untuk seting normal yang disokong.
 
-1. Buka Synix dan biarkan semakan ketergantungan SteamCMD selesai.
-2. Pilih Tambah Pelayan, kemudian cipta pelayan baru. Jika fail pelayan sudah wujud, pilih Import Pelayan Yang Ada.
-3. Pada Umum, masukkan nama pelayan unik dan pilih permainan. Pilih edisi, versi permainan, atau pemacu jika pilihan tersebut muncul.
+1. Synix → Papan Pemuka Pelayan → Minecraft    •    Lain-lain — Buka Synix dan biarkan semakan ketergantungan SteamCMD selesai.
+2. Minecraft → New server / Import server    •    Lain-lain — Pilih Tambah Pelayan, kemudian cipta pelayan baru. Jika fail pelayan sudah wujud, pilih Import Pelayan Yang Ada.
+3. Minecraft → Server &amp; version (Nama pelayan, Folder pemasangan)    •    Lain-lain — Pada Umum, masukkan nama pelayan unik dan pilih permainan. Pilih edisi, versi permainan, atau pemacu jika pilihan tersebut muncul.
 4. Kekalkan nilai yang dicadangkan melainkan anda memerlukan sesuatu yang berbeza. Lihat semula halaman konfigurasi yang diaktifkan dan selesaikan mesej tetapan yang diperlukan tepat di bawah.
-5. Pilih Simpan Pelayan Ini menambahkan kemasukan ke papan pemuka; ia tidak bermakna permainan telah selesai memasang.
+5. Minecraft → Review → Install server    •    Lain-lain — Pilih Simpan Pelayan Ini menambahkan kemasukan ke papan pemuka; ia tidak bermakna permainan telah selesai memasang.
 6. Pilih entri itu dan pilih Mula. Izinkan muat turun dan persediaan permulaan pertama untuk selesai, mengikut sebarang prompt yang ditunjukkan Synix.
 7. Selesai sebarang setup yang dimiliki oleh permainan, seperti perjanjian, log masuk akaun, atau mencipta sesi dalam pengurus pelayan dalam permainan.
 8. Sertai dari PC ini atau peranti lain pada rangkaian rumah anda. Apabila ia berfungsi, cipta sandaran sebelum menambah mod atau membuat perubahan besar.
@@ -11859,36 +11859,36 @@ Menutup tetingkap perincian atau monitor sumber tidak menghentikan permainan. Gu
 2. Sunting skrip tetapan pelayan untuk mentakrif senarai pemilihan peta, ticker, dan kata laluan.
 
 3. Dokumen Rasmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Papan Pemuka Pelayan → Minecraft → Import server → Folder Pelayan (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau tetapan sambungan. Java dan Bedrock adalah jenis pelayan terpisah; Bedrock bukan pemuat Java.
 
 Tetapkan Pelayan
-1. Cipta entri Minecraft dan pilih Java atau Bedrock.
-2. Untuk Java, pilih versi Minecraft, pemacu, dan versi pemacu serasi yang ditawarkan oleh pemilih.
-3. Lihat semula dunia, mod permainan asal, had pemain, memori, port, dan medan keselamatan diaktifkan.
-4. Simpan dan Mula melalui Synix.
-5. Baca sebarang perjanjian atau prompt permulaan pertama sebelum menerimanya.
-6. Tunggu dunia untuk selesai memuatkan, kemudian bergabung dengan edisi dan versi klien yang sepadan.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nama pelayan, Folder pemasangan. Untuk Java, pilih versi Minecraft, pemacu, dan versi pemacu serasi yang ditawarkan oleh pemilih.
+3. World &amp; network → Peta / dunia, Benih Dunia, Mod permainan, Pemain Maksimum, Port (Java → RAM Pelayan (GB), Query, RCON)
+4. Pilihan — Automation (Sandaran, Mula Semula) · Discord
+5. Review → Install server. Baca sebarang perjanjian atau prompt permulaan pertama sebelum menerimanya.
+6. Mula. Tunggu dunia untuk selesai memuatkan, kemudian bergabung dengan edisi dan versi klien yang sepadan.
 7. Sandarkan dunia kerja sebelum menambah mod.
 
 JAVA DAN BEDROCK
-Pilihan Java termasuk Vanilla, Fabric, Forge, NeoForge, Paper, dan Purpur di mana binaan tersedia. Guna pemilih versi dan binaan; Paper dan Purpur menggunakan pemalam, sementara Fabric, Forge, dan NeoForge menggunakan mod sepadan mereka. Synix memuat turun runtime yang dipilih dari penyedia rasminya.
+Java → Server &amp; version → Versi permainan + Memuatkan. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugin. Periksa metadata dan ketergantungan JAR, urus add-on individu, atau semak pakej pelayan yang lengkap. Gunakan versi permainan dan binaan pemuat yang betul bagi pakej. Pemeriksaan keserasian adalah nasihat dan tidak membuktikan bahawa kod adalah selamat atau bahawa setiap mod akan berfungsi.
 
 Bedrock menggunakan pakej rasmi Bedrock Dedicated Server dan tidak menggunakan Java.
 
 SAMAKAN MOD
 Pilih pemuat yang diperlukan oleh mod anda. Sepadan dengan versi Minecraft, pemuat, dependensi, dan sebarang keperluan sisi klien.
 
-Pakej Fabric, Forge, NeoForge, dan plugin-server tidak boleh ditukar ganti. Mencipta folder mod atau pemalam tidak memasang pemacu yang diperlukan atau kerangka pelayan. Katalog Layari bukan pemasangan modpack atau dependensi automatik.
+Pakej Fabric / Quilt, Forge, NeoForge, dan plugin-server tidak boleh ditukar ganti. Mencipta folder mod atau pemalam tidak memasang pemacu yang diperlukan atau kerangka pelayan. Katalog Layari bukan pemasangan modpack atau dependensi automatik.
 
 KONFIGURASI
-Konfigur mengurus server.properties dan tetapan khusus edisi. Java juga menawarkan mod Pemerhati. Nilai teknikal dan arahan menyimpan bentuk yang Minecraft jangkakan.
+Tetapan Pelayan → Edisi (Java / Bedrock). Java juga menawarkan mod Pemerhati. Nilai teknikal dan arahan menyimpan bentuk yang Minecraft jangkakan.
 
-Dari Opsyen Pelayan, buka Pusat Kawalan Minecraft. Halaman Tetapannya menyenaraikan fail konfigurasi pelayan yang boleh diedit. Edit Fail menyediakan penyuntingan teks; Editor Berstruktur menyediakan editor format-sedar yang sedia ada. Kedua-duanya simpan perubahan semasa pelayan dihentikan. Nilai server.properties yang diketahui seperti port, had pemain, dunia, benih, mod, dan tetapan arahan-saluran juga kemaskini masukan yang disimpan Synix. Nama/MOTD yang diumumkan adalah terpisah dari nama masukan setempat. Tetapan mod tidak diketahui kekal dalam fail mereka sendiri.
+Henti → Tetapan &amp; fail → Edit fail yang dipilih / Penyunting Struktur. Sunting fail konfigurasi server.properties dan mod/plugin. Nilai yang digunakan oleh Synix disegerakkan bila server.properties disimpan. Nama diumumkan / MOTD adalah terpisah dari nama setempat masukan ini. Segar semula memuatkan semula penyuntingan konfigurasi luaran semasa dihentikan.
 
 Synix membaca semula tetapan ini sebelum mengedit masukan atau memulakannya, dan apabila Segar semula digunakan semasa dihentikan. Jika penyuntingan luaran tidak sah atau berkonflik dengan kemasukan lain, betulkan masalah yang dinamakan daripada memulakan pelayan berulang kali. Penyunting menolak menulis ganti fail yang diubah sejak ia dibuka; buka semula untuk memuatkan kandungan baru.
 
 Mengubah masa jalankan pelayan
-Kekalkan sandaran pelayan penuh sebelum menukar versi atau pemacu. Pilih runtime baru dalam Tetapan, simpan masukan yang dikaji, kemudian pilih Laksana Runtime dalam Pusat Kawalan Minecraft. Synix menyediakan runtime rasmi secara berasingan, menyimpan server.properties dan folder dunia, dan rekod fail runtime yang digantikan. Ia tidak memulakan pelayan secara automatik. Mula dihalang apabila runtime yang direkod dan profil yang dipilih tidak sepakat.
+Kekalkan sandaran pelayan penuh sebelum menukar versi atau pemacu. Tetapan Pelayan → Server &amp; version → Save changes → Gambaran Keseluruhan → Install / update. Synix menyediakan runtime rasmi secara berasingan, menyimpan server.properties dan folder dunia, dan rekod fail runtime yang digantikan. Ia tidak memulakan pelayan secara automatik. Mula dihalang apabila runtime yang direkod dan profil yang dipilih tidak sepakat.
 
 Fail rollback tidak membatalkan perubahan dunia yang dibuat selepas pelayan dimulakan. Jangan pernah anggap dunia yang dibuka dengan Minecraft yang lebih baru atau mod yang berbeza boleh dimuatkan dengan selamat oleh runtime yang lebih tua; pulihkan sandaran penuh yang sepadan sebagai gantinya.
 
@@ -12106,19 +12106,19 @@ Jika masalah berterusan, rekodkan tindakan, ralat tepat, dan salinan log yang di
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Pelayan khusus mencipta GameUserSettings.ini. Synix menyimpan fail yang dijana dan mengurus tetapan pelayan yang dibekalkan melalui pilihan pelancaran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Memerlukan binaan Metamod:Source dan SourceMod yang serasi untuk versi pelayan ini. Pemalam.smx terkompil pergi ke fortressforever/addons/sourcemod/plugins; terjemahan disertakan, gamedata dan sambungan menyimpan folder dokumentasi mereka.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ujian Sambungan dan Kiraan Pemain</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Pasang atau kemaskini modpack pelayan
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Pasang atau kemaskini modpack pelayan
 1. Buat sandaran penuh pelayan dan hentikan pelayan. Guna Synix dengan keizinan Windows biasa.
-2. Tetapkan dan gunakan versi Minecraft yang tepat bagi pek, pemuat, dan binaan pemuat pertama.
-3. Dalam Pusat Kawalan Minecraft → Mod &amp; Plugin, pilih Import Pelayan Pakej. Pilih Modrinth.mrpack atau ZIP pelayan lengkap yang mengandungi mod/plugin sebenar dan fail konfigurasi.
+2. Tetapkan dan gunakan versi Minecraft yang tepat bagi pek, pemuat, dan binaan pemuat pertama. Tetapan Pelayan → Server &amp; version → Save changes → Gambaran Keseluruhan → Install / update
+3. Pusat Kawalan Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mod pelayan pilihan dilangkau melainkan Termasuk mod pelayan pilihan dipilih. Kemasukan Modrinth klien-sahaja dan gantian klien tidak diimport.
 5. Lihat semula hasil imbasan, periksa metadata, kandungan dilangkau, dan setiap fail untuk ditambah, diganti, atau dibuang. Sahkan hanya jika sumber dan perubahan adalah sesuai.
 6. Mulakan secara manual selepas pemasangan, baca konsol, dan uji sambungan klien yang sepadan.
 
-Pengimport tidak menjalankan skrip pelancaran yang dibekalkan oleh pakej, menggantikan dunia, atau tulis ganti root server.properties. Muat turun pakej pelayan penuh penulis jika eksport klien CurseForge hanya mengandungi manifesto muat turun. Muat turun persendirian, hos tidak disokong, atau pemacu tidak disokong memerlukan fail pelayan yang disokong oleh pengarang; Synix tidak melepasi sekatan pembekal.
+Pengimport tidak menjalankan skrip pelancaran yang dibekalkan oleh pakej, menggantikan dunia, atau tulis ganti root server.properties. Muat turun pakej pelayan penuh penulis jika eksport klien CurseForge hanya mengandungi manifesto muat turun. Muat turun persendirian, hos tidak disokong, atau pemacu tidak disokong memerlukan fail pelayan yang disokong oleh pengarang; Synix tidak melepasi sekatan pembekal.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Muat turun Modrinth telah diperiksa. Metadata JAR disokong diperiksa untuk pemacu, kandungan klien sahaja, ID duplikat, dan dependensi diisytiharkan tanpa menjalankan JAR. Data meta tidak diketahui dan julat versi kompleks memerlukan tinjauan. Imbasan bersih atau ketiadaan konflik yang dikenal pasti tidak menjamin mod adalah selamat atau serasi. Dependensi yang hilang tidak dimuat turun secara senyap.
 
-Mengimport semula pakej dengan nama yang sama boleh membuang JAR-nya yang sebelumnya dikendalikan yang tidak lagi wujud, tetapi hanya bila fail-fail itu masih sepadan dengan hash mereka yang direkodkan. JAR tak dikendali dan fail dunia tidak dibuang. Fail konfigurasi yang dibekalkan oleh pakej baru boleh menggantikan yang lama; pratonton memaparkannya sebelum anda mengesahkannya. Kekalkan nama fail pelayan-ZIP yang sama bila mengemaskini pakej itu supaya ia dikenali sebagai pakej yang sama.
+ID Tambahan  ·  1.0 → 1.1  ·  Buang mod-1.0.jar  ·  Tambah mod-1.1.jar  ·  Ubah pemulihan → Nyahcara / pulihkan perubahan
 
 Pengurusan Dunia
 Guna Dunia untuk senaraikan dunia yang dikenali. Import ZIP Dunia menyalin satu edisi-sepadan dunia ke folder bernama baru; ia tidak tulis ganti dunia sedia ada atau tukar antara Java dan Bedrock. Pilih dunia yang dipasang dan Aktifkan Dunia untuk ubah nama aras dan tetapan dunia Synix bersama-sama. Mula seterusnya memuatkan dunia yang dipilih. Mengubah benih mempengaruhi generasi dunia baru, bukan tanah yang ada.
@@ -12216,13 +12216,12 @@ Kekalkan RCON opsyenal atau titik akhir pentadbiran setempat melainkan anda memp
 
 3. Dokumen Rasmi: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Memerlukan binaan Metamod:Source dan SourceMod yang serasi untuk versi pelayan ini. Pemalam.smx terkompil pergi ke ageofchivalry/addons/sourcemod/plugins; terjemahan disertakan, gamedata dan sambungan menyimpan folder dokumentasi mereka.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL — LICENSI SUMBER PROPRIETARY TERHAD YANG ADA
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL — LICENSI SUMBER PROPRIETARY TERHAD YANG ADA
 
-Semakan lesen 1.4 — 11 November 2026
+Semakan lesen 1.5 — 2026-12-21
 
 Ini adalah revisi lesen, bukan versi aplikasi Synix.
 Hakcipta © 2026 Jason Turner. Semua hak terpelihara.
-U.S. Aplikasi Pendaftaran Hak Cipta: Tunggu
 
 Lesen ini terpakai kepada perisian Panel Kawalan Synix, termasuk kod sumbernya, binari yang dikompilkan, antaramuka pengguna, dokumentasi, karya seni, logo, dan bahan lain yang terkandung (bersama-sama, &quot;Perkakasan&quot;).
 
@@ -12573,14 +12572,14 @@ Hentikan pelayan sebelum Rollback Import. Ini membalikkan keseluruhan import yan
 Untuk ID yang dikendalikan penyedia, Buang Dipilih membuang ID itu dari konfigurasi yang disokong Synix; ia bukan rollback pakej setempat. Synix merekodkan perubahan yang ia lakukan, bukan setiap penyuntingan manual. Kekalkan sandaran pelayan penuh yang bebas: membuang mod boleh membuatkan dunia tidak boleh dimuatkan atau membuang kandungan mod.
 
 Jadual kosong bermakna tiada tambahan yang disokong sepadan dengan kawasan pemasangan dan carian yang dipilih. Kosongkan Carian dan semak profil, folder, dan kerangka sebelum menganggap semua fail pada cakera telah dicari.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Buka Tambah Pelayan → Katalog Sokongan Permainan untuk semak apa yang Synix tahu tentang permainan sebelum mencipta masukan. Katalog menggunakan takrifan yang disertakan dengan aplikasi yang dipasang.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Buka Tambah Pelayan → Katalog Sokongan Permainan untuk semak apa yang Synix tahu tentang permainan sebelum mencipta masukan. Katalog menggunakan takrifan yang disertakan dengan aplikasi yang dipasang.
 
 1. Cari nama permainan.
 2. Gunakan penapis konfigurasi, data-pemain, crossplay, keserasian, atau pengesahan untuk mengecilkan senarai.
 3. Pilih permainan dan buka perinciannya, atau klik dua kali pada barisnya.
 4. Baca tetapan disokong, program-pelayan, prasyarat, dan maklumat pengesahan.
 
-Kosongkan penapis jika permainan tidak hadir secara tidak dijangka. Pilihan Java dan Bedrock Minecraft adalah sebahagian daripada aliran kerja pemasangannya bukannya dua sistem mod yang boleh ditukar.
+Kosongkan Penapis    •    Java / Bedrock → Papan Pemuka Pelayan → Minecraft
 
 Baca keupayaan dengan teliti
 Profil boleh menawarkan konfigurasi terurus, tetapan dipandu, tetapan lancar, atau sokongan terhad/dasar. Fail bolehlaksana yang tersenarai atau AppID Steam menerangkan bagaimana pemasangan berfungsi; ia tidak menjamin setiap rilis permainan.
@@ -13012,17 +13011,17 @@ Kekalkan sandaran asal sehingga anda telah menguji pelayan yang dipulihkan dan s
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skenario</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mod kompilasi serasi pergi ke Mods/UserCode. Sepadan dengan versi API Eco dan simpan aset yang diperlukan.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Operasi pelayan sedang dijalankan</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Pelayan Yang Ada mendaftarkan pemasangan yang disokong yang sudah ada pada cakera. Ini bukan pemasangan semula dan berbeza daripada mengimport pakej pemindahan Synix yang lengkap.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Pelayan Yang Ada mendaftarkan pemasangan yang disokong yang sudah ada pada cakera. Ini bukan pemasangan semula dan berbeza daripada mengimport pakej pemindahan Synix yang lengkap.
 
 Sebelum anda import
 Buat sandaran berasingan, termasuk sebarang simpanan di luar folder pemasangan. Hentikan pelayan dan nyahaktifkan pengurus atau jadual lain yang boleh memulakannya semasa Synix mengurusnya.
 
 Pendaftaran Pemasangan
-1. Pilih Tambah Pelayan → Import Pelayan Yang Ada.
+1. Minecraft → Import server    •    Lain-lain — Pilih Tambah Pelayan → Import Pelayan Yang Ada.
 2. Pilih folder pemasangan pelayan sebenar, bukan jalan pintas, fail ZIP, atau folder klien permainan.
 3. Biarkan Synix memeriksanya, kemudian sahkan permainan yang dikesan, edisi, bolehlaksana, dan tetapan.
 4. Berikan masukan nama unik dan isikan mana- mana nilai yang hilang.
-5. Selesai import, buka Konfigurasi, dan semak laluan dan portnya.
+5. Minecraft → Tetapan Pelayan → World &amp; network (Port)    •    Lain-lain — Selesai import, buka Konfigurasi, dan semak laluan dan portnya.
 6. Jalankan Kesediaan, kemudian lakukan satu permulaan terkawal. Semak bahawa dunia yang dikehendaki dan konfigurasi telah dimuatkan.
 
 Perubahan Import
@@ -13733,7 +13732,7 @@ Pilihan API hidup Satisfactory berada dalam Pusat Kawalan dan terpisah dari peny
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Guna ID projek CurseForge tersusun dengan argumen -mods permainan. Pakej WindowsServer masak dan identiti pembekal mesti sepadan; menyalin folder.uplugin sendiri tidak mendaftar mod yang dikendalikan pembekal.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Teruskan hanya selepas anda telah meninjau langkah konfigurasi yang diperlukan.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>SEDIA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Pilih Konfigur untuk pelayan sedia ada, atau gunakan tetingkap tetapan semasa mencipta satu. Ubah hanya medan yang berkaitan dengan permainan anda.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Tetapan Pelayan    •    Lain-lain — Pilih Konfigur untuk pelayan sedia ada, atau gunakan tetingkap tetapan semasa mencipta satu. Ubah hanya medan yang berkaitan dengan permainan anda.
 
 Mod Pemula dan Lanjutan
 Mod Pemula menekankan seting umum dan arahan pelancaran yang disyorkan. Mod maju mendedahkan kawalan teknikal tambahan, termasuk RCON disokong dan pilihan pelancaran mentah. Tukar mod tidak memadam nilai yang disimpan. Pemberitahuan Discord tersedia dalam kedua-dua mod.

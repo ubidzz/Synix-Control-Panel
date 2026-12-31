@@ -11256,7 +11256,7 @@ Kuvuselelwa ngaphambi kwekunakekelwa: {5}</value>
     <value>Utawusebentisa umhlaba lokhetsiwe ekucaleni lokulandzelako? Umhlaba lesiphila kuwo nyalo uhlala usediskini. Khetsa kuphela umhlaba lohambisana nekuhlela, luhlelo kanye nemodi yaleli seva.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Kungenisa loluhlelo lwe-server lolwetsembekile? Liphakethe le-Modrinth lingalayisha emafayela lakhonjisiwe kusuka kumitfombo ye-HTTPS leyemukelwe. Ema-mods kanye nemibhalo yemdlalo isebentisa ikhodi lengekhatsi kweseva yemdlalo. Luhlelo lwekuhlela, kuhlela, kuhambisana, kanye nekuhlolwa kwe-antivirus akusiwo sicinisekiso sekuphepha. Buketa konkhe lokwentiwe ngaphambi kwekusebentisa.</value>
+    <value>Kungenisa loluhlelo lwe-server lolwetsembekile? Liphakethe le-Modrinth / CurseForge lingalayisha emafayela lakhonjisiwe kusuka kumitfombo ye-HTTPS leyemukelwe. Ema-mods kanye nemibhalo yemdlalo isebentisa ikhodi lengekhatsi kweseva yemdlalo. Luhlelo lwekuhlela, kuhlela, kuhambisana, kanye nekuhlolwa kwe-antivirus akusiwo sicinisekiso sekuphepha. Buketa konkhe lokwentiwe ngaphambi kwekusebentisa.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Kuhlola kufundvwa kwemetadata ngaphandle kwekulayisha ikhodi ye mod. Tincenye letiyinkimbinkimbi temibhalo, kulandzelana lokunemibandzela, kanye nalokunye lokuhlanganisiwe/kwe-metadata lendzala kudzinga kubuyeketwa ngesandla. Lokuhlola akucinisekisi kuhambisana nobe kungabi khona kwe-malware.</value>
@@ -11636,13 +11636,13 @@ I-ARK itawutsatsa le mod kusuka ku-{2} nawucala kusebentisa leseva. I-Synix ayit
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Kukhishwa nekutfutfuka</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>i-Java ineliphasiwedi le-rcon; I-Bedrock ayinayo i-Java RCON yekugcina. Lusekelo lwekwakheka kwe UTF-8 alubeki indlela yekuphatfwa kwetinhlamvu kunobe ngumuphi umlayenti we RCON. Hlola i-server kanye ne-client ndzawonye.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Gcina onkhe emaphakheji alokucuketfwe kanye ne-filelist.xml ndzawonye bese uvumela emaphakheji ngekwakheka kweseva. Umhlahlandlela loshicilelwe ukhombisa imininingwane letsite; khombisa indlela lekhona.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Sebentisa lencwajana kute wakhe i-server yakho yekucala. I-Synix iyisebentisa kule-PC, ngako-ke shiya i-PC ivulekile ngesikhatsi labanye bantfu badlala. Akudzingeki kutsi ubhale umyalo wekucala kwentela kusetjentiswa lokwetayelekile.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Sebentisa lencwajana kute wakhe i-server yakho yekucala. I-Synix iyisebentisa kule-PC, ngako-ke shiya i-PC ivulekile ngesikhatsi labanye bantfu badlala. Akudzingeki kutsi ubhale umyalo wekucala kwentela kusetjentiswa lokwetayelekile.
 
-1. Vula i-Synix bese uvumela i-SteamCMD kutsi icedze kuhlola.
-2. Khetsa i-Add Server, bese wakha iseva lensha. Nangabe emafayela e-server asevele akhona, khetsa Import Existing Server esikhundleni saloko.
-3. Ku-General, faka ligama lelikhetsekile leseva bese ukhetsa umdlalo. Khetsa i-edition, i-game version, nobe i-loader nangabe letintfo tivela.
+1. Synix → I-Dashboard yeSeva → Minecraft    •    Letinye — Vula i-Synix bese uvumela i-SteamCMD kutsi icedze kuhlola.
+2. Minecraft → New server / Import server    •    Letinye — Khetsa i-Add Server, bese wakha iseva lensha. Nangabe emafayela e-server asevele akhona, khetsa Import Existing Server esikhundleni saloko.
+3. Minecraft → Server &amp; version (Ligama leseva, Kufaka lifolda)    •    Letinye — Ku-General, faka ligama lelikhetsekile leseva bese ukhetsa umdlalo. Khetsa i-edition, i-game version, nobe i-loader nangabe letintfo tivela.
 4. Gcina loku lokunconywako ngaphandle nangabe ufuna lokunye lokwehlukile. Bukisisa lamakhasi lacinisekisiwe ekuhlela bese usombulula lomlayeto lokumele ulungiswe longentasi.
-5. Khetsa i-Save Server. Loku kwengeta umlayeto kudeshibhodi; loko akusho kutsi lomdlalo sewucedzile kufakwa.
+5. Minecraft → Review → Install server    •    Letinye — Khetsa i-Save Server. Loku kwengeta umlayeto kudeshibhodi; loko akusho kutsi lomdlalo sewucedzile kufakwa.
 6. Khetsa leyo ndzawo bese ukhetsa i-Start. Vumela kulayisha nekulungiselela kucala kwekucala kutsi kuphele, kulandzela nobe ngabe nguyiphi imilayeto lekhonjiswa yi-Synix.
 7. Gcwalisa nobe ngabe nguyiphi indlela yekusebenta lefakwe ngumdlalo, njengekwenta sivumelwano, kungena ngemvume ku-akhawunti, nobe kwakha sikhatsi sekusebenta kusiphatsimandla se-in-game server.
 8. Hlanganisa kule-PC nobe kulenye intfo kunethiwekhi yakho yasekhaya. Uma sekusebenta, yenta i-backup ngaphambi kwekwengeta noma kwenta tingucuko letinkhulu.
@@ -11859,36 +11859,36 @@ Kuvala imininingwane nobe luhlelo lwekubuka tintfo akuwuphelisi lomdlalo. Sebent
 2. Hlela i-server settings script kute uchaze luhla lwekukhetsa emabalave, tickers, kanye nemaphasiwedi.
 
 3. Imibhalo lesemtsetfweni: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Khetsa luhlelo lwe Minecraft ngaphambi kwekukhetsa imodi nobe indlela yekusebenta. i-Java ne-Bedrock tinhlobo letehlukene temaseva; I-Bedrock akusiyo i-Java yekulayisha.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>I-Dashboard yeSeva → Minecraft → Import server → Ifolda ye-Server (Java → Start.bat, Bedrock → bedrock_server.exe). Khetsa luhlelo lwe Minecraft ngaphambi kwekukhetsa imodi nobe indlela yekusebenta. i-Java ne-Bedrock tinhlobo letehlukene temaseva; I-Bedrock akusiyo i-Java yekulayisha.
 
 Kulungisa i-Server
-1. Yakha i-Minecraft bese ukhetsa Java nobe Bedrock.
-2. Kwentela i-Java, khetsa i-Minecraft version, loader, kanye ne compatible loader version leniketwa ngulabakhetsi.
-3. Hlola umhlaba, imodi yemdlalo wendzabuko, umkhawulo wemdlali, inkhumbulo, emachweba kanye netindzawo tekuphepha.
-4. Gcina bese ucala nge Synix.
-5. Fundza nobe ngusiphi sivumelwano ngaphambi kwekutsi usemukele.
-6. Linda umhlaba kutsi ucedzele kulayisha, bese ujoyina ngekuhlanganisa luhlelo lweklayenti kanye nengucuko.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ligama leseva, Kufaka lifolda. Kwentela i-Java, khetsa i-Minecraft version, loader, kanye ne compatible loader version leniketwa ngulabakhetsi.
+3. World &amp; network → Imephu / umhlaba, Inhlanyelo Yemhlaba, Indlela yekudlala, Ema-Max Players, Ematheku (Java → Server RAM (GB), Query, RCON)
+4. Lokungakhetsi — Automation (Ema-backups, Kucala kabusha) · Discord
+5. Review → Install server. Fundza nobe ngusiphi sivumelwano ngaphambi kwekutsi usemukele.
+6. Kucala. Linda umhlaba kutsi ucedzele kulayisha, bese ujoyina ngekuhlanganisa luhlelo lweklayenti kanye nengucuko.
 7. Yenta i-backup yemhlaba losebentako ngaphambi kwekwengeta ema-mods.
 
 I-Java ne-BEDROCK
-Tincumo te Java tifaka ekhatsi iVanilla, Fabric, Forge, NeoForge, Paper, kanye ne Purpur lapho kwakheka kutfolakala khona. Sebentisa ema-version kanye ne-build selectors; I-Paper ne-Purpur tisebentisa ema-plugins, ibe i-Fabric, i-Forge, ne-NeoForge tisebentisa ema-mods lafanako. I-Synix itfola i-runtime lekhetsiwe kumniketi wayo losemtsetfweni.
+Java → Server &amp; version → Luhlobo lwemdlalo + Umlayishi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ema-plugin. Hlola i-JAR metadata kanye netintfo letitsembele kuyo, lawula tintfo letengetiwe, noma hlola iphakethe leliphelele leseva. Sebentisa luhlelo lolucondzile lwemdlalo kanye nekwakhiwa kwe-loader. Kuhlolwa kwekuhambisana kwemakhodi kuyeluleka futsi akukhombisi kutsi ikhodi iphephile nobe kutsi onkhe emamodeli atawusebenta.
 
 I-Bedrock isebentisa liphasela lelisemtsetfweni le-Bedrock Dedicated Server futsi ayisebentisi i-Java.
 
 HAMBALANA NEBANTFU LABAHLATSEKILE
 Khetsa i-loader ledzingwa ngema-mods akho. Hlanganisa i-Minecraft version, loader, dependencies, kanye netidzingo telikhasimende.
 
-I-Fabric, i-Forge, i-NeoForge, kanye nemaphakheji e-plugin-server ayashintshaniswa. Kwakha imfolda yema-mods nobe ema-plugins akufaki i-loader ledzingekako nobe luhlaka lweseva. I-Browse Catalog akusiyo i-automatic modpack nobe i-dependence installation.
+I-Fabric / Quilt, i-Forge, i-NeoForge, kanye nemaphakheji e-plugin-server ayashintshaniswa. Kwakha imfolda yema-mods nobe ema-plugins akufaki i-loader ledzingekako nobe luhlaka lweseva. I-Browse Catalog akusiyo i-automatic modpack nobe i-dependence installation.
 
 KULUNGISELWA kwato
-I-Configure icondzisa i-server.properties kanye netilungiselelo letitsite teluhlelo. I-Java iphindze inikete imodi ye-Spectator. Emagugu ebuchwephesha nemiyalo igcina indlela i-Minecraft leyilindzele.
+Kusetjentiswa kwe-server → Luhlelo (Java / Bedrock). I-Java iphindze inikete imodi ye-Spectator. Emagugu ebuchwephesha nemiyalo igcina indlela i-Minecraft leyilindzele.
 
-Ku-Server Options, vula i-Minecraft Control Center. Likhasi layo le-Settings lineluhla lwemafayela ekuhlela e-server. Kuhlela i-File kuniketa kuhlela umbhalo; I-Structured Editor iniketa i-format-aware editor lekhona. Kokubili kugcina tingucuko ngalesikhatsi i-server imisiwe. Tintfo letatiwako te server.properties letifana netindzawo tekungena, umkhawulo wemdlali, umhlaba, inhlanyelo, imodi, kanye nekulungiselelwa kwe-command-channel nako kuvuselela lokungena lokugciniwe kwe Synix. Ligama lelikhangisiwe/i-MOTD yehlukile kuleligama lendzawo. Imiculu lengatfolakali yema-mod ihlala kumafayili ayo.
+Yekela → Tilungiselelo nemafayela → Kuhlela lifayela lelikhetsiwe / Luhlelo loluhleliwe. Hlela server.properties nemafayela ekwakheka kwemod/plugin. Emagugu lasetjentiswe yi-Synix ayavumelaniswa ngesikhatsi i-server.properties igcinwa. Ligama lelikhangisiwe / i-MOTD yehlukile kuleligama lendzawo. Kuvuselela kulayisha imiculu yekuhlela yangaphandle ngalesikhatsi imisiwe.
 
 I-Synix iphindze ifundze letitintfo ngaphambi kwekuhlela noma kucala kwalokucuketfwe, nangesikhatsi i-Refresh isetjentiswa ngesikhatsi imisiwe. Uma luhlelo lwangaphandle lungasebenti nobe luphikisana nalokunye kungena, lungisa lenkinga lechaziwe esikhundleni sekuvuselela i-server. Umhleli uyala kubhala ngetulu kwelifayela leguculwe ngemuva kwekuvulwa kwalo; vula kabusha kute ulayishe lokucuketfwe lokusha.
 
 Kushintja Sikhatsi Sekusebenta Se-Server
-Gcina i-backup lephelele ngaphambi kwekugucula ema-version nobe ema-loaders. Khetsa sikhatsi lesisha sekusebenta ku-Setup, ulondvolote lokungena lokubuyeketiwe, bese ukhetsa Apply Runtime in Minecraft Control Center. I-Synix ilungisa sikhatsi sekusebenta lesisemtsetfweni ngekwehlukana, igcina i-server.properties kanye nemafolda emhlaba, iphindze ibhale emafayela esikhatsi sekusebenta lashiyiwe. Akusiko kutsi i-server icale kusebenta. Kucala kuyavalwa uma sikhatsi sekusebenta lesibhaliwe kanye nephrofayili lekhetsiwe kungavumelani.
+Gcina i-backup lephelele ngaphambi kwekugucula ema-version nobe ema-loaders. Kusetjentiswa kwe-server → Server &amp; version → Save changes → Kubuka jikelele → Install / update. I-Synix ilungisa sikhatsi sekusebenta lesisemtsetfweni ngekwehlukana, igcina i-server.properties kanye nemafolda emhlaba, iphindze ibhale emafayela esikhatsi sekusebenta lashiyiwe. Akusiko kutsi i-server icale kusebenta. Kucala kuyavalwa uma sikhatsi sekusebenta lesibhaliwe kanye nephrofayili lekhetsiwe kungavumelani.
 
 Kubuyela emuva kwelifayela akubuyisi emuva tingucuko letentiwe ngemuva kwekucala kweseva. Ungalokotsi ucabange kutsi umhlaba lovulekile nge Minecraft lensha nobe ema-mods lehlukene angafakwa ngekuphepha ngesikhatsi sekusebenta lesidzala; buyisela le-backup legcwele lefanako esikhundleni saloko.
 
@@ -12106,19 +12106,19 @@ Nangabe lenkinga ichubeka, bhala phansi lesento, liphutsa lelicondzile, kanye ne
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>I-server lekhetsekile yakha i-GameUserSettings.ini. I-Synix igcina lelifayela lelakhiwe bese icondzisa kulungiswa kweseva leniketwe ngekusebentisa tindlela tekuvula.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kudzinga luhlelo lwe Metamod:Source kanye ne SourceMod loluhambisana naloluhlobo lweseva. Ema-plugins lahlanganisiwe .smx aya ku-fortressforever/addons/sourcemod/plugins; Kuhumusha lokuhambisanako, i-gamedata kanye nekwandzisa kugcina emafolda abo labhaliwe.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kuhlola kuchumana nekubalwa kwebadlali</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Faka nobe uvuselele i-MODPACK ye-Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Faka nobe uvuselele i-MODPACK ye-Server
 1. Yenta li-backup leliphelele le-server bese uyayimisa. Sebentisa i-Synix ngemalungelo e-Windows lavamile.
-2. Faka bese usebentisa luhlelo lolucondzile lwe Minecraft, umlayishi kanye nekwakhiwa kwemlayishi kwekucala.
-3. Ku Minecraft Control Center → Mods &amp; Plugins, khetsa Import Server Pack. Khetsa i-Modrinth .mrpack nobe i-server ZIP legcwele icuketse ema-mods/ema-plugins kanye nemafayela ekwakheka.
+2. Faka bese usebentisa luhlelo lolucondzile lwe Minecraft, umlayishi kanye nekwakhiwa kwemlayishi kwekucala. Kusetjentiswa kwe-server → Server &amp; version → Save changes → Kubuka jikelele → Install / update
+3. Minecraft Sikhungo Sekulawula → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ema-optional server mods ayashiywa ngaphandle nangabe i-Include optional server mods ikhetsiwe. Imibhalo ye-Modrinth ye-client kuphela kanye nemibhalo ye-client overrides ayingeniswa.
 5. Hlola imiphumela yekuhlola, kuhlola imethadatha, lokucuketfwe lokunganakwa, kanye nawo onkhe emafayela latawungetwa, afakwe kulenye indzawo nobe asuswe. Cinisekisa kuphela nangabe lomtfombo netingucuko tifanelekile.
 6. Cala ngesandla ngemuva kwekufakwa, fundza i-console, bese uhlola kuchumana kweliklayenti lokuhambisanako.
 
-Lomngenisi akalisebentisi liphakethe lelisetjentiselwa kusungula tinhlelo tekusungula, kungena esikhundleni semhlaba nobe kubhala ngetulu kwe-root server.properties. Tsatsa i-server pack lephelele yemcashi uma iklayenti le-CurseForge licuketse imenyu yekutsatsa kuphela. Kulandvwa kwemiculu yangasese, ema-host langasekelwa nobe ema-loaders langasekelwa adzinga emafayela e-server lasekelwa ngumbhali; I-Synix ayigubhi imitsetfo yemnikati.
+Lomngenisi akalisebentisi liphakethe lelisetjentiselwa kusungula tinhlelo tekusungula, kungena esikhundleni semhlaba nobe kubhala ngetulu kwe-root server.properties. Tsatsa i-server pack lephelele yemcashi uma iklayenti le-CurseForge licuketse imenyu yekutsatsa kuphela. Kulandvwa kwemiculu yangasese, ema-host langasekelwa nobe ema-loaders langasekelwa adzinga emafayela e-server lasekelwa ngumbhali; I-Synix ayigubhi imitsetfo yemnikati.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Kukhishwa kwe Modrinth kuhloliwe. I-metadata ye-JAR lesekelwayo iyahlolwa kwentela i-loader, i-client-only content, ema-ID laphindvwe kabili, kanye nekutsembela lokuchaziwe ngaphandle kwekusebentisa i-JAR. I-metadata lengatiwa kanye netindzawo letiyinkimbinkimbi temibhalo tidzinga kubuyeketwa. Kuhlolwa lokuhlantekile nobe kungabi khona kwetinkinga akucinisekisi kutsi i-mod iphephile nobe iyahambisana. Tintfo letidzingekako letingasekho atilayishelwa ngaphandle kwekukhuluma.
 
-Kungenisa kabusha iphakethe lelinemagama lafanako kungasusa ema-JAR lakhiwe ngaphambilini langasekho, kepha kuphela uma lamafayela asahambelana nema-hashes abo labhaliwe. Ema-JAR kanye nema-world files langakacondziswa angeke asuswe. Emafayela ekwakheka laniketwa yi-pack lensha angatsatsa indzawo yalawo lamadzala; i-preview iyabakhombisa ngaphambi kwekutsi ucinisekise. Gcina leligama lefayela le-ZIP lale-server nawuvuselela le-pack kute ibonwe njenge-pack lefanako.
+I-ID yekwengeta  ·  1.0 → 1.1  ·  Susa mod-1.0.jar  ·  Kwengeta mod-1.1.jar  ·  Kubuyiselwa kwemali lengenile → Phendvula / buyisela kuntjintja
 
 KUPHATSISWA KWEMHLABA
 Sebentisa i-Worlds kuhlela umhlaba lowatiwako. Import World ZIP ukopisha incenye yinye yalelive lelingilo, uyifake ku-folder lensha; Akukabhalwa ngetulu kwemhlaba lokhona nobe kuguculwe emkhatsini wa Java na Bedrock. Khetsa umhlaba lofakiwe bese usebentisa i-Activate World kwentela kugucula ligama lelizinga kanye nekuhlela umhlaba we-Synix ndzawonye. Kucala lokulandzelako kufaka live lelikhetsiwe. Kushintja kwenhlanyelo kutsintsa kwakhiwa kwelive lelisha, hhayi indzawo lekhona nyalo.
@@ -12216,13 +12216,12 @@ Gcina i-RCON lengakhetsiwe nobe tindzawo tekugcina tekuphatsa endzaweni yakho ng
 
 3. Imibhalo lesemtsetfweni: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Kudzinga luhlelo lwe Metamod:Source kanye ne SourceMod loluhambisana naloluhlobo lweseva. Ema-plugins lahlanganisiwe e-smx aya ku-ageofchivalry/addons/sourcemod/plugins; Kuhumusha lokuhambisanako, i-gamedata kanye nekwandzisa kugcina emafolda abo labhaliwe.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>I-SYNIX CONTROL PANEL - License leLinganiselwe ye-PROPRIETARY SOURCE letfolakalako
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>I-SYNIX CONTROL PANEL - License leLinganiselwe ye-PROPRIETARY SOURCE letfolakalako
 
-Kubuyeketwa kwelayisensi 1.4 November 11, 2026
+Kubuyeketwa kwelayisensi 1.5 — 2026-12-21
 
 Lena yincwadzi yelayisensi lebuyeketiwe, hhayi i-Synix version yeluhlelo.
 Copyright © 2026 Jason Turner. Onkhe emalungelo agodliwe.
-E-U.S. Sicelo sekubhaliswa kwe-copyright: Kulindzeleke
 
 Lilayisensi isebenta ku-software ye-Synix Control Panel, kufaka ekhatsi ikhodi yayo yemtfombo, ema-binaries lahlanganisiwe, luhlangotsi lwemsebentisi, imiculu, imifanekiso, emalogo kanye naletinye tintfo letifakiwe (ngekuhlanganyela, i-"Software").
 
@@ -12573,14 +12572,14 @@ Vimbela i-server ngaphambi kwekuyibuyisela emuva. Loku kugucula lonkhe luhlelo l
 Ku-ID lephetfwe ngumnikeli, Kususa Lokukhetsiwe kususa leyo ID kuloluhlelo lwe-Synix lolwesekelwe; akusiko kubuyiselwa kwemaphakheji endzaweni yakini. I-Synix ibhala tingucuko letentiwako, hhayi tonkhe tingucuko letentiwe ngesandla. Gcina ema-backups e-server lephelele: kususa i-mod kungenta umhlaba ungalayisheki nobe kususe lokucuketfwe yi-mod.
 
 Lithebula lelingenalutfo lisho kutsi kute ema-add-on lasekelako lafana nendzawo yekuhlela nekusesha lekhetsiwe. Susa i-Search bese uhlola iphrofayili, ifolda, kanye ne-framework ngaphambi kwekutsatsa kutsi onkhe emafayela e-disk aseshekile.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Vula i-Add Server → Game Support Catalog kute ubone kutsi yini Synix leyati ngalomdlalo ngaphambi kwekwenta lokutsite. Lelikhathalogi lisebentisa tinchazelo letihambisana nesicelo sakho lesifakiwe.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Vula i-Add Server → Game Support Catalog kute ubone kutsi yini Synix leyati ngalomdlalo ngaphambi kwekwenta lokutsite. Lelikhathalogi lisebentisa tinchazelo letihambisana nesicelo sakho lesifakiwe.
 
 1. Funa ligama lalomdlalo.
 2. Sebentisa luhlelo lwekuhlela, idatha yemdlali, kuhlangana, kuhambelana, nobe kuhlunga kwentela kunciphisa luhla.
 3. Khetsa umdlalo bese uvula imininingwane yawo, nobe ucofe kabili emgceni wawo.
 4. Fundza luhlelo lolusekelwako, luhlelo lweseva, imfuneko kanye nemininingwane yekucinisekisa.
 
-Khipha emafiltha uma umdlalo ungekho ngalokungakalindzeleki. Tincumo te Minecraft's Java kanye ne Bedrock tiyincenye yekusebenta kwekusungula kunekutsi tibe tinhlelo letimbili letishintjanako.
+Tintfo Tekuhlanta    •    Java / Bedrock → I-Dashboard yeSeva → Minecraft
 
 CABANGA NGALOKUFUNDZISEKILE ngemakhono akho
 Iphrofayili inganiketa luhlelo lolulawulwako, luhlelo loluhleliwe, luhlelo lwekucala, nobe lusito lolulinganiselwe/loluvamile. I-appID ye-Steam ichaza kutsi luhlelo lusebenta njani; akusiyo yonkhe imidlalo lekhicitwako lecinisekisiwe.
@@ -13012,17 +13011,17 @@ Gcina i-backup yekucala kute kube ngulapho sewuhlole i-server lebuyiselwe kanye 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Tintfo letingaba khona</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Ema-mods lahlanganisiwe ahamba ku-Mods/UserCode. Hlanganisa luhlobo lwe API lwe Eco bese ugcina tintfo letidzingekako.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Umsebenti we server nyalo uyachubeka</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>I-Import Existing Server ibhalisa luhlelo lolusekelwako lesevele lukhona kudiski. Akusiko kufaka kabusha futsi kwehlukile kunekungenisa liphasela leliphelele le Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>I-Import Existing Server ibhalisa luhlelo lolusekelwako lesevele lukhona kudiski. Akusiko kufaka kabusha futsi kwehlukile kunekungenisa liphasela leliphelele le Synix.
 
 NGAPHAMBI KWEKUTSATSA
 Yenta i-backup leyehlukile, kufaka ekhatsi nobe ngabe nguyiphi intfo loyigcinile ngaphandle kwefolda yekuhlela. Misa leseva bese ukhubaza lomunye umphatsi nobe umhleli longayicala ngesikhatsi Synix ayiphetse.
 
 BHALISISA LIKHAMBI
-1. Khetsa i-Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Letinye — Khetsa i-Add Server → Import Existing Server.
 2. Khetsa lifolda lekufaka i-server, hhayi indlela lemfishane, lifayela le-ZIP, nobe lifolda leklayenti lemdlalo.
 3. Vumela Synix ayihlole, bese ucinisekisa umdlalo lotfoliwe, luhlelo, i-executable, kanye netilungiselelo.
 4. Niketa lelifomu ligama lelihlukile bese ugcwalisa nobe ngabe nguwaphi emagugu langekho.
-5. Qedela kungenisa, vula i-Configure, bese ubuyeketa tindlela nemikhumbi yayo.
+5. Minecraft → Kusetjentiswa kwe-server → World &amp; network (Ematheku)    •    Letinye — Qedela kungenisa, vula i-Configure, bese ubuyeketa tindlela nemikhumbi yayo.
 6. Sebentisa i-Readiness, bese wenta kucalisa lokunye lokulawulwa. Hlola kutsi lomhlaba lohlongotwako kanye nekwakheka kwalayishwa.
 
 LOKUNTSI LOKUCHUBHUKILE
@@ -13733,7 +13732,7 @@ SatisfactoryUphilile API i-Control Center yayo futsi ayihambisani nekuhlela emaf
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Sebentisa i-ID ye-CurseForge lehleliwe ye-project nge-argument ye--mods yemdlalo. Emaphakheji e-WindowsServer laphekiwe kanye nelwati lwemnikati kumele kuhambisane; kukopa ifolda ye .uplugin kukodvwa akubhalisi i-mod lephetfwe ngumnikeli.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Chubeka kuphela ngemuva kwekuhlola tinyatselo letidzingekako tekulungisa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>KULUNGILE</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Khetsa i-Configure for an existing server, nobe usebentise lifasitelo lekusungula nawusakha. Gucula kuphela tindzawo letisebenta kulomdlalo wakho.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Kusetjentiswa kwe-server    •    Letinye — Khetsa i-Configure for an existing server, nobe usebentise lifasitelo lekusungula nawusakha. Gucula kuphela tindzawo letisebenta kulomdlalo wakho.
 
 TINDLELA LETIFUNDVWAKO KUSEKUCALENI NEKUCINISEKILE
 Imodi yekucala igcizelela tintfo letivamile kanye nemyalo wekusebentisa. I-Advanced mode iveta lolunye luhlelo lwekucondzisa, kufaka ekhatsi RCON leyasekelwa kanye netindlela tekwetfulwa. Kushintja kwendlela yekusebenta akucishi emagugu lagciniwe. Tinkhombandlela te-Discord tiyatfolakala kunobe ngutiphi tindlela.

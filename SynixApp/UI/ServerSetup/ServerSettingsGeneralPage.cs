@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Design.Controls;
@@ -23,14 +15,9 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		private GameServer? _existingServer;
 		private bool _isEditMode;
 		private bool _isLoading;
-		private bool _suppressMinecraftEvents;
-		private int _minecraftRequestId;
-		private int _resolvedJavaVersion;
-		private string _minecraftMetadataError = string.Empty;
 
 		public event EventHandler? SettingsChanged;
 		public event EventHandler? GameSelectionChanged;
-		public event EventHandler? MinecraftEditionChanged;
 
 		public ServerSettingsGeneralPage()
 		{
@@ -43,16 +30,13 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			};
 			txtName.TextChanged += SettingsControlChanged;
 			cmbGame.SelectedIndexChanged += SelectedGameChanged;
-			cmbGameVersion.SelectedIndexChanged += GameVersionChanged;
-			cmbMinecraftLoader.SelectedIndexChanged += MinecraftLoaderChanged;
-			cmbMinecraftLoaderVersion.SelectedIndexChanged += SettingsControlChanged;
-			cmbMinecraftEdition.SelectedIndexChanged += MinecraftEditionSelectionChanged;
+			cmbGameVersion.SelectedIndexChanged += SettingsControlChanged;
+			cmbFramework.SelectedIndexChanged += SettingsControlChanged;
 			chkCrossplay.CheckedChanged += SettingsControlChanged;
 			cmbWorldName.SelectedIndexChanged += SettingsControlChanged;
 			cmbCompetitive.SelectedIndexChanged += SettingsControlChanged;
 			numMaxPlayers.ValueChanged += SettingsControlChanged;
 			numRam.ValueChanged += SettingsControlChanged;
-			Disposed += (_, _) => _minecraftRequestId++;
 		}
 
 		public string ServerName => txtName.Text.Trim();
@@ -64,70 +48,28 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		public int MaximumPlayers => (int)numMaxPlayers.Value;
 		public int MaximumRam => (int)numRam.Value;
 		public bool CrossplayEnabled => chkCrossplay.Checked;
-		public string MinecraftEdition =>
-			MinecraftControlProfile.NormalizeEdition(cmbMinecraftEdition.Text);
-		public string MinecraftLoader => IsMinecraftBedrockSelected
-			? MinecraftMetadataService.VanillaLoader
-			: MinecraftMetadataService.NormalizeLoader(cmbMinecraftLoader.Text);
-		public string MinecraftLoaderVersion => IsMinecraftBedrockSelected
-			? "Official"
-			: cmbMinecraftLoaderVersion.Text.Trim();
-		public string SelectedRuntime => cmbMinecraftLoader.Text.Trim();
-		public int ResolvedMinecraftJavaVersion => _resolvedJavaVersion;
-		public bool IsLoadingMinecraftMetadata => _isLoading;
-		public string MinecraftMetadataError => _minecraftMetadataError;
-		public bool IsMinecraftSelected =>
-			HasSelectedGame &&
-			SelectedGame.Equals("Minecraft", StringComparison.OrdinalIgnoreCase);
-		public bool IsMinecraftBedrockSelected =>
-			IsMinecraftSelected &&
-			MinecraftEdition == MinecraftControlProfile.BedrockEdition;
+		public string SelectedRuntime => cmbFramework.Text.Trim();
 
 		public void Initialize(GameServer? existingServer)
 		{
 			_existingServer = existingServer;
 			_isEditMode = existingServer != null;
-			_suppressMinecraftEvents = true;
-			try
-			{
-				cmbMinecraftEdition.Items.Clear();
-				cmbMinecraftEdition.Items.AddRange([
-					MinecraftControlProfile.JavaEdition,
-					MinecraftControlProfile.BedrockEdition
-				]);
-				cmbMinecraftEdition.SelectedItem = MinecraftControlProfile.JavaEdition;
-
-				cmbGame.Items.Clear();
-				cmbGame.Items.Add(LocalizationManager.Get(
-					"ServerSetup.GamePicker.Placeholder"));
-				foreach (GameInfo game in GameDatabase.GetGameList().OrderBy(game => game.Game))
-					cmbGame.Items.Add(game.Game);
-			}
-			finally
-			{
-				_suppressMinecraftEvents = false;
-			}
+			cmbGame.Items.Clear();
+			cmbGame.Items.Add(LocalizationManager.Get("ServerSetup.GamePicker.Placeholder"));
+			foreach (GameInfo game in GameDatabase.GeneralSetupGames.OrderBy(game => game.Game))
+				cmbGame.Items.Add(game.Game);
 		}
 
 		public void LoadServer(GameServer server, GameInfo? gameData)
 		{
 			ArgumentNullException.ThrowIfNull(server);
 			_isLoading = true;
-			_suppressMinecraftEvents = true;
 			try
 			{
 				txtName.Text = server.ServerName ?? string.Empty;
 				int gameIndex = cmbGame.FindStringExact(server.Game);
 				if (gameIndex >= 0)
 					cmbGame.SelectedIndex = gameIndex;
-				if (GameDatabase.IsMinecraft(server.Game))
-				{
-					SelectComboBoxValue(
-						cmbMinecraftEdition,
-						MinecraftControlProfile.NormalizeEdition(server.MinecraftEdition),
-						MinecraftControlProfile.JavaEdition);
-				}
-
 				chkCrossplay.Checked = server.CrossplayEnabled;
 				numMaxPlayers.Value = Math.Clamp(
 					server.MaxPlayers,
@@ -151,7 +93,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			}
 			finally
 			{
-				_suppressMinecraftEvents = false;
 				_isLoading = false;
 			}
 		}
@@ -193,17 +134,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			GameManagementCapability capabilities = gameData == null
 				? GameManagementCapability.None
 				: GameFix.GetManagementCapabilities(gameData);
-			if (gameData != null &&
-				GameDatabase.IsMinecraft(gameData.Game) &&
-				IsMinecraftBedrockSelected)
-			{
-				capabilities =
-					GameManagementCapability.GameMode |
-					GameManagementCapability.MaxPlayers |
-					GameManagementCapability.WorldName |
-					GameManagementCapability.GameVersion;
-			}
-
 			bool Supports(GameManagementCapability capability) =>
 				(capabilities & capability) != 0;
 			cmbCompetitive.Tag = Supports(GameManagementCapability.GameMode);
@@ -222,22 +152,13 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cmbCompetitive.Enabled = hasGame && cmbCompetitive.Tag is true;
 			numMaxPlayers.Enabled = hasGame && numMaxPlayers.Tag is true;
 			cmbWorldName.Enabled = hasGame && cmbWorldName.Tag is true;
-			cmbGameVersion.Enabled = hasGame && cmbGameVersion.Tag is true &&
-				!_isLoading;
+			cmbGame.Enabled = !_isEditMode && !_isLoading;
+			cmbGameVersion.Enabled = hasGame && cmbGameVersion.Tag is true && !_isLoading;
 			numRam.Enabled = hasGame && numRam.Tag is true;
 			chkCrossplay.Enabled = hasGame && chkCrossplay.Tag is true;
 			bool supportsFramework = GameDatabase.GetGame(SelectedGame)?
 				.SupportedServerFrameworks.Count > 0;
-			cmbMinecraftLoader.Enabled =
-				(IsMinecraftSelected || supportsFramework) &&
-				!IsMinecraftBedrockSelected &&
-				!_isLoading;
-			cmbMinecraftLoaderVersion.Enabled = IsMinecraftSelected &&
-				!IsMinecraftBedrockSelected &&
-				!_isLoading &&
-				!MinecraftLoader.Equals(
-					MinecraftMetadataService.VanillaLoader,
-					StringComparison.OrdinalIgnoreCase);
+			cmbFramework.Enabled = supportsFramework && !_isLoading;
 		}
 
 		public void PopulateMaps(GameInfo gameData, string selectedMap)
@@ -262,14 +183,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		public void PopulateGameModes(GameInfo gameData, string selectedMode)
 		{
 			cmbCompetitive.Items.Clear();
-			if (GameDatabase.IsMinecraft(gameData.Game))
-			{
-				selectedMode = MinecraftControlProfile.NormalizeGameMode(selectedMode);
-				foreach (string mode in MinecraftControlProfile.GameModes)
-					if (!IsMinecraftBedrockSelected || mode != "Spectator") cmbCompetitive.Items.Add(mode);
-				if (IsMinecraftBedrockSelected && selectedMode == "Spectator") selectedMode = MinecraftControlProfile.SurvivalGameMode;
-			}
-			else if (gameData.GameModes != null)
+			if (gameData.GameModes != null)
 			{
 				foreach (string mode in gameData.GameModes)
 					cmbCompetitive.Items.Add(mode);
@@ -284,13 +198,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			else if (cmbCompetitive.Items.Count > 0)
 				cmbCompetitive.SelectedIndex = 0;
 		}
-
-		public bool HasMinecraftLoaderSelection =>
-			IsMinecraftBedrockSelected ||
-			MinecraftLoader.Equals(
-				MinecraftMetadataService.VanillaLoader,
-				StringComparison.OrdinalIgnoreCase) ||
-			!string.IsNullOrWhiteSpace(MinecraftLoaderVersion);
 
 		public void RefreshCompatibilityVerification(string? game)
 		{
@@ -329,295 +236,29 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblLastTestedVersion.ForeColor = Color.FromArgb(32, 214, 199);
 		}
 
-		public async Task InitializeExistingMinecraftSelectionAsync()
+		public void PopulateVersions(string selectedVersion)
 		{
-			if (_existingServer == null || !IsMinecraftSelected || IsDisposed)
-				return;
-			GameInfo? gameData = GameDatabase.GetGame(_existingServer.Game);
-			if (gameData == null)
-				return;
-
-			try
-			{
-				await PopulateVersionsAsync(gameData, _existingServer.GameVersion ?? "latest");
-				if (IsMinecraftBedrockSelected)
-				{
-					ConfigureRuntimeCard(gameData);
-					return;
-				}
-				await RefreshMinecraftRuntimeAsync(
-					_existingServer.MinecraftLoader,
-					_existingServer.MinecraftLoaderVersion);
-			}
-			catch (Exception exception)
-			{
-				_minecraftMetadataError = LocalizationManager.Get(
-					"ServerSetup.Minecraft.MetadataLoadFailed",
-					exception.Message);
-				SettingsChanged?.Invoke(this, EventArgs.Empty);
-			}
-		}
-
-		public async Task PopulateVersionsAsync(GameInfo gameData, string selectedVersion)
-		{
-			_suppressMinecraftEvents = true;
-			try
-			{
-				cmbGameVersion.Items.Clear();
-				cmbGameVersion.Items.Add("latest");
-				if (gameData.Game.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase) &&
-					!IsMinecraftBedrockSelected)
-				{
-					try
-					{
-						MinecraftMetadataService.MinecraftVersionCatalog catalog =
-							await MinecraftMetadataService.GetVersionCatalogAsync();
-						if (IsDisposed)
-							return;
-						foreach (string releaseVersion in catalog.ReleaseVersions)
-							cmbGameVersion.Items.Add(releaseVersion);
-					}
-					catch (Exception exception)
-					{
-						_minecraftMetadataError = LocalizationManager.Get(
-							"ServerSetup.Minecraft.MojangVersionsLoadFailed",
-							exception.Message);
-					}
-				}
-
-				string version = selectedVersion.Equals(
-					"latest",
-					StringComparison.OrdinalIgnoreCase)
-						? "latest"
-						: selectedVersion;
-				if (!string.IsNullOrWhiteSpace(version) &&
-					!cmbGameVersion.Items.Contains(version))
-				{
-					cmbGameVersion.Items.Add(version);
-				}
-				if (!string.IsNullOrWhiteSpace(version))
-					cmbGameVersion.SelectedItem = version;
-				else if (cmbGameVersion.Items.Count > 0)
-					cmbGameVersion.SelectedIndex = 0;
-			}
-			finally
-			{
-				if (!IsDisposed)
-					_suppressMinecraftEvents = false;
-			}
-		}
-
-		public async Task RefreshMinecraftRuntimeAsync(
-			string? preferredLoader,
-			string? preferredLoaderVersion)
-		{
-			if (!IsMinecraftSelected || IsMinecraftBedrockSelected || IsDisposed)
-				return;
-
-			int requestId = ++_minecraftRequestId;
-			_isLoading = true;
-			_minecraftMetadataError = string.Empty;
-			_suppressMinecraftEvents = true;
-			ConfigureRuntimeCard(GameDatabase.GetGame("Minecraft"));
-			SettingsChanged?.Invoke(this, EventArgs.Empty);
-			string loader = MinecraftMetadataService.NormalizeLoader(preferredLoader);
-			if (!cmbMinecraftLoader.Items.Contains(loader))
-				loader = MinecraftMetadataService.VanillaLoader;
-
-			try
-			{
-				SelectComboBoxValue(
-					cmbMinecraftLoader,
-					loader,
-					MinecraftMetadataService.VanillaLoader);
-				cmbMinecraftLoaderVersion.Items.Clear();
-				cmbMinecraftLoaderVersion.Items.Add(LocalizationManager.Get(
-					"ServerSetup.Minecraft.LoadingBuilds"));
-				cmbMinecraftLoaderVersion.SelectedIndex = 0;
-				cmbMinecraftLoaderVersion.Enabled = false;
-				LocalizationManager.BindText(
-					lblMinecraftJavaValue,
-					"ServerSetup.Minecraft.Resolving");
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeHelper,
-					loader == MinecraftMetadataService.VanillaLoader
-						? "ServerSetup.Minecraft.Helper.Vanilla"
-						: "ServerSetup.Minecraft.Helper.Loader",
-					loader);
-
-				Task<MinecraftMetadataService.MinecraftVersionMetadata> metadataTask =
-					MinecraftMetadataService.GetVersionMetadataAsync(cmbGameVersion.Text);
-				Task<IReadOnlyList<string>> loaderTask =
-					MinecraftMetadataService.GetLoaderVersionsAsync(loader, cmbGameVersion.Text);
-				await Task.WhenAll(metadataTask, loaderTask);
-				if (requestId != _minecraftRequestId || IsDisposed || !IsMinecraftSelected)
-					return;
-
-				MinecraftMetadataService.MinecraftVersionMetadata metadata = await metadataTask;
-				IReadOnlyList<string> compatibleBuilds = await loaderTask;
-				if (compatibleBuilds.Count == 0)
-				{
-					throw new InvalidOperationException(LocalizationManager.Get(
-						"ServerSetup.Minecraft.NoCompatibleBuild",
-						loader,
-						metadata.Version));
-				}
-				cmbMinecraftLoaderVersion.Items.Clear();
-				foreach (string build in compatibleBuilds)
-					cmbMinecraftLoaderVersion.Items.Add(build);
-
-				string requestedBuild = preferredLoaderVersion?.Trim() ?? string.Empty;
-				if (requestedBuild.Length == 0 ||
-					requestedBuild.Equals("latest", StringComparison.OrdinalIgnoreCase) ||
-					!cmbMinecraftLoaderVersion.Items.Contains(requestedBuild))
-				{
-					cmbMinecraftLoaderVersion.SelectedIndex = 0;
-				}
-				else
-				{
-					cmbMinecraftLoaderVersion.SelectedItem = requestedBuild;
-				}
-				_resolvedJavaVersion = metadata.JavaMajorVersion;
-				LocalizationManager.BindText(
-					lblMinecraftJavaValue,
-					"ServerSetup.Minecraft.JavaVersion",
-					metadata.JavaMajorVersion);
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeHelper,
-					loader == MinecraftMetadataService.VanillaLoader
-						? "ServerSetup.Minecraft.Helper.ResolvedVanilla"
-						: "ServerSetup.Minecraft.Helper.ResolvedLoader",
-					metadata.Version,
-					loader,
-					cmbMinecraftLoaderVersion.Text,
-					metadata.JavaMajorVersion);
-			}
-			catch (Exception exception)
-			{
-				if (requestId != _minecraftRequestId || IsDisposed)
-					return;
-				_resolvedJavaVersion = 0;
-				_minecraftMetadataError = LocalizationManager.Get(
-					"ServerSetup.Minecraft.RetryDetail",
-					exception.Message);
-				cmbMinecraftLoaderVersion.Items.Clear();
-				LocalizationManager.BindText(
-					lblMinecraftJavaValue,
-					"ServerSetup.Minecraft.Unavailable");
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeHelper,
-					"ServerSetup.Minecraft.Helper.Unverified");
-			}
-			finally
-			{
-				if (requestId == _minecraftRequestId && !IsDisposed)
-				{
-					_suppressMinecraftEvents = false;
-					_isLoading = false;
-					SettingsChanged?.Invoke(this, EventArgs.Empty);
-				}
-			}
-		}
-
-		public async Task ApplyMinecraftEditionDefaultsAsync(GameInfo gameData)
-		{
-			ConfigureRuntimeCard(gameData);
-			PopulateGameModes(
-				gameData,
-				_existingServer?.GameMode ?? MinecraftControlProfile.SurvivalGameMode);
-			await PopulateVersionsAsync(gameData, "latest");
-			if (!IsMinecraftBedrockSelected)
-			{
-				await RefreshMinecraftRuntimeAsync(
-					MinecraftMetadataService.VanillaLoader,
-					"Official");
-			}
+			cmbGameVersion.Items.Clear();
+			cmbGameVersion.Items.Add("latest");
+			if (!string.IsNullOrWhiteSpace(selectedVersion) && !selectedVersion.Equals("latest", StringComparison.OrdinalIgnoreCase))
+				cmbGameVersion.Items.Add(selectedVersion);
+			cmbGameVersion.SelectedIndex = cmbGameVersion.Items.Count - 1;
 		}
 
 		private void ConfigureRuntimeCard(GameInfo? gameData)
 		{
-			bool isMinecraft = gameData?.Game.Equals(
-				"Minecraft",
-				StringComparison.OrdinalIgnoreCase) == true;
-			bool supportsFramework = gameData?.SupportedServerFrameworks.Count > 0;
-			bool visible = isMinecraft || supportsFramework;
-			cardMinecraftRuntime.Visible = visible;
-			cardCompatibility.Location = visible
-				? new Point(0, cardMinecraftRuntime.Bottom + 16)
-				: new Point(0, 242);
+			bool visible = gameData?.SupportedServerFrameworks.Count > 0;
+			cardFramework.Visible = visible;
+			cardCompatibility.Location = visible ? new Point(0, cardFramework.Bottom + 16) : new Point(0, 242);
+			if (!visible || gameData == null) return;
 
-			if (isMinecraft)
-			{
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeTitle,
-					"ServerSetup.Runtime.Minecraft.Title");
-				bool bedrock = IsMinecraftBedrockSelected;
-				lblMinecraftEdition.Visible = true;
-				cmbMinecraftEdition.Visible = true;
-				LocalizationManager.BindText(
-					lblMinecraftLoader,
-					bedrock
-						? "ServerSetup.Runtime.ServerPackage"
-						: "ServerSetup.Runtime.Loader");
-				lblMinecraftLoaderVersion.Visible = !bedrock;
-				cmbMinecraftLoaderVersion.Visible = !bedrock;
-				lblMinecraftJava.Visible = !bedrock;
-				lblMinecraftJavaValue.Visible = !bedrock;
-				cmbMinecraftLoader.Items.Clear();
-				if (bedrock)
-				{
-					cmbMinecraftLoader.Items.Add(LocalizationManager.Get(
-						"ServerSetup.Runtime.OfficialBedrock"));
-					cmbMinecraftLoader.SelectedIndex = 0;
-					cmbMinecraftLoader.Enabled = false;
-					LocalizationManager.BindText(
-						lblMinecraftRuntimeHelper,
-						"ServerSetup.Minecraft.Helper.Bedrock");
-				}
-				else
-				{
-					cmbMinecraftLoader.Items.AddRange(["Vanilla", "Fabric", "Forge", MinecraftPluginRuntime.Paper, MinecraftPluginRuntime.Purpur]);
-					if (MinecraftMetadataService.IsNeoForgeCompatibleVersion(cmbGameVersion.Text))
-						cmbMinecraftLoader.Items.Add(MinecraftMetadataService.NeoForgeLoader);
-				}
-			}
-			else if (supportsFramework && gameData != null)
-			{
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeTitle,
-					"ServerSetup.Runtime.Framework.Title");
-				lblMinecraftEdition.Visible = false;
-				cmbMinecraftEdition.Visible = false;
-				LocalizationManager.BindText(
-					lblMinecraftLoader,
-					"ServerSetup.Runtime.Framework");
-				lblMinecraftLoaderVersion.Visible = false;
-				cmbMinecraftLoaderVersion.Visible = false;
-				lblMinecraftJava.Visible = false;
-				lblMinecraftJavaValue.Visible = false;
-				cmbMinecraftLoader.Items.Clear();
-				cmbMinecraftLoader.Items.Add("Vanilla");
-				foreach (string framework in gameData.SupportedServerFrameworks)
-					cmbMinecraftLoader.Items.Add(framework);
-				SelectComboBoxValue(
-					cmbMinecraftLoader,
-					_existingServer?.ServerFramework ?? "Vanilla",
-					"Vanilla");
-				LocalizationManager.BindText(
-					lblMinecraftRuntimeHelper,
-					"ServerSetup.Runtime.Framework.Helper");
-			}
-
-			if (!visible)
-			{
-				lblMinecraftEdition.Visible = false;
-				cmbMinecraftEdition.Visible = false;
-				_minecraftRequestId++;
-				_suppressMinecraftEvents = false;
-				_isLoading = false;
-				_minecraftMetadataError = string.Empty;
-				_resolvedJavaVersion = 0;
-			}
+			LocalizationManager.BindText(lblFrameworkTitle, "ServerSetup.Runtime.Framework.Title");
+			LocalizationManager.BindText(lblFramework, "ServerSetup.Runtime.Framework");
+			cmbFramework.Items.Clear();
+			cmbFramework.Items.Add("Vanilla");
+			foreach (string framework in gameData.SupportedServerFrameworks) cmbFramework.Items.Add(framework);
+			SelectComboBoxValue(cmbFramework, _existingServer?.ServerFramework ?? "Vanilla", "Vanilla");
+			LocalizationManager.BindText(lblFrameworkHelper, "ServerSetup.Runtime.Framework.Helper");
 		}
 
 		private void ConfigureMaximumPlayersInput(GameInfo? gameData)
@@ -651,43 +292,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			label.ForeColor = verified
 				? Color.FromArgb(32, 214, 199)
 				: Color.FromArgb(158, 172, 194);
-		}
-
-		private async void GameVersionChanged(object? sender, EventArgs eventArgs)
-		{
-			SettingsControlChanged(sender, eventArgs);
-			if (!_isLoading && !_suppressMinecraftEvents && IsMinecraftSelected)
-				await RefreshMinecraftRuntimeAsync(cmbMinecraftLoader.Text, "latest");
-		}
-
-		private async void MinecraftLoaderChanged(object? sender, EventArgs eventArgs)
-		{
-			SettingsControlChanged(sender, eventArgs);
-			if (!_isLoading && !_suppressMinecraftEvents && IsMinecraftSelected)
-				await RefreshMinecraftRuntimeAsync(cmbMinecraftLoader.Text, "latest");
-		}
-
-		private async void MinecraftEditionSelectionChanged(
-			object? sender,
-			EventArgs eventArgs)
-		{
-			SettingsControlChanged(sender, eventArgs);
-			if (_isLoading || _suppressMinecraftEvents || !IsMinecraftSelected)
-				return;
-			GameInfo? minecraft = GameDatabase.GetGame("Minecraft");
-			if (minecraft == null)
-				return;
-
-			try
-			{
-				_suppressMinecraftEvents = true;
-				await ApplyMinecraftEditionDefaultsAsync(minecraft);
-			}
-			finally
-			{
-				_suppressMinecraftEvents = false;
-			}
-			MinecraftEditionChanged?.Invoke(this, EventArgs.Empty);
 		}
 
 		private void SelectedGameChanged(object? sender, EventArgs eventArgs)

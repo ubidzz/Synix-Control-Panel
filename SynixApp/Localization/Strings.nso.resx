@@ -11256,7 +11256,7 @@ Go mpshafatšwa pele ga tlhokomelo: {5}</value>
     <value>Na o tla diriša lefase leo le kgethilwego ge o thoma? Lefase la gona bjale le dula le na le disekepe. Kgetha feela lefase leo le sepelelanago le kgatišo, phetolelo le di-mods tša mogala wo.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Go tliša sephuthelwana se sa go botwa sa barutwana? Pakete ya Modrinth e ka kgona go taonelouta difaele tšeo go bolelwago ka tšona go tšwa go methopo yeo e dumeletšwego ya HTTPS. Di-mod le di-script tša dipapadi di diriša khoutu ka gare ga seva ya dipapadi. Sebopego, hash, go dumelelana le di-antivirus tšeo di lego gona le go di hlahloba ga se kgonthišetšo ya tšhireletšego. Hlahloba diphetogo ka moka pele o di diriša.</value>
+    <value>Go tliša sephuthelwana se sa go botwa sa barutwana? Pakete ya Modrinth / CurseForge e ka kgona go taonelouta difaele tšeo go bolelwago ka tšona go tšwa go methopo yeo e dumeletšwego ya HTTPS. Di-mod le di-script tša dipapadi di diriša khoutu ka gare ga seva ya dipapadi. Sebopego, hash, go dumelelana le di-antivirus tšeo di lego gona le go di hlahloba ga se kgonthišetšo ya tšhireletšego. Hlahloba diphetogo ka moka pele o di diriša.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Ditšheke di bala metadata ntle le go rwala khoutu ya mod. Mehuta e raraganego ya diphetolelo, go ithekga ka maemo le metadata e mengwe yeo e kopantšwego/ya bogologolo di nyaka go hlahlobja ka seatla. Ditekanyetšo tše ga di netefatše go dumelelana goba go se be gona ga malware.</value>
@@ -11636,13 +11636,13 @@ ARK e tla taonelouta mod ye go tšwa go {2} ge o thoma tirelo. Synix ga e kopiš
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Go Tloša le Tšwelopele</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java e na le rcon.password; Bedrock ga e na ntlha ya mafelelo ya Java RCON yeo e agilwego ka gare. Tšhomišo ya phetolo ya UTF-8 ga e hlaloše go šongwa ga dika ga modiriši yo mongwe le yo mongwe wa RCON. Hlahloba seva le morekiši ka go lebanya.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Boloka sephuthelwana se sengwe le se sengwe sa diteng le filelist.xml gotee gomme o kgontšhe diphuthelwana tšeo di lego phetolong ya seva. Ditšhupetšo tša tlhahlo tšeo di gatišitšwego ka botlalo go ya ka phetolelo; netefatša ditsela tša gona bjale.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Diriša puku ye ya tlhahlo go bopa molatedi wa gago wa pele. Synix e a šoma go PC ye, ka gona tlogela PC e bulegile ge batho ba dutše ba bapala. Ga go nyakege gore o ngwale taelo ya go thomiša bakeng sa thulaganyo e tlwaelegilego yeo e thekgwago.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Diriša puku ye ya tlhahlo go bopa molatedi wa gago wa pele. Synix e a šoma go PC ye, ka gona tlogela PC e bulegile ge batho ba dutše ba bapala. Ga go nyakege gore o ngwale taelo ya go thomiša bakeng sa thulaganyo e tlwaelegilego yeo e thekgwago.
 
-1. Bula Synix gomme o tlogele go hlahloba go ithekga ga SteamCMD go fele.
-2. Kgetha Add Server, gomme o hlome seva e mpsha. Ge e ba difaele tša server di šetše di le gona, kgetha Import Existing Server go e na le moo.
-3. Go General, tsenya leina la seva leo le sa tlwaelegago gomme o kgethe papadi. Kgetha kgatišo, phetolelo ya papadi goba molatedi ge e ba dikgetho tšeo di tšwelela.
+1. Synix → Servers Dashboard → Minecraft    •    Tše dingwe — Bula Synix gomme o tlogele go hlahloba go ithekga ga SteamCMD go fele.
+2. Minecraft → New server / Import server    •    Tše dingwe — Kgetha Add Server, gomme o hlome seva e mpsha. Ge e ba difaele tša server di šetše di le gona, kgetha Import Existing Server go e na le moo.
+3. Minecraft → Server &amp; version (Leina la sererwa, Tsenya foldara)    •    Tše dingwe — Go General, tsenya leina la seva leo le sa tlwaelegago gomme o kgethe papadi. Kgetha kgatišo, phetolelo ya papadi goba molatedi ge e ba dikgetho tšeo di tšwelela.
 4. Boloka ditekanyetšo tšeo di šišintšwego ka ntle le ge o nyaka selo se sengwe se se fapanego. Hlahloba matlakala a go hloma ao a kgontšhitšwego gomme o rarolle molaetša wa go hloma woo o nyakegago ka mo go nepagetšego ka tlase.
-5. Kgetha Save Server. Se se oketša lengwalo la go tsenya tafoleng; se ga se bolele gore papadi e feditše go hlongwa.
+5. Minecraft → Review → Install server    •    Tše dingwe — Kgetha Save Server. Se se oketša lengwalo la go tsenya tafoleng; se ga se bolele gore papadi e feditše go hlongwa.
 6. Kgetha foromo yeo gomme o kgethe Thoma. Dumelela go taonelouta le go thoma pele ga go lokišeletša go feleletša, ka go latela ditaelo dife goba dife tšeo Synix e di bontšhago.
 7. Tlatša thulaganyo le ge e le efe yeo e lego ya papadi, go swana le go dira tumelelano, go ingwadiša akhaonteng goba go bopa seboka go mookamedi wa yona wa sererwa sa papadi.
 8. Ikopanye le rena go tšwa khomphutheng ye goba sedirišweng se sengwe mo kgokaganong ya gago ya gae. Ka morago ga gore seo se šome, dira kopi ya pele pele o ka oketša diphetogo goba wa dira diphetogo tše dikgolo.
@@ -11859,36 +11859,36 @@ Go tswalela fensetere ya go hlahloba dintlha goba methopo ga go thibele papadi. 
 2. Šomiša mongwalo wa go bea ditšhupetšo tša seva go hlaloša mananeo a go kgetha mebapa, di-ticker le diphasewete.
 
 3. Ditokomane tša Semmušo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Kgetha kgatišo ya Minecraft pele o kgetha di-mod goba di-setting tša kgokagano. Java le Bedrock ke mehuta ya di-server tše di fapanego; Bedrock ga se mojari wa Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Servers Dashboard → Minecraft → Import server → Lenaneo la Servers (Java → Start.bat, Bedrock → bedrock_server.exe). Kgetha kgatišo ya Minecraft pele o kgetha di-mod goba di-setting tša kgokagano. Java le Bedrock ke mehuta ya di-server tše di fapanego; Bedrock ga se mojari wa Java.
 
 KGOMETŠA SERVER
-1. Hlama sengwalwa sa Minecraft gomme o kgethe Java goba Bedrock.
-2. Bakeng sa Java, kgetha phetolelo ya Minecraft, loader le phetolelo ya loader yeo e sepelelanago le yona yeo e newago ke bakgethi.
-3. Hlahloba lefase, mokgwa wa gae wa go bapala, mohola wa sebapadi, memori, diporoto le mafelo a tšhireletšo ao a kgontšhitšwego.
-4. Go boloka le go Thoma ka Synix.
-5. Bala tumelelano le ge e le efe goba o thome ka go akgofa pele ga ge o e amogela.
-6. Leta gore lefase le phethe go lota, ke moka o ikopanye le kgatišo ya morekiši yeo e swanago le phetolelo.
+1. New server → Java / Bedrock
+2. Server &amp; version → Leina la sererwa, Tsenya foldara. Bakeng sa Java, kgetha phetolelo ya Minecraft, loader le phetolelo ya loader yeo e sepelelanago le yona yeo e newago ke bakgethi.
+3. World &amp; network → Mmapa / lefase, Peo ya lefase, Mokgwa wa go bapala, Bapapadi ba Max, Maemakepe (Java → Server RAM (GB), Query, RCON)
+4. Kgopelo e kgethwa — Automation (Dipolokelo tša Tšhireletšo, Thomiša ka Bofsa) · Discord
+5. Review → Install server. Bala tumelelano le ge e le efe goba o thome ka go akgofa pele ga ge o e amogela.
+6. Thoma. Leta gore lefase le phethe go lota, ke moka o ikopanye le kgatišo ya morekiši yeo e swanago le phetolelo.
 7. Hlagolela lefase la go šoma pele o ka oketša mods.
 
 Java LE BEDROCK
-Dikgetho tša Java di akaretša Vanilla, Fabric, Forge, NeoForge, Paper le Purpur moo go nago le dikagare. Diriša phetolelo le go aga dikgetho; Paper le Purpur di diriša di-plugin, mola Fabric, Forge le NeoForge di diriša di-mods tša tšona tše di swanago. Synix e taonelouta nako ya go šoma yeo e kgethilwego go tšwa go moabi wa yona wa semmušo.
+Java → Server &amp; version → Phetolelo ya papadi + Mokgopedi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Di-plugins. Hlahloba metadata ya JAR le go ithekga ka yona, laola mananeo a tlaleletšo a motho ka o tee ka o tee goba o hlahlobe sephuthelwana se se feletšego sa server. Diriša phetolelo e nepagetšego ya papadi ya pakete le go aga molatedi. Diteko tša go dumelelana di nea keletšo gomme ga di bontšhe gore khoutu e bolokegile goba gore mod e nngwe le e nngwe e tla šoma.
 
 Bedrock e diriša sephuthelo sa semmušo sa Bedrock Dedicated Server gomme ga e diriše Java.
 
 DIPHELETŠO TŠA MOD
 Kgetha modulasetulo woo o nyakegago bakeng sa mekgwa ya gago. Kgokagana le phetolelo ya Minecraft, loader, go ithekga ka yona le dinyakwa dife goba dife tše di lego ka lehlakoreng la moreki.
 
-Di-package tša Fabric, Forge, NeoForge le di-plugin-server ga di a fetofetoga. Go hloma foldara ya mods goba plugins ga go hlomele loader yeo e nyakegago goba sebopego sa seva. Browse Catalog ga se modpack ya go itirela goba go hloma dilo tšeo di ithekgilego ka yona.
+Di-package tša Fabric / Quilt, Forge, NeoForge le di-plugin-server ga di a fetofetoga. Go hloma foldara ya mods goba plugins ga go hlomele loader yeo e nyakegago goba sebopego sa seva. Browse Catalog ga se modpack ya go itirela goba go hloma dilo tšeo di ithekgilego ka yona.
 
 TŠHEBO
-Configure e laola server.properties le di-setting tša kgatišo. Java gape e na le mokgwa wa Spectator. Ditekniki le ditaelo di dula di na le sebopego seo Minecraft e se letetšego.
+Go hloma sererwa → Kgatišo (Java / Bedrock). Java gape e na le mokgwa wa Spectator. Ditekniki le ditaelo di dula di na le sebopego seo Minecraft e se letetšego.
 
-Go tšwa go Servers Options, bula Minecraft Control Center. Letlakala la yona la Dipeakanyo le na le lenaane la difaele tša phetolo tšeo di ka fetoletšwago tša sedirišwa. Edit File e dira gore go be le phetolelo ya mongwalo; Mohlakiši yo a rulagantšwego o nea mohlodiši yo a tsebago sebopego seo se lego gona. Bobedi bja tšona di boloka diphetošo ge e ba seva e emišitšwe. Ditekanyetšo tše di tsebjago tša server.properties tše bjalo ka diporoto, mellwane ya sebapadi, lefase, peu, mokgwa le phetolo ya molaotlhakwa wa taelo le tšona di mpshafatša tsenelo yeo e bolokilwego ya Synix. Leina leo le tsebišitšwego/MOTD le arogantšwe le leina la lefelo la go tsena. Dithulaganyo tšeo di sa tsebjego tša mod di dula di le ka gare ga difaele tša tšona.
+Emang → Dipeakanyo le difaele → Šomiša faele yeo e kgethilwego / Mohlakiši yo a rulagantšwego. Šomiša difaele tša phetolo ya server.properties le mod/plugin. Ditekanyetšo tšeo di dirišwago ke Synix di a kgokaganywa ge server.properties e bolokwa. Leina leo le tsebišitšwego / MOTD le arogantšwe le leina la lefelo la ngwalwa le. Tlatša go tsošološa diphetošo tša ka ntle tša phetogo ge di sa šome.
 
 Synix e bala ditshepedišo tše gape pele ga ge e hlophisa goba e thoma, le ge Refresh e dirišwa mola e emišitšwe. Ge e ba kgatišo ya ka ntle e sa dumelelane goba e thulana le sengwalwa se sengwe, lokiša bothata bjo bo bitšwago go e na le gore o thomele go šoma ka go se kgaotše. Mohlakiši o gana go ngwala ka godimo ga faele yeo e fetotšwego ga e sa le e bulwa; e bulele gape gore o kgone go tlatša diteng tše difsa.
 
 GO FETOŠA TEMPO YA SEVER
-Dira gore go be le bekapo e feletšego ya sererwa pele o fetoša diphetolelo goba di-loader. Kgetha nako e mpsha ya go šoma ka Setup, boloka pego yeo e lekotšwego gomme o kgethe Go diriša nako ya go šoma ka Minecraft Control Center. Synix e lokiša nako ya go šoma ya semmušo ka thoko, e boloka server.properties le difolete tša lefase gomme e rekota difaele tša go šoma tšeo di fetotšwego. Ga e thomiše seva ka tsela ya go ikgethela. Go thoma go thibetšwe ge nako ya go šoma yeo e rekotilwego le profele yeo e kgethilwego di sa dumelelane.
+Dira gore go be le bekapo e feletšego ya sererwa pele o fetoša diphetolelo goba di-loader. Go hloma sererwa → Server &amp; version → Save changes → Kakaretšo → Install / update. Synix e lokiša nako ya go šoma ya semmušo ka thoko, e boloka server.properties le difolete tša lefase gomme e rekota difaele tša go šoma tšeo di fetotšwego. Ga e thomiše seva ka tsela ya go ikgethela. Go thoma go thibetšwe ge nako ya go šoma yeo e rekotilwego le profele yeo e kgethilwego di sa dumelelane.
 
 Go bušetša morago ga faele ga go fediše diphetogo tša lefase tšeo di dirilwego ka morago ga ge molatedi a thomile. Le ka mohla o se ke wa nagana gore lefase leo le butšwego ka Minecraft e mpsha goba di-mode tše di fapanego di ka tlišwa ka bolokologi ke nako ya kgale ya go šoma; Go e na le moo, bušetša thekgo ka moka yeo e lekanego.
 
@@ -12106,19 +12106,19 @@ Ge e ba bothata bo sa dutše bo le gona, pele o ka dira diphetogo tše dingwe t�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sešireletši se se ineetšego se bopa GameUserSettings.ini. Synix e boloka faele yeo e tšweleditšwego gomme e laola dipeakanyo tša seva tšeo di tlišwago ka dikgetho tša thomelo.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E nyaka methalotheto ya Metamod:Source le SourceMod yeo e sepelelanago le phetolelo ye ya seva. Di-plugin tša .smx tšeo di kgobokeditšwego di ya go fortressforever/addons/sourcemod/plugins; diphetolelo tšeo di sepelelanago le tšona, gamedata le ditokollo di boloka difolete tša tšona tše di ngwadilwego.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Dinyakišišo tša Kgokagano le Dipalo tša Sebapadi</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>KGAGANYA LE GO FETOŠA MODPACK ya Servers
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>KGAGANYA LE GO FETOŠA MODPACK ya Servers
 1. Dira backup ya seva e feletšego gomme o emiše seva. Diriša Synix ka ditumelelo tša tlwaelo tša Windows.
-2. Beela le go diriša phetolelo e nepagetšego ya pakete ya Minecraft, loader le loader build pele.
-3. Go Minecraft Control Center → Mods &amp; Plugins, kgetha Import Server Pack. Kgetha Modrinth .mrpack goba ZIP e feletšego ya server yeo e nago le di-mod/plugins tša kgonthe le difaele tša phetolo.
+2. Beela le go diriša phetolelo e nepagetšego ya pakete ya Minecraft, loader le loader build pele. Go hloma sererwa → Server &amp; version → Save changes → Kakaretšo → Install / update
+3. Lefelo la Taolo la Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Di-mods tša go ikgethela tša server di tlošwa ka ntle le ge e ba di kgethwa go akaretša di-mods tša go ikgethela tša server. Dithomelo tša Modrinth tša bareki fela le di-overrides tša bareki ga di tšewe ka ntle.
 5. Hlahloba sephetho sa go bala, go hlahloba metadata, diteng tšeo di tlošitšwego le difaele ka moka tšeo di swanetšego go oketšwa, go tšeelwa legato goba go tlošwa. Netefatša feela ge e ba mothopo le diphetogo di swanetše.
 6. Thoma ka seatla ka morago ga go hloma, bala khomphutha gomme o leke kgokagano ya sedirišwa yeo e dumelelanago.
 
-Motšweletši ga a diriše dikopi tša go thomiša tšeo di tlišitšwego ka pakete, ga a tšee maemo a lefase goba ga a fetole setlogo sa server.properties. Taonelouta sephuthelwana se se feletšego sa mongwadi ge e ba go romelwa ga barekiši ba CurseForge go na le pukwana ya go taonelouta feela. Go taonelouta ga motho ka noši, di-host tšeo di sa thekgwago goba di-loader tšeo di sa thekgwego go nyaka gore mongwadi a tšee difaele tša gagwe tša server; Synix ga e hlokomologe dithibelo tša moabi.
+Motšweletši ga a diriše dikopi tša go thomiša tšeo di tlišitšwego ka pakete, ga a tšee maemo a lefase goba ga a fetole setlogo sa server.properties. Taonelouta sephuthelwana se se feletšego sa mongwadi ge e ba go romelwa ga barekiši ba CurseForge go na le pukwana ya go taonelouta feela. Go taonelouta ga motho ka noši, di-host tšeo di sa thekgwago goba di-loader tšeo di sa thekgwego go nyaka gore mongwadi a tšee difaele tša gagwe tša server; Synix ga e hlokomologe dithibelo tša moabi.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Dipalopalo tša Modrinth di hlahlobja ka hash. Metadata ya JAR yeo e thekgwago e lekolwa bakeng sa go phuruphutša, diteng tša moreki fela, di-ID tše pedi le go ithekga go go boletšwego ntle le go diriša JAR. Metadata yeo e sa tsebjego le mehuta ya diphetolelo tše di raraganego di nyaka go hlahlobja. Go hlalošwa ga dilo tše di hlwekilego goba go se be le dithulano tšeo di lemogilwego ga go kgonthiše gore mod e bolokegile goba e a sepelelana. Ditirelo tša go ithekga tšeo di timetšego ga di dirwe ka go homola.
 
-Go tsenya gape sephuthelwana seo se nago le leina le le swanago go ka tloša JAR ya sona yeo e bego e laolwa pele yeo e sa hlwego e le gona, eupša feela ge difaele tšeo di sa dutše di swana le di-hash tša tšona tšeo di rekotilwego. Di-JAR le difaele tša lefase tšeo di sa laolegego ga di tlošwe. Difaele tša phetolo tšeo di tlišwago ke pakete e mpsha di ka tšea legato la tša kgale; ponelopele e ba bontšha pele o ka tiišetša. Boloka leina le le swanago la file la server-ZIP ge o mpshafatša pakete yeo e le gore e lemogwe e le pakete e tee.
+Tlhaloso ya tlaleletšo  ·  1.0 → 1.1  ·  Tloša mod-1.0.jar  ·  Go oketša mod-1.1.jar  ·  Fetoša go fola → Go tloša / go bušetša phetošo
 
 TAOLO YA LEFATŠI
 Diriša Worlds go ngwala maina a lefase leo le lemogilwego. Import World ZIP e kopitsa lefase le tee la go swana la kgatišo go foldara e mpsha yeo e nago le leina; ga se ya fetoša lefase leo le lego gona goba ya fetoša magareng ga Java le Bedrock. Kgetha lefase leo le hlomilwego gomme o Thomiše Lefase go fetoša leina la maemo le maemo a lefase a Synix gotee. Go thoma ka morago go tlišwa lefase leo le kgethilwego. Go fetoša peu go kgoma moloko wa lefase le lefsa, e sego lefelo leo le lego gona.
@@ -12216,13 +12216,12 @@ Boloka RCON ya boikgethelo goba mafelo a mafelelo a taolo a le lefelong la gago 
 
 3. Ditokomane tša Semmušo: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>E nyaka methalotheto ya Metamod:Source le SourceMod yeo e sepelelanago le phetolelo ye ya seva. Di-plugins tša .smx tšeo di kgobokeditšwego di ya go ageofchivalry/addons/sourcemod/plugins; diphetolelo tšeo di sepelelanago le tšona, gamedata le ditokollo di boloka difolete tša tšona tše di ngwadilwego.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LICENSE YA BOPHELO bjo bo lekanyeditšwego
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX CONTROL PANEL  ?? LICENSE YA BOPHELO bjo bo lekanyeditšwego
 
-Phetolelo ya laesense 1.4  ?? November 11 2026
+Phetolelo ya laesense 1.5 — 2026-12-21
 
 Ye ke phetolelo ya laesense, e sego phetolelo ya lenaneo la Synix.
 Copyright © 2026 Jason Turner. Ditokelo ka Moka di Šireletšwe.
-United States Kgopelo ya Ngwadišo ya Ditokelo: E sa Letelwa
 
 Laesense ye e šoma go software ya Synix Control Panel, go akaretšwa khoutu ya yona ya mothopo, di-binary tšeo di kgobokeditšwego, sebopego sa mošomiši, ditokomane, diswantšho, di-logo le didirišwa tše dingwe tšeo di akaretšwago (go akaretšwa,  ??Software ??).
 
@@ -12573,14 +12572,14 @@ Thiba sedirišwa pele ga ge o ka bušetša Import morago. Se se fetoša tirišo 
 Bakeng sa ID yeo e laolwago ke mofani, Remove Selected e tloša ID yeo go phetolo ya Synix yeo e thekgwago; ga se phokotšo ya sephuthelwana sa lefelong leo. Synix e rekota diphetogo tšeo e di dirago, e sego diphetošo ka moka tša seatla. Go boloka di-backup tše di ikemetšego tša server ka moka: go tloša mod go ka dira gore lefase le se ke la jarollwa goba go tloša diteng tšeo e lego tša mod.
 
 Tafole e se nago selo e bolela gore ga go na di-add-on tšeo di thekgwago tšeo di sepelelanago le lefelo leo le kgethilwego la go hloma le go nyaka. Hlahloba go nyaka gomme o hlahlobe profil, foldara le foreimi pele o ka tšea gore difaele ka moka tšeo di lego go disk di nyakišišitšwe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Bula Add Server → Game Support Catalog go bona seo Synix a se tsebago ka papadi pele o ka hloma rekoto. Katalogo e diriša ditlhaloso tšeo di akaretšwago le tirišo ya gago yeo o e hlomilego.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Bula Add Server → Game Support Catalog go bona seo Synix a se tsebago ka papadi pele o ka hloma rekoto. Katalogo e diriša ditlhaloso tšeo di akaretšwago le tirišo ya gago yeo o e hlomilego.
 
 1. Tsoma leina la papadi.
 2. Diriša di-filter tša phetolo, player-data, crosssplay, go dumelelana goba go netefatša go fokotša lenaneo.
 3. Kgetha papadi gomme o bule dintlha tša yona, goba o kgotleletše mola wa yona gabedi.
 4. Bala thulaganyo yeo e thekgwago, lenaneo la seva, dinyakwa tša pele le tshedimošo ya go kgonthišiša.
 
-Hlwekiša di-filter ge e ba papadi e se gona ka mo go sa letelwago. Dikgetho tša Minecraft tša Java le Bedrock ke karolo ya tshepedišo ya go hloma go e na le go ba di-mod tše pedi tšeo di ka fetolwago.
+Di-Filter tše Phethagetšego    •    Java / Bedrock → Servers Dashboard → Minecraft
 
 Bala DITŠHWANEGO TŠA BOPHELO ka Bohlokwa
 Profaele e ka fana ka phetolo yeo e laolwago, go hloma ka tlhahlo, go hloma ditlabelo goba thekgo ya motheo yeo e lekanyeditšwego. Lenaneo la go šoma leo le lego lenaneong goba Steam AppID le hlalosa kamoo tlhomamiso e šomago ka gona; ga e netefatše tokollo e nngwe le e nngwe ya papadi.
@@ -13012,17 +13011,17 @@ Boloka bekapo ya mathomo go fihlela o lekodišitše seva yeo e tsošološitšweg
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ditiragalo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods e kopantšwego yeo e sepelelanago le yona e ya go Mods/UserCode. Kopanya Eco le phetolelo ya API gomme o boloke matlotlo ao a nyakegago.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ga bjale go na le mošomo wa go šoma ka servers</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server e ngwadiša instelo yeo e thekgwago yeo e šetše e le go disk. Ga se go hloma lefsa gomme ga go swane le go tsenya sephuthelwana se se feletšego sa phetišetšo ya Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server e ngwadiša instelo yeo e thekgwago yeo e šetše e le go disk. Ga se go hloma lefsa gomme ga go swane le go tsenya sephuthelwana se se feletšego sa phetišetšo ya Synix.
 
 Pele ga ge O ka Tliša
 Dira bekapo e fapanego, go akaretša le yeo e bolokilwego ka ntle ga foldara ya go hloma. Emiša seva gomme o thibele molaodi yo mongwe goba mohlomiši wa lenaneo yo a ka e thomago ge Synix e e laola.
 
 Ngwadiša TŠHIŠO
-1. Kgetha Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Tše dingwe — Kgetha Add Server → Import Existing Server.
 2. Kgetha foldara ya kgonthe ya go hloma server, e sego kgatišo, faele ya ZIP goba foldara ya moreki wa papadi.
 3. Dumelela Synix gore e e hlahlobe, ke moka o netefatše gore papadi yeo e lemogilwego, kgatišo ya yona, yeo e ka phethwago le maemo a yona.
 4. Nea mongwalo leina leo le sa tlwaelegago gomme o tlatše mehola yeo e hlaelago.
-5. Fetša go tsenya, bula Configure gomme o hlahlobe ditsela le diporoto tša yona.
+5. Minecraft → Go hloma sererwa → World &amp; network (Maemakepe)    •    Tše dingwe — Fetša go tsenya, bula Configure gomme o hlahlobe ditsela le diporoto tša yona.
 6. Šomiša go Itokišeletša, ke moka o dire mathomo a tee ao a laolwago. Hlahloba ge e ba lefase le phetolo yeo o nyakago go e dira di be di tladitšwe.
 
 DINTLHA TŠEO DI FETOŠAGO
@@ -13733,7 +13732,7 @@ Dikgetho tša Satisfactory tše di phelago tša API di wela ka gare ga Control C
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Diriša di-ID tša projeke ya CurseForge tšeo di rulagantšwego ka go diriša thulano ya -mods ya papadi. Dipakete tše di apeilwego tša WindowsServer le boitsebišo bja moabi di swanetše go swana; go kopiša foldara ya .uplugin ka boyona ga go ngwadiše mod e laolwago ke moabi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Tšwela pele feela ka morago ga gore o hlahlobe dikgato tše di nyakegago tša go hloma.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>GO LEBA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Kgetha Go beakanya bakeng sa seva yeo e lego gona, goba o diriše lefasetere la go hloma ge o hloma e tee. Fetoša fela mafelo ao a dirišwago papading ya gago.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Go hloma sererwa    •    Tše dingwe — Kgetha Go beakanya bakeng sa seva yeo e lego gona, goba o diriše lefasetere la go hloma ge o hloma e tee. Fetoša fela mafelo ao a dirišwago papading ya gago.
 
 Mekgwa ya Mathomo le ya Tšwelopele
 Mošomo wa go thoma o gatelela maemo a tlwaelegilego le taelo ya thomelo yeo e šišintšwego. Mošomo wa ka godimo o utolla taolo ya tlaleletšo ya thekinolotši, go akaretša RCON yeo e thekgwago le dikgetho tša thomelo tše di sa hlwekago. Go fetoša mekgwa ga go phumole mehola yeo e bolokilwego. Dikeletšo tša Discord di hwetšagala ka mokgwa wo mongwe le wo mongwe.

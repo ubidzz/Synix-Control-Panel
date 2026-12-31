@@ -193,6 +193,14 @@ See the [generated game list for this branch](docs/Game-List.md), including Stea
 
 Open **Synix Settings → General** to switch between light and dark mode. Choose a **Synix, Graphite, Ocean, Forest, Violet, or Sand** theme, keep its default accent or select **Teal, Blue, Violet, Rose, Amber, or Green**, and choose **Rounded** or **Square** controls. Changes apply immediately to open windows and are remembered when Synix restarts. **Reset theme** restores the original Synix colors and rounded controls without changing your light/dark preference. Appearance settings only affect Synix, not game configuration or server files.
 
+### Optional 3D Hologram plug-in
+
+The EXE and MSI include the full dashboard. For the [compact 3D view](docs/Hologram-Mode.md), open **Settings → General → Hologram mode** and select **Install Hologram**. Synix downloads the matching plug-in from **synix.info**. Choose folders or miniature servers, then close Settings and click the diamond beside Help or press **Ctrl+Shift+H**. Select **Remove Hologram** in the same settings to uninstall it. Synix keeps your servers and preferences.
+
+### Optional Synix Firewall plug-in
+
+Open **Settings → General → Synix Firewall** and choose **Install Firewall**. The plug-in starts in the system tray with Synix. Right-click the tray shield and choose **Exit Firewall** to stop monitoring while the Control Panel and servers keep running. If you also use standalone Firewall v0.1.12 or later, only the first copy runs. The **Firewall** button and **Ctrl+Shift+F** open that copy. When you exit standalone, the installed plug-in starts automatically. Synix downloads compatible plug-in updates automatically and applies them on restart. See the [plug-in guide](docs/Firewall-Plugin.md) for installation, privacy and removal.
+
 ### Interface languages
 
 Synix includes 155 offline language and writing-system options, including English. Each catalog contains all 4,680 current interface and help-text entries. The [language coverage inventory](docs/Language-Coverage.md) lists every included catalog and the remaining Windows/.NET targets. Separate writing systems, such as Serbian Latin and Cyrillic, have their own catalogs; regional aliases are not counted as additional translations.
@@ -205,10 +213,22 @@ The language roadmap targets all Windows/.NET languages and separate writing sys
 
 ## ⛏️ Minecraft Java and Bedrock
 
-Minecraft support is isolated from other game-server workflows and includes:
+See the [Minecraft setup and content guide](docs/Minecraft.md) for screenshots, server choices and recovery steps.
 
-- Separate Java and Bedrock setup, installation, importing, ports, icons, configuration, and connection guidance.
-- Automatic Java and loader selection for Vanilla, Fabric, Forge, and compatible NeoForge 1.21+ releases.
+Click **Minecraft** beside **Add Server** on the dashboard. Minecraft Control Center has its own **New server** and **Import server** actions. Pick a saved server from its list to manage players, worlds, schedules, backups and add-ons. Selecting a Minecraft row on the dashboard and clicking **Minecraft panel** opens that server directly.
+
+- **Minecraft → New server** starts a dedicated setup for Java and Bedrock. Minecraft installations and updates run without SteamCMD or a Steam sign-in. Use **Add Server** for other games.
+- Pick the software, then open **Server & version** to name the server and choose a folder. Java supports Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, Purpur and Folia. Bedrock uses the official dedicated server.
+- For Java, select **Minecraft version** and check the **Loader or server build** and required Java version. The NeoForge list shows which releases have stable and beta builds. Synix checks the selected build at review and installation. A missing or unsupported build needs a new selection. Vanilla and Bedrock require no loader build.
+- Set **World & network** options, choose any **Automation** or **Discord** settings, then select **Review → Install server**. You can jump to **Review** to keep the defaults.
+- Install the server before adding a modpack. Match its game and loader versions to the pack's requirements. Back up an existing server before changing its runtime.
+- Stop the server and open **Add content** or go directly to **Server Options → Mod & Plugin Manager**. The content library shows categories for your server type. Use **Browse Modrinth** for matching releases, **Choose files** for JARs and ZIPs, or **Choose folder** to import a folder of JARs. You can drag and drop a group of JARs and simple add-on ZIPs for one review and one undo. Import each full modpack separately.
+- **Mods and plugins** go to `mods` for Fabric, Quilt, Forge and NeoForge or `plugins` for Paper, Purpur and Folia. Folia requires a plugin to declare support. You can include required dependencies when downloading individual mods or plugins. Select an installed JAR to disable or enable it.
+- **Modpacks** accept Modrinth packs and supported server ZIP files. Check the Minecraft version and loader before importing. The library lists the installed mods individually.
+- **Data packs** go in the active Java world's `datapacks` folder. For **Bedrock**, import a `.mcpack`, `.mcaddon` or ZIP to register behavior and resource packs with the active world.
+- **Shaders** go in the player's local Minecraft profile. Choose that folder, then select the shader in a compatible client such as Iris. **Resource packs** can go in that same profile or be offered when players join a Java server. Sharing requires an HTTPS link to the exact ZIP. Synix can use the Modrinth link or a link you supply. Requiring players to accept the pack is optional.
+- Review each change before installing. Use **Change recovery** to undo server file changes. Player files stay separate from the server history. Synix leaves existing player files in place.
+- Synix checks declared dependencies, game and Java versions, loader compatibility, duplicate IDs and client-only mods. These checks cannot predict every runtime conflict. CurseForge manifests with remote files require an approved `SYNIX_CURSEFORGE_API_KEY` and permission to distribute the files. The author's full server ZIP is the simplest option.
 - Installation of Microsoft's official Bedrock Dedicated Server package.
 - Managed `server.properties` and Bedrock configuration values for names, ports, maximum players, worlds, seeds, RCON, supported local-management settings, and native game modes.
 - Native **Survival**, **Creative**, and **Adventure** choices instead of generic PVE/PVP values.
@@ -337,6 +357,8 @@ Synix is an independently developed application and does not currently have a pa
 
 Synix includes automated tests and release-readiness checks, but one developer cannot test every supported server after every game update.
 
+The Synix developer used AI to help build the game database, research server startup arguments, and generate the original built-in Help file (`HelpGUI.cs`).
+
 If a server fails to install, start, stop, update, or report its status correctly:
 
 1. Open **Settings → Report a Problem** in Synix.
@@ -386,6 +408,8 @@ The Synix knowledge base is included directly in the application and covers:
 
 Official Synix release packages include the .NET 11 runtime and do not require users to install .NET separately. Developers build Synix with the [.NET 11 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0). The repository's `global.json` selects SDK 11.0.100 or a later stable .NET 11 feature band. Source builds and tests run on the .NET 11 Windows Desktop Runtime.
 
+For local releases in Visual Studio 2026, use a Folder publish profile targeting **Desktop → Synix → Publish**. Keep the EXE, MSI and release manifest together there. Synix stages the build under `obj` while it runs the release checks and cleans up that temporary copy afterward. Keep full builds out of `artifacts`.
+
 ## 🖼️ Gallery
 
 <img width="1430" height="891" alt="image" src="https://github.com/user-attachments/assets/19313d7e-a475-4f7e-9363-653c50ffc718" />
@@ -407,9 +431,11 @@ Synix is developed independently and made available for personal use without a s
 
 ## 📄 License
 
-Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md), revision 1.3 (November 7, 2026), including the public activity-counter and remote-access privacy notices.
+Synix Control Panel is source-available for **personal, non-commercial use** under the [Synix Limited Proprietary License](LICENSE.md). The license includes the privacy notices for the activity counter and remote access.
 
 You may view the source and make private personal modifications. Redistribution, public modified releases, rebranding, and commercial use require written permission from the copyright holder.
+
+The U.S. Copyright Office approved the amended claim for the original, human-authored code in the submitted version of Synix. The claim excludes AI-generated code and does not extend to later additions.
 
 ---
 

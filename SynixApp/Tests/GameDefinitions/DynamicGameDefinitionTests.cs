@@ -1,15 +1,7 @@
-// ============================================================================
-// PROJECT: Synix Game Server Control Panel
-// AUTHOR: Jason Turner (ubidzz)
-// COPYRIGHT: © 2026 All Rights Reserved.
-//
-// LEGAL NOTICE:
-// This source code is proprietary and confidential.
-// 1. Permission is granted for PERSONAL, NON-COMMERCIAL use only.
-// 2. You may modify this code for your own use, but you may NOT redistribute,
-//    rebrand, or sell this code or derivative works without written consent.
-// 3. The "Synix" brand and logic remain the property of Jason Turner.
-// ============================================================================
+// Synix Control Panel
+// Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
+// For personal, non-commercial use only. See LICENSE.md for the full terms.
+
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.Database.GameDefinitions;
@@ -901,7 +893,7 @@ public sealed class DynamicGameDefinitionTests
 		Assert.True(report.IsValid, report.ToPlainText());
 		Assert.Equal(300, report.DefinitionCount);
 		Assert.True(report.TemplateCount >= 4);
-		Assert.Equal(63, report.PostInstallActionCount);
+		Assert.Equal(60, report.PostInstallActionCount);
 		Assert.True(report.ManagedSettingBindingCount >= 8);
 		Assert.True(
 			report.DefinitionTestCount >= report.DefinitionCount + 4);

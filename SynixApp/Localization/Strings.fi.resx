@@ -443,13 +443,13 @@ Kehitystila: automaattinen valmiiden asetusten kirjoittaminen on poistettu käyt
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Lataukset ja edistyminen</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java on rcon.password; Bedrock ei ole sisäänrakennettu Java RCON päätepiste. UTF-8-kokoonpanon tuki ei määritä jokaisen RCON-asiakkaan merkkien käsittelyä. Tarkista tarkka palvelin ja asiakas yhdessä.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Pidä kukin sisältöpaketti ja filelist.xml yhdessä ja ota paketit käyttöön palvelimen kokoonpanossa. Julkaistu opas merkitsee versiosta riippuvat yksityiskohdat; tarkista nykyiset polut.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Tämän oppaan avulla voit luoda ensimmäisen palvelimesi. Synix käyttää sitä tässä tietokoneessa, joten jätä tietokone päälle, kun ihmiset pelaavat. Sinun ei tarvitse kirjoittaa käynnistyskomentoa normaalia tuettua asennusta varten.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Tämän oppaan avulla voit luoda ensimmäisen palvelimesi. Synix käyttää sitä tässä tietokoneessa, joten jätä tietokone päälle, kun ihmiset pelaavat. Sinun ei tarvitse kirjoittaa käynnistyskomentoa normaalia tuettua asennusta varten.
 
-1. Avaa Synix ja anna SteamCMD-riippuvuuden tarkistuksen päättyä.
-2. Valitse Lisää palvelin ja luo uusi palvelin. Jos palvelintiedostot ovat jo olemassa, valitse sen sijaan Tuo olemassa oleva palvelin.
-3. Anna Yleiset-kohdassa yksilöllinen palvelimen nimi ja valitse peli. Valitse julkaisu, pelin versio tai latausohjelma, jos nämä vaihtoehdot tulevat näkyviin.
+1. Synix → Palvelimen kojelauta → Minecraft    •    Muut — Avaa Synix ja anna SteamCMD-riippuvuuden tarkistuksen päättyä.
+2. Minecraft → New server / Import server    •    Muut — Valitse Lisää palvelin ja luo uusi palvelin. Jos palvelintiedostot ovat jo olemassa, valitse sen sijaan Tuo olemassa oleva palvelin.
+3. Minecraft → Server &amp; version (Palvelimen nimi, Asenna kansio)    •    Muut — Anna Yleiset-kohdassa yksilöllinen palvelimen nimi ja valitse peli. Valitse julkaisu, pelin versio tai latausohjelma, jos nämä vaihtoehdot tulevat näkyviin.
 4. Pidä ehdotetut arvot, ellet tarvitse jotain muuta. Tarkista käytössä olevat asetussivut ja ratkaise alareunassa oleva tarkka vaadittujen asetusten viesti.
-5. Valitse Tallenna palvelin. Tämä lisää merkintä koontinäyttöön, mutta se ei tarkoita, että pelin asennus on valmis.
+5. Minecraft → Review → Install server    •    Muut — Valitse Tallenna palvelin. Tämä lisää merkintä koontinäyttöön, mutta se ei tarkoita, että pelin asennus on valmis.
 6. Valitse kyseinen merkintä ja valitse Käynnistä. Anna latauksen ja ensimmäisen käynnistyksen valmistelun päättyä noudattamalla mahdollisia kehotteita, joita Synix näyttää.
 7. Suorita kaikki pelin omistamat asetukset, kuten sopimus, tilin kirjautuminen tai istunnon luominen pelin sisäisessä palvelimen hallinnassa.
 8. Liity tästä tietokoneesta tai toisesta kotiverkossa olevasta laitteesta. Kun se toimii, luo varmuuskopio ennen kuin lisäät modeja tai teet suuria muutoksia.
@@ -666,36 +666,36 @@ Tiedot- tai resurssimonitori-ikkunan sulkeminen ei pysäytä peliä. Käytä hal
 2. Muokkaa palvelimen asetusskriptiä määrittääksesi kartan valintalistoja, tickereitä ja salasanoja.
 
 3. Virallinen dokumentaatio: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>Palvelimen kojelauta → Minecraft → Import server → Palvelimen kansio (Java → Start.bat, Bedrock → bedrock_server.exe). Valitse Minecraft-versio ennen kuin valitset moduuleja tai yhteysasetuksia. Java ja Bedrock ovat erillisiä palvelintyyppejä; Bedrock ei ole Java-lataaja.
 
 Palvelimen määrittäminen
-1. Luo merkintä Minecraft ja valitse Java tai Bedrock.
-2. Valitse Java: lle Minecraft-versio, laturi ja yhteensopiva laturiversio, joita valitsimet tarjoavat.
-3. Tarkastele maailmaa, alkuperäistä pelitilaa, pelaajarajaa, muistia, portteja ja käytössä olevia suojauskenttiä.
-4. Tallenna ja Aloita läpi Synix.
-5. Lue kaikki sopimukset tai ensimmäisen käynnistyksen kehotteet ennen niiden hyväksymistä.
-6. Odota, kunnes maailma on ladattu loppuun, ja liity sitten vastaavalla peliohjelmiston versiolla.
+1. New server → Java / Bedrock
+2. Server &amp; version → Palvelimen nimi, Asenna kansio. Valitse Java: lle Minecraft-versio, laturi ja yhteensopiva laturiversio, joita valitsimet tarjoavat.
+3. World &amp; network → Kartta / maailma, Maailman siemen, Pelitila, Max Pelaajien määrä, Portit (Java → Palvelin RAM (GB), Query, RCON)
+4. Valinnainen — Automation (Varmuuskopiot, Käynnistä uudelleen) · Discord
+5. Review → Install server. Lue kaikki sopimukset tai ensimmäisen käynnistyksen kehotteet ennen niiden hyväksymistä.
+6. Aloita. Odota, kunnes maailma on ladattu loppuun, ja liity sitten vastaavalla peliohjelmiston versiolla.
 7. Varmuuskopioi työskentelevä maailma ennen kuin lisäät modeja.
 
 JAVA JA BEDROCK
-Java-vaihtoehtoja ovat Vanilla, Fabric, Forge, NeoForge, Paper ja Purpur, kun koontiversiot ovat saatavilla. Käytä versio- ja rakennusvalitsimia; Paper ja Purpur käyttävät lisäosia, kun taas Fabric, Forge ja NeoForge käyttävät vastaavia modeja. Synix lataa valitun runtime-version viralliselta toimittajalta.
+Java → Server &amp; version → Pelin versio + Kuormaaja. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Liitännäiset. Tarkista JAR-metatiedot ja riippuvuudet, hallitse yksittäisiä lisäosia tai tarkista koko palvelinpaketti. Käytä pakkauksen tarkkaa peliversiota ja latauskokoonpanoa. Yhteensopivuustarkistukset ovat neuvoa-antavia eivätkä todista, että koodi on turvallinen tai että jokainen moduuli toimii.
 
 Bedrock käyttää virallista Bedrock Dedicated Server -pakettia eikä käytä Java: tä.
 
 Vastaa MODS
 Valitse modsien vaatimat lataajat. Vastaa Minecraft-versiota, lataajaa, riippuvuuksia ja mahdollisia asiakaspuolen vaatimuksia.
 
-Fabric, Forge, NeoForge ja plugin-server-paketit eivät ole keskenään vaihdettavissa. Mods- tai plugins-kansion luominen ei asenna tarvittavaa lataajaa tai palvelinkehystä. Selaa Catalog ei ole automaattinen modpack tai riippuvuus asennus.
+Fabric / Quilt, Forge, NeoForge ja plugin-server-paketit eivät ole keskenään vaihdettavissa. Mods- tai plugins-kansion luominen ei asenna tarvittavaa lataajaa tai palvelinkehystä. Selaa Catalog ei ole automaattinen modpack tai riippuvuus asennus.
 
 MÄÄRITYS
-Määritä hallinnoi server.properties- ja versiokohtaisia asetuksia. Java tarjoaa myös katselija-tilan. Tekniset arvot ja komennot säilyvät muodossa Minecraft odotetaan.
+Palvelimen asetukset → Painos (Java / Bedrock). Java tarjoaa myös katselija-tilan. Tekniset arvot ja komennot säilyvät muodossa Minecraft odotetaan.
 
-Avaa Palvelinasetukset-kohdasta Minecraft Ohjauskeskus. Sen Asetukset-sivulla luetellaan palvelimen muokattavissa olevat asetustiedostot. Muokkaa tiedostoa tarjoaa tekstin muokkausta; Structured Editor tarjoaa olemassa olevan muotoilun tunnistavan editorin. Molemmat tallentavat muutokset, kun palvelin on pysäytetty. Tunnetut server.properties-arvot, kuten portit, pelaajaraja, maailma, siemen, tila ja komentokanava-asetukset, päivittävät myös Synix: n tallennetun merkin. Mainostettu nimi/MOTD on erillinen kuin paikallinen osallistumisnimi. Tuntemattomat modin asetukset pysyvät omissa tiedostoissaan.
+Pysäytä → Asetukset &amp; tiedostot → Muokkaa valittua tiedostoa / Strukturoitu editori. Muokkaa server.properties ja mod / plugin asetustiedostoja. Synix:n käyttämät arvot synkronoidaan, kun server.properties tallennetaan. Mainostettu nimi / MOTD on erillinen tämän merkin paikallisesta nimestä. Päivitä lataa uudelleen ulkoiset konfig-muokkaukset pysähdyksen aikana.
 
 Synix lukee nämä asetukset uudelleen ennen merkinnän muokkaamista tai käynnistämistä ja kun päivitystoimintoa käytetään pysähdyksen aikana. Jos ulkoinen muokkaus on virheellinen tai ristiriidassa toisen merkinnän kanssa, korjaa nimetty ongelma sen sijaan, että käynnistät palvelimen toistuvasti. Editori kieltäytyy korvaamasta tiedostoa, joka on muuttunut sen avaamisen jälkeen; avaa se uudelleen uuden sisällön lataamiseksi.
 
 PALVELIMEN RUNTIMEN MUUTTAMINEN
-Pidä täydellinen palvelimen varmuuskopio ennen versioiden tai lataajien vaihtamista. Valitse uusi runtime asennusohjelmassa, tallenna tarkistettu merkintä ja valitse sitten Käytä runtime Control Centerissä Minecraft. Synix valmistelee virallisen runtime erikseen, säilyttää server.properties ja maailman kansiot, ja tallentaa korvattu runtime tiedostot. Se ei käynnistä palvelinta automaattisesti. Käynnistys estetään, kun tallennettu runtime ja valittu profiili ovat ristiriidassa.
+Pidä täydellinen palvelimen varmuuskopio ennen versioiden tai lataajien vaihtamista. Palvelimen asetukset → Server &amp; version → Save changes → Yleiskatsaus → Install / update. Synix valmistelee virallisen runtime erikseen, säilyttää server.properties ja maailman kansiot, ja tallentaa korvattu runtime tiedostot. Se ei käynnistä palvelinta automaattisesti. Käynnistys estetään, kun tallennettu runtime ja valittu profiili ovat ristiriidassa.
 
 Tiedoston palautus ei kumoa maailman muutoksia, jotka on tehty palvelimen käynnistymisen jälkeen. Älä koskaan oleta, että maailma, joka on avattu uudemmalla Minecraft-versiolla tai eri moduuleilla, voidaan turvallisesti ladata vanhemmalla runtime-versiolla; palauta vastaava täysi varmuuskopio sen sijaan.
 
@@ -913,19 +913,19 @@ Jos ongelma ei ratkea, kirjoita muistiin toiminto, tarkka virhe ja lyhyt muokatt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Omistettu palvelin luo GameUserSettings.ini. Synix säilyttää luodun tiedoston ja hallitsee palvelimen asetuksia, jotka on toimitettu käynnistysvaihtoehtojen kautta.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vaatii yhteensopivan Metamod:Source- ja SourceMod-koontiversion tätä palvelinversiota varten. Käännetyt.smx-liitännäiset menevät fortressforever/addons/sourcemod/plugins-kansioon; mukana tulevat käännökset, pelitiedot ja laajennukset säilyttävät dokumentoidut kansiot.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Yhteystestit ja pelaajamäärät</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>Asenna tai päivitä palvelin MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Asenna tai päivitä palvelin MODPACK
 1. Tee koko palvelimen varmuuskopio ja pysäytä palvelin. Käytä Synix normaaleilla Windows-oikeuksilla.
-2. Määritä ja käytä ensin paketin tarkkaa Minecraft-versiota, lastaajaa ja lastaajan koontiversiota.
-3. Valitse kohdassa Minecraft Ohjauskeskus → Mods &amp; Plugins Import Server Pack. Valitse Modrinth.mrpack tai täydellinen palvelin ZIP, joka sisältää todelliset modit / laajennukset ja asetustiedostot.
+2. Määritä ja käytä ensin paketin tarkkaa Minecraft-versiota, lastaajaa ja lastaajan koontiversiota. Palvelimen asetukset → Server &amp; version → Save changes → Yleiskatsaus → Install / update
+3. Minecraft Ohjauskeskus → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Valinnaiset palvelinmodit ohitetaan, ellei Sisällytä valinnaiset palvelinmodit ole valittu. Vain asiakasohjelman Modrinth-merkintöjä ja asiakasohjelman ohituksia ei tuoda.
 5. Tarkista skannaustulos, metatietojen tarkistukset, ohitettu sisältö ja jokainen tiedosto, joka lisätään, korvataan tai poistetaan. Vahvista vain, jos lähde ja muutokset ovat asianmukaisia.
 6. Käynnistä manuaalisesti asennuksen jälkeen, lue konsoli ja testaa vastaava asiakasyhteys.
 
-Tuottaja ei suorita paketin toimittamia käynnistysskriptejä, korvaa maailmoja tai korvaa root server.properties. Lataa tekijän täydellinen palvelinpaketti, jos CurseForge-asiakasvienti sisältää vain latausluettelon. Yksityiset lataukset, ei-tuetut isännät tai ei-tuetut lataajat vaativat tekijän tuetut palvelintiedostot; Synix ei ohittaa palveluntarjoajan rajoituksia.
+Tuottaja ei suorita paketin toimittamia käynnistysskriptejä, korvaa maailmoja tai korvaa root server.properties. Lataa tekijän täydellinen palvelinpaketti, jos CurseForge-asiakasvienti sisältää vain latausluettelon. Yksityiset lataukset, ei-tuetut isännät tai ei-tuetut lataajat vaativat tekijän tuetut palvelintiedostot; Synix ei ohittaa palveluntarjoajan rajoituksia.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Modrinth lataukset ovat hajautettuja. Tuetut JAR-metatiedot tarkistetaan lataajan, vain asiakkaan sisällön, päällekkäisten tunnusten ja ilmoitettujen riippuvuuksien varalta suorittamatta JAR-tiedostoa. Tuntemattomat metatiedot ja monimutkaiset versioalueet edellyttävät tarkastelua. Puhdas skannaus tai ristiriitaisuuksien puuttuminen ei takaa, että mod on turvallinen tai yhteensopiva. Puuttuvat riippuvuudet eivät lataudu hiljaa.
 
-Samalla nimellä nimetyn paketin tuominen uudelleen voi poistaa sen aiemmin hallitut JAR-tiedostot, joita ei enää ole, mutta vain silloin, kun kyseiset tiedostot vastaavat edelleen tallennettuja hajautuksiaan. Hallitsemattomia JAR-tiedostoja ja maailmatiedostoja ei poisteta. Uuden paketin tarjoamat asetustiedostot voivat korvata vanhemmat tiedostot; esikatselu näyttää ne ennen kuin vahvistat. Säilytä sama server-ZIP-tiedostonimi päivitettäessä kyseistä pakettia, jotta se tunnistetaan samaksi paketiksi.
+Lisäosan tunnus  ·  1.0 → 1.1  ·  Poista mod-1.0.jar  ·  Lisää mod-1.1.jar  ·  Muuta palautusta → Kumoa / palauta muutos
 
 Maailman johtaminen
 Käytä Maailmoja listaamaan tunnistetut maailmat. Tuo maailma ZIP kopioi yhden vastaavan version maailman uuteen nimettyyn kansioon; se ei korvaa olemassa olevaa maailmaa tai muuntaa Java: n ja Bedrockin välillä. Valitse asennettu maailma ja Aktivoi maailma muuttaaksesi tason nimeä ja Synix:n maailman asetusta yhdessä. Seuraava aloitus lataa valitun maailman. Siemenen muuttaminen vaikuttaa uuden maailman syntymiseen, ei olemassa olevaan maastoon.
@@ -1023,13 +1023,12 @@ Pidä valinnaiset RCON- tai hallintapäätepisteet paikallisina, ellei sinulla o
 
 3. Virallinen dokumentaatio: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Vaatii yhteensopivan Metamod:Source- ja SourceMod-koontiversion tätä palvelinversiota varten. Käännetyt.smx-liitännäiset menevät ageofchivalry/addons/sourcemod/plugins-kansioon; mukana tulevat käännökset, pelitiedot ja laajennukset säilyttävät dokumentoidut kansiot.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>SYNIX-OHJAUSPANEELI – RAJOITETTU PROPRIETARY SOURCE-SAATAVILLA LISENSSI
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>SYNIX-OHJAUSPANEELI – RAJOITETTU PROPRIETARY SOURCE-SAATAVILLA LISENSSI
 
-Lisenssin versio 1.4 – 11. marraskuuta 2026
+Lisenssin versio 1.5 — 2026-12-21
 
 Tämä on lisenssin tarkistusversio, ei Synix-sovelluksen versio.
 Tekijänoikeus © 2026 Jason Turner. Kaikki oikeudet pidätetään.
-U.S. Tekijänoikeusrekisteröintihakemus: Odottamassa
 
 Tämä käyttöoikeussopimus koskee Synix Ohjauspaneeli -ohjelmistoa, mukaan lukien sen lähdekoodi, käännetyt binäärit, käyttöliittymä, dokumentaatio, grafiikka, logot ja muut sisältyvät materiaalit (yhdessä &quot;Ohjelmisto&quot;).
 
@@ -1380,14 +1379,14 @@ Pysäytä palvelin ennen Roll Back -tuonti -toimintoa. Tämä kumoaa koko valitu
 Jos kyseessä on palveluntarjoajan hallitsema tunnus, Poista valittu -toiminto poistaa tunnuksen Synix:n tuetusta kokoonpanosta. Se ei ole paikallisen paketin palautus. Synix tallentaa tekemänsä muutokset, ei jokaista manuaalista muokkausta. Pidä itsenäisiä koko palvelimen varmuuskopioita: modin poistaminen voi tehdä maailmasta ladattavissa olevan tai poistaa modin omistaman sisällön.
 
 Tyhjä taulukko tarkoittaa, että valittua asennusaluetta ja hakua vastaavia tuettuja lisäosia ei ole. Poista Etsi-valinta ja tarkista profiili, kansio ja kehys ennen kuin oletat, että kaikki levyn tiedostot on haettu.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Avaa Lisää palvelin → Pelien tukiluettelo tarkistaaksesi mitä Synix tietää pelistä ennen kuin luot merkintäsi. Luettelo käyttää asennettuun sovellukseen sisältyviä määrityksiä.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Avaa Lisää palvelin → Pelien tukiluettelo tarkistaaksesi mitä Synix tietää pelistä ennen kuin luot merkintäsi. Luettelo käyttää asennettuun sovellukseen sisältyviä määrityksiä.
 
 1. Etsi pelin nimi.
 2. Voit rajata luetteloa käyttämällä määritysten, pelaajatietojen, crossplayn, yhteensopivuuden tai vahvistuksen suodattimia.
 3. Valitse peli ja avaa sen tiedot tai kaksoisnapsauta sen riviä.
 4. Lue tuettujen asetusten, palvelinohjelmien, edellytysten ja vahvistustietojen tiedot.
 
-Tyhjennä suodattimet, jos peli on odottamatta poissa. Minecraft: n Java- ja Bedrock-vaihtoehdot ovat osa sen asetustyönkulkua pikemminkin kuin kaksi vaihdettavaa mod-järjestelmää.
+Poista suodattimet    •    Java / Bedrock → Palvelimen kojelauta → Minecraft
 
 LUE KAPASITEET HUOLELLISESTI
 Profiili voi tarjota hallittua kokoonpanoa, ohjattua asennusta, käynnistysasetuksia tai rajoitettua/perustukea. Luettelossa oleva suoritettava tiedosto tai Steam AppID kuvaa, miten asennus toimii; se ei sertifioi jokaista pelin julkaisua.
@@ -1819,17 +1818,17 @@ Säilytä alkuperäinen varmuuskopio, kunnes olet testannut palautetun palvelime
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skenaariot</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Yhteensopivat kootut modit menevät sisään Mods/UserCode. Vastaa Eco:n API-versiota ja säilytä tarvittavat mukana tulevat resurssit.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Palvelintoiminto on käynnissä</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Tuo olemassa oleva palvelin -toiminto rekisteröi tuetun asennuksen, joka on jo levyllä. Tämä ei ole uudelleenasennus, ja se eroaa täydellisen Synix-siirtopaketin tuomisesta.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Tuo olemassa oleva palvelin -toiminto rekisteröi tuetun asennuksen, joka on jo levyllä. Tämä ei ole uudelleenasennus, ja se eroaa täydellisen Synix-siirtopaketin tuomisesta.
 
 ENNEN KUIN TUOT
 Tee erillinen varmuuskopio, joka sisältää kaikki asennuskansion ulkopuolelle tallennetut tiedostot. Pysäytä palvelin ja poista käytöstä toinen hallintaohjelma tai ajoitin, joka voisi käynnistää palvelimen, kun Synix hallitsee sitä.
 
 REKISTERÖI ASENNUS
-1. Valitse Lisää palvelin → Tuo olemassa oleva palvelin.
+1. Minecraft → Import server    •    Muut — Valitse Lisää palvelin → Tuo olemassa oleva palvelin.
 2. Valitse varsinainen palvelimen asennuskansio, ei pikakuvake, ZIP-tiedosto tai peliasiakaskansio.
 3. Anna Synix:n tarkistaa se ja vahvista sitten havaittu peli, versio, suoritettava tiedosto ja asetukset.
 4. Anna merkinnälle yksilöllinen nimi ja täydennä puuttuvat arvot.
-5. Viimeistele tuonti, avaa Määritä ja tarkista sen polut ja portit.
+5. Minecraft → Palvelimen asetukset → World &amp; network (Portit)    •    Muut — Viimeistele tuonti, avaa Määritä ja tarkista sen polut ja portit.
 6. Suorita Readiness ja suorita sitten yksi hallittu käynnistys. Tarkista, että tarkoitettu maailma ja kokoonpano on ladattu.
 
 MITÄ TÄRKEIMMÄT MUUTOKSET
@@ -2540,7 +2539,7 @@ Satisfactory: n elävät API-asetukset kuuluvat sen ohjauskeskukseen ja ovat eri
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Käytä tilattuja CurseForge-projektin tunnuksia pelin -mods-argumentin kanssa. Cooked WindowsServer pakettien ja toimittajan identiteetin on vastattava toisiaan;.uplugin-kansion kopioiminen yksin ei rekisteröi toimittajan hallinnoimaa mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Jatka vain sen jälkeen, kun olet käynyt läpi tarvittavat asetusvaiheet.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>VALMIS</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Valitse Määritä olemassa olevalle palvelimelle tai käytä asetusikkunaa, kun luot uuden palvelimen. Muuta vain kenttiä, jotka koskevat peliäsi.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Palvelimen asetukset    •    Muut — Valitse Määritä olemassa olevalle palvelimelle tai käytä asetusikkunaa, kun luot uuden palvelimen. Muuta vain kenttiä, jotka koskevat peliäsi.
 
 Aloittelijan ja Lisäasetukset tilat
 Aloittelija-tilassa korostetaan yleisiä asetuksia ja suositeltua käynnistyskomentoa. Lisäasetukset-tila paljastaa tekniset lisäasetukset, mukaan lukien tuetut RCON- ja raakakäynnistysvaihtoehdot. Tilojen vaihtaminen ei poista tallennettuja arvoja. Discord-ilmoitukset ovat käytettävissä molemmissa tiloissa.
@@ -4479,7 +4478,7 @@ Pelaajia: {4} • Pelin portti: {5} • Kysely / IPv6 portti: {6}
 World: {7}
 Mainostettu nimi / MOTD: {8}</value></data>
   <data name="MinecraftWorkspace.PackFilter" xml:space="preserve"><value>Minecraft palvelinpaketti (*.zip;*.mrpack)|*.zip;*.mrpack</value></data>
-  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Tuota tämä luotettu palvelinpaketti? Paketti Modrinth voi ladata viitattuja tiedostoja hyväksytyistä HTTPS-lähteistä. Modit ja peliskriptit suorittavat koodia pelipalvelimen sisällä. Asettelu, hajautus, yhteensopivuus ja käytettävissä olevat virustorjuntatarkistukset eivät ole turvallisuustakuu. Tarkista kaikki muutokset ennen niiden käyttöä.</value></data>
+  <data name="MinecraftWorkspace.PackNotice" xml:space="preserve"><value>Tuota tämä luotettu palvelinpaketti? Paketti Modrinth / CurseForge voi ladata viitattuja tiedostoja hyväksytyistä HTTPS-lähteistä. Modit ja peliskriptit suorittavat koodia pelipalvelimen sisällä. Asettelu, hajautus, yhteensopivuus ja käytettävissä olevat virustorjuntatarkistukset eivät ole turvallisuustakuu. Tarkista kaikki muutokset ennen niiden käyttöä.</value></data>
   <data name="MinecraftWorkspace.Performance" xml:space="preserve"><value>Prosessin resurssit</value></data>
   <data name="MinecraftWorkspace.Player" xml:space="preserve"><value>Pelaajan nimi</value></data>
   <data name="MinecraftWorkspace.PlayerAction.Allow" xml:space="preserve"><value>Sallittujen luettelo: add</value></data>

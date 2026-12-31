@@ -11256,7 +11256,7 @@ Actualización antes del mantenimientu: {5}</value>
     <value>¿Usuar el mundu seleccionáu na próxima salida? El mundu actual permanez nel discu. Solo escoyer un mundu compatible con la edición, versión y mods d'esti servidor.</value>
   </data>
   <data name="MinecraftWorkspace.PackNotice" xml:space="preserve">
-    <value>Importar este paquete de servidores confiables? Un paquete Modrinth puede descargar archivos referenciados de fontes HTTPS aprobadas. Mods y scripts de xogu corren códigos dientro del servidor de xogu. La distribución, el hash, la compatibilidá y les verificaciones de antivirus disponibles nun son garantía de seguridá. Revisar tolos cambeos antes d'aplicar-yos.</value>
+    <value>Importar este paquete de servidores confiables? Un paquete Modrinth / CurseForge puede descargar archivos referenciados de fontes HTTPS aprobadas. Mods y scripts de xogu corren códigos dientro del servidor de xogu. La distribución, el hash, la compatibilidá y les verificaciones de antivirus disponibles nun son garantía de seguridá. Revisar tolos cambeos antes d'aplicar-yos.</value>
   </data>
   <data name="MinecraftWorkspace.CompatibilityNotice" xml:space="preserve">
     <value>Los cheques lleen metadatos ensin cargar códigos mod. Los rangos de versiones complexos, les dependencies condicionales y dellos metadatos agrupados/heredados requieren revisión manual. Estes verificaciones nun garantizan la compatibilidá o la ausencia de malware.</value>
@@ -11636,13 +11636,13 @@ ARK descargará'l mod dende {2} cuando inicie'l servidor. Synix nun copia ni rex
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Descarga y progresu</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java tien rcon.password; La Bedrock nun tien puntu final integráu de Java RCON. El soporte de configuración UTF-8 nun establez el manexu de caracteres de cada cliente RCON. Verificar el servidor exactu y'el cliente xuntos.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>El paquete de conteníos y el paquete filelist.xml tán xuntos y activen los paquetes na configuración del servidor. Los datos de les banderas de guía publicaos dependiendo de la versión; Verificar los caminos actuales.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Utilice esta guía pa crear el so primer servidor. El Synix lo corre nun PC, por eso dexa'l PC encendíu mientres la xente xuega. Nun ye necesariu escribir un comandu de llanzamientu pa una configuración normal compatible.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Utilice esta guía pa crear el so primer servidor. El Synix lo corre nun PC, por eso dexa'l PC encendíu mientres la xente xuega. Nun ye necesariu escribir un comandu de llanzamientu pa una configuración normal compatible.
 
-1. Abre Synix y dexa que la verificación de dependencia de SteamCMD acabe.
-2. Seleccione Agrega servidor y crea un nuevu servidor. Si los archivos del servidor ya existen, elixe Importar servidor esistente.
-3. En General, introduza un nome únicu del servidor y seleccione'l xuegu. Escueye l'edición, la versión del xuegu o el cargador si estes opciones aparecen.
+1. Synix → La tabla de control del servidor → Minecraft    •    Otros — Abre Synix y dexa que la verificación de dependencia de SteamCMD acabe.
+2. Minecraft → New server / Import server    •    Otros — Seleccione Agrega servidor y crea un nuevu servidor. Si los archivos del servidor ya existen, elixe Importar servidor esistente.
+3. Minecraft → Server &amp; version (Nome del servidor, Installar carpeta)    •    Otros — En General, introduza un nome únicu del servidor y seleccione'l xuegu. Escueye l'edición, la versión del xuegu o el cargador si estes opciones aparecen.
 4. Contién los valores propuestos a menos que necesites algo distintu. Revisar les páxines de configuración activadas y resolver el mensaxe exactu d'establecimientu requeríu na parte inferior.
-5. Escueye "Salvar servidor". Esto agrega una entrada al tablero de control; Esto nun significa que'l xuegu acabe la instalación.
+5. Minecraft → Review → Install server    •    Otros — Escueye "Salvar servidor". Esto agrega una entrada al tablero de control; Esto nun significa que'l xuegu acabe la instalación.
 6. Seleccione esa entrada y seleccione Iniciativa. Permitir que la descarga y la preparación del primer arranque acaben, siguiendo cualesquier instrucción que Synix muestre.
 7. Completar cualquier configuración de propiedá del xuegu, como un acordiu, sesión d'iniciu o creación d'una sesión nel so administrador de servidor nel xuegu.
 8. La conexión dende'l PC o otru dispositivu de la so rede d'accesu. Una vegada que funcione, crea una copia de seguridad antes d'agadir modes o realizar grandes cambeos.
@@ -11859,36 +11859,36 @@ El cierre d'un detalle o de la ventana de control de recursos nun interrumpe el 
 2. Editar el guión de configuración del servidor pa definir listes de selección del mapa, marcadores y contraseñes.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.18D0D93C3EB881DA2D03" xml:space="preserve"><value>Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
+  <data name="Content.1A9E6E0C08A5B96A43F0" xml:space="preserve"><value>La tabla de control del servidor → Minecraft → Import server → La carpeta del servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Escolla la edición Minecraft antes de escoyer modos o configuraciones de conexión. Los tipos de servidores Java y Bedrock son distintos. El Bedrock nun ye un cargador Java.
 
 Establecer el servidor
-1. Crear un Minecraft Entra y seleccione Java o Bedrock.
-2. Pa Java, elixe la versión de Minecraft, cargador y versiones compatibles del cargador ofrecíes polos selectores.
-3. Revise'l mundu, el modo nativu del xuegu, el límite del xugador, la memoria, los puertos y los campos de seguridá activados.
-4. Salvar y empezar a través de Synix.
-5. Llegó cualquier pactu o primer puertu antes d'acceptalo.
-6. Esperar que'l mundu acabe de cargar, y luego xunise a la versión del cliente correspondiente.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nome del servidor, Installar carpeta. Pa Java, elixe la versión de Minecraft, cargador y versiones compatibles del cargador ofrecíes polos selectores.
+3. World &amp; network → Mapa / mundu, La semilla del mundu, La modalidá de xuegu, Xogadores Max, Los puertos (Java → Servidor RAM (GB), Query, RCON)
+4. Opcional — Automation (Copies d'almacenamientu, Reiniciar) · Discord
+5. Review → Install server. Llegó cualquier pactu o primer puertu antes d'acceptalo.
+6. Comienza. Esperar que'l mundu acabe de cargar, y luego xunise a la versión del cliente correspondiente.
 7. El mundu del trabayu antes d'agrega modificaciones.
 
 Java y BEDROCK
-Les opciones de Java inclúin Vanilla, Fabric, Forge, NeoForge, Paper y Purpur onde les construcciones tán disponibles. Utilizar la versión y construyir selectores; Paper y Purpur usen plugins, ente que Fabric, Forge y NeoForge usen los sos mods correspondientes. Synix descarga el tiempu de funcionamientu seleccionáu del so prestador oficial.
+Java → Server &amp; version → La versión del xuegu + Cargador. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Inspeccionar metadatos y dependencies de JAR, xestionar complementos individuales o revisar un paquete de servidores completáu. Utiliza la versión exacta del xuegu y la construcción del cargador. Les verificaciones de compatibilidá son aconseyaes y nun prueban que'l códigu sía seguro o que cada mod funcione.
 
 Bedrock utiliza'l paquete oficial de Bedrock Server Dedicáu y nun usa Java.
 
 Capacitación con los modos
 Escueye'l cargador necesariu de los mod. La combinación de la versión Minecraft, cargador, dependencies y cualquier requisito del cliente.
 
-Los paquetes Fabric, Forge, NeoForge y plugin-server nun son intercambiables. La creación d'una carpeta de mods o plugins nun instala el cargador o sistema de servidor necesariu. El Catálogu de navegación nun ye una instalación automática de modpacks o dependencies.
+Los paquetes Fabric / Quilt, Forge, NeoForge y plugin-server nun son intercambiables. La creación d'una carpeta de mods o plugins nun instala el cargador o sistema de servidor necesariu. El Catálogu de navegación nun ye una instalación automática de modpacks o dependencies.
 
 Configuración
-Configure manexa server.properties y configuraciones específiques d'edición. Java tamién ofrece'l mode espectador. Los valores técnicos y los comandos siguen la forma que espera Minecraft.
+Configuración del servidor → Edición (Java / Bedrock). Java tamién ofrece'l mode espectador. Los valores técnicos y los comandos siguen la forma que espera Minecraft.
 
-De les Opciones del servidor, abre'l Centru de Control Minecraft. La so páxina Configuraciones inclúi los archivos de configuración editables del servidor. Edit File proporciona edición de testu; L'editor estructuráu proporciona l'editor con conocencia de formatos esistente. Ambos guarden los cambeos mientres l'actividá del servidor. Los valores conocíos de server.properties como puertos, límite del xugador, mundu, semilla, modo y configuración del canal de comandos tamién actualizan la entrada guardada de Synix. El nome/MOTD anunciáu ye separáu del nome d'entrada local. La configuración del mod desconocíu permanez nos sos propios archivos.
+El so padre foi asesináu. → Configuración y archivos → Editar el ficheru seleccionáu / Edición estructurada. Editar los archivos de configuración server.properties y mod/plugin. Los valores usaos por Synix son sincronizaos cuando se guarda server.properties. El nome publicitariu / MOTD ye separáu del nome local d'esta entrada. Refresh recarga les modificaciones de configuración externes mientres s'arresta.
 
 Synix vuelve a leer estes configuraciones antes de editar la entrada o iniciar-la, y cuando se usa Refresh mientres s'arresta. Si una edición externa ye inválida o entra en conflictu con otra entrada, corrija'l problema denomináu en llugar de iniciar repetidamente'l servidor. Un editor rechaza sobrescribir un archivu modificáu dende que foi abiertu; Reabrir pa cargar el nuevu conteníu.
 
 CHANGING THE SERVER RUNTIME (Cambio del tiempu de funcionamientu del servidor)
-Tenga una copia de seguridad completa del servidor antes de cambiar versiones o cargadores. Seleccione'l nuevu tiempu de funcionamientu en Configuración, guarde la entrada revisada, y luego seleccione Aplicar tiempu de funcionamientu en Minecraft Control Center. Synix prepara'l tiempu de funcionamientu oficial por separáu, preserva'l server.properties y les carpetes mundiales, y graba los archivos de tiempu de funcionamientu reemplazaos. Nun arranca automáticamente'l servidor. El arranque ye bloqueáu mientres un tiempu de funcionamientu grabáu y el perfil seleccionáu nun coinciden.
+Tenga una copia de seguridad completa del servidor antes de cambiar versiones o cargadores. Configuración del servidor → Server &amp; version → Save changes → Envaloramientu → Install / update. Synix prepara'l tiempu de funcionamientu oficial por separáu, preserva'l server.properties y les carpetes mundiales, y graba los archivos de tiempu de funcionamientu reemplazaos. Nun arranca automáticamente'l servidor. El arranque ye bloqueáu mientres un tiempu de funcionamientu grabáu y el perfil seleccionáu nun coinciden.
 
 Un rollback de ficheros nun anula los cambeos del mundu realizados dempués de que'l servidor empiece. Nunca supongamos que un mundu abiertu con Minecraft más nuevu o modes distintos pueda ser cargáu con seguridá por un tiempu de funcionamientu vieyu; Recuperar el respaldu completu correspondiente en llugar.
 
@@ -12106,19 +12106,19 @@ Si'l problema persiste, rexistra la acción, l'error exactu y un curtiu extractu
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>El servidor dedicáu crea GameUserSettings.ini. Synix preserva'l ficheru generáu y xestiona les configuraciones del servidor suministrada a través d'opciones de llanzamientu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requiere una versión compatible de Metamod:Source y SourceMod pa esta versión del servidor. Los plugins .smx compilados van en fortressforever/addons/sourcemod/plugins; Les traducciones, gamedatos y extensiones que les acompañen conserven les sos carpetes documentadas.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Les pruebes de conexión y el conteu de xugadores</value></data>
-  <data name="Content.3111DCC7482FEADC74FC" xml:space="preserve"><value>INSTALAR O actualizar un MODPACK del servidor
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALAR O actualizar un MODPACK del servidor
 1. Fai una copia de seguridad del servidor completo y apaga'l servidor. Utiliza Synix con permisos normales de Windows.
-2. Establecer y aplicar el paquete exactu Minecraft La versión, cargador y cargador construyir primero.
-3. En Minecraft Control Center → Mods &amp; Plugins, elixe Import Server Pack. Seleccione un Modrinth .mrpack o un servidor completo ZIP que contenga mods/plugins reales y archivos de configuración.
+2. Establecer y aplicar el paquete exactu Minecraft La versión, cargador y cargador construyir primero. Configuración del servidor → Server &amp; version → Save changes → Envaloramientu → Install / update
+3. Centru de control Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Los mods opcionales del servidor son saltados a menos que se seleccione Incluir los mods opcionales del servidor. Les entrades Modrinth y les redirecciones del cliente non son importaes.
 5. Revisar el resultáu del escáner, les verificaciones de metadatos, el conteníu saltáu, y cada archivu a agregar, reemplazar o eliminar. Confirmar solo si la fonte y los cambeos son apropiaos.
 6. Na actualidá, el sistema de control ye un sistema de control automáticu de datos.
 
-El importador nun executa scripts de llanzamientu suministrados en paquetes, reemplaza mundos o sobrescribe la raíz server.properties. Descargar el paquete de servidor completo del autor si un client export CurseForge contién solamente un manifiestu de descarga. Les descargaes privaes, host non compatibles o cargadores non compatibles necesitan los archivos de servidor compatibles del autor; La Synix nun pasa por alto les restricciones del prestador.
+El importador nun executa scripts de llanzamientu suministrados en paquetes, reemplaza mundos o sobrescribe la raíz server.properties. Descargar el paquete de servidor completo del autor si un client export CurseForge contién solamente un manifiestu de descarga. Les descargaes privaes, host non compatibles o cargadores non compatibles necesitan los archivos de servidor compatibles del autor; La Synix nun pasa por alto les restricciones del prestador.  ·  CurseForge API  ·  SYNIX_CURSEFORGE_API_KEY
 
 Los descargaos de Modrinth son hash-verificados. Los metadatos de JAR soportados son inspeccionados en busca de cargadores, conteníu únicamente pa clientes, ID duplicados y dependencies declaradas ensin executar el JAR. Los metadatos desconocíos y los rangos de versiones complexos requieren revisión. Una escaneación neta o la falta de conflictos identificaos nun garantiza que un mod sía seguro o compatible. Les dependencies faltantes nun son descargaes silenciosamente.
 
-La reimportación del mesmu paquete denomináu puede eliminar los JARs xestionados previamente que ya no tán presentes, pero solo cuando esos archivos siguen coincidiendo con los hashes grabaos. Los JAR y archivos mundiales nun s'eliminen. Los archivos de configuración suministrados pol nuevu paquete pueden reemplazar a los antiguos. La vista previa les mostra antes de confirmar. Conservar el mesmu nome de archivu de servidor-ZIP cuando actualiza'l paquete pa que se reconozca como'l mesmu paquete.
+Identificación añal  ·  1.0 → 1.1  ·  Escapar mod-1.0.jar  ·  Agregación mod-1.1.jar  ·  Cambiar la recuperación → Canceló / recuperó la modificación
 
 L'ADEMIENTO MUNDIAL
 Utiliza los Mundos pa facer una llista de mundos reconocíos. Importa World ZIP copia un mundu de la edición correspondiente en una nueva carpeta con nome; Nun sobreescribe un mundu esistente ni conviértese ente Java y Bedrock. Seleccionar un mundu instaláu y activar el mundu pa cambiar el nome del nivel y la configuración del mundu de Synix. La siguiente salida carga'l mundu seleccionáu. La modificación de la semilla afecta a la xeneración d'un mundu nuevu, non al terrén esistente.
@@ -12216,13 +12216,12 @@ Tien que ser opcional. RCON O terminales d'administración locales a menos que d
 
 3. Documentación oficial: https://tripwireinteractive.atlassian.net/</value></data>
   <data name="Content.394E79896072E49A70E9" xml:space="preserve"><value>Requiere una versión compatible de Metamod:Source y SourceMod pa esta versión del servidor. Los plugins .smx compilaos van a la edá de los archivos/addons/modu fonte/plugins; Les traducciones, gamedatos y extensiones que les acompañen conserven les sos carpetes documentadas.</value></data>
-  <data name="Content.F91F63CB8463862C6775" xml:space="preserve"><value>Llicencia de propiedá llindada d'una fonte disponible
+  <data name="Content.3507E3D1ECA1A2B42374" xml:space="preserve"><value>Llicencia de propiedá llindada d'una fonte disponible
 
-La revisión de la llicencia 1.4  ?? payares 11, 2026
+La revisión de la llicencia 1.5 — 2026-12-21
 
 Esta ye la revisión de llicencia, non la versión de Synix.
 Copyright © 2026 Jason Turner. Los derechos rexistraos.
-Los Estaos Xuníos La so primer apaición foi nel estrenu de la cuarta temporada de la serie de televisión.
 
 Esta llicencia ye aplicable al software del Panel de Control Synix, incluyendo'l so código fonte, binarios compilados, interfaz d'usuariu, documentación, obres d'arte, logotipos y otros materiales incluyíos (colectivamente, el Software).
 
@@ -12573,14 +12572,14 @@ Estaxe'l servidor antes de devolver la importación. Esto invierte la totalidá 
 Pa una identificación xestionada pol prestador, Remove Selected elimina esa identificación de la configuración soportada de Synix; Nun se trata d'un paquete de vuelta local. Synix rexistra los cambeos que realiza, non cada edición manual. Mantener copies de seguridad independientes del servidor enteru: la eliminación d'un mod puede facer que un mundu non descargable o eliminar el conteníu propiedá del mod.
 
 Una tabla vacía significa que nun hai complementos compatibles col área d'instalación y búsqueda seleccionada. Llicir Buscar y comprobar el perfil, carpeta y marcu antes d'asumir que s'afirmaron tolos archivos nel discu.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Abri Add Server → Game Support Catalog pa comprobar lo que Synix sabe sobre un xuegu enantes de crear una entrada. El catálogu utiliza les definiciones incluyíes cola so aplicación instalada.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Abri Add Server → Game Support Catalog pa comprobar lo que Synix sabe sobre un xuegu enantes de crear una entrada. El catálogu utiliza les definiciones incluyíes cola so aplicación instalada.
 
 1. Buscar el nome del xuegu.
 2. Utilizar los filtros de configuración, xogador-datos, crossplay, compatibilidá o verificación pa estrechar la llista.
 3. Selecciona'l xuegu y abre los detalles, o fai doble clic na so fila.
 4. Llee la configuración soportada, el programa del servidor, los requisitos previos y la información de verificación.
 
-Llenar los filtros si'l xuegu nun ye inesperáu. Les opciones Minecraft de Java y Bedrock formen parte del so fluxu de trabayu de configuración en llugar de dos sistemes de mod intercambiables.
+Filtros claros    •    Java / Bedrock → La tabla de control del servidor → Minecraft
 
 Les habilidaes de les muyeres
 Un perfil puede ofrecer configuración xestionada, configuración guiada, configuraciones de llanzamientu o soporte básicu/limitáu. Un executable o Steam AppID enlistáu describir cómo funciona la instalación. Nun certifica cada llanzamientu del xuegu.
@@ -13012,17 +13011,17 @@ Conservar la copia de seguridad orixinal hasta que tengas probáu'l servidor res
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Los escenarios</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Los mods compilaos compatibles van en Mods/UserCode. Coincidir con la versión Eco de API y preservar los activos d'acompañamientu necesarios.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>La operación del servidor ta en cursu.</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importar un servidor esistente rexistra una instalación soportada que ya ta en disco. Nun ye una reinstalación y ye distinta a la importación d'un paquete de transferencia completu Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importar un servidor esistente rexistra una instalación soportada que ya ta en disco. Nun ye una reinstalación y ye distinta a la importación d'un paquete de transferencia completu Synix.
 
 Antes d'importar
 Realizar una copia de seguridad separada, incluyendo los salvos fuera de la carpeta d'instalación. El servidor ye desactiváu y un administrador o programador que pueda inicialo mientres Synix lo gestiona.
 
 Enregistrar la instalación
-1. Seleccione Añadir servidor → Importar servidor esistente.
+1. Minecraft → Import server    •    Otros — Seleccione Añadir servidor → Importar servidor esistente.
 2. Seleccione la carpeta d'instalación del servidor real, non un ataxu, archivu ZIP o carpeta del cliente de xuegu.
 3. La Synix ye inspeccionada, dempués confirma'l xuegu detectáu, edición, executable y configuraciones.
 4. Da'l nome únicu a la entrada y completa los valores que falten.
-5. Finar la importación, abrir Configurar y revisar los sos caminos y puertos.
+5. Minecraft → Configuración del servidor → World &amp; network (Los puertos)    •    Otros — Finar la importación, abrir Configurar y revisar los sos caminos y puertos.
 6. Entra en preparación, dempués realiza un arranque controlada. Verificar si'l mundu y la configuración previstos fueron cargados.
 
 ¿Cuál ye'l significáu de los cambios
@@ -13733,7 +13732,7 @@ SatisfactoryYe en directo . API Les opciones pertenecen al so Centru de Control 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Utiliza los ID del proyectu CurseForge ordenados col argumentu -mods del xuegu. Los paquetes Cooked WindowsServer y l'identidá del proveedor deben coincidir; La copia d'una carpeta .uplugin sola nun rexistra un mod administráu pol prestador.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continuar solo dempués de revisar los pasos d'establecimientu necesarios.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Preparáu</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Seleccione Configurar un servidor esistente, o utilice la ventana de configuración mientres la creación d'uno. Cambiar solo los campos que s'apliquen al so xuegu.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configuración del servidor    •    Otros — Seleccione Configurar un servidor esistente, o utilice la ventana de configuración mientres la creación d'uno. Cambiar solo los campos que s'apliquen al so xuegu.
 
 Los métodos iniciales y avanzados
 El modo principiante enfatiza les configuraciones comunes y el comandu de llanzamientu recomendáu. El módulu avanzáu revela controles técnicos adicionales, incluyendo RCON compatibles y opciones de llanzamientu en bruto. La modificación de los modos nun borra valores guardados. Les notificaciones Discord tán disponibles en cada unu de los dos modos.

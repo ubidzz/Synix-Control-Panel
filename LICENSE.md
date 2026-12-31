@@ -1,10 +1,9 @@
 # SYNIX CONTROL PANEL — LIMITED PROPRIETARY SOURCE-AVAILABLE LICENSE
 
-**License revision 1.4 — November 11, 2026**
+**License revision 1.5 — 2026-12-21**
 
 This is the license revision, not the Synix app version.  
-**Copyright © 2026 Jason Turner. All Rights Reserved.**  
-**U.S. Copyright Registration Application: Pending**
+**Copyright © 2026 Jason Turner. All Rights Reserved.**
 
 This license applies to the Synix Control Panel software, including its source code, compiled binaries, user interface, documentation, artwork, logos, and other included materials (collectively, the **“Software”**).
 
