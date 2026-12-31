@@ -95,6 +95,21 @@ internal static class MinecraftConfigurationSync
 		Core.Instance.UpdateGridStatus();
 	}
 
+	// Read the selected server's settings into its unsaved profile. Import never rewrites the existing world.
+	internal static (bool GamePort, bool SecondaryPort) LoadForImport(GameServer server)
+	{
+		if (MinecraftRuntimeUpdater.ReadInstalled(server) is { } runtime &&
+			runtime.Edition == server.MinecraftEdition)
+			runtime.Apply(server);
+		string path = ModPathSafety.Resolve(server.InstallPath, "server.properties");
+		if (!File.Exists(path)) return (false, false);
+		if (new FileInfo(path).Length > 4 * 1024 * 1024) throw MinecraftContentTransactions.Error("Size");
+		var settings = ReadProperties(ConfigurationTextSnapshot.Read(path).Text);
+		ReadState(server, settings).Apply(server);
+		return (settings.ContainsKey("server-port"),
+			settings.ContainsKey(MinecraftControlProfile.IsBedrock(server) ? "server-portv6" : "query.port"));
+	}
+
 	internal static bool Synchronize(GameServer server, Func<bool> persist)
 	{
 		if (!MinecraftControlProfile.IsJava(server) && !MinecraftControlProfile.IsBedrock(server)) return false;
@@ -147,9 +162,10 @@ internal static class MinecraftConfigurationSync
 			value.Replace("\\", "\\\\").Replace("\r", "\\r").Replace("\n", "\\n") + newline;
 	}
 
-	private static State ReadState(GameServer server, string text)
+	private static State ReadState(GameServer server, string text) => ReadState(server, ReadProperties(text));
+
+	private static State ReadState(GameServer server, IReadOnlyDictionary<string, string> values)
 	{
-		IReadOnlyDictionary<string, string> values = ReadProperties(text);
 		State old = State.Capture(server);
 		bool bedrock = MinecraftControlProfile.IsBedrock(server);
 		static Exception Invalid(string key) => new InvalidDataException(LocalizationManager.Get("MinecraftWorkspace.Error.InvalidValue", key));

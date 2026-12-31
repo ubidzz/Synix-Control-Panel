@@ -5,7 +5,7 @@
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.SteamCMDHandler;
-using Synix_Control_Panel.SynixApp.UI.ServerSetup;
+using Synix_Control_Panel.SynixApp.UI.ServerManagement;
 using Xunit;
 
 namespace Synix_Control_Panel.Tests;
@@ -23,7 +23,7 @@ public sealed class MinecraftLoaderValidationTests
 	[InlineData("UnknownLoader", "1.21.1", "21.1.269")]
 	[InlineData("", "1.21.1", "21.1.269")]
 	[InlineData("NeoForge", "", "21.1.269")]
-	public void InstallRejectsIncompleteProfilesBeforeFetchingMetadataOrWritingFiles(
+	public async Task InstallRejectsIncompleteProfilesBeforeFetchingMetadataOrWritingFiles(
 		string loader, string game, string? build)
 	{
 		var server = new GameServer
@@ -33,6 +33,9 @@ public sealed class MinecraftLoaderValidationTests
 			InstallPath = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"))
 		};
 		List<string> log = [];
+		Assert.Equal(-1, await MinecraftServerInstaller.InstallAsync(server, log.Add));
+		Assert.False(string.IsNullOrWhiteSpace(Assert.Single(log)));
+		log.Clear();
 		Assert.Equal(-1, ServerInstaller.Install(server, GameDatabase.GetGame("Minecraft")!, log.Add));
 		Assert.False(string.IsNullOrWhiteSpace(Assert.Single(log)));
 		Assert.False(Directory.Exists(server.InstallPath));
@@ -111,10 +114,10 @@ public sealed class MinecraftLoaderValidationTests
 			using var page = CreatePage("latest", "Vanilla");
 			Assert.True(page.HasMinecraftLoaderSelection);
 			Assert.Equal("latest", page.GameVersionForInstall);
-			page.cmbMinecraftEdition.SelectedItem = "Bedrock";
-			Assert.True(page.IsMinecraftBedrockSelected);
-			Assert.True(page.HasMinecraftLoaderSelection);
-			Assert.Equal("Official", page.MinecraftLoaderVersion);
+			using var bedrock = new MinecraftVersionPicker("Bedrock");
+			Assert.True(bedrock.IsMinecraftBedrockSelected);
+			Assert.True(bedrock.HasMinecraftLoaderSelection);
+			Assert.Equal("Official", bedrock.MinecraftLoaderVersion);
 		});
 	}
 
@@ -137,13 +140,10 @@ public sealed class MinecraftLoaderValidationTests
 		Assert.Equal(["26.4", "26.3"], queries);
 	}
 
-	private static ServerSettingsGeneralPage CreatePage(string game, string loader)
+	private static MinecraftVersionPicker CreatePage(string game, string loader)
 	{
-		var page = new ServerSettingsGeneralPage();
-		page.Initialize(null);
+		var page = new MinecraftVersionPicker(loader);
 		page.cmbGameVersion.SelectedIndex = page.cmbGameVersion.Items.Add(game);
-		page.cmbMinecraftLoader.SelectedIndex = page.cmbMinecraftLoader.Items.Add(loader);
-		page.cmbGame.SelectedItem = "Minecraft";
 		return page;
 	}
 }

@@ -3,7 +3,7 @@
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
 using Synix_Control_Panel.SynixApp.ServerHandler;
-using Synix_Control_Panel.SynixApp.UI.ServerSetup;
+using Synix_Control_Panel.SynixApp.UI.ServerManagement;
 using Xunit;
 
 namespace Synix_Control_Panel.Tests;
@@ -57,7 +57,7 @@ public sealed class NeoForgeVersionTests
 			"21.1.269", "26.4.0.34-beta", "26.3.0.119", "26.4.1.7-beta", "26.3.0.9-beta",
 			"26.5.0.1"
 		]);
-		using ServerSettingsGeneralPage page = new();
+		using MinecraftVersionPicker page = new();
 		page.cmbGameVersion.Items.AddRange(["latest", "26.4.1", "26.4", "26.3", "26.2", "1.21.1"]);
 		page.cmbGameVersion.SelectedIndex = 0;
 
@@ -76,13 +76,13 @@ public sealed class NeoForgeVersionTests
 		Assert.Empty(page.Controls.Find("cmbNeoForgeGameVersion", true));
 		Assert.Empty(page.Controls.Find("lblNeoForgeGameVersion", true));
 		Assert.Empty(page.Controls.Find("btnMatchPack", true));
-		Assert.Equal("cardIdentity", choices.Parent!.Name);
+		Assert.Same(choices, Assert.Single(page.Controls.Find("cmbGameVersion", true)));
 	});
 
 	[Fact]
 	public void SwitchingLoadersKeepsThePinnedGameAndRestoresTheFullListForVanilla() => WorkflowUiTest.Run(() =>
 	{
-		using ServerSettingsGeneralPage page = new();
+		using MinecraftVersionPicker page = new();
 		var choices = page.cmbGameVersion;
 		choices.Items.AddRange(["latest", "26.4.1", "1.21.1", "1.16.5", "1.12.2"]);
 		choices.SelectedItem = "1.16.5";

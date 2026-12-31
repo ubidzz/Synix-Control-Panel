@@ -9,9 +9,12 @@ using Synix_Control_Panel.SynixApp.UI.Configuration;
 using Synix_Control_Panel.SynixApp.Localization;
 using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.UI.ServerManagement;
+using Synix_Control_Panel.SynixApp.UI.ServerSetup;
 using Synix_Control_Panel.SynixEngine;
 using Synix_Control_Panel.SynixEngine.Minecraft;
 using Synix_Control_Panel.SynixEngine.ModManagement;
+using System.ComponentModel;
+using System.ComponentModel.Design;
 using System.Drawing;
 using System.Drawing.Imaging;
 using System.Windows.Forms;
@@ -37,37 +40,23 @@ public sealed class MinecraftWorkspaceUiTests : IDisposable
 	}
 
 	[Fact]
-	public void LiveInstallationStatusFitsAboveTheLogAndReturnsItsSpace() => WorkflowUiTest.Run(() =>
+	public void LiveInstallationStatusStaysInTheMinecraftPanel() => WorkflowUiTest.Run(() =>
 	{
-		var original = System.ComponentModel.LicenseManager.CurrentContext;
-		try
+		using var host = new Form { StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000),
+			ClientSize = new Size(1050, 680), ShowInTaskbar = false };
+		var progress = new MinecraftSetupProgress(MinecraftAddOnText.Get("Installing", _server.ServerName)) { Dock = DockStyle.Fill };
+		host.Controls.Add(progress);
+		host.Show();
+		using (var report = new MinecraftInstallProgress(_server, progress.Report, MinecraftAddOnText.Get("WritingServerSettings")))
 		{
-			System.ComponentModel.LicenseManager.CurrentContext = new System.ComponentModel.Design.DesigntimeLicenseContext();
-			using var dashboard = new SynixApp.UI.Dashboard.MainGUI();
-			dashboard.InitializeActivityHistory(monitorBackups: false);
-			using Form host = new() { ShowInTaskbar = false, StartPosition = FormStartPosition.Manual,
-				Location = new Point(-20000, -20000), ClientSize = new Size(340, 330) };
-			var card = dashboard.Controls.Find("activityCard", true).Single();
-			card.Dock = DockStyle.Fill;
-			host.Controls.Add(card);
-			host.Show();
-			Application.DoEvents();
-			var status = card.Controls.Find("minecraftInstallStatus", true).Single();
-			var log = card.Controls.Find("rtbLog", true).Single();
-			int originalHeight = log.Height;
-			Assert.False(status.Visible);
-			WorkflowUiTest.Invoke(dashboard, "ShowInstallStatus", "NeoForge  ·  00:30   " + MinecraftAddOnText.Get("WritingServerSettings"));
-			Application.DoEvents();
+			var status = progress.Controls.Find("minecraftInstallStatus", true).Single();
 			Assert.True(status.Visible);
 			Assert.True(status.Height >= status.Font.Height * 2);
-			Assert.True(status.Bottom <= log.Top);
-			Assert.InRange(log.Height, 45, originalHeight - 1);
-			WorkflowUiTest.Invoke(dashboard, "ShowInstallStatus", new object[] { null! });
-			Application.DoEvents();
-			Assert.False(status.Visible);
-			Assert.Equal(originalHeight, log.Height);
+			Assert.Contains(_server.MinecraftLoader, status.Text);
+			Assert.Contains(MinecraftAddOnText.Get("WritingServerSettings"), status.Text);
+			Assert.True(status.Bottom <= progress.Controls.OfType<ProgressBar>().Single().Top);
 		}
-		finally { System.ComponentModel.LicenseManager.CurrentContext = original; }
+		host.Close();
 	});
 
 	[Fact]
@@ -117,21 +106,55 @@ public sealed class MinecraftWorkspaceUiTests : IDisposable
 		Assert.Null(changes[^1]);
 	});
 
+	[Fact]
+	public void MinecraftShortcutSitsBesideAddServer() => WorkflowUiTest.Run(() =>
+	{
+		var previous = LicenseManager.CurrentContext;
+		try
+		{
+			LicenseManager.CurrentContext = new DesigntimeLicenseContext();
+			using var dashboard = new SynixApp.UI.Dashboard.MainGUI();
+			var shortcut = Assert.IsAssignableFrom<Button>(dashboard.Controls.Find("btnMinecraft", true).Single());
+			var add = dashboard.Controls.Find("btnAddServer", true).Single();
+			Assert.Same(add.Parent, shortcut.Parent);
+			Assert.Equal(add.Top, shortcut.Top);
+			Assert.True(shortcut.Right < add.Left);
+			Assert.False(string.IsNullOrWhiteSpace(shortcut.AccessibleName));
+		}
+		finally { LicenseManager.CurrentContext = previous; }
+	});
+
+	[Fact]
+	public void LegacyBedrockProfileKeepsItsEditionWhenEdited() => WorkflowUiTest.Run(() =>
+	{
+		_server.Game = "Minecraft Bedrock";
+		_server.MinecraftEdition = "Java";
+		using var editor = new MinecraftServerSetup(_server, automation: false);
+		var general = Descendants(editor).OfType<MinecraftVersionPicker>().Single();
+		Assert.True(general.IsMinecraftBedrockSelected);
+		Assert.True(general.HasMinecraftLoaderSelection);
+	});
+
 	[Theory]
+	[InlineData("Fabric", "AddOn")]
 	[InlineData("NeoForge", "AddOn")]
 	[InlineData("Paper", "AddOn")]
 	[InlineData("Vanilla", "Data")]
 	[InlineData("Bedrock", "Bedrock")]
 	public void DashboardAddOnMenuOpensTheAppropriateLibraryDirectly(string runtime, string category) => WorkflowUiTest.Run(() =>
 	{
+		_server.ServerName = "Pine Valley";
 		if (runtime == "Bedrock") _server.MinecraftEdition = runtime;
 		else _server.MinecraftLoader = runtime;
 		using var form = SynixApp.UI.Dashboard.MainGUI.CreateAddOnManager(_server);
-		Assert.IsType<MinecraftControlCenter>(form);
+		Assert.IsType<MinecraftControlPanel>(form);
 		form.StartPosition = FormStartPosition.Manual;
 		form.Location = new Point(-20000, -20000);
 		form.Show();
-		WorkflowUiTest.WaitUntil(() => !form.UseWaitCursor);
+		Application.DoEvents();
+		var workspace = Descendants(form).OfType<MinecraftControlCenter>().Single();
+		WorkflowUiTest.WaitUntil(() => !workspace.IsWorking);
+		if (runtime == "Fabric") Capture(form, "minecraft-content-panel.png");
 		var tabs = Assert.IsAssignableFrom<TabControl>(form.Controls.Find("minecraftWorkspaceTabs", true).Single());
 		Assert.Equal("Mods", tabs.SelectedTab?.Name);
 		Assert.True(form.Controls.Find("minecraftCategory" + category, true).Single().Visible);
@@ -142,12 +165,350 @@ public sealed class MinecraftWorkspaceUiTests : IDisposable
 	[Fact]
 	public void BedrockChoiceOpensBedrockSetupWithoutAJavaLoader() => WorkflowUiTest.Run(() =>
 	{
-		using var setup = new SynixApp.UI.ServerSetup.ServerSettingsGUI();
-		setup.BeginMinecraftSetup("Bedrock");
-		var page = Descendants(setup).OfType<SynixApp.UI.ServerSetup.ServerSettingsGeneralPage>().Single();
+		using var panel = new MinecraftControlPanel(createNew: true)
+			{ StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000) };
+		panel.Show();
+		Application.DoEvents();
+		Assert.Single(panel.Controls.Find("synixWindowContent", true));
+		var import = panel.Controls.Find("minecraftImportServer", true).Single();
+		Assert.True(import.Visible && import.Bottom <= import.Parent!.ClientSize.Height);
+		Capture(panel, "minecraft-create.png");
+		((Button)panel.Controls.Find("pickBedrock", true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => Descendants(panel).OfType<MinecraftServerSetup>().Any());
+		Application.DoEvents();
+		var setup = Descendants(panel).OfType<MinecraftServerSetup>().Single();
+		Assert.False(setup.TopLevel);
+		Assert.DoesNotContain(Descendants(panel), c => c.GetType().Namespace == typeof(ServerSettingsGUI).Namespace);
+		var page = Descendants(setup).OfType<MinecraftVersionPicker>().Single();
 		Assert.True(page.IsMinecraftBedrockSelected);
+		Assert.Empty(setup.Controls.Find("cmbGame", true));
+		Assert.Empty(setup.Controls.Find("cmbMinecraftLoaderVersion", true));
+		Assert.Empty(setup.Controls.Find("numRam", true));
+		Assert.Empty(setup.Controls.Find("txtRconPassword", true));
+		Assert.True(page.cmbGameVersion.Visible);
 		Assert.True(page.HasMinecraftLoaderSelection);
 		Assert.Equal("Official", page.MinecraftLoaderVersion);
+		var port = (ModernSettingsNumericUpDown)setup.Controls.Find("numPort", true).Single();
+		var ipv6 = (ModernSettingsNumericUpDown)setup.Controls.Find("numQueryPort", true).Single();
+		Assert.Equal(ExistingServerImport.FindAvailablePort(19132, ServerRegistry.Servers), port.Value);
+		Assert.NotEqual(port.Value, ipv6.Value);
+		Assert.False(panel.Controls.Find("minecraftImportServer", true).Single().Enabled);
+		Assert.Equal("Bedrock level", setup.Controls.Find("minecraftWorld", true).Single().Text);
+		setup.Controls.Find("txtName", true).Single().Text = "Pine Valley";
+		Capture(panel, "minecraft-bedrock-setup.png");
+		((Button)setup.Controls.Find("btnSave", true).Single()).PerformClick();
+		Assert.True(port.Visible);
+		Capture(panel, "minecraft-bedrock-world.png");
+		((Button)setup.Controls.Find("minecraftStepAutomation", true).Single()).PerformClick();
+		Capture(panel, "minecraft-automation.png");
+		((Button)setup.Controls.Find("minecraftStepDiscord", true).Single()).PerformClick();
+		Capture(panel, "minecraft-discord.png");
+		setup.Controls.Find("txtInstallPath", true).Single().Text = Path.Combine(_root, "bedrock");
+		var ports = ServerSetupTestPorts.FindAvailablePair();
+		((ModernSettingsNumericUpDown)setup.Controls.Find("numPort", true).Single()).Value = ports.Game;
+		((ModernSettingsNumericUpDown)setup.Controls.Find("numQueryPort", true).Single()).Value = ports.Query;
+		((Button)setup.Controls.Find("minecraftStepReview", true).Single()).PerformClick();
+		Application.DoEvents();
+		var submit = (Button)setup.Controls.Find("btnSave", true).Single();
+		Assert.True(submit.Enabled, setup.Controls.Find("lblFooterStatus", true).Single().Text);
+		Assert.Equal(MinecraftAddOnText.Get("InstallServer"), submit.Text);
+		Assert.True(setup.Controls.Find("minecraftReviewPage", true).Single().Visible);
+		Capture(panel, "minecraft-review.png");
+		((Button)panel.Controls.Find("btnCancel", true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => panel.Controls.Find("pickBedrock", true).Length == 1);
+		Assert.Null(setup.NewServer);
+		panel.Close();
+	});
+
+	[Fact]
+	public void JavaSetupRequiresCompatibleBuildAndEmptyFolderAndRollsBackFailedSave() => WorkflowUiTest.Run(() =>
+	{
+		int saves = 0;
+		using var editor = new MinecraftServerSetup("NeoForge")
+		{
+			StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000),
+			SaveRegistry = () => { saves++; return false; },
+			LoadVersions = picker =>
+			{
+				picker.cmbGameVersion.SelectedIndex = picker.cmbGameVersion.Items.Add("1.21.1");
+				picker.ApplyMinecraftBuilds("1.21.1", "NeoForge", new("1.21.1", "", "", 0, 21), ["21.1.269"], null);
+				return Task.CompletedTask;
+			}
+		};
+		editor.Show();
+		Application.DoEvents();
+		Control Field(string name) => editor.Controls.Find(name, true).Single();
+		void Review() => ((Button)Field("minecraftStepReview")).PerformClick();
+		var submit = (Button)Field("btnSave");
+		Field("txtName").Text = "Summit Valley";
+		Assert.False(submit.Enabled);
+		Review();
+		Assert.True(Field("minecraftServerPage").Visible);
+		((ComboBox)Field("cmbMinecraftLoaderVersion")).SelectedItem = "21.1.269";
+		Assert.True(submit.Enabled, Field("lblFooterStatus").Text);
+		Capture(editor, "minecraft-java-setup.png");
+		Field("txtInstallPath").Text = _server.InstallPath;
+		Review();
+		Assert.Equal(MinecraftAddOnText.Get("FolderOccupied"), Field("lblFooterStatus").Text);
+		Field("txtInstallPath").Text = Path.Combine(_root, "java");
+		var ports = ServerSetupTestPorts.FindAvailablePair();
+		((ModernSettingsNumericUpDown)Field("numPort")).Value = ports.Game;
+		((ModernSettingsNumericUpDown)Field("numQueryPort")).Value = ports.Game;
+		((CheckBox)Field("chkEnableRcon")).Checked = true;
+		((ModernSettingsNumericUpDown)Field("numRconPort")).Value = ports.Game;
+		Review();
+		Assert.True(Field("minecraftWorldPage").Visible);
+		Assert.Equal(MinecraftAddOnText.Get("SamePorts"), Field("lblFooterStatus").Text);
+		((ModernSettingsNumericUpDown)Field("numRconPort")).Value = ports.Query;
+		Assert.Equal(MinecraftAddOnText.Get("NeedPassword"), Field("lblFooterStatus").Text);
+		((CheckBox)Field("chkEnableRcon")).Checked = false;
+		Assert.Equal(MinecraftAddOnText.Get("SetupReady"), Field("lblFooterStatus").Text);
+		Capture(editor, "minecraft-java-world.png");
+		Review();
+		Assert.True(Field("minecraftReviewPage").Visible, Field("lblFooterStatus").Text);
+		Assert.Equal("NeoForge", Field("reviewSoftwareLabel").Text);
+		Assert.Equal("1.21.1", Field("reviewReleaseLabel").Text);
+		Assert.Equal("21.1.269", Field("reviewBuildLabel").Text);
+		Assert.Equal("21", Field("reviewJavaLabel").Text);
+		Capture(editor, "minecraft-java-review.png");
+		Assert.Equal(0, saves);
+		submit.PerformClick();
+		Assert.Equal(1, saves);
+		Assert.Null(editor.NewServer);
+		Assert.DoesNotContain(ServerRegistry.Servers, s => s.InstallPath == Field("txtInstallPath").Text);
+		Assert.False(Directory.Exists(Field("txtInstallPath").Text));
+		editor.Close();
+	});
+
+	[Fact]
+	public void InstallKeepsOneProfileAndShowsProgressUntilTheSelectedServerIsReady() => WorkflowUiTest.Run(() =>
+	{
+		var completion = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+		var installs = new List<GameServer>();
+		int writes = 0;
+		using var panel = new MinecraftControlPanel(createNew: true)
+		{
+			StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000),
+			InstallAsync = (server, report) =>
+			{
+				installs.Add(server);
+				report("Installing Bedrock");
+				return completion.Task;
+			}
+		};
+		panel.Show();
+		Application.DoEvents();
+		((Button)panel.Controls.Find("pickBedrock", true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => Descendants(panel).OfType<MinecraftServerSetup>().Any());
+		Application.DoEvents();
+		var setup = Descendants(panel).OfType<MinecraftServerSetup>().Single();
+		setup.SaveRegistry = () => { writes++; return true; };
+		try
+		{
+			var ports = ServerSetupTestPorts.FindAvailablePair();
+			((ModernSettingsNumericUpDown)setup.Controls.Find("numPort", true).Single()).Value = ports.Game;
+			((ModernSettingsNumericUpDown)setup.Controls.Find("numQueryPort", true).Single()).Value = ports.Query;
+			setup.Controls.Find("txtName", true).Single().Text = "Bedrock test";
+			setup.Controls.Find("txtInstallPath", true).Single().Text = Path.Combine(_root, "bedrock");
+			((Button)setup.Controls.Find("minecraftStepReview", true).Single()).PerformClick();
+			Assert.Equal(0, writes);
+			var submit = (Button)setup.Controls.Find("btnSave", true).Single();
+			Assert.True(submit.Enabled, setup.Controls.Find("lblFooterStatus", true).Single().Text);
+			submit.PerformClick();
+			WorkflowUiTest.WaitUntil(() => installs.Count > 0);
+			var saved = Assert.Single(installs);
+			Assert.Equal(1, writes);
+			Assert.Same(setup.NewServer, saved);
+			Assert.Contains(saved, ServerRegistry.Servers);
+			Assert.Equal("Bedrock", saved.MinecraftEdition);
+			Assert.Equal(ports.Game, saved.Port);
+			Assert.Equal("Installing Bedrock", panel.Controls.Find("minecraftInstallStatus", true).Single().Text);
+			panel.Close();
+			Assert.False(panel.IsDisposed);
+			completion.SetResult(true);
+			WorkflowUiTest.WaitUntil(() => Descendants(panel).OfType<MinecraftControlCenter>().Any());
+			Assert.Equal(saved.ServerName, panel.Controls.Find("minecraftServers", true).Single().Text);
+			Assert.Empty(panel.Controls.Find("minecraftInstallStatus", true));
+			Assert.Single(installs);
+			panel.Close();
+		}
+		finally
+		{
+			completion.TrySetResult(true);
+			if (setup.NewServer != null) ServerRegistry.Servers.Remove(setup.NewServer);
+		}
+	});
+
+	[Fact]
+	public void OtherGameSetupCannotCreateOrEditMinecraft() => WorkflowUiTest.Run(() =>
+	{
+		using var setup = new ServerSettingsGUI();
+		var page = Descendants(setup).OfType<ServerSettingsGeneralPage>().Single();
+		Assert.DoesNotContain(page.cmbGame.Items.Cast<string>(), GameDatabase.IsMinecraft);
+		Assert.Contains("Valheim", page.cmbGame.Items.Cast<string>());
+		Assert.Throws<ArgumentException>(() => new ServerSettingsGUI(_server));
+		Assert.Throws<ArgumentException>(() => new MinecraftControlPanel(new GameServer { Game = "Valheim" }));
+	});
+
+	[Fact]
+	public void MinecraftPanelShowsOnlyMinecraftServersAndCanReturnFromNewServer() => WorkflowUiTest.Run(() =>
+	{
+		var other = new GameServer { Game = "Valheim", ServerName = "Other game" };
+		_server.ServerName = "Pine Valley";
+		var second = new GameServer { Game = "Minecraft", ServerName = "Second Minecraft server",
+			Status = "Stopped", InstallPath = Directory.CreateDirectory(Path.Combine(_root, "another")).FullName };
+		ServerRegistry.Servers.Add(other);
+		ServerRegistry.Servers.Add(second);
+		try
+		{
+			using var panel = new MinecraftControlPanel(_server)
+				{ StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000) };
+			panel.Show();
+			var selector = (ComboBox)panel.Controls.Find("minecraftServers", true).Single();
+			var create = (Button)panel.Controls.Find("minecraftNewServer", true).Single();
+			WorkflowUiTest.WaitUntil(() => create.Enabled);
+			Assert.Equal(_server.ServerName, selector.Text);
+			Assert.Contains(second.ServerName, selector.Items.Cast<object>().Select(i => i.ToString()));
+			Assert.DoesNotContain(other.ServerName, selector.Items.Cast<object>().Select(i => i.ToString()));
+			Assert.Single(panel.Controls.Find("synixWindowContent", true));
+			Assert.True(create.Bottom <= create.Parent!.ClientSize.Height);
+			Capture(panel, "minecraft-servers.png");
+			selector.SelectedIndex = selector.FindStringExact(second.ServerName);
+			WorkflowUiTest.Invoke(selector, "OnSelectionChangeCommitted", EventArgs.Empty);
+			Application.DoEvents();
+			Assert.Equal(second.ServerName, panel.Controls.Find("minecraftServerTitle", true).Single().Text);
+			create.PerformClick();
+			Application.DoEvents();
+			Assert.True(panel.Controls.Find("pickNeoForge", true).Single().Visible);
+			((Button)panel.Controls.Find("cancelMinecraftChoice", true).Single()).PerformClick();
+			WorkflowUiTest.WaitUntil(() => selector.Visible && create.Enabled);
+			Assert.Equal(second.ServerName, selector.Text);
+			panel.Close();
+		}
+		finally
+		{
+			ServerRegistry.Servers.Remove(second);
+			ServerRegistry.Servers.Remove(other);
+		}
+	});
+
+	[Theory]
+	[InlineData(false)]
+	[InlineData(true)]
+	public void MinecraftImportsAreSeparatedEvenForMixedFolders(bool minecraftOnly) => WorkflowUiTest.Run(() =>
+	{
+		var game = GameDatabase.GetGame("Valheim")!;
+		foreach (var file in new[] { "Start.bat", "bedrock_server.exe", game.ExeName })
+			File.WriteAllText(Path.Combine(_server.InstallPath, file), "fixture");
+		using Form import = minecraftOnly ? new MinecraftImportPage() : new SynixApp.UI.Onboarding.ExistingServerImportWizard();
+		import.Controls.Find("importServerFolder", true).Single().Text = _server.InstallPath;
+		var games = (ComboBox)import.Controls.Find("importDetectedGame", true).Single();
+		string[] choices = games.Items.Cast<string>().ToArray();
+		if (minecraftOnly)
+		{
+			Assert.Equal(2, choices.Length);
+			Assert.Contains("Minecraft Java", choices);
+			Assert.Contains("Minecraft Bedrock", choices);
+		}
+		else
+		{
+			Assert.Contains("Valheim", choices);
+			Assert.DoesNotContain(choices, name => name.StartsWith("Minecraft", StringComparison.OrdinalIgnoreCase));
+		}
+	});
+
+	[Fact]
+	public void ImportFromMinecraftPanelReturnsToPickerWithoutGenericSetup() => WorkflowUiTest.Run(() =>
+	{
+		using var panel = new MinecraftControlPanel(createNew: true)
+			{ StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000) };
+		panel.Show();
+		((Button)panel.Controls.Find("minecraftImportServer", true).Single()).PerformClick();
+		Assert.Single(Descendants(panel).OfType<MinecraftImportPage>());
+		Assert.Empty(Descendants(panel).OfType<SynixApp.UI.Onboarding.ExistingServerImportWizard>());
+		((Button)panel.Controls.Find("btnCancel", true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => panel.Controls.Find("pickBedrock", true).Length == 1);
+		panel.Close();
+	});
+
+	[Theory]
+	[InlineData("Start.bat", "Java", "query.port", 25565, 25565)]
+	[InlineData("bedrock_server.exe", "Bedrock", "server-portv6", 19142, 19143)]
+	public void MinecraftImportReadsPortsAndWorldWithoutChangingFiles(string executable, string edition,
+		string secondary, int first, int second) => WorkflowUiTest.Run(() =>
+	{
+		File.WriteAllText(Path.Combine(_server.InstallPath, executable), "fixture");
+		string properties = Path.Combine(_server.InstallPath, "server.properties");
+		string contents = $"level-name=Valley\nserver-port={first}\n{secondary}={second}\nmax-players=23\n";
+		File.WriteAllText(properties, contents);
+		GameServer? profile = null;
+		using var import = new MinecraftImportPage
+		{
+			StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000), ClientSize = new Size(1120, 660),
+			Register = server => { profile = server; return Task.CompletedTask; }
+		};
+		import.Show();
+		import.Controls.Find("importServerFolder", true).Single().Text = _server.InstallPath;
+		Assert.Equal(first, ((ModernSettingsNumericUpDown)import.Controls.Find("importGamePort", true).Single()).Value);
+		Assert.Equal(second, ((ModernSettingsNumericUpDown)import.Controls.Find("importOtherPort", true).Single()).Value);
+		Assert.False(import.Controls.Find("importOtherPort", true).Single().Enabled);
+		Capture(import, "minecraft-import-" + edition + ".png");
+		((Button)import.Controls.Find("minecraftConfirmImport", true).Single()).PerformClick();
+		Assert.NotNull(profile);
+		Assert.Equal(edition, profile.MinecraftEdition);
+		Assert.Equal("Valley", profile.WorldName);
+		Assert.Equal(23, profile.MaxPlayers);
+		Assert.Equal(first, profile.Port);
+		Assert.Equal(second, profile.QueryPort);
+		Assert.True(profile.PreserveImportedConfiguration);
+		Assert.Equal(contents, File.ReadAllText(properties));
+	});
+
+	[Theory]
+	[InlineData("Overview", "Setup", "minecraftServerPage")]
+	[InlineData("Settings", "Setup", "minecraftServerPage")]
+	[InlineData("Schedules", "EditSchedule", "minecraftAutomationPage")]
+	public void ExistingServerEditsStayInMinecraftAndReturnToTheSamePage(string page, string action, string section) => WorkflowUiTest.Run(() =>
+	{
+		_server.InstallPath = Directory.CreateDirectory(Path.Combine(_root, "bedrock")).FullName;
+		_server.MinecraftEdition = "Bedrock";
+		_server.GameVersion = "latest";
+		using var panel = new MinecraftControlPanel(_server)
+			{ StartPosition = FormStartPosition.Manual, Location = new Point(-20000, -20000) };
+		panel.Show();
+		Application.DoEvents();
+		var create = (Button)panel.Controls.Find("minecraftNewServer", true).Single();
+		WorkflowUiTest.WaitUntil(() => create.Enabled);
+		((Button)panel.Controls.Find("minecraftNav" + page, true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => create.Enabled);
+		var setupButton = (Button)panel.Controls.Find("minecraft" + action, true).Single(c => c.Visible);
+		Assert.Equal(page, Descendants(panel).OfType<MinecraftControlCenter>().Single().CurrentPage);
+		Assert.True(setupButton.Enabled && setupButton.CanSelect);
+		setupButton.PerformClick();
+		Application.DoEvents();
+		Capture(panel, "minecraft-edit-" + page + ".png");
+		WorkflowUiTest.WaitUntil(() => panel.Controls.Find(section, true).Any(c => c.Visible));
+		Assert.Empty(Descendants(panel).OfType<ServerSettingsGUI>());
+		var editor = Descendants(panel).OfType<MinecraftServerSetup>().Single();
+		Assert.Equal(_server.ServerName, editor.Controls.Find("txtName", true).Single().Text);
+		((Button)editor.Controls.Find("btnCancel", true).Single()).PerformClick();
+		WorkflowUiTest.WaitUntil(() => create.Visible && create.Enabled);
+		Assert.Equal(page, Descendants(panel).OfType<MinecraftControlCenter>().Single().CurrentPage);
+		panel.Close();
+	});
+
+	[Fact]
+	public void EveryJavaChoicePreselectsItsOwnLoaderBeforeLoadingBuilds() => WorkflowUiTest.Run(() =>
+	{
+		foreach (string loader in MinecraftMetadataService.JavaLoaders)
+		{
+			using var editor = new MinecraftServerSetup(loader);
+			var general = Descendants(editor).OfType<MinecraftVersionPicker>().Single();
+			Assert.Equal("Java", general.MinecraftEdition);
+			Assert.Equal(loader, general.SelectedRuntime);
+			Assert.Empty(editor.Controls.Find("cmbGame", true));
+			if (loader != "Vanilla") Assert.False(general.HasMinecraftLoaderSelection);
+		}
 	});
 
 	[Fact]
@@ -159,9 +520,12 @@ public sealed class MinecraftWorkspaceUiTests : IDisposable
 		start.Show();
 		Application.DoEvents();
 		Capture(start, "minecraft-start.png");
-		Descendants(start).OfType<Button>().Single(b => b.Text == MinecraftAddOnText.Get("ChooseRuntime")).PerformClick();
-		Assert.Equal(SynixApp.UI.Onboarding.AddServerChoice.Minecraft, start.SelectedChoice);
+		Assert.DoesNotContain(Descendants(start), c => c.Text.Contains("Minecraft", StringComparison.OrdinalIgnoreCase));
+		Assert.Equal(3, Descendants(start).OfType<ModernSettingsCard>().Count());
+		Assert.DoesNotContain(GameDatabase.GeneralSetupGames, game => GameDatabase.IsMinecraft(game.Game));
+		Assert.Equal(GameDatabase.GetGameList().Count(game => !GameDatabase.IsMinecraft(game.Game)), GameDatabase.GeneralSetupGames.Count());
 		start.Close();
+
 		using var choose = new MinecraftRuntimeChoiceDialog();
 		choose.StartPosition = FormStartPosition.Manual;
 		choose.Location = new Point(-20000, -20000);

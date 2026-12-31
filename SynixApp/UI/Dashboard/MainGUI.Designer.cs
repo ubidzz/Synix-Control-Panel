@@ -56,6 +56,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			serversCard = new Synix_Control_Panel.SynixApp.Design.Controls.ModernSettingsCard();
 			lblServersTitle = new Label();
 			lblServersCount = new Label();
+			btnMinecraft = new Synix_Control_Panel.SynixApp.Design.Controls.ModernSettingsButton();
 			btnAddServer = new Synix_Control_Panel.SynixApp.Design.Controls.SynixButton();
 			searchPanel = new Panel();
 			lblSearchIcon = new Label();
@@ -546,6 +547,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			serversCard.BorderColor = Color.FromArgb(38, 52, 77);
 			serversCard.Controls.Add(lblServersTitle);
 			serversCard.Controls.Add(lblServersCount);
+			serversCard.Controls.Add(btnMinecraft);
 			serversCard.Controls.Add(btnAddServer);
 			serversCard.Controls.Add(searchPanel);
 			serversCard.Controls.Add(cmbStatusFilter);
@@ -600,6 +602,15 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			btnAddServer.UseMnemonic = false;
 			btnAddServer.UseVisualStyleBackColor = false;
 			btnAddServer.Click += btnAddServer_Click;
+			// btnMinecraft
+			btnMinecraft.AccessibleName = LocalizationManager.Get("MinecraftWorkspace.Title");
+			btnMinecraft.Font = btnAddServer.Font;
+			btnMinecraft.Location = new Point(682, 10);
+			btnMinecraft.Name = "btnMinecraft";
+			btnMinecraft.Size = new Size(132, 38);
+			btnMinecraft.TabIndex = 1;
+			btnMinecraft.Text = "Minecraft";
+			btnMinecraft.Click += btnMinecraft_Click;
 			// 
 			// searchPanel
 			// 
@@ -1305,6 +1316,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 		private SynixApp.Design.Controls.ModernSettingsCard serversCard;
 		private Label lblServersTitle;
 		private Label lblServersCount;
+		private SynixApp.Design.Controls.ModernSettingsButton btnMinecraft;
 		private SynixApp.Design.Controls.SynixButton btnAddServer;
 		private Panel searchPanel;
 		private Label lblSearchIcon;

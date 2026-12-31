@@ -38,7 +38,7 @@ namespace Synix_Control_Panel.SynixApp.UI.GameDefinitions
 			BackColor = SettingsPalette.Window;
 			ForeColor = SettingsPalette.PrimaryText;
 			Font = new Font("Segoe UI", 9.5F);
-			_allRows = GameDatabase.GetGameList().Select(CreateRow).ToArray();
+			_allRows = GameDatabase.GeneralSetupGames.Select(CreateRow).ToArray();
 
 			Controls.Add(new Label
 			{

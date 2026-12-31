@@ -95,7 +95,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 		public void ConfigureForGame(
 			GameInfo? gameData,
-			bool isMinecraftBedrock,
 			bool editMode)
 		{
 			_gameData = gameData;
@@ -107,13 +106,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			GameManagementCapability capabilities = gameData == null
 				? GameManagementCapability.None
 				: GameFix.GetManagementCapabilities(gameData);
-			if (isMinecraftBedrock)
-			{
-				capabilities =
-					GameManagementCapability.Port |
-					GameManagementCapability.QueryPort;
-			}
-
 			bool Supports(GameManagementCapability capability) =>
 				(capabilities & capability) != 0;
 			numPort.Tag = Supports(GameManagementCapability.Port);
@@ -121,13 +113,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			numAppPort.Tag = Supports(GameManagementCapability.AppPort);
 			if (HasLinkedPorts) SetLinkedPorts(GamePort);
 			chkEnableRcon.Tag = Supports(GameManagementCapability.Rcon);
-			LocalizationManager.BindText(
-				QueryPortLabel,
-				isMinecraftBedrock
-					? "ServerSetup.Port.Ipv6"
-					: "ServerSetup.Port.Query");
-			if (isMinecraftBedrock)
-				chkEnableRcon.Checked = false;
+			LocalizationManager.BindText(QueryPortLabel, "ServerSetup.Port.Query");
 		}
 
 		public void ApplyAvailability(bool hasGame)
@@ -185,43 +171,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 						numAppPort.Minimum,
 						numAppPort.Maximum);
 				}
-			}
-			finally
-			{
-				_isLoading = false;
-			}
-		}
-
-		public void ApplyMinecraftEditionDefaults(bool bedrock)
-		{
-			LocalizationManager.BindText(
-				QueryPortLabel,
-				bedrock
-					? "ServerSetup.Port.Ipv6"
-					: "ServerSetup.Port.Query");
-			if (_editMode)
-				return;
-
-			int preferredPort = bedrock
-				? MinecraftControlProfile.BedrockDefaultPort
-				: 25565;
-			int preferredSecondaryPort = bedrock
-				? MinecraftControlProfile.BedrockDefaultIpv6Port
-				: 25565;
-			int gamePort = ExistingServerImport.FindAvailablePort(
-				preferredPort,
-				ServerRegistry.Servers);
-			int secondaryPort = ExistingServerImport.FindAvailablePort(
-				preferredSecondaryPort,
-				ServerRegistry.Servers.Concat([new GameServer { Port = gamePort }]));
-			_isLoading = true;
-			try
-			{
-				numPort.Value = Math.Clamp(gamePort, numPort.Minimum, numPort.Maximum);
-				numQueryPort.Value = Math.Clamp(
-					secondaryPort,
-					numQueryPort.Minimum,
-					numQueryPort.Maximum);
 			}
 			finally
 			{

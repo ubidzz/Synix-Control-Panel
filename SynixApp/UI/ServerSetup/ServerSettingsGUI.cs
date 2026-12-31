@@ -21,7 +21,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		private bool isPrivacyLoading = false;
 		private bool _isEditMode = false;
 		private GameServer? _existingServer = null;
-		private System.Windows.Forms.Timer? debounceTimer;
+		protected System.Windows.Forms.Timer? debounceTimer;
 		private System.Windows.Forms.Timer? _navigationAttentionTimer;
 		private float _navigationAttentionPhase;
 		private bool _PrivacyMode = false;
@@ -58,6 +58,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 		public ServerSettingsGUI(GameServer? server = null)
 		{
+			if (server != null && GameDatabase.IsMinecraft(server.Game))
+				throw new ArgumentException(nameof(server));
 			InitializeComponent();
 			isPrivacyLoading = true;
 			_existingServer = server;
@@ -95,27 +97,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			isPrivacyLoading = false;
 			PrivacyMode();
 			SyncGatekeeper();
-
-			if (_isEditMode && _existingServer != null)
-			{
-				Shown += async (_, _) =>
-					await pnlPageGeneral.InitializeExistingMinecraftSelectionAsync();
-			}
 		}
-
-		private string? _initialMinecraftRuntime;
-
-		internal void BeginMinecraftSetup(string runtime)
-		{
-			if (_isEditMode || pnlPageGeneral.HasSelectedGame) return;
-			bool bedrock = runtime == MinecraftControlProfile.BedrockEdition;
-			_initialMinecraftRuntime = bedrock ? null : MinecraftMetadataService.RequireLoader(runtime);
-			pnlPageGeneral.cmbMinecraftEdition.SelectedItem = bedrock
-				? MinecraftControlProfile.BedrockEdition : MinecraftControlProfile.JavaEdition;
-			pnlPageGeneral.cmbGame.SelectedItem = "Minecraft";
-		}
-
-		internal void OpenAutomationPage() => btnNavAutomation_Click(this, EventArgs.Empty);
 
 		private void ConfigureModernShell()
 		{
@@ -251,7 +233,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 			pnlPageGeneral.SettingsChanged += PageSettingsChanged;
 			pnlPageGeneral.GameSelectionChanged += cmbGame_SelectedIndexChanged;
-			pnlPageGeneral.MinecraftEditionChanged += MinecraftEditionChanged;
 			pnlPageSecurity.SettingsChanged += PageSettingsChanged;
 			pnlPageWorld.SettingsChanged += PageSettingsChanged;
 			pnlPageNetwork.SettingsChanged += PageSettingsChanged;
@@ -262,7 +243,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 		private void PageSettingsChanged(object? sender, EventArgs eventArgs)
 		{
-			if (isPrivacyLoading || debounceTimer == null)
+			if (IsDisposed || Disposing || isPrivacyLoading || debounceTimer == null)
 				return;
 			_setupReviewed = false;
 			_requirementsReady = false;
@@ -271,13 +252,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			debounceTimer.Start();
 			_validationMessage = LocalizationManager.Get("ServerSetup.Validation.Checking");
 			UpdateModernStatus();
-		}
-
-		private void MinecraftEditionChanged(object? sender, EventArgs eventArgs)
-		{
-			pnlPageNetwork.ApplyMinecraftEditionDefaults(
-				pnlPageGeneral.IsMinecraftBedrockSelected);
-			ToggleGameSpecificFields(GameDatabase.GetGame("Minecraft"));
 		}
 
 		private void InitializeGuidanceControls()
@@ -407,7 +381,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				_showingReview);
 		}
 
-		private void NavigateSetupStep(int step)
+		protected void NavigateSetupStep(int step)
 		{
 			if (step is < 0 or > 3)
 				return;
@@ -460,7 +434,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				target.Select();
 		}
 
-		private void RefreshSetupReview()
+		protected void RefreshSetupReview()
 		{
 			GameInfo? definition = GameDatabase.GetGame(pnlPageGeneral.SelectedGame);
 			GameManagementCapability capabilities = GameFix.GetManagementCapabilities(definition);
@@ -479,14 +453,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				Add("VerificationStep.Install", $"SteamCMD {bundled.AppId} · {bundled.DownloadContents}");
 				Add("VerificationStep.Start", bundled.ServerCommand);
 			}
-			Add("ServerSetup.Review.Version", pnlPageGeneral.GameVersionForInstall);
-			if (pnlPageGeneral.IsMinecraftSelected)
-			{
-				Add("ServerSetup.Review.Edition", pnlPageGeneral.MinecraftEdition);
-				if (!pnlPageGeneral.IsMinecraftBedrockSelected)
-					Add("ServerSetup.Runtime.Loader", $"{pnlPageGeneral.MinecraftLoader} {pnlPageGeneral.MinecraftLoaderVersion}".Trim());
-			}
-			else if (definition?.SupportedServerFrameworks.Count > 0)
+			Add("ServerSetup.Review.Version", pnlPageGeneral.GameVersion);
+			if (definition?.SupportedServerFrameworks.Count > 0)
 				Add("ServerSetup.Runtime.Loader", pnlPageGeneral.SelectedRuntime);
 			if (capabilities.HasFlag(GameManagementCapability.MaxPlayers))
 				Add("ServerSetup.MaxPlayers.Label", pnlPageGeneral.MaximumPlayers.ToString());
@@ -499,7 +467,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			if (pnlPageNetwork.GamePortEnabled)
 				Add("ServerSetup.Port.Game", pnlPageNetwork.GamePort.ToString());
 			if (pnlPageNetwork.QueryPortEnabled)
-				Add(pnlPageGeneral.IsMinecraftBedrockSelected ? "ServerSetup.Port.Ipv6" : "ServerSetup.Port.Query", pnlPageNetwork.QueryPort.ToString());
+				Add("ServerSetup.Port.Query", pnlPageNetwork.QueryPort.ToString());
 			if (pnlPageNetwork.RconEnabled)
 				Add("ServerSetup.Port.Rcon", pnlPageNetwork.RconPort.ToString());
 			if (pnlPageNetwork.AppPortEnabled)
@@ -525,9 +493,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					? LocalizationManager.Get("ServerSetup.Validation.Waiting")
 					: _validationMessage.Trim();
 
-			lblSidebarStatus.Text = LocalizationManager.Get(ready
-				? "ServerSetup.Status.Ready"
-				: needsReview ? "ServerSetup.Status.ReviewRequired" : "ServerSetup.Status.ActionRequired");
+			lblSidebarStatus.Text = LocalizationManager.Get(ready ? "ServerSetup.Status.Ready"
+					: needsReview ? "ServerSetup.Status.ReviewRequired" : "ServerSetup.Status.ActionRequired");
 			lblSidebarStatus.ForeColor = ready
 				? SettingsPalette.Accent
 				: SettingsPalette.Warning;
@@ -619,7 +586,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		{
 			base.OnHandleCreated(eventArgs);
 
-			if (LicenseManager.UsageMode == LicenseUsageMode.Designtime ||
+			if (!TopLevel || LicenseManager.UsageMode == LicenseUsageMode.Designtime ||
 				DesignMode ||
 				Site?.DesignMode == true)
 			{
@@ -741,8 +708,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				GameInfo? selectedDefinition = hasGame
 					? GameDatabase.GetGame(selectedGame)
 					: null;
-				bool isMinecraft = pnlPageGeneral.IsMinecraftSelected;
-				bool isMinecraftBedrock = pnlPageGeneral.IsMinecraftBedrockSelected;
 
 				pnlPageGeneral.ApplyAvailability(hasGame);
 				pnlPageSecurity.ApplyAvailability(hasGame);
@@ -781,12 +746,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					server != _existingServer &&
 					server.Game.Equals(selectedGame, StringComparison.OrdinalIgnoreCase) &&
 					server.ServerName.Equals(currentName, StringComparison.OrdinalIgnoreCase));
-				bool minecraftVersionNeedsAttention = isMinecraft &&
-					(string.IsNullOrWhiteSpace(pnlPageGeneral.GameVersion) ||
-					 (!isMinecraftBedrock &&
-					  !string.IsNullOrWhiteSpace(pnlPageGeneral.MinecraftMetadataError)));
-				bool minecraftLoaderNeedsAttention = isMinecraft &&
-					!pnlPageGeneral.HasMinecraftLoaderSelection;
 				bool scheduleNeedsAttention = isBaseReady &&
 					!pnlPageAutomation.HasValidSchedule;
 				bool extraArgumentsValid =
@@ -801,9 +760,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 				UpdateNavigationAttention(
 					general: !isBaseReady ||
-						(isMinecraft && !isMinecraftBedrock && pnlPageGeneral.IsLoadingMinecraftMetadata) ||
-						minecraftVersionNeedsAttention ||
-						minecraftLoaderNeedsAttention ||
 						missingRequirement != null ||
 						isNameTaken,
 					security: isBaseReady &&
@@ -826,36 +782,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 							: !hasName
 								? "ServerSetup.Validation.ServerNameRequired"
 								: "ServerSetup.Validation.GameRequired");
-					_requirementsReady = false;
-				}
-				else if (isMinecraft &&
-					!isMinecraftBedrock &&
-					pnlPageGeneral.IsLoadingMinecraftMetadata)
-				{
-					_validationMessage = LocalizationManager.Get(
-						"ServerSetup.Validation.MinecraftLoading");
-					_requirementsReady = false;
-				}
-				else if (isMinecraft &&
-					!isMinecraftBedrock &&
-					!string.IsNullOrWhiteSpace(pnlPageGeneral.MinecraftMetadataError))
-				{
-					_validationMessage = LocalizationManager.Get(
-						"ServerSetup.Validation.MinecraftDetail",
-						pnlPageGeneral.MinecraftMetadataError);
-					_requirementsReady = false;
-				}
-				else if (isMinecraft &&
-					string.IsNullOrWhiteSpace(pnlPageGeneral.GameVersion))
-				{
-					_validationMessage = LocalizationManager.Get(
-						"ServerSetup.Validation.MinecraftVersionRequired");
-					_requirementsReady = false;
-				}
-				else if (minecraftLoaderNeedsAttention)
-				{
-					_validationMessage = LocalizationManager.Get(
-						"ServerSetup.Validation.MinecraftLoaderRequired");
 					_requirementsReady = false;
 				}
 				else if (pnlPageSecurity.RequiredAdminPasswordMissing)
@@ -977,15 +903,10 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 		private void ToggleGameSpecificFields(GameInfo? gameData)
 		{
-			bool isMinecraftBedrock =
-				pnlPageGeneral.IsMinecraftBedrockSelected;
 			pnlPageGeneral.ConfigureForGame(gameData);
 			pnlPageSecurity.ConfigureForGame(gameData);
-			pnlPageWorld.ConfigureForGame(gameData, isMinecraftBedrock);
-			pnlPageNetwork.ConfigureForGame(
-				gameData,
-				isMinecraftBedrock,
-				_isEditMode);
+			pnlPageWorld.ConfigureForGame(gameData);
+			pnlPageNetwork.ConfigureForGame(gameData, _isEditMode);
 
 			ApplyExperienceMode();
 			SyncGatekeeper();
@@ -1048,7 +969,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				"ServerSetup.Page.Discord.Description");
 		}
 
-		private void btnSave_Click(object sender, EventArgs e)
+		protected void btnSave_Click(object sender, EventArgs e)
 		{
 			if (!_isEditMode)
 				pnlPageWorld.EnsureRandomSeedForNewServer();
@@ -1071,6 +992,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 
 			string newName = pnlPageGeneral.ServerName;
 			string selectedGame = pnlPageGeneral.SelectedGame;
+			if (GameDatabase.IsMinecraft(selectedGame))
+				return;
 			if (!Core.Instance.ValidateNameAndReport(
 				newName,
 				selectedGame,
@@ -1147,9 +1070,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				worldName = SevenDaysToDieConfiguration.NormalizeWorldName(worldName);
 				worldSize = SevenDaysToDieConfiguration.NormalizeWorldSize(worldSize);
 			}
-			bool isMinecraft = pnlPageGeneral.IsMinecraftSelected;
-			bool isMinecraftBedrock =
-				pnlPageGeneral.IsMinecraftBedrockSelected;
 			bool supportsServerFramework =
 				masterData?.SupportedServerFrameworks.Count > 0;
 			string steamAccountName = masterData?.RequiresSteamLogin == true
@@ -1183,39 +1103,19 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				InviteCode = pnlPageSecurity.InviteCode,
 				MaxPlayers = pnlPageGeneral.MaximumPlayers,
 				WorldName = worldName,
-				GameMode = isMinecraft
-					? MinecraftControlProfile.NormalizeGameMode(
-						pnlPageGeneral.GameMode)
-					: pnlPageGeneral.GameMode,
+				GameMode = pnlPageGeneral.GameMode,
 				CrossplayEnabled = pnlPageGeneral.CrossplayEnabled,
 				WorldSeed = pnlPageWorld.WorldSeed,
 				WorldSize = worldSize,
 				ExtraArgs = pnlPageInstall.ExtraArguments,
 				IsDefaultPath = pnlPageInstall.UseDefaultPath,
 				UpdateOnStart = pnlPageAutomation.UpdateOnStart,
-				EnableRcon = !isMinecraftBedrock && pnlPageNetwork.RconEnabled,
-				RconPassword = isMinecraftBedrock
-					? string.Empty
-					: pnlPageNetwork.RconPassword,
+				EnableRcon = pnlPageNetwork.RconEnabled,
+				RconPassword = pnlPageNetwork.RconPassword,
 				InstallPath = pnlPageInstall.InstallPath.Trim(),
 				MaxRam = pnlPageGeneral.MaximumRam,
-				GameVersion = pnlPageGeneral.GameVersionForInstall,
-				MinecraftEdition = isMinecraft
-					? pnlPageGeneral.MinecraftEdition
-					: MinecraftControlProfile.JavaEdition,
-				MinecraftLoader = isMinecraft && !isMinecraftBedrock
-					? pnlPageGeneral.MinecraftLoader
-					: MinecraftMetadataService.VanillaLoader,
-				MinecraftLoaderVersion = isMinecraft && !isMinecraftBedrock
-					? pnlPageGeneral.MinecraftLoaderVersion
-					: "Official",
-				EnableMinecraftManagementProtocol =
-					isMinecraft &&
-					!isMinecraftBedrock &&
-					(_existingServer?.EnableMinecraftManagementProtocol ?? true),
-				MinecraftManagementPort = isMinecraft && !isMinecraftBedrock
-					? _existingServer?.MinecraftManagementPort ?? 0
-					: 0,
+				GameVersion = pnlPageGeneral.GameVersion,
+				EnableMinecraftManagementProtocol = false,
 				ServerFramework = supportsServerFramework
 					? pnlPageGeneral.SelectedRuntime
 					: "Vanilla",
@@ -1226,12 +1126,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 						StringComparison.OrdinalIgnoreCase)
 						? _existingServer?.ServerFrameworkVersion ?? "Official"
 						: "Official",
-				RequiredJavaVersion = isMinecraft && !isMinecraftBedrock
-					? pnlPageGeneral.ResolvedMinecraftJavaVersion
-					: 0,
-				MinecraftAdvertisedName = _existingServer?.MinecraftAdvertisedName,
-				MinecraftQueryEnabled = _existingServer?.MinecraftQueryEnabled ?? true,
-				MinecraftManagementTlsEnabled = _existingServer?.MinecraftManagementTlsEnabled ?? false,
 				IsScheduledRestartEnabled =
 					pnlPageAutomation.ScheduleEnabled,
 				RestartTime = pnlPageAutomation.SelectedTime,
@@ -1264,10 +1158,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				BackupOnStart = pnlPageAutomation.BackupOnStart
 			};
 
-			if (MinecraftControlProfile.IsJava(NewServer))
-				MinecraftControlProfile.EnsureDefaults(
-					NewServer,
-					ServerRegistry.Servers);
 			if (!IsGameServerConfigSafe(NewServer))
 			{
 				LocalizedMessageBox.Show(
@@ -1299,29 +1189,21 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				if (_isEditMode && _existingServer != null)
 				{
 					GameServer? existing = ServerRegistry.Servers.FirstOrDefault(
-						server => server.ServerName == _existingServer.ServerName);
-					if (existing != null)
-					{
-						NewServer.IsFirstBoot = false;
-						int index = ServerRegistry.Servers.IndexOf(existing);
-						replacedServer = existing;
-						replacementIndex = index;
-						ServerRegistry.Servers[index] = NewServer;
-					}
+						server => ReferenceEquals(server, _existingServer));
+					if (existing == null)
+						throw new IOException(LocalizationManager.Get("Configuration.Sync.SaveEntry"));
+					NewServer.IsFirstBoot = false;
+					int index = ServerRegistry.Servers.IndexOf(existing);
+					replacedServer = existing;
+					replacementIndex = index;
+					ServerRegistry.Servers[index] = NewServer;
 				}
 				else
 				{
 					ServerRegistry.Servers.Add(NewServer);
 				}
 
-				// The install flow fetches the icon on a worker after the runtime is ready.
-				// An uncached icon must never hold up saving a Minecraft server.
-				if (isMinecraft)
-				{
-					if ((ServerIconCache.Icons.GetValueOrDefault(NewServer.Game) ?? _existingServer?.DisplayIcon) is Image icon)
-						NewServer.DisplayIcon = icon;
-				}
-				else if (masterData != null)
+				if (masterData != null)
 				{
 					string fullExecutablePath =
 						GameLaunchCommandBuilder.ResolveExecutablePath(
@@ -1362,17 +1244,15 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 						ServerRegistry.Servers[replacementIndex] = replacedServer;
 					else ServerRegistry.Servers.Remove(NewServer);
 				}
-					PlainEnglishErrorDialog.ShowError(
-						this,
-						LocalizationManager.Get(
-							"ServerSetup.ErrorAction.SaveSettings"),
+				PlainEnglishErrorDialog.ShowError(
+					this,
+					LocalizationManager.Get(
+						"ServerSetup.ErrorAction.SaveSettings"),
 					exception.ToString());
 			}
 		}
 
-		private async void cmbGame_SelectedIndexChanged(
-			object? sender,
-			EventArgs eventArgs)
+		private void cmbGame_SelectedIndexChanged(object? sender, EventArgs eventArgs)
 		{
 			if (isPrivacyLoading)
 				return;
@@ -1397,17 +1277,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 					pnlPageGeneral.PopulateGameModes(
 						gameData,
 						gameData.GameModes?.FirstOrDefault() ?? "PVE");
-					await pnlPageGeneral.PopulateVersionsAsync(
-						gameData,
-						_existingServer?.GameVersion ?? "latest");
-					if (pnlPageGeneral.IsMinecraftSelected)
-					{
-						await pnlPageGeneral.RefreshMinecraftRuntimeAsync(
-							_existingServer?.MinecraftLoader ?? _initialMinecraftRuntime ?? MinecraftMetadataService.VanillaLoader,
-							_existingServer?.MinecraftLoaderVersion, chooseRecommendedBuild: _initialMinecraftRuntime != null,
-							suggestInitialRelease: _initialMinecraftRuntime != null);
-						_initialMinecraftRuntime = null;
-					}
+					pnlPageGeneral.PopulateVersions(_existingServer?.GameVersion ?? "latest");
 				}
 			}
 			else

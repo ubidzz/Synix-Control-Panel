@@ -132,7 +132,7 @@ internal sealed partial class MinecraftControlCenter
 			Place(home, card, column, 2);
 		}
 		Feature(0, "Software", _software,
-			Button("Setup", EditRuntimeAsync),
+			Button("Setup", () => RequestSetup(false), wrap: false),
 			Button("ApplyRuntime", async () =>
 			{
 				if (!Confirm("RuntimeNotice")) return;
@@ -160,13 +160,10 @@ internal sealed partial class MinecraftControlCenter
 		return Task.CompletedTask;
 	}, wrap: false, caption: title);
 
-	private async Task EditRuntimeAsync()
+	private Task RequestSetup(bool automation)
 	{
-		await Core.Instance.EditServerAndReport(Server);
-		_console?.Dispose();
-		_console = null;
-		_libraryIdentity = null;
-		await RefreshPageAsync();
+		SetupRequested?.Invoke(automation);
+		return Task.CompletedTask;
 	}
 
 	private void UpdateHome(GameServer server)

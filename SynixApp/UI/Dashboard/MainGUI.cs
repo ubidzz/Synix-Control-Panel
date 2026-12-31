@@ -95,7 +95,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			GridStyler.ApplyDashboardTheme(dataGridView1);
 			InitializeActivityHistory();
 			foreach (Button button in new Button[] { btnHelp, btnSettings, btnGithub, btnDiscord, btnMinimize, btnClose,
-				btnAddServer, btnReadiness, btnServerOptions, btnConfigure, btnStart, btnRestart, btnStop, btnDownloadUpdate })
+				btnMinecraft, btnAddServer, btnReadiness, btnServerOptions, btnConfigure, btnStart, btnRestart, btnStop, btnDownloadUpdate })
 				button.TabStop = true;
 			UpdateDashboardAccessibleNames();
 			GridStyler.EnableServerDetailsInteraction(dataGridView1);
@@ -211,8 +211,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 				GameServer? server = GetSelectedServer();
 				if (server == null || !GameDatabase.IsMinecraft(server.Game))
 					return;
-				using MinecraftControlCenter dialog = new(server);
-				dialog.ShowDialog(this);
+				OpenMinecraft(server);
 			};
 
 			_connectionInformationMenuItem = new ToolStripMenuItem(
@@ -1007,6 +1006,19 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			return selectedServer;
 		}
 
+		private void btnMinecraft_Click(object? sender, EventArgs e)
+		{
+			if (isInitializing) return;
+			var selected = dataGridView1.CurrentRow?.DataBoundItem as GameServer;
+			OpenMinecraft(selected != null && GameDatabase.IsMinecraft(selected.Game) ? selected : null);
+		}
+
+		private void OpenMinecraft(GameServer? server)
+		{
+			using MinecraftControlPanel panel = new(server);
+			panel.ShowDialog(this);
+		}
+
 		private async void btnAddServer_Click(object sender, EventArgs e)
 		{
 			if (isInitializing)
@@ -1019,14 +1031,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			switch (choice.SelectedChoice)
 			{
 				case AddServerChoice.CreateNew:
-					await Core.Instance.AddServerAndReport(showMinecraftProgress: ShowInstallStatus);
-					break;
-				case AddServerChoice.Minecraft:
-					using (MinecraftRuntimeChoiceDialog picker = new())
-					{
-						if (picker.ShowDialog(this) == DialogResult.OK)
-							await Core.Instance.AddServerAndReport(picker.Choice, ShowInstallStatus);
-					}
+					await Core.Instance.AddServerAndReport();
 					break;
 				case AddServerChoice.ImportExisting:
 					using (ExistingServerImportWizard import = new())
@@ -1044,10 +1049,9 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			if (isInitializing) return;
 			GameServer? selectedServer = GetSelectedServer();
 			if (selectedServer == null) return;
-			if (sender == btnConfigure && GameDatabase.IsMinecraft(selectedServer.Game))
+			if (GameDatabase.IsMinecraft(selectedServer.Game))
 			{
-				using MinecraftControlCenter panel = new(selectedServer);
-				panel.ShowDialog(this);
+				OpenMinecraft(selectedServer);
 				return;
 			}
 			if (!Core.Instance.PassSpamLock(selectedServer, out string lockMsg, "EditConfig"))
@@ -1334,7 +1338,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 		}
 
 		internal static Form CreateAddOnManager(GameServer server) => GameDatabase.IsMinecraft(server.Game)
-			? new MinecraftControlCenter(server, openLibrary: true)
+			? new MinecraftControlPanel(server, openLibrary: true)
 			: new ModPluginManager(server);
 
 		internal static void UpdateModPluginManagerMenuItem(ToolStripMenuItem item, GameServer? server)

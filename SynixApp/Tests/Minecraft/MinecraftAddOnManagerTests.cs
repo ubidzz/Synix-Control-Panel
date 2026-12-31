@@ -2,7 +2,7 @@
 // Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
-using Synix_Control_Panel.SynixApp.SteamCMDHandler;
+using Synix_Control_Panel.SynixApp.ServerHandler;
 using Synix_Control_Panel.SynixApp.UI.ServerManagement;
 using Synix_Control_Panel.SynixEngine.Minecraft;
 using Synix_Control_Panel.SynixEngine.ModManagement;
@@ -69,7 +69,7 @@ public sealed partial class MinecraftWorkspaceTests
 		string transcript = string.Join("\r\n", Enumerable.Range(1, 5093).Select(i => $"Processing resource {i}")) +
 			"\r\n" + new string('X', 10000) + "\r\nLast failure";
 		List<string> batches = [];
-		string tail = await ServerInstaller.ReadLoaderLogAsync(new StringReader(transcript), "NEOFORGE", batches.Add, default);
+		string tail = await MinecraftServerInstaller.ReadLoaderLogAsync(new StringReader(transcript), "NEOFORGE", batches.Add, default);
 		Assert.InRange(batches.Count, 2, 30);
 		string log = string.Join("\r\n", batches);
 		Assert.Contains("[NEOFORGE] Processing resource 1\r\n", log);
@@ -79,7 +79,7 @@ public sealed partial class MinecraftWorkspaceTests
 		Assert.Equal(6, tail.Split(Environment.NewLine).Length);
 		Assert.True(tail.Length < 2100);
 		await Assert.ThrowsAnyAsync<OperationCanceledException>(() =>
-			ServerInstaller.ReadLoaderLogAsync(new StringReader(transcript), "FORGE", batches.Add, new CancellationToken(true)));
+			MinecraftServerInstaller.ReadLoaderLogAsync(new StringReader(transcript), "FORGE", batches.Add, new CancellationToken(true)));
 	}
 
 	[Theory]

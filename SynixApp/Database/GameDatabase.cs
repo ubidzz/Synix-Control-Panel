@@ -20,6 +20,9 @@ namespace Synix_Control_Panel.SynixApp.Database
 			return games;
 		}
 
+		internal static IEnumerable<GameInfo> GeneralSetupGames =>
+			games.Where(game => !GameCapabilityResolver.UsesMinecraftLifecycle(game));
+
 		private static readonly Dictionary<string, GameInfo> _gameDict =
 			CreateGameIndex();
 		private static readonly Dictionary<string, string> _canonicalNames =

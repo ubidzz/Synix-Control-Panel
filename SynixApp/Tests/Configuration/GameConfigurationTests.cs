@@ -2058,7 +2058,7 @@ public sealed class GameConfigurationTests : IDisposable
 		Assert.Equal(new[] { 27021, 27022, 27023 }, Core.GetRequiredServerPorts(server, game).Select(port => port.Port));
 		Assert.Equal(26903, ExistingServerImport.FindAvailablePort(26900, [new GameServer { Port = 26902 }], 3));
 		using ServerSettingsNetworkPage page = new();
-		page.ConfigureForGame(game, false, true);
+		page.ConfigureForGame(game, true);
 		page.ApplyAvailability(true);
 		page.LoadServer(server, game);
 		Assert.Equal(27022, page.QueryPort);

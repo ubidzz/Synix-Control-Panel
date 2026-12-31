@@ -46,16 +46,12 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			label1 = new Label();
 			numRam = new ModernSettingsNumericUpDown();
 			lblGameplayHelper = new Label();
-			cardMinecraftRuntime = new ModernSettingsCard();
-			lblMinecraftRuntimeIcon = new Label();
-			lblMinecraftRuntimeTitle = new Label();
-			lblMinecraftLoader = new Label();
-			cmbMinecraftLoader = new ModernSettingsComboBox();
-			lblMinecraftLoaderVersion = new Label();
-			cmbMinecraftLoaderVersion = new ModernSettingsComboBox();
-			lblMinecraftJava = new Label();
-			lblMinecraftJavaValue = new Label();
-			lblMinecraftRuntimeHelper = new Label();
+			cardFramework = new ModernSettingsCard();
+			lblFrameworkIcon = new Label();
+			lblFrameworkTitle = new Label();
+			lblFramework = new Label();
+			cmbFramework = new ModernSettingsComboBox();
+			lblFrameworkHelper = new Label();
 			cardCompatibility = new ModernSettingsCard();
 			lblCompatibilityIcon = new Label();
 			lblCompatibilityTitle = new Label();
@@ -65,13 +61,11 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblStopVerification = new Label();
 			lblMonitoringVerification = new Label();
 			lblLastTestedVersion = new Label();
-			lblMinecraftEdition = new Label();
-			cmbMinecraftEdition = new ModernSettingsComboBox();
 			((System.ComponentModel.ISupportInitialize)numMaxPlayers).BeginInit();
 			((System.ComponentModel.ISupportInitialize)numRam).BeginInit();
 			cardIdentity.SuspendLayout();
 			cardGameplay.SuspendLayout();
-			cardMinecraftRuntime.SuspendLayout();
+			cardFramework.SuspendLayout();
 			cardCompatibility.SuspendLayout();
 			SuspendLayout();
 			// cardIdentity
@@ -386,172 +380,84 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			lblGameplayHelper.TabIndex = 10;
 			lblGameplayHelper.Text = LocalizationManager.Get("Text.F31BBCEE0082BEEE372A");
 
-			// cardMinecraftRuntime
-			cardMinecraftRuntime.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-			cardMinecraftRuntime.BackColor = Color.FromArgb(17, 27, 45);
-			cardMinecraftRuntime.BorderColor = Color.FromArgb(38, 52, 77);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftRuntimeIcon);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftRuntimeTitle);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftEdition);
-			cardMinecraftRuntime.Controls.Add(cmbMinecraftEdition);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftLoader);
-			cardMinecraftRuntime.Controls.Add(cmbMinecraftLoader);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftLoaderVersion);
-			cardMinecraftRuntime.Controls.Add(cmbMinecraftLoaderVersion);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftJava);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftJavaValue);
-			cardMinecraftRuntime.Controls.Add(lblMinecraftRuntimeHelper);
-			cardMinecraftRuntime.CornerRadius = 12;
-			cardMinecraftRuntime.FillColor = Color.FromArgb(17, 27, 45);
-			cardMinecraftRuntime.Location = new Point(0, 242);
-			cardMinecraftRuntime.Name = "cardMinecraftRuntime";
-			cardMinecraftRuntime.Size = new Size(914, 148);
-			cardMinecraftRuntime.TabIndex = 2;
-			cardMinecraftRuntime.Visible = true;
+			// cardFramework
+			cardFramework.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			cardFramework.BackColor = Color.FromArgb(17, 27, 45);
+			cardFramework.BorderColor = Color.FromArgb(38, 52, 77);
+			cardFramework.Controls.Add(lblFrameworkIcon);
+			cardFramework.Controls.Add(lblFrameworkTitle);
+			cardFramework.Controls.Add(lblFramework);
+			cardFramework.Controls.Add(cmbFramework);
+			cardFramework.Controls.Add(lblFrameworkHelper);
+			cardFramework.CornerRadius = 12;
+			cardFramework.FillColor = Color.FromArgb(17, 27, 45);
+			cardFramework.Location = new Point(0, 242);
+			cardFramework.Name = "cardFramework";
+			cardFramework.Size = new Size(914, 148);
+			cardFramework.TabIndex = 2;
+			cardFramework.Visible = true;
 
-			// lblMinecraftRuntimeIcon
-			lblMinecraftRuntimeIcon.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftRuntimeIcon.Font = new Font("Segoe UI Symbol", 16F);
-			lblMinecraftRuntimeIcon.ForeColor = Color.FromArgb(32, 214, 199);
-			lblMinecraftRuntimeIcon.Location = new Point(20, 12);
-			lblMinecraftRuntimeIcon.Name = "lblMinecraftRuntimeIcon";
-			lblMinecraftRuntimeIcon.Size = new Size(28, 30);
-			lblMinecraftRuntimeIcon.TabIndex = 0;
-			lblMinecraftRuntimeIcon.Text = LocalizationManager.Get("Text.60AE181A334566F4648C");
-			lblMinecraftRuntimeIcon.TextAlign = ContentAlignment.MiddleCenter;
+			// lblFrameworkIcon
+			lblFrameworkIcon.BackColor = Color.FromArgb(17, 27, 45);
+			lblFrameworkIcon.Font = new Font("Segoe UI Symbol", 16F);
+			lblFrameworkIcon.ForeColor = Color.FromArgb(32, 214, 199);
+			lblFrameworkIcon.Location = new Point(20, 12);
+			lblFrameworkIcon.Name = "lblFrameworkIcon";
+			lblFrameworkIcon.Size = new Size(28, 30);
+			lblFrameworkIcon.TabIndex = 0;
+			lblFrameworkIcon.Text = LocalizationManager.Get("Text.60AE181A334566F4648C");
+			lblFrameworkIcon.TextAlign = ContentAlignment.MiddleCenter;
 
-			// lblMinecraftRuntimeTitle
-			lblMinecraftRuntimeTitle.AutoSize = true;
-			lblMinecraftRuntimeTitle.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftRuntimeTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-			lblMinecraftRuntimeTitle.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftRuntimeTitle.Location = new Point(54, 17);
-			lblMinecraftRuntimeTitle.Name = "lblMinecraftRuntimeTitle";
-			lblMinecraftRuntimeTitle.Size = new Size(145, 21);
-			lblMinecraftRuntimeTitle.TabIndex = 1;
-			lblMinecraftRuntimeTitle.Text = LocalizationManager.Get("ServerSetup.Runtime.Minecraft.Title");
+			// lblFrameworkTitle
+			lblFrameworkTitle.AutoSize = true;
+			lblFrameworkTitle.BackColor = Color.FromArgb(17, 27, 45);
+			lblFrameworkTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+			lblFrameworkTitle.ForeColor = Color.FromArgb(245, 247, 251);
+			lblFrameworkTitle.Location = new Point(54, 17);
+			lblFrameworkTitle.Name = "lblFrameworkTitle";
+			lblFrameworkTitle.Size = new Size(145, 21);
+			lblFrameworkTitle.TabIndex = 1;
+			lblFrameworkTitle.Text = LocalizationManager.Get("ServerSetup.Runtime.Framework.Title");
 
-			// lblMinecraftEdition
-			lblMinecraftEdition.AutoSize = true;
-			lblMinecraftEdition.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftEdition.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-			lblMinecraftEdition.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftEdition.Location = new Point(24, 52);
-			lblMinecraftEdition.Name = "lblMinecraftEdition";
-			lblMinecraftEdition.Size = new Size(43, 15);
-			lblMinecraftEdition.TabIndex = 2;
-			lblMinecraftEdition.Text = LocalizationManager.Get("Text.F37695A23C899C5215F8");
+			// lblFramework
+			lblFramework.AutoSize = true;
+			lblFramework.BackColor = Color.FromArgb(17, 27, 45);
+			lblFramework.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+			lblFramework.ForeColor = Color.FromArgb(245, 247, 251);
+			lblFramework.Location = new Point(24, 52);
+			lblFramework.Name = "lblFramework";
+			lblFramework.Size = new Size(43, 15);
+			lblFramework.TabIndex = 4;
+			lblFramework.Text = LocalizationManager.Get("ServerSetup.Runtime.Framework");
 
-			// cmbMinecraftEdition
-			cmbMinecraftEdition.BackColor = Color.FromArgb(12, 21, 36);
-			cmbMinecraftEdition.BorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftEdition.DrawMode = DrawMode.OwnerDrawFixed;
-			cmbMinecraftEdition.DropDownStyle = ComboBoxStyle.DropDownList;
-			cmbMinecraftEdition.FlatStyle = FlatStyle.Flat;
-			cmbMinecraftEdition.FocusBorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftEdition.Font = new Font("Segoe UI", 9.5F);
-			cmbMinecraftEdition.ForeColor = Color.FromArgb(245, 247, 251);
-			cmbMinecraftEdition.FormattingEnabled = true;
-			cmbMinecraftEdition.ItemHeight = 28;
-			cmbMinecraftEdition.Items.AddRange(new object[] { "Java", "Bedrock" });
-			cmbMinecraftEdition.Location = new Point(24, 72);
-			cmbMinecraftEdition.Name = "cmbMinecraftEdition";
-			cmbMinecraftEdition.Size = new Size(162, 34);
-			cmbMinecraftEdition.TabIndex = 3;
+			// cmbFramework
+			cmbFramework.BackColor = Color.FromArgb(12, 21, 36);
+			cmbFramework.BorderColor = Color.FromArgb(38, 52, 77);
+			cmbFramework.DrawMode = DrawMode.OwnerDrawFixed;
+			cmbFramework.DropDownStyle = ComboBoxStyle.DropDownList;
+			cmbFramework.FlatStyle = FlatStyle.Flat;
+			cmbFramework.FocusBorderColor = Color.FromArgb(38, 52, 77);
+			cmbFramework.Font = new Font("Segoe UI", 9.5F);
+			cmbFramework.ForeColor = Color.FromArgb(245, 247, 251);
+			cmbFramework.FormattingEnabled = true;
+			cmbFramework.ItemHeight = 28;
+			cmbFramework.Items.AddRange(new object[] { "Vanilla", "Fabric", "Quilt", "Forge", "NeoForge" });
+			cmbFramework.Location = new Point(24, 72);
+			cmbFramework.Name = "cmbFramework";
+			cmbFramework.Size = new Size(260, 34);
+			cmbFramework.TabIndex = 5;
 
-			// lblMinecraftLoader
-			lblMinecraftLoader.AutoSize = true;
-			lblMinecraftLoader.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftLoader.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-			lblMinecraftLoader.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftLoader.Location = new Point(206, 52);
-			lblMinecraftLoader.Name = "lblMinecraftLoader";
-			lblMinecraftLoader.Size = new Size(43, 15);
-			lblMinecraftLoader.TabIndex = 4;
-			lblMinecraftLoader.Text = LocalizationManager.Get("ServerSetup.Runtime.Loader");
-
-			// cmbMinecraftLoader
-			cmbMinecraftLoader.BackColor = Color.FromArgb(12, 21, 36);
-			cmbMinecraftLoader.BorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftLoader.DrawMode = DrawMode.OwnerDrawFixed;
-			cmbMinecraftLoader.DropDownStyle = ComboBoxStyle.DropDownList;
-			cmbMinecraftLoader.FlatStyle = FlatStyle.Flat;
-			cmbMinecraftLoader.FocusBorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftLoader.Font = new Font("Segoe UI", 9.5F);
-			cmbMinecraftLoader.ForeColor = Color.FromArgb(245, 247, 251);
-			cmbMinecraftLoader.FormattingEnabled = true;
-			cmbMinecraftLoader.ItemHeight = 28;
-			cmbMinecraftLoader.Items.AddRange(new object[] { "Vanilla", "Fabric", "Quilt", "Forge", "NeoForge" });
-			cmbMinecraftLoader.Location = new Point(206, 72);
-			cmbMinecraftLoader.Name = "cmbMinecraftLoader";
-			cmbMinecraftLoader.Size = new Size(186, 34);
-			cmbMinecraftLoader.TabIndex = 5;
-
-			// lblMinecraftLoaderVersion
-			lblMinecraftLoaderVersion.AutoSize = true;
-			lblMinecraftLoaderVersion.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftLoaderVersion.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-			lblMinecraftLoaderVersion.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftLoaderVersion.Location = new Point(412, 52);
-			lblMinecraftLoaderVersion.Name = "lblMinecraftLoaderVersion";
-			lblMinecraftLoaderVersion.Size = new Size(88, 15);
-			lblMinecraftLoaderVersion.TabIndex = 6;
-			lblMinecraftLoaderVersion.Text = LocalizationManager.Get("Text.55519B4895A4D9906EDA");
-
-			// cmbMinecraftLoaderVersion
-			cmbMinecraftLoaderVersion.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-			cmbMinecraftLoaderVersion.BackColor = Color.FromArgb(12, 21, 36);
-			cmbMinecraftLoaderVersion.BorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftLoaderVersion.DrawMode = DrawMode.OwnerDrawFixed;
-			cmbMinecraftLoaderVersion.DropDownStyle = ComboBoxStyle.DropDownList;
-			cmbMinecraftLoaderVersion.FlatStyle = FlatStyle.Flat;
-			cmbMinecraftLoaderVersion.FocusBorderColor = Color.FromArgb(38, 52, 77);
-			cmbMinecraftLoaderVersion.Font = new Font("Segoe UI", 9.5F);
-			cmbMinecraftLoaderVersion.ForeColor = Color.FromArgb(245, 247, 251);
-			cmbMinecraftLoaderVersion.FormattingEnabled = true;
-			cmbMinecraftLoaderVersion.ItemHeight = 28;
-			cmbMinecraftLoaderVersion.Location = new Point(412, 72);
-			cmbMinecraftLoaderVersion.Name = "cmbMinecraftLoaderVersion";
-			cmbMinecraftLoaderVersion.Size = new Size(254, 34);
-			cmbMinecraftLoaderVersion.TabIndex = 7;
-
-			// lblMinecraftJava
-			lblMinecraftJava.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-			lblMinecraftJava.AutoSize = true;
-			lblMinecraftJava.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftJava.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-			lblMinecraftJava.ForeColor = Color.FromArgb(245, 247, 251);
-			lblMinecraftJava.Location = new Point(686, 52);
-			lblMinecraftJava.Name = "lblMinecraftJava";
-			lblMinecraftJava.Size = new Size(82, 15);
-			lblMinecraftJava.TabIndex = 8;
-			lblMinecraftJava.Text = LocalizationManager.Get("Text.88C573E39AAAD5793190");
-
-			// lblMinecraftJavaValue
-			lblMinecraftJavaValue.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-			lblMinecraftJavaValue.BackColor = Color.FromArgb(12, 21, 36);
-			lblMinecraftJavaValue.BorderStyle = BorderStyle.FixedSingle;
-			lblMinecraftJavaValue.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-			lblMinecraftJavaValue.ForeColor = Color.FromArgb(32, 214, 199);
-			lblMinecraftJavaValue.Location = new Point(686, 72);
-			lblMinecraftJavaValue.Name = "lblMinecraftJavaValue";
-			lblMinecraftJavaValue.Padding = new Padding(10, 0, 10, 0);
-			lblMinecraftJavaValue.Size = new Size(204, 34);
-			lblMinecraftJavaValue.TabIndex = 9;
-			lblMinecraftJavaValue.Text = LocalizationManager.Get("Text.37B681C48EE6D830AF79");
-			lblMinecraftJavaValue.TextAlign = ContentAlignment.MiddleLeft;
-
-			// lblMinecraftRuntimeHelper
-			lblMinecraftRuntimeHelper.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-			lblMinecraftRuntimeHelper.AutoEllipsis = true;
-			lblMinecraftRuntimeHelper.BackColor = Color.FromArgb(17, 27, 45);
-			lblMinecraftRuntimeHelper.Font = new Font("Segoe UI", 8F);
-			lblMinecraftRuntimeHelper.ForeColor = Color.FromArgb(158, 172, 194);
-			lblMinecraftRuntimeHelper.Location = new Point(24, 116);
-			lblMinecraftRuntimeHelper.Name = "lblMinecraftRuntimeHelper";
-			lblMinecraftRuntimeHelper.Size = new Size(866, 18);
-			lblMinecraftRuntimeHelper.TabIndex = 10;
-			lblMinecraftRuntimeHelper.Text = LocalizationManager.Get("Text.69B1390848A4F53A80A2");
+			// lblFrameworkHelper
+			lblFrameworkHelper.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			lblFrameworkHelper.AutoEllipsis = true;
+			lblFrameworkHelper.BackColor = Color.FromArgb(17, 27, 45);
+			lblFrameworkHelper.Font = new Font("Segoe UI", 8F);
+			lblFrameworkHelper.ForeColor = Color.FromArgb(158, 172, 194);
+			lblFrameworkHelper.Location = new Point(24, 116);
+			lblFrameworkHelper.Name = "lblFrameworkHelper";
+			lblFrameworkHelper.Size = new Size(866, 18);
+			lblFrameworkHelper.TabIndex = 10;
+			lblFrameworkHelper.Text = LocalizationManager.Get("ServerSetup.Runtime.Framework.Helper");
 
 			// cardCompatibility
 			cardCompatibility.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
@@ -678,7 +584,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			BackColor = Color.FromArgb(8, 13, 24);
 			Controls.Add(cardIdentity);
 			Controls.Add(cardGameplay);
-			Controls.Add(cardMinecraftRuntime);
+			Controls.Add(cardFramework);
 			Controls.Add(cardCompatibility);
 			Name = "ServerSettingsGeneralPage";
 			Size = new Size(914, 496);
@@ -688,8 +594,8 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			cardIdentity.PerformLayout();
 			cardGameplay.ResumeLayout(false);
 			cardGameplay.PerformLayout();
-			cardMinecraftRuntime.ResumeLayout(false);
-			cardMinecraftRuntime.PerformLayout();
+			cardFramework.ResumeLayout(false);
+			cardFramework.PerformLayout();
 			cardCompatibility.ResumeLayout(false);
 			cardCompatibility.PerformLayout();
 			ResumeLayout(false);
@@ -721,16 +627,12 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		internal Label label1;
 		internal ModernSettingsNumericUpDown numRam;
 		internal Label lblGameplayHelper;
-		internal ModernSettingsCard cardMinecraftRuntime;
-		internal Label lblMinecraftRuntimeIcon;
-		internal Label lblMinecraftRuntimeTitle;
-		internal Label lblMinecraftLoader;
-		internal ModernSettingsComboBox cmbMinecraftLoader;
-		internal Label lblMinecraftLoaderVersion;
-		internal ModernSettingsComboBox cmbMinecraftLoaderVersion;
-		internal Label lblMinecraftJava;
-		internal Label lblMinecraftJavaValue;
-		internal Label lblMinecraftRuntimeHelper;
+		internal ModernSettingsCard cardFramework;
+		internal Label lblFrameworkIcon;
+		internal Label lblFrameworkTitle;
+		internal Label lblFramework;
+		internal ModernSettingsComboBox cmbFramework;
+		internal Label lblFrameworkHelper;
 		internal ModernSettingsCard cardCompatibility;
 		internal Label lblCompatibilityIcon;
 		internal Label lblCompatibilityTitle;
@@ -740,7 +642,5 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 		internal Label lblStopVerification;
 		internal Label lblMonitoringVerification;
 		internal Label lblLastTestedVersion;
-		internal Label lblMinecraftEdition;
-		internal ModernSettingsComboBox cmbMinecraftEdition;
 	}
 }

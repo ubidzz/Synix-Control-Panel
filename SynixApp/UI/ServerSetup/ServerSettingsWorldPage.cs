@@ -50,7 +50,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			_isLoading = true;
 			try
 			{
-				ConfigureForGame(gameData, isMinecraftBedrock: false);
+				ConfigureForGame(gameData);
 				txtWorldSeed.Text = server.WorldSeed ?? string.Empty;
 				int worldSize = IsSevenDaysToDie(gameData)
 					? SevenDaysToDieConfiguration.NormalizeWorldSize(server.WorldSize)
@@ -66,7 +66,7 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 			}
 		}
 
-		public void ConfigureForGame(GameInfo? gameData, bool isMinecraftBedrock)
+		public void ConfigureForGame(GameInfo? gameData)
 		{
 			_isLoading = true;
 			try
@@ -80,11 +80,6 @@ namespace Synix_Control_Panel.SynixApp.UI.ServerSetup
 				GameManagementCapability capabilities = gameData == null
 					? GameManagementCapability.None
 					: GameFix.GetManagementCapabilities(gameData);
-				if (isMinecraftBedrock)
-				{
-					capabilities |= GameManagementCapability.WorldSeed;
-				}
-
 				bool seedSupported =
 					(capabilities & GameManagementCapability.WorldSeed) != 0;
 				_seedSupported = seedSupported;

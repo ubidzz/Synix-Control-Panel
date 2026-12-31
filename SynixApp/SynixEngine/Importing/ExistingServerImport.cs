@@ -5,6 +5,8 @@
 using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.Database.GameConfigurations;
 using Synix_Control_Panel.SynixApp.ServerHandler;
+using Synix_Control_Panel.SynixApp.FileFolderHandler;
+using Synix_Control_Panel.SynixApp.Design;
 using static Synix_Control_Panel.SynixEngine.Core;
 
 namespace Synix_Control_Panel.SynixEngine
@@ -39,29 +41,66 @@ namespace Synix_Control_Panel.SynixEngine
 			if (!Directory.Exists(normalizedFolder))
 				return [];
 
-			List<ExistingServerDetection> detections = GameDatabase.GetGameList()
+			return GameDatabase.GeneralSetupGames
 				.Where(game => !string.IsNullOrWhiteSpace(game.ExeName))
 				.Select(game => new ExistingServerDetection(
-					game,
-					Path.GetFullPath(Path.Combine(normalizedFolder, game.ExeName))))
+					game, Path.GetFullPath(Path.Combine(normalizedFolder, game.ExeName))))
 				.Where(detection => File.Exists(detection.ExecutablePath))
-				.ToList();
-			GameInfo? minecraft = GameDatabase.GetGame("Minecraft");
-			string bedrockPath = Path.Combine(
-				normalizedFolder,
-				MinecraftControlProfile.BedrockExecutableName);
-			if (minecraft != null && File.Exists(bedrockPath))
-			{
-				detections.Add(new ExistingServerDetection(
-					minecraft,
-					Path.GetFullPath(bedrockPath),
-					MinecraftControlProfile.BedrockEdition));
-			}
-
-			return detections
+				.Concat(DetectMinecraft(normalizedFolder))
 				.OrderBy(detection => detection.Game.CatalogOrder)
 				.ThenBy(detection => detection.Game.Game, StringComparer.OrdinalIgnoreCase)
 				.ToArray();
+		}
+
+		internal static IReadOnlyList<ExistingServerDetection> DetectMinecraft(string folder)
+		{
+			if (!Path.IsPathFullyQualified(folder) || !Directory.Exists(folder) ||
+				GameDatabase.GetGame("Minecraft") is not { } game) return [];
+			var matches = new List<ExistingServerDetection>();
+			string java = Path.Combine(folder, game.ExeName);
+			string bedrock = Path.Combine(folder, MinecraftControlProfile.BedrockExecutableName);
+			if (File.Exists(java)) matches.Add(new(game, java));
+			if (File.Exists(bedrock)) matches.Add(new(game, bedrock, MinecraftControlProfile.BedrockEdition));
+			return matches;
+		}
+
+		internal static string MakeUniqueName(string game)
+		{
+			string baseName = LocalizationManager.Get(
+				"Onboarding.Import.DefaultServerName",
+				game);
+			string candidate = baseName;
+			for (int suffix = 2; ServerRegistry.Servers.Any(server => server.ServerName.Equals(
+				candidate,
+				StringComparison.OrdinalIgnoreCase)); suffix++)
+			{
+				candidate = $"{baseName} {suffix}";
+			}
+			return candidate;
+		}
+
+		internal static async Task RegisterAsync(GameServer server)
+		{
+			ServerRegistry.Servers.Add(server);
+			try
+			{
+				await Core.RefreshServerIconAsync(server);
+				if (!FileHandler.SaveServers())
+					throw new IOException(LocalizationManager.Get("Onboarding.Import.SaveFailed"));
+			}
+			catch
+			{
+				ServerRegistry.Servers.Remove(server);
+				throw;
+			}
+
+			try { await Core.Instance.RebindProcesses(); }
+			catch (Exception ex)
+			{
+				// The entry was already saved. Process discovery can be retried on the dashboard.
+				ApplicationLogService.WriteLocalized("Dashboard.Activity.RebindError", SettingsPalette.Warning, true, ex.Message);
+			}
+			ApplicationLogService.WriteLocalized("Onboarding.Import.Activity.Registered", SettingsPalette.Success, true, server.ServerName);
 		}
 
 		internal static GameServer Create(
@@ -132,7 +171,7 @@ namespace Synix_Control_Panel.SynixEngine
 				ValidatePort(gamePort, "gamePort", LocalizationManager.Get("ServerSetup.Port.Game"));
 			if (game.QueryPort != 0 || queryPort != 0)
 				ValidatePort(queryPort, "queryPort", LocalizationManager.Get("ServerSetup.Port.Query"));
-			if (gamePort == queryPort && gamePort > 0)
+			if (gamePort == queryPort && gamePort > 0 && !GameCapabilityResolver.UsesMinecraftLifecycle(game))
 				throw new InvalidOperationException(LocalizationManager.Get(
 					"Onboarding.Import.Error.PortsDifferent"));
 			GameServer? gamePortOwner = gamePort == 0 ? null : registeredServers.FirstOrDefault(server =>

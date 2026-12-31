@@ -34,19 +34,25 @@ internal sealed partial class MinecraftControlCenter : Form
 	private GameServer? _consoleServer;
 	private Label _schedule = null!;
 	private bool _busy;
+	internal bool IsWorking => _busy;
+	internal event Action? BusyChanged;
+	internal event Action<bool>? SetupRequested;
+	internal string? CurrentPage => _tabs.SelectedTab?.Name;
 	private bool _disposing;
 	private CancellationTokenSource? _cancellation;
 	private bool Unavailable => _disposing || Disposing || IsDisposed;
 	private GameServer Server => ServerRegistry.Servers.FirstOrDefault(server =>
+		GameDatabase.IsMinecraft(server.Game) &&
 		server.InstallPath.Equals(_initialServer.InstallPath, StringComparison.OrdinalIgnoreCase)) ?? _initialServer;
 	internal static string TextFor(string key, params object[] args) => LocalizationManager.Get("MinecraftWorkspace." + key, args);
 
 	internal MinecraftControlCenter(GameServer server) : this(server, openLibrary: false) { }
 
-	internal MinecraftControlCenter(GameServer server, bool openLibrary)
+	internal MinecraftControlCenter(GameServer server, bool openLibrary, string? initialPage = null, bool embedded = false)
 	{
 		if (!GameDatabase.IsMinecraft(server.Game)) throw new ArgumentException(nameof(server));
 		_initialServer = server;
+		if (embedded) FormBorderStyle = FormBorderStyle.None;
 		Text = TextFor("Title");
 		StartPosition = FormStartPosition.CenterParent;
 		ShowInTaskbar = false;
@@ -122,7 +128,7 @@ internal sealed partial class MinecraftControlCenter : Form
 				return Task.CompletedTask;
 			}),
 			Button("StructuredEditor", () => { Core.Instance.OpenConfigEditor(Server); return Task.CompletedTask; }),
-			Button("Setup", EditRuntimeAsync)
+			Button("Setup", () => RequestSetup(false), wrap: false)
 		]);
 
 		(_, TableLayoutPanel worldsLayout, FlowLayoutPanel worldsActions) = Page("Worlds", "WorldsHelp");
@@ -154,7 +160,7 @@ internal sealed partial class MinecraftControlCenter : Form
 		(_, TableLayoutPanel scheduleLayout, FlowLayoutPanel scheduleActions) = Page("Schedules", "ScheduleHelp");
 		_schedule = new Label { Dock = DockStyle.Fill, Padding = new Padding(16), Font = new Font("Segoe UI", 12), ForeColor = SettingsPalette.PrimaryText };
 		scheduleLayout.Controls.Add(_schedule, 0, 1);
-		scheduleActions.Controls.Add(Button("EditSchedule", async () => await Core.Instance.EditServerAndReport(Server, openAutomation: true)));
+		scheduleActions.Controls.Add(Button("EditSchedule", () => RequestSetup(true), wrap: false));
 
 		(_, TableLayoutPanel recoveryLayout, FlowLayoutPanel recoveryActions) = Page("Recovery", "RecoveryHelp");
 		recoveryLayout.Controls.Add(Grid("Recovery", "Change", "Created", "Files", "Status"), 0, 1);
@@ -168,9 +174,16 @@ internal sealed partial class MinecraftControlCenter : Form
 		}), Button("Checks", ShowCompatibilityAsync), Button("Performance", () =>
 		{
 			using ResourceMonitorGUI dialog = new(Server); dialog.ShowDialog(this); return Task.CompletedTask;
-		})]);
+		}), Button("History", () =>
+		{
+			using ServerActivityDialog dialog = new(Server);
+			dialog.ShowDialog(this);
+			return Task.CompletedTask;
+		}, caption: LocalizationManager.Get("History.Title"))]);
 
 		if (openLibrary) _tabs.SelectedTab = _tabs.TabPages["Mods"];
+		else if (initialPage != null && _tabs.TabPages.ContainsKey(initialPage))
+			_tabs.SelectedTab = _tabs.TabPages[initialPage];
 		_tabs.Selecting += (_, e) => { if (_busy) e.Cancel = true; };
 		foreach (TabPage page in _tabs.TabPages)
 		{
@@ -326,6 +339,7 @@ internal sealed partial class MinecraftControlCenter : Form
 	{
 		if (_busy || Unavailable) return;
 		_busy = true;
+		BusyChanged?.Invoke();
 		_completion = null;
 		using CancellationTokenSource cancellation = new();
 		_cancellation = cancellation;
@@ -349,6 +363,7 @@ internal sealed partial class MinecraftControlCenter : Form
 				_cancel.Visible = false;
 				UpdateActionAvailability();
 				UseWaitCursor = false;
+				BusyChanged?.Invoke();
 			}
 		}
 	}

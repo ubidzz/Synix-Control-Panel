@@ -2,9 +2,7 @@
 // Copyright © 2026 Jason Turner (ubidzz). All Rights Reserved.
 // For personal, non-commercial use only. See LICENSE.md for the full terms.
 
-using Synix_Control_Panel.SynixApp.Database;
 using Synix_Control_Panel.SynixApp.ServerHandler;
-using Synix_Control_Panel.SynixApp.SteamCMDHandler;
 using Synix_Control_Panel.SynixEngine.ModManagement;
 using System.Text.Json;
 using static Synix_Control_Panel.SynixEngine.Core;
@@ -66,7 +64,7 @@ internal static class MinecraftRuntimeUpdater
 			Status = StatusManager.GetStatus(ServerState.Stopped)
 		};
 		// Only official runtime installers are invoked. No server or pack-supplied launcher is started.
-		int result = await ServerInstaller.InstallAsync(draft, GameDatabase.GetGame("Minecraft")!,
+		int result = await MinecraftServerInstaller.InstallAsync(draft,
 			message => progress?.Report(message));
 		if (result != 0) throw MinecraftContentTransactions.Error("Runtime");
 		MinecraftChangeReceipt receipt = await Task.Run(() =>

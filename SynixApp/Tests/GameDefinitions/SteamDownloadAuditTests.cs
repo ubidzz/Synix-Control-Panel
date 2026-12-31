@@ -152,7 +152,7 @@ public sealed class SteamDownloadAuditTests
 		Assert.Equal((7778, 27016), (game.Port, game.QueryPort));
 		GameServer server = new() { Game = game.Game, Port = 7781, QueryPort = 27016 };
 		using var page = new SynixApp.UI.ServerSetup.ServerSettingsNetworkPage();
-		page.ConfigureForGame(game, isMinecraftBedrock: false, editMode: true);
+		page.ConfigureForGame(game, editMode: true);
 		page.LoadServer(server, game);
 		page.ApplyAvailability(hasGame: true);
 		Assert.True(page.GamePortEnabled);

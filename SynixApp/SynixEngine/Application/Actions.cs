@@ -632,6 +632,9 @@ namespace Synix_Control_Panel.SynixEngine
 			else
 			{ return false; }
 
+			if (GameCapabilityResolver.UsesMinecraftLifecycle(server))
+				return ServerUpdating && await UpdateMinecraftServerAsync(server);
+
 			var gameData = GameDatabase.GetGame(server.Game);
 
 			if (gameData == null || string.IsNullOrEmpty(gameData.AppID))
@@ -821,161 +824,165 @@ namespace Synix_Control_Panel.SynixEngine
 			}
 		}
 
-		public async Task AddServerAndReport(string? minecraftRuntime = null, Action<string?>? showMinecraftProgress = null)
+		public async Task AddServerAndReport()
 		{
-			GameServer? installedMinecraft = null;
-			using (ServerSettingsGUI settingsForm = new())
+			using ServerSettingsGUI settingsForm = new();
+			if (settingsForm.ShowDialog() == DialogResult.OK && settingsForm.NewServer is { } newServer)
+				await InstallConfiguredServerAsync(newServer);
+		}
+
+		private async Task<bool> InstallConfiguredServerAsync(GameServer newServer)
+		{
+			var gameData = GameDatabase.GetGame(newServer.Game);
+			if (gameData == null || string.IsNullOrEmpty(gameData.AppID) || GameCapabilityResolver.UsesMinecraftLifecycle(gameData))
 			{
-				if (minecraftRuntime != null)
-					settingsForm.Shown += (_, _) => settingsForm.BeginMinecraftSetup(minecraftRuntime);
-				if (settingsForm.ShowDialog() == DialogResult.OK && settingsForm.NewServer != null)
+				LogLocalized("ServerActions.Activity.InstallAppIdMissing", Color.Red, true);
+				return false;
+			}
+
+			return await RunInstallationAsync(newServer, gameData, async () =>
+			{
+				try
 				{
-					GameServer newServer = settingsForm.NewServer;
-					using var historyScope = ServerDiagnosticScope.Begin(newServer);
-					var gameData = GameDatabase.GetGame(newServer.Game);
-					GameFix.ManualConfigWasCreated = false;
-
-					if (gameData == null || string.IsNullOrEmpty(gameData.AppID))
+					LogLocalized("SteamCmd.Activity.CloseDisabled", Color.Orange, true);
+					int code = await ServerInstaller.InstallAsync(newServer, gameData, msg => Log(msg), pid =>
 					{
-						LogLocalized("ServerActions.Activity.InstallAppIdMissing", Color.Red, true);
-						return;
-					}
-
-					using ServerOperationLease operation =
-						ServerOperationCoordinator.TryBegin(
-							newServer,
-							ServerOperationKind.Install);
-					if (!operation.Acquired)
-					{
-						LogLocalized("ServerActions.Activity.InstallBlocked", Color.Orange, true, operation.FailureReason);
-						return;
-					}
-
+						newServer.SteamPID = pid;
+						FileHandler.SaveServers();
+					});
+					return code == 0 ? null : ServerInstaller.GetSteamError(code, gameData);
+				}
+				finally
+				{
+					newServer.SteamPID = null;
+					LogLocalized("SteamCmd.Activity.CloseEnabled", Color.Orange, true);
+				}
+			}, installFramework: async () =>
+			{
+				if (OxideRuntimeManager.IsEnabled(newServer, gameData))
+				{
 					try
 					{
-						isDownloadActive = true;
-						LogLocalized("SteamCmd.Activity.CloseDisabled", Color.Orange, true);
-
-						LogLocalized("ServerActions.Activity.InstallStarted", Color.LightCyan, true, newServer.Game);
-						newServer.Status = StatusManager.GetStatus(ServerState.Installing);
-						Core.Instance.UpdateGridStatus();
-						_ = SendDiscordNotification(
+						await OxideRuntimeManager.InstallOrUpdateAsync(
 							newServer,
-							DiscordNotificationEvent.InstallStarted,
-							LocalizationManager.Get("ServerActions.Notification.InstallStarted.Title"),
-							LocalizationManager.Get("ServerActions.Notification.InstallStarted.Body", newServer.Game),
-							Color.Cyan);
-
-						using var progress = showMinecraftProgress != null && GameDatabase.IsMinecraft(newServer.Game)
-							? new MinecraftInstallProgress(newServer, showMinecraftProgress) : null;
-						int exitCode = await ServerInstaller.InstallAsync(newServer, gameData,
-							msg =>
-							{
-								progress?.Report(msg);
-								Log(msg);
-							},
-							pid =>
-							{
-								newServer.SteamPID = pid;
-								FileHandler.SaveServers();
-							});
-
-						if (exitCode != 0)
-						{
-							string errorMsg = ServerInstaller.GetSteamError(exitCode, gameData);
-							LogLocalized("ServerActions.Activity.InstallFailed", Color.Red, true, errorMsg);
-							newServer.Status = "Failed";
-							_ = SendDiscordNotification(
-								newServer,
-								DiscordNotificationEvent.InstallFailed,
-								LocalizationManager.Get("ServerActions.Notification.InstallFailed.Title"),
-								errorMsg,
-								Color.Red);
-							return;
-						}
-
-						// Capture files supplied by the download before applying Synix settings.
-						progress?.Report(MinecraftAddOnText.Get("WritingServerSettings"));
-						await CollectGeneratedConfiguration(newServer, beforeSetup: true);
-						bool fixApplied = await GameFix.PostInstall(newServer);
-						if (fixApplied)
-							LogLocalized("ServerActions.Activity.MissingFilesReapplied", Color.Green, false, newServer.Game);
-						if (OxideRuntimeManager.IsEnabled(newServer, gameData))
-						{
-							try
-							{
-								await OxideRuntimeManager.InstallOrUpdateAsync(
-									newServer,
-									gameData,
-									(message, color) => Log(message, color, true));
-							}
-							catch (Exception exception)
-							{
-								LogLocalized("ServerActions.Activity.OxideError", Color.Red, true, exception.Message);
-								LocalizedMessageBox.Show(
-									LocalizationManager.Get(
-										"ServerActions.Oxide.InstallFailed.Body",
-										LocalizationManager.TranslateRuntimeText(
-											exception.Message)),
-									LocalizationManager.Get(
-										"ServerActions.Oxide.InstallFailed.Title"),
-									MessageBoxButtons.OK,
-									MessageBoxIcon.Error);
-								_ = SendDiscordNotification(
-									newServer,
-									DiscordNotificationEvent.InstallFailed,
-									LocalizationManager.Get("ServerActions.Notification.InstallFailed.Title"),
-									LocalizationManager.Get("ServerActions.Notification.OxideInstallFailed.Body", exception.Message),
-									Color.Red);
-								return;
-							}
-						}
-						newServer.IsFirstBoot =
-							fixApplied ||
-							gameData.NeedsConfigWarning ||
-							gameData.RequiresManualLaunchFiles;
-						progress?.Report(MinecraftAddOnText.Get("FinishingInstall"));
-						if (await RefreshServerIconAsync(newServer))
-						{
-							Core.Instance.UpdateGridStatus();
-							LogLocalized("ServerActions.Activity.IconUpdated", Color.Cyan, false, newServer.Game);
-						}
-						LogLocalized("ServerActions.Activity.InstallFinished", Color.Green, true, newServer.Game);
-						_ = SendDiscordNotification(
-							newServer,
-							DiscordNotificationEvent.InstallCompleted,
-							LocalizationManager.Get("ServerActions.Notification.InstallCompleted.Title"),
-							LocalizationManager.Get("ServerActions.Notification.InstallCompleted.Body", newServer.Game),
-							Color.LimeGreen);
-						RecordGameVerification(newServer.Game, GameVerificationKind.Install);
-						if (GameDatabase.IsMinecraft(newServer.Game)) installedMinecraft = newServer;
+							gameData,
+							(message, color) => Log(message, color, true));
 					}
-					catch (Exception ex)
+					catch (Exception exception)
 					{
-						LogLocalized("ServerActions.Activity.InstallUnexpectedError", Color.Red, true, ex.Message);
+						LogLocalized("ServerActions.Activity.OxideError", Color.Red, true, exception.Message);
+						LocalizedMessageBox.Show(
+							LocalizationManager.Get(
+								"ServerActions.Oxide.InstallFailed.Body",
+								LocalizationManager.TranslateRuntimeText(
+									exception.Message)),
+							LocalizationManager.Get(
+								"ServerActions.Oxide.InstallFailed.Title"),
+							MessageBoxButtons.OK,
+							MessageBoxIcon.Error);
 						_ = SendDiscordNotification(
 							newServer,
 							DiscordNotificationEvent.InstallFailed,
 							LocalizationManager.Get("ServerActions.Notification.InstallFailed.Title"),
-							ex.Message,
+							LocalizationManager.Get("ServerActions.Notification.OxideInstallFailed.Body", exception.Message),
 							Color.Red);
-					}
-					finally
-					{
-						newServer.Status = StatusManager.GetStatus(ServerState.Stopped);
-						newServer.SteamPID = null;
-						isDownloadActive = false;
-						FileHandler.SaveServers();
-						Core.Instance.UpdateGridStatus();
-						LogLocalized("SteamCmd.Activity.CloseEnabled", Color.Orange, true);
+						return false;
 					}
 				}
-			}
-			if (installedMinecraft != null)
+				return true;
+			});
+		}
+
+		// Each installer supplies its download and setup steps. Only the operation lock,
+		// diagnostics, configuration and notifications are common to all server types.
+		private async Task<bool> RunInstallationAsync(GameServer newServer, GameInfo gameData,
+			Func<Task<string?>> install, Func<Task<bool>>? installFramework = null, IProgress<string>? progress = null)
+		{
+			using var historyScope = ServerDiagnosticScope.Begin(newServer);
+			GameFix.ManualConfigWasCreated = false;
+			using ServerOperationLease operation =
+				ServerOperationCoordinator.TryBegin(
+					newServer,
+					ServerOperationKind.Install);
+			if (!operation.Acquired)
 			{
-				using MinecraftControlCenter panel = new(installedMinecraft);
-				panel.ShowDialog();
+				LogLocalized("ServerActions.Activity.InstallBlocked", Color.Orange, true, operation.FailureReason);
+				return false;
 			}
+
+			try
+			{
+				isDownloadActive = true;
+
+				LogLocalized("ServerActions.Activity.InstallStarted", Color.LightCyan, true, newServer.Game);
+				newServer.Status = StatusManager.GetStatus(ServerState.Installing);
+				Core.Instance.UpdateGridStatus();
+				_ = SendDiscordNotification(
+					newServer,
+					DiscordNotificationEvent.InstallStarted,
+					LocalizationManager.Get("ServerActions.Notification.InstallStarted.Title"),
+					LocalizationManager.Get("ServerActions.Notification.InstallStarted.Body", newServer.Game),
+					Color.Cyan);
+
+				string? errorMsg = await install();
+				if (errorMsg != null)
+				{
+					LogLocalized("ServerActions.Activity.InstallFailed", Color.Red, true, errorMsg);
+					newServer.Status = "Failed";
+					_ = SendDiscordNotification(
+						newServer,
+						DiscordNotificationEvent.InstallFailed,
+						LocalizationManager.Get("ServerActions.Notification.InstallFailed.Title"),
+						errorMsg,
+						Color.Red);
+					return false;
+				}
+
+				// Capture files supplied by the download before applying Synix settings.
+				progress?.Report(MinecraftAddOnText.Get("WritingServerSettings"));
+				await CollectGeneratedConfiguration(newServer, beforeSetup: true);
+				bool fixApplied = await GameFix.PostInstall(newServer);
+				if (fixApplied)
+					LogLocalized("ServerActions.Activity.MissingFilesReapplied", Color.Green, false, newServer.Game);
+				if (installFramework != null && !await installFramework()) return false;
+				newServer.IsFirstBoot =
+					fixApplied ||
+					gameData.NeedsConfigWarning ||
+					gameData.RequiresManualLaunchFiles;
+				progress?.Report(MinecraftAddOnText.Get("FinishingInstall"));
+				if (await RefreshServerIconAsync(newServer))
+				{
+					Core.Instance.UpdateGridStatus();
+					LogLocalized("ServerActions.Activity.IconUpdated", Color.Cyan, false, newServer.Game);
+				}
+				LogLocalized("ServerActions.Activity.InstallFinished", Color.Green, true, newServer.Game);
+				_ = SendDiscordNotification(
+					newServer,
+					DiscordNotificationEvent.InstallCompleted,
+					LocalizationManager.Get("ServerActions.Notification.InstallCompleted.Title"),
+					LocalizationManager.Get("ServerActions.Notification.InstallCompleted.Body", newServer.Game),
+					Color.LimeGreen);
+				RecordGameVerification(newServer.Game, GameVerificationKind.Install);
+				return true;
+			}
+			catch (Exception ex)
+			{
+				LogLocalized("ServerActions.Activity.InstallUnexpectedError", Color.Red, true, ex.Message);
+				_ = SendDiscordNotification(
+					newServer,
+					DiscordNotificationEvent.InstallFailed,
+					LocalizationManager.Get("ServerActions.Notification.InstallFailed.Title"),
+					ex.Message,
+					Color.Red);
+			}
+			finally
+			{
+				newServer.Status = StatusManager.GetStatus(ServerState.Stopped);
+				isDownloadActive = false;
+				FileHandler.SaveServers();
+				Core.Instance.UpdateGridStatus();
+			}
+			return false;
 		}
 
 		internal static bool ShouldConfirmSteamAccountForRetry(GameServer server, GameInfo game, bool interactive)
@@ -1146,7 +1153,22 @@ namespace Synix_Control_Panel.SynixEngine
 			return authenticationCount;
 		}
 
-		public async Task EditServerAndReport(GameServer server, bool openAutomation = false)
+		public async Task EditServerAndReport(GameServer server)
+		{
+			if (GameDatabase.IsMinecraft(server.Game))
+			{
+				using MinecraftControlPanel panel = new(server);
+				panel.ShowDialog();
+				return;
+			}
+			if (!CanEditServer(server)) return;
+			string previousFramework = server.ServerFramework ?? "Vanilla";
+			using ServerSettingsGUI editForm = new(server);
+			if (editForm.ShowDialog() == DialogResult.OK && editForm.NewServer is { } updatedServer)
+				await ApplyServerEditAsync(updatedServer, previousFramework);
+		}
+
+		internal bool CanEditServer(GameServer server)
 		{
 			using var historyScope = ServerDiagnosticScope.Begin(server);
 			if (server.Status == StatusManager.GetStatus(ServerState.Running) || (server.PID.HasValue && server.PID > 0))
@@ -1158,7 +1180,7 @@ namespace Synix_Control_Panel.SynixEngine
 						"ServerActions.ServerActive.Title"),
 					MessageBoxButtons.OK,
 					MessageBoxIcon.Warning);
-				return;
+				return false;
 			}
 
 			if (server.Status == StatusManager.GetStatus(ServerState.Installing) || server.Status == StatusManager.GetStatus(ServerState.Updating) || (server.SteamPID.HasValue && server.SteamPID > 0))
@@ -1174,7 +1196,7 @@ namespace Synix_Control_Panel.SynixEngine
 						"ServerActions.SystemBusy.Title"),
 					MessageBoxButtons.OK,
 					MessageBoxIcon.Warning);
-				return;
+				return false;
 			}
 
 			if (GameCapabilityResolver.UsesMinecraftLifecycle(server))
@@ -1193,92 +1215,105 @@ namespace Synix_Control_Panel.SynixEngine
 				{
 					LocalizedMessageBox.Show(SecretRedactor.Redact(exception.Message),
 						LocalizationManager.Get("MinecraftWorkspace.Title"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
-					return;
+					return false;
 				}
 			}
-			string previousFramework = server.ServerFramework ?? "Vanilla";
-			using (var editForm = new ServerSettingsGUI(server))
+			return true;
+		}
+
+		internal async Task ApplyManagedServerSettingsAsync(GameServer updatedServer)
+		{
+			using var historyScope = ServerDiagnosticScope.Begin(updatedServer);
+			await ApplyManagedConfigurationAsync(updatedServer);
+			SaveServerEdit(updatedServer);
+		}
+
+		private async Task ApplyManagedConfigurationAsync(GameServer updatedServer)
+		{
+			ConfigurationApplyResult configurationResult =
+				await GameFix.ApplyManagedConfiguration(updatedServer);
+
+			if (!configurationResult.Succeeded)
 			{
-				if (openAutomation) editForm.Shown += (_, _) => editForm.OpenAutomationPage();
-				if (editForm.ShowDialog() == DialogResult.OK && editForm.NewServer != null)
+				LogLocalized("ServerActions.Activity.ConfigError", Color.Red, true, configurationResult.Message);
+			}
+			else if (!configurationResult.Complete)
+			{
+				LogLocalized("ServerActions.Activity.ConfigWarning", Color.Orange, true, configurationResult.Message);
+			}
+			else if (configurationResult.Changed)
+			{
+				LogLocalized("ServerActions.Activity.ConfigChanged", Color.Green, false, configurationResult.Message);
+			}
+		}
+
+		private void SaveServerEdit(GameServer updatedServer)
+		{
+			FileHandler.SaveServers();
+			LogLocalized("ServerActions.Activity.SettingsSaved", Color.Green, false, updatedServer.ServerName);
+			Core.Instance.UpdateGridStatus();
+		}
+
+		private async Task ApplyServerEditAsync(GameServer updatedServer, string previousFramework)
+		{
+			using var historyScope = ServerDiagnosticScope.Begin(updatedServer);
+			await ApplyManagedConfigurationAsync(updatedServer);
+			GameInfo? definition = GameDatabase.GetGame(updatedServer.Game);
+			if (definition != null &&
+				OxideRuntimeManager.IsEnabled(updatedServer, definition) &&
+				!previousFramework.Equals(
+					OxideRuntimeManager.FrameworkName,
+					StringComparison.OrdinalIgnoreCase))
+			{
+				try
 				{
-					GameServer updatedServer = editForm.NewServer;
-					ConfigurationApplyResult configurationResult =
-						await GameFix.ApplyManagedConfiguration(updatedServer);
-
-					if (!configurationResult.Succeeded)
-					{
-						LogLocalized("ServerActions.Activity.ConfigError", Color.Red, true, configurationResult.Message);
-					}
-					else if (!configurationResult.Complete)
-					{
-						LogLocalized("ServerActions.Activity.ConfigWarning", Color.Orange, true, configurationResult.Message);
-					}
-					else if (configurationResult.Changed)
-					{
-						LogLocalized("ServerActions.Activity.ConfigChanged", Color.Green, false, configurationResult.Message);
-					}
-
-					GameInfo? definition = GameDatabase.GetGame(updatedServer.Game);
-					if (definition != null &&
-						OxideRuntimeManager.IsEnabled(updatedServer, definition) &&
-						!previousFramework.Equals(
-							OxideRuntimeManager.FrameworkName,
-							StringComparison.OrdinalIgnoreCase))
-					{
-						try
-						{
-							isDownloadActive = true;
-							await OxideRuntimeManager.InstallOrUpdateAsync(
-								updatedServer,
-								definition,
-								(message, color) => Log(message, color, true));
-						}
-						catch (Exception exception)
-						{
-							updatedServer.ServerFramework = OxideRuntimeManager.VanillaFrameworkName;
-							updatedServer.ServerFrameworkVersion = "Official";
-							LogLocalized("ServerActions.Activity.OxideError", Color.Red, true, exception.Message);
-							LocalizedMessageBox.Show(
-								LocalizationManager.Get(
-									"ServerActions.Oxide.VanillaFallback.Body",
-									LocalizationManager.TranslateRuntimeText(
-										exception.Message)),
-								LocalizationManager.Get(
-									"ServerActions.Oxide.InstallFailed.Title"),
-								MessageBoxButtons.OK,
-								MessageBoxIcon.Error);
-						}
-						finally
-						{
-							isDownloadActive = false;
-						}
-					}
-					else if (previousFramework.Equals(
-						OxideRuntimeManager.FrameworkName,
-						StringComparison.OrdinalIgnoreCase) &&
-						string.Equals(
-							updatedServer.ServerFramework,
-							OxideRuntimeManager.VanillaFrameworkName,
-							StringComparison.OrdinalIgnoreCase))
-					{
-						updatedServer.ServerFrameworkVersion =
-							OxideRuntimeManager.VanillaRestoreRequiredVersion;
-						LogLocalized("ServerActions.Activity.OxideRestoreRequired", Color.Orange, true);
-						LocalizedMessageBox.Show(
-							LocalizationManager.Get(
-								"ServerActions.Oxide.RestoreOfficial.Body"),
-							LocalizationManager.Get(
-								"ServerActions.Oxide.RestoreOfficial.Title"),
-							MessageBoxButtons.OK,
-							MessageBoxIcon.Information);
-					}
-
-					FileHandler.SaveServers();
-					LogLocalized("ServerActions.Activity.SettingsSaved", Color.Green, false, updatedServer.ServerName);
-					Core.Instance.UpdateGridStatus();
+					isDownloadActive = true;
+					await OxideRuntimeManager.InstallOrUpdateAsync(
+						updatedServer,
+						definition,
+						(message, color) => Log(message, color, true));
+				}
+				catch (Exception exception)
+				{
+					updatedServer.ServerFramework = OxideRuntimeManager.VanillaFrameworkName;
+					updatedServer.ServerFrameworkVersion = "Official";
+					LogLocalized("ServerActions.Activity.OxideError", Color.Red, true, exception.Message);
+					LocalizedMessageBox.Show(
+						LocalizationManager.Get(
+							"ServerActions.Oxide.VanillaFallback.Body",
+							LocalizationManager.TranslateRuntimeText(
+								exception.Message)),
+						LocalizationManager.Get(
+							"ServerActions.Oxide.InstallFailed.Title"),
+						MessageBoxButtons.OK,
+						MessageBoxIcon.Error);
+				}
+				finally
+				{
+					isDownloadActive = false;
 				}
 			}
+			else if (previousFramework.Equals(
+				OxideRuntimeManager.FrameworkName,
+				StringComparison.OrdinalIgnoreCase) &&
+				string.Equals(
+					updatedServer.ServerFramework,
+					OxideRuntimeManager.VanillaFrameworkName,
+					StringComparison.OrdinalIgnoreCase))
+			{
+				updatedServer.ServerFrameworkVersion =
+					OxideRuntimeManager.VanillaRestoreRequiredVersion;
+				LogLocalized("ServerActions.Activity.OxideRestoreRequired", Color.Orange, true);
+				LocalizedMessageBox.Show(
+					LocalizationManager.Get(
+						"ServerActions.Oxide.RestoreOfficial.Body"),
+					LocalizationManager.Get(
+						"ServerActions.Oxide.RestoreOfficial.Title"),
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Information);
+			}
+
+			SaveServerEdit(updatedServer);
 		}
 
 		public async Task<bool> ExecuteStartSequence(GameServer server, string status = "", bool remoteRequest = false)

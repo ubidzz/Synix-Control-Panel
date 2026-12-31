@@ -1,6 +1,9 @@
 # Minecraft Control Center
 
-For an existing server, select it on the Synix dashboard and click **Minecraft panel**. For a new server, click **Add Server → Minecraft server → Choose server type**.
+Open **Minecraft** beside **Add Server** on the Synix dashboard. The list at the top contains only Minecraft servers. Choose one to manage it, or select a Minecraft row on the dashboard and click **Minecraft panel**.
+
+- **New server** opens the server software picker. It opens automatically when you have no Minecraft servers. Minecraft uses its own setup and installer. It does not require SteamCMD, a Steam account or a Steam app ID. Use **Add Server** for other games.
+- **Import server** adds an existing server folder. Choose the folder containing `Start.bat` for Java or `bedrock_server.exe` for Bedrock, then confirm the edition and ports. Synix reads the world settings and existing ports in `server.properties`. If a port is missing, you can enter it before importing. The original server files stay in place.
 
 ## 1. Pick the server that fits your players
 
@@ -14,11 +17,17 @@ For an existing server, select it on the Synix dashboard and click **Minecraft p
 | A server with parallel regions | Folia | Use plugins that [declare Folia support](https://docs.papermc.io/paper/dev/folia-support/). |
 | Players using Bedrock Edition | Bedrock | Choose Bedrock behavior and resource packs. |
 
-Set **Game Version** under **Server identity**. Check **Minecraft Runtime** for the loader build and required Java version. The new-server picker can suggest an earlier release when the latest one has no usable build. Check the displayed version against your pack before you save. Vanilla and Bedrock need no loader selection.
+![The Java setup for a NeoForge server, with the Minecraft release and required Java version together.](images/minecraft-setup.png)
 
-Choose an install folder, finish the review and save. **Activity & Diagnostics** shows the loader, elapsed time and current step. If Synix asks to install a compatible Java runtime, review the prompt. If setup fails, check the last installer message before retrying.
+1. In **Server & version**, name the server and choose an empty folder or keep the default. You can also set the message players see.
+2. For Java, check **Minecraft version**, **Loader or server build** and **Required Java**. The new-server picker can suggest an earlier release if the latest one has no compatible build. Compare it with your modpack. NeoForge lists which versions have stable and beta builds. Vanilla and Bedrock need no loader build.
+3. In **World & network**, set the world name, seed, game mode, player limit and ports. Java includes a memory limit, optional query and RCON settings. Bedrock has separate IPv4 and IPv6 ports.
+4. Optionally set up backups, updates and restarts in **Automation** or notifications in **Discord**. You can go straight to **Review** to keep the defaults.
+5. Confirm the software, world, ports and folder. Click **Install server**. If Synix asks to install a compatible Java runtime, review the prompt.
 
-The Minecraft panel opens after a successful installation. You can add content before starting the server.
+![Review shows the selected software, world, ports and folder before installation.](images/minecraft-review.png)
+
+The Minecraft panel shows the current step and elapsed time. After setup it opens your server overview. You can add content before starting the server. If installation fails, check server history and use **Install / update** on the saved server to retry.
 
 ## 2. Check the server
 

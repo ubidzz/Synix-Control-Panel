@@ -484,8 +484,10 @@ public sealed class UserGuidanceTests
 			try
 			{
 				using ServerSettingsGUI setup = new();
-				ComboBox minecraftEdition = Assert.IsAssignableFrom<ComboBox>(
-					setup.Controls.Find("cmbMinecraftEdition", true).Single());
+				Assert.Empty(setup.Controls.Find("cmbMinecraftEdition", true));
+				using var minecraft = new SynixApp.UI.ServerManagement.MinecraftServerSetup("Vanilla");
+				Assert.Empty(minecraft.Controls.Find("pnlPageGeneral", true));
+				Assert.Single(minecraft.Controls.Find("minecraftVersionPicker", true));
 
 				Assert.IsType<ServerSettingsGeneralPage>(setup.Controls.Find("pnlPageGeneral", true).Single());
 				Assert.IsType<ServerSettingsSecurityPage>(setup.Controls.Find("pnlPageSecurity", true).Single());
@@ -494,9 +496,6 @@ public sealed class UserGuidanceTests
 				Assert.IsType<ServerSettingsAutomationPage>(setup.Controls.Find("pnlPageAutomation", true).Single());
 				Assert.IsType<DiscordSettingsPage>(setup.Controls.Find("discordSettingsPage", true).Single());
 				Assert.IsType<ServerSettingsInstallPage>(setup.Controls.Find("pnlPageInstall", true).Single());
-				Assert.Equal(
-					[MinecraftControlProfile.JavaEdition, MinecraftControlProfile.BedrockEdition],
-					minecraftEdition.Items.Cast<string>());
 			}
 			catch (Exception exception)
 			{

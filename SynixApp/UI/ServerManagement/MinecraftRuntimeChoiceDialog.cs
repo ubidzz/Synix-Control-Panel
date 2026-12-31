@@ -14,8 +14,9 @@ internal sealed class MinecraftRuntimeChoiceDialog : Form
 {
 	internal string Choice { get; private set; } = "";
 
-	internal MinecraftRuntimeChoiceDialog()
+	internal MinecraftRuntimeChoiceDialog(bool embedded = false)
 	{
+		if (embedded) FormBorderStyle = FormBorderStyle.None;
 		Text = Get("CreateTitle");
 		Font = new Font("Segoe UI", 10);
 		BackColor = SettingsPalette.Window;
@@ -41,11 +42,18 @@ internal sealed class MinecraftRuntimeChoiceDialog : Form
 				MinecraftPluginRuntime.IsPluginRuntime(runtime) ? "PluginType" : runtime == "Vanilla" ? "JavaType" : "ModType";
 			var tile = new RuntimeButton(runtime, Get(type), Get("Why" + runtime))
 				{ Dock = DockStyle.Fill, Name = "pick" + runtime, Margin = new(5), TabIndex = i };
-			tile.Click += (_, _) => { Choice = runtime; DialogResult = DialogResult.OK; };
+			tile.Click += (_, _) =>
+			{
+				Choice = runtime;
+				DialogResult = DialogResult.OK;
+				if (!TopLevel) Close();
+			};
 			body.Controls.Add(tile, i % 3, 1 + i / 3);
 		}
 		var cancel = new ModernSettingsButton { Text = Get("Cancel"), DialogResult = DialogResult.Cancel,
 			Anchor = AnchorStyles.Right, Margin = new(5, 7, 5, 0), Size = new(120, 38) };
+		cancel.Name = "cancelMinecraftChoice";
+		cancel.Click += (_, _) => { if (!TopLevel) Close(); };
 		body.Controls.Add(cancel, 2, 4);
 		CancelButton = cancel;
 		Controls.Add(body);

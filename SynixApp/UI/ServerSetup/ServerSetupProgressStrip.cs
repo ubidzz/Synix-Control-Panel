@@ -8,7 +8,7 @@ using Synix_Control_Panel.SynixApp.Design.Controls;
 
 namespace Synix_Control_Panel.SynixApp.UI.ServerSetup;
 
-/// <summary>Setup checkpoints only; installation progress belongs to the dashboard.</summary>
+/// <summary>Shows the steps up to the final save or install action.</summary>
 public sealed class ServerSetupProgressStrip : UserControl
 {
 	internal enum StepState { Waiting, Attention, Complete, Next, Ready, Current }
