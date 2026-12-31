@@ -11636,13 +11636,13 @@ ARK ta ben skodje kel modifikason li di {2} óras ki bu ta kumesa servisu. Synix
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Deskargason i prugrésu</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ten rcon.password; Bedrock ka ten ninhun pontu final di Java RCON. Konpurtason di konfigurason di UTF-8 ka ta stabiliza maneja di karater di kada kliente di RCON. Manda pa otu algen Manda pa otu algen Servisu i Klijente ta konkorda.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Nhos tene kada paket di kontenti i filelist.xml djuntu y nhos dexa packet na konfigurason di servidor. Detalhes di guia ki sta publikadu, ki ta dipende di verson; ta verifika kaminhu di kurenti.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Uza kel orientason li pa bu kria bu primeru servidor. Synix ta uza-l na kel PC li, nton dexa PC ligadu kantu algen sta ta toka. Bu ka meste skrebe un mandamentu di lansamentu pa un konfigurason normal.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Uza kel orientason li pa bu kria bu primeru servidor. Synix ta uza-l na kel PC li, nton dexa PC ligadu kantu algen sta ta toka. Bu ka meste skrebe un mandamentu di lansamentu pa un konfigurason normal.
 
-1. Abri Synix i dexa SteamCMD kontrola di dependénsia kaba.
-2. Skodje Agrega servidor, dipôs kria un novu servidor. Si arquiu di servidor dja sta, skodje Importa Servidor Existu.
-3. Óras ki bu ta skodje un nómi di servidor, skodje kel jogo. Skodje ediçon, verson di jogu, ô karga si es opson ta parse.
+1. Synix → Diskursu di servidor → Minecraft    •    di otus — Abri Synix i dexa SteamCMD kontrola di dependénsia kaba.
+2. Minecraft → New server / Import server    •    di otus — Skodje Agrega servidor, dipôs kria un novu servidor. Si arquiu di servidor dja sta, skodje Importa Servidor Existu.
+3. Minecraft → Server &amp; version (Nome di servidor, Instala kartidja)    •    di otus — Óras ki bu ta skodje un nómi di servidor, skodje kel jogo. Skodje ediçon, verson di jogu, ô karga si es opson ta parse.
 4. Ka bu dexa di faze kel-li, é sô si bu meste más. Revizita kes pájina di konfigurason ki sta ativadu i rezolve es mensagem di konfigurason ki sta na baxu.
-5. Skodje Salva servidor. Kel-li ta poi un entrada na panel; kel-li ka krê fla ma jogu dja kaba di instala.
+5. Minecraft → Review → Install server    •    di otus — Skodje Salva servidor. Kel-li ta poi un entrada na panel; kel-li ka krê fla ma jogu dja kaba di instala.
 6. Skodje kel entrada i skodje kumesa. dexa download y preparason di prumeru kumesa ta kaba, sigindu kualker informason ki Synix ta mostra.
 7. Konpleta kualker konfigurason ki ta pertense a jogu, sima un akordu, enskrivimentu di konta, ô kria un seson na se administrador di servidor na jogu.
 8. Konxe-u di es konputador ô di otu aparatu na bu rede di kaza. Óras ki kel-li ta funsiona, faze un kopera antis di poi modifikason ô faze mudansa prinsipal.
@@ -11859,19 +11859,19 @@ Si nu kaba ku un skrita di informason ô di monitorizason di rekursus, ka ta kab
 2. Edita skriptu di konfigurason di servidor pa defini lista di seleison di mapa, tickers i palavra-passe.
 
 3. Dokumentason ofisial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Diskursu di servidor → Minecraft → Import server → Folda di servidor (Java → Start.bat, Bedrock → bedrock_server.exe). Skodje ediçon di Minecraft antis di skodje modifikason ô konfigurason di konekson. Java i Bedrock é tipu di servidor separadu; Bedrock é ka un kargador di Java.
 
 SETU DI SERVIÇÃO
-1. Faze un entrada di Minecraft i skodje Java ô Bedrock.
-2. Pa Java, skodje verson di Minecraft, kargador i verson di kargador konpativel oferidu pa selectores.
-3. Revizita mundu, módi di jogu nativu, limiti di jogador, memória, portus i sirvisu ativadu.
-4. Salva i kumesa pa Synix.
-5. Lé kalker konsedju ô skrebedu antis di seta-l.
-6. Spéra pa mundu kaba di karga, dipôs djunta-u ku kel ki ta parse na ediçon i na verson di kliente.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nome di servidor, Instala kartidja. Pa Java, skodje verson di Minecraft, kargador i verson di kargador konpativel oferidu pa selectores.
+3. World &amp; network → Mapa / mundu, Semi di mundu, Modi di jogu, Jogu di max, Portus (Java → Servidor RAM (GB), Query, RCON)
+4. Óras ki ta fazedu — Automation (Rekuperason, Reinizia) · Discord
+5. Review → Install server. Lé kalker konsedju ô skrebedu antis di seta-l.
+6. kumesa. Spéra pa mundu kaba di karga, dipôs djunta-u ku kel ki ta parse na ediçon i na verson di kliente.
 7. Dianti di modifikason, faze un kopia di kel mundu ki ta trabadja.
 
 Java I BEDROCK
-Java opson ta inklui Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, i Purpur undi ki konstruson sta disponível. Uza verson i faze selector; Paper i Purpur ta uza plugins, enkuantu Fabric / Quilt, Forge i NeoForge ta uza ses modifikason. Synix ta fazedu download di runtime skodjedu na se provedor ofisial.
+Java → Server &amp; version → Verson di jogu + Karga. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Inspesa metadata y dependênsias di JAR, géra add-ons individual, ô revisa un paket di servidor kompletu. Uza verson di jogu i konstruson di karga. Verifikason di konpatibilidadi é konsedju y ka ta prova ma kódigu é siguru ô ma tudu mod ta funsiona.
 
 Bedrock ta uza paketu ofisial di Bedrock Dedicated Server i ka ta uza Java.
 
@@ -11881,14 +11881,14 @@ Skodje kel karga ki bu modus ta pidi. Konpara ku verson di Minecraft, kargador, 
 Paketu Fabric / Quilt, Forge, NeoForge i paketu di plug-in-server ka ta skrebedu. Kria un folda di modus ô plugins ka ta instala kargador ô kuadru di servidor ki es meste. Browse Catalog é ka un modpack automátiku ô instalason di dependénsia.
 
 KONGRASON
-Konfigura ta administra server.properties y setus espesifikus pa ediçon. Java ta oferese módi di spetador. Valór tékniku no komandu kontinua iha forma ne'ebé Minecraft espera.
+Konstruson di servidor → Edison (Java / Bedrock). Java ta oferese módi di spetador. Valór tékniku no komandu kontinua iha forma ne'ebé Minecraft espera.
 
-Na opson di servidor, abri Sentru di Kontrola Minecraft. Na se pájina Konfigurações sta lista di arquivos di konfigurason ki ta pode ser editadu na servidor. Edit File ta da modifikason di testu; Editor estruturadu ta oferese editor di formatu ki dja sta. Tudu dôs ta salva mudansa kantu kel servidor sta paradu. Valoris konxedu di server.properties sima puertos, limiti di jogador, mundu, sédu, modu i konfigurações di kanal di kumandamentu també ta atualiza entrada guardadu di Synix. Nomi/MOTD reklamadu sta separadu di nomi di entrada lokal. Modi ki nu ta konxe modi ki nu ta konxe?
+Ka bu dexa-l. → Kontinua → Modifika arquivo ki bu skodje / Editor estruturadu. Edita server.properties y modi/plugin konfigurason di file. Valoris uzadu pa Synix ta sinkronizadu óras ki server.properties sta guardadu. Nomi di anúnsiu / MOTD sta separadu di nómi lokal di es entrada. REFREACH ta karga más modifikason di konfigurason externu kantu el sta paradu.
 
 Synix ta lê di volta kes konfiguração antis di modifika entri ô kumesa-l, y óras ki ta uzadu Refresh. Si un modifikason externu é invalidu ô ta konflita ku otu entrada, korri prubléma di nómi envês di kumesa kel servidor. Un editor ta nega skrebe un arquivo ki muda desdi ki el abri; abri-l otu bês pa bu karga kes novu kontenti.
 
 KANDA ki ta muda ténpu di servisu
-Nhos tene un kopera di servidor kompletu antis di muda versons ô kargadoris. Skodje novu runtime na Setup, salva entri revizuadu, dipôs skodje Aplika runtime na Minecraft Control Center. Synix ta pripara runtime ofisial di manera separadu, ta konserva server.properties i folders di mundu, y ta regista arquivos di runtime ki sta skodjedu. Kel-li ka ta kumesa di manera automátiku. Prumeru é blokadu, purk un runtime gravadu y profilu skodjedu ka ta konkorda.
+Nhos tene un kopera di servidor kompletu antis di muda versons ô kargadoris. Konstruson di servidor → Server &amp; version → Save changes → Prugrama → Install / update. Synix ta pripara runtime ofisial di manera separadu, ta konserva server.properties i folders di mundu, y ta regista arquivos di runtime ki sta skodjedu. Kel-li ka ta kumesa di manera automátiku. Prumeru é blokadu, purk un runtime gravadu y profilu skodjedu ka ta konkorda.
 
 Un volta di arquivo ka ta anula mudansa na mundu ki fazedu dipôs ki servidor kumesa. Ka bu pensa ma un mundu ki ta abri ku Minecraft más nobu ô modi diferenti pode ser kargadu ku seguransa pa un runtime más antigu; Na lugar di kel-li, nu ta rekupera respaldu kompletu.
 
@@ -12106,10 +12106,10 @@ Si prubléma kontinua ta kontínua, skrebe akson ki dja fazedu, erru ki dja faze
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Kel servidor dedikadu ta kria GameUserSettings.ini. Synix ta preserva kel arquivo jenéradu y ta géra konfigurações di servidor fornecido através di opson di lansamentu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requer un konpitível Metamod:Source i SourceMod build pa es verson di servidor. Plugins .smx kompiladu ta bai na fortressforever/addons/sourcemod/plugins; Traduções, gamedata e extensions ki ta acompanha ta mante ses folders dokumentadu.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testus di konekson i konta di jugador</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALA ô ATUTA un MODPACK di servidor
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALA ô ATUTA un MODPACK di servidor
 1. Faze un kopia di servisu interu i para kel servisu. Uza Synix ku autorizason normal di Windows.
-2. Prumeru, seta i aplika verson Minecraft, karga, i karga.
-3. Mods &amp; plugins → Paké di importason / atualizason  ·  JAR / ZIP / MRPACK
+2. Prumeru, seta i aplika verson Minecraft, karga, i karga. Konstruson di servidor → Server &amp; version → Save changes → Prugrama → Install / update
+3. Minecraft Sentru di Kontrola → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Modus di servidor opcional ta ser salta si ka enklui modus di servidor opcional é skodjedu. Ningen ka ta importa entri Modrinth y overrides di kliente.
 5. Revizita rezultadu di skaneamentu, verifikason di metadata, konteúdu ki ka sta skaneadu, i kada faxu ki ta ben agravadu, ranja ô tiradu. Konfirma sô si fonte i mudansa é apropriadu.
 6. Kumesa manualmente dipôs di instalason, lé konsolu, y teste un konekson di klienti ki ta konbina.
@@ -12572,14 +12572,14 @@ Para kel servidor antis di ROLL BACK Import. Kel-li ta inverti importason interu
 Pa un ID administradu pa prestador, Remove Selected ta elimina kel ID di konfigurason ki Synix ta apoia; é ka un rolo di pakoti lokal. Synix ta skrebe mudansa ki el ta faze, ka tudu modifikason manual. Mantene kopertus independenti di servidor kompletu: purkâ un mod pode faze un mundu ki ka pode ser kargadu ô purkâ konteúdu ki é propi di mod.
 
 Un tabela xeiu ta signifika ma ka ten add-ons ki ta konpara ku área di instalason y buska ki es skodjedu. Pur favor, djobe pa buska y djobe profilu, folda i kuadru antis di asumi ma tudu arquivos na disk foi buskadu.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Abri Add Server → Game Support Catalog pa odja kuzê ki Synix sabe sobri un jogo antis di kria un entrada. Kel katálogu ta uza difinison ki sta djuntu ku bu aplikason instaladu.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Abri Add Server → Game Support Catalog pa odja kuzê ki Synix sabe sobri un jogo antis di kria un entrada. Kel katálogu ta uza difinison ki sta djuntu ku bu aplikason instaladu.
 
 1. Nhos djobe nómi di jogu.
 2. Uza filtru di konfigurason, djogu-datus, crosssplay, konpatibilidadi ô verifikason pa restringi kel lista.
 3. Skodje kel jogu i abri se detálus, ô kliká dôs bês na se fila.
 4. Lé informason di konfigurason, prugramas di servidor, rekizitu i verifikason.
 
-Skrebe filtru si jogu ka sta. Minecraft's Java i Bedrock é parti di se flusu di trabadju di konfigurason envês di dôs sistema mod interchangeabel.
+Filtros klaru    •    Java / Bedrock → Diskursu di servidor → Minecraft
 
 Lé ku kuidadu
 Un profilu pode oferese un konfigurason gestadu, un konfigurason orientadu, ajustes di lansamentu, ô apoiu limitadu/básiku. Un aplikavel ki sta na lista ô Steam AppID ta deskreve modi ki instalason ta funsiona; el ka ta sertifika tudu liberason di jogu.
@@ -13011,17 +13011,17 @@ Nhos fika ku kel kopera original ti ki nhos testa kel servidor restauradu i un k
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Szenariu</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Modifikason kompiladu konpativel ta bai na Mods/UserCode. Konkorda ku verson di Eco di API i guarda bens ki ta asisti.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Un operason di servidor sta ta kontisi</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importa Servidor Existu ta rejista un instalason apoia ki dja sta na disk. É ka un reinstaladu y é diferenti di importason di un paket di transferénsia Synix kompletu.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importa Servidor Existu ta rejista un instalason apoia ki dja sta na disk. É ka un reinstaladu y é diferenti di importason di un paket di transferénsia Synix kompletu.
 
 Antis di bu importa
 Faze un kópia di kopera separadu, inkluindu kalker salvas fora di folda di instalason. Para kel servidor i disabilita un otu administrador ô agendador ki pode kumesa-l kantu Synix sta ta manda-l.
 
 NHA INSTALASON
-1. Skodje Agrega Servidor → Importa Servidor Existu.
+1. Minecraft → Import server    •    di otus — Skodje Agrega Servidor → Importa Servidor Existu.
 2. Skodje folda di instalason di servidor verdaderu, ka un raparti, arquivo ZIP, ô folda di kliente di jogu.
 3. Dexa Synix inspeta-l, dipôs konfirma jogu detetadu, ediçon, izekutivel i konfigurasons.
 4. Da entrada un nómi úniku i kompleta kualker valor ki falta.
-5. Konpleta importason, abri Konfigurason i reviza ses kaminhu y portus.
+5. Minecraft → Konstruson di servidor → World &amp; network (Portus)    •    di otus — Konpleta importason, abri Konfigurason i reviza ses kaminhu y portus.
 6. Faze prontu, dipôs faze un kumunidadi di kumunidadi. Verifika si mundu i konfigurason ki bu krê fazeba staba karregadu.
 
 Kuzê ki ta muda?
@@ -13732,7 +13732,7 @@ Opson di Satisfactory na vida API ta pertence a se Centro di Kontroli i es sta s
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Uza ID di projetu CurseForge ku argumentu -mods di jogu. Pakete di WindowsServer ku identidadi di providoris debe kumpanha; ta kopia un folda .uplugin so ka ta rejista un mod gestadu pa provedor.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Kontinua só dipôs ki bu odja kes passus di konfigurason.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>N sta prontu</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Skodje konfigura pa un servidor izisti, ô uza janela di konfigurason óras ki bu kre un. Modifika sô kes párti ki ta aplika na bu jogu.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Konstruson di servidor    •    di otus — Skodje konfigura pa un servidor izisti, ô uza janela di konfigurason óras ki bu kre un. Modifika sô kes párti ki ta aplika na bu jogu.
 
 Modi ki nu ta faze kel-li
 Módus di kumunidadi ta insentiva na konfiguraisons komunas i na kumandamentu di lansamentu rekomendadu. Módus avansadu ta revelá kontrolu tékniku adicionais, inkluindu RCON apoia y opson di lansamentu na fórma. Modi ki ta muda ka ta borra valor guardadu. Notifikason di Discord sta disponível na tudu dôs modu.

@@ -1836,13 +1836,13 @@ Synix會保留每個它所取代的配置檔案的.synix.bak副本。</value></d
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD 下載和進度</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java有rcon.password；Bedrock沒有內建Java RCON端點。 UTF-8配置支援並沒有建立每個RCON客戶端的字元處理。 確認正確的伺服器和客戶端 。</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>將每個內容包和 filelist.xml 放在一起，並在伺服器配置中啟用包。 已發布的指南標示版本相關的細節；檢查當前的路徑。</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>使用本指南來建立你的第一個伺服器。 Synix在這臺電腦上執行它，所以當人們在玩的時候，請讓電腦開著。 您不需要為正常支援的設定編寫啟動命令。
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>使用本指南來建立你的第一個伺服器。 Synix在這臺電腦上執行它，所以當人們在玩的時候，請讓電腦開著。 您不需要為正常支援的設定編寫啟動命令。
 
-1. 開啟Synix並讓SteamCMD依賴關係檢查完成。
-2. 選擇新增伺服器，然後建立新伺服器。 如果伺服器檔案已經存在,請選擇匯入現有伺服器 。
-3. 在常規中，輸入唯一的伺服器名稱，並選擇遊戲。 如果出現選項,請選擇版本、遊戲版本或載入程式。
+1. Synix → 伺服器面板 → Minecraft    •    其他 — 開啟Synix並讓SteamCMD依賴關係檢查完成。
+2. Minecraft → New server / Import server    •    其他 — 選擇新增伺服器，然後建立新伺服器。 如果伺服器檔案已經存在,請選擇匯入現有伺服器 。
+3. Minecraft → Server &amp; version (伺服器名稱, 安裝資料夾)    •    其他 — 在常規中，輸入唯一的伺服器名稱，並選擇遊戲。 如果出現選項,請選擇版本、遊戲版本或載入程式。
 4. 保留建議的值，除非你需要不同的東西。 檢視已啟用的設定頁面，並解決底部的確切所需設定訊息。
-5. 選擇儲存伺服器。 這會在儀錶板中新增一個條目；但並不表示遊戲已完成安裝。
+5. Minecraft → Review → Install server    •    其他 — 選擇儲存伺服器。 這會在儀錶板中新增一個條目；但並不表示遊戲已完成安裝。
 6. 選擇該專案並選擇開始。 等待下載和首次啟動準備完成, 按照任何提示 Synix 顯示.
 7. 完成遊戲所擁有的任何設定,例如協議、帳戶登入或在遊戲伺服器管理器中建立會話。
 8. 從此電腦或家庭網路上的其他裝置加入。 一旦它工作, 在新增模組或作出重大改變之前, 建立一個備份.
@@ -2059,19 +2059,19 @@ Synix 傳送 server.GenerateAPIToken，讀取完整的新鮮輸出，驗證本�
 2. 編輯伺服器設定指令碼以定義對映選擇列表、標記和密碼。
 
 3. 官方檔案：https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>伺服器面板 → Minecraft → Import server → 伺服器資料夾 (Java → Start.bat, Bedrock → bedrock_server.exe). 在選擇模組或連線設定之前，先選擇版本Minecraft。 Java和Bedrock是不同的伺服器型別；Bedrock不是Java載入器。
 
 設定伺服器
-1. 建立一個 Minecraft 條目，並選擇 Java 或 Bedrock。
-2. 對於 Java, 選擇選擇器提供的 Minecraft 版本、載入程式和相容載入程式版本。
-3. 檢視世界、本地遊戲模式、玩家限制、記憶體、埠和啟用的安全欄位。
-4. 儲存並開始透過 Synix 。
-5. 在接受之前, 請先閱讀任何協議或初始化提示。
-6. 等待世界完成載入,然後使用匹配的客戶端版本和版本加入。
+1. New server → Java / Bedrock
+2. Server &amp; version → 伺服器名稱, 安裝資料夾. 對於 Java, 選擇選擇器提供的 Minecraft 版本、載入程式和相容載入程式版本。
+3. World &amp; network → 地圖 / 世界, 世界種子, 遊戲模式, 玩家人數上限, 埠 (Java → 伺服器記憶體 (GB), Query, RCON)
+4. 選填 — Automation (備份, 重新啟動) · Discord
+5. Review → Install server. 在接受之前, 請先閱讀任何協議或初始化提示。
+6. 啟動. 等待世界完成載入,然後使用匹配的客戶端版本和版本加入。
 7. 在新增模組之前備份工作世界。
 
 Java和床墊
-Java的選擇包括Vanilla、Fabric / Quilt、Forge、NeoForge、Paper和Purpur，這裡是可用的版本。 使用版本和構建選擇器；Paper和Purpur使用外掛，而Fabric / Quilt、Forge和NeoForge使用其匹配的模組。 Synix 從官方供應商下載所選定的執行時。
+Java → Server &amp; version → 遊戲版本 + 載入器. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → 外掛. 檢查 JAR 後設資料和依賴關係,管理單獨的附加元件,或檢視完整的伺服器包。 使用包的確切遊戲版本和載入器建構。 相容性檢查是建議性的，並不證明程式碼是安全的，也不證明每個模組都能運作。
 
 Bedrock使用官方的 Bedrock Dedicated Server 包，而不使用 Java。
 
@@ -2081,14 +2081,14 @@ Bedrock使用官方的 Bedrock Dedicated Server 包，而不使用 Java。
 Fabric / Quilt、Forge、NeoForge和plugin-server包不能互換。 建立模組或外掛資料夾不會安裝所需的載入器或伺服器框架。 瀏覽目錄 不是自動的 modpack 或依賴性安裝。
 
 配置
-設定 管理 server.properties 和版本特定的設定。 Java也提供觀眾模式。 技術值和命令保持Minecraft期望的形式。
+伺服器設定 → 版本類型 (Java / Bedrock). Java也提供觀眾模式。 技術值和命令保持Minecraft期望的形式。
 
-從伺服器選項，開啟Minecraft控制中心。 其設定頁面列出了伺服器的可編輯配置檔案。 Edit File 提供文字編輯； Structured Editor 提供現有的格式感知編輯器。 兩者都在伺服器停止時儲存變更。 已知的server.properties值，例如埠、玩家限制、世界、種子、模式和命令通道設定也會更新Synix的儲存專案。 宣傳的name/MOTD與本地條目名稱不同。 未知的模組設定保留在它們自己的檔案中。
+停止 → 設定與檔案 → 編輯所選檔案 / 結構化編輯器. 編輯server.properties和mod/plugin配置檔案。 Synix使用的值在server.properties儲存時同步。 宣傳名稱/MOTD與此條目的當地名稱不同。 重新整理重新載入外部配置編輯而停止。
 
 Synix 在編輯條目或啟動它之前重新讀取這些設定，並在停止時使用重新整理。 如果外部編輯無效或與其他條目相衝突, 修正指定的問題, 而不是重複啟動伺服器. 編輯器拒絕覆蓋自開啟以來已更改的檔案；重新開啟以載入新內容。
 
 更改伺服器執行時
-在更改版本或載入程式之前保留完整的伺服器備份。 在安裝程式中選擇新的執行時，儲存已檢視的條目，然後在 Minecraft 控制中心中選擇 應用執行時。 Synix 分開準備官方執行時，保留server.properties和世界資料夾，並記錄替換的執行時檔案。 它不會自動啟動伺服器。 如果已記錄的執行時和選定的配置檔案不一致，則會阻止開始。
+在更改版本或載入程式之前保留完整的伺服器備份。 伺服器設定 → Server &amp; version → Save changes → 總覽 → Install / update. Synix 分開準備官方執行時，保留server.properties和世界資料夾，並記錄替換的執行時檔案。 它不會自動啟動伺服器。 如果已記錄的執行時和選定的配置檔案不一致，則會阻止開始。
 
 檔案回滾不會撤銷伺服器啟動後所做的世界更改。 永遠不要假設使用更新的 Minecraft 或不同的模組開啟的世界可以安全地由更舊的執行時載入; 取而代之的是恢復匹配的完整備份。
 
@@ -2306,10 +2306,10 @@ Synix 驗證本地端點屬於所選的伺服器，並將其證書釘上。 不�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>專用伺服器建立GameUserSettings.ini 。 Synix 保留生成的檔案，並管理透過啟動選項提供的伺服器設定。</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>此伺服器版本需要相容Metamod:Source和SourceMod的構建。 已編譯的.smx外掛放在fortressforever/addons/sourcemod/plugins;伴隨的翻譯、遊戲資料和擴充套件保留在資料夾中。</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>連線測試和玩家數量</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>安裝或更新伺服器MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>安裝或更新伺服器MODPACK
 1. 做完整的伺服器備份並停止伺服器 使用 Synix 和正常的 Windows 許可權。
-2. 首先設定並應用包的 Minecraft 版本、載入程式和載入程式構建。
-3. 模組與外掛 → 匯入 / 更新整合包  ·  JAR / ZIP / MRPACK
+2. 首先設定並應用包的 Minecraft 版本、載入程式和載入程式構建。 伺服器設定 → Server &amp; version → Save changes → 總覽 → Install / update
+3. Minecraft 控制中心 → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. 可選的伺服器模組會跳過,除非選中 包含可選的伺服器模組 。 只限客戶端的 Modrinth 條目和客戶端覆蓋不會被匯入。
 5. 檢視掃描結果、後設資料檢查、跳過的內容以及每個要新增、替換或移除的檔案。 只有在原始碼和修改是合適的情況下才會確認。
 6. 安裝後手動啟動,讀取控制檯,並測試匹配的客戶端連線。
@@ -2772,14 +2772,14 @@ Defender 掃描無法使用或無法確定是警告,而不是惡意軟體的證�
 對於供應商管理的 ID,刪除選定 將從 Synix 支援的配置中刪除該 ID;這不是本地包回滾。 Synix記錄它所做的更改，而不是每一次手動編輯。 保持獨立的全伺服器備份:移除模組可以使世界無法解除安裝或移除模組所擁有的內容。
 
 空白表格表示沒有支援的附加元件與選定的安裝區域和搜尋匹配。 在假定磁碟上的所有檔案都已搜尋之前,清除搜尋並檢查配置檔案、資料夾和框架。</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>開啟新增伺服器 → 遊戲支援目錄 以檢查Synix在建立條目之前對遊戲的瞭解。 目錄使用安裝的應用程式包含的定義。
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>開啟新增伺服器 → 遊戲支援目錄 以檢查Synix在建立條目之前對遊戲的瞭解。 目錄使用安裝的應用程式包含的定義。
 
 1. 搜尋遊戲名稱
 2. 使用配置、玩家資料、交叉遊戲、相容性或驗證過濾器來縮小列表。
 3. 選擇遊戲並開啟其詳細資料，或雙擊其行。
 4. 讀取支援的設定、伺服器程式、先決條件和驗證資訊。
 
-如果遊戲意外缺席，則清除過濾器。 Minecraft 的 Java 和 Bedrock 選項是其設定工作流程的一部分，而不是兩個互換的模組系統。
+清除過濾器    •    Java / Bedrock → 伺服器面板 → Minecraft
 
 仔細閱讀能力
 配置檔案可以提供管理式配置、引導式設定、啟動設定或 limited/basic 支援。 列出的可執行檔或Steam AppID描述了安裝的工作原理；它並不認證每個遊戲發行版本。
@@ -3211,17 +3211,17 @@ C:\Synix\SynixData\logs
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>情境</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>相容的編譯模組可以在 Mods/UserCode. 匹配 Eco 的 API 版本，並保留所需的隨附資產。</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>目前正在進行伺服器操作</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>匯入現有伺服器 註冊已在磁碟上支援的安裝。 這不是重新安裝，與匯入完整的 Synix 轉移包不同。
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>匯入現有伺服器 註冊已在磁碟上支援的安裝。 這不是重新安裝，與匯入完整的 Synix 轉移包不同。
 
 在你進口之前
 另外做一個備份，包括安裝資料夾以外的任何儲存。 停止伺服器並禁用其他管理器或排程器，在Synix管理它時可以啟動它。
 
 註冊安裝
-1. 選擇新增伺服器 → 匯入現有伺服器。
+1. Minecraft → Import server    •    其他 — 選擇新增伺服器 → 匯入現有伺服器。
 2. 選擇實際的伺服器安裝資料夾，而不是快捷方式、ZIP 檔案或遊戲客戶端資料夾。
 3. 讓Synix檢查它，然後確認檢測到的遊戲、版本、可執行檔和設定。
 4. 給條目一個獨特的名稱，並填補任何缺失的值。
-5. 完成匯入,開啟 設定,並檢查其路徑和埠。
+5. Minecraft → 伺服器設定 → World &amp; network (埠)    •    其他 — 完成匯入,開啟 設定,並檢查其路徑和埠。
 6. 執行準備程式，然後執行一次控制起動。 檢查是否已載入目標世界和配置。
 
 重要的改變
@@ -3932,7 +3932,7 @@ Satisfactory 的 live API 選項屬於控制中心，與編輯磁碟上的配置
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>使用有序的CurseForge專案ID和遊戲的-mods引數。 Cooked WindowsServer 包和供應商身份必須匹配;僅僅複製.uplugin 資料夾不會註冊供應商管理的模組。</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>只有在您檢視了所需的設定步驟後才能繼續。</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>就緒</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>選擇配置現有伺服器，或在建立一個伺服器時使用設定視窗。 只更改適用於遊戲的欄位。
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → 伺服器設定    •    其他 — 選擇配置現有伺服器，或在建立一個伺服器時使用設定視窗。 只更改適用於遊戲的欄位。
 
 初學者和高階模式
 初學者模式強調常見的設定和推薦的啟動命令。 高階模式顯示附加的技術控制，包括支援RCON和原始啟動選項。 切換模式不會擦除已儲存的值。 Discord通知在任何模式下都可用。

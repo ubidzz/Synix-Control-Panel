@@ -11636,13 +11636,13 @@ ARK e tla tsaya mod eno mo go {2} fa o simolola seva. Synix ga e kopise kgotsa g
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Di-Download le Kgatelopele</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java e na le rcon.password; Bedrock ga e na endpoint ya Java RCON e e ageletsweng. Tshegetso ya phetolo ya UTF-8 ga e tlhomamise tiriso ya ditlhaka tsa modirisi mongwe le mongwe wa RCON. Tlhomamisa gore tota ke seva le modirisi mmogo.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Boloka sephuthelwana sengwe le sengwe sa diteng le filelist.xml mmogo mme o kgontshe diphuthelwana mo thulaganyong ya seva. Kaedi e e gatisitsweng e tshwaya dintlha tse di ikaegileng ka kgatiso; netefatsa ditsela tsa ga jaana.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Dirisa buka eno go itirela saete ya gago ya ntlha. Synix e tsamaisiwa mo PC eno, ka jalo tlogela PC e tshubilwe fa batho ba tshameka. Ga go tlhokege gore o kwale taelo ya go simolola mo thulaganyong e e tshegediwang ya tlwaelo.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Dirisa buka eno go itirela saete ya gago ya ntlha. Synix e tsamaisiwa mo PC eno, ka jalo tlogela PC e tshubilwe fa batho ba tshameka. Ga go tlhokege gore o kwale taelo ya go simolola mo thulaganyong e e tshegediwang ya tlwaelo.
 
-1. Bula Synix mme o letle SteamCMD gore e fetse go tlhatlhoba go ikaega.
-2. Tlhopha Add Server, go tswa foo o dire seva se sentšhwa. Fa e le gore difaele tsa seva di setse di le teng, tlhopha Import Existing Server go na le moo.
-3. Mo General, tsenya leina le le kgethegileng la seva mme o tlhophe motshameko. Tlhopha kgatiso, mofuta wa motshameko kgotsa sedirisiwa sa go tsenya fa e le gore di teng.
+1. Synix → Setshwantsho sa Server Dashboard → Minecraft    •    Tse dingwe — Bula Synix mme o letle SteamCMD gore e fetse go tlhatlhoba go ikaega.
+2. Minecraft → New server / Import server    •    Tse dingwe — Tlhopha Add Server, go tswa foo o dire seva se sentšhwa. Fa e le gore difaele tsa seva di setse di le teng, tlhopha Import Existing Server go na le moo.
+3. Minecraft → Server &amp; version (Leina la seva, Foldara ya go tsenya)    •    Tse dingwe — Mo General, tsenya leina le le kgethegileng la seva mme o tlhophe motshameko. Tlhopha kgatiso, mofuta wa motshameko kgotsa sedirisiwa sa go tsenya fa e le gore di teng.
 4. Boloka ditekanyetso tse di akantshiwang fa e le gore ga o tlhoke sengwe se sele. Sekaseka ditsebe tsa thulaganyo tse di kgontshiwang mme o rarabolole molaetsa o o tlhokegang wa thulaganyo kwa tlase.
-5. Tlhopha Save Server. Se se tlaleletsa mokwalo mo dashboard; ga go reye gore motshameko o feditse go tsenngwa.
+5. Minecraft → Review → Install server    •    Tse dingwe — Tlhopha Save Server. Se se tlaleletsa mokwalo mo dashboard; ga go reye gore motshameko o feditse go tsenngwa.
 6. Tlhopha selo seo o bo o tlhopha Start. Letla gore thulaganyo ya go tsenya le ya go simolola e fele, o latela ditaelo dipe fela tse Synix e di bontshang.
 7. Tlatsa setup sengwe le sengwe se e leng sa motshameko, jaaka tumalano, go tsena mo akhaontong, kgotsa go dira seshene mo mookameding wa yone wa mo teng ga motshameko.
 8. Ikgolaganye le rona o dirisa PC eno kgotsa sedirisiwa se sengwe sa mo legaeng la gago. Fa seo se setse se bereka, dira gore go nne le khopi e e bolokilweng pele o tsenya di-mod kgotsa o dira diphetogo tse dikgolo.
@@ -11859,19 +11859,19 @@ Go tswala dintlha kana fensetere ya motlhatlhobi wa didiriswa ga go emise motsha
 2. Fetola script ya di-setting tsa seva go tlhalosa lenaane la go tlhopha dimmapa, di-ticker, le diphasewete.
 
 3. Ditokomane tsa semmuso: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Tlhopha kgatiso ya Minecraft pele ga o tlhopha di-mods kgotsa dithulaganyo tsa kgolagano. Java le Bedrock ke mefuta ya di-server tse di farologaneng; Bedrock ga se mojaro wa Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Setshwantsho sa Server Dashboard → Minecraft → Import server → Foldara ya Sefaele (Java → Start.bat, Bedrock → bedrock_server.exe). Tlhopha kgatiso ya Minecraft pele ga o tlhopha di-mods kgotsa dithulaganyo tsa kgolagano. Java le Bedrock ke mefuta ya di-server tse di farologaneng; Bedrock ga se mojaro wa Java.
 
 TSAYA SERVER eno
-1. Tlhopha Minecraft mme o tlhophe Java kgotsa Bedrock.
-2. Go Java, tlhopha mofuta wa Minecraft, mojaro le mofuta o o tsamaelanang wa mojaro o o tlamelwang ke batlhophi.
-3. Sekaseka lefatshe, mokgwa wa motshameko wa tlholego, tekanyetso ya motshameki, segopotso, maemakepe le masimo a tshireletsego a a tsentsweng tirisong.
-4. Boloka le go simolola ka Synix.
-5. Bala tumalano nngwe le nngwe pele ga o e amogela.
-6. Letela lefatshe le feleletse go laisa, mme o ikgolaganye le kgatiso ya modirisi e e tsamaelanang le yona.
+1. New server → Java / Bedrock
+2. Server &amp; version → Leina la seva, Foldara ya go tsenya. Go Java, tlhopha mofuta wa Minecraft, mojaro le mofuta o o tsamaelanang wa mojaro o o tlamelwang ke batlhophi.
+3. World &amp; network → Mmapa / lefatshe, Peo ya Lefatshe, Mokgwa wa go tshameka, Batshameki ba ba Feteletseng, Maemakepe (Java → Server RAM (GB), Query, RCON)
+4. Ga go tlhokege — Automation (Di-backup, Simolola gape) · Discord
+5. Review → Install server. Bala tumalano nngwe le nngwe pele ga o e amogela.
+6. Simolola. Letela lefatshe le feleletse go laisa, mme o ikgolaganye le kgatiso ya modirisi e e tsamaelanang le yona.
 7. Boloka lefatshe la tiro pele o tsenya di-mods.
 
 JAVA LE BEDROCK
-Ditlhopho tsa Java di akaretsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, le Purpur fa go na le dikago. Dirisa mofuta le go aga batlhophi; Paper le Purpur di dirisa di-plugins, fa Fabric / Quilt, Forge le NeoForge di dirisa di-mods tsa tsone tse di tshwanang. Synix e tsaya nako e e tlhophilweng go tswa mo motlameding wa yone wa semmuso.
+Java → Server &amp; version → Mofuta wa motshameko + Modirisi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Di-plugins. Tlhatlhoba metadata ya JAR le dilo tse di ikaegileng ka yone, laola ditlaleletso tse di farologaneng, kgotsa sekaseka pakete e e feletseng ya seva. Dirisa mofuta wa motshameko o o nepagetseng wa pakete le go aga mojaro. Ditlhatlhobo tsa tirisanommogo ke tsa kgakololo mme ga di supe gore khoutu e babalesegile kgotsa gore mod mongwe le mongwe o tla dira.
 
 Bedrock e dirisa sephuthelwana sa semmuso sa Bedrock Dedicated Server mme ga e dirise Java.
 
@@ -11881,14 +11881,14 @@ Tlhopha modulasetilo yo o tlhokwang ke di-mods tsa gago. Tshwana le mofuta wa Mi
 Fabric / Quilt, Forge, NeoForge, le diphuthelwana tsa plug-in-server ga di a fetofetoga. Go dira foldara ya di-mods kgotsa di-plugins ga go tsenye loader e e tlhokegang kgotsa thulaganyo ya seva. Browse Catalog ga se modpack e e itirisang kgotsa go tsenngwa ga dilo tse di ikaegileng ka yone.
 
 TSHWANTSHO
-Configure e laola server.properties le thulaganyo e e rileng ya thulaganyo. Java gape e na le mokgwa wa Spectator. Boleng jwa setegeniki le ditaolo di nna mo sebopegong se Minecraft e se lebeletseng.
+Go tlhongwa ga seva → Kgatiso (Java / Bedrock). Java gape e na le mokgwa wa Spectator. Boleng jwa setegeniki le ditaolo di nna mo sebopegong se Minecraft e se lebeletseng.
 
-Go tswa go Server Options, bula Minecraft Control Center. Tsebe ya yone ya Settings e na le lenaane la difaele tsa thulaganyo tse di kgonang go baakanngwa tsa seva. Edit File e tlamela ka thulaganyo ya go fetola mokwalo; Structured Editor e tlamela ka thulaganyo e e leng teng ya go rulaganya. Bobedi bo boloka diphetogo fa seva e emisitswe. Ditlhwatlhwa tse di itsegeng tsa server.properties jaaka boemakepe, tekanyetso ya motshameki, lefatshe, peo, mokgwa, le thulaganyo ya go laola gape di tlhabolola tshupo e e bolokilweng ya Synix. Leina le le phasaladitsweng/MOTD le kgaogantswe le leina la go tsena la selegae. Dithulaganyo tsa mod tse di sa itsiweng di nna mo difaeleng tsa tsone.
+Ema → Ditlhophiso &amp; Difaele → Fetola faele e e tlhophilweng / Morulaganyi yo o rulagantsweng. Fetola server.properties le faele ya mod/plugin configuration. Boleng jo bo dirisitsweng ke Synix bo tsamaelana le fa server.properties e bolokilwe. Leina le le phasaladitsweng / MOTD le farologane le leina la lefelo leno. Refresh e busetsa diphetogo tsa kwa ntle tsa thulaganyo fa e emisitswe.
 
 Synix e buisa gape di-setting tse pele e baakanya go tsena kana go simolola, le fa Refresh e dirisiwa fa e emisitswe. Fa e le gore phetogo e e dirwang kwa ntle ga se ya nnete kgotsa e thulana le tse dingwe, baakanya bothata jo bo umakilweng go na le go simolola seva gangwe le gape. Morulaganyi o gana go kwala godimo ga faele e e fetotsweng fa e sale e bulwa; e bule gape go tsenya diteng tse disha.
 
 GO FETOLA NAKO YA GO DIRWA GA SERVER
-Boloka khopi e e feletseng ya seva pele o fetola mefuta kgotsa di-loader. Tlhopha nako e ntšhwa ya go tsamaisa mo Setupong, boloka rekoto e e sekasekilweng, mme o tlhophe Apply Runtime in Minecraft Control Center. Synix e baakanya runtime ya semmuso ka go farologana, e boloka server.properties le difoldara tsa lefatshe, mme e rekota difaele tse di emisitsweng tsa runtime. Ga e dire gore server e simolole go dira ka boyone. Go simololwa go thibetswe fa nako e e gatisitsweng ya go dira le porofele e e tlhophilweng di sa dumalane.
+Boloka khopi e e feletseng ya seva pele o fetola mefuta kgotsa di-loader. Go tlhongwa ga seva → Server &amp; version → Save changes → Tshedimosetso ka kakaretso → Install / update. Synix e baakanya runtime ya semmuso ka go farologana, e boloka server.properties le difoldara tsa lefatshe, mme e rekota difaele tse di emisitsweng tsa runtime. Ga e dire gore server e simolole go dira ka boyone. Go simololwa go thibetswe fa nako e e gatisitsweng ya go dira le porofele e e tlhophilweng di sa dumalane.
 
 Go busetsa morago faele ga go busetse morago diphetogo tsa lefatshe tse di dirilweng morago ga gore seva e simolole. O se ka wa akanya gore lefatshe le le bulwang ka Minecraft e ntšhwa kgotsa di-mods tse di farologaneng di ka tsenngwa ka pabalesego ke nako ya go dira e kgologolo; busetsa backup e e feletseng e e tsamaelanang le yone.
 
@@ -12106,10 +12106,10 @@ Fa bothata bo tswelela pele, kwala kgato, phoso e e nepagetseng, le tshobokanyo 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server e e neetsweng e dira GameUserSettings.ini. Synix e boloka faele e e tlhagisitsweng mme e laola di-setting tsa seva tse di tlametsweng ka di-option tsa go simolola.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E tlhoka Metamod:Source le SourceMod e e tsamaelanang le mofuta ono wa seva. Di-plugin tsa .smx tse di rulagantsweng di tsena mo fortressforever/addons/sourcemod/plugins; dithanolo tse di tsamaisanang le tsone, gamedata le dilwana tse di atolositsweng di nna di ntse di na le difoldara tsa tsone tse di kwadilweng.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Diteko tsa Kgolagano le Dipalo tsa Badiri</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Go tsenya kgotsa go tlhabolola MODPACK ya Seva
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Go tsenya kgotsa go tlhabolola MODPACK ya Seva
 1. Dira gore go nne le khopi e e feletseng ya server mme o e emise. Dirisa Synix ka tetla ya Windows e e tlwaelegileng.
-2. Tlhoma mme o dirise mofuta wa pakete ya Minecraft e e nepagetseng, mojaro, le go aga mojaro pele.
-3. Di-mods le di-plugins → Tsenya / tlhabolola pakete  ·  JAR / ZIP / MRPACK
+2. Tlhoma mme o dirise mofuta wa pakete ya Minecraft e e nepagetseng, mojaro, le go aga mojaro pele. Go tlhongwa ga seva → Server &amp; version → Save changes → Tshedimosetso ka kakaretso → Install / update
+3. Minecraft Lefelo la Taolo → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Di-optional server mods di a tlolwa ntle fela le fa go tlhophilwe gore Include optional server mods. Go tsenngwa ga Modrinth ya modirisi fela le go sutisiwa ga modirisi ga go a tsenngwa.
 5. Sekaseka matswela a go tlhatlhoba, ditlhatlhobo tsa metadata, diteng tse di tloditsweng, le faele nngwe le nngwe e e tshwanetseng go tsenngwa, go emisediwa kgotsa go tlosiwa. Tlhomamisa fela fa motswedi le diphetogo di tshwanela.
 6. Simolola ka seatla fa o sena go e tsenya, bala console, mme o leke kgokagano ya modirisi e e tsamaelanang.
@@ -12572,14 +12572,14 @@ Thibela seva pele ga go busetsa kwa morago. Seno se fetola dilo tsotlhe tse o di
 Fa e le ID e e laolwang ke motlamedi, Remove Selected e tlosa ID eo mo thulaganyong e e tshegediwang ya Synix; ga se go busetsa morago sephuthelwana sa lefelo leo. Synix e rekota diphetogo tse e di dirang, e seng tse di dirwang ka seatla. Boloka di-backup tse di ikemetseng tse di feletseng tsa seva: go tlosa mod go ka dira gore lefatshe le se ka la tsenngwa kgotsa go ntsha diteng tse di leng tsa mod.
 
 Tafole e e se nang sepe e raya gore ga go na ditlaleletso tse di tshegediwang tse di tsamaelanang le lefelo le le tlhophilweng la go tsenya le go batla. Tlosa Search mme o lekole profile, foldara, le foreimi pele o tsaya gore difaele tsotlhe mo disiking di batlisisitswe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Bula Add Server → Game Support Catalog go lekola gore Synix e itse eng ka motshameko pele ga o tsenya sengwe. Lenaane leno le dirisa ditlhaloso tse di tsentsweng mo sedirisong sa gago se o se tlhomileng.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Bula Add Server → Game Support Catalog go lekola gore Synix e itse eng ka motshameko pele ga o tsenya sengwe. Lenaane leno le dirisa ditlhaloso tse di tsentsweng mo sedirisong sa gago se o se tlhomileng.
 
 1. Batla leina la motshameko.
 2. Dirisa thulaganyo, tshedimosetso ya motshameki, go tshameka ka tsela e sele, go tsamaelana, kgotsa difiltere tsa netefatso go lekanyetsa lenane.
 3. Tlhopha motshameko mme o bule dintlha tsa one, kgotsa tobetsa mola wa one gabedi.
 4. Buisa thulaganyo e e tshegediwang, porokeramo ya seva, ditlhokego le tshedimosetso ya netefatso.
 
-Tlosa difilter fa e le gore motshameko ga o yo ka tshoganetso. Minecraft's Java and Bedrock di karolo ya setup workflow go na le di interchangeable mod systems.
+Go Tlosa Difilter    •    Java / Bedrock → Setshwantsho sa Server Dashboard → Minecraft
 
 BALA DITIRO TSE DINGWE KA KELETSO
 Profaele e ka nna ya neelana ka thulaganyo e e laolwang, thulaganyo e e kaelwang, thulaganyo ya go simolola, kgotsa tshegetso e e lekanyeditsweng/ya motheo. Letshwao le le tlhagelelang mo lenaaneng kgotsa Steam AppID le tlhalosa gore thulaganyo e bereka jang; ga e netefatse kgatiso nngwe le nngwe ya motshameko.
@@ -13011,17 +13011,17 @@ Boloka khopi ya kwa tshimologong go fitlha o lekeletsa seva e e tsosolositsweng 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ditiragalo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Di-mods tse di tsamaelanang di ya kwa Mods/UserCode. Tshwantsha mofuta wa API wa Eco mme o boloke dithoto tse di tlhokegang.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Tirego ya seva e tsweletse</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server e kwadisa thulaganyo e e tshegediwang e e setseng e le mo disikeng. Ga se go tsenya sesha mme go farologana le go tsenya sephuthelwana sa phetiso se se feletseng sa Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server e kwadisa thulaganyo e e tshegediwang e e setseng e le mo disikeng. Ga se go tsenya sesha mme go farologana le go tsenya sephuthelwana sa phetiso se se feletseng sa Synix.
 
 PELE O ITSE gore go botlhokwa go le kana kang
 Dira backup e e farologaneng, go akaretsa le fa e le efe e o e bolokileng kwa ntle ga foldara ya tlhomamiso. Thibela seva mme o thibele motsamaisi yo mongwe kgotsa morulaganyi yo a ka e simololang fa Synix e ntse e e laola.
 
 KENYELETSA SETLHOGO
-1. Tlhopha Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Tse dingwe — Tlhopha Add Server → Import Existing Server.
 2. Tlhopha foldara ya tlhomamiso ya sebele ya seva, e seng tsela e khutshwane, faele ya ZIP, kgotsa foldara ya modirisi wa motshameko.
 3. Dira gore Synix e e tlhatlhobe, go tswa foo o bo o tlhomamisa motshameko o o lemogilweng, kgatiso, thulaganyo e e ka dirisiwang le dithulaganyo.
 4. Naya rekoto leina le le sa tshwaneng le lepe mme o tlatse dinomoro tse di tlhaelang.
-5. Feleletsa go tsenya, bula Configure, mme o sekaseke ditsela tsa yone le dikgoro.
+5. Minecraft → Go tlhongwa ga seva → World &amp; network (Maemakepe)    •    Tse dingwe — Feleletsa go tsenya, bula Configure, mme o sekaseke ditsela tsa yone le dikgoro.
 6. Tsamaisa Readiness, go tswa foo o dire tshimologo e le nngwe e e laolwang. Tlhomamisa gore lefatshe le le ikaeletsweng le thulaganyo di ne di tsentswe.
 
 DIPHETOGO TSE DI BOTLHOKWA
@@ -13732,7 +13732,7 @@ Ditlhopho tsa Satisfactory tse di tshelang tsa API di mo Control Center ya yone 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Dirisa di-ID tsa porojeke tse di rulagantsweng CurseForge le motshameko wa -mods. Diphuthelwana tsa WindowsServer tse di baakantsweng le boitshupo jwa motlamedi di tshwanetse go tshwana; go kopolola fela folda ya .uplugin ga go kwadise mod e e laolwang ke motlamedi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Tswelela fela fa o sena go sekaseka dikgato tse di tlhokegang tsa go baakanya.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>E SETLHAKILE</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Tlhopha Configure for an existing server, kgotsa dirisa setup window fa o tlhama nngwe. Fetola fela dikarolo tse di amanang le motshameko wa gago.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Go tlhongwa ga seva    •    Tse dingwe — Tlhopha Configure for an existing server, kgotsa dirisa setup window fa o tlhama nngwe. Fetola fela dikarolo tse di amanang le motshameko wa gago.
 
 DITSELA TSA BOTSHELO JWA MOSHA LE TSA BOGOLOGOLO
 Mokgwa wa ba ba simololang o gatelela di-setting tse di tlwaelegileng le taelo e e akantshiwang ya go simolola. Advanced mode e senola taolo ya tlaleletso ya setegeniki, go akaretsa RCON e e tshegetswang le dikgetho tsa go thunya tse di sa tlhotlhiwang. Go fetola mekgwa ga go phimole dilo tse di bolokilweng. Dikitsiso tsa Discord di teng ka mokgwa mongwe le mongwe.

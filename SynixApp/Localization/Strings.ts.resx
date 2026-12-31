@@ -11636,13 +11636,13 @@ ARK yi ta kopa mod leyi ku suka eka {2} loko u sungula seva. Synix a yi kopi kum
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Ku kopa ni nhluvuko</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java yi na rcon.password; Bedrock a yi na endpoint ya Java RCON. Nseketelo wa maendlelo ya UTF-8 a wu simeki endlelo ra mathayere ya khasimende yin'wana na yin'wana ya RCON. Tiyisisa leswaku i server na client hi nkarhi wun'we.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Hlayisa phakete yin'wana na yin'wana ya vundzeni na filelist.xml swin'we no pfumelela tiphakete eka nhleleko wa sevha. Xiletelo lexi kandziyisiweke xi fungha vuxokoxoko lebyi yelanaka na nkandziyiso; kambela tindlela ta sweswi.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Tirhisa buku leyi leswaku u tiendlela server ya wena yo sungula. Synix yi tlanga hi yona eka PC leyi, kutani tshika PC yi lumekile loko vanhu va ri karhi va tlanga. A swi bohi leswaku u tsala xileriso xo sungula ku simeka hi ndlela leyi faneleke.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Tirhisa buku leyi leswaku u tiendlela server ya wena yo sungula. Synix yi tlanga hi yona eka PC leyi, kutani tshika PC yi lumekile loko vanhu va ri karhi va tlanga. A swi bohi leswaku u tsala xileriso xo sungula ku simeka hi ndlela leyi faneleke.
 
-1. Pfula Synix kutani u tshika SteamCMD yi heta ku kambela.
-2. Hlawula Add Server, kutani u vumba server yintshwa. Loko fayili ya server yi ri kona, hlawula Import Existing Server.
-3. Eka General, nghenisa vito ro hlawuleka ra seva ivi u hlawula ntlangu. Hlawula nkandziyiso, vhidiyo ya ntlango kumbe xitirhisiwa xo nghenisa loko swi ri kona.
+1. Synix → Xitirhisiwa xa Dashboard → Minecraft    •    Swin'wana — Pfula Synix kutani u tshika SteamCMD yi heta ku kambela.
+2. Minecraft → New server / Import server    •    Swin'wana — Hlawula Add Server, kutani u vumba server yintshwa. Loko fayili ya server yi ri kona, hlawula Import Existing Server.
+3. Minecraft → Server &amp; version (Vito ra Server, Ku nghenisa fayili)    •    Swin'wana — Eka General, nghenisa vito ro hlawuleka ra seva ivi u hlawula ntlangu. Hlawula nkandziyiso, vhidiyo ya ntlango kumbe xitirhisiwa xo nghenisa loko swi ri kona.
 4. Hlayisa mimpimanyeto leyi ringanyetiweke handle ka loko u lava swin'wana leswi hambaneke. Langutisa matluka ya switirhisiwa leswi nga kona kutani u lulamisa rungula leri lavekaka ra switirhisiwa leswi nga kona ehansi.
-5. Hlawula Save Server. Leswi swi engetela rhekhodo eka dashboard; a swi vuli swona leswaku ntlango wu hetile ku nghenisiwa.
+5. Minecraft → Review → Install server    •    Swin'wana — Hlawula Save Server. Leswi swi engetela rhekhodo eka dashboard; a swi vuli swona leswaku ntlango wu hetile ku nghenisiwa.
 6. Hlawula rungula rero ivi u hlawula leri nge Sungula. Pfumelela ku nghenisa ni ku sungula ku lulamisela ku hela, landzelela swileriso swihi na swihi leswi Synix yi swi kombaka.
 7. Hetisa ku lulamisela kun'wana na kun'wana loku nga ka ntlangu, ku fana na ntwanano, ku nghena eka akhawunti, kumbe ku tumbuluxa xiyenge eka mufambisi wa xitirhisiwa xa ntlangu.
 8. Joyina ku suka eka PC leyi kumbe xitirhisiwa xin'wana eka netiweke ya wena ya le kaya. Loko sweswo swi tirha, endla kopi yo sungula u nga si engetela ti-mod kumbe ku endla ku cinca lokukulu.
@@ -11859,19 +11859,19 @@ Ku pfala vuxokoxoko kumbe fambiselo ro kambela switirhisiwa a swi nge yimisi ntl
 2. Hlela tikhirediti ta tikhirediti ku hlamusela minxaxamelo ya tikhirediti, tickers na tipasiwedi.
 
 3. Matsalwa ya ximfumo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Hlawula nkandziyiso wa Minecraft u nga si hlawula ti-mods kumbe ku hlanganisa. Java na Bedrock i tinxaka to hambana ta seva; Bedrock a hi mulayisi wa Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Xitirhisiwa xa Dashboard → Minecraft → Import server → Folda Ya Seva (Java → Start.bat, Bedrock → bedrock_server.exe). Hlawula nkandziyiso wa Minecraft u nga si hlawula ti-mods kumbe ku hlanganisa. Java na Bedrock i tinxaka to hambana ta seva; Bedrock a hi mulayisi wa Java.
 
 KU VEKA SERVER
-1. Tsala Minecraft kutani u hlawula Java kumbe Bedrock.
-2. Eka Java, hlawula Minecraft version, loader, na compatible loader version leyi nyikiwaka hi vahlawuri.
-3. Langutisa misava, ndlela ya ntlangu, mpimo wa vatlangi, ku tsundzuka, mahlaluko, na swiyenge swa vusirheleri leswi pfumeleriweke.
-4. Hlayisa kutani u sungula hi Synix.
-5. Hlaya ntwanano wun'wana ni wun'wana kumbe xikombelo xo sungula u nga si xi amukela.
-6. Rindzela misava yi heta ku layicha, kutani u joyina hi nkandziyiso na vuhundzuluxeri bya khasimende lebyi fambelanaka.
+1. New server → Java / Bedrock
+2. Server &amp; version → Vito ra Server, Ku nghenisa fayili. Eka Java, hlawula Minecraft version, loader, na compatible loader version leyi nyikiwaka hi vahlawuri.
+3. World &amp; network → Mepe / misava, Mbewu ya misava, Ndlela yo tlanga, Vatlangi Va Max, Tihlaluko (Java → Seva RAM (GB), Query, RCON)
+4. A swi bohi — Automation (Ti-backup, Sungula nakambe) · Discord
+5. Review → Install server. Hlaya ntwanano wun'wana ni wun'wana kumbe xikombelo xo sungula u nga si xi amukela.
+6. Sungula. Rindzela misava yi heta ku layicha, kutani u joyina hi nkandziyiso na vuhundzuluxeri bya khasimende lebyi fambelanaka.
 7. Endla nkomiso wa misava ya ntirho u nga si engetela ti-mods.
 
 JAVA NA BEDROCK
-Swihlawulekisi swa Java swi katsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur laha ku akiwaka kona. Tirhisa vuhundzuluxeri ni ku vumba vahlawuri; Paper na Purpur ti tirhisa ti plugins, loko Fabric / Quilt, Forge na NeoForge ti tirhisa ti mods ta tona leti fanaka. Synix yi kopa nkarhi wa ku tirha lowu hlawuriweke eka muphakeri wa yona wa ximfumo.
+Java → Server &amp; version → Vuhundzuluxeri bya ntlangu + Muchayeri. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ti-plugins. Kambela metadata ya JAR ni leswi yi titshegeke ha swona, lawula ti-add-on ha yin'we-yin'we kumbe u kambela pakete hinkwayo ya server. Tirhisa nkandziyiso wa ntlango lowu fanaka ni lowu nga le ka pakete. Ku kamberiwa ka ku twanana i xitsundzuxo naswona a swi kombisi leswaku khodi yi hlayisekile kumbe leswaku ndlela yin'wana ni yin'wana yi ta tirha.
 
 Bedrock yi tirhisa official Bedrock Dedicated Server package naswona a yi tirhisi Java.
 
@@ -11881,14 +11881,14 @@ Hlawula xitirhisiwa lexi laviwaka hi ti-mods ta wena. Pimanisa nkandziyiso wa Mi
 Fabric / Quilt, Forge, NeoForge, na plug-in-server tiphakeji a ti cincani. Ku tumbuluxa fayili ya ti-mods kumbe ti-plugins a swi nghenisi muchini lowu lavekaka kumbe fambiselo ra seva. Browse Catalog a hi xitirhisiwa xo tiendlela hi wexe.
 
 KU HLAMUSELA
-Configure yi fambisa server.properties na swihlawulekisi swa nkandziyiso. Java na yona yi na ndlela ya Spectator. Timhaka ta vutshila ni swileriso swi hlayisa xivumbeko lexi Minecraft yi xi languteleke.
+Ku veka seva → Nkandziyiso (Java / Bedrock). Java na yona yi na ndlela ya Spectator. Timhaka ta vutshila ni swileriso swi hlayisa xivumbeko lexi Minecraft yi xi languteleke.
 
-Ku suka eka Server Options, pfula Minecraft Control Center. Tluka ra yona leri nge Settings ri xaxameta ti-configuration file ta server leti u nga ti lulamisaka. Edit File yi nyika ku lulamisiwa ka tsalwa; Structured Editor yi nyika nkandziyiso lowu nga kona lowu twisisekaka hi xivumbeko. Hinkwavo va hlayisa ku cinca loko server yi yimile. Mimpimo leyi tivekaka ya server.properties yo fana na ti-port, xipimelo xa mutlangi, misava, mbewu, ndlela, na swinawana swa fambiselo ra swileriso na swona swi antswisa ku nghenisiwa ka Synix. Vito leri navetisiweke/MOTD ri hambanile ni vito ra le ndhawini. Swiyimiso swa ti-mod leswi nga tiviwiki swi tshama eka tifayili ta swona.
+Yima → Mimpimanyeto Ni Tifayili → Hlela fayili leyi hlawuriweke / Muhleri wo hleleka. Hlela fayili ya server.properties na ya ti-mod/plugin configuration. Mimpimo leyi tirhisiwaka hi Synix yi hlanganisiwa loko server.properties yi hlayisiwile. Vito leri ku vulavuriwaka ha rona / MOTD ri hambanile ni vito ra ndhawu leyi. Refresh yi tlherisela mindzulamiso ya config ya le handle loko yi yimile.
 
 Synix yi tlhela yi hlaya swiyimiso leswi loko u nga si sungula kumbe ku lulamisa leswi nghenisiweke, na loko Refresh yi tirhisiwa loko yi yimile. Loko ku lulamisiwa ka le handle ku nga ri kahle kumbe ku kanetana na ku nghenisa kun'wana, lunghisa xiphiqo lexi vuriwaka ematshan'wini yo sungula seva hi ku phindha-phindha. Muhleri u ala ku tsala ehenhla ka fayili leyi nga cinciwa ku sukela loko yi pfuriwile; yi pfule hi vuntshwa leswaku u nghenisa leswi nga endzeni.
 
 KU CINCA RUNTIME YA SERVER
-Endla kopi ya khompyuta leyi heleleke u nga si cinca ti-version kumbe ti-loader. Hlawula nkarhi lowuntshwa eka Setup, hlayisa leswi u swi hlayiseke kutani u hlawula Apply Runtime in Minecraft Control Center. Synix yi lunghiselela nkarhi wa ximfumo wo tirha hi ku hambana, yi hlayisa server.properties na tifolda ta misava, naswona yi rhekhoda tifayili ta nkarhi wo tirha leti siviweke. A yi pfuli server hi yoxe. Ku sungula ku pfaleriwile loko nkarhi lowu rhekhodiweke wu nga fambisani na phrofayili leyi hlawuriweke.
+Endla kopi ya khompyuta leyi heleleke u nga si cinca ti-version kumbe ti-loader. Ku veka seva → Server &amp; version → Save changes → Nkatsakanyo → Install / update. Synix yi lunghiselela nkarhi wa ximfumo wo tirha hi ku hambana, yi hlayisa server.properties na tifolda ta misava, naswona yi rhekhoda tifayili ta nkarhi wo tirha leti siviweke. A yi pfuli server hi yoxe. Ku sungula ku pfaleriwile loko nkarhi lowu rhekhodiweke wu nga fambisani na phrofayili leyi hlawuriweke.
 
 Ku tlherisela fayili endzhaku a swi endli leswaku ku cinciwa leswi endliweke endzhaku ka loko sechi yi sungurile. U nga ehleketi leswaku misava leyi pfuriweke hi Minecraft ya sweswinyana kumbe ti-mods to hambana ti nga hlayiseka ku nghenisiwa hi nkarhi wa khale; Tirhisa kopi leyi heleleke ya xikombelo ematshan'weni ya yona.
 
@@ -12106,10 +12106,10 @@ Loko xiphiqo xa ha ri kona, tsala leswi endlekeke, xihoxo lexi u nga na xona ni 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Xitirhisiwa xo hlawuleka xi vumba GameUserSettings.ini. Synix yi hlayisa fayili leyi yi nga kona naswona yi lawula ti-server settings leti nyikiwaka hi ku tirhisa launch options.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Swi lava leswaku Metamod:Source na SourceMod yi fambisana eka vuhundzuluxeri lebyi bya server. Ti-plugins ta .smx leti hlengeletiweke ti nghena eka fortressforever/addons/sourcemod/plugins; Vuhundzuluxeri lebyi fambisanaka na byona, vuxokoxoko bya mintlango ni ku ndlandlamuxiwa ka yona swi tshama eka tifayili ta swona.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Minkambelo ya ku hlanganisiwa ni ku hlayiwa ka vatlangi</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>KU ENDLIWA KA MODPACK YA SERVER KUMBE KU Yi Pfuxeta
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>KU ENDLIWA KA MODPACK YA SERVER KUMBE KU Yi Pfuxeta
 1. Endla nkandziyiso lowu heleleke wa sefo kutani u tima sefo. Tirhisa Synix na mpfumelelo wa Windows.
-2. Rhanga hi ku veka ni ku tirhisa nkandziyiso wa Minecraft lowu pakanisaka wa phakeji, mulayisi ni mulayisi.
-3. Ti-mods na ti-plugins → Phakete yo nghenisa/ku pfuxeta  ·  JAR / ZIP / MRPACK
+2. Rhanga hi ku veka ni ku tirhisa nkandziyiso wa Minecraft lowu pakanisaka wa phakeji, mulayisi ni mulayisi. Ku veka seva → Server &amp; version → Save changes → Nkatsakanyo → Install / update
+3. Minecraft Ndhawu yo lawula → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ti-optional server mods a ti tirhisiwi handle ka loko ku hlawuriwile Include optional server mods. Vuxokoxoko bya Modrinth bya tiklayente ntsena na ku hundzuluxiwa ka tiklayente a swi nghenisiwi.
 5. Pfuxeta vuyelo bya nkambelo, ku kambela metadata, rungula leri siyiweke ni fayili yin'wana ni yin'wana leyi faneleke yi engeteriwa, yi siviwa kumbe yi susiwa. Tiyisisa ntsena loko xihlovo na ku cinca swi fanerile.
 6. Sungula hi voko endzhaku ka ku nghenisa, hlaya khonsoli, kutani u kambela vuhlanganisi lebyi fambelanaka bya client.
@@ -12572,14 +12572,14 @@ Pfala xitirhisiwa u nga si sungula ku nghenisa. Leswi swi tlherisela nhundzu hin
 Eka ID leyi lawuriwaka hi muphakeri, Remove Selected yi susa ID yoleyo eka nhleleko lowu seketeriwaka wa Synix; a hi ku tlherisela phasela ra kwalaho endzhaku. Synix yi rhekhoda ku cinca loku yi ku endlaka, ku nga ri ku cinca kun'wana ni kun'wana loku endliwaka hi voko. Hlayisa ti backups ta server hinkwayo: ku susa mod swi nga endla leswaku misava yi nga lawuleki kumbe ku susa vundzeni bya mod.
 
 Tafula leri nga riki na nchumu ri vula leswaku ku hava ti-add-on leti seketeriwaka leti fambelanaka ni ndhawu leyi hlawuriweke yo veka ni ku lavisisa. Susa Search kutani u kambela profile, folda na framework u nga si ehleketa leswaku tifayili hinkwato eka diski ti lavisisiwile.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Pfula Add Server → Game Support Catalog ku kambela leswi Synix yi swi tivaka hi ntlangu loko yi nga si tsala. Xibukwana lexi xi tirhisa tinhlamuselo leti kumekaka eka progreme leyi u yi ngheniseke.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Pfula Add Server → Game Support Catalog ku kambela leswi Synix yi swi tivaka hi ntlangu loko yi nga si tsala. Xibukwana lexi xi tirhisa tinhlamuselo leti kumekaka eka progreme leyi u yi ngheniseke.
 
 1. Lavisisa vito ra ntlango.
 2. Tirhisa tifiltara ta nhlelelo, vuxokoxoko bya mutlangi, ku tlangiwa ka ntlangu hi ndlela yin'we, ku twanana kumbe ku tiyisisa ku hunguta nxaxamelo.
 3. Hlawula ntlango ivi u pfula vuxokoxoko bya wona, kumbe u wu thayipa kambirhi eka layini ya wona.
 4. Hlaya mpfapfarhuto lowu seketeriwaka, nongonoko wa seva, swilaveko ni vuxokoxoko byo kambela.
 
-Susa swihlovo loko ntlango wu nga ri kona hi xitshuketa. Swihlawulekisi swa Minecraft swa Java na Bedrock i xiphemu xa fambiselo ra ntirho wa ku simeka ematshan'wini ya mafambiselo mambirhi yo cinca-cinca.
+Swihlovo Leswi Nga Riki Na Nchumu    •    Java / Bedrock → Xitirhisiwa xa Dashboard → Minecraft
 
 KU HLAYA TINHLOKO-MHAKA HI VUTIYERI
 Phrofayili yi nga nyika mpfapfarhuto lowu lawuriwaka, mpfapfarhuto lowu kongomisiwaka, mpfapfarhuto wo sungula kumbe nseketelo lowu pimiweke/wa masungulo. Nomboro leyi tsariweke kumbe Steam AppID yi hlamusela ndlela leyi fambiselo ri tirhaka ha yona; a yi tiyisekisi ntlango wun'wana ni wun'wana lowu humesiwaka.
@@ -13011,17 +13011,17 @@ Hlayisa kopi ya wena yo sungula ku kondza u kambela seva leyi pfuxetiweke ni vuh
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Swiyimo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Ti-mods leti hlanganeke ti nghena eka Mods/UserCode. Pimanisa na nkandziyiso wa Eco wa API kutani u hlayisa nhundzu leyi lavekaka.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ntirho wa seva wu le ku endliweni sweswi</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server yi tsarisa ku nghenisiwa loku seketeriwaka loku ana se ku nga kona eka diski. A hi ku nghenisa nakambe naswona swi hambanile na ku rhumela phakeji ya Synix leyi heleleke.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server yi tsarisa ku nghenisiwa loku seketeriwaka loku ana se ku nga kona eka diski. A hi ku nghenisa nakambe naswona swi hambanile na ku rhumela phakeji ya Synix leyi heleleke.
 
 LOKO U NGA SI TIVULA
 Endla kopi ya le tlhelo, ku katsa ni leyi nga hlayisiwa ehandle ka fayili yo hoxa. Yimisa server kutani u tima mufambisi un'wana kumbe muhleteri loyi a nga yi sungulaka loko Synix yi ri karhi yi yi fambisa.
 
 RHISTA VUTIHLAMULERI
-1. Hlawula Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Swin'wana — Hlawula Add Server → Import Existing Server.
 2. Hlawula fayili leyi faneleke yo nghenisa xitirhisiwa, ku nga ri ndlela yo komisa, fayili ya ZIP kumbe fayili ya xikombelo xa ntlangu.
 3. Pfumelela Synix yi yi kambela, kutani u tiyisisa ntlango lowu kumiweke, nkandziyiso, leyi rhwalekaka ni ku veka.
 4. Nyika vito ro hlawuleka eka rhekhodo leyi u tlhela u tata tinomboro hinkwato leti kayivelaka.
-5. Hetisa ku nghenisa, pfula Configure, ivi u pfuxeta tindlela na ti-port ta yona.
+5. Minecraft → Ku veka seva → World &amp; network (Tihlaluko)    •    Swin'wana — Hetisa ku nghenisa, pfula Configure, ivi u pfuxeta tindlela na ti-port ta yona.
 6. Tirhisa Ready, kutani u sungula hi ndlela leyi lawuriwaka. Kambela leswaku misava leyi u lavaka ku yi endla ni ndlela leyi u lavaka ku yi endla ha yona swi hoxiwile.
 
 LESWI CINCHAKA SWINENE
@@ -13732,7 +13732,7 @@ Satisfactory's live API swihlawulekisi swa yona swi le ka Control Center naswona
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Tirhisa ti-ID ta phurojeke ya CurseForge leti longoloxiweke na mhaka ya -mods ya ntlangu. Maphakheji ya WindowsServer lama hlantswiweke na vutitivisi bya muphakeri swi fanele ku fana; ku kopiwa ka fayili ya .uplugin ntsena a swi tsarisi mod leyi lawuriwaka hi muphakeri.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Yana emahlweni ntsena endzhaku ka loko u kambisise magoza lama lavekaka ya ku lunghisa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>KU RINGANISELA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Hlawula Configure for an existing server, kumbe u tirhisa setup window loko u ri karhi u endla yin'wana. Cinca ntsena tindhawu leti fambisanaka ni ntlango wa wena.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Ku veka seva    •    Swin'wana — Hlawula Configure for an existing server, kumbe u tirhisa setup window loko u ri karhi u endla yin'wana. Cinca ntsena tindhawu leti fambisanaka ni ntlango wa wena.
 
 TINDLELA TA KU SUNGULA NI TA KU YA EMAHLWENI
 Xiyimo xo sungula xi kandziyisa mindzulamiso leyi tolovelekeke ni xileriso lexi bumabumeriwaka xa ku sungula. Xiyimo xa le henhla xi paluxa vulawuri byo engetela bya xithekiniki, ku katsa na RCON leyi seketeriwaka na minhlawulo yo sungula. Ku cinca-cinca tindlela a swi yi susi mimpimanyeto leyi hlayisiweke. Switiviso swa Discord swa kumeka eka tindlela leti hatimbirhi.

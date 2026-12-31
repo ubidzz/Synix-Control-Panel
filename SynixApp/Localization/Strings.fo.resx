@@ -11636,13 +11636,13 @@ ARK fer at taka hesa mótun niður frá {2}, tá tú byrjar serverin. Synix kopi
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Útlastingar og framgongd</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java hevur rcon.password; Bedrock hevur ikki innbygdan endapunkt Java RCON. Við støði í konfiguratiónini hjá UTF-8 verður ikki ásett, hvussu persónupphæddin hjá hvørjum RCON-klienti er. Verið neyvan server og klient saman.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Haldið hvørt innihaldspakett og filelist.xml saman og aktivera pakkar í konfiguratiónini á tænastuni. Úrslitini um útgávurnar, sum verða kunngjørd, eru týðandi av útgávu; at staðfesta gonguleiðini.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Brúka hesa leiðbeiningina til at skapa tína fyrstu server. Synix rekur tað á hesum telduni, so lat telduna upp, meðan fólk spæla. Tú nýtist ikki at skriva eitt fyriskipa boð til eina vanliga stødd uppseting.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Brúka hesa leiðbeiningina til at skapa tína fyrstu server. Synix rekur tað á hesum telduni, so lat telduna upp, meðan fólk spæla. Tú nýtist ikki at skriva eitt fyriskipa boð til eina vanliga stødd uppseting.
 
-1. Opna Synix og lat SteamCMD eftirlitsbroytingina klára.
-2. Vel at leggja Server afturat, og so skapa ein nýggjan server. Um teldupostarnar longu eru til, velur tú Import Existing Server í staðin.
-3. Í General ber til at skriva inn eitt servarnavnið og velja spælið. Vel útgávu, spæliútgávu ella loadingara, um hesi valmøguleikar eru at síggja.
+1. Synix → Servarabrævið → Minecraft    •    Øll onnur — Opna Synix og lat SteamCMD eftirlitsbroytingina klára.
+2. Minecraft → New server / Import server    •    Øll onnur — Vel at leggja Server afturat, og so skapa ein nýggjan server. Um teldupostarnar longu eru til, velur tú Import Existing Server í staðin.
+3. Minecraft → Server &amp; version (Servarnavnið, Setti telduna inn)    •    Øll onnur — Í General ber til at skriva inn eitt servarnavnið og velja spælið. Vel útgávu, spæliútgávu ella loadingara, um hesi valmøguleikar eru at síggja.
 4. Haldi tær tilmæli, um tú ikki hevur tørv á onkrum øðrvísi. Sí yvirlit yvir settingar síðurnar, sum eru knýttar at og loysa tann neyva boðskapin, ið krevst á botninum.
-5. Velur tú Spara Server. Hetta leggur eina inntøku til dashboard; Tað merkir ikki, at spælið er liðugt at seta upp.
+5. Minecraft → Review → Install server    •    Øll onnur — Velur tú Spara Server. Hetta leggur eina inntøku til dashboard; Tað merkir ikki, at spælið er liðugt at seta upp.
 6. Vel tað innlegg og vel Start. Lat niðurlátið og fyrireikingina til at byrja vera liðug, eftir øllum boðunum, sum Synix vísir.
 7. Fullfør eina skipan, sum spælið eigur, t.d. ein avtalu, at melda seg inn á konto ella at skapa eina sessión í servarastjóranum í spælinum.
 8. Set teg í samband við hesa telduna ella eina aðra skipan á heimasíðuni. Tá ið tað hevur virkað, skalt tú gera backup áðrenn tú leggur til mótun ella ger stórar broytingar.
@@ -11859,19 +11859,19 @@ At stinga ein detalju- ella resource-monitor-vindu steðgar ikki spælinum. Brú
 2. Rætta skriptin fyri tænastustøðuni til at seta listar, tíkar og loyniorð í kortið.
 
 3. Útbúgvingaruppgávur https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servarabrævið → Minecraft → Import server → Tækið hjá servara (Java → Start.bat, Bedrock → bedrock_server.exe). Vel útgávu Minecraft, áðrenn tú velur mods ella sambandstilsetingar. Java og Bedrock eru hvør sær tænastustyp; Bedrock er ikki ein Java lastari.
 
 Settu serverin á stovn
-1. Skapa ein Minecraft inntøku og velja Java ella Bedrock.
-2. fyri Java, velji tær Minecraft útgávan, loading og kompatibel loading útgávan, sum útveljararnir bjóða.
-3. Síðani um heimin, native game mode, spælara avmarking, minni, havnir, og tryggjaðu feløg.
-4. Spara og byrja við Synix.
-5. Les eina avtalu ella byrja fyrst, áðrenn tú góðtekur hana.
-6. Vænta eftir, at heimurin er liðugur at lata upp, og set teg so í samband við samsvarandi klientaútgávu og útgávu.
+1. New server → Java / Bedrock
+2. Server &amp; version → Servarnavnið, Setti telduna inn. fyri Java, velji tær Minecraft útgávan, loading og kompatibel loading útgávan, sum útveljararnir bjóða.
+3. World &amp; network → Kartur / heimurin, Heimsfrøði, Spælsskipan, Max leikarar, Havnar (Java → Servar RAM (GB), Query, RCON)
+4. Tað er ókeypis — Automation (Vinnupláss, Set teg í gongd aftur) · Discord
+5. Review → Install server. Les eina avtalu ella byrja fyrst, áðrenn tú góðtekur hana.
+6. Byrjað. Vænta eftir, at heimurin er liðugur at lata upp, og set teg so í samband við samsvarandi klientaútgávu og útgávu.
 7. Fylg teg aftur í arbeiðsumhvørvinum, áðrenn tú leggur til mótun.
 
 Java og BEDROCK
-Java val er millum annað Vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur, har bygningar eru tøkar. Brúka útgávu og gera valvirksemi; Paper og Purpur brúka plugins, meðan Fabric / Quilt, Forge og NeoForge brúka teirra samsvarandi mods. Synix sleppur niður útvaldu runtime frá sínum opinbera veitarum.
+Java → Server &amp; version → Spælurútgávan + Loading. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Tiltøkur. At kanna JAR metadata og treytir, at røkja einstaka tilfari, ella at gjøgnumganga eitt fullkomið serverpakk. Brúka neyvan spæliútgávuna og loading byggingina. Kompatibilitetskanningar eru ráðgevingar og prógva ikki, at kodurin er tryggur ella at hvør einari mótun fer at virka.
 
 Bedrock brúkar opinbera Bedrock Dedicated Server pakkan og brúkar ikki Java.
 
@@ -11881,14 +11881,14 @@ Vel loading, ið tínir mods krevja. Møguleiki er at seta Minecraft útgávu, l
 Fabric / Quilt, Forge, NeoForge og plugin-server pakkar eru ikki skiftandi. At skapa ein mods ella plugins mappur ikki seta neyðugu loading ella server ramma. Browse Catalog er ikki sjálvvirkandi modpack ella avhendingarinstallatión.
 
 HANDLINGur
-Configure stýrir server.properties og útgávu-specifiskar stillingar. Java gevur eisini sjónvarpstilfar. Tøkniligir virðir og boð halda tann form, sum Minecraft væntar sær.
+Setning av tænastuni → Útgáva (Java / Bedrock). Java gevur eisini sjónvarpstilfar. Tøkniligir virðir og boð halda tann form, sum Minecraft væntar sær.
 
-Frá Server Options, latið Minecraft stýrismiðjuna upp. Síðani Ásetingar síða listar redigerable konfiguratión skrásetingarnar hjá tænastuni. Rætta skrá gevur tekstrætting; Struktureraður ritstjóri gevur verandi format-vitaði ritstjóra. Bæði goyma broytingar, meðan tænastan er steðgað. Kendir server.properties-virðir sum port, leikara avmarking, heim, seed, stødd og skipanar-kanal stillingar dagføra eisini goymda inntøku hjá Synix. Navnið/MOTD, sum verður kunngjørt, er sundur frá staðbundnum innleggnavninum. Ókendar mótstillingar verða verandi í egnum skránni.
+Standi á → Ásetingar &amp; skrásetingar → Skift út valdu skráina / Skipaði ritstjóri. Rætta server.properties og mod/plugin konfiguratión skrásetingar. Virðini, sum verða brúkt av Synix, verða samansett, tá ið server.properties verður goymt. Navnið / MOTD, sum verður kunngjørt, er sundur frá staðnum í hesi færslu. Uppfresk endurnýtir ytri konfiguratiónar broytingar meðan steðgað er.
 
 Synix lesur hesar innstillingar aftur, áðrenn ein redigerar innritingina ella byrjar hana, og tá Updates verður brúkt meðan steðgað. Um ein ytri redigering er ónøgd ella er í stríð við annað innlegg, skalt tú rætta nevnda trupulleikan í staðin fyri at starta servara fleiri ferðir. Ein ritstjóri vil ikki skriva yvir eina skrá, sum er broytt síðani hon varð latið upp. opna tað aftur fyri at lata nýggja innihaldið.
 
 BEGIRNING av serverinum
-Haldi eitt fult servara backup, áðrenn tú broytir útgávur ella loðar. Veldu nýggja koyritíðina í Setup, goyma endurskotið innlit, og velja síðani at brúka koyritíð í Minecraft Control Center. Synix fyrireikar opinbera runtime hvør sær, varðveitir server.properties og heimspláss, og skrásetir skift út runtime filer. Tað byrjar ikki serverin sjálvvirkandi. Startið verður avmarkað, meðan ein skrásettur koyritíð og útvaldur profil ikki er samdur.
+Haldi eitt fult servara backup, áðrenn tú broytir útgávur ella loðar. Setning av tænastuni → Server &amp; version → Save changes → Yvirlit → Install / update. Synix fyrireikar opinbera runtime hvør sær, varðveitir server.properties og heimspláss, og skrásetir skift út runtime filer. Tað byrjar ikki serverin sjálvvirkandi. Startið verður avmarkað, meðan ein skrásettur koyritíð og útvaldur profil ikki er samdur.
 
 Ein skrásetingartilgongd tekur ikki støðu til broytingarnar í heiminum, sum eru gjørdar eftir at tænastan er tikin í gongd. Ikki at rokna við, at ein heimur, sum er opnaður við nýggjari Minecraft ella ymiskum mods, kann lata seg trygt av einum eldri runtime; Finna full backup aftur í staðin.
 
@@ -12106,10 +12106,10 @@ Um trupulleikin heldur fram, skal tú skriva til ritgerðina, akkurátuna av fei
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ávísa servarin skapar GameUserSettings.ini. Synix varðveitir, at genereraða skrá og stýrir servarin stillingar útvegað gjøgnum lofting valmøguleikar.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Tørvur er á einum sambæriligum Metamod:Source og SourceMod byggi til hesa server útgávu. Kompilaðu .smx-plugins fara í fortressforever/addons/sourcemod/plugins; Umsetingar, leikupplýsingar og víðgongdir, sum fylgja við, varðveita sínar dokumenteraðar faldarar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Sambandsroyndir og leikaratalið</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SETTA ella dagføra eitt server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>SETTA ella dagføra eitt server MODPACK
 1. Ger eina full-servera backup og steðga servaranum. Brúka Synix við vanligum Windows loyvum.
-2. Setur og brúkar neyvan Minecraft útgávu av pakka, loader, og loader byggir fyrst.
-3. Mods &amp; plugins → Útflutningur / dagføring pakki  ·  JAR / ZIP / MRPACK
+2. Setur og brúkar neyvan Minecraft útgávu av pakka, loader, og loader byggir fyrst. Setning av tænastuni → Server &amp; version → Save changes → Yvirlit → Install / update
+3. Stýrismiðjan Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Vinnaligir server-mods verða sleptur, uttan so at inkludera servera-mods er valt. Tað er ikki loyvt at innflyta Modrinth-førslur, sum bert eru til viðskiftafólksins skuld, og yvirskipanir hjá viðskiftafólki.
 5. Sí eftir úrslitinum av skanningini, metadata-kannunum, innihaldinum, sum er slept, og hvørjari skráseting, ið skal leggjast afturat, skiftast út ella tikin burtur. Kunngerð bert, um keldan og broytingarnar eru hóskandi.
 6. Byrja handvirksemið eftir uppsetingina, les konsoluna og royn ein samsvarandi kundasamband.
@@ -12572,14 +12572,14 @@ Standið tænastuna, áðrenn tit flyta inn aftur. Hetta snýr seg um alt valda 
 Um ein veitari umsitur ID, tekur Remove Selected burtur tað ID frá stuðlaðan konfiguratión hjá Synix; Tað er ikki ein lokalt pakk aftur. Synix skrásetir broytingar tað ger, ikki hvørja manuella redigering. Halda sjálvstøðug full-server backup: at taka burtur eitt mod kann gera ein heim ólastandi ella taka burtur innihald, sum er eitt av modinum.
 
 Eitt tómt borð merkir, at eingin stuðlaður tilfari samsvarar við valda uppsetingarøkið og leiting. Royn at leita og kanna profilin, mappuna og karmin, áðrenn tú heldur, at allar skrárnar á diskinum eru leitaðar.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Opna Add Server → Game Support Catalog fyri at kanna, hvat Synix veit um eitt spæl, áðrenn tú stovnar ein inngang. Í katalogið verður brúkt tær skilgreiningar, sum eru við í innstallaðu forritinum.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Opna Add Server → Game Support Catalog fyri at kanna, hvat Synix veit um eitt spæl, áðrenn tú stovnar ein inngang. Í katalogið verður brúkt tær skilgreiningar, sum eru við í innstallaðu forritinum.
 
 1. Leitið eftir spælinum.
 2. Brúka konfiguratión, player-data, crosssplay, samanseting ella staðfestingarfiltar til at stramma listan.
 3. Vel spælið og lat upp detaljurnar, ella trýst tvær ferðir á røðuna.
 4. Les stødd uppseting, server-program, fortreyt og verifikatión upplýsingar.
 
-Royn at rudda filterini, um spælið er óvæntað burtur. Minecraft's Java og Bedrock val eru partur av uppsetingararbeiði heldur enn tveir skiftandi mod skipanir.
+Týdningarmikið    •    Java / Bedrock → Servarabrævið → Minecraft
 
 Les væl førleikarnar
 Ein profil kann bjóða stýrda konfiguratión, vegleiðandi uppseting, starvsstillingar ella avmarkað/grundleggjandi stuðul. Ein ávísur útførari ella Steam AppID lýsir, hvussu skipanin virkar; Tað staðfestir ikki allar leikarútgávur.
@@ -13011,17 +13011,17 @@ Haldi upprunaliga backup, til tú hevur roynt endurnýtt servara og ein kundasam
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarioir</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatible kompilaði mods fara í Mods/UserCode. Tiltakið við Eco útgávu API og varðveita neyðugu fylgjandi tilfeingi.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ein server virksemi er í gongd.</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server skrásetir eina stuðlaða uppseting, sum longu er á disk. Tað er ikki ein endurinstilling og er øðrvísi enn at innflyta eitt fullkomið Synix flytingarpakka.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server skrásetir eina stuðlaða uppseting, sum longu er á disk. Tað er ikki ein endurinstilling og er øðrvísi enn at innflyta eitt fullkomið Synix flytingarpakka.
 
 Áðrenn tú kemur inn
 Ger eitt serligt backup, herundir allar savnir uttanfyri installations folder. Standi servara og sløkk ein annan stjóra ella skilagóðar, sum kann seta hann í gongd, meðan Synix stýrir hann.
 
 Skráseta stovnuna
-1. Velur at leggja server → innflyta verandi server.
+1. Minecraft → Import server    •    Øll onnur — Velur at leggja server → innflyta verandi server.
 2. Veldu veruliga server installations folder, ikki ein snarveg, ZIP skrá, ella spæl-client folder.
 3. Lat Synix kanna tað, og staðfesta tá spæl, útgávu, útføri og stillingar.
 4. Gev innritinum eitt einstøku navn og fyllti øll manglandi virði.
-5. Endar at innflyta, letur upp Setning og endurskoðar vegir og portir.
+5. Minecraft → Setning av tænastuni → World &amp; network (Havnar)    •    Øll onnur — Endar at innflyta, letur upp Setning og endurskoðar vegir og portir.
 6. Kanna tilberingartíðina, og gera so eina stýrdu byrjan. At kanna, um ætlaði heimurin og konfiguratiónin eru løgd.
 
 Hvat hevur týdning?
@@ -13732,7 +13732,7 @@ Satisfactory's live API valmøguleikar hoyra til stýrismiðjuna og eru sundur f
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Brúka bílagt CurseForge verkætlan IDs við spælsins -mods argument. Kokað WindowsServer pakkar og veitaraeyðkenni skulu samsvara; at kopiera eina .uplugin mappa einsamallur ikki skrásetir ein veitarstýrismodul.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Fortsett bert eftir at tú hevur gjøgnumgingið neyðugu uppsetingargongdirnar.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>REDDUR</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Vel út Settu upp til eina verandi tænastuna, ella brúk uppsetingarvinduð, tá ið ein verður mentur. Broyt bara øki, sum eru galdandi fyri títt spæl.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Setning av tænastuni    •    Øll onnur — Vel út Settu upp til eina verandi tænastuna, ella brúk uppsetingarvinduð, tá ið ein verður mentur. Broyt bara øki, sum eru galdandi fyri títt spæl.
 
 BEGNINGUR og framgongd
 Starvstilfarið leggur dent á vanligar innstillingar og tilmælta loftbeiðsluna. Tøkniliga gongdin vísir at hava fleiri tekniskar stýringar, herundir stuðlaða RCON og rávøru avhendingar. At skifta um ástøði sletta ikki sparað virði. Kunningar um Discord eru at fáa í báðum førum.

@@ -11636,13 +11636,13 @@ Ny ARK dia hampidina ity mod ity avy amin'ny {2} rehefa manomboka ny mpizara ian
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads sy fandrosoana</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java dia manana rcon.password; Bedrock dia tsy manana Java RCON farany napetraka. Ny fanohanana ny fanamboarana UTF-8 dia tsy mamaritra ny fitantanana ny toetra isaky ny mpanjifa RCON. Hamarino ny mpizara marina sy ny mpanjifa miaraka.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Tazomy ny fonosana votoaty tsirairay sy ny filelist.xml miaraka ary alefaso ny fonosana ao amin'ny fikirakirana ny mpizara. Ny antsipiriany momba ny famantarana ny mpitari-dalana navoaka dia miankina amin'ny dikan-teny; manamarina ny làlana ankehitriny.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Ampiasao ity torolalana ity mba hamoronana ny mpizara voalohany. Synix no mihazakazaka azy amin'ity PC ity, koa avelao ny PC mihodina raha milalao ny olona. Tsy mila manoratra baiko fanombohana ianao raha te hanangana rafitra mahazatra.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Ampiasao ity torolalana ity mba hamoronana ny mpizara voalohany. Synix no mihazakazaka azy amin'ity PC ity, koa avelao ny PC mihodina raha milalao ny olona. Tsy mila manoratra baiko fanombohana ianao raha te hanangana rafitra mahazatra.
 
-1. Sokafy Synix ary avelao ny fanaraha-maso ny fiankinan-doha amin'ny SteamCMD hifarana.
-2. Misafidiana Add Server, ary avy eo mamorona mpizara vaovao. Raha efa misy ireo rakitra mpizara, safidio ny Import Existing Server.
-3. Ao amin'ny General, ampidiro anarana mpizara tsy manam-paharoa ary safidio ny lalao. Safidio ny fanontana, ny kinova an'ilay lalao, na ny loader raha hita ireo safidy ireo.
+1. Synix → Dashboard mpizara → Minecraft    •    Ny hafa — Sokafy Synix ary avelao ny fanaraha-maso ny fiankinan-doha amin'ny SteamCMD hifarana.
+2. Minecraft → New server / Import server    •    Ny hafa — Misafidiana Add Server, ary avy eo mamorona mpizara vaovao. Raha efa misy ireo rakitra mpizara, safidio ny Import Existing Server.
+3. Minecraft → Server &amp; version (Anaran'ny mpizara, Ampidiro ny lahatahiry)    •    Ny hafa — Ao amin'ny General, ampidiro anarana mpizara tsy manam-paharoa ary safidio ny lalao. Safidio ny fanontana, ny kinova an'ilay lalao, na ny loader raha hita ireo safidy ireo.
 4. Tazomy ny soatoavina atolotra raha tsy mila zavatra hafa ianao. Avereno jerena ireo pejy fanamboarana azo atao ary hamaha ny hafatra marina ilaina amin'ny farany ambany.
-5. Safidio ny Save Server. Manampy fidirana ao amin'ny dashboard izany; tsy midika izany fa vita ny fametrahana ny lalao.
+5. Minecraft → Review → Install server    •    Ny hafa — Safidio ny Save Server. Manampy fidirana ao amin'ny dashboard izany; tsy midika izany fa vita ny fametrahana ny lalao.
 6. Safidio io fidirana io ary safidio ny Start. Avelao hifarana ny fisintomana sy ny fanombohana voalohany, manaraka ny torolalana rehetra asehon'ny Synix.
 7. Fenoy ny fananganana rehetra ananan'ny lalao, toy ny fifanarahana, fisoratana anarana amin'ny kaonty, na famoronana fivoriana ao amin'ny mpitantana mpizara ao anaty lalao.
 8. Mifandraisa amin'ity solosaina ity na fitaovana hafa ao amin'ny tambajotran-tranonao. Raha vao mandeha izany, mamorona backup alohan'ny hanampiana mod na manao fanovana lehibe.
@@ -11859,19 +11859,19 @@ Tsy manakana ny lalao ny fanakatonana varavarankely momba ny antsipiriany na ny 
 2. Amboary ny script fametrahana ny mpizara mba hamaritana lisitry ny fisafidianana sarintany, marika ary tenimiafina.
 
 3. Fanamarihana ofisialy: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard mpizara → Minecraft → Import server → Ny lahatahiry mpizara (Java → Start.bat, Bedrock → bedrock_server.exe). Mifidiana ny fanontana Minecraft alohan'ny hisafidianana mod na fametrahana fifandraisana. Ny Java sy ny Bedrock dia karazana mpizara misaraka; Bedrock dia tsy loader Java.
 
 Apetraho ny SERVER
-1. Mamorona fidirana Minecraft ary mifidy Java na Bedrock.
-2. Ho an'ny Java, safidio ny kinova Minecraft, loader, ary ny kinova loader mifanentana natolotry ny mpifidy.
-3. Avereno jerena ny tontolo, ny fomba filalaovana teratany, ny fetran'ny mpilalao, ny fitadidiana, ny seranan-tsambo ary ny sehatra fiarovana azo ampiasaina.
-4. Vonjeo ary manomboka amin'ny alalan'ny Synix.
-5. Vakio ny fifanarahana na ny fanombohana voalohany alohan'ny hanaovanao izany.
-6. Miandrasa mandra-pahavitan'izao tontolo izao ny famenoana, ary avy eo manatevin-daharana amin'ny fanontana sy ny kinova mpanjifa mifanentana.
+1. New server → Java / Bedrock
+2. Server &amp; version → Anaran'ny mpizara, Ampidiro ny lahatahiry. Ho an'ny Java, safidio ny kinova Minecraft, loader, ary ny kinova loader mifanentana natolotry ny mpifidy.
+3. World &amp; network → Sarintany / tontolo, Voan'izao tontolo izao, Fomba filalaovana, Mpilalao Max, Seranan-tsambo (Java → Server RAM (GB), Query, RCON)
+4. Tsy voatery — Automation (Fiarovana, Atombohy indray) · Discord
+5. Review → Install server. Vakio ny fifanarahana na ny fanombohana voalohany alohan'ny hanaovanao izany.
+6. Atombohy. Miandrasa mandra-pahavitan'izao tontolo izao ny famenoana, ary avy eo manatevin-daharana amin'ny fanontana sy ny kinova mpanjifa mifanentana.
 7. Ampidiro ny tontolon'ny asa alohan'ny hanampiana mod.
 
 Java sy BEDROCK
-Ny safidy Java dia ahitana ny Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ary Purpur izay misy fananganana. Ampiasao ny dikan-teny sy manangana selectors; Paper sy Purpur dia mampiasa plugins, raha Fabric / Quilt, Forge, ary NeoForge kosa mampiasa ny mody mifanaraka aminy. Ny Synix dia misintona ny fotoana fandefasana voafantina avy amin'ny mpamatsy ofisialy azy.
+Java → Server &amp; version → Famoahana lalao + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Hamarino ny metadata sy ny fiankinan-doha amin'ny JAR, mitantana ireo add-on tsirairay, na mandinika ny fonosana mpizara feno. Ampiasao ny kinova lalao marina sy ny fananganana loader. Ny fanaraha-maso ny mifanentana dia torohevitra ary tsy manaporofo fa azo antoka ny kaody na hiasa ny mod rehetra.
 
 Ny Bedrock dia mampiasa ny fonosana Bedrock Dedicated Server ofisialy ary tsy mampiasa Java.
 
@@ -11881,14 +11881,14 @@ Mifidiana ny loader takian'ny mod anao. Mifanaraka amin'ny dikan-teny Minecraft,
 Ny fonosana Fabric / Quilt, Forge, NeoForge, ary plugin-server dia tsy azo ovaina. Ny famoronana fampirimana mods na plugins dia tsy mametraka ny loader na rafitra mpizara takiana. Ny Catalog Browse dia tsy fametrahana modpack na fiankinan-doha mandeha ho azy.
 
 FAMPINY
-Ny Configure dia mitantana ny server.properties sy ny toe-javatra manokana amin'ny fanontana. Ny Java dia manolotra ny fomba Spectator ihany koa. Ny soatoavina ara-teknika sy ny baiko dia mitazona ny endrika andrasan'ny Minecraft.
+Fametrahana mpizara → Fanontana (Java / Bedrock). Ny Java dia manolotra ny fomba Spectator ihany koa. Ny soatoavina ara-teknika sy ny baiko dia mitazona ny endrika andrasan'ny Minecraft.
 
-Avy amin'ny Safidy mpizara, sokafy ny Minecraft Control Center. Ny pejin'ny Settings dia mitanisa ireo rakitra fanovana azo ovaina ao amin'ny mpizara. Manome fanitsiana lahatsoratra ny Edit File; Ny Structured Editor dia manome ny tonian-dahatsoratry ny endrika efa misy. Samy mitahiry ny fanovana raha mbola mijanona ny mpizara. Ny soatoavina server.properties fantatra toy ny seranan-tsambo, fetran'ny mpilalao, tontolon'izao tontolo izao, voa, maody ary fikirakirana fantsona baiko koa dia manavao ny fidirana voatahiry ao amin'ny Synix. Misaraka amin'ny anaran'ny fidirana eo an-toerana ny anarana/MOTD nambara. Mijanona ao amin'ny rakitsoratr'izy ireo manokana ny fikirakirana mod tsy fantatra.
+Atsaharo → Fikirana sy rakitra → Fanovana rakitra voafantina / Mpamoaka lahatsoratra voalamina. Amboary ny rakitra server.properties sy ny mod/plugin. Ny soatoavina ampiasain'ny Synix dia ampifanarahana rehefa voatahiry ny server.properties. Ny anaran'ny dokam-barotra / MOTD dia misaraka amin'ny anarana eo an-toerana amin'ity fidirana ity. Ny fanavaozana dia mameno indray ny fanovana fanitsiana ivelany raha mbola nijanona.
 
 Synix mamaky indray ireo toe-javatra ireo alohan'ny hanovana ny fidirana na hanombohana azy, ary rehefa ampiasaina mandritra ny fijanonana ny Refresh. Raha tsy manan-kery ny fanitsiana ivelany na mifanohitra amin'ny fidirana hafa, amboary ny olana nomena anarana fa tsy manomboka matetika ny mpizara. Ny tonian-dahatsoratra dia mandà tsy hanoratra ny rakitra iray izay niova hatramin'ny nanokafana azy; hanokatra azy indray mba hamenoana ny votoaty vaovao.
 
 FANONTANIANA ny fotoana fandehan'ny mpizara
-Ataovy backup feno ny mpizara alohan'ny hanovana dikan-teny na loader. Misafidiana ny fotoana fandefasana vaovao ao amin'ny Setup, tehirizo ny rakitsoratra nohavaozina, ary avy eo safidio Apply Runtime ao amin'ny Minecraft Control Center. Synix dia manomana ny runtime ofisialy misaraka, mitahiry ny server.properties sy ny lahatahiry manerantany, ary mirakitra ireo rakitra runtime nosoloina. Tsy manomboka mandeha ho azy ny mpizara. Voasakantsakana ny fanombohana raha toa ka tsy mifanaraka amin'ny fotoana fandefasana voarakitra sy ny mombamomba voafantina.
+Ataovy backup feno ny mpizara alohan'ny hanovana dikan-teny na loader. Fametrahana mpizara → Server &amp; version → Save changes → Famintinana → Install / update. Synix dia manomana ny runtime ofisialy misaraka, mitahiry ny server.properties sy ny lahatahiry manerantany, ary mirakitra ireo rakitra runtime nosoloina. Tsy manomboka mandeha ho azy ny mpizara. Voasakantsakana ny fanombohana raha toa ka tsy mifanaraka amin'ny fotoana fandefasana voarakitra sy ny mombamomba voafantina.
 
 Tsy manafoana ny fanovana natao taorian'ny nanombohan'ny mpizara ny famerenana rakitra. Aza mihevitra mihitsy fa ny tontolo misokatra amin'ny Minecraft vaovao na mod hafa dia azo entina soa aman-tsara amin'ny fotoana fiasana taloha; avereno ny famerenana feno mifanaraka amin'izany.
 
@@ -12106,10 +12106,10 @@ Raha mitohy ny olana, soraty ny hetsika, ny fahadisoana marina, ary ny sombintso
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Mamorona GameUserSettings.ini ny mpizara natokana. Synix dia mitahiry ilay rakitra novokarina ary mitantana ny fikirakirana mpizara omena amin'ny alàlan'ny safidy fanombohana.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Mitaky fananganana mifanaraka amin'ny Metamod:Source sy SourceMod ho an'ity kinova mpizara ity. Ny plugins .smx voaangona dia mandeha ao amin'ny fortressforever/addons/sourcemod/plugins; Ny fandikan-teny, ny angon-drakitra momba ny lalao ary ny fanitarana dia mitazona ireo lahatahiry voarakitra.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Fitsapana fifandraisana sy kaonty mpilalao</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL OR UPDATE ny MODPACK mpizara
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALL OR UPDATE ny MODPACK mpizara
 1. Manaova backup feno amin'ny mpizara ary atsaharo ny mpizara. Ampiasao ny Synix miaraka amin'ny fahazoan-dàlana Windows mahazatra.
-2. Mametraha sy mampihatra ny dikan-teny Minecraft marina amin'ny fonosana, loader, ary loader build aloha.
-3. Mods &amp; plugins → Fonosana fanavaozana / fanavaozana  ·  JAR / ZIP / MRPACK
+2. Mametraha sy mampihatra ny dikan-teny Minecraft marina amin'ny fonosana, loader, ary loader build aloha. Fametrahana mpizara → Server &amp; version → Save changes → Famintinana → Install / update
+3. Minecraft foibe fanaraha-maso → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Tsy azo atao ny miala amin'ny Mods mpizara tsy voatery raha tsy voafantina ny Inclure mods mpizara tsy voatery. Ny fidirana Modrinth ho an'ny mpanjifa ihany no tsy ampidirina.
 5. Avereno jerena ny valin'ny fandinihana, ny fanamarinana metadata, ny votoatin'ny tsy hita, ary ny rakitra rehetra tokony ampiana, soloina na esorina. Ampahafantaro raha toa ka mety ny loharano sy ny fanovana.
 6. Atombohy amin'ny tanana aorian'ny fametrahana, vakio ny console, ary andramo ny fifandraisana mpanjifa mifanentana.
@@ -12572,14 +12572,14 @@ Atsaharo ny mpizara alohan'ny hamerenana amin'ny laoniny. Izany dia mamadika ny 
 Ho an'ny ID tantanan'ny mpamatsy, Esory ny Selected dia manaisotra io ID io amin'ny fikirakirana Synix tohanan'ny; Tsy famerenana ny fonosana eo an-toerana izany. Ny Synix dia mirakitra ny fanovana ataony, fa tsy ny fanitsiana tsirairay avy. Ataovy tsy miankina ny famerenana amin'ny laoniny manontolo: ny fanesorana ny mod dia mety hahatonga ny tontolo iray tsy ho azo alaina na hanaisotra ny votoatin'ny mod.
 
 Ny latabatra foana dia midika fa tsy misy add-ons tohanana mifanaraka amin'ny faritra fametrahana voafantina sy ny fikarohana. Tsindrio ny Fikarohana ary jereo ny mombamomba, ny lahatahiry, ary ny rafitra alohan'ny hiheverana fa notadiavina ireo rakitra rehetra ao amin'ny kapila.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Sokafy Add Server → Game Support Catalog mba hahitana izay fantatry ny Synix momba ny lalao alohan'ny hamoronana fidirana. Mampiasa ny famaritana tafiditra ao amin'ny fampiharana napetrakao ny katalaogy.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Sokafy Add Server → Game Support Catalog mba hahitana izay fantatry ny Synix momba ny lalao alohan'ny hamoronana fidirana. Mampiasa ny famaritana tafiditra ao amin'ny fampiharana napetrakao ny katalaogy.
 
 1. Mitadiava ny anaran'ny lalao.
 2. Ampiasao ny sivana, ny angon-drakitra mpilalao, ny fifandimbiasana, ny mifanentana na ny sivana fanamarinana mba hampihenana ny lisitra.
 3. Safidio ny lalao ary sokafy ny antsipiriany, na tsindrio indroa eo amin'ny andalana.
 4. Vakio ny fananganana tohanana, ny programa mpizara, ny fepetra takiana ary ny fampahalalana momba ny fanamarinana.
 
-Esory ny sivana raha tsy hita ny lalao. Ny safidin'ny Minecraft Java sy Bedrock dia ampahany amin'ny fizotry ny asa fananganana fa tsy rafitra mod roa azo ovaina.
+Fitaovana sivana    •    Java / Bedrock → Dashboard mpizara → Minecraft
 
 Vakio amim-pitandremana ny fahaizany
 Ny mombamomba iray dia afaka manolotra fanamboarana mitantana, fametrahana tarihin'ny mpitari-dalana, fametrahana fanombohana, na fanohanana voafetra / fototra. Ny fampiharana azo ampiharina na Steam AppID voatanisa dia mamaritra ny fomba fiasan'ny fametrahana; tsy manamarina ny famoahana lalao rehetra.
@@ -13011,17 +13011,17 @@ Tehirizo ny backup tany am-boalohany mandra-panandramanao ny mpizara naverina ni
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarios</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mifanaraka Mods voaangona mandeha ao amin'ny Mods / UserCode. Ampifanaraho amin'ny Eco ny kinova API ary tazomy ny fananana ilaina.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Manao asa amin'izao fotoana izao ny mpizara iray</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Ampidiro ny mpizara efa misy misoratra anarana ny fametrahana tohanana izay efa ao amin'ny kapila. Tsy famerenana amin'ny laoniny izany ary tsy mitovy amin'ny fanafarana fonosana famindrana Synix feno.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Ampidiro ny mpizara efa misy misoratra anarana ny fametrahana tohanana izay efa ao amin'ny kapila. Tsy famerenana amin'ny laoniny izany ary tsy mitovy amin'ny fanafarana fonosana famindrana Synix feno.
 
 Talohan'ny nanaovanao fanafarana
 Manaova backup misaraka, ao anatin'izany ny fitehirizana rehetra ivelan'ny lahatahiry fametrahana. Atsaharo ny mpizara ary apetraho ny mpitantana na ny mpandrindra fandaharam-potoana hafa izay afaka manomboka azy raha Synix no mitantana azy.
 
 Misoratra anarana ny fametrahana
-1. Safidio ny Add Server → Import Server efa misy.
+1. Minecraft → Import server    •    Ny hafa — Safidio ny Add Server → Import Server efa misy.
 2. Safidio ny lahatahiry fametrahana mpizara tena izy, fa tsy ny fanafohezana, rakitra ZIP, na lahatahiry mpanjifa lalao.
 3. Avelao ny Synix hijery azy, ary avy eo hamafiso ny lalao hita, fanontana, azo ampiharina, ary ny toe-javatra.
 4. Omeo anarana tsy manam-paharoa ny fidirana ary fenoy ireo soatoavina tsy hita.
-5. Atsaharo ny fanafarana, sokafy ny Configure, ary avereno jerena ny làlana sy ny seranan-tsambo.
+5. Minecraft → Fametrahana mpizara → World &amp; network (Seranan-tsambo)    •    Ny hafa — Atsaharo ny fanafarana, sokafy ny Configure, ary avereno jerena ny làlana sy ny seranan-tsambo.
 6. Ampandehano ny fiomanana, ary avy eo ataovy fanombohana voafehy iray. Hamarino raha voampanga ny tontolo sy ny fanamboarana natao.
 
 FANONTANIANA lehibe
@@ -13732,7 +13732,7 @@ Ny safidy Satisfactory mivantana API dia tafiditra ao amin'ny Control Center ary
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Ampiasao ny kaonty CurseForge voalahatra miaraka amin'ny tohan-kevitra -mods an'ny lalao. Ny fonosana WindowsServer voaendy sy ny mombamomba ny mpamatsy dia tsy maintsy mifanaraka; tsy misoratra anarana amin'ny mod iray tantanan'ny mpamatsy ny kopia fampirimana .uplugin irery.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Tohizo ihany rehefa avy nandinika ireo dingana fananganana ilaina ianao.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Vonona</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Safidio ny Configure ho an'ny mpizara efa misy, na ampiasao ny varavarankely fametrahana rehefa mamorona iray. Manova ireo saha izay mihatra amin'ny lalaoo ihany.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Fametrahana mpizara    •    Ny hafa — Safidio ny Configure ho an'ny mpizara efa misy, na ampiasao ny varavarankely fametrahana rehefa mamorona iray. Manova ireo saha izay mihatra amin'ny lalaoo ihany.
 
 Fomba fanombohana sy fandrosoana
 Ny fomba fanombohana dia manasongadina ny fikirakirana mahazatra sy ny baiko fanombohana soso-kevitra. Ny maody mandroso dia mampiseho fanaraha-maso ara-teknika fanampiny, ao anatin'izany ny RCON tohanan'ny ary ny safidy fandefasana voajanahary. Tsy mamafa ny soatoavina voatahiry ny famindrana ny maody. Ny fampandrenesana Discord dia azo alaina amin'ny fomba roa.

@@ -11636,13 +11636,13 @@ ARK e tla jarolla mod ena ho {2} ha u qala seva. Synix ha e kopise kapa ho ngoli
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Lits'oants'o le Tsoelo-pele</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java e na le rcon.password; Bedrock ha e na moeli o kentsoeng oa Java RCON. Ts'ehetso ea tlhophiso ea UTF-8 ha e thehe ts'ebetso ea sebopeho sa moreki e mong le e mong oa RCON. Netefatsa seva e nepahetseng le moreki hammoho.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Boloka sephutheloana se seng le se seng sa litaba le filelist.xml hammoho 'me u lumelle liphutheloana mohahong oa seva. Tataiso e phatlalalitsoeng e tšoaea lintlha tse itšetlehileng ka mofuta; netefatsa litsela tsa hona joale.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Sebelisa tataiso ena ho etsa seva ea hao ea pele. Synix e sebetsa ho PC ena, kahoo siea PC e butsoe ha batho ba ntse ba bapala. Ha ho hlokahale hore u ngole taelo ea ho qala bakeng sa tlhophiso e tloaelehileng e tšehetsoang.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Sebelisa tataiso ena ho etsa seva ea hao ea pele. Synix e sebetsa ho PC ena, kahoo siea PC e butsoe ha batho ba ntse ba bapala. Ha ho hlokahale hore u ngole taelo ea ho qala bakeng sa tlhophiso e tloaelehileng e tšehetsoang.
 
-1. Bula Synix 'me u lumelle ho hlahloba ho itšetleha ha SteamCMD hore ho fele.
-2. Khetha Add Server, ebe u etsa seva e ncha. Haeba lifaele tsa seva li se ntse li le teng, khetha Import Existing Server ho e-na le hoo.
-3. Ho General, kenya lebitso le ikhethang la seva 'me u khethe papali. Khetha khatiso, mofuta oa papali, kapa sesebelisoa sa ho jarolla haeba likhetho tseo li hlaha.
+1. Synix → Dashboard ea Seva → Minecraft    •    Tse ling — Bula Synix 'me u lumelle ho hlahloba ho itšetleha ha SteamCMD hore ho fele.
+2. Minecraft → New server / Import server    •    Tse ling — Khetha Add Server, ebe u etsa seva e ncha. Haeba lifaele tsa seva li se ntse li le teng, khetha Import Existing Server ho e-na le hoo.
+3. Minecraft → Server &amp; version (Lebitso la seva, Kenya foldara)    •    Tse ling — Ho General, kenya lebitso le ikhethang la seva 'me u khethe papali. Khetha khatiso, mofuta oa papali, kapa sesebelisoa sa ho jarolla haeba likhetho tseo li hlaha.
 4. Boloka litekanyetso tse khothalletsoang ntle le haeba u hloka ntho e 'ngoe e fapaneng. Hlahloba maqephe a setup a lumelletsoeng 'me u rarolle molaetsa o nepahetseng oa ho hlophisa ka tlase.
-5. Khetha Save Server. Sena se eketsa mongolo ho dashboard; ha ho bolele hore papali e qetile ho kenya.
+5. Minecraft → Review → Install server    •    Tse ling — Khetha Save Server. Sena se eketsa mongolo ho dashboard; ha ho bolele hore papali e qetile ho kenya.
 6. Khetha ntho eo 'me u khethe Qala. Lumella ho jarolla le ho qala ho itokisetsa ho qeta, ho latela litlhahiso leha e le life tsa Synix.
 7. Tlatsa setup leha e le efe eo e leng ea papali, e kang tumellano, ho kena akhaonteng, kapa ho theha seboka ho mookameli oa seva sa papali.
 8. Kena ho tsoa khomphuteng ena kapa sesebelisoa se seng sa marang-rang a lehae la hao. Hang ha seo se sebetsa, etsa backup pele u eketsa li-mods kapa u etsa liphetoho tse khōlō.
@@ -11859,19 +11859,19 @@ Ho koala lintlha kapa fensetere ea lisebelisoa ha ho emise papali. Sebelisa kets
 2. Fetola script ea maemo a seva ho hlalosa lethathamo la khetho ea 'mapa, li-ticker le li-password.
 
 3. Litokomane tsa semmuso: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Khetha khatiso ea Minecraft pele u khetha mekhoa kapa litlhophiso tsa khokahano. Java le Bedrock ke mefuta ea seva e arohaneng; Bedrock hase mojaro oa Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard ea Seva → Minecraft → Import server → Foldara ea Seva (Java → Start.bat, Bedrock → bedrock_server.exe). Khetha khatiso ea Minecraft pele u khetha mekhoa kapa litlhophiso tsa khokahano. Java le Bedrock ke mefuta ea seva e arohaneng; Bedrock hase mojaro oa Java.
 
 HLOKA SERVER
-1. Etsa tlaleho ea Minecraft 'me u khethe Java kapa Bedrock.
-2. Bakeng sa Java, khetha mofuta oa Minecraft, mojaro le mofuta o lumellanang oa mojaro o fanoang ke bakhethoa.
-3. Hlahloba lefatše, mokhoa oa papali ea lehae, moeli oa sebapali, memori, likou le masimo a ts'ireletso a lumelletsoeng.
-4. Boloka le ho qala ka Synix.
-5. Bala tumellano leha e le efe pele u e amohela.
-6. Emela hore lefatše le qete ho jarisoa, ebe u kena ka khatiso le phetolelo e lumellanang ea moreki.
+1. New server → Java / Bedrock
+2. Server &amp; version → Lebitso la seva, Kenya foldara. Bakeng sa Java, khetha mofuta oa Minecraft, mojaro le mofuta o lumellanang oa mojaro o fanoang ke bakhethoa.
+3. World &amp; network → ' Mapa / lefatše, Peō ea Lefatše, Mokhoa oa papali, Libapali tsa Max, Likou (Java → Seva RAM (GB), Query, RCON)
+4. Boikhethelo — Automation (Li-backup, Qala hape) · Discord
+5. Review → Install server. Bala tumellano leha e le efe pele u e amohela.
+6. Qala. Emela hore lefatše le qete ho jarisoa, ebe u kena ka khatiso le phetolelo e lumellanang ea moreki.
 7. Etsa backup pele u eketsa li-mods.
 
 JAVA LE BEDROCK
-Likhetho tsa Java li kenyelletsa Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, le Purpur moo ho hahoang teng. Sebelisa phetolelo le ho haha bakhethoa; Paper le Purpur li sebelisa li-plugins, ha Fabric / Quilt, Forge, le NeoForge li sebelisa li-mods tsa tsona tse tsamaellanang. Synix e jarolla nako ea ho matha e khethiloeng ho mofani oa eona oa semmuso.
+Java → Server &amp; version → Phetolelo ea papali + Moqomo. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Li-plugins. Hlahloba JAR metadata le dependencies, laola motho ka mong add-ons, kapa hlahloba e feletseng seva pakete. Sebelisa phetolelo e nepahetseng ea papali ea pakete le mohaho oa mojaro. Litlhahlobo tsa ho lumellana ke tsa boeletsi 'me ha li bontše hore khoutu e sireletsehile kapa hore mod e' ngoe le e 'ngoe e tla sebetsa.
 
 Bedrock e sebelisa sephutheloana sa semmuso sa Bedrock Dedicated Server mme ha e sebelise Java.
 
@@ -11881,14 +11881,14 @@ Khetha mochine oa ho kenya o hlokahalang ke li-mods tsa hao. Bapisa phetolelo ea
 Fabric / Quilt, Forge, NeoForge, le plugin-server liphutheloana ha li fapanyetsana. Ho theha foldara ea li-mods kapa li-plugins ha ho kenye mojaro o hlokahalang kapa moralo oa seva. Browse Catalog ha e iketsetse modpack kapa ho kenya tse itšetlehileng ka eona.
 
 TLHOKOMELISO
-Configure e laola server.properties le litlhophiso tse tobileng tsa khatiso. Java e boetse e fana ka Spectator mode. Litekanyetso tsa theknoloji le litaelo li boloka foromo eo Minecraft e e lebelletseng.
+Tlhophiso ea seva → Khatiso (Java / Bedrock). Java e boetse e fana ka Spectator mode. Litekanyetso tsa theknoloji le litaelo li boloka foromo eo Minecraft e e lebelletseng.
 
-Ho tswa ho Server Options, bula Minecraft Control Center. Leqephe la eona la Litlhophiso le thathamisa lifaele tsa seva tse ka hlophisoang. Edit File e fana ka ho hlophisa mongolo; Structured Editor e fana ka mohlophisi o teng oa sebopeho. Ka bobeli li boloka liphetoho ha seva e emisitsoe. Litekanyetso tse tsebahalang tsa server.properties joalo ka likou, moeli oa sebapali, lefats'e, peo, mokhoa le litlhophiso tsa kanale ea taelo le tsona li nchafatsa sengoloa se bolokiloeng sa Synix. Lebitso le phatlalalitsoeng/MOTD le arohantsoe le lebitso la ho kena sebakeng seo. Litlhophiso tsa mod tse sa tsejoeng li lula ka har'a lifaele tsa tsona.
+Khaotsa → Litlhophiso le lifaele → Fetola faele e khethiloeng / Mohlophisi o hlophisitsoeng. Fetola lifaele tsa server.properties le mod/plugin configuration. Litekanyetso tse sebelisoang ke Synix lia lumellana ha server.properties e bolokiloe. Lebitso le phatlalalitsoeng / MOTD le arohane le lebitso la sebaka sena. Refresh e jarolla liphetoho tsa ka ntle ha e ntse e emisitse.
 
 Synix e bala litlhophiso tsena hape pele e hlophisa mongolo kapa e qala, le ha Refresh e sebelisoa ha e emisitsoe. Haeba phetolelo ea ka ntle e sa sebetse kapa e thulana le mongolo o mong, lokisa bothata bo boletsoeng ho fapana le ho qala seva khafetsa. Mohlophisi o hana ho ngola holim'a faele e fetotsoeng ho tloha ha e buloa; e bule hape ho kenya litaba tse ncha.
 
 Ho Fetola Nako ea ho Sebetsa ha Seva
-Boloka boitsebiso bo feletseng ba seva pele u fetola liphetolelo kapa li-loader. Khetha nako e ncha ea ho matha ho Setup, boloka tlaleho e hlahlobiloeng, ebe u khetha Apply Runtime in Minecraft Control Center. Synix e lokisetsa nako ea semmuso ka thoko, e boloka server.properties le lifoldara tsa lefats'e, 'me e rekota lifaele tse nchafalitsoeng tsa nako ea ho matha. Ha e qale seva ka bo eona. Qalo e thibetsoe ha nako ea ho matha e tlalehiloeng le profil e khethiloeng li sa lumellane.
+Boloka boitsebiso bo feletseng ba seva pele u fetola liphetolelo kapa li-loader. Tlhophiso ea seva → Server &amp; version → Save changes → Kakaretso → Install / update. Synix e lokisetsa nako ea semmuso ka thoko, e boloka server.properties le lifoldara tsa lefats'e, 'me e rekota lifaele tse nchafalitsoeng tsa nako ea ho matha. Ha e qale seva ka bo eona. Qalo e thibetsoe ha nako ea ho matha e tlalehiloeng le profil e khethiloeng li sa lumellane.
 
 Ho khutlisetsa faele morao ha ho etsolle liphetoho tsa lefatše tse entsoeng ka mor'a hore seva e qale. Le ka mohla u se ke ua nahana hore lefatše le bulehileng le Minecraft e ncha kapa li-mods tse fapaneng li ka jarisoa ka mokhoa o sireletsehileng ke nako ea khale ea ho matha; ho e-na le hoo, khutlisetsa backup e feletseng e lumellanang.
 
@@ -12106,10 +12106,10 @@ Haeba bothata bo ntse bo tsoela pele, ngola ketso eo, phoso e nepahetseng, le ka
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seva e inehetseng e etsa GameUserSettings.ini. Synix e boloka faele e hlahisitsoeng 'me e laola litlhophiso tsa seva tse fanoeng ka likhetho tsa ho qala.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E hloka Metamod e lumellanang: Mohloli le MohloliMod haha bakeng sa mofuta ona oa seva. Li-plugins tsa .smx tse hlophisitsoeng li kena ho fortressforever/addons/sourcemod/plugins; Liphetolelo tse tsamaeang le tsona, gamedata le li-extensions li boloka lifaele tsa tsona tse ngotsoeng.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Liteko tsa Khokahano le Palo ea Libapali</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Kenya kapa Ntlafatsa MODPACK ea Seva
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Kenya kapa Ntlafatsa MODPACK ea Seva
 1. Etsa backup e feletseng ea seva 'me u emise seva. Sebelisa Synix ka litumello tse tloaelehileng tsa Windows.
-2. Beha le ho sebelisa pakete e nepahetseng ea mofuta oa Minecraft, mojaro le mojaro oa pele.
-3. Li-mods le li-plugins → Ho kenya / ho ntjhafatsa pakete  ·  JAR / ZIP / MRPACK
+2. Beha le ho sebelisa pakete e nepahetseng ea mofuta oa Minecraft, mojaro le mojaro oa pele. Tlhophiso ea seva → Server &amp; version → Save changes → Kakaretso → Install / update
+3. Minecraft Setsi sa Taolo → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Li-mods tse ikhethileng tsa seva lia tlosoa ntle le ha ho khethiloe ho kenyelletsa li-mods tsa seva tse ikhethileng. Lintlha tsa Modrinth le li-overrides tsa bareki ha li kenngoe.
 5. Hlahloba sephetho sa ho hlahloba, litlhahlobo tsa metadata, litaba tse tlositsoeng, le faele e 'ngoe le e 'ngoe e lokelang ho eketsoa, ho nkeloa sebaka kapa ho tlosoa. Netefatsa feela haeba mohloli le liphetoho li loketse.
 6. Qala ka letsoho kamora ho kenya, bala console, 'me u leke khokahano e lumellanang ea moreki.
@@ -12572,14 +12572,14 @@ Emisa seva pele u khutlisetsa thepa morao. Sena se fetola thepa eohle e kenngoen
 Bakeng sa ID e laoloang ke mofani, Remove Selected e tlosa ID eo ho Synix's supported configuration; ha se ho khutlisetsa sephutheloana sebakeng sa heno. Synix e tlaleha liphetoho tseo e li etsang, eseng phetoho e 'ngoe le e 'ngoe ea matsoho. Boloka li-backups tse ikemetseng tsa seva e felletseng: ho tlosa mod ho ka etsa hore lefatše le se ke la jarisoa kapa la tlosa litaba tse nang le mod.
 
 Tafole e se nang letho e bolela hore ha ho li-add-on tse tšehetsoang tse lumellanang le sebaka sa ho kenya le ho batla se khethiloeng. Tlosa Search 'me u hlahlobe profil, foldara le moralo pele u nahana hore lifaele tsohle tse ho disk li batliloe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Bula Add Server → Game Support Catalog ho hlahloba seo Synix e se tsebang ka papali pele u etsa kenyelletso. Lethathamo lena le sebelisa litlhaloso tse kenyelelitsoeng le lenaneo leo u le kentseng.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Bula Add Server → Game Support Catalog ho hlahloba seo Synix e se tsebang ka papali pele u etsa kenyelletso. Lethathamo lena le sebelisa litlhaloso tse kenyelelitsoeng le lenaneo leo u le kentseng.
 
 1. Batla lebitso la papali.
 2. Sebelisa sebopeho, sebapali-data, crossplay, ho lumellana, kapa li-filters tsa netefatso ho fokotsa lenane.
 3. Khetha papali 'me u bule lintlha tsa eona, kapa tobetsa habeli moleng oa eona.
 4. Bala boitsebiso bo tšehetsoang mabapi le tlhophiso, lenaneo la seva, tlhokahalo ea pele, le boitsebiso ba ho netefatsa.
 
-Tlosa li-filter haeba papali e le sieo ka tšohanyetso. Likhetho tsa Minecraft tsa Java le Bedrock ke karolo ea ts'ebetso ea eona ea ho seta ho fapana le litsamaiso tse peli tsa mod tse ka fapanyetsanoang.
+Li-Filters tse Hlakileng    •    Java / Bedrock → Dashboard ea Seva → Minecraft
 
 BALA LITLHAHISO KA HLOKO
 Profile e ka fana ka tlhophiso e laoloang, tlhophiso e tataisoang, litlhophiso tsa ho qala kapa tšehetso e lekanyelitsoeng / ea mantlha. E thathamisitsoeng e ka sebetsoang kapa Steam AppID e hlalosa kamoo ho kenya ho sebetsang kateng; ha e netefatse papali e 'ngoe le e 'ngoe e lokolloang.
@@ -13011,17 +13011,17 @@ Boloka backup ea pele ho fihlela u hlahlobile seva e tsosolositsoeng le khokahan
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Maemo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Li-mods tse lumellanang le tsona li kena ho Mods/UserCode. Bapisa mofuta oa API oa Eco 'me u boloke thepa e hlokahalang e tsamaeang le eona.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ts'ebetso ea seva e ntse e tsoela pele</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server e ngodisa ho hlongoa ho ts'ehetsoeng ho seng ho ntse ho le teng diskeng. Ha se ho kenya hape 'me ho fapane le ho kenya sephutheloana se felletseng sa phetiso ea Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server e ngodisa ho hlongoa ho ts'ehetsoeng ho seng ho ntse ho le teng diskeng. Ha se ho kenya hape 'me ho fapane le ho kenya sephutheloana se felletseng sa phetiso ea Synix.
 
 PELE U TSAMAISA
 Etsa backup e arohaneng, ho kenyeletsa leha e le efe e bolokiloeng ka ntle ho foldara ea ho kenya. Emisa seva 'me u thibele motsamaisi e mong kapa mohlophisi ea ka e qalang ha Synix e ntse e e laola.
 
 LEKISETSA HO HLAHALA
-1. Khetha Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Tse ling — Khetha Add Server → Import Existing Server.
 2. Khetha foldara ea sebele ea ho kenya seva, eseng tsela e khutšoanyane, faele ea ZIP, kapa foldara ea sebapali sa papali.
 3. E-re Synix e hlahlobe, ebe e tiisa papali e fumanoeng, khatiso, e ka tsamaisoang le litlhophiso.
 4. Fana ka lebitso le ikhethang 'me u tlatse litekanyetso leha e le life tse sieo.
-5. Qetella ho kenya, bula Configure, 'me u hlahlobe litsela tsa eona le likou.
+5. Minecraft → Tlhophiso ea seva → World &amp; network (Likou)    •    Tse ling — Qetella ho kenya, bula Configure, 'me u hlahlobe litsela tsa eona le likou.
 6. Matha ho Itokisetsa, ebe o etsa qalo e le 'ngoe e laoloang. Hlahloba hore lefatše le sebopeho se reriloeng li kentsoe.
 
 LIPHETOHO TSA BOHLOKOA
@@ -13732,7 +13732,7 @@ Likhetho tsa Satisfactory tse phelang tsa API li sebakeng sa eona sa Taolo 'me l
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Sebelisa li-ID tsa projeke tse laetsoeng CurseForge le khang ea papali ea -mods. Liphutheloana tsa WindowsServer tse phehiloeng le boitsebiso ba mofani li tlameha ho tšoana; Ho kopitsa foldara ea .uplugin feela ha ho ngolise mod e laoloang ke mofani.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Tsoela pele feela ka mor'a hore u hlahlobe mehato e hlokahalang ea ho hlophisa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>E Loketse</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Khetha ho hlophisa seva e seng e ntse e le teng, kapa sebelisa fensetere ea setup ha u ntse u theha e ncha. Fetola feela masimo a sebetsang papaling ea hao.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Tlhophiso ea seva    •    Tse ling — Khetha ho hlophisa seva e seng e ntse e le teng, kapa sebelisa fensetere ea setup ha u ntse u theha e ncha. Fetola feela masimo a sebetsang papaling ea hao.
 
 Mekhoa ea ho Qala le e Tsoetseng Pele
 Mokhoa oa ho qala o totobatsa litlhophiso tse tloaelehileng le taelo e khothalletsoang ea ho qala. Mokhoa o tsoetseng pele o senola litsamaiso tse ling tsa tekheniki, ho kenyeletsoa le RCON e tšehelitsoeng le likhetho tse tala tsa ho qala. Ho fetola mekhoa ha ho hlakole litekanyetso tse bolokiloeng. Litsebiso tsa Discord li fumaneha ka mokhoa o mong le o mong.

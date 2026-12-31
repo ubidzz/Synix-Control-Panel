@@ -11636,13 +11636,13 @@ ARK jaɓan modol ngol diga {2} to on fuɗɗii server ngal. Synix na'i jaabota ko
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads e ɓamtaare</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java woodi rcon.password; Bedrock walaa finnduki Java RCON nder suudu. UTF-8 jaɓɓorgo jaɓɓorgo naftirtaako huutoreeji tagdi fuu RCON maccuɗo. Tabitin server e maccuɗo bee maɓɓe.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Hokka ko'e kuuje marɗe fuu e filelist.xml hawti bee maɓɓe, nden hokkata kuuje nder kuuje server'en. Ɗuɗal dow ɗemngal jaayndiyankooɓe heewɓe e jaayndiyankooɓe jaɓɓorgo laabi ɓennuɗi.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Kuutoro huutorgal ngol ngam waɗugo server maaɗa arande. Synix ɗon huuwa ɗum nder komiwal ngal, ngam non acci komiwal ngal wakkati yimɓe ɗon mooɓta. On hewtanay windi umroore fuɗugo ngam jaɓɓorgo goɗɗum.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Kuutoro huutorgal ngol ngam waɗugo server maaɗa arande. Synix ɗon huuwa ɗum nder komiwal ngal, ngam non acci komiwal ngal wakkati yimɓe ɗon mooɓta. On hewtanay windi umroore fuɗugo ngam jaɓɓorgo goɗɗum.
 
-1. Fuli Synix nden laatake SteamCMD jaɓɓorgo dependency fini.
-2. Taƴi Add Server, nden maɓɓita server keso. To defte server ɗon woodi, suɓi Import Existing Server.
-3. E nder General, addani innde server feere-feere nden suɓii game. Taƴa ko'e maɓɓe, suɓaa ko'e maɓɓe, ko'e maɓɓe, ko'e maɓɓe.
+1. Synix → Server dashboard → Minecraft    •    Ɗe goɗɗe — Fuli Synix nden laatake SteamCMD jaɓɓorgo dependency fini.
+2. Minecraft → New server / Import server    •    Ɗe goɗɗe — Taƴi Add Server, nden maɓɓita server keso. To defte server ɗon woodi, suɓi Import Existing Server.
+3. Minecraft → Server &amp; version (Innde server, Handeeji maɓɓol)    •    Ɗe goɗɗe — E nder General, addani innde server feere-feere nden suɓii game. Taƴa ko'e maɓɓe, suɓaa ko'e maɓɓe, ko'e maɓɓe, ko'e maɓɓe.
 4. Hokka ko ɓe mbi'i, sey to a yiɗi feere. Yi'a limɗe setup je ɗon haɓɓii e warugo haala ko haani haɓɓitaago dow.
-5. Suɓii Save Server. Ɗu'um ɓeydi ngol to dashboard; ɗum firtaaki ko juulde timmini rakki.
+5. Minecraft → Review → Install server    •    Ɗe goɗɗe — Suɓii Save Server. Ɗu'um ɓeydi ngol to dashboard; ɗum firtaaki ko juulde timmini rakki.
 6. Taƴi ngol e suɓii fuɗɗam. Hokka jaɓɓorgo e fuɗɗol haɓɓugo ngam timmaade, jokkondirgo dow ko Synix holli.
 7. Fulfulde setup kooɗume je laamɓe juulde, bana alkawal, log-in account, malla waɗugo session nder server manager nder juulde.
 8. Wondira diga PC ɗemngal ngal koo masin nder network wuro maaɗa. To ɗum huutori, waɗu backup yeeso ɓeydaago mods malla waɗugo baylitol mawɗi.
@@ -11859,19 +11859,19 @@ E huutorooɗo kuugal ngam yi'ugo CPU server nden e taariika memory. Ɗi'e jaaynd
 2. Jaɓɓorgo Deftere sarɗiiji server ngam hollude lisɗe suɓugo map, tikkereeji, e passwordji.
 
 3. Jaɓɓorgo Kewuuji pinal: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Suɓo edition Minecraft arande suɓugo mods malla setting connection. Java e Bedrock ngoni serweruuji feere-feere; Bedrock naa'a laatoowo Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server dashboard → Minecraft → Import server → Deftere Server (Java → Start.bat, Bedrock → bedrock_server.exe). Suɓo edition Minecraft arande suɓugo mods malla setting connection. Java e Bedrock ngoni serweruuji feere-feere; Bedrock naa'a laatoowo Java.
 
 SETTING THE SERVER
-1. Hokka tagdi Minecraft nden suɓi Java malla Bedrock.
-2. Ngam Java, suɓee version Minecraft, loader, e version loader hawtaama hokketeeɓe.
-3. Yi'a duniyaaru, laabi fijirde asli, limti gamer, memory, portji, e fannuuji jamma.
-4. Jaɓɓorgo e fuɗɗugo nder Synix.
-5. Kaŋko a jaɓan alkawal koo fuɗugo fuɗugo.
-6. Tawa haa duniyaaru timminirta ɓamtude, nden hawta bee jaaynde jaaynde e jaaynde.
+1. New server → Java / Bedrock
+2. Server &amp; version → Innde server, Handeeji maɓɓol. Ngam Java, suɓee version Minecraft, loader, e version loader hawtaama hokketeeɓe.
+3. World &amp; network → Map / duniyaaru, Yimɓe duniyaaru, Winndannde yeeso, Max Players, Duuɗe (Java → Server RAM (GB), Query, RCON)
+4. Naɓoore — Automation (Caggaluuji, Fedde fuɗɗoraade) · Discord
+5. Review → Install server. Kaŋko a jaɓan alkawal koo fuɗugo fuɗugo.
+6. Fuɗɗugo. Tawa haa duniyaaru timminirta ɓamtude, nden hawta bee jaaynde jaaynde e jaaynde.
 7. Wonduki nder duniyaaru kuuɗe yeeso ɓeydude mods.
 
 Java e BEDROCK
-Yiɗde Java hawti e Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, e Purpur to ɗum haani. naftoraade version e maɓɓitaaki tagdi; Paper e Purpur naftorooji plugins, nde Fabric / Quilt, Forge, e NeoForge naftorooji modol maɓɓe. Synix ɗon jaɓɓa wakkati huutore diga marɗo maako.
+Java → Server &amp; version → Winndannde yeeso + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ɗuɓɓudi. Yiɗugo metadata JAR e dowji, jaɓugo add-ons goɗɗe, malla yiɗugo darnde server fuu. E huutoree ko'e jeewte nden e jaɓɓorgo ɓaleeɓe. Jaɓɓorgo jaɓɓorgo nafoore ɗum haalanki e hollaaki ko code ɗon laaɓina koo ko mod fuu huwtata.
 
 Bedrock huutoroo jaaynde Bedrock Dedicated Server package e huutoroo Java.
 
@@ -11881,14 +11881,14 @@ Suɓaa loader ko moodi'en yiɗi. Ɗuɓɓugo Minecraft version, loader, dependenc
 Fabric / Quilt, Forge, NeoForge, e plugin-server packages naa'e footi. Hokka moodi walla plugin folder naa wurtina loader ko haani koo server framework. Browse Catalog naa' ɗum modpack wala dependency installation automatic.
 
 FULNugol
-Haɓɓitaade ɗon jaɓɓa server.properties e foondooji feere-feere. Java boo ɗon hokkata laawol Spectator. Fuuji e dowlaaji Technical keep the form Minecraft expects.
+Jaɓɓorgo Server → Jaɓɓorgo Fedde (Java / Bedrock). Java boo ɗon hokkata laawol Spectator. Fuuji e dowlaaji Technical keep the form Minecraft expects.
 
-Daga Firooje Server, maɓɓita Minecraft Control Center. Jaɓɓorgo Tabitol maako ɗon holli faylji tagdi ɗi server'en mbaawata hawrugo. Edit File ɗon hokkuki jaɓɓorgo ɗerewol; Hawritaaku hawritaaku hawritaaku hawritaaku hawritaaku hawritaaku hawritaaku Ɗuum ɗiɗo fuu ɗon rokkata baylitol nder wakkati server ɗon halki. Ko anndiraa server.properties ɓesnguji bano ports, player limit, duniyaaru, seed, mode, e command-channel setting kadi update Synix's saved entry. Ɗuum innde/MOTD je anndaa e innde nafoore nden. Fedde mod anndaaɓe ɗon jooɗi nder defte mum'en.
+Saki ɗon → Firooji &amp; fayluuji → Jaɓɓorgo Jaɓɓorgo / Winndannde yeeso. Modifi server.properties e mod/plug-in fiiluuji moodi. Ɗuurɗe huutoreeɗe e Synix ɗon hawrita to server.properties ɗon hoola. Innde anndaaɗo / MOTD yaasi e innde nokku nder ngol. Refresh recharges external configuration edits while stopped.
 
 Synix ɗon jaɓɓa ɗeen settinguji yeeso hawrugo ko wurtini, e to ɓe ɗon naftira Refresh wakkati ɓe ɗon halki. To deftere fuɗɗore nde'e walaa maaki malla ɗon hawta bee defte feere, sakkake caɗeele nde'e nder nokkuure nde'e fuɗɗoroo server. Jaɓɓorgo Fedde Ɓamtaare Fedde Ɓamtaare Fedde Ɓamtaare maɓɓiti ɗum ngam maɓɓitugo ko ɓesdi.
 
 BINNAANGO WORKING THE SERVER
-Hokka tagdi server fulfulde yeeso waylude version'en malla loader'en. Taƴi sahaa fuɗugo keso nder Settup, soodi sahaa fuɗugo, nden taƴi Apply Runtime in Minecraft Control Center. Synix ɗon hawrita sahaa fuɗɗam, ɗon hokka server.properties e foodaaji duniyaaru, e ɗon jaɓɓina faylji sahaa fuɗɗam. Ɗum fuɗɗitataa server'en masin. Fuɗugo ɗon sakkinaa to wakkati huwtoreeji e profiil je ɓe suɓii ɗon hawta.
+Hokka tagdi server fulfulde yeeso waylude version'en malla loader'en. Jaɓɓorgo Server → Server &amp; version → Save changes → Winndannde yeeso → Install / update. Synix ɗon hawrita sahaa fuɗɗam, ɗon hokka server.properties e foodaaji duniyaaru, e ɗon jaɓɓina faylji sahaa fuɗɗam. Ɗum fuɗɗitataa server'en masin. Fuɗugo ɗon sakkinaa to wakkati huwtoreeji e profiil je ɓe suɓii ɗon hawta.
 
 Rollback fayl naa wurtina baylitol duniyaaru waɗata caggal nde server fuɗɗii. Taa tammi duniyaaji je ɗon maɓɓiti bee Minecraft ɓurɗum ɓesngu malla modji feere-feere waawi daɓugo ngam wakkati huutore ɓurii; haɓɓuɓe ɓesngu fulfulde haade.
 
@@ -12106,10 +12106,10 @@ To caɗeele ɗon ɓeyda, wurtina kuuɗe booɗɗe, kaɓirɗe booɗɗe, e jaabawol
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server je ɗon haɓɓii ɗon waɗa GameUserSettings.ini. Synix ɗon hokka fayl je ɗum wurtina nden ɗon jaɓɓa huutoreeji server je ɓe hokkata nder jannde fuɗugo.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ɗuɗo yiɗi metamod:Source e SourceMod hawtaade ngam ɗemngal server ngal. .smx plugins go'o nder fortressforever/addons/sourcemod/plugins; jaɓɓorgo baylitol, gamedata e ɓeydiingooji ɗon hawrita boondi maɓɓe.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Firooji hawtaade e limngal jokkere</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>wurtina mala ɓesda modpack server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>wurtina mala ɓesda modpack server
 1. Waɗde jaɓɓorgo server fulɓe e halki server ngal. E huutore Synix bee hakkilooji Windows je ɗon haandi.
-2. Seti e huutoree ko Minecraft version, loader, e loader build.
-3. Mods &amp; plugins → import / update pack  ·  JAR / ZIP / MRPACK
+2. Seti e huutoree ko Minecraft version, loader, e loader build. Jaɓɓorgo Server → Server &amp; version → Save changes → Winndannde yeeso → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Moodji serverji je footi laarama sey ni to a suɓi Include optional server mods. Wattinolji Modrinth je jaɓɓoowo tan e jaɓɓorɗe jaɓɓoowo ɓeydaaka.
 5. Yi'a jaɓɓorgo scan, metadata checks, content skiped, e kala fayl to ɓeydanaama, suɓaa, ko woɗɗitaama. Tabitin tan to fuɗɗoode nden e baylitol ngol haani.
 6. Fuɗɗita e juuɗe caggal ɗum, nanngi console, be lartol hawtaade maccuɗo.
@@ -12572,14 +12572,14 @@ Saki server'en yeeso wurtinki import. Ɗu'um ɗon wurtina importam fuɗnaama, ng
 Ngam ID mo jaɓɓortoowo jaɓɓorgo, Remove Selected jaɓɓortoo ID man diga haɓɓondiral jaɓɓorgo Synix; ɗum naa' falnde ko'e nokku. Synix wurtina waylital ngal o waɗata, naa hawritaaku go'o. Hokka tagdi server fulɓe fuu: jaɓɓugo mod ina waawi waɗugo duniyaaru warataake walla jaɓɓugo mod-jo'o.
 
 Ɗuum tagdi fuɗɗitol holli walaa add-onji ɗi ɓeydooɗi ɗo hawti e nokkuure jaɓɓorgo e ɗaɓɓaade. Fuuɓugo ɗaɓɓitaare e jaɓɓorgo profile, folder, e framework yeeso wiɗugo fayluuji fuu dow disk ɓe ɗaɓɓiti.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Open Add Server → Catalogue support for game to check what Synix o anndi dow ciya ka'e yeeso o tagi ko o wurtata. Catalogol huutoroo defte je ɗon hawta bee kuɗol ma.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Open Add Server → Catalogue support for game to check what Synix o anndi dow ciya ka'e yeeso o tagi ko o wurtata. Catalogol huutoroo defte je ɗon hawta bee kuɗol ma.
 
 1. Ɗaɓɓita ko innde juulde.
 2. E huutoree filtarji haɓɓitol, player-data, crossplay, compatibility, ko verification ngam ɓeydude limtal ngal.
 3. Taƴa ko'e ngondi e maɓɓitugo ko'e maako, koo boo ɗiɗaɓɓi ɗemngal dow laamiiji maako.
 4. Mbele jaŋde jaŋde supporting, server-program, prerequisite, e verification info.
 
-Wurtinugo filtirji to fijirde man ɗon wala. Minecraft's Java be Bedrock suɓaaji ɗon nder kuugal setup man ko ɓuri sistemji modji ɗiɗi je ɗum footi waylita.
+Filtere laaɓtuɗe    •    Java / Bedrock → Server dashboard → Minecraft
 
 Janngin ko'e mon bee hakkiilo
 Profil waawata hokkugo jaɓɓorgal jaɓɓorgo, jaɓɓorgo jaɓɓorgo, jaɓɓorgo jaɓɓorgo, malla jaɓɓorgo saɗi/maŋki. Ɗu'um je'eteeɗo fulfulde walla Steam AppID hollirta no huutore huutoraade; ɗum tawataay ko'e fijirde ciya fuu.
@@ -13011,17 +13011,17 @@ Hokka tagdi asli haa on foonditii serwer ngal e darnde maccuɗo.</value></data>
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarioji</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods je ɗon hawta bee mods/UserCode. Ɗuɓɓuki Eco's version of API e hakkilana ko haani.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Kuugal server ɗon waɗa haa jooni</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server ɗon jaɓɓina darnde ɗon ɗon ɗon haandi dow disk. Ɗu'um walaa reinstall e feere to importing a complete Synix transfer package.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server ɗon jaɓɓina darnde ɗon ɗon ɗon haandi dow disk. Ɗu'um walaa reinstall e feere to importing a complete Synix transfer package.
 
 Kaŋko on wurtina
 Waɗugo backup feere, hawti bee ko'e kuɓaaji fuɗɗiiɗi nder folder haɓɓuki. Saki server e hallude mooliiɗo feere ko waawata fuɗɗugo ɗum wakkati Synix ɗon jaɓɓa ɗum.
 
 RIGHTER INSTALLATION
-1. Taƴi add server → import server ɗon.
+1. Minecraft → Import server    •    Ɗe goɗɗe — Taƴi add server → import server ɗon.
 2. Taɓɓi foodaaji jontaaji server, naa foodaaji, fayl ZIP, malla foodaaji game-client.
 3. Hokka Synix yi'a ɗum, nden hokkuki tabbitinol fijirde huutoraade, edition, executable, e settings.
 4. Hokka tagdi innde feere-feere nden fulina ko'e ko'e maaki.
-5. Caggal import, maɓɓita Configure, e wiɗugo laawol e portol.
+5. Minecraft → Jaɓɓorgo Server → World &amp; network (Duuɗe)    •    Ɗe goɗɗe — Caggal import, maɓɓita Configure, e wiɗugo laawol e portol.
 6. Fulɓina ɗon, nden waɗugo fuɗɗol go'o. Ndaa to duniyaaru e foondirde nde yiɗi haɓɓii.
 
 KINNAANDE KUMAAL
@@ -13732,7 +13732,7 @@ Satisfactory's live API fursatuuji hawti nder Control Center maako e ɓe tawaaɓ
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Huutoro ID'ji CurseForge ngam huutoreeɓe -mods. Pakkeeji WindowsServer booki e anndal jaaynoowo footi haade; jaɓɓorgo .uplugin fayndaare go'o naa maɓɓorgo mod mo darnotooɗo.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ɗuɗɗitaaki tan ɓaawo a jaɓɓi laabi haɓɓugo ɗi.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>WONDE</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Taƴi taɓɓitaade ngam server woodi, malla huutoro tagdi setup wakkati tiggude go'oto. Ceerno tan fannuje je ɗon haani nder kuugal mon.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Jaɓɓorgo Server    •    Ɗe goɗɗe — Taƴi taɓɓitaade ngam server woodi, malla huutoro tagdi setup wakkati tiggude go'oto. Ceerno tan fannuje je ɗon haani nder kuugal mon.
 
 FULNDE E FULNDE FULNDE
 Fedde fuɗɗorɗo ɗon holla huutoreeje goɗɗe e ardiiji fuɗugo. Modu ɓeydi ɓeydi ɓeydi anndugo hakkillaaji farayse, hawti e RCON jaɓɓorgo e fursatuuji fuɗugo raw. Maɓɓugo modus ɗon halkake darajaji je ɗon hoola. Discord anndeeji ɗon haani nder laabi ɗiɗi fuu.

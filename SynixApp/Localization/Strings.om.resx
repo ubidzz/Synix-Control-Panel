@@ -11636,13 +11636,13 @@ ARK moodii kana {2} irraa yeroo servericha jalqabdu ni buufata. Synix faayilii p
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads fi Guddina</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java rcon.password qaba; Bedrock keessa Java RCON endpoint hin jiru. Deeggarsi konfigureeshinii UTF-8 qabiyyee qubee kilaayitii RCON hunda hin hundeessu. Sirbaafi kliienticha waliin mirkaneeffadhaa.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Paakeejii qabiyyee tokkoo fi filelist.xml waliin qabaa, akkasumas paakeejiiwwan konfigureeshinii serverichaa keessatti dandeessisaa. Qajeelfamni maxxanfame kun odeeffannoowwan garaagarummaa garagaraa qaban agarsiisa; Daandiiwwan amma jiran mirkaneessuu.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Seera kana fayyadamtee server kee isa jalqabaa uumta. Synix kompitara kana irratti hojjata, kanaaf yeroo namoonni taphatan kompitara keessan irratti dhiisaa. Qindeeffama deeggaramaa ta'eef ajaja banuu barreessuun hin barbaachisu.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Seera kana fayyadamtee server kee isa jalqabaa uumta. Synix kompitara kana irratti hojjata, kanaaf yeroo namoonni taphatan kompitara keessan irratti dhiisaa. Qindeeffama deeggaramaa ta'eef ajaja banuu barreessuun hin barbaachisu.
 
-1. Synix banaa fi SteamCMD of-eeggannoo sakatta'uun haa xumuramu.
-2. Add Server filadhu, achiis server haaraa uumuu. Faayiliin serveraa kanaan dura kan jiru yoo ta'e, bakka isaa Serveraa Jiru Importaa filadhu.
-3. Jeneraal irratti, maqaa serveraa adda ta'e galchuudhaan tapha filadhu. Filannoon kun yoo mul'ate, maxxansa, gosa taphaa, ykn kan fe'u filadhu.
+1. Synix → Daashboordiin Server → Minecraft    •    Warra kaan — Synix banaa fi SteamCMD of-eeggannoo sakatta'uun haa xumuramu.
+2. Minecraft → New server / Import server    •    Warra kaan — Add Server filadhu, achiis server haaraa uumuu. Faayiliin serveraa kanaan dura kan jiru yoo ta'e, bakka isaa Serveraa Jiru Importaa filadhu.
+3. Minecraft → Server &amp; version (Maqaa Server, Foormii galmeessuu)    •    Warra kaan — Jeneraal irratti, maqaa serveraa adda ta'e galchuudhaan tapha filadhu. Filannoon kun yoo mul'ate, maxxansa, gosa taphaa, ykn kan fe'u filadhu.
 4. Wanta adda taʼe yoo barbaadde malee, gatii akka armaan gadiitti kaaʼamu hordofi. Fuulawwan qindeeffama dandeessisan irra deebi'anii ilaaluudhaan ergaa qindeeffama barbaadamuu gadi jiru sirriitti hiikuu.
-5. Fayyadama Server filadhu. Kun galmee daashboordichaaf dabalata; taphichi dhaabuun xumurame jechuu miti.
+5. Minecraft → Review → Install server    •    Warra kaan — Fayyadama Server filadhu. Kun galmee daashboordichaaf dabalata; taphichi dhaabuun xumurame jechuu miti.
 6. Galmee kana filadhuudhaan Start filadhu. Download fi qophiin jalqabbii jalqabaa akka xumuramuuf, qajeelfama Synix agarsiisu hordofuun haa hafu.
 7. Qophii tapha kamiiyyuu, kan akka waliigaltee, galmee akkaawuntii, ykn manaajera serverii isaa keessatti sa'aatii uumu.
 8. Kompiitara kana irraa ykn meeshaa kan biraa marsa manaa kee irra jiru irraa hirmaadhu. Erga kana hojjatteen booda, moddoota itti dabaluu ykn jijjiiramni gurguddaan akka hin godhamneef dura koppii of eeggannoo (backup) qopheessi.
@@ -11859,19 +11859,19 @@ Odeeffannoo ykn daawwachiiftuu qabeenya cufuun tapha hin dhaabsisu. Yaadni kee k
 2. Seenaa filattootaa kaartaa, tickers, fi password adda baasuuf barreefama sirreessaa sirreessuu.
 
 3. Ragaa Olaanaa: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mods ykn connection setting filachuu dura Minecraft edition filadhu. Java fi Bedrock gosa servera adda addaa dha; Bedrock loader Java miti.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Daashboordiin Server → Minecraft → Import server → Fooldaara Server (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ykn connection setting filachuu dura Minecraft edition filadhu. Java fi Bedrock gosa servera adda addaa dha; Bedrock loader Java miti.
 
 Tajaajiltoota Qophaaʼaa
-1. Galmee Minecraft uumuudhaan Java ykn Bedrock filadhu.
-2. Java'f, Minecraft version, loader, fi compatible loader version filannoon kennamu filadhu.
-3. Addunyaa, moodeli taphaa uumamaa, daangaa taphattootaa, yaadannoo, buufataalee, fi dirreewwan nageenyaa hojjataman ilaalaa.
-4. Synix keessa galfachuu fi jalqabu.
-5. Waliigaltee kamiiyyuu ykn ajaja jalqabbii jalqabaa dura dubbisaa.
-6. Addunyaan kun fe'uun isaa akka xumuramu eegaa, achii immoo maxxansa fi maxxansa maamiltootaa walfakkaatanitti makamaa.
+1. New server → Java / Bedrock
+2. Server &amp; version → Maqaa Server, Foormii galmeessuu. Java'f, Minecraft version, loader, fi compatible loader version filannoon kennamu filadhu.
+3. World &amp; network → Kaarta / Addunyaa, Sanyii Addunyaa, Sirna tapha, Taphattoonni Maaksii, Boordii (Java → Server RAM (GB), Query, RCON)
+4. Filannoo — Automation (Bakka bu'uuraa, Itti fufiinsa) · Discord
+5. Review → Install server. Waliigaltee kamiiyyuu ykn ajaja jalqabbii jalqabaa dura dubbisaa.
+6. Jalqaba. Addunyaan kun fe'uun isaa akka xumuramu eegaa, achii immoo maxxansa fi maxxansa maamiltootaa walfakkaatanitti makamaa.
 7. Jijjirama addatti fayyadamuu dura, addatti fayyadamaa.
 
 JAVA fi BEDROCK
-Filannoowwan Java kan akka Vaaniilaa, Fabric / Quilt, Forge, NeoForge, Paper, fi Purpur bakka bu'oonni jiranitti ni argamu. Fooyya'iinsa fayyadamuu fi filattootaa ijaaruu; Paper fi Purpur plugins kan fayyadaman yoo ta'u, Fabric / Quilt, Forge, fi NeoForge ammoo mods walfakkaatan fayyadamu. Synix yeroo hojii filatame kan dhiyeessituu isaa irraa download godha.
+Java → Server &amp; version → Foormii tapha + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Meetaadaataa JAR fi walabummaa isaa sakatta'uu, add-on dhuunfaa to'achuu, yookiin paakkii serverii guutuu ilaaluu. Qabiyyee taphaa fi looder bu'uura paakichaa sirriitti fayyadami. Qorannoon walta'iinsa gorsa kan ta'e yoo ta'u, koodichi nageenya qabaachuusaa ykn moodiin hundi akka hojjetu kan mirkaneessu miti.
 
 Bedrock paakeejii Bedrock Dedicated Server fayyadama malee Java hin fayyadamu.
 
@@ -11881,14 +11881,14 @@ Meeshaa waraanaa moodeliiwwan keessan itti fayyadaman filadhaa. Raawwii Minecraf
 Fabric / Quilt, Forge, NeoForge, fi paakeejii plug-in-server wal jijjiiruu hin danda'an. Mods ykn plugins folder uumuun loader ykn server framework hin fe'u. Browse Catalog kan modpack yookaan dependence install ta'e miti.
 
 QOPHAASINA
-Configure server.properties fi qophiiwwan maxxansaaf adda ta'an ni to'ata. Java'n akkaataa daawwattootaas ni kenna. Qabeenyi teeknikaa fi ajajni bifa Minecraft irraa eegamu qaba.
+Sirna Server → Maxxansa (Java / Bedrock). Java'n akkaataa daawwattootaas ni kenna. Qabeenyi teeknikaa fi ajajni bifa Minecraft irraa eegamu qaba.
 
-'Server Options' irraa, 'Minecraft Control Center' banadhu. Fuulli isaa 'Settings' fayiloota konfigureeshinii sarvar kan sirreeffamuu danda'an ni tarreessa. Faayilii Edit ta'uun barreeffama sirreessuu ni kenna; Structured Editor qopheessaa foormatii beekamaa jiru ni kenna. Lamaanuu sirreeffama yeroo serverichi dhaabbatu ni oolchu. Qabiyyeen server.properties beekaman kan akka port, player limit, world, seed, mode, fi command-channel settings of Synix's saved entry. Maqaan beeksifame/MOTD maqaa galmee naannoo irraa adda ta'a. Qajeelfamni mod hin beekamne fayiloota isaaniitti ni maxxanfama.
+Dhaaba → Sirreeffama fi faayila → Faayilii filatame sirreessuu / Barreessaa gurmaa'e. server.properties fi faayiloota konfigureeshinii mod/plugin fooyyessuu. Gatiin Synix fayyadamu yeroo server.properties eeyyamamu walqixa ta'a. Maqaan beeksifame / MOTD maqaa galmee kanaa irraa adda. Refresh yeroo dhaabbate sirreeffama config alaa irra deebi'ee fe'a.
 
 Synix galmee kana sirreessuu yookiin jalqabuusaa dura, akkasumas yeroo Refresh'n dhaabbateetti fayyadamutti, qophiiwwan kana irra deebi'ee dubbisa. Yoo sirreeffamni alaa sirrii hin taane yookiin galmee biraan wal faallessu, irra deddeebi'anii servericha jalqabsiisuu mannaa rakkoo maqaan ibsame sirreessi. Qindeessituun faayilii erga banamee booda jijjiirame irra barreessuu dide; Qajeelfama haaraa galchuuf deebitee banadhu.
 
 Sa'aatii Hojjetaa Jijjiiruun
-Qophii (backup) guutummaa serveraa jijjiiruun dura of eeggannoo guutuu godhi. Setup keessatti runtime haaraa filadhu, galmee irra deebi'amee ilaalame kaa'i, achiis Apply Runtime in Minecraft Control Center filadhu. Synix yeroo hojii seeraa adda baasee qopheessa, server.properties fi galmee addunyaa ni eega, akkasumas faayiloota yeroo hojii bakka bu'an ni galmeessa. Sirba kana ofumaaf hin jalqabsiisu. Jalqabichi kan cufamu yeroo yeroon galmeeffamee fi proofiiliin filatame wal hin simneetti.
+Qophii (backup) guutummaa serveraa jijjiiruun dura of eeggannoo guutuu godhi. Sirna Server → Server &amp; version → Save changes → Ilaalcha waliigalaa → Install / update. Synix yeroo hojii seeraa adda baasee qopheessa, server.properties fi galmee addunyaa ni eega, akkasumas faayiloota yeroo hojii bakka bu'an ni galmeessa. Sirba kana ofumaaf hin jalqabsiisu. Jalqabichi kan cufamu yeroo yeroon galmeeffamee fi proofiiliin filatame wal hin simneetti.
 
 Faayilii gara duubaatti deebisuun jijjiiramni addunyaa erga serveriin jalqabamee booda godhame hin haqu. Addunyaan Minecraft haaraadhaan baname yookiin moodiiwwan garagaraa yeroo hojii moo'aa ta'een tasgabbiidhaan fe'amuu danda'u hin yaadinaa; Bakka bu'uuraa walfakkaatu deebisanii argadhaa.
 
@@ -12106,10 +12106,10 @@ Rakkoon kun yoo itti fufe, jijjiiramni hin barbaachifne kan biraan osoo hin godh
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seervariin addaa GameUserSettings.ini ni uuma. Synix fayilii uumame kana ni eega, akkasumas sirreeffama serverichaa karaa filannoowwan jalqabsiisaatiin ni to'ata.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Garaa garummaa Metamod:Source fi SourceMod kan barbaachiisa ta'e buufata servera kanaaf. Plugins .smx walitti qindeeffaman fortressforever/addons/sourcemod/plugins; hiikkaawwan, odeeffannoowwan taphaa fi babal'inoonni walqabatan foordiiwwan isaanii kan waraqaa qaban ni qabaatu.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Qormaata Walitti Bu'iinsiifi Lakkoofsa Gamtoomtootaa</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SEERVER MODPACK kan installate ykn update godhu
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>SEERVER MODPACK kan installate ykn update godhu
 1. Guutummaa serverichaa of eeggannoodhaan qopheessiitii servericha dhaabi. Synix aangoo Windows adda addaa waliin fayyadami.
-2. Duraan dursee, maxxansa Minecraft, looder, fi looder buildii paakichaa sirritti kaa'i fi itti fayyadami.
-3. Mods &amp; Plugins → Paakkii Importii / Update  ·  JAR / ZIP / MRPACK
+2. Duraan dursee, maxxansa Minecraft, looder, fi looder buildii paakichaa sirritti kaa'i fi itti fayyadami. Sirna Server → Server &amp; version → Save changes → Ilaalcha waliigalaa → Install / update
+3. Minecraft Giddugala To'annoo → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Yoo 'Include optional server mods' ta'e filatame malee, moodeeliin serveraa filatamaa hin jiru. Galmeewwan Modrinth 'client-only' fi 'client overrides' hin fudhataman.
 5. Bu'aa qorannoo, sakkata'iinsa metadaata, qabiyyee darbatame, fi fayiloota itti dabalamuu, bakka buusuu ykn baasuu qaban hunda ilaali. Maddaa fi jijjiiramni sirrii yoo ta'e qofa mirkaneessi.
 6. Erga dhaabbattanii booda harkaan jalqabuu, konsoolii dubbisuu fi walitti dhufeenya maamiltootaa walfakkaataa ta'e qorachuu.
@@ -12572,14 +12572,14 @@ Sirba kana galmaan gahuuf dura dhaabadhu. Kun immoo import filatame guutummaa is
 'Remove Selected' yoo ta'e, ID tajaajila kennituun to'atameef, Synix konfigureeshinii deeggaramerraa ID kana ni balleessa; kun qophii naannichaa hin ta'u. Synix jijjiiramni inni raawwatu galmeessa, sirreeffama harkaa hunda miti. Baakpii guutuu serveraa walaba ta'e qabaadhu: mod tokko baasuun addunyaan akka hin fe'amne gochuu danda'a ykn qabiyyee moodiin qabu baasu danda'a.
 
 Taabloonni duwwaa ta'an add-ons deeggaraman hin jiran jechuun naannoo fi barbaacha install filatame waliin walfakkaatu. Barbaachisa 'Search' cuqaasuu fi faayiloota diskii irra jiran hunda barbadeessite jettee yaaduu keetiin dura profile, folder, fi framework sakatta'i.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Add Server → Game Support Catalog banaa Synix galmee tokko uumuu dura waa'ee tapha tokkoo maal akka beeku ilaaluuf. Kaataaloogiin kun hiikawwan appilikeeshinii keetiif dhiyaatan fayyadama.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Add Server → Game Support Catalog banaa Synix galmee tokko uumuu dura waa'ee tapha tokkoo maal akka beeku ilaaluuf. Kaataaloogiin kun hiikawwan appilikeeshinii keetiif dhiyaatan fayyadama.
 
 1. Maqaa tapha sanaa barbaadaa.
 2. Configuration, player-data, crossplay, compatibility, or verification filters to narrow the list.
 3. Tapha filadhuutii odeeffannoo isaa banaa, yookaan tartiiba isaa dachaa lamaa cuqaasaa.
 4. Qophii deeggaramaa, sagantaa serverii, ulaagaa duraa fi odeeffannoo mirkaneessuu dubbisi.
 
-Taphichi kan hin eegamne yoo ta'e filtiroota qulqulleessi. Minecraft's Java and Bedrock options are part of its setup workflow rather than two interchangeable mod systems.
+Mallattoowwan Raawwataman    •    Java / Bedrock → Daashboordiin Server → Minecraft
 
 Dandeettii Qabaadhaa Dubbisuu
 Proofiiliin to'annoo konfigureeshinii, to'annoo qajeelfamaa, to'annoo jalqabbii ykn deeggarsa daangaa qabu/bu'uuraa kennuu danda'a. 'Executable' ykn Steam AppID' kan tarreeffame, akkaataa hojii teessuma kanaa ibsa; Qophii tapha hundaaf ragaa hin kennu.
@@ -13011,17 +13011,17 @@ Erga serveriin deebi'ee ijaaramee fi wal-qunnamtii klayentii qorattanii booda, k
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Haalawwan</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Qabxiilee walfakkaatuun walitti qabaman Mods/UserCode keessatti argamu. Eco's API version match and preserve required accompanying assets.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Yeroo ammaa hojiin hojjetaa jiru jira</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server dhaabilee deeggaraman kan dursanii diskii irra jiran ni galmeessa. Kun irra deebi'ee dhaabu miti, akkasumas paakeejii geejjibaa Synix guutuu galchuu irraa adda.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server dhaabilee deeggaraman kan dursanii diskii irra jiran ni galmeessa. Kun irra deebi'ee dhaabu miti, akkasumas paakeejii geejjibaa Synix guutuu galchuu irraa adda.
 
 DHAGGAASII
 Baakpii adda ta'e godhi, baakteeriyaa dhaabbataa ala jiru hunda dabalatee. Servericha dhaabuu fi hogganaa ykn sagantaa kan biraa yeroo Synix itti hojjechaa jiru jalqabsiisuu danda'u dadhabsiisu.
 
 Walitti bu'iinsa kana galmeessuu
-1. Server Add → Import Server jiraachu filadhu.
+1. Minecraft → Import server    •    Warra kaan — Server Add → Import Server jiraachu filadhu.
 2. Fooldarii dhaabbataa serveraa filadhu, karaa gabaabaa, faayilii ZIP, yookiin fooldarii tapha-michuu hin filadhu.
 3. Synix akka sakatta'u godhi, tapha argame, maxxansa, executable, fi setting mirkaneessi.
 4. Galmeessaaf maqaa adda ta'e kennaa fi gatii dhabe hunda guutaa.
-5. Importii xumurtee, Configure banaa, fi daandii isaa fi port isaa irra deebi'ii ilaali.
+5. Minecraft → Sirna Server → World &amp; network (Boordii)    •    Warra kaan — Importii xumurtee, Configure banaa, fi daandii isaa fi port isaa irra deebi'ii ilaali.
 6. Qophii qopheessuu fi jalqabbii to'atame tokko raawwadhu. Addunyaa fi konfigureeshiniin barbaadame akka fe'ame mirkaneeffadhu.
 
 Wantoota GARGAA'AN
@@ -13732,7 +13732,7 @@ Satisfactory's live API filannoowwan isaa Giddugala to'annoo isaa keessa kan jir
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Iddoowwan pirojektii CurseForge argamaantii -mods taphichaa waliin fayyadami. Paakeejiiwwan WindowsServer fi eenyummaan dhiyeessituu walfakkaachuu qabu; .uplugin folder koppiisuun qofti mod provider-managed hin galmeessu.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Tarkaanfiiwwan gurmeessuu barbaachisan erga qorattanii booda qofa itti fufaa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>QOPHAAʼU</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Tajaajila amma jiru tokkoof qindeessii filadhu, yookaan tajaajila haaraa yeroo uumtu dirree dhaabbataa fayyadami. Iddoowwan tapha keetiif ta'an qofa jijjiiri.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Sirna Server    •    Warra kaan — Tajaajila amma jiru tokkoof qindeessii filadhu, yookaan tajaajila haaraa yeroo uumtu dirree dhaabbataa fayyadami. Iddoowwan tapha keetiif ta'an qofa jijjiiri.
 
 Wantoota Jalqabaa fi Guddinaa
 Moodeli jalqabbii, qophiiwwan waliigalaa fi ajaja jalqabsiifamaa ta'e ni addeessa. Advanced mode, RCON fi raw launch options dabalatee to'annoo teeknikaa dabalataa ni mul'isa. Miidiiwwan jijjiiramuun gatii otoo hin eegamne hin balleessu. Odeeffannoon Discord haala lamaan keessattis ni argama.

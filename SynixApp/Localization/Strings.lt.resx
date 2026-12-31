@@ -11980,14 +11980,14 @@ ARK atsisiųs šį modą iš {2} paleidus serverį. Synix nekopijuoja ir neregis
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve">
     <value>Laikykite kiekvieną turinio paketą ir filelist.xml kartu ir įgalinkite paketus serverio konfigūracijoje. Paskelbtas vadovas pažymi nuo versijos priklausomą informaciją; patikrinkite esamus kelius.</value>
   </data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve">
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve">
     <value>Naudokite šį vadovą, kad sukurtumėte pirmąjį serverį. Synix paleidžia jį šiame kompiuteryje, todėl palikite kompiuterį, kol žmonės žaidžia. Jums nereikia rašyti paleidimo komandos normaliai palaikomai sąrankai.
 
-1. Atidarykite Synix ir leiskite SteamCMD priklausomybei patikrinti.
-2. Pasirinkite Pridėti serverį, tada sukurkite naują serverį. Jei serverio failai jau yra, pasirinkite Importuoti esamą serverį.
-3. Apskritai, įveskite unikalų serverio pavadinimą ir pasirinkite žaidimą. Pasirinkite leidimą, žaidimo versiją arba įkėliklį, jei pasirodys šie pasirinkimai.
+1. Synix → Serverių valdymo skydas → Minecraft    •    Kita — Atidarykite Synix ir leiskite SteamCMD priklausomybei patikrinti.
+2. Minecraft → New server / Import server    •    Kita — Pasirinkite Pridėti serverį, tada sukurkite naują serverį. Jei serverio failai jau yra, pasirinkite Importuoti esamą serverį.
+3. Minecraft → Server &amp; version (Serverio pavadinimas, Diegimo aplankas)    •    Kita — Apskritai, įveskite unikalų serverio pavadinimą ir pasirinkite žaidimą. Pasirinkite leidimą, žaidimo versiją arba įkėliklį, jei pasirodys šie pasirinkimai.
 4. Laikykitės siūlomų verčių, nebent jums reikia kažko kito. Peržiūrėkite įgalintus sąrankos puslapius ir išspręskite tikslų reikalaujamą nustatymo pranešimą apačioje.
-5. Pasirinkite Įrašyti serverį. Tai prideda įrašą į prietaisų skydelį; tai nereiškia, kad žaidimas baigtas diegti.
+5. Minecraft → Review → Install server    •    Kita — Pasirinkite Įrašyti serverį. Tai prideda įrašą į prietaisų skydelį; tai nereiškia, kad žaidimas baigtas diegti.
 6. Pasirinkite tą įrašą ir pasirinkite Pradėti. Leiskite užbaigti atsisiuntimą ir pirmojo paleidimo paruošimą, atlikdami bet kokius nurodymus Synix laidose.
 7. Užbaigti bet kokį žaidimo sąranką, pvz., sutartį, prisijungimą prie paskyros arba sukurti sesiją savo žaidimo serverio tvarkyklėje.
 8. Prisijunkite iš šio kompiuterio ar kito įrenginio savo namų tinkle. Kai tai veiks, sukurkite atsarginę kopiją prieš pridėdami modų ar atlikdami didelius pakeitimus.
@@ -12293,20 +12293,20 @@ Detalės uždarymas ar resursų monitoriaus langas nesustabdo žaidimo. Naudokit
 
 3. Oficiali dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
-    <value>Pasirinkite Minecraft leidimą prieš pasirinkdami modus arba ryšio nustatymus. Java ir Bedrock yra atskiri serverių tipai; Bedrock nėra Java krautuvas.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+    <value>Serverių valdymo skydas → Minecraft → Import server → Serverio aplankas (Java → Start.bat, Bedrock → bedrock_server.exe). Pasirinkite Minecraft leidimą prieš pasirinkdami modus arba ryšio nustatymus. Java ir Bedrock yra atskiri serverių tipai; Bedrock nėra Java krautuvas.
 
 NUSTATYKITE SERVERĮ
-1. Sukurkite Minecraft įrašą ir pasirinkite Java arba Bedrock.
-2. Java pasirinkite Minecraft versiją, krautuvą ir suderinamą krautuvo versiją, kurią siūlo selektoriai.
-3. Peržiūrėkite pasaulį, vietinį žaidimo režimą, žaidėjo limitą, atmintį, prievadus ir įgalintus saugumo laukus.
-4. Įrašyti ir pradėti per Synix.
-5. Perskaitykite bet kokį susitarimą arba pirmojo paleidimo raginimą prieš jį priimdami.
-6. Palaukite, kol pasaulis baigs įkėlimą, tada prisijunkite prie atitinkančio kliento leidimo ir versijos.
+1. New server → Java / Bedrock
+2. Server &amp; version → Serverio pavadinimas, Diegimo aplankas. Java pasirinkite Minecraft versiją, krautuvą ir suderinamą krautuvo versiją, kurią siūlo selektoriai.
+3. World &amp; network → Žemėlapis / pasaulis, Pasaulio pradinė reikšmė, Žaidimo režimas, Didžiausias žaidėjų skaičius, Prievadai (Java → Serverio RAM (GB), Query, RCON)
+4. Neprivaloma — Automation (Atsarginės kopijos, Paleisti iš naujo) · Discord
+5. Review → Install server. Perskaitykite bet kokį susitarimą arba pirmojo paleidimo raginimą prieš jį priimdami.
+6. Paleisti. Palaukite, kol pasaulis baigs įkėlimą, tada prisijunkite prie atitinkančio kliento leidimo ir versijos.
 7. Prieš pridėdami modų, sukurkite atsarginę darbo pasaulio kopiją.
 
 JAVA IR BEDROCK
-Java pasirinkimai yra Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ir Purpur, kur yra statomi. Naudokite versiją ir kurti selektorių; Paper ir Purpur naudoti įskiepius, o Fabric / Quilt, Forge ir NeoForge naudoti jų atitikimo modai. Synix atsisiunčia pasirinktą vykdymo laiką iš savo oficialaus teikėjo.
+Java → Server &amp; version → Žaidimo versija + Įkėliklis. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Papildiniai. Patikrinkite JAR metaduomenis ir priklausomybes, tvarkykite atskirus priedus arba peržiūrėkite visą serverio paketą. Naudokite pakuotės tikslią žaidimo versiją ir krautuvas statyti. Suderinamumo patikrinimai yra patariamieji ir neįrodo, kad kodas yra saugus arba kad kiekvienas modas veiks.
 
 Bedrock naudoja oficialų Bedrock Dedikuotų serverių paketą ir nenaudoja Java.
 
@@ -12316,14 +12316,14 @@ Pasirinkite savo modų reikalaujamą krautuvą. Atitinka Minecraft versiją, kra
 Fabric / Quilt, Forge, NeoForge ir plugin-server paketai nėra pakeičiami. Modų arba įskiepių aplanko kūrimas neįdiegia reikiamo įkėlimo arba serverio sistemos. Naršyti katalogą nėra automatinis modpack arba priklausomybių diegimas.
 
 KONFIGŪRACIJA
-Konfigūruoti valdo server.properties ir konkretaus leidimo parametrus. Java taip pat siūlo Spectator režimą. Techninės reikšmės ir komandos išlaiko formą, kurios tikisi Minecraft.
+Serverio nustatymas → Leidimas (Java / Bedrock). Java taip pat siūlo Spectator režimą. Techninės reikšmės ir komandos išlaiko formą, kurios tikisi Minecraft.
 
-Serverio parinktyse atidarykite Minecraft valdymo centrą. Jo Nustatymų puslapyje išvardijami serverio redaguojami konfigūracijos failai. Redaguoti failą suteikia teksto redagavimą; Struktūrinis redaktorius suteikia esamą formatą-aware redaktorių. Abu išsaugo pakeitimus, kai serveris sustabdomas. Žinomos server.properties reikšmės, pvz., prievadai, leistuvo limitas, pasaulis, sėkla, režimas ir komandinio kanalo nustatymai, taip pat atnaujina Synix įrašytą įrašą. Reklamuojamas pavadinimas / MOTD yra atskirtas nuo vietinio įrašo pavadinimo. Nežinomi mod nustatymai lieka savo failuose.
+Sustabdyti → Nustatymai ir failai → Taisyti pasirinktą failą / Struktūrizuotas redaktorius. Redaguoti server.properties ir mod/plugin konfigūracijos failus. Synix naudojamos reikšmės sinchronizuojamos išsaugojus server.properties. Reklamuojamas pavadinimas / MOTD yra atskirtas nuo šio įrašo vietinio pavadinimo. Atnaujinti persikrauna išorinius konfigūracijos keitimus, kol stabdoma.
 
 Synix šiuos nustatymus perskaito iš naujo prieš redaguojant įrašą arba jį paleidžiant ir kai whileRefresh“ naudojamas sustojus. Jei išorinis redagavimas yra netinkamas arba prieštarauja kitam įrašui, ištaisykite nurodytą problemą, o ne pakartotinai paleiskite serverį. Redaktorius atsisako perrašyti failą, pakeistą nuo jo atidarymo; iš naujo atidarykite jį, kad įkeltumėte naują turinį.
 
 SERVERIO VYKDYMO APLINKOS KEITIMAS
-Laikykite visą serverio atsarginę kopiją prieš keisdami versijas ar įkėliklius. Pasirinkite naują vykdymo laiką sąrankoje, išsaugokite peržiūrėtą įrašą, tada pasirinkite Taikyti vykdymo laiką Minecraft valdymo centre. Synix rengia oficialų runtime atskirai, išsaugo server.properties ir pasaulio aplankus, ir įrašo pakeistus runtime failus. Jis automatiškai nepaleidžia serverio. Startas užblokuotas, kol nesutampa įrašytas vykdymo laikas ir pasirinktas profilis.
+Laikykite visą serverio atsarginę kopiją prieš keisdami versijas ar įkėliklius. Serverio nustatymas → Server &amp; version → Save changes → Apžvalga → Install / update. Synix rengia oficialų runtime atskirai, išsaugo server.properties ir pasaulio aplankus, ir įrašo pakeistus runtime failus. Jis automatiškai nepaleidžia serverio. Startas užblokuotas, kol nesutampa įrašytas vykdymo laikas ir pasirinktas profilis.
 
 Failų atstatymas nepanaikina pasaulio pakeitimų, padarytų po serverio paleidimo. Niekada nemanykite, kad pasaulis atidarytas naujesniais Minecraft ar skirtingais modais gali būti saugiai įkeltas senesniu vykdymo laiku; vietoj to susigrąžinkite atitinkamą visą atsarginę kopiją.
 
@@ -12662,11 +12662,11 @@ Jei problema išlieka, įrašykite veiksmą, tikslią klaidą ir trumpą redaguo
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Ryšio testai ir žaidėjų skaičius</value>
   </data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve">
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve">
     <value>SERVERIO MODIFIKACIJŲ PAKETO DIEGIMAS ARBA ATNAUJINIMAS
 1. Padarykite viso serverio atsarginę kopiją ir sustabdykite serverį. Naudokite Synix su įprastais Windows leidimais.
-2. Pirmiausia nustatykite ir pritaikykite tikslią pakuotės Minecraft versiją, krautuvą ir krautuvo konstrukciją.
-3. Modifikacijos ir papildiniai → Importuoti arba atnaujinti paketą  ·  JAR / ZIP / MRPACK
+2. Pirmiausia nustatykite ir pritaikykite tikslią pakuotės Minecraft versiją, krautuvą ir krautuvo konstrukciją. Serverio nustatymas → Server &amp; version → Save changes → Apžvalga → Install / update
+3. Minecraft valdymo centras → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Pasirinktiniai serverio modai praleidžiami, nebent pasirenkami Įtraukti pasirinktiniai serverio modai. Tik klientas Modrinth įrašai ir kliento nepaisymai nėra importuojami.
 5. Peržiūrėkite nuskaitymo rezultatą, metaduomenų patikrinimus, praleistą turinį ir kiekvieną failą, kurį reikia pridėti, pakeisti arba pašalinti. Patvirtinkite tik tada, jei šaltinis ir pakeitimai yra tinkami.
 6. Pradėkite rankiniu būdu po įdiegimo, perskaitykite konsolę ir išbandykite atitinkantį kliento ryšį.
@@ -13206,7 +13206,7 @@ Paslaugos teikėjo valdomo ID atveju Pašalinti pasirinktą pašalina tą ID iš
 
 Tuščia lentelė reiškia, kad nėra palaikomų priedų, atitinkančių pasirinktą diegimo sritį ir paiešką. Išvalyti paiešką ir patikrinti profilį, aplanką ir sistemą prieš darant prielaidą, kad visi diske esantys failai buvo ieškomi.</value>
   </data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve">
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve">
     <value>Atidarykite Pridėti serverį → žaidimų palaikymo katalogą, kad patikrintumėte, ką Synix žino apie žaidimą prieš kuriant įrašą. Kataloge naudojami apibrėžimai, įtraukti į įdiegtą programą.
 
 1. Žaidimo pavadinimo paieška.
@@ -13214,7 +13214,7 @@ Tuščia lentelė reiškia, kad nėra palaikomų priedų, atitinkančių pasirin
 3. Pasirinkite žaidimą ir atidarykite jo detales arba dukart spustelėkite jo eilutę.
 4. Perskaitykite palaikomą sąranką, serverio programą, būtinąją ir patvirtinimo informaciją.
 
-Išvalyti filtrus, jei žaidimas netikėtai nėra. Minecraft Java ir Bedrock pasirinkimai yra jos sąrankos darbo eigos dalis, o ne dvi keičiamos modinės sistemos.
+Išvalyti filtrus    •    Java / Bedrock → Serverių valdymo skydas → Minecraft
 
 ATIDŽIAI PERSKAITYKITE GALIMYBIŲ APRAŠĄ
 Profilis gali pasiūlyti valdomą konfigūraciją, valdomą sąranką, paleidimo nustatymus arba ribotą / pagrindinį palaikymą. Išvardytas vykdomasis arba Steam AppID aprašo, kaip veikia diegimas; jis nepatvirtina kiekvieno žaidimo leidimo.
@@ -13871,18 +13871,18 @@ Saugokite pradinę atsarginę kopiją, kol išbandysite atkurtą serverį ir kli
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve">
     <value>Šiuo metu vyksta serverio operacija</value>
   </data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve">
+  <data name="Content.1227ED94316199015741" xml:space="preserve">
     <value>Importuoti esamą serverį registruoja palaikomą diegimą, kuris jau yra diske. Tai nėra iš naujo įdiegti ir skiriasi nuo importuoti pilną Synix perdavimo paketą.
 
 PRIEŠ IMPORTUOJANT
 Padarykite atskirą atsarginę kopiją, įskaitant visus išsaugojimus už diegimo aplanko ribų. Sustabdykite serverį ir išjunkite kitą tvarkyklę ar planuoklį, kuris galėtų jį paleisti, kol jį valdo Synix.
 
 UŽREGISTRUOKITE DIEGIMĄ
-1. Pasirinkite Pridėti serverį → Importuoti esamą serverį.
+1. Minecraft → Import server    •    Kita — Pasirinkite Pridėti serverį → Importuoti esamą serverį.
 2. Pasirinkite faktinį serverio diegimo aplanką, o ne nuorodą, ZIP failą arba žaidimų kliento aplanką.
 3. Leiskite Synix patikrinti, tada patvirtinkite aptiktą žaidimą, leidimą, vykdomąjį failą ir nustatymus.
 4. Pateikite įrašą unikaliu pavadinimu ir užpildykite trūkstamas reikšmes.
-5. Baigti importuoti, atidaryti Konfigūruoti ir peržiūrėti savo kelius ir uostus.
+5. Minecraft → Serverio nustatymas → World &amp; network (Prievadai)    •    Kita — Baigti importuoti, atidaryti Konfigūruoti ir peržiūrėti savo kelius ir uostus.
 6. Paleiskite pasirengimą, tada atlikite vieną kontroliuojamą paleidimą. Patikrinkite, ar numatytas pasaulis ir konfigūracija buvo įkelti.
 
 KĄ PAKEIČIA IMPORTAS
@@ -14990,8 +14990,8 @@ Satisfactory gyvo API parinktys priklauso jo valdymo centrui ir yra atskirtos nu
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve">
     <value>PARUOŠTA</value>
   </data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve">
-    <value>Pasirinkite Konfigūruoti esamam serveriui arba naudokite sąrankos langą kurdami jį. Pakeiskite tik tuos laukus, kurie taikomi jūsų žaidimui.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve">
+    <value>Minecraft → Serverio nustatymas    •    Kita — Pasirinkite Konfigūruoti esamam serveriui arba naudokite sąrankos langą kurdami jį. Pakeiskite tik tuos laukus, kurie taikomi jūsų žaidimui.
 
 PRADEDANČIŲJŲ IR IŠPLĖSTINIS REŽIMAI
 Pradedantysis režimas pabrėžia bendrus nustatymus ir rekomenduojamą paleidimo komandą. Išplėstinis režimas atskleidžia papildomus techninius valdiklius, įskaitant palaikomus RCON ir žaliavinio paleidimo parinktis. Perjungimo režimai neištrina išsaugotų reikšmių. Discord pranešimai pateikiami bet kuriuo režimu.

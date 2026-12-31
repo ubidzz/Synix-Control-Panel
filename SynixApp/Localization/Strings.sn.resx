@@ -11636,13 +11636,13 @@ ARK ichatora mod iyi kubva ku{2} paunotanga sevha. Synix haikopi kana kunyoresa 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Kurodha pasi uye Kufambira Mberi</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ine rcon.password; Bedrock haina yakavakirwa-mukati Java RCON endpoint. UTF-8 configuration rutsigiro harugoni kuumba vatambi vatambi vose RCON. Ongorora server chaiyo nemutengi pamwe chete.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Chengetedza purogiramu imwe neimwe yezvinyorwa uye filelist.xml pamwe chete uye shandisa mapakeji mukugadziriswa kwebasa. Zvinyorwa zvakabudiswa zvebhodhi remirairo zvinoenderana neshanduro; ongorora nzira dzazvino.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Shandisa gwaro iri kuti ugadzire server yako yokutanga. Synix inoshanda paPC iyi, saka siya PC yakavhurika apo vanhu vari kutamba. Haufaniri kunyora murayiro wokutanga kuti ugadzire purogiramu yakadaro.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Shandisa gwaro iri kuti ugadzire server yako yokutanga. Synix inoshanda paPC iyi, saka siya PC yakavhurika apo vanhu vari kutamba. Haufaniri kunyora murayiro wokutanga kuti ugadzire purogiramu yakadaro.
 
-1. Vhura Synix uye rega SteamCMD kuvimba ongororo kupedza.
-2. Sarudza Wedzera Server, wobva wagadzira server itsva. Kana mafaira eseri aripo, sarudza Import Existing Server panzvimbo pacho.
-3. Pane General, pinda zita rakasiyana-siyana remubatsiri uye sarudza mutambo. Sarudza shanduro, shanduro yemutambo, kana kuti loader kana zvasarudzwa izvi zvichioneka.
+1. Synix → Server Dashboard → Minecraft    •    Zvimwe — Vhura Synix uye rega SteamCMD kuvimba ongororo kupedza.
+2. Minecraft → New server / Import server    •    Zvimwe — Sarudza Wedzera Server, wobva wagadzira server itsva. Kana mafaira eseri aripo, sarudza Import Existing Server panzvimbo pacho.
+3. Minecraft → Server &amp; version (Zita rebasa, Isa folda)    •    Zvimwe — Pane General, pinda zita rakasiyana-siyana remubatsiri uye sarudza mutambo. Sarudza shanduro, shanduro yemutambo, kana kuti loader kana zvasarudzwa izvi zvichioneka.
 4. Chengeta tsika dzakarongwa kunze kwokunge uchida chimwe chinhu chakasiyana. Ongorora mapeji akagoneswa ekumisikidza uye gadzirisa meseji chaiyo yekumisikidza inodiwa pazasi.
-5. Sarudza Save Server. Izvi zvinowedzera chinyorwa kune dashboard; hazvirevi kuti mutambo wapedza kuiswa.
+5. Minecraft → Review → Install server    •    Zvimwe — Sarudza Save Server. Izvi zvinowedzera chinyorwa kune dashboard; hazvirevi kuti mutambo wapedza kuiswa.
 6. Sarudzai chinyorwa chacho uye sarudza Start. Ita kuti kurodha pasi uye kutanga kwekugadzirira kupere, uchitevera chero zvirevo Synix zvinoratidza.
 7. Pedzisa chero kumisikidza kunopihwa nemutambo, senge chibvumirano, kupinda muakaundi, kana kugadzira chikamu mumutungamiri wayo we server mumutambo.
 8. Unganidza kubva pakombiyuta iyi kana kuti pane imwe mudziyo uri pamambure ako. Kana izvi zvangoshanda, gadzira backup usati wawedzera mods kana kuti uchiita kuchinja kukuru.
@@ -11859,19 +11859,19 @@ Kuvhara hwindo rezvidzidzo kana rekutarisa zviwanikwa hakumisi mutambo. Shandisa
 2. Gadzirisa shanduro yezvigadziriso zvevashandisi kuti utsanangure mazita ekusarudza mepu, zviratidzo, uye mapassword.
 
 3. Zvinyorwa zvepamutemo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Sarudza shanduro yeMinecraft usati wasarudza mods kana marongero ekubatanidza. Java uye Bedrock ndeyemhando dzakasiyana dzevashandisi; Bedrock haisi Java loader.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server Folder (Java → Start.bat, Bedrock → bedrock_server.exe). Sarudza shanduro yeMinecraft usati wasarudza mods kana marongero ekubatanidza. Java uye Bedrock ndeyemhando dzakasiyana dzevashandisi; Bedrock haisi Java loader.
 
 Gadza SERVER
-1. Gadzira zvinyorwa zveMinecraft uye sarudza Java kana Bedrock.
-2. Nokuda kweJava, sarudza shanduro yeMinecraft, loader, uye inowirirana loader version inopiwa nevasarudzo.
-3. Ongorora nyika, chizvarwa mutambo muoti, mutambi muganhu, ndangariro, zviteshi, uye yakaita kuchengeteka minda.
-4. Chengetedza uye Tanga neSynix.
-5. Verenga chibvumirano chipi nechipi kana kuti kutanga nokukurumidza usati wachigamuchira.
-6. Mirira kuti nyika ipedze kurodha, wobva wabatana neyakafanana mutengi edition uye shanduro.
+1. New server → Java / Bedrock
+2. Server &amp; version → Zita rebasa, Isa folda. Nokuda kweJava, sarudza shanduro yeMinecraft, loader, uye inowirirana loader version inopiwa nevasarudzo.
+3. World &amp; network → Mepu / nyika, Mbeu dzenyika, Nzira yemutambo, Max Players, Zviteshi (Java → Server RAM (GB), Query, RCON)
+4. Kusarudzwa — Automation (Backups, Tangazve) · Discord
+5. Review → Install server. Verenga chibvumirano chipi nechipi kana kuti kutanga nokukurumidza usati wachigamuchira.
+6. Tanga. Mirira kuti nyika ipedze kurodha, wobva wabatana neyakafanana mutengi edition uye shanduro.
 7. Tsigira nyika inoshanda usati wawedzera mods.
 
 JAVA NEBEDROCK
-Java sarudzo dzinosanganisira Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, uye Purpur uko kuvaka kunowanikwa. Shandisa shanduro uye kuvaka vakasarudzwa; Paper uye Purpur inoshandisa plugins, nepo Fabric / Quilt, Forge, uye NeoForge inoshandisa yavo inoenderana mods. Synix inotora runtime yakasarudzwa kubva kumupi wayo wepamutemo.
+Java → Server &amp; version → Game shanduro + Mutakuri. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Maplugin. Ongorora metadata yeJAR uye zvinoenderana, maneja imwe neimwe yekuwedzera, kana kuongorora yakazara server pack. Shandisa purogiramu chaiyo mutambo shanduro uye loader kuvaka. Kuongorora kuwirirana kunopa mazano uye hakuratidzi kuti kodhi yakachengeteka kana kuti mod imwe neimwe ichashanda.
 
 Bedrock inoshandisa yepamutemo Bedrock Dedicated Server package uye haishandisi Java.
 
@@ -11881,14 +11881,14 @@ Sarudza mutakuri unodiwa nemamod yako. Enzanisa Minecraft shanduro, loader, depe
 Fabric / Quilt, Forge, NeoForge, uye plugin-server mapakeji haasi kuchinjana. Kugadzira modhi kana plugins faira hakugadziri iyo inodiwa loader kana server framework. Browse Catalog haisi automatic modpack kana dependence installation.
 
 Gadziriro
-Gadzirisa inotarisira server.properties uye edition-specific settings. Java inopawo Spectator mode. Technical tsika uye mirairo kuchengeta chimiro Minecraft anotarisira.
+Kugadziriswa kwebasa → Shanduro (Java / Bedrock). Java inopawo Spectator mode. Technical tsika uye mirairo kuchengeta chimiro Minecraft anotarisira.
 
-Kubva Server Options, vhura Minecraft Control Center. Peji yayo yeZvirongwa inonyora mafaira ekugadzirisa anogona kugadziriswa. Edit File inopa kugadziriswa kwemavara; Structured Editor inopa mupepeti aripo anoziva mafomati. Ose ari maviri anochengetedza shanduko apo server iri kumiswa. Kuzivikanwa server.properties tsika dzakadai zviteshi, mutambi muganhu, nyika, mbeu, muoti, uye mirairo-channel marongero zvakare update Synix akaponeswa kupinda. Zita rakashambadzirwa/MOTD rakaparadzaniswa nezita remunyika rekupinda. Zvirongwa zvema mods zvisingazivikanwi zvinoramba zviri mumafaira avo.
+Mira → Zvirongwa &amp; mafaira → Gadzirisa faira rakasarudzwa / Mupepeti akaumbwa. Edita server.properties uye mod / plugin configuration mafaira. Vhoriyamu inoshandiswa neSynix inowirirana apo server.properties inochengetwa. Zita rakashambadzirwa / MOTD rakaparadzaniswa nezita remuno rekunyora uku. Refresh inodzorerazve kugadziriswa kwekunze kwekugadzirisa paunenge wakamira.
 
 Synix inodzokorora marongero aya isati yagadzirisa kana kuti yatanga, uye kana Refresh ichishandiswa ichimiswa. Kana shanduro yekunze isiriyo kana kuti ichipesana neimwe nyaya, gadzirisa dambudziko rakanyorwa panzvimbo pekudzokorora kutanga sevha. Mupepeti anoramba kunyora pasi faira rakashandurwa kubva payakavhurwa; re-vhura kuti upedze zvinyorwa zvitsva.
 
 KUCHINJWA KWE SERVER
-Chengetedza backup yakazara yevhavha usati wachinja mavhezheni kana ma loader. Sarudza nguva itsva yekumhanya muSeta, chengetedza chinyorwa chakadzokororwa, wobva wasarudza Apply Runtime muMinecraft Control Center. Synix inogadzirira nguva yekumhanyisa yepamutemo zvakasiyana, inochengetedza server.properties uye maforodha epasi rose, uye inorekodha mafaera ekumhanyisa akatsiviwa. Hazviiti kuti server itange kushanda. Kutanga kunovharwa apo nguva yekumhanya yakanyorwa uye chimiro chakasarudzwa chisingabvumirani.
+Chengetedza backup yakazara yevhavha usati wachinja mavhezheni kana ma loader. Kugadziriswa kwebasa → Server &amp; version → Save changes → Kuongorora → Install / update. Synix inogadzirira nguva yekumhanyisa yepamutemo zvakasiyana, inochengetedza server.properties uye maforodha epasi rose, uye inorekodha mafaera ekumhanyisa akatsiviwa. Hazviiti kuti server itange kushanda. Kutanga kunovharwa apo nguva yekumhanya yakanyorwa uye chimiro chakasarudzwa chisingabvumirani.
 
 Kudzorera faira hakubvisi kuchinja kwenyika kwakaitwa pashure pokunge sevha yatanga. Usambofunga kuti nyika yakavhurwa neMinecraft nyowani kana ma mods akasiyana anogona kuiswa zvakachengeteka neyekare runtime; dzorera matching kuzara backup pachinzvimbo.
 
@@ -12106,10 +12106,10 @@ Kana dambudziko racho rikaramba riripo, nyora zvawakaita, kukanganisa kwawakaita
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server yakatsaurirwa inogadzira GameUserSettings.ini. Synix inochengetedza faira rakagadzirwa uye inotarisira marongero emaseva anopihwa kuburikidza nesarudzo dzekutanga.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Inoda kuwirirana Metamod:Source uye SourceMod kuvaka kweiyi server version. Compiled .smx plugins vanopinda fortressforever/addons/sourcemod/plugins; shanduro dzakaperekedzwa, gamedata uye zvekuwedzera zvinochengeta mafaira avo akanyorwa.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kuedzwa Kwekubatana Uye Kuwanda Kwevatambi</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>KUSHANDIRA kana Kuvandudza Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>KUSHANDIRA kana Kuvandudza Server MODPACK
 1. Ita backup yakazara-server uye kumisa Server. Shandisa Synix nemvumo yeWindows yakajairika.
-2. Gadza uye shandisa pakiti chaiyo Minecraft shanduro, loader, uye loader kuvaka kutanga.
-3. Mods &amp; plugins → Import / update pack  ·  JAR / ZIP / MRPACK
+2. Gadza uye shandisa pakiti chaiyo Minecraft shanduro, loader, uye loader kuvaka kutanga. Kugadziriswa kwebasa → Server &amp; version → Save changes → Kuongorora → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Optional server mods inopukunyuka kunze kwekunge Include optional server mods yasarudzwa. Zvinyorwa zveModrinth zvemutengi chete uye zvinopesana nemutengi hazvitengesi.
 5. Ongorora mhedzisiro yekutarisa, kuongorora metadata, zvinyorwa zvakapukunyuka, uye mafaira ose anofanira kuwedzerwa, kutsiviwa, kana kubviswa. Ongorora chete kana kunobva uye kuchinja kwacho kuri kwakakodzera.
 6. Tanga nemaoko pashure pokugadza, verenga console, uye edza kuwirirana mutengi kubatana.
@@ -12572,14 +12572,14 @@ Dzivisa server isati yaita Roll Back Import. Izvi zvinodzosera kunze kwenyika yo
 Kune ID inotungamirirwa nemupi, Remove Selected inobvisa iyo ID kubva kuSynix's inotsigirwa gadziriro; haisi purogiramu yokudzokorora yomunharaunda. Synix inonyora kuchinja kunoitwa, kwete kugadziriswa kwese kwemaoko. Ramba uine ma-full-server backups akazvimirira: kubvisa mod kunogona kuita kuti nyika irege kutorwa kana kubvisa zvirimo zvine mod.
 
 Tafura isina chinhu inoreva kuti hapana zvinowedzerwa zvinotsigirwa zvinoenderana nenzvimbo yekumisikidza yakasarudzwa uye kutsvaga. Bvisa Tsvaga uye tarisa chimiro, faira, uye chimiro usati wafunga kuti mafaera ose ari pane disk akatsvakurudzwa.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Vhura Wedzera Server → Game Support Catalog kuti uone zvinozivikanwa naSynix pamusoro pemutambo usati wagadzira chinyorwa. Bhuku racho rinoshandisa tsanangudzo dzakabatanidzwa nechikumbiro chako chawakaisa.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Vhura Wedzera Server → Game Support Catalog kuti uone zvinozivikanwa naSynix pamusoro pemutambo usati wagadzira chinyorwa. Bhuku racho rinoshandisa tsanangudzo dzakabatanidzwa nechikumbiro chako chawakaisa.
 
 1. Tsvaka zita remutambo.
 2. Shandisa configuration, mutambi-data, crossplay, kugarisana, kana kuongorora filters kuderedza mazita.
 3. Sarudza mutambo wacho uvhure mashoko acho, kana kuti tinya pairi.
 4. Verenga marongero anotsigirwa, purogiramu yevashandi, chinodiwa, uye mashoko ekuongorora.
 
-Bvisa mafirita kana mutambo wacho usiri kutarisirwa. Minecraft's Java uye Bedrock sarudzo dziri chikamu chekugadziriswa kwekugadzirisa basa panzvimbo pemasisitimu maviri ekuchinja.
+Mafirita Akajeka    •    Java / Bedrock → Server Dashboard → Minecraft
 
 Verenga Unyanzvi Hwako NYAYA
 Nhoroondo inogona kupa kugadziriswa kunotarisirwa, kutungamirirwa kumisikidza, kutanga marongero, kana shoma / hwaro rutsigiro. A runyorwa executable kana Steam AppID rinotsanangura mashandiro installation; haibvumiri kusunungurwa kwese kwemutambo.
@@ -13011,17 +13011,17 @@ Chengeta backup yepakutanga kusvikira waedza server yakadzorerwa uye kubatana kw
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Zviitiko</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Compatible compile mods vanoenda Mods / UserCode. Kufananidza Eco's API vhezheni uye chengetedza zvinodiwa zvinoperekedza zvinhu.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Server iri kushanda pari zvino</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server inonyora kuiswa kunotsigirwa kuripo pane diski. Haisi reinstall uye yakasiyana nekupinza yakazara Synix kutumira pasuru.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server inonyora kuiswa kunotsigirwa kuripo pane diski. Haisi reinstall uye yakasiyana nekupinza yakazara Synix kutumira pasuru.
 
 Usati Watora
 Ita backup yakaparadzana, kusanganisira chero kuchengetedza kunze kwefaira rekuisa. Mira sevha uye usashande mumwe maneja kana purogiramu anogona kuitanga apo Synix iri kuitarisira.
 
 KUNyoresa KUSHANDISA
-1. Sarudza Wedzera Server → Import Server iripo.
+1. Minecraft → Import server    •    Zvimwe — Sarudza Wedzera Server → Import Server iripo.
 2. Sarudza dhairekitori rekugadza sevha chairo, kwete nzira pfupi, faira reZIP, kana dhairekitori remutengi wemutambo.
 3. Regai Synix kuongorora, ipapo simbisa mutambo vakaona, shanduro, executable, uye marongero.
 4. Ipa chinyorwa zita rakasiyana uye zadza chero kukosha kushayikwa.
-5. Pedzisa kuunza, vhura Configure, uye tarisa nzira dzayo nemapuranga.
+5. Minecraft → Kugadziriswa kwebasa → World &amp; network (Zviteshi)    •    Zvimwe — Pedzisa kuunza, vhura Configure, uye tarisa nzira dzayo nemapuranga.
 6. Mhanya Kugadzirira, wozoita kutanga kumwe chete. Ongorora kuti nyika yaunoda uye marongero zvainge zvakatakurwa.
 
 ZVICHANDISA ZVINokosha
@@ -13732,7 +13732,7 @@ Satisfactory's mhenyu API sarudzo dzinomira muControl Center yayo uye dzakaparad
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Shandisa mirayiro CurseForge chirongwa ID pamwe mutambo wacho -mods nharo. Mabhokisi akabikwa eWindowsServer uye zita remupi anofanira kuenderana; kukopa .uplugin faira chete hakunyoresi mutengesi-anotarisira mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ramba uchizviita pashure pokunge waongorora matanho anodiwa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Gadzirira</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Sarudza Configure for an existing server, kana kuti shandisa hwindo rekugadzirisa paunenge uchigadzira imwe. Chinja minda chete inoshanda kumutambo wako.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Kugadziriswa kwebasa    •    Zvimwe — Sarudza Configure for an existing server, kana kuti shandisa hwindo rekugadzirisa paunenge uchigadzira imwe. Chinja minda chete inoshanda kumutambo wako.
 
 ZVINHU ZVOKUTANGIRA NEZVAKAITIKA
 Nzira yokutanga inosimbisa marongero akajairika uye murayiro wekutanga unokurudzirwa. Advanced mode inoratidza zvimwe zvedzidzo, kusanganisira inotsigirwa RCON uye mbishi kutanga mikana. Kuchinja modes hakubvisi akachengetwa tsika. Discord zviziviso zviripo mune zvose modes.

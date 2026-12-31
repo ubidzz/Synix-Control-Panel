@@ -11636,13 +11636,13 @@ ARK ladar ned denne modellen frå {2} når du startar serveren. Synix kopierar i
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Nedlastingar og framgang</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java har rcon.password; Bedrock har ingen innebygd sluttpunkt Java RCON. UTF-8-konfigurasjonsstøtte fastsetter ikkje karakterhandlinga til kvar RCON-klient. Verifisera den eksakte serveren og klienten saman.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Legg kvar innhaldspakke og filelist.xml saman og aktiver paket i serverens konfigurasjon. Detaljer som er avhengig av versjonen i dei publiserte vegleiar flaggane. verifisere gjeldende vegar.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Bruk denne guiden til å oppretta din første server. Synix reknar det på denne pc-en, så lat pc-en stå på medan folk spelar. Du treng ikkje skrive ein startkommando for eit normalt støttet oppsett.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Bruk denne guiden til å oppretta din første server. Synix reknar det på denne pc-en, så lat pc-en stå på medan folk spelar. Du treng ikkje skrive ein startkommando for eit normalt støttet oppsett.
 
-1. Åpne Synix og lat SteamCMD-avhengigheitskontrollen fullføra.
-2. Velg Legg til Server, og laga ein ny server. Dersom serverfilerane finst, velg import Existing Server i staden.
-3. På General, skriv inn eit unikt servernamn og velg spelet. Velg utgåva, spelversjonen eller lastaren om dei høyrer det.
+1. Synix → Server Dashboard → Minecraft    •    Andre — Åpne Synix og lat SteamCMD-avhengigheitskontrollen fullføra.
+2. Minecraft → New server / Import server    •    Andre — Velg Legg til Server, og laga ein ny server. Dersom serverfilerane finst, velg import Existing Server i staden.
+3. Minecraft → Server &amp; version (Namn på serveren, Install folder)    •    Andre — På General, skriv inn eit unikt servernamn og velg spelet. Velg utgåva, spelversjonen eller lastaren om dei høyrer det.
 4. Behold dei foreslåtte verdiane om du ikkje treng noko anna. Legg gjennom settingssida som er aktiverte og finn den eksakte innstillingsmeldinga nederst.
-5. Velg Save Server. Dette legg til ein innføring i dashboardet; Det vil ikkje seie at spelet er ferdig med å installere.
+5. Minecraft → Review → Install server    •    Andre — Velg Save Server. Dette legg til ein innføring i dashboardet; Det vil ikkje seie at spelet er ferdig med å installere.
 6. Velg den innlegget og velg Start. Lat nedlastinga og fyrste startpreparasjonen bli ferdig, følg alle påminningar Synix viser.
 7. Fullfør ein installasjon som er eige av spelet, som ein avtale, kontoinlogging, eller oppretta ein sessjon i serveren i spelet.
 8. Ta med deg frå denne PC-en eller ein annan enhet på heimatnettet ditt. Når det funkar, skal du laga ein backup før du legg til modifiseringar eller gjer store endringar.
@@ -11859,19 +11859,19 @@ Bruke ressursmonitoren til å inspisere serverens CPU og minnehistorie. Desse m�
 2. Redigera skriptet for serverinnstillingane for å definere kartvalslistar, ticker og passord.
 
 3. Officiell dokumentasjon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Velg Minecraft-utgåva før du veljer mods eller tilslutningsinnstillinger. Java og Bedrock er særskilte servertyper. Bedrock er ikkje ein Java-lastar.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Server folda (Java → Start.bat, Bedrock → bedrock_server.exe). Velg Minecraft-utgåva før du veljer mods eller tilslutningsinnstillinger. Java og Bedrock er særskilte servertyper. Bedrock er ikkje ein Java-lastar.
 
 Sett opp serveren
-1. Skapa ein Minecraft-innlegg og velg Java eller Bedrock.
-2. For Java, velg Minecraft-versjonen, lastaren og kompatibel lastaren versjon som utveljarane tilbyr.
-3. Legg merke til verda, den innfødte spelemodusen, spelargrenset, minnet, portane og sikkerhetsfeltet.
-4. Save og Start gjennom Synix.
-5. Les om du har ein avtale eller start før du tek imot den.
-6. Vent til verda er ferdig med å lasta, så legg deg til den matchande klientautgåva og versjonen.
+1. New server → Java / Bedrock
+2. Server &amp; version → Namn på serveren, Install folder. For Java, velg Minecraft-versjonen, lastaren og kompatibel lastaren versjon som utveljarane tilbyr.
+3. World &amp; network → Kart / verda, Verdsfrø, Spelemodus, Max-spillerar, Portar (Java → Server RAM (GB), Query, RCON)
+4. Utvalsleg — Automation (Backups, Återstarta) · Discord
+5. Review → Install server. Les om du har ein avtale eller start før du tek imot den.
+6. Startar. Vent til verda er ferdig med å lasta, så legg deg til den matchande klientautgåva og versjonen.
 7. Legg deg tilbake til arbeidslivet før du legg til modifiseringar.
 
 Java og BEDROCK
-Java utval inkluderer vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur der bygningar er tilgjengelege. Bruk versjonen og bygg ut selektorar; Paper og Purpur brukar plugins, medan Fabric / Quilt, Forge og NeoForge brukar sine matchande mods. Synix downloader den utvalde runtimeen frå den offisielle leverandøren.
+Java → Server &amp; version → Spelet versjon + Laddare. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Kontroller JAR-metadata og avhengighetar, styr enkelt add-ons eller gjennomgå ein komplett serverpakk. Bruk den eksakte versjonen av spelet. Kompatibilitetskontroller er rådgjevande og beviser ikkje at koden er trygg eller at kvar mod vil fungere.
 
 Bedrock nyttar det offisielle Bedrock Dedicated Server-pakket og nyttar ikkje Java.
 
@@ -11881,14 +11881,14 @@ Velg den lastaren som trengs av modulane dine. Matche Minecraft-versjonen, lasta
 Fabric / Quilt, Forge, NeoForge og plugin-serverpakka er ikkje skiftbare. Om du oppretter ein mappe med mods eller plugins installerer du ikkje den kravte ladaren eller serverrammen. Browse Catalog er ikkje automatisk modpack eller avhengighetsinstallasjon.
 
 Konfigurasjon
-Konfigurering styrer server.properties og edisjonsspecific innstillingar. Java tilbyr òg Spectator-modus. Tekniske verdiar og kommandoar held på den formen Minecraft forventar.
+Server innstilling → Utgåva (Java / Bedrock). Java tilbyr òg Spectator-modus. Tekniske verdiar og kommandoar held på den formen Minecraft forventar.
 
-Frå Server Options, opna Minecraft Control Center. Sidan Settings listar dei redigerbare konfigurasjonsfilene til serveren. Edit File veit tekstredigering; Structured Editor veit den eksisterende format-kjenne redaktøren. Begge lagre endringar medan serveren er stengt. Kjendte server.properties-verdiar som port, spelargrens, verd, frø, mode og kommando-kanal innstillingar oppdaterer òg lagringa av Synix. Namnet som blir annonsert/MOTD er særskilt frå det lokale innføringsnamnet. Ukenne mod-innstillingane vert verande i deira eigne filer.
+Stopp! → Innstillingar og filer → Redigera utvalgt fil / Strukturert redaktør. Redigera server.properties og mod/plugin konfigurasjonsfiler. Valuta som vert brukt av Synix blir synkronisert når server.properties blir lagra. Namnet som blir annonsert / MOTD er særskilt frå det lokale namnet i denne innlegget. Refresh overlastar eksterne konfigurasjonar medan dei stoppar.
 
 Synix les desse innstillingane på nytt før han redigerer innlegget eller startar det, og når Refresh vert brukt medan stoppet. Dersom ein ekstern redigering er ugyldig eller er i konflikt med ein annan inngang, skal du korrigera det navngitte problemet i staden for å starta servern gjentatte gonger. Ein redaktør nekter å overskriva ein fil som er endra sidan den vart opna. opnar den på nytt for å lasta inn det nye innhaldet.
 
 VÆRDER serverens løyptid
-Behold ein full backup av serveren før du endrar versjonar eller lastarar. Velg den nye kjøringstida i Setup, lagre den reviderte innlegget, og velg deretter Apply Runtime i Minecraft Control Center. Synix teiknar den offisielle rekstinga særskilt, bevegar server.properties og verdsfolda og registrerer dei bytte rekstinga. Det startar ikkje servern automatisk. Start er blokkert medan ein registrert løttid og den utvalde profilen ikkje samsvarar.
+Behold ein full backup av serveren før du endrar versjonar eller lastarar. Server innstilling → Server &amp; version → Save changes → Oversikt → Install / update. Synix teiknar den offisielle rekstinga særskilt, bevegar server.properties og verdsfolda og registrerer dei bytte rekstinga. Det startar ikkje servern automatisk. Start er blokkert medan ein registrert løttid og den utvalde profilen ikkje samsvarar.
 
 Ein tilbaketrekking av filen gjer ikkje at endringar i verda blir gjort etter at serveren startar. Ikkje tenk på at ein verd som er opna med nyare Minecraft eller ulike mod kan trygt lastast av ein eldre runtime; I staden rekjar du det matchande backupet.
 
@@ -12106,10 +12106,10 @@ Dersom problemet helds fram, må du registrera handlingen, den nøyaktige feilen
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Den dedikerte serveren skaper GameUserSettings.ini. Synix held opp den genererte filen og styrer serverinnstillingane som vert leidd gjennom lanseringsalternativ.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Trenger ein kompatibel Metamod:Source og SourceMod build for denne serverversjonen. Kompilierte .smx-plugins går i fortressforever/addons/sourcemod/plugins; omsetningar, gamedata og utvidingar som følgjer dei, beholdar dei dokumenterte mappa.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konneksjonstester og rekning av spelar</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLER eller oppdaterer ein server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALLER eller oppdaterer ein server MODPACK
 1. Ta ein full server backup og stopp serveren. Bruk Synix med normale Windows-tillatingar.
-2. Sett og bruk den eksakte Minecraft versjonen av pakken, lagar og lagar bygginga først.
-3. Mods &amp; plugins → Import / oppdateringspakke  ·  JAR / ZIP / MRPACK
+2. Sett og bruk den eksakte Minecraft versjonen av pakken, lagar og lagar bygginga først. Server innstilling → Server &amp; version → Save changes → Oversikt → Install / update
+3. Minecraft Kontrollesenter → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Alternative servermoder blir oversett med mindre Inkludere alternativ servermoder er selektert. Modrinth-innføringar og overridingar for klient blir ikkje importerte.
 5. Sjå på skanningsresultatet, metadata-kontrolleringa, innehållet som er hoppa og kvar fil som skal leggjast til, vert erstatta eller fjerna. Bekreft berre om kjelda og endringane er egnerande.
 6. Start manuelt etter installasjon, les konsolen, og prøv ein matchande klientsamband.
@@ -12572,14 +12572,14 @@ Stopp serveren før du rullar inn import. Dette reverser heile selekterte import
 For ei leverandørstyrd ID, fjernar Remove Selected denne IDen frå den støtta konfigurasjonen til Synix. Det er ikkje eit lokalt paket som blir sett tilbake. Synix registrerar endringar det gjer, ikkje kvar manuell redigering. Behalda uavhengige full-server backup: å fjerne ein mod kan gjera ein verd ulastbar eller fjerne innhald som eiges av mod.
 
 Ein tom tabell tyder at ingen støtta add-ons matchar installasjonsområde og søk. Klara Søk og sjekk profilen, mappa og rammen før du antar at alle filane på disken er søkt.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Opna Add Server → Game Support Catalog for å sjekka kva Synix veit om eit spel før du skaper ein innføring. Kataloget brukar dei definisjonane som er inkludert med installasjonen din.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Opna Add Server → Game Support Catalog for å sjekka kva Synix veit om eit spel før du skaper ein innføring. Kataloget brukar dei definisjonane som er inkludert med installasjonen din.
 
 1. Sjå etter namnet på spelet.
 2. Bruk konfigurasjonen, spelardata, crossplay, kompatibilitet eller verifikasjonsfilter for å stramma lista.
 3. Velg spelet og opna detaljene, eller dobbeltklikk på raden.
 4. Les støttande innstilling, serverprogram, forutsetning og verifikasjonsinformasjon.
 
-Rens filterane dersom spelet er uventa. Minecraft's Java og Bedrock-val er ein del av innstillingsarbeidsfløya hennar i staden for to utvekslelege modsystem.
+Klare filtrar    •    Java / Bedrock → Server Dashboard → Minecraft
 
 Les dyktighetane dyktig
 Ein profil kan tilby styrd konfigurasjon, guidet innstilling, startinnstilling eller begrenset/basisk støtte. Ein oppført utførbar eller Steam AppID skildrar korleis installasjonen fungerer. Det sertifiserar ikkje kvar spelutgjeving.
@@ -13011,17 +13011,17 @@ Behold den opprinnelege backupen til du har prøvd den gjenoppretta serveren og 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarioar</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatible kompilierte modi går i Mods/UserCode. Matche Eco's API-versjon og behålla krav på følgjever.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ein serveroperasjon er i gang.</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server registrerer ein støttet installasjon som allerede er på disk. Det er ikkje ein ominstallasjon og skiljer seg frå å importera ein komplett Synix overføringspakke.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server registrerer ein støttet installasjon som allerede er på disk. Det er ikkje ein ominstallasjon og skiljer seg frå å importera ein komplett Synix overføringspakke.
 
 Før du kjem inn
 Lag ein særskilt backup, inkludert alle savear utan installasjonsmappa. Stoppar serveren og slukker ein annan administrator eller planlegger som kan starta den medan Synix administrerer den.
 
 Registrera installasjonen
-1. Velg Add Server → Import Existent server.
+1. Minecraft → Import server    •    Andre — Velg Add Server → Import Existent server.
 2. Velg den faktiske server installasjonsmappa, ikkje ein snarvei, ZIP-fil, eller spel-klient mappa.
 3. Lat Synix inspeksjonere det, så bekreft det oppdaga spelet, utgåva, utførbare og stillinga.
 4. Gjev innføringa eit unikt namn og fullfør eventuelt manglande verdiar.
-5. Fullfør import, opna Konfigurering og sjå over vegane og portane.
+5. Minecraft → Server innstilling → World &amp; network (Portar)    •    Andre — Fullfør import, opna Konfigurering og sjå over vegane og portane.
 6. Kjør "Readiness" og start deretter ein kontrollert start. Kontroller at den planlagte verda og konfigurasjonen er lasta.
 
 Kva endrar seg?
@@ -13732,7 +13732,7 @@ Satisfactory live API alternativ tilhøyrer Control Center og er særskilt frå 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Bruke bestilt CurseForge prosjekt ID med spelet -mods argument. Kokte WindowsServer-pakker og veitaridentitet må matchast. kopiering av ein .uplugin-mappe sjølv registrer ikkje ein leverandørstyrd mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Fortsett berre etter at du har gjennomgått dei nødvendige innstillingstrinnene.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>REDD</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Velg Konfigurering for ein eksisterende server, eller bruk innstillingsvinduet medan du oppretter ein. Endra berre feltene som gjeld spelet ditt.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server innstilling    •    Andre — Velg Konfigurering for ein eksisterende server, eller bruk innstillingsvinduet medan du oppretter ein. Endra berre feltene som gjeld spelet ditt.
 
 START og avanserte måtar
 Mode til byrjar legg vekt på felles innstillingar og det anbefalte startkommandoet. Den avanserte modusen viser tilleg tekniske styringar, inkludert støtta RCON og råstartalternativer. Om du byter til ein mode sleppar ikkje opp lagde verdiar. Discord-meldingar er tilgjengelege i begge måtar.

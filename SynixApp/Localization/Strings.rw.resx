@@ -11636,13 +11636,13 @@ ARK izakura iyi mod kuri {2} igihe uzaba utangiye seriveri. Synix ntisubiramo cy
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Uburyo bwo gukuramo no gutera imbere</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ifite rcon.password; Bedrock nta murongo w'iherezo wubatse muri Java RCON. UTF-8 configuration support ntabwo ishyiraho imikorere y'imiterere ya buri mukiriya wa RCON. Jya ugenzura seriveri n'umukiriya hamwe.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Komeza buri cyumba cy'ibikoresho hamwe na filelist.xml hamwe hanyuma ushyireho ibyangombwa mu mikorere ya seriveri. Ibimenyetso by'ubuyobozi byashyizwe ahagaragara bishingiye ku mashusho; koresha inzira z'ubucuruzi.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Koresha uru rupapuro kugira ngo ukore seriveri yawe ya mbere. Synix irabikoresha kuri iyi PC, bityo komeza gukoresha iyo PC mu gihe abantu barimo bakina. Si ngombwa ko wandika itegeko ryo gutangiza kugira ngo ushyireho gahunda isanzwe.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Koresha uru rupapuro kugira ngo ukore seriveri yawe ya mbere. Synix irabikoresha kuri iyi PC, bityo komeza gukoresha iyo PC mu gihe abantu barimo bakina. Si ngombwa ko wandika itegeko ryo gutangiza kugira ngo ushyireho gahunda isanzwe.
 
-1. Fungura Synix maze ureke ikoranabuhanga ryo kureba niba SteamCMD ihuje n'ibyo ikora.
-2. Hitamo Add Server, hanyuma ushyireho seriveri nshya. Niba dosiye za seriveri zirahari, hitamo Import Existing Server.
-3. Muri General, andika izina ry'igisonga cyihariye maze uhitemo umukino. Hitamo iyo videwo, verisiyo y'umukino cyangwa uburyo bwo kuyishyiraho.
+1. Synix → Urupapuro rw' ibaruramari rwa seriveri → Minecraft    •    Ibindi — Fungura Synix maze ureke ikoranabuhanga ryo kureba niba SteamCMD ihuje n'ibyo ikora.
+2. Minecraft → New server / Import server    •    Ibindi — Hitamo Add Server, hanyuma ushyireho seriveri nshya. Niba dosiye za seriveri zirahari, hitamo Import Existing Server.
+3. Minecraft → Server &amp; version (Izina rya seriveri, Gushyiraho dosiye)    •    Ibindi — Muri General, andika izina ry'igisonga cyihariye maze uhitemo umukino. Hitamo iyo videwo, verisiyo y'umukino cyangwa uburyo bwo kuyishyiraho.
 4. Jya ukomeza gukurikiza amahame yatanzwe, keretse niba hari ikindi ukeneye. Reba amapaji y'igishushanyo ashyirwa mu bikorwa maze ushakishe ubutumwa busobanutse neza bw'igishushanyo gikenewe munsi.
-5. Hitamo Save Server. Ibyo byongeraho inyandiko kuri dashboard; ntibishatse kuvuga ko umukino warangiye gushyirwaho.
+5. Minecraft → Review → Install server    •    Ibindi — Hitamo Save Server. Ibyo byongeraho inyandiko kuri dashboard; ntibishatse kuvuga ko umukino warangiye gushyirwaho.
 6. Hitamo iyo nyandiko maze uhitemo gutangira. Jya wemera ko gukuramo no gutangira gutegura birangira, ukurikije ibyo Synix igaragaza.
 7. Kurangiza gahunda iyo ari yo yose igenewe umukino, urugero nk'isezerano, kwiyandikisha kuri konti, cyangwa kurema icyiciro muri interineti yayo.
 8. Jya wifatanya na bo ukoresheje orudinateri cyangwa ikindi gikoresho cyo mu rugo rwawe. Iyo ibyo bimaze gukorwa, kora kopi y'ibikoresho byawe mbere yo kubishyiraho cyangwa kugira ibyo uhindura mu buryo bukomeye.
@@ -11859,19 +11859,19 @@ Gufunga idirishya rigenzura ibintu cyangwa rigenzura umutungo ntibibuza umukino 
 2. Jya uhindura inyandiko y'ibikoresho bya seriveri kugira ngo usobanure urutonde rwo guhitamo ikarita, amatike n'amagambo y'ibanga.
 
 3. Inyandiko z'ibanze: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Hitamo inyandiko ya Minecraft mbere yo guhitamo mod cyangwa imiterere yo guhuza. Java na Bedrock ni ubwoko bwa seriveri butandukanye; Bedrock ntabwo ari umutwaro wa Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Urupapuro rw' ibaruramari rwa seriveri → Minecraft → Import server → Ububiko bwa seriveri (Java → Start.bat, Bedrock → bedrock_server.exe). Hitamo inyandiko ya Minecraft mbere yo guhitamo mod cyangwa imiterere yo guhuza. Java na Bedrock ni ubwoko bwa seriveri butandukanye; Bedrock ntabwo ari umutwaro wa Java.
 
 Gushyiraho seriveri
-1. Kora inyandiko ya Minecraft hanyuma uhitemo Java cyangwa Bedrock.
-2. Kuri Java, hitamo verisiyo ya Minecraft, loader, na verisiyo ihuriye na loader itangwa n'abahitamo.
-3. Reba isi, imikorere y'umukino, imipaka y'umukinnyi, ubushobozi bwo kwibuka, ibyambu n'ubushobozi bwo kurinda.
-4. Kurinda no gutangira ukoresheje Synix.
-5. Jya usoma amasezerano yose cyangwa utangire kuyatanga mbere yo kuyemera.
-6. Jya utegereza ko isi irangiza kwinjiza, hanyuma wifatanye n'igitabo gihuje n'icyifuzo cy'umukiriya.
+1. New server → Java / Bedrock
+2. Server &amp; version → Izina rya seriveri, Gushyiraho dosiye. Kuri Java, hitamo verisiyo ya Minecraft, loader, na verisiyo ihuriye na loader itangwa n'abahitamo.
+3. World &amp; network → Ikarita / isi, Imbuto zo ku isi, Uburyo bwo gukina, Abakinnyi ba Max, Ibibuga by'indege (Java → Umuyoboro RAM (GB), Query, RCON)
+4. Igikorwa cy'ibanze — Automation (Ibikoresho by'ubufasha, Jya wongera gutangiza) · Discord
+5. Review → Install server. Jya usoma amasezerano yose cyangwa utangire kuyatanga mbere yo kuyemera.
+6. Tangira. Jya utegereza ko isi irangiza kwinjiza, hanyuma wifatanye n'igitabo gihuje n'icyifuzo cy'umukiriya.
 7. Jya ushyigikira gahunda y'akazi mbere yo kongeramo mod.
 
 Java na BEDROCK
-Java harimo Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur aho inyubako ziboneka. Jya ukoresha verisiyo maze ushyireho amahitamo; Paper na Purpur zikoresha plugins, mugihe Fabric / Quilt, Forge, na NeoForge zikoresha mod zazo zihuye. Synix ikuramo igihe cyo gukora cyatoranyijwe ku muyoboro wayo wemewe.
+Java → Server &amp; version → Verisiyo y'umukino + Igicuruzwa. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ibishushanyo. Gusuzuma metadata ya JAR n'ibikorerwa, gucunga inyongera ku giti cyawe, cyangwa gusuzuma seriveri yuzuye. Jya ukoresha verisiyo nyayo y'umukino n'igishushanyo cy'ibikoresho. Gusuzuma niba ikoranabuhanga rihuje n'amategeko ni inama kandi ntibigaragaza ko kode ifite umutekano cyangwa ko mod zose zizakora.
 
 Bedrock ikoresha seriveri yihariye ya Bedrock yemewe kandi ntabwo ikoresha Java.
 
@@ -11881,14 +11881,14 @@ Jya uhitamo imikorere y'ibikoresho byawe. Ujye uhura na Minecraft version, loade
 Fabric / Quilt, Forge, NeoForge, hamwe na plugin-server ibikoresho ntabwo bivugururwa. Kurema dosiye ya mods cyangwa plugins ntabwo bishyiraho uburyo bukenewe bwo gupakira cyangwa seriveri. Gusuzuma Catalog si modpack ikorana n'umuntu ku giti cye.
 
 GUTEGURWA
-Gutegura bigenzura server.properties n'ibishushanyo bidasanzwe. Java kandi itanga uburyo bwa Spectator. Ibipimo n'amabwiriza by'ikoranabuhanga bikomeza kuba nk'uko Minecraft ibyifuza.
+Gushyiraho seriveri → Umwandiko (Java / Bedrock). Java kandi itanga uburyo bwa Spectator. Ibipimo n'amabwiriza by'ikoranabuhanga bikomeza kuba nk'uko Minecraft ibyifuza.
 
-Uhereye kuri Server Options, fungura Minecraft Control Center. Urupapuro rwayo rw'ibikoresho ruratanga urutonde rw'ibikoresho by'imikorere bya seriveri bishobora guhindurwa. Gutegura dosiye itanga gutunganya inyandiko; Umuhuzabikorwa ushinzwe gutanga umwanditsi uzi imiterere iriho. Byombi bigeza ku mpinduka mugihe seriveri ihagaritswe. Ibiciro bizwi bya server.properties nk'ibibuga, imipaka y'umukinnyi, isi, imbuto, uburyo, n'ibishushanyo by'umuyoboro w'amabwiriza nabyo bisubiramo inyandiko ya Synix yabitswe. Izina ryatangajwe/MOTD ritandukanye n'izina ry'inyandiko y'imbere mu gihugu. Imikorere y'imikorere itamenyekanye iguma mu mafayili yayo bwite.
+Uhagarare → Imyitozo &amp; dosiye → Guhindura dosiye yatoranyijwe / Umwanditsi ushinzwe gutegura. Jya uhindura dosiye za server.properties na mod/plugin. Ibiciro bikoreshwa na Synix bihuza mugihe server.properties ibitswe. Izina ryatangajwe / MOTD ritandukanye n'izina ry'aho muri iyi nyandiko. Gusubiza byongera guhinduranya imiterere yo hanze mugihe byahagaritswe.
 
 Synix isubiramo aya mabwiriza mbere yo guhindura inyandiko cyangwa kuyitangira, kandi iyo Refresh ikoreshwa mugihe ihagaritswe. Niba ihindura ry'inyuma ritemewe cyangwa rikagendana n'ikindi gitabo, koresha ikibazo cyiswe aho gutangira seriveri kenshi. Umwanditsi yanze kwandika dosiye yarahindutse kuva yafunguwe; jya usubiraho kugira ngo ushyireho ibintu bishya.
 
 IGIHE umukozi wa seriveri yakoraga
-Jya ukora kopi yuzuye ya seriveri mbere yo guhindura verisiyo cyangwa ibyuma byo gupakira. Hitamo igihe gishya cyo gutangiza mu Gushyiraho, gukiza inyandiko yasubiwemo, hanyuma uhitemo Gushyiraho igihe cyo gutangiza muri Minecraft Control Center. Synix itegura igihe cy'imikorere ku giti cyawe, ikomeza kubika dosiye z'igihe cy'imikorere ya server.properties n'ibitabo by'isi, kandi ikandika dosiye z'igihe cy'imikorere yasubiwemo. Iyo porogaramu ntishyiraho seriveri. Gutangiza birabujijwe mugihe igihe cyo gukora cyafashwe n'umwirondoro watoranijwe bidahuje.
+Jya ukora kopi yuzuye ya seriveri mbere yo guhindura verisiyo cyangwa ibyuma byo gupakira. Gushyiraho seriveri → Server &amp; version → Save changes → Isesengura → Install / update. Synix itegura igihe cy'imikorere ku giti cyawe, ikomeza kubika dosiye z'igihe cy'imikorere ya server.properties n'ibitabo by'isi, kandi ikandika dosiye z'igihe cy'imikorere yasubiwemo. Iyo porogaramu ntishyiraho seriveri. Gutangiza birabujijwe mugihe igihe cyo gukora cyafashwe n'umwirondoro watoranijwe bidahuje.
 
 Gusubiza dosiye inyuma ntibigena impinduka z'isi zakozwe nyuma y'uko seriveri itangiye. Ntuzigere utekereza ko isi ifunguwe na Minecraft nshya cyangwa imikorere itandukanye ishobora gupakirwa neza n'igihe cy'igikorwa cya kera; Jya ushakisha ibikoresho by'inyongera bihuye n'ibyo.
 
@@ -12106,10 +12106,10 @@ Niba icyo kibazo gikomeje kubaho, ujye wandika icyo wakoze, ikosa ryuzuye n'igic
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seriveri yihariye ikora GameUserSettings.ini. Synix irinda dosiye yakozwe kandi igenzura imiterere ya seriveri itangwa binyuze mu mahitamo yo gutangiza.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bisaba uburyo buhuza Metamod:Source na SourceMod yubatse kuri iyi verisiyo ya seriveri. Plugins .smx zihurijwe zigenda muri fortressforever/addons/sourcemod/plugins; inyandiko z'ubuhinduzi, amakuru y'imikino n'inyongera biherekejwe na byo bigumana imiterere yabyo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ibizamini by'imikorere y'ikoranabuhanga n'umubare w'abakinnyi</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>JYA KWIHATIRIRA MODPACK y' seriveri cyangwa uyivugurure
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>JYA KWIHATIRIRA MODPACK y' seriveri cyangwa uyivugurure
 1. Kora kopi y'ibikoresho byose bya seriveri maze uhagarike seriveri. Koresha Synix ufite uburenganzira busanzwe bwa Windows.
-2. Shyiraho no gushyiraho verisiyo y'ibikoresho bya Minecraft, igicuruzwa n'igicuruzwa cya mbere.
-3. Mods &amp; plugins → Ipakiti yo kwinjiza / kuvugurura  ·  JAR / ZIP / MRPACK
+2. Shyiraho no gushyiraho verisiyo y'ibikoresho bya Minecraft, igicuruzwa n'igicuruzwa cya mbere. Gushyiraho seriveri → Server &amp; version → Save changes → Isesengura → Install / update
+3. Ikigo cy'ubugenzuzi cya Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Uburyo bw'ibikoresho bya seriveri bufatika burarengagizwa keretse niba hari uburyo bw'ibikoresho by'ibikoresho bya seriveri byihitirwamo. Modrinth inyandiko z'abakiliya gusa n'ibisobanuro by'abakiliya ntabwo byinjizwa.
 5. Jya usuzuma ibyavuye mu bushakashatsi bwakozwe, urebe uko metadata yagiye igaragara, urebe ibikubiye mu byo utabonye, n'ibikoresho byose bigomba kongerwaho, gusimbuzwa cyangwa gukurwaho. Wemeze gusa niba isoko n'impinduka ari ngombwa.
 6. Tangira gukora imikorere yawe ukimara kuyishyiraho, soma igikoresho cy'ubufasha maze ugerageze ko umuyoboro w'umukiriya uhuje n'ibyo wifuza.
@@ -12572,14 +12572,14 @@ Jya uhagarika seriveri mbere y'uko usubira mu bubiko. Ibi bihindura ibyo kwinjiz
 Ku ID igenzurwa n'umutangabuguzi, Remove Selected ikuraho iyo ID mu mikorere ya Synix yemewe; si gahunda yo gusubizaho ibyangombwa. Synix yandika ibyo ihindura, si ko buri nyandiko ihindura. Jya ukomeza kubika kopi z'ibikoresho by'ibikoresho bya mudaseri: gukuraho mod bishobora gutuma isi idashobora gukururwa cyangwa ukuraho ibikubiye muri mod.
 
 Ibara ry'ubusa risobanura ko nta bikoresho by'inyongera bishyigikiwe bihuye n'ahantu hashyizweho gushyiramo no gushakisha. Shyiraho uburyo bwo gushakisha, hanyuma usuzume imyirondoro, dosiye n'inkoranyambaga mbere yo gutekereza ko dosiye zose ziri kuri diski zashakishijwe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Fungura Add Server → Game Support Catalog kugira ngo urebe ibyo Synix azi ku mukino mbere yo gukora inyandiko. Iyo porogaramu ikoresha ibisobanuro byatanzwe n'ikigo cyashyizweho.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Fungura Add Server → Game Support Catalog kugira ngo urebe ibyo Synix azi ku mukino mbere yo gukora inyandiko. Iyo porogaramu ikoresha ibisobanuro byatanzwe n'ikigo cyashyizweho.
 
 1. Shaka izina ry'umukino.
 2. Koresha imiterere, amakuru y'umukinnyi, gukundana, guhuza cyangwa gupima kugira ngo ugabanya urutonde.
 3. Hitamo umukino maze ufungure ibivugwamo, cyangwa kanda incuro ebyiri ku murongo w'umukino.
 4. Soma imiterere yemewe, porogaramu ya seriveri, ibisabwa mbere y'igihe, n'amakuru yo kugenzura.
 
-Niba umukino utari utunguranye, jya usukura imashini. Minecraft's Java na Bedrock amahitamo ari igice cy'imikorere yo gushyiraho aho kuba imibare ibiri ya mod ihinduranya.
+Ibikoresho byo kuvugurura    •    Java / Bedrock → Urupapuro rw' ibaruramari rwa seriveri → Minecraft
 
 Soma ubuhanga bwawe witonze
 Umwirondoro ushobora gutanga igenamigambi riyoborwa, guhuza n'ubuyobozi, imiterere yo gutangiza, cyangwa gushyigikirwa ku giciro gito / cy'ibanze. Ikimenyetso cyerekana uko ishyirwaho rikora cyangwa Steam AppID iri ku rutonde; si ko buri mukino wose usohotse.
@@ -13011,17 +13011,17 @@ Jya urinda kopi y'umwimerere kugeza igihe uzaba wisuzumye seriveri yasubiwemo n'
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Imimerere</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Amashusho ashyirwaho hamwe ahuje n'ayo ajya muri Mods/UserCode. Gushyira hamwe na Eco version ya API no kubungabunga umutungo uherekeje usabwa.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Kuri ubu hari umukozi ukorera kuri seriveri</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Kwinjiza Seriveri iriho yandika ishyirwaho ryashigikiwe riri kuri diski. Ntabwo ari kongera gushyiraho kandi bitandukanye no kwinjiza pakiti yuzuye yo kwimura Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Kwinjiza Seriveri iriho yandika ishyirwaho ryashigikiwe riri kuri diski. Ntabwo ari kongera gushyiraho kandi bitandukanye no kwinjiza pakiti yuzuye yo kwimura Synix.
 
 Mbere y'uko ujya mu mahanga
 Kora kopi y'ibikoresho by'ububiko ku giti cyawe, hakubiyemo n'ibikoresho byose bisigaye hanze y'ifatabuleti yo gushyiramo. Uhagarike seriveri kandi uhagarike undi muyobozi cyangwa umuhanga mu gutegura igihe ushobora kuyitangira mugihe Synix irimo kuyigenzura.
 
 INKURU y'ishusho
-1. Hitamo Add Server → Import Server iriho.
+1. Minecraft → Import server    •    Ibindi — Hitamo Add Server → Import Server iriho.
 2. Hitamo dosiye yo gushyiramo seriveri, aho guhitamo inzira ngufi, dosiye ya ZIP cyangwa dosiye y'umukinnyi.
 3. Reka Synix ikore isuzuma, hanyuma yemeze umukino wagaragajwe, impapuro z'umwimerere, ibyangombwa byakozwe, n'imiterere.
 4. Shyiraho izina ry'uruhererekane kandi ushyireho indangagaciro zibuze.
-5. Kurangiza kwinjiza, gufungura Gushyiraho, no gusuzuma inzira zayo n'amavuko.
+5. Minecraft → Gushyiraho seriveri → World &amp; network (Ibibuga by'indege)    •    Ibindi — Kurangiza kwinjiza, gufungura Gushyiraho, no gusuzuma inzira zayo n'amavuko.
 6. Jya ukora imyiteguro, hanyuma ukore intangiriro imwe igenzurwa. Reba niba isi n'imiterere byateganijwe byari byuzuye.
 
 IBIHINGO by'ingenzi
@@ -13732,7 +13732,7 @@ SatisfactoryNi muzima API amahitamo ari mu Kigo cy'Igenzura kandi atandukanye no
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Jya ukoresha imyirondoro y'umushinga wa CurseForge utegetswe hamwe n'impamvu z'umukino -mods. Amapaki ya WindowsServer yateguwe n'uruhererekane rw'umutangabuguzi agomba guhura; kopi y'ikaramu ya .uplugin yonyine ntiyishyiraho mod igenzurwa n'umutangabuguzi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Mukomereze aho nyuma yo gusuzuma intambwe zisabwa zo gushyiraho.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>GUTEGURA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Hitamo Gushyiraho seriveri ikiriho, cyangwa ukoreshe idirishya ryo gushyiraho igihe urimo kuyishyiraho. Jya uhindura imirima ikoreshwa mu mukino wawe gusa.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Gushyiraho seriveri    •    Ibindi — Hitamo Gushyiraho seriveri ikiriho, cyangwa ukoreshe idirishya ryo gushyiraho igihe urimo kuyishyiraho. Jya uhindura imirima ikoreshwa mu mukino wawe gusa.
 
 INTEGO N'IBIKURU BYAGENZE
 Uburyo bwo gutangiza bushimangira imiterere rusange n'ubuyobozi bwatanzwe bwo gutangiza. Uburyo bwateye imbere bwerekana ibindi bikoresho by'ubugenzuzi by'ikoranabuhanga, harimo RCON ishyigikiwe n'amahitamo yo gutangiza ku giti cyabo. Guhindura imiterere ntabwo bihanagura ibiciro byabitswe. Amabwiriza ya Discord ashobora kuboneka muri buri buryo.

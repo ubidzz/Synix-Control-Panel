@@ -52,6 +52,7 @@
   <data name="ReadOnly" xml:space="preserve"><value>Browse installed files. Stop the server before installing or undoing changes.</value></data>
   <data name="Empty" xml:space="preserve"><value>No add-ons installed. Choose files, choose a folder or browse Modrinth to get started.</value></data>
   <data name="CreateTitle" xml:space="preserve"><value>Minecraft server</value></data>
+  <data name="DashboardButton" xml:space="preserve"><value>Minecraft</value></data>
   <data name="OpenPanel" xml:space="preserve"><value>Minecraft panel</value></data>
   <data name="ChooseTitle" xml:space="preserve"><value>Choose your server software</value></data>
   <data name="ChooseGuide" xml:space="preserve"><value>Next, select the Minecraft version and a compatible build for your server.</value></data>

@@ -11636,13 +11636,13 @@ ARK ekobanda kozwa mod oyo na {2} ntango okotinda serveur. Synix ekomi te to eko
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Ba téléchargements mpe progress</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ezali na rcon.password; Bedrock ezali na endpoint ya Java RCON te. UTF-8 configuration support ezali kolakisa te ndenge ya kosalela ba caractères ya client RCON nyonso. Tóluka koyeba soki nkolo-nsango ná client bazali banani.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Kobatela biloko nyonso oyo ezali na kati mpe filelist.xml esika moko mpe kopesa nzela na biloko oyo ezali na config ya serveur. Makomi oyo ebimaka na nzela ya bamaniskri oyo ebimisami, oyo eyokani na libongoli; kotala nzela oyo ezali kotambola.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Salelá litambwisi oyo mpo na kosala ordinatɛrɛ ya liboso. Synix etambwisaka yango na ordinatɛrɛ oyo, yango wana tiká ordinatɛrɛ ekɔta ntango bato bazali kobɛta. Esengeli te kokoma etinda ya kobimisama mpo na kobongisa yango.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Salelá litambwisi oyo mpo na kosala ordinatɛrɛ ya liboso. Synix etambwisaka yango na ordinatɛrɛ oyo, yango wana tiká ordinatɛrɛ ekɔta ntango bato bazali kobɛta. Esengeli te kokoma etinda ya kobimisama mpo na kobongisa yango.
 
-1. Fungolá Synix mpe tiká ete SteamCMD esuka na kotalela makambo.
-2. Poná Kobakisa Server, mpe na nsima obimisa server ya sika. Soki ba fichiers ya serveur ezali, poná Import Existing Server.
-3. Na ordinatɛrɛ Général, tyá nkombo moko ya ordinatɛrɛ mpe poná lisano. Soki likoki ezali, poná nimero ya lisano yango, babongoli yango to batye yango na ordinatɛrɛ.
+1. Synix → Tablo ya kosalela → Minecraft    •    Mikolo mosusu — Fungolá Synix mpe tiká ete SteamCMD esuka na kotalela makambo.
+2. Minecraft → New server / Import server    •    Mikolo mosusu — Poná Kobakisa Server, mpe na nsima obimisa server ya sika. Soki ba fichiers ya serveur ezali, poná Import Existing Server.
+3. Minecraft → Server &amp; version (Kombo ya serveur, Kotya folda)    •    Mikolo mosusu — Na ordinatɛrɛ Général, tyá nkombo moko ya ordinatɛrɛ mpe poná lisano. Soki likoki ezali, poná nimero ya lisano yango, babongoli yango to batye yango na ordinatɛrɛ.
 4. Kobá kosalela batoli oyo bapesi yo, soki olingi te ete esalema bongo. Talelá nkasa oyo ezali na likoki ya kotya yango mpe luká nsango ya sikisiki oyo esɛngami na nse.
-5. Poná kobomba Server. Yango ezali kobakisa elembo na tableau; yango elingi koloba te ete lisano esili kotyama.
+5. Minecraft → Review → Install server    •    Mikolo mosusu — Poná kobomba Server. Yango ezali kobakisa elembo na tableau; yango elingi koloba te ete lisano esili kotyama.
 6. Poná esika yango mpe poná Kobanda. Tiká ete kokoma mpe komibongisa mpo na kobanda mbala ya liboso esuka, na kolanda malako nyonso oyo Synix elakisi.
 7. Kokokisa makambo nyonso oyo lisano yango ezali na yango, na ndakisa boyokani, kokɔta na compte, to kosala session na kati ya manager ya serveur ya lisano.
 8. Zwá lokasa oyo na ordinatɛrɛ to na aparɛyi mosusu ya ndako na yo. Soki esalemi bongo, salá backup liboso ya kobakisa ba modus to kosala bambongwana minene.
@@ -11859,19 +11859,19 @@ Kofungola fenetre moko ya koyeba makambo mingi to ya kotala biloko oyo ezali na 
 2. Bongisá script ya ba paramètres ya serveur mpo na kolimbola ba liste, ba tickers, mpe ba mots de passe.
 
 3. Mikanda ya Leta: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Poná libongoli ya Minecraft liboso ya kopona ba modus to ba paramètres ya connexion. Java mpe Bedrock ezali ba serveur ya ndenge na ndenge; Bedrock ezali loader ya Java te.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tablo ya kosalela → Minecraft → Import server → Lokasa ya ba serveur (Java → Start.bat, Bedrock → bedrock_server.exe). Poná libongoli ya Minecraft liboso ya kopona ba modus to ba paramètres ya connexion. Java mpe Bedrock ezali ba serveur ya ndenge na ndenge; Bedrock ezali loader ya Java te.
 
 TALÁ MOSALA
-1. Kobongisa entrée Minecraft mpe pona Java to Bedrock.
-2. Mpo na Java, poná version ya Minecraft, loader, mpe version ya loader oyo eyokani oyo baponi.
-3. Talelá mokili, ndenge ya kobɛta, ndelo ya babɛti, bɔɔngɔ, bisika ya kokɔtisa mpe bisika oyo batyá mpo na kobatela yango.
-4. Kobomba mpe kobanda na Synix.
-5. Liboso ya kondima yango, tángá makambo nyonso oyo endimami to salá yango mbala moko.
-6. Tyá motema tii ntango mokili ekosilisa kotya yango, mpe na nsima, tyá yango na molɔngɔ́ ya mikanda oyo eyokani na molɔngɔ́ ya biloko.
+1. New server → Java / Bedrock
+2. Server &amp; version → Kombo ya serveur, Kotya folda. Mpo na Java, poná version ya Minecraft, loader, mpe version ya loader oyo eyokani oyo baponi.
+3. World &amp; network → Karte / mokili, Mboto ya mokili, Ndenge ya kobɛta, Babɛti ya max, Masuwa (Java → Server RAM (GB), Query, RCON)
+4. Kosala yango te — Automation (Kobomba biloko, Kobanda lisusu) · Discord
+5. Review → Install server. Liboso ya kondima yango, tángá makambo nyonso oyo endimami to salá yango mbala moko.
+6. Kobanda. Tyá motema tii ntango mokili ekosilisa kotya yango, mpe na nsima, tyá yango na molɔngɔ́ ya mikanda oyo eyokani na molɔngɔ́ ya biloko.
 7. Zwá lokasa ya ebandeli liboso okɔtisa ba mod.
 
 Java mpe BEDROCK
-Java ezali Vanille, Fabric / Quilt, Forge, NeoForge, Paper, mpe Purpur. Salelá libongoli mpe bongisá ba sélecteurs; Paper mpe Purpur basalelaka ba plugins, nzokande Fabric / Quilt, Forge, mpe NeoForge basalelaka ba mods na bango oyo ekokani. Synix ezwaka ngonga ya kobima oyo baponi na site officiel na yango.
+Java → Server &amp; version → Libongoli ya lisano + Motongi ya biloko. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ba plugins. Talá metadata ya JAR mpe makambo oyo ekangami na yango, salelá ba add-ons moko na moko to talá kompanyi mobimba ya serveur. Salelá libongoli ya lisano yango mpenza mpe bongisa masini ya kokɔtisa biloko. Ba contrôles de compatibilité ezali ya malamu mpe emonisaka te ete code yango ezali malamu to ete mod nyonso ekosala.
 
 Bedrock esaleli package ya Bedrock ya Serveur dédié mpe esaleli Java te.
 
@@ -11881,14 +11881,14 @@ Poná masini ya kotya biloko oyo modɛlɛ na yo esɛngi. Ekokani na Minecraft ve
 Fabric / Quilt, Forge, NeoForge, mpe ba plugin-server ezali na esika te. Kobongisa folda ya mods to plugins ekotya te loader to framework ya serveur oyo esengeli. Browse Catalog ezali te modpack to installation ya dépendance.
 
 MOKOKI
-Configure etambwisaka server.properties mpe ba paramètres oyo etali édition. Java ezali mpe na mode Spectateur. Ba valeur ya tekiniki mpe ba commandes ezali kaka ndenge Minecraft azali kozela.
+Komibongisa ya serveur → Ebimeli (Java / Bedrock). Java ezali mpe na mode Spectateur. Ba valeur ya tekiniki mpe ba commandes ezali kaka ndenge Minecraft azali kozela.
 
-Na Options Server, fungolá Minecraft Control Center. Lokasa na yango ya ba paramètres ezali na liste ya ba fichiers de configuration oyo ekoki kobongisama. Kobongisa Fichier ezali kobongisa makomi; Editeur structuré ezali éditeur oyo ayebi formats. Bango nyonso mibale babatelaka mbongwana oyo esalemi na boumeli ya ntango oyo batɛlɛmi te. Ba valeur ya server.properties oyo eyebani lokola ba ports, limite ya joueur, monde, seed, mode, mpe command-channel ya ba paramètres eza mpe ko update entry ya Synix oyo ebombami. Kombo oyo etyamá na piblisite/MOTD ekeseni na kombo ya esika oyo etyamá. Bainstream ya mod oyo eyebani te etikalaka na ba fichiers na bango moko.
+Tyá yango → Ba paramètres mpe ba fichiers → Bongisá fichier oyo oponi / Mokomi ya makambo. Salelá server.properties mpe ba fichiers ya configuration ya mod/plugin. Vérités utilisées par Synix sont synchronisées quand server.properties est enregistré. Kombo oyo esakolami / MOTD ekeseni na kombo ya mboka ya mokanda oyo. Kofandisa lisusu makambo ya libándá oyo ebongisami mpo na kobongisa yango ntango etɛlɛmaki.
 
 Synix atángaka lisusu ba paramètres wana liboso ya kobongisa entrée to kobanda yango, mpe ntango bazali kosalela Refresh ntango batiki yango. Soki libongoli moko ya libándá ezali na ntina te to ekokani te na likambo mosusu, bosembola likambo oyo ebengami bongo na esika ya kobanda mbala na mbala serveur. Mokomi aboyi kokoma lisusu dossier oyo ebongwani banda efungwamaki; efungola yango mpo na kotya biloko ya sika.
 
 KOBONGOLA ngonga ya mosala ya bakompanyi
-Kobatela ba sauvegarde ya serveur mobimba liboso ya kobongola ba version to ba loader. Poná ngonga ya sika ya kokima na Configuration, batela entrée oyo otángaki, na nsima poná Apply Runtime na Minecraft Control Center. Synix ebongisaka ngonga ya kokoma ya Leta na bokeseni, ebatelaka server.properties mpe bakartye ya mokili, mpe ebombaka ba fichiers ya kokoma oyo bazongisami. Ebandaka kosalela serveur yango te. Kobanda epekisami wana ngonga ya kokoma mpe profile oyo oponi ezali koyokana te.
+Kobatela ba sauvegarde ya serveur mobimba liboso ya kobongola ba version to ba loader. Komibongisa ya serveur → Server &amp; version → Save changes → Lisolo ya liboso → Install / update. Synix ebongisaka ngonga ya kokoma ya Leta na bokeseni, ebatelaka server.properties mpe bakartye ya mokili, mpe ebombaka ba fichiers ya kokoma oyo bazongisami. Ebandaka kosalela serveur yango te. Kobanda epekisami wana ngonga ya kokoma mpe profile oyo oponi ezali koyokana te.
 
 Kozongisama ya fichier ezongisaka te mbongwana oyo esalemi na mokili nsima ya kobanda kosalela. Kokanisa te ete mokili oyo efungwami na Minecraft ya sika to ba modus ndenge na ndenge ekoki kotyama malamu na ntango ya kosala ya kala; Na esika yango, zwá biloko nyonso oyo ekokani na yango.
 
@@ -12106,10 +12106,10 @@ Soki likambo yango ezali kokoba, kobá kokoma makambo oyo esalemaki, libunga ya 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Seva oyo etyami mpo na bato nyonso esali GameUserSettings.ini. Synix ebatelaka fichier yango mpe ebatelaka ba paramètres ya serveur oyo epesami na nzela ya ba options ya lancement.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Esengeli kozala na Metamod:Source mpe SourceMod oyo ebongi mpo na version ya serveur oyo. Ba plugins .smx oyo esalemi ekomi na fortressforever/addons/sourcemod/plugins; Ba traductions, ba gamedata mpe ba extensions oyo ezali na bango elongo ebatelaka ba dossier na yango.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Baekzamɛ ya boyokani mpe motángo ya babɛti</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>KONDIMA to KOZongisa MODPACK ya serveur
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>KONDIMA to KOZongisa MODPACK ya serveur
 1. Salá backup ya kompanyi mobimba mpe kangá yango. Salelá Synix na ndingisa ya Windows.
-2. Bongisá mpe tyelá liboso libongoli ya Minecraft, loader, mpe loader.
-3. Mods &amp; plugins → Pakiti ya import / update  ·  JAR / ZIP / MRPACK
+2. Bongisá mpe tyelá liboso libongoli ya Minecraft, loader, mpe loader. Komibongisa ya serveur → Server &amp; version → Save changes → Lisolo ya liboso → Install / update
+3. Minecraft Centre ya contrôle → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Babwakaka ba modus optionnels ya serveur soki baponi te ba modus optionnels ya serveur inclure. Ba entrées Modrinth ya ba client kaka mpe ba overrides ya ba client ezali te na import.
 5. Talelá makambo nyonso oyo ezali na kati, ata mpe bafiliale nyonso oyo esengeli kobakisama to kolongola. Talelá yango kaka soki esika yango euti mpe soki mbongwana ezali na ntina.
 6. Kobá kosala yango na mabɔkɔ nsima ya kotya yango, tángá console mpe meká koyeba soki ezali na boyokani.
@@ -12572,14 +12572,14 @@ Tɛlɛmá liboso ya kokɔtisa biloko yango. Yango ebongolaka import mobimba oyo 
 Mpo na ID oyo bapesi yango, Remove Selected elongolaka ID yango na configuration ya Synix oyo endimami; Ezali te lolenge moko ya kozongisa biloko na mboka. Synix ekómaka na makambo oyo ebongolaka, kasi na makambo nyonso te. Kobatela ba sauvegardes ya serveur mobimba: kolongola mod ekoki kosala ete mokili moko ekoka kotyama te to kolongola biloko oyo mod yango ezali na yango.
 
 Tablo ya mpamba elimboli ete biteni mosusu ya lisungi ekokani te na esika ya kotya mpe koluka oyo oponi. Longolá koluka mpe talá profil, folda, mpe framework liboso ya kokanisa ete ba fichiers nyonso oyo ezali na disque balukaki yango.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Fungola Add Server → Game Support Catalogue mpo na kotala soki Synix ayebi nini na ntina na lisano liboso ya kosala entrée. Kati na mokanda yango, totángi ndimbola oyo ezali na kati ya programɛ oyo otye.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Fungola Add Server → Game Support Catalogue mpo na kotala soki Synix ayebi nini na ntina na lisano liboso ya kosala entrée. Kati na mokanda yango, totángi ndimbola oyo ezali na kati ya programɛ oyo otye.
 
 1. Luká nkombo ya lisano yango.
 2. Salelá bafiltre ya config, player-data, crossplay, compatibilité to verification mpo na kokitisa liste.
 3. Poná lisano yango mpe fungolá makambo na yango, to finá na molɔngɔ na yango mbala mibale.
 4. Tángá ndenge ya kotya yango, programɛ ya kosalela yango, makambo oyo esɛngami mpe bososoli.
 
-Soki lisano ezali te na mbalakaka, longolá filtre yango. MinecraftEzali Java mpe Bedrock Na esika ya kosalela ba modele mibale oyo ekoki kobongwana, ezali na makambo mosusu oyo ekoki kosalisa mpo na kobongisa yango.
+Bafiltre oyo ezali polele    •    Java / Bedrock → Tablo ya kosalela → Minecraft
 
 Tángá makoki na yo malamumalamu
 Profil ekoki kopesa bokokani ya kotambwisa, kokoma na nzela ya litambwisi, kobongisa ndenge ya kobanda, to kopesa lisungi ya moke to ya ntina. Steam AppID oyo ezali na liste ya bato oyo bakoki kosala yango to elobeli ndenge oyo ba installations esalaka; yango endimaka te ndenge ya kobimisa masano nyonso.
@@ -13011,17 +13011,17 @@ Kobatela ba sauvegarde ya ebandeli tii okosilisa komeka serveur oyo ezongisami m
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Makambo oyo ekoki kosalema</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods oyo ebongisami ekokani na Mods/UserCode. Kolekisa Eco na version ya API mpe kobatela biloko oyo esɛngami.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Mosala ya serveur ezali kosalema</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Kotinda Serveur oyo ezali kokoma ekomi na ba installations oyo ezali na disque. Ezali te kotya yango lisusu mpe ekeseni na kokɔtisa package mobimba ya Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Kotinda Serveur oyo ezali kokoma ekomi na ba installations oyo ezali na disque. Ezali te kotya yango lisusu mpe ekeseni na kokɔtisa package mobimba ya Synix.
 
 NTANGO okɔtisa biloko na mokili
 Salá bakopi mosusu, ata mpe oyo ezali na libándá ya dossier ya kotya yango. Tyá ordinatɛrɛ mpe longolá motambwisi to programɛ mosusu oyo akoki kobanda yango ntango Synix azali kotambwisa yango.
 
 TOLÁ KOKANDA
-1. Poná kobakisa serveur → kokɔtisa serveur oyo ezali.
+1. Minecraft → Import server    •    Mikolo mosusu — Poná kobakisa serveur → kokɔtisa serveur oyo ezali.
 2. Poná dossier ya installation ya serveur, kasi nzela ya mokuse te, fichier ZIP to dossier client ya jeu.
 3. Tiká Synix atala yango, mpe na nsima ndimá lisano oyo bamoni, édition, executable, mpe ba paramètres.
 4. Pesá elembo yango nkombo oyo ekokani na mosusu te mpe tyá makambo nyonso oyo ebungaki.
-5. Silisá kokɔtisa, fungolá Configure, mpe talá banzela mpe baporte na yango.
+5. Minecraft → Komibongisa ya serveur → World &amp; network (Masuwa)    •    Mikolo mosusu — Silisá kokɔtisa, fungolá Configure, mpe talá banzela mpe baporte na yango.
 6. Kobá komibongisa, mpe na nsima, salá ndenge moko. Talelá ete mokili oyo olingi mpe lolenge na yango ya kotambwisa makambo etyami.
 
 MAKAMBO oyo ebongwani
@@ -13732,7 +13732,7 @@ SatisfactoryEzali na bomoi API Ba options yango ezali na Control Center mpe ekes
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Salelá ba ID ya projet CurseForge oyo batindi na nzela ya argument -mods. Ba paquets ya WindowsServer oyo babombi esengeli koyokana na nkombo ya mosungi; kokoma kaka folda ya .uplugin ekomonisa te mod oyo bapesi yango.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Kobá kaka nsima ya kotalela makambo oyo esengeli mpo na kotya yango.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>ETEYELI</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Poná Configurer pour un serveur existant, to salelá fenetre ya ba paramètres ntango ozali kosala yango. Kobongola kaka bisika oyo etali lisano na yo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Komibongisa ya serveur    •    Mikolo mosusu — Poná Configurer pour un serveur existant, to salelá fenetre ya ba paramètres ntango ozali kosala yango. Kobongola kaka bisika oyo etali lisano na yo.
 
 MAKAMBO ya ebandeli mpe ya liboso
 Mpo na kobanda, esengeli kotya likebi mingi na ba paramètres ya ordinatɛrɛ mpe na commandement ya lancement. Na ndenge ya liboso, ezali na malako mosusu ya tekiniki, na ndakisa RCON oyo endimami mpe makambo mosusu ya kobimisama. Kobongola ndenge ya kosala ekolongola te makambo oyo ebombami. Ba notifications ya Discord ezali na lolenge nyonso mibale.

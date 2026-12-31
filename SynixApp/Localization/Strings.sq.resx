@@ -11636,13 +11636,13 @@ ARK do ta shkarkojë këtë mod nga {2} kur të filloni serverin. Synix nuk kopj
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Shkarkime dhe përparim</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ka rcon.password; Bedrock nuk ka endpoint të integruar Java RCON. Mbështetja e konfigurimit të UTF-8 nuk përcakton trajtimin e karakterit të çdo klienti RCON. Verifikoni serverin e saktë dhe klientin së bashku.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Mbani çdo paketë përmbajtje dhe filelist.xml së bashku dhe aktivizoni paketat në konfigurimin e serverit. Detajet e publikuara të udhëzuesve në varësi të versionit; verifikojnë rrugët aktuale.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Përdorni këtë udhëzues për të krijuar serverin tuaj të parë. Synix e drejton atë në këtë kompjuter, kështu që lini kompjuterin të hapur ndërsa njerëzit janë duke luajtur. Nuk keni nevojë të shkruani një urdhër nisjeje për një konfigurim normal të mbështetur.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Përdorni këtë udhëzues për të krijuar serverin tuaj të parë. Synix e drejton atë në këtë kompjuter, kështu që lini kompjuterin të hapur ndërsa njerëzit janë duke luajtur. Nuk keni nevojë të shkruani një urdhër nisjeje për një konfigurim normal të mbështetur.
 
-1. Hapni Synix dhe le të përfundojë verifikimi i varësisë së SteamCMD.
-2. Zgjidhni Add Server, pastaj krijoni një server të ri. Nëse dosjet e serverit ekzistojnë tashmë, zgjidhni Import Server ekzistues në vend të kësaj.
-3. Në gjeneral, futni një emër unik të serverit dhe zgjidhni lojën. Zgjidhni edicionin, versionin e lojës ose ngarkesën nëse ato opsione shfaqen.
+1. Synix → Dashboard i serverit → Minecraft    •    Të tjera — Hapni Synix dhe le të përfundojë verifikimi i varësisë së SteamCMD.
+2. Minecraft → New server / Import server    •    Të tjera — Zgjidhni Add Server, pastaj krijoni një server të ri. Nëse dosjet e serverit ekzistojnë tashmë, zgjidhni Import Server ekzistues në vend të kësaj.
+3. Minecraft → Server &amp; version (Emri i serverit, Install folder)    •    Të tjera — Në gjeneral, futni një emër unik të serverit dhe zgjidhni lojën. Zgjidhni edicionin, versionin e lojës ose ngarkesën nëse ato opsione shfaqen.
 4. Mbani vlerat e propozuara, përveç nëse keni nevojë për diçka tjetër. Shikoni faqet e aktivizuara të konfigurimit dhe zgjidhni mesazhin e saktë të përcaktimit të kërkuar në fund.
-5. Zgjidhni Save Server. Kjo shton një shënim në dashboard; Kjo nuk do të thotë që loja ka përfunduar instalimin.
+5. Minecraft → Review → Install server    •    Të tjera — Zgjidhni Save Server. Kjo shton një shënim në dashboard; Kjo nuk do të thotë që loja ka përfunduar instalimin.
 6. Zgjidhni atë hyrje dhe zgjidhni Start. Lejoni që shkarkimi dhe përgatitja e fillimit të parë të përfundojë, duke ndjekur çdo këshillë që Synix tregon.
 7. Përfundoni çdo konfigurim të pronar nga loja, siç është një marrëveshje, regjistrimi i llogarisë ose krijimi i një sesioni në menaxherin e serverit të saj në lojë.
 8. Bashkohu nga ky kompjuter ose një pajisje tjetër në rrjetin tuaj të shtëpisë. Pasi të funksionojë, krijoni një kopje rezervë para se të shtoni modifikime ose të bëni ndryshime të mëdha.
@@ -11859,19 +11859,19 @@ Mbyllimi i një dritare të detajeve ose monitorimit të burimeve nuk e ndalon l
 2. Editojeni skriptimin e cilësimeve të serverit për të përcaktuar listat e zgjedhjes së hartave, tickers dhe fjalëkalimet.
 
 3. Dokumentacioni zyrtar: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard i serverit → Minecraft → Import server → Dosja e serverit (Java → Start.bat, Bedrock → bedrock_server.exe). Zgjidhni edicionin Minecraft para se të zgjidhni modet ose cilësimet e lidhjes. Java dhe Bedrock janë lloje të veçanta të serverëve; Bedrock nuk është një ngarkues Java.
 
 Zgjidhni serverin
-1. Krijoni një hyrje Minecraft dhe zgjidhni Java ose Bedrock.
-2. Për Java, zgjidhni versionin Minecraft, ngarkuesin dhe versionin e ngarkuesit të pajtueshëm të ofruar nga selektorët.
-3. Shikoni botën, mënyrën e lojës, limitin e lojtarit, kujtesën, portet dhe fushat e sigurisë të aktivizuara.
-4. Save dhe Start përmes Synix.
-5. Lexo çdo marrëveshje ose filloni menjëherë para se ta pranoni atë.
-6. Prisni që bota të përfundojë ngarkesën, pastaj bashkohuni me edicionin dhe versionin e përshtatshëm të klientit.
+1. New server → Java / Bedrock
+2. Server &amp; version → Emri i serverit, Install folder. Për Java, zgjidhni versionin Minecraft, ngarkuesin dhe versionin e ngarkuesit të pajtueshëm të ofruar nga selektorët.
+3. World &amp; network → Harta / botë, Farë botërore, Modeli i lojës, Lojtarët Max, Portet (Java → RAM (GB), Query, RCON)
+4. Opsional — Automation (Backups, Rikthimi) · Discord
+5. Review → Install server. Lexo çdo marrëveshje ose filloni menjëherë para se ta pranoni atë.
+6. Filloni. Prisni që bota të përfundojë ngarkesën, pastaj bashkohuni me edicionin dhe versionin e përshtatshëm të klientit.
 7. Mbështetni botën e punës para se të shtoni modet.
 
 Java dhe BEDROCK
-Zgjedhjet Java përfshijnë Vanilla, Fabric / Quilt, Forge, NeoForge, Paper dhe Purpur ku janë të disponueshme ndërtimet. Përdorni versionin dhe ndërtoni selektorë; Paper dhe Purpur përdorin shtojca, ndërsa Fabric / Quilt, Forge dhe NeoForge përdorin modet e tyre të përshtatshme. Synix shkarkon kohën e zgjedhur të drejtimit nga ofruesi i tij zyrtar.
+Java → Server &amp; version → Versioni i lojës + Ngarkesa. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Kontrolloni metadata dhe varësitë e JAR, menaxhoni shtojca individuale ose rishikoni një paketë të plotë server. Përdorni versionin e saktë të lojës dhe ndërtimin e ngarkës. Kontrollet e pajtueshmërisë janë këshilluese dhe nuk dëshmojnë se kodi është i sigurt ose se çdo mod do të funksionojë.
 
 Bedrock përdor paketën zyrtare Bedrock Server i dedikuar dhe nuk përdor Java.
 
@@ -11881,14 +11881,14 @@ Zgjidhni ngarkuesin e kërkuar nga modet tuaja. Bashko versionin Minecraft, ngar
 Paketat Fabric / Quilt, Forge, NeoForge dhe plugin-server nuk janë të ndërrueshme. Krijimi i një dosje modesh ose shtojcave nuk instalon karkuesin e kërkuar ose strukturën e serverit. Browse Catalog nuk është instalimi automatik i modpack ose të varësisë.
 
 Konfigurimi
-Konfiguroni menaxhon server.properties dhe cilësimet specifike të edicionit. Java gjithashtu ofron mode spektator. Vlerat teknike dhe urdhrat mbajnë formën që Minecraft pret.
+Konfigurimi i serverit → Edita (Java / Bedrock). Java gjithashtu ofron mode spektator. Vlerat teknike dhe urdhrat mbajnë formën që Minecraft pret.
 
-Nga Opsionet e Serverit, hapni Qendrën e Kontrollit Minecraft. Faqja e tij të Përgjedhjeve përmban skedarët e konfigurimit të redaktueshëm të serverit. Edit File siguron editing tekst; Editori i strukturuar siguron redaktorin ekzistues të njohur me format. Të dy ruajnë ndryshime ndërsa serveri është i ndaluar. Vlerat e njohura të server.properties si portet, kufiri i lojtarit, bota, farja, mënyra dhe cilësimet e kanalit të komandës gjithashtu përditësojnë hyrjen e ruajtur të Synix. Emri i reklamuar/MOTD është i ndarë nga emri i hyrjes lokale. Konfigurimet e modit të panjohur mbeten në skedarët e tyre.
+Ndalo. → Vendosjet &amp; skedarët → Edit file të zgjedhur / Editori i strukturuar. Edit server.properties dhe mod / plugin konfigurimi skedarë. Vlerat e përdorura nga Synix sinkronizohen kur server.properties ruhet. Emri i reklamuar / MOTD është i ndarë nga emri lokal i kësaj shënimi. Refresh rishkaron ndryshimet e konfigurimit të jashtëm ndërsa ndalet.
 
 Synix i lexon përsëri këto cilësime para se të editojë hyrjen ose të fillojë atë, dhe kur Refresh përdoret ndërsa ndalet. Nëse një redaksion i jashtëm është i pavlefshëm ose konflikton me një hyrje tjetër, korrigjoni problemin e emëruar në vend që të filloni vazhdimisht serverin. Një redaktor refuzon të rishkruajë një skedar të ndryshuar që kur u hap; e rihap për të ngarkuar përmbajtjen e re.
 
 Ndryshimi i kohëzgjatjes së serverit
-Mbajeni një rezervë të plotë të serverit para se të ndryshoni versionet ose ngarkuesit. Zgjidhni kohën e re të drejtimit në Settup, ruajeni hyrjen e rishikuar, pastaj zgjidhni Aplikoni kohën e drejtimit në Qendrën e Kontrollit Minecraft. Synix përgatit kohën zyrtare të drejtimit posaçërisht, ruhet server.properties dhe dosjet e botës dhe regjistron skedarët e zëvendësuar të kohës së drejtimit. Nuk fillon automatikisht serverin. Fillimi është i bllokuar ndërsa një kohë e regjistruar e drejtimit dhe profili i zgjedhur nuk pajtohen.
+Mbajeni një rezervë të plotë të serverit para se të ndryshoni versionet ose ngarkuesit. Konfigurimi i serverit → Server &amp; version → Save changes → Përshkrim i përgjithshëm → Install / update. Synix përgatit kohën zyrtare të drejtimit posaçërisht, ruhet server.properties dhe dosjet e botës dhe regjistron skedarët e zëvendësuar të kohës së drejtimit. Nuk fillon automatikisht serverin. Fillimi është i bllokuar ndërsa një kohë e regjistruar e drejtimit dhe profili i zgjedhur nuk pajtohen.
 
 Një rikthim i skedarëve nuk e anulon ndryshimet e botës që janë bërë pasi serveri është nisur. Asnjëherë mos mendo se një botë e hapur me Minecraft më të re ose modet e ndryshme mund të ngarkohen në mënyrë të sigurt nga një kohë e vjetër e drejtimit; Rritni mbështetjen e plotë në vend të kësaj.
 
@@ -12106,10 +12106,10 @@ Nëse problemi persiston, regjistrojeni veprimin, gabimin e saktë dhe një frag
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveri i dedikuar krijon GameUserSettings.ini. Synix ruajt atë skedar të gjeneruar dhe menaxhon cilësimet e serverit të ofruara përmes opsioneve të nisjes.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kërkon një ndërtim të pajtueshëm Metamod:Source dhe SourceMod për këtë version server. Plugins .smx të kompiliuar shkojnë në fortressforever/addons/sourcemod/plugins; Përkthimet e shoqëruara, të dhënat e lojërave dhe zgjatjet mbajnë dosjet e tyre të dokumentuara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Testet e lidhjes dhe numrat e lojtarëve</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instalo ose përditëso një server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Instalo ose përditëso një server MODPACK
 1. Bëj një backup të plotë të serverit dhe ndalo serverin. Përdor Synix me të drejta normale Windows.
-2. Përcakto dhe apliko versionin e saktë Minecraft të paketës, ngarkuesin dhe ndërtimin e ngarkuesit së pari.
-3. Mods &amp; Plugins → Paketa e importit / përditësimit  ·  JAR / ZIP / MRPACK
+2. Përcakto dhe apliko versionin e saktë Minecraft të paketës, ngarkuesin dhe ndërtimin e ngarkuesit së pari. Konfigurimi i serverit → Server &amp; version → Save changes → Përshkrim i përgjithshëm → Install / update
+3. Qendra e Kontrollit Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mods opsionale të serverit hiqen përveç nëse është zgjedhur Përfshi mods opsionale të serverit. Entratët Modrinth vetëm për klientë dhe mbishkrimet e klientëve nuk importohen.
 5. Shiko rezultatin e skanimit, kontrollet e metadatës, përmbajtjen e zhvendosur dhe çdo file që duhet shtuar, zëvendësuar apo hequr. Konfirmo vetëm nëse burimi dhe ndryshimet janë të përshtatshme.
 6. Fillo manualisht pas instalimit, lexo konsolën dhe provo një lidhje të përshtatshme klient.
@@ -12572,14 +12572,14 @@ Ndaloni serverin para se të riktheni importin. Kjo i kthyen të gjithë importi
 Për një ID të menaxhuar nga ofruesi, Remove Selected heq atë ID nga konfigurimi i mbështetur i Synix; Nuk është një paketë e kthimit në vend. Synix regjistron ndryshime që ia bën, jo çdo redaktim manual. Mbani kopje rezervë të pavarura të plotë serverit: heqja e një mod mund ta bëjë një botë të pakëndshme ose të largojë përmbajtjen e pronësisë së modit.
 
 Një tabelë e zbrazët do të thotë se asnjë shtesë e mbështetur nuk përputhet me zonën e zgjedhur të instalimit dhe kërkimit. Zgjidhni Kërkimin dhe kontrolloni profilin, dosjen dhe kuadrin para se të supozoni se të gjitha skedarët në disk janë kërkuar.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Hapni Add Server → Katalog të mbështetjes së lojës për të kontrolluar atë që Synix e di për një lojë para se të krijoni një shënim. Katalogu përdor definicionet e përfshira me aplikacionin tuaj të instaluar.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Hapni Add Server → Katalog të mbështetjes së lojës për të kontrolluar atë që Synix e di për një lojë para se të krijoni një shënim. Katalogu përdor definicionet e përfshira me aplikacionin tuaj të instaluar.
 
 1. Kërko emrin e lojës.
 2. Përdorni konfigurimin, të dhënat e lojtarit, shkronjen, përputhshmërinë ose filtrat e verifikimit për të ngushtuar listën.
 3. Zgjidhni lojën dhe hapni detajet e saj, ose klikoni dy herë në rreshtin e saj.
 4. Lexoni konfigurimin e mbështetur, programin e serverit, kërkesën e parë dhe informacionin e verifikimit.
 
-Shkarko filtrat nëse loja është e papritur e mungon. Zgjedhjet Minecraft Java dhe Bedrock janë pjesë e rrjedhës së punës së konfigurimit, në vend të dy sistemeve të ndërrueshme mod.
+Filtrat e qarta    •    Java / Bedrock → Dashboard i serverit → Minecraft
 
 Lexoni me kujdes aftësitë
 Një profil mund të ofrojë konfigurim të menaxhuar, konfigurim të udhëhequr, cilësimet e nisjes ose mbështetje të kufizuar/bazike. Një listë e ekzekutueshme ose Steam AppID përshkruan mënyrën se si funksionon instalimi; nuk vërteton çdo lëshim të lojës.
@@ -13011,17 +13011,17 @@ Mbani rezervën origjinale derisa të keni testuar serverin e rivendosur dhe nj�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skenari</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Modet e përpunuara të përpunuara shkojnë në Mods / UserCode. Përgatitja e Eco me versionin API dhe ruajtja e të ardhurave të nevojshme shoqëruese.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Një operacion i serverit është aktualisht në vazhdim</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Server ekzistues regjistron një instalim të mbështetur që tashmë është në disk. Kjo nuk është një ri-instalacion dhe është e ndryshme nga importimi i një paketë të plotë të transferimit Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Server ekzistues regjistron një instalim të mbështetur që tashmë është në disk. Kjo nuk është një ri-instalacion dhe është e ndryshme nga importimi i një paketë të plotë të transferimit Synix.
 
 Para se të importoni
 Bëni një kopje rezervë të veçantë, duke përfshirë çdo ruajtje jashtë dosjes së instalimit. Ndaloni serverin dhe mungoni një menaxher tjetër ose planifikues që mund ta nisë atë ndërsa Synix po e menaxhon atë.
 
 Regjistroni instalimin
-1. Zgjidhni shtesë Server → Import Server ekzistues.
+1. Minecraft → Import server    •    Të tjera — Zgjidhni shtesë Server → Import Server ekzistues.
 2. Zgjidhni dosjes aktuale të instalimit të serverit, jo një shkurtër, skedar ZIP ose dosje të klientit të lojës.
 3. Le Synix ta inspektojë atë, pastaj konfirmojnë lojën e zbuluar, edicionin, të ekzekutueshme, dhe cilësimet.
 4. Vendosni një emër unik dhe plotësoni çdo vlerë të mungon.
-5. Përfundoni importin, hapni Konfigurimin dhe rishikojeni rrugët dhe portet e tij.
+5. Minecraft → Konfigurimi i serverit → World &amp; network (Portet)    •    Të tjera — Përfundoni importin, hapni Konfigurimin dhe rishikojeni rrugët dhe portet e tij.
 6. Zgjidhni gatishmërinë, pastaj bëni një fillim të kontrolluar. Kontrollo nëse bota dhe konfigurimi i planifikuar janë ngarkuar.
 
 Çka ndryshon importin
@@ -13732,7 +13732,7 @@ Opsionet Satisfactory live API i përkasin Qendrës së Kontrollit dhe janë të
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Përdorni ID-të të porositur të projektit CurseForge me argumentin -mods të lojës. Paketat e gatshme të WindowsServer-it dhe identitetin e ofruesit duhet të bashkohen; kopjimi i një dosje .uplugin vetëm nuk regjistron një mod të menaxhuar nga ofruesi.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Vazhdoni vetëm pasi të keni rishikuar hapat e nevojshme të konfigurimit.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Gati</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Zgjidhni Konfigurimin për një server ekzistues ose përdorni dritarën e konfigurimit kur krijoni një. Ndryshoni vetëm fushat që zbatohen për lojën tuaj.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Konfigurimi i serverit    •    Të tjera — Zgjidhni Konfigurimin për një server ekzistues ose përdorni dritarën e konfigurimit kur krijoni një. Ndryshoni vetëm fushat që zbatohen për lojën tuaj.
 
 Metoda fillestare dhe e përparuar
 Modeu fillestar thekson cilësimet e përbashkëta dhe komandën e rekomanduar të nisjes. Modeli i avancuar zbulon kontrolle të shtesë teknike, duke përfshirë RCON të mbështetur dhe opsionet e nisjes së parë. Ndryshimi i modit nuk fshihet vlerat e ruajtura. Discord njoftimet janë të disponueshme në të dyja mënyrat.

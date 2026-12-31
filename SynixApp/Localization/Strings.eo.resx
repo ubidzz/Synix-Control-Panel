@@ -11636,13 +11636,13 @@ ARK elŝutas ĉi tiun modon de {2} kiam vi komencas la serviston. Synix ne kopia
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Elŝutas kaj progresas</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java havas rcon.password; Bedrock havas neniun enkonstruitan Java RCON finpunkton. UTF-8 konfigura subteno ne establas la karaktero manipulado de ĉiu RCON kliento. Kontrolu la precizan serviston kaj klienton kune.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Konservu ĉiun enhavan paketon kaj filelist.xml kune kaj ebligu paketojn en la konfiguracio de la servilo. La publikigitaj gvidbandoj detaloj dependaj de la versio; konfirmu la nunajn itinerojn.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Uzu ĉi tiun gvidilon por krei vian unuan serviston. Synix funkciigas ĝin sur ĉi tiu komputilo, do lasu la komputilon ŝaltita dum homoj ludas. Vi ne bezonas skribi lanĉkomandon por normala subtenata aranĝo.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Uzu ĉi tiun gvidilon por krei vian unuan serviston. Synix funkciigas ĝin sur ĉi tiu komputilo, do lasu la komputilon ŝaltita dum homoj ludas. Vi ne bezonas skribi lanĉkomandon por normala subtenata aranĝo.
 
-1. Malfermu Synix kaj lasu la SteamCMD dependenco kontroli fini.
-2. Elektu aldoni serviston, kaj poste krei novan serviston. Se la servilo-dosieroj jam ekzistas, elektu Importi ekzistantan servilon anstataŭe.
-3. En Ĝenerala, enmetu unikan serviran nomon kaj elektu la ludon. Elektu la eldonon, ludversion, aŭ ŝarĝilon se tiuj elektoj aperas.
+1. Synix → Servilpaĝo → Minecraft    •    Alia — Malfermu Synix kaj lasu la SteamCMD dependenco kontroli fini.
+2. Minecraft → New server / Import server    •    Alia — Elektu aldoni serviston, kaj poste krei novan serviston. Se la servilo-dosieroj jam ekzistas, elektu Importi ekzistantan servilon anstataŭe.
+3. Minecraft → Server &amp; version (Nomo de servilo, Instali dosieron)    •    Alia — En Ĝenerala, enmetu unikan serviran nomon kaj elektu la ludon. Elektu la eldonon, ludversion, aŭ ŝarĝilon se tiuj elektoj aperas.
 4. Konservu la proponitajn valorojn, krom se vi bezonas ion alian. Rigardu la ebligitajn instalado paĝojn kaj solvi la precizan bezonatan instalinstrukcio mesaĝo ĉe la fundo.
-5. Elektu Save Server. Tio aldonas enskribon al la tabulo; Tio ne signifas, ke la ludo finiĝis instali.
+5. Minecraft → Review → Install server    •    Alia — Elektu Save Server. Tio aldonas enskribon al la tabulo; Tio ne signifas, ke la ludo finiĝis instali.
 6. Elektu tiun enskribon kaj elektu Komenci. Permesu al la elŝuto kaj unua komenco prepari fini, sekvante iujn ajn instrukciojn Synix montras.
 7. Kompletigu ajnan instaladon posedata de la ludo, kiel ekzemple interkonsento, konto enskribiĝo, aŭ kreante sesion en ĝia en-ludo servista administranto.
 8. Aliĝu de ĉi tiu komputilo aŭ alia aparato en via hejma reto. Post kiam tio funkcias, kreu rezervan kopion antaŭ ol aldoni modifojn aŭ fari gravajn ŝanĝojn.
@@ -11859,19 +11859,19 @@ Fermi fenestron pri detaloj aŭ rimed-monitor ne haltigas la ludon. Uzu la pafil
 2. Redakti la servistemojn skripto por difini mapo selektado listoj, etikedoj, kaj pasvortoj.
 
 3. Oficiala dokumentaĵo: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servilpaĝo → Minecraft → Import server → Servo-grandaj dosieroj (Java → Start.bat, Bedrock → bedrock_server.exe). Elektu la Minecraft eldono antaŭ ol elekti modoj aŭ konektoj agordoj. Java kaj Bedrock estas apartaj specoj de serviloj; Bedrock ne estas Java ŝarĝilo.
 
 Metu la serviston
-1. Kreu Minecraft enskribon kaj elektu Java aŭ Bedrock.
-2. Por Java, elektu la Minecraft versio, ŝarĝilo, kaj kongrua ŝarĝilo versio ofertita de la selektantoj.
-3. Rigardu la mondon, indiĝenan lud-reĝimon, ludanto limigas, memoron, havenoj, kaj ebligitajn sekurecajn kampojn.
-4. Konservu kaj komencu tra Synix.
-5. Legu ajnan interkonsenton aŭ komencu tuj antaŭ ol akcepti ĝin.
-6. Atendu ĝis la mondo finiĝas ŝarĝi, tiam aliĝu al la matĉanta kliento eldono kaj versio.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nomo de servilo, Instali dosieron. Por Java, elektu la Minecraft versio, ŝarĝilo, kaj kongrua ŝarĝilo versio ofertita de la selektantoj.
+3. World &amp; network → Mapo / mondo, Tutmondaj semoj, Ludo modo, Maksimaj ludantoj, Haveno (Java → Servo RAM (GB), Query, RCON)
+4. Elektebla — Automation (Reservoj, Rekomencu) · Discord
+5. Review → Install server. Legu ajnan interkonsenton aŭ komencu tuj antaŭ ol akcepti ĝin.
+6. Komenci. Atendu ĝis la mondo finiĝas ŝarĝi, tiam aliĝu al la matĉanta kliento eldono kaj versio.
 7. Reprenu la laboron antaŭ ol aldoni modifojn.
 
 JAVA kaj BEDROCK
-Java elektoj inkludas Vanilon, Fabric / Quilt, Forge, NeoForge, Paper, kaj Purpur kie konstruoj estas haveblaj. Uzu la version kaj konstrui selektistojn; Paper kaj Purpur uzas aldonaĵojn, dum Fabric / Quilt, Forge, kaj NeoForge uzas siajn matĉantajn modojn. Synix elŝutas la elektitan funkciantan tempon de sia oficiala provizanto.
+Java → Server &amp; version → Ludo versio + La ŝarĝilo. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Kontrolu JAR metadatumojn kaj dependecojn, administri individuajn aldonaĵojn, aŭ revizii kompletan servopaketon. Uzu la ĝustan ludversion de la pakaĵo kaj ŝarĝilon konstrui. Kompatibleco-kontroloj estas konsilantaj kaj ne pruvas ke kodo estas sekura aŭ ke ĉiu mod funkcios.
 
 Bedrock uzas la oficialan Bedrock Dedicated Server-paketon kaj ne uzas Java.
 
@@ -11881,14 +11881,14 @@ Elektu la ŝarĝilon postulitan de viaj modoj. Kunigu la Minecraft versio, ŝar�
 Fabric / Quilt, Forge, NeoForge, kaj plugin-servilpaketoj ne estas interŝanĝeblaj. La kreado de modoj aŭ aldonaj dosieroj ne instalas la postulitan ŝarĝilon aŭ servistranĉon. Browse Catalog ne estas aŭtomata modpack aŭ dependenco instalado.
 
 Konfiguro
-Konfiguru administras server.properties kaj eldonajn specifajn agordojn. Java ankaŭ ofertas spektantaron. Teknikaj valoroj kaj komandoj konservas la formon, kiun Minecraft atendas.
+Server-konfiguro → Versio (Java / Bedrock). Java ankaŭ ofertas spektantaron. Teknikaj valoroj kaj komandoj konservas la formon, kiun Minecraft atendas.
 
-De Server Options, malfermu Minecraft Kontrolcentron. Ĝia Paĝo de agordoj listigas la redakteblajn konfiguraciajn dosierojn de la servilo. Redakti dosieron provizas tekstoredikon; Structured Editor disponigas la ekzistantan format-konscian redaktiston. Ambaŭ konservi ŝanĝojn dum la servilo estas haltigita. Konataj server.properties valoroj kiel ekzemple havenoj, ludanto limo, mondo, semo, reĝimo, kaj komando-kanalo agordoj ankaŭ ĝisdatigi Synix la savita eniro. La anoncita nomo/MOTD estas aparta de la loka enira nomo. Nekonataj mod-konfiguroj restas en siaj propraj dosieroj.
+Ĉesu! → Agordoj &amp; dosieroj → Redakti elektitan dosieron / Strukturita redaktisto. Redakti server.properties kaj mod/plugin konfiguracio dosieroj. Valoroj uzitaj de Synix estas sinkronigitaj kiam server.properties estas savita. Reklamita nomo / MOTD estas aparta de la loka nomo de ĉi tiu eniro. Refresh reŝarĝas eksterajn konfiguraciajn modifojn dum haltado.
 
 Synix denove legas ĉi tiujn agordojn antaŭ redaktado de la eniro aŭ komenco ĝin, kaj kiam Refresh estas uzita dum haltis. Se ekstera redaktado estas malvalida aŭ konfliktas kun alia eniro, korektu la nomitan problemon anstataŭe de ripete komenci la serviston. Redaktisto rifuzas transskribi dosieron ŝanĝitan ekde kiam ĝi estis malfermita; Malfermu ĝin por ŝargi la novan enhavon.
 
 Ŝanĝante la servistarton
-Konservu plenan servistrezervan kopion antaŭ ŝanĝo de versioj aŭ ŝarĝiloj. Elektu la novan kurentempon en Instalado, ŝparu la reviziitan enirejon, tiam elektu Apliki Kurentempon en Minecraft Kontrolcentro. Synix preparas la oficialan funkciantan tempon aparte, konservas server.properties kaj mondajn dosierojn, kaj registras la anstataŭigitajn funkciantajn dosierojn. Ĝi ne aŭtomate komencas la serviston. Komenco estas blokita dum registrita kuranta tempo kaj la elektita profilo ne konsentas.
+Konservu plenan servistrezervan kopion antaŭ ŝanĝo de versioj aŭ ŝarĝiloj. Server-konfiguro → Server &amp; version → Save changes → Ĝenerala revizio → Install / update. Synix preparas la oficialan funkciantan tempon aparte, konservas server.properties kaj mondajn dosierojn, kaj registras la anstataŭigitajn funkciantajn dosierojn. Ĝi ne aŭtomate komencas la serviston. Komenco estas blokita dum registrita kuranta tempo kaj la elektita profilo ne konsentas.
 
 Ruligo de dosiero ne nuligas mondŝanĝojn faritajn post la komenco de la servilo. Neniam supozi mondon malfermita kun pli nova Minecraft aŭ malsamaj modoj povas esti sekure ŝarĝita per pli malnova kuranta tempo; Anstataŭe, reprenu la maturan plenan rezervon.
 
@@ -12106,10 +12106,10 @@ Se la problemo daŭras, registri la agon, precizan eraron, kaj mallongan redakti
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>La dediĉita servilo kreas GameUserSettings.ini. Synix konservas tiun generitan dosieron kaj administras la servilojn provizitajn tra lanĉopcioj.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Necesas kongrua Metamod:Source kaj SourceMod konstrui por ĉi tiu servilo versio. Kompilitaj .smx-plugins iras en fortressforever/addons/sourcemod/plugins; la akompanitaj tradukoj, gamedatoj kaj plilongigoj konservas siajn dokumentitajn dosierojn.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konektaj testoj kaj ludanto nombro</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instali aŭ ĝisdatigi servilo MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Instali aŭ ĝisdatigi servilo MODPACK
 1. Faru kompletan rezervan serviston kaj haltigu la serviston. Uzu Synix kun normalaj Windows permesoj.
-2. Difinu kaj apliki la ekzakta Minecraft versio de la pakaĵo, ŝarĝilo, kaj ŝarĝilo konstruo unue.
-3. Modoj &amp; Plugins → Importa / ĝisdatigpaketo  ·  JAR / ZIP / MRPACK
+2. Difinu kaj apliki la ekzakta Minecraft versio de la pakaĵo, ŝarĝilo, kaj ŝarĝilo konstruo unue. Server-konfiguro → Server &amp; version → Save changes → Ĝenerala revizio → Install / update
+3. Minecraft Kontrolcentro → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Elekteblaj servistmodoj estas preterlasitaj krom se inkludu elekteblajn servistmodojn estas selektita. Nur kliento-Modrinth enskriboj kaj kliento-overridoj ne estas importitaj.
 5. Rigardu la rezulton de la skanado, metadatajn kontroladojn, preterlasitan enhavon kaj ĉiun dosieron aldonitan, anstataŭigitan aŭ forigitan. Konfirmu nur se la fonto kaj ŝanĝoj estas konvenaj.
 6. Komencu manmaniere post instalado, legu la konzolon, kaj testu matĉan klientan konekton.
@@ -12572,14 +12572,14 @@ Haltu la serviston antaŭ ol redoni la importon. Tio inversigas la tutan selekti
 Por provizanto-administrita ID, Remove Selected forigas tiun ID de Synix subtenata konfiguracio; Ĝi ne estas loka pakaĵo. Synix registras ŝanĝojn, kiujn ĝi faras, ne ĉiun manan redaktadon. Konservu sendependajn kompletajn servilojn: forigi mod povas fari mondon neŝarĝebla aŭ forigi mod-poseditan enhavon.
 
 Malplena tabelo signifas neniuj apogitaj aldonoj kongruas kun la elektita instalado areo kaj serĉo. Forigu Serĉon kaj kontrolu la profilon, mapojn kaj kadron antaŭ ol supozi ke ĉiuj dosieroj sur disko estis serĉitaj.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Malfermu Add Server → Game Support Catalog por kontroli kion Synix scias pri ludo antaŭ kreado de eniro. La katalogo uzas la difinojn inkluzivitajn kun via instalita programo.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Malfermu Add Server → Game Support Catalog por kontroli kion Synix scias pri ludo antaŭ kreado de eniro. La katalogo uzas la difinojn inkluzivitajn kun via instalita programo.
 
 1. Serĉu la nomon de la ludo.
 2. Uzu la konfiguro, ludanto-datenoj, transludo, kongruo, aŭ konfirma filtrilojn por mallarĝigi la liston.
 3. Elektu la ludon kaj malfermu ĝiajn detalojn, aŭ duoble alklaku ĝian vicon.
 4. Legu la subtenata instalado, servilo-programo, antaŭkondiĉo, kaj konfirma informo.
 
-Forigu la filtrilojn, se la ludo neatendite forestas. La elektoj Minecraft de Java kaj Bedrock estas parto de ĝia instalo laborfluo prefere ol du interŝanĝeblaj mod sistemoj.
+Klaraj filtriloj    •    Java / Bedrock → Servilpaĝo → Minecraft
 
 Legu la kapablojn zorgeme
 Profilo povas oferti administrita konfiguracio, gvidita instalado, lanĉaj agordoj, aŭ limigita / baza subteno. Listigita ekzekutibla aŭ Steam AppID priskribas kiel la instalaĵo funkcias; Ĝi ne atestas ĉiun liberigon de la ludo.
@@ -13011,17 +13011,17 @@ Konservu la originalan rezervan kopion ĝis vi testis la restarigitan serviston 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarioj</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Kompatiblaj kompilitaj modoj iras en Mods/UserCode. Akordiĝu kun la Eco-versio de API kaj konservu necesajn akompanantajn aktivaĵojn.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Servanta operacio estas nuntempe en progreso</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server registras subtenatan instaladon, kiu jam estas sur disko. Ĝi ne estas reinstalaĵo kaj estas malsama al importado de kompleta Synix translokigpaketo.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server registras subtenatan instaladon, kiu jam estas sur disko. Ĝi ne estas reinstalaĵo kaj estas malsama al importado de kompleta Synix translokigpaketo.
 
 Antaŭ ol vi importas
 Faru aparta rezervolibro, inkluzive de ajna savado ekster la instalado dosiero. Haltu la serviston kaj malŝaltu alian administranto aŭ programisto kiu povus komenci ĝin dum Synix administras ĝin.
 
 Registru la instaladon
-1. Elektu aldoni serviston → importi ekzistantan serviston.
+1. Minecraft → Import server    •    Alia — Elektu aldoni serviston → importi ekzistantan serviston.
 2. Elektu la aktualan dosieron pri instalado de servilo, ne mallongigon, ZIP-dosieron aŭ dosieron pri lud-kliento.
 3. Lasu Synix inspekti ĝin, tiam konfirmu la detektitan ludon, eldono, efektivigebla, kaj agordoj.
 4. Donu al la eniro unikan nomon kaj kompletu iujn mankantajn valorojn.
-5. Finigu la importon, malfermu Konfiguri, kaj revizii ĝiajn padojn kaj havenojn.
+5. Minecraft → Server-konfiguro → World &amp; network (Haveno)    •    Alia — Finigu la importon, malfermu Konfiguri, kaj revizii ĝiajn padojn kaj havenojn.
 6. Ekzercu "Readiness", kaj poste faru unu kontrolan komencon. Kontrolu, ĉu la planita mondo kaj konfiguracio estis ŝarĝitaj.
 
 Kio estas grava ŝanĝo?
@@ -13732,7 +13732,7 @@ La vivaj Satisfactory-opcioj de API apartenas al ĝia Kontrolcentro kaj estas ap
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Uzu ordonita CurseForge projekto ID kun la ludo -mods argumento. Kuiritaj WindowsServer-paketoj kaj provizora identeco devas kongrui; kopii .uplugin dosieron sola ne registras provizanto-administrita mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Daŭrigu nur post kiam vi reviziis la necesajn instalado paŝojn.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Pretaj</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Elektu Konfiguri por ekzistanta servilo, aŭ uzi la instalinstrukcian fenestron dum kreado de unu. Ŝanĝu nur la kampojn, kiuj validas por via ludo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server-konfiguro    •    Alia — Elektu Konfiguri por ekzistanta servilo, aŭ uzi la instalinstrukcian fenestron dum kreado de unu. Ŝanĝu nur la kampojn, kiuj validas por via ludo.
 
 Komencaj kaj progresintaj manieroj
 Komenciga reĝimo emfazas komunajn agordojn kaj la rekomenditan lanĉkomandon. La progresinta reĝimo rivelas kromajn teknikajn kontrolojn, inkluzive de apogitaj RCON kaj krudaj lanĉopcioj. Ŝanĝi reĝimojn ne forigas savitajn valorojn. Discord-notoj estas haveblaj en ambaŭ reĝimoj.

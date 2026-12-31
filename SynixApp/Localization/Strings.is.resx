@@ -11636,13 +11636,13 @@ ARK mun hlaða niður þessa breytingu frá {2} þegar þú byrjar netþjóninn.
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Útgáfur og framfarir</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java hefur rcon.password; Bedrock hefur enga innbyggða endapunkta Java RCON. Tilgangur við uppfærslu UTF-8 kveðst ekki á umferð stafa fyrir hvern RCON viðskiptavin. Verið nákvæmlega netþjóninn og viðskiptavininn saman.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Gefðu hvert innihaldspakka og filelist.xml saman og leyfa pakkum í stillingu netþjónarins. Færslur um útgefinar leiðbeiningar eru útfærðar eftir útgáfu; staðfesta núverandi leiðir.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Notaðu þessa leiðbeiningu til að búa til fyrsta netþjóninn þinn. Synix rekur það á þessum tölvu, svo láttu tölvuna kveikja á meðan fólk spilar. Þú þarft ekki að skrifa upphafskvinnu fyrir venjulega styrkt uppsetningu.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Notaðu þessa leiðbeiningu til að búa til fyrsta netþjóninn þinn. Synix rekur það á þessum tölvu, svo láttu tölvuna kveikja á meðan fólk spilar. Þú þarft ekki að skrifa upphafskvinnu fyrir venjulega styrkt uppsetningu.
 
-1. Opnaðu Synix og láttu SteamCMD eftirlitsprófið klára.
-2. Veldu að bæta við Server og búa síðan til nýja netþjón. Ef netþjónum skráir eru þegar til, veldu Import Existing Server í staðinn.
-3. Á General skaltu setja inn einstakt netþjónnafn og velja leikinn. Veldu útgáfu, útgáfu leiksins eða hlaðið ef þessar valkostir birtast.
+1. Synix → Sjónvarnarborð → Minecraft    •    Önnur — Opnaðu Synix og láttu SteamCMD eftirlitsprófið klára.
+2. Minecraft → New server / Import server    •    Önnur — Veldu að bæta við Server og búa síðan til nýja netþjón. Ef netþjónum skráir eru þegar til, veldu Import Existing Server í staðinn.
+3. Minecraft → Server &amp; version (Nöfn netþjónar, Setja inn möppuna)    •    Önnur — Á General skaltu setja inn einstakt netþjónnafn og velja leikinn. Veldu útgáfu, útgáfu leiksins eða hlaðið ef þessar valkostir birtast.
 4. Haltu upp á gildiđ nema ūiđ þurfiđ eitthvað annað. Skoðaðu leyfðar uppsetningarsíður og leysa nákvæmlega krafist stillingar skilaboð neðst.
-5. Veldu Spara netþjón. Þetta bætir innrit í stjórnborðið; Það þýðir ekki að leikurinn er búinn að setja upp.
+5. Minecraft → Review → Install server    •    Önnur — Veldu Spara netþjón. Þetta bætir innrit í stjórnborðið; Það þýðir ekki að leikurinn er búinn að setja upp.
 6. Veldu þá færslu og veldu Start. Láttu niðurhal og fyrri byrjun undirbúning til að klára, eftir öllum fyrirvara Synix sýnir.
 7. Finna út hvaða uppsetningu sem leikurinn á, svo sem samning, skrá sig inn á reikning eða búa til sess í netþjónustustjóra í leiknum.
 8. Fylgdu frá tölvunni eða öðrum tæki á heimasíðu. Þegar það hefur virkað skaltu búa til öryggisskrá áður en þú bætir við mótum eða gerir stórar breytingar.
@@ -11859,19 +11859,19 @@ Að loka smáatriðum eða auðlindamannsgluggi stöðvar ekki leikinn. Notaðu 
 2. Breyttu skrifritinu fyrir stillingar netstjóra til að skilgreina kortvalslista, merkingar og lykilorð.
 
 3. Ríkislegt gögn: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Veldu útgáfu Minecraft áður en þú velur mods eða tengingar stillingar. Java og Bedrock eru aðskilin þjónustýpur; Bedrock er ekki Java hlaða.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Sjónvarnarborð → Minecraft → Import server → Sjónvarp mappan (Java → Start.bat, Bedrock → bedrock_server.exe). Veldu útgáfu Minecraft áður en þú velur mods eða tengingar stillingar. Java og Bedrock eru aðskilin þjónustýpur; Bedrock er ekki Java hlaða.
 
 Settu upp þjóninn
-1. Búðu til Minecraft skrá og veldu Java eða Bedrock.
-2. Fyrir Java skaltu velja útgáfu Minecraft, hlaða og sambærilega hlaða sem valmennirnir bjóða upp á.
-3. Skoðaðu heiminn, innfædd leikur stillingu, leikmaður takmörk, minni, höfn og valinn öryggis sviði.
-4. Spara og byrja í gegnum Synix.
-5. Lestu samninginn eða byrja fyrst áður en þú samþykkir hann.
-6. Bíddu eftir að heimurinn er búinn að hlaða, svo settu þig í samsvarandi klientsútgáfu og útgáfu.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nöfn netþjónar, Setja inn möppuna. Fyrir Java skaltu velja útgáfu Minecraft, hlaða og sambærilega hlaða sem valmennirnir bjóða upp á.
+3. World &amp; network → Kortið / heimurinn, Heimssæi, Leikstími, Max leikmenn, Hafnir (Java → Þjónn RAM (GB), Query, RCON)
+4. Valfrjáls — Automation (Stöfnupplýsingar, Endurræsa) · Discord
+5. Review → Install server. Lestu samninginn eða byrja fyrst áður en þú samþykkir hann.
+6. Ræsa. Bíddu eftir að heimurinn er búinn að hlaða, svo settu þig í samsvarandi klientsútgáfu og útgáfu.
 7. Hjálpaðu sér í vinnufjöldinni áður en þú bætir við mótum.
 
 Java og BEDROCK
-Java valkostir eru Vanilla, Fabric / Quilt, Forge, NeoForge, Paper og Purpur þar sem byggingar eru í boði. Notaðu útgáfu og byggðu valmenn; Paper og Purpur nota viðbótarefni, meðan Fabric / Quilt, Forge og NeoForge nota samsvarandi mótun sínar. Synix hlaðar niður valda rekstrartíma frá opinberum útveitanda sínum.
+Java → Server &amp; version → Leikmynd + Útgjöf. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Skoðaðu JAR metadata og háðstæður, stjórna einstökum viðbótarefni eða skoða heildarþjónustupakka. Notađu nákvæmlega leikmynd og hleðslutæki. Samhæfingarpróf eru ráðgjöf og sanna ekki að kóða sé öruggur eða að öll mótun muni virka.
 
 Bedrock notar opinbera Bedrock sérstaka þjónustupakka og notar ekki Java.
 
@@ -11881,14 +11881,14 @@ Veldu hleðsluna sem móðir þínir krefjast. Samræma útgáfu Minecraft, hla�
 Fabric / Quilt, Forge, NeoForge og plugin-server pakkar eru ekki skipt saman. Að búa til mods eða viðbætur möppu setur ekki upp nauðsynlega hlaða eða netþjónum ramma. Browse Catalog er ekki sjálfvirkt mótapakt eða háðstæða uppsetningu.
 
 Samsetning
-Configure stjórnar server.properties og útgáfu sérstakar stillingar. Java býður einnig upp á Spectator stíl. Tæknileg gildi og fyrirmæli halda því formi sem Minecraft gerir ráð fyrir.
+Sjónvarnasetningur → Útgáfa (Java / Bedrock). Java býður einnig upp á Spectator stíl. Tæknileg gildi og fyrirmæli halda því formi sem Minecraft gerir ráð fyrir.
 
-Frá Server-valkostum opnaðu Minecraft stjórnstöð. Á síðunni Settings er listað yfir breyttar uppstillingarskjala netstjóra. Ritsetja skrá veitir textarritun; Structured Editor veitir fyrirliggjandi sniðseta. Bæði geyma breytingar meðan netþjóninn er hættur. þekkt server.properties gildi eins og höfn, leikmaður takmörk, heim, fræ, standi, og skipan-kanala stillingar einnig uppfæra vistað innrit Synix. Tilkynnt nafn/MOTD er aðskilt frá staðbundinni innritunarnefni. Óþekktar stillingar stafa í eigin gögnum.
+Stöðva → Stillingar og skrár → Breyta út valið skrá / Skipulagður ritstjóri. Redigera server.properties og mod / plugin uppsetningar skrár. Gildið sem notað er af Synix er samræmt þegar server.properties er vistað. Auglýst nafn / MOTD er aðskilt frá staðbundnum nafni þessarar færslu. Refresh hlaða útfærslur á ytri stillingu meðan þær eru stöðvuðar.
 
 Synix lesir þessar stillingar aftur áður en útgáfa er breytt eða byrjað og þegar Refresh er notað meðan stöðvað er. Ef ytri breyting er ógild eða ágreinir aðra færslu skaltu leiðrétta nefnda vandamál í stað þess að byrja netþjóninn ítrekað. Ritstjóri neitar að yfirskrifa skrá sem hefur verið breytt síðan hún var opnuð. Opnaðu hana aftur til að hlaða inn nýja efni.
 
 Breyting á rekstrartíma netstjóra
-Hafðu fullt öryggisupptöku fyrir netþjóninn áður en þú breytir útgáfum eða hleðslum. Veldu nýja hlauptíma í Setup, vistaðu endurskoðaðan færslu og veldu síðan Beita hlauptími í Minecraft stjórnstöð. Synix undirbúar opinbera rekstrartímann sérstaklega, geymir server.properties og heimspjalda og skráir skiptin rekstrartíma skrár. Það byrjar ekki sjálfkrafa netþjóninn. Byrjun er lokað meðan skráður rekstrartímur og valið prófíl eru ósammála.
+Hafðu fullt öryggisupptöku fyrir netþjóninn áður en þú breytir útgáfum eða hleðslum. Sjónvarnasetningur → Server &amp; version → Save changes → Yfirlit → Install / update. Synix undirbúar opinbera rekstrartímann sérstaklega, geymir server.properties og heimspjalda og skráir skiptin rekstrartíma skrár. Það byrjar ekki sjálfkrafa netþjóninn. Byrjun er lokað meðan skráður rekstrartímur og valið prófíl eru ósammála.
 
 A back-up skrá gerir ekki úr heiminum breytingar sem gerðar eru eftir að þjóninn hefst. Ekki gera ráð fyrir að heiminn opnaður með nýri Minecraft eða mismunandi mods getur örugglega hlaðið með eldri runtime; Fylgdu fullum styrkjum í staðinn.
 
@@ -12106,10 +12106,10 @@ Ef vandamálið heldur áfram skaltu skrá aðgerðin, nákvæmlega mistök og s
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sérhæfður netþjóninn skapar GameUserSettings.ini. Synix varðveitir þá gerðu skrá og stjórnar notenda stillingum sem veitt eru í gegnum upphaf valkosti.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kröfur samhæfan Metamod:Source og SourceMod byggingu fyrir þessa netþjónustu útgáfu. Samsettir .smx-plugins fara í fortressforever/addons/sourcemod/plugins; Tilheyrandi þýðingar, leikupplýsingar og útbreiðslur varðveita skjalfestar möppur.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tengingarpróf og leikmannatölur</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SETTUR eða uppfærsla á server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>SETTUR eða uppfærsla á server MODPACK
 1. Gerđu backup á fullum netþjónum og stoppaðu netþjóninn. Notaðu Synix með venjulegum Windows leyfum.
-2. Settu og beitið nákvæmlega Minecraft útgáfu pakka, hlaða og hlaða byggingu fyrst.
-3. Mods &amp; Plugins → Innflutningur / uppfærslupakki  ·  JAR / ZIP / MRPACK
+2. Settu og beitið nákvæmlega Minecraft útgáfu pakka, hlaða og hlaða byggingu fyrst. Sjónvarnasetningur → Server &amp; version → Save changes → Yfirlit → Install / update
+3. Stjórnunarmiðstöð Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Valmöguleg þjónustumóður eru skiptuð nema Include valmöguleg þjónustumóðir er valið. Aðeins fyrir viðskiptavini eru innflutningur á Modrinth-upplýsingum og yfirskiptum viðskiptavina ekki gerður.
 5. Skoðaðu niðurstöður skanna, metadata athugasemdir, skiptu efni og hver skrá að bæta við, skipta út eða fjarlægja. Staðfestir aðeins ef uppspretta og breytingar eru viðeigandi.
 6. Byrjaðu handvirki eftir uppsetningu, lesið konsóluna og prófað samhæfða viðskiptavinasamband.
@@ -12572,14 +12572,14 @@ Stöðvaðu netþjóninn áður en þú ferð aftur innflutning. Þetta snýr ö
 Fyrir veitarstýrða skilríki fjarlægir Remove Selected þann skilríki úr stuðnuðu uppfærslu Synix; Það er ekki staðbundinn afturbótarpakka. Synix skráir breytingar sem hún framkvæmir, ekki alla handbúnaðarritun. Haldið sjálfstæðum full-servers varaupptöku: að fjarlægja móð getur gert heiminn ólastanlegur eða fjarlægja efni í eigu móðanna.
 
 Tölvu töflu þýðir ekki styðjuð viðbætur samsvara valinn uppsetningu svæði og leit. Fjarlægðu Leita og skoðaðu prófíllinn, möppuna og ramman áður en þú gerir ráð fyrir að allar skrárnar á diskurinu hafi verið leitaðar.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Opnaðu Add Server → Game Support Catalog til að athuga hvað Synix veit um leik áður en þú gerir innrit. Í skjalskjalinu er notað skilgreiningar sem fylgja uppsettu forritinu.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Opnaðu Add Server → Game Support Catalog til að athuga hvað Synix veit um leik áður en þú gerir innrit. Í skjalskjalinu er notað skilgreiningar sem fylgja uppsettu forritinu.
 
 1. Leitaðu eftir leiknum.
 2. Notaðu stillingu, leikmann-upplýsingar, þvermál, samhæfni eða staðfestingarfiltar til að þrengja lista.
 3. Veldu leikinn og opnaðu upplýsingar hans eða smelltu tvisvar á röðina.
 4. Lestu styrkt uppsetningu, netþjónn-skrá, forsendur og staðfestingarupplýsingar.
 
-Fjarlægðu sía ef leikurinn er óvæntur. Minecraft's Java og Bedrock valkostir eru hluti af uppsetningarstarfsgreiðslunni en ekki tvö skiptanleg mod kerfi.
+Fjarlæg filter    •    Java / Bedrock → Sjónvarnarborð → Minecraft
 
 Lestu hæfileikar þínar vandlega
 Profil getur boðið upp á stjórnað uppsetningu, leiðsögn uppsetning, upphaf stillingar, eða takmörkuð / grunn stuðning. Listið framkvæmdaraðila eða Steam AppID lýsir hvernig uppsetningin virkar. það staðfestir ekki hvern leikútgáfu.
@@ -13011,17 +13011,17 @@ Gefðu upprunalega varaupptöku þar til þú hefur prófað endurnýjaðan net�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Staðanir</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Samhæfðir samsettir mods fara í Mods/UserCode. Samræmi við útgáfu Eco af API og varðveita nauðsynlegt fylgjandi eignir.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Verkefni fyrir netþjónum er í gangi.</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server skráir styrkt uppsetningu sem er þegar á disk. Það er ekki að setja aftur og er öðruvísi en að flytja inn fullt Synix flutningspakka.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server skráir styrkt uppsetningu sem er þegar á disk. Það er ekki að setja aftur og er öðruvísi en að flytja inn fullt Synix flutningspakka.
 
 Áður en þú kemur inn
 Gerðu sérstakt varaupptöku, þar með talið allar sparar utan uppsetningarglöðunnar. Stoppaðu netþjóninn og slökktu á öðrum stjórnanda eða skipulagstjóra sem gæti byrjað hann meðan Synix stjórnar honum.
 
 Skráðu uppsetningu
-1. Veldu að bæta við server → flytja inn núverandi server.
+1. Minecraft → Import server    •    Önnur — Veldu að bæta við server → flytja inn núverandi server.
 2. Veldu raunverulega netstjóra uppsetningar möppuna, ekki snarleið, ZIP skrá, eða leik-client möppuna.
 3. Láttu Synix skoða það, svo staðfesta fundið leik, útgáfu, framkvæmd og stillingar.
 4. Gefðu innritinu einstakt nafn og fylgi í hvern glatað gildi.
-5. Lögðu út innflutninginn, opnuðu Stillingu og endurskoðuðu leiðir og höfn.
+5. Minecraft → Sjónvarnasetningur → World &amp; network (Hafnir)    •    Önnur — Lögðu út innflutninginn, opnuðu Stillingu og endurskoðuðu leiðir og höfn.
 6. Kynntu tilbúinn og gerðu þá eina stjórnuða byrjun. Gakktu úr skugga um að fyrirhugaður heimur og skipulag hafi verið hlaðinn.
 
 Hvað skiptir máli?
@@ -13732,7 +13732,7 @@ Satisfactory lifandi API valkosti tilheyra stjórnstöðinni og eru skilin frá 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Notaðu fyrirskipuð CurseForge verkefni IDs með leikinn -mods rök. Búnaðarpakkanir WindowsServer og kennitöluveitanda þurfa að samsvara. að afrita .uplugin möppuna ein er ekki að skrá útbúnaðarstýrð mótun.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Haltu áfram aðeins eftir að þú hefur skoðað nauðsynlegar uppsetningarskref.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Lögguð</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Veldu stillingu fyrir núverandi netþjón eða notaðu uppsetningargluggann þegar þú býrð til einn. Breyttu bara þeim sviðum sem gilda um leikinn þinn.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Sjónvarnasetningur    •    Önnur — Veldu stillingu fyrir núverandi netþjón eða notaðu uppsetningargluggann þegar þú býrð til einn. Breyttu bara þeim sviðum sem gilda um leikinn þinn.
 
 Upphafleg og framfarin aðstæður
 Byrjunartilfarið leggur áherslu á sameiginlegar stillingar og mælt með aftökutilboðinu. Framfarinn aðferð sýnir auka tæknilega stjórnun, þar á meðal stuðlað RCON og hrá aftöku valkosti. Að skipta um aðstæður eyðir ekki sparað gildi. Discord tilkynningar eru til staðar í báðum aðferðum.

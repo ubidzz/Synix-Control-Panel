@@ -11636,13 +11636,13 @@ ARK waxay ka soo dejisan doontaa mod-kan {2} marka aad bilowdo serverka. Synix m
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads iyo horumarka</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java waxay leedahay rcon.password; Bedrock ma laha dhismaha dhamaadka Java RCON. Taageerada qaabeynta UTF-8 ma caddeyso sida loo xakameeyo astaamaha macmiilka kasta ee RCON. Xaqiiji serverka saxda ah iyo macmiilka wadajir.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Ku hay xirmo kasta oo content iyo filelist.xml wadajir ah iyo awood xirmooyinka ee qaabeynta server. Faahfaahinta lagu daabacay tilmaamaha calaamadaha ku xiran nooca; xaqiijinta waddooyinka hadda socda.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Isticmaal tilmaamahan si aad u abuurto server-kaaga ugu horeeya. Synix wuxuu ku shaqeeyaa kombuyuutarkan, marka ka tag kombuyuutarka inta ay dadku ciyaaraan. Uma baahnid inaad qorto amarka bilowga si aad u sameysid qaabeyn caadi ah oo la taageerayo.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Isticmaal tilmaamahan si aad u abuurto server-kaaga ugu horeeya. Synix wuxuu ku shaqeeyaa kombuyuutarkan, marka ka tag kombuyuutarka inta ay dadku ciyaaraan. Uma baahnid inaad qorto amarka bilowga si aad u sameysid qaabeyn caadi ah oo la taageerayo.
 
-1. Fur Synix oo u oggolow baaritaanka ku tiirsan SteamCMD in la dhammeeyo.
-2. Dooro Add Server, ka dibna abuuro server cusub. Haddii faylasha server-ka ay horey u jireen, dooran Import Existing Server halkii.
-3. Guud, geli magaca server gaar ah oo dooro ciyaarta. Dooro daabacaadda, version ciyaarta, ama loader haddii fursadahaas muuqdaan.
+1. Synix → Shabakadda shabakadda → Minecraft    •    Waxyaabaha kale — Fur Synix oo u oggolow baaritaanka ku tiirsan SteamCMD in la dhammeeyo.
+2. Minecraft → New server / Import server    •    Waxyaabaha kale — Dooro Add Server, ka dibna abuuro server cusub. Haddii faylasha server-ka ay horey u jireen, dooran Import Existing Server halkii.
+3. Minecraft → Server &amp; version (Magaca serverka, Ku rakib galka)    •    Waxyaabaha kale — Guud, geli magaca server gaar ah oo dooro ciyaarta. Dooro daabacaadda, version ciyaarta, ama loader haddii fursadahaas muuqdaan.
 4. Ka dhig qiimaha la soo jeediyay haddii aadan u baahnayn wax kale. Dib u eeg bogga qaabeynta awood u leh iyo xalinta fariinta saxda ah ee loo baahan yahay ee hoose.
-5. Dooro Save Server. Tani waxay ku dartaa qoraal ku saabsan dashboardka; macnaheedu maaha in ciyaarta la dhameystiray rakibidda.
+5. Minecraft → Review → Install server    •    Waxyaabaha kale — Dooro Save Server. Tani waxay ku dartaa qoraal ku saabsan dashboardka; macnaheedu maaha in ciyaarta la dhameystiray rakibidda.
 6. Dooro qoraalkaas oo dooro Bilow. U oggolow inaad soo dejiso iyo diyaarinta bilowga ugu horeysa si aad u dhammaystirto, adoo raacaya tilmaamaha Synix.
 7. Dhameystir nidaam kasta oo ay leedahay ciyaarta, sida heshiis, diiwaangelinta koontada, ama abuurista kalfadhiga maamulaha server-ka ciyaarta.
 8. Isku biir kombiyuutarka ama qalab kale oo ku jira shabakadaada guriga. Marka ay taasi shaqeyso, ka hor intaadan ku darin mods ama wax ka beddelid weyn samee.
@@ -11859,19 +11859,19 @@ Xidhitaanka faahfaahinta ama daaqadda kormeerka khayraadka ma joojiso ciyaarta. 
 2. Hagaaji qoraalka goobaha server-ka si loo qeexo liisaska xulashada khariidadda, calaamadaha, iyo erayada sirta ah.
 
 3. Dukumiintiyada rasmiga ah: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Dooro daabacaadda Minecraft ka hor intaadan dooran mods ama goobaha isku xirnaanta. Java iyo Bedrock waa noocyo server oo kala duwan; Bedrock ma aha xamuulka Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Shabakadda shabakadda → Minecraft → Import server → Macmiilka folder (Java → Start.bat, Bedrock → bedrock_server.exe). Dooro daabacaadda Minecraft ka hor intaadan dooran mods ama goobaha isku xirnaanta. Java iyo Bedrock waa noocyo server oo kala duwan; Bedrock ma aha xamuulka Java.
 
 Samee server-ka
-1. Abuur gelitaanka Minecraft oo dooro Java ama Bedrock.
-2. Wixii Java, dooro nooca Minecraft, loader, iyo nooca loader-ka la jaan qaada ee ay bixiyaan xulashada.
-3. Dib u eeg adduunka, habka ciyaarta asalka ah, xadka ciyaaryahanka, xusuusta, dekedaha, iyo meelaha amniga ee awood u leh.
-4. Kaydso oo ka bilow Synix.
-5. Akhri heshiis kasta ama bilowga ugu horeeya ka hor intaadan aqbalin.
-6. Sug adduunka si uu u dhammeeyo loading, ka dibna ku biiro la mid ah daabacaadda macmiilka iyo version.
+1. New server → Java / Bedrock
+2. Server &amp; version → Magaca serverka, Ku rakib galka. Wixii Java, dooro nooca Minecraft, loader, iyo nooca loader-ka la jaan qaada ee ay bixiyaan xulashada.
+3. World &amp; network → Khariidadda / adduunka, Abuurka adduunka, Habka ciyaarta, Ciyaartoyda Max, Dekedaha (Java → Server RAM (GB), Query, RCON)
+4. Waa ikhtiyaar — Automation (Backups-ka, Dib u bilow) · Discord
+5. Review → Install server. Akhri heshiis kasta ama bilowga ugu horeeya ka hor intaadan aqbalin.
+6. Bilow. Sug adduunka si uu u dhammeeyo loading, ka dibna ku biiro la mid ah daabacaadda macmiilka iyo version.
 7. Ka hor intaadan ku darin qaababka shaqada.
 
 Java iyo BEDROCK
-Xulashada Java waxaa ka mid ah Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, iyo Purpur halkaas oo dhismaha la heli karo. Isticmaal nooca iyo dhiso xulashada; Paper iyo Purpur waxay isticmaalaan plugins, halka Fabric / Quilt, Forge, iyo NeoForge ay adeegsadaan qaababkooda isku midka ah. Synix waxay ka soo dejisaa adeeg bixiyaha rasmiga ah waqtiga hawlgalka la doortay.
+Java → Server &amp; version → Daabacaadda ciyaarta + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Qalabka wax lagu daro. Hubi metadata JAR iyo ku xiran, maareynta add-ons gaar ah, ama dib u eegista xirmo server dhamaystiran. Isticmaal nooca saxda ah ee ciyaarta iyo qaab dhismeedka loader. Baadhitaannada iswaafajinta waa talooyin mana caddeeyaan in koodhku amaan yahay ama in mod kasta uu shaqeyn doono.
 
 Bedrock wuxuu isticmaalaa xirmada rasmiga ah ee Bedrock Dedicated Server mana isticmaalo Java.
 
@@ -11881,14 +11881,14 @@ Dooro loaderka ay u baahan yihiin mods aad. U dhigma nooca Minecraft, loaders, k
 Xirmooyinka Fabric / Quilt, Forge, NeoForge, iyo plug-server ma beddeli karaan. Abuuritaanka faylka mods ama plugins ma rakibto loaderka loo baahan yahay ama nidaamka server-ka. Browse Catalog ma aha modpack ama rakibaadda ku tiirsan.
 
 Qaabka loo qaabeeyo
-Hagaajinta waxay maamushaa server.properties iyo goobaha daabacaadda gaarka ah. Java sidoo kale waxay bixisaa habka daawadayaasha. Qiimaha farsamada iyo amarradu waxay sii joogaan qaabka ay Minecraft filayso.
+Qalabka serverka → Daabacaadda (Java / Bedrock). Java sidoo kale waxay bixisaa habka daawadayaasha. Qiimaha farsamada iyo amarradu waxay sii joogaan qaabka ay Minecraft filayso.
 
-Xulashada Server-ka, fur Xarunta Xakamaynta Minecraft. Bogga Settings wuxuu ku taxan yahay faylasha qaabeynta server-ka ee la tafatiri karo. Edit File waxay bixisaa text edit; Structured Editor wuxuu bixiyaa tifaftiraha hadda jira ee aqoon u leh qaabka. Labaduba waxay badbaadiyaan isbeddellada inta serverku joojinayo. Qiimaha la yaqaan ee server.properties sida dekedaha, xadka ciyaaryahanka, adduunka, abuurka, habka, iyo goobaha amarka-channel ayaa sidoo kale cusbooneysiinaya gelitaanka badbaadiyey ee Synix. Magaca lagu xayeysiiyay/MOTD waa ka go'an yahay magaca diiwaangelinta maxalliga ah. Goobaha aan la aqoon ee mod-ka ayaa ku jira faylashooda.
+Jooji → Goobaha &amp; files → Hagaaji faylka la doortay / Tifaftiraha qaabeysan. Hagaaji faylasha qaabeynta server.properties iyo mod / plugin. Qiimaha loo isticmaalo Synix waa la hagaajinayaa marka server.properties lagu keydiyo. Magaca lagu xayeysiiyay / MOTD waa ka duwan yahay magaca maxalliga ah ee qoraalkan. Cusboonaysiinta dib-u-dejinta qaabeynta dibedda inta la joojiyay.
 
 Synix waxay dib u akhrisaa goobahaas ka hor intaadan wax ka bedelin qoraalka ama bilaabin, iyo marka la isticmaalo Cusboonaysiinta iyadoo la joojiyay. Haddii wax ka beddelka dibadda aan sax ahayn ama uu khilaafsan yahay qoraal kale, hagaajinta dhibaatada lagu magacaabay halkii aad ku bilaabi lahayd server-ka si joogto ah. Tifaftiraha ayaa diidaya in uu dib u qoro faylka la beddelay tan iyo markii la furay; dib u fur si aad u buuxiso waxyaabaha cusub.
 
 BADALKA waqtiga server-ka
-Hayso keydka buuxda ee server-ka ka hor intaadan bedelin noocyada ama loaders. Dooro runtime cusub ee Setup, badbaadi qoraalka dib loo eegay, ka dibna dooro Codso Runtime in Minecraft Control Center. Synix waxay si gooni ah u diyaarinaysaa waqtiga hawlgalka rasmiga ah, waxay kaydisaa server.properties iyo faylasha adduunka, waxayna diiwaangelineysaa faylasha waqtiga hawlgalka ee la beddelay. Ma bilaabato serverka si otomaatig ah. Bilowgu waa la xannibay inta lagu jiro waqtiga socda ee la duubay iyo muuqaalka la doortay.
+Hayso keydka buuxda ee server-ka ka hor intaadan bedelin noocyada ama loaders. Qalabka serverka → Server &amp; version → Save changes → Muuqaalka guud → Install / update. Synix waxay si gooni ah u diyaarinaysaa waqtiga hawlgalka rasmiga ah, waxay kaydisaa server.properties iyo faylasha adduunka, waxayna diiwaangelineysaa faylasha waqtiga hawlgalka ee la beddelay. Ma bilaabato serverka si otomaatig ah. Bilowgu waa la xannibay inta lagu jiro waqtiga socda ee la duubay iyo muuqaalka la doortay.
 
 Dib u soo celinta faylka ma baabi'iso isbeddellada adduunka ee la sameeyay ka dib markii server-ku bilaabo. Weligaa ha u malayn in adduunka la furay Minecraft cusub ama qaabab kala duwan si ammaan ah loo buuxin karo waqtiga hawlgalka hore; dib u soo celinta taageerada buuxda ee ku habboon halkii.
 
@@ -12106,10 +12106,10 @@ Haddii dhibaatadu sii socoto, diiwaangelinta tallaabooyinka, qaladka saxda ah, i
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server-ka loo qoondeeyay wuxuu abuuraa GameUserSettings.ini. Synix waxay kaydisaa faylka la abuuray waxayna maamushaa goobaha serverka ee lagu bixiyo ikhtiyaarrada bilowga.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Waxay u baahan tahay Metamod:Source iyo SourceMod dhismaha la jaan qaada nooca server-ka. Plugins-ka .smx ee la soo aruuriyay waxay ku shaqeeyaan fortressforever/addons/sourcemod/plugins; Turjumaadaha, xogta ciyaarta iyo kordhinta ay la socdaan waxay haystaan faylkooda dukumiintiyada.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Imtixaanka isku xirka iyo tirinta ciyaartoyda</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>DHAGEYSO ama cusbooneysii MODPACK Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>DHAGEYSO ama cusbooneysii MODPACK Server
 1. Ka dhig server-ka buuxda oo jooji serverka. Isticmaal Synix oggolaanshaha caadiga ah ee Windows.
-2. Go'aami oo ku dheji nooca saxda ah ee xirmada Minecraft, load, iyo loader dhismaha ugu horeysay.
-3. Mods &amp; plugins → Xirmada dhoofinta / cusbooneysiinta  ·  JAR / ZIP / MRPACK
+2. Go'aami oo ku dheji nooca saxda ah ee xirmada Minecraft, load, iyo loader dhismaha ugu horeysay. Qalabka serverka → Server &amp; version → Save changes → Muuqaalka guud → Install / update
+3. Xarunta Xakamaynta Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mods server ikhtiyaari ah waa la dhaafay haddii aan lagu dooran Mods server ikhtiyaari ah ku dar. Wax soo saarka Modrinth ee macaamiisha oo keliya iyo qalabka macaamiisha lagu wareejiyo lama soo dhoofiyo.
 5. Dib u eeg natiijada baaritaanka, hubinta metadata, waxyaabaha la dhaafay, iyo dhammaan faylasha lagu daro, beddelidda, ama tirtirida. Xaqiiji kaliya haddii isha iyo isbeddelka ay ku habboon yihiin.
 6. Ku bilow gacanta ka dib markii rakibidda, akhri qalabka, iyo tijaabi isku xirnaanta macmiilka.
@@ -12572,14 +12572,14 @@ Jooji serverka ka hor intaadan dib u soo dejisan. Tani waxay beddeleysaa dhoofin
 Wixii aqoonsi bixiyaha maamula, Remove Selected waxay ka saartaa aqoonsigaas qaabeynta la taageeray ee Synix; ma aha xirmada dib u soo celinta maxalliga ah. Synix waxay diiwaangelisaa isbeddellada ay fuliso, ma aha wax kasta oo gacanta lagu hagaajinayo. Ka dhig gurmad madax banaan oo buuxa: ka saarista mod waxay ka dhigi kartaa adduunka mid aan la soo dejisan karin ama ka saarida waxyaabaha ay leedahay mod.
 
 Miiska madhan macnaheedu waa in aanay jirin wax dheeri ah oo la taageeray oo ku habboon aagga rakibidda iyo raadinta la doortay. Furan Raadinta iyo hubi profile, folder, iyo qaab-dhismeedka ka hor inta aadan u maleyn in dhammaan faylasha on disk ayaa la raadiyey.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Fur Add Server → Game Support Catalog si aad u hubiso waxa Synix uu ka ogyahay ciyaarta ka hor intaadan abuurin qoraal. Cataloggu wuxuu isticmaalaa qeexitaannada ku jira codsigaaga la rakibay.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Fur Add Server → Game Support Catalog si aad u hubiso waxa Synix uu ka ogyahay ciyaarta ka hor intaadan abuurin qoraal. Cataloggu wuxuu isticmaalaa qeexitaannada ku jira codsigaaga la rakibay.
 
 1. Raadi magaca ciyaarta.
 2. Isticmaal qaabeynta, xogta ciyaaryahanka, isdhexgalka, iswaafajinta, ama shaandhada xaqiijinta si loo yareeyo liiska.
 3. Dooro ciyaarta oo fur faahfaahinta, ama laba jeer guji safkeeda.
 4. Akhri qaabeynta la taageeray, barnaamijka server-ka, shuruudaha hore iyo macluumaadka xaqiijinta.
 
-Ka saar shaandhada haddii ciyaarta ay si lama filaan ah u maqnaato. Xulashada Minecraft ee Java iyo Bedrock waxay qayb ka yihiin socodka shaqada qaabeynta halkii ay noqon lahaayeen laba nidaam oo isbeddel ah.
+Shaandhaynta cad    •    Java / Bedrock → Shabakadda shabakadda → Minecraft
 
 Si taxaddar leh u akhri Aqoontaada
 Muuqaalku wuxuu bixin karaa qaabeyn la maareeyo, qaabeynta hagida, goobaha bilowga, ama taageero xaddidan / aasaasi ah. A fulinta ku qoran ama Steam AppID waxay sharxisaa sida ay u shaqeyso rakibidda; ma caddeeyo sii deynta ciyaarta oo dhan.
@@ -13011,17 +13011,17 @@ Keydso gurmadka asalka ah ilaa aad tijaabiso server-ka dib loo soo celiyay iyo x
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Sawirada</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods-yada la soo aruuriyay ee la jaan qaada waxay ku jiraan Mods/UserCode. U dhigma nooca Eco ee API oo ilaali hantida la socota ee loo baahan yahay.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Hawlgalka server-ka ayaa hadda socda</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Soo dejinta Server-ka jira wuxuu diiwaangeliyaa rakibidda la taageeray ee horeyba u jirtay disk. Ma aha dib u rakibidda waana ka duwan tahay soo dejinta xirmada wareejinta Synix oo dhameystiran.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Soo dejinta Server-ka jira wuxuu diiwaangeliyaa rakibidda la taageeray ee horeyba u jirtay disk. Ma aha dib u rakibidda waana ka duwan tahay soo dejinta xirmada wareejinta Synix oo dhameystiran.
 
 Ka hor intaadan soo dejisan
 Samee gurmad gaar ah, oo ay ku jiraan wax kasta oo lagu badbaadiyo ka baxsan galka rakibidda. Jooji serverka oo joojiso maareeyaha kale ama jadwalka in ay bilaabi kartaa halka Synix maareynta.
 
 Diiwaangelinta rakibidda
-1. Dooro Add Server → Import Server jira.
+1. Minecraft → Import server    •    Waxyaabaha kale — Dooro Add Server → Import Server jira.
 2. Dooro faylka rakibidda server-ka dhabta ah, ma aha waddo gaaban, file ZIP, ama faylka macmiilka ciyaarta.
 3. U oggolow in Synix uu kormeero, ka dibna xaqiiji ciyaarta la ogaaday, daabacaadda, fulinta, iyo goobaha.
 4. Bixi magaca gaarka ah ee qoraalka oo buuxi qiimaha maqan.
-5. Dhameystir soo dejinta, fur Configure, iyo dib u eegista waddooyinka iyo dekedaha.
+5. Minecraft → Qalabka serverka → World &amp; network (Dekedaha)    •    Waxyaabaha kale — Dhameystir soo dejinta, fur Configure, iyo dib u eegista waddooyinka iyo dekedaha.
 6. Run Diyaar, ka dibna samee hal bilow la xakameeyo. Hubi in adduunka la doonayo iyo qaabeynta la buuxiyay.
 
 Waa maxay isbeddelka muhiimka ah
@@ -13732,7 +13732,7 @@ Xulashooyinka Satisfactory ee tooska ah ee API waxay ku jiraan Xarunta Xakamaynt
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Isticmaal shahaadooyinka mashruuca CurseForge ee lagu amray iyadoo la adeegsanayo doodda -mods ee ciyaarta. Xirmooyinka WindowsServer ee la kariyey iyo aqoonsiga bixiyaha waa inay la jaan qaadaan; nuqul ka sameynta .uplugin folder kaliya ma diiwaangeliso mod bixiyaha maamulay.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ku sii soco kaliya ka dib markaad dib u eegto tallaabooyinka loo baahan yahay ee qaabeynta.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Diyaar</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Dooro Qorshee server jira, ama isticmaal daaqadda qaabeynta intaad abuureyso mid. Isbeddel kaliya goobaha khuseeya ciyaartaada.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Qalabka serverka    •    Waxyaabaha kale — Dooro Qorshee server jira, ama isticmaal daaqadda qaabeynta intaad abuureyso mid. Isbeddel kaliya goobaha khuseeya ciyaartaada.
 
 Hababka bilowga ah iyo kuwa horumarsan
 Habka bilowga wuxuu xooga saaraa goobaha caadiga ah iyo amarka bilowga lagu talinayo. Habka sare wuxuu muujinayaa xakamaynta farsamada dheeraadka ah, oo ay ku jiraan RCON taageeray iyo ikhtiyaarrada bilowga cayriin. Isbedelka habka ma tirtiro qiimaha badbaadiyey. Ogeysiisyada Discord waxaa lagu heli karaa labada qaab.

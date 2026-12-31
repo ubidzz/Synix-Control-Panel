@@ -11636,13 +11636,13 @@ ARK ga-ebudata mod a si {2} mgbe ị na-amalite ihe nkesa. Synix anaghị edetu 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Nbudata na Ọganihu</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java nwere rcon.password; Bedrock enweghị wuru n'ime Java RCON njedebe. Nkwado nhazi UTF-8 anaghị edozi njikwa akara nke onye ahịa RCON ọ bụla. Chọpụta kpọmkwem ihe nkesa na onye ahịa ọnụ.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Debe ngwugwu ọdịnaya ọ bụla na filelist.xml ọnụ ma mee ka ngwugwu dị na nhazi ihe nkesa. The bipụtara ndu flags version-adabere nkọwa; nyochaa ụzọ ndị dị ugbu a.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Jiri ntuziaka a mepụta ihe nkesa mbụ gị. Synix na-agba ya na PC a, ya mere hapụ PC ahụ ka ndị mmadụ na-egwu egwu. Ị adịghị mkpa dee a igba egbe iwu maka a nkịtị akwado ntọlite.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Jiri ntuziaka a mepụta ihe nkesa mbụ gị. Synix na-agba ya na PC a, ya mere hapụ PC ahụ ka ndị mmadụ na-egwu egwu. Ị adịghị mkpa dee a igba egbe iwu maka a nkịtị akwado ntọlite.
 
-1. Mepee Synix ma mee ka nyocha nke ịdabere na SteamCMD rụchaa.
-2. Họrọ Tinye Server, wee mepụta ihe nkesa ọhụrụ. Ọ bụrụ na faịlụ ihe nkesa adịlarị, họrọ mbubata ihe nkesa dị ugbu a kama.
-3. Na General, tinye aha ihe nkesa pụrụ iche ma họrọ egwuregwu. Họrọ mbipụta, nsụgharị egwuregwu, ma ọ bụ loader ma ọ bụrụ na nhọrọ ndị ahụ pụtara.
+1. Synix → Nchịkọta njikwa ihe nkesa → Minecraft    •    Ndị ọzọ — Mepee Synix ma mee ka nyocha nke ịdabere na SteamCMD rụchaa.
+2. Minecraft → New server / Import server    •    Ndị ọzọ — Họrọ Tinye Server, wee mepụta ihe nkesa ọhụrụ. Ọ bụrụ na faịlụ ihe nkesa adịlarị, họrọ mbubata ihe nkesa dị ugbu a kama.
+3. Minecraft → Server &amp; version (Aha njikwa, Wụnye nchekwa)    •    Ndị ọzọ — Na General, tinye aha ihe nkesa pụrụ iche ma họrọ egwuregwu. Họrọ mbipụta, nsụgharị egwuregwu, ma ọ bụ loader ma ọ bụrụ na nhọrọ ndị ahụ pụtara.
 4. Jide ụkpụrụ ndị a tụrụ aro ya ma ọ bụrụ na ị chọghị ihe dị iche. Nyochaa peeji nke ntọala enyere ma dozie ozi nhazi chọrọ kpọmkwem na ala.
-5. Họrọ Save Server. Nke a na-agbakwunye ihe ntinye na dashboard; nke ahụ apụtaghị na egwuregwu ahụ agwụla nrụnye.
+5. Minecraft → Review → Install server    •    Ndị ọzọ — Họrọ Save Server. Nke a na-agbakwunye ihe ntinye na dashboard; nke ahụ apụtaghị na egwuregwu ahụ agwụla nrụnye.
 6. Họrọ ntinye ahụ ma họrọ Malite. Kwe ka nbudata na nkwadebe mmalite mbụ rụchaa, na-agbaso ihe ọ bụla Synix na-egosi.
 7. Mezue nhazi ọ bụla nke egwuregwu ahụ nwere, dịka nkwekọrịta, ịbanye na akaụntụ, ma ọ bụ ịmepụta nnọkọ na njikwa sava ya n'ime egwuregwu.
 8. Jikọọ site na kọmputa a ma ọ bụ ngwaọrụ ọzọ na netwọkụ ụlọ gị. Ozugbo nke ahụ rụpụtara, mepụta nkwado ndabere tupu ị gbakwunye mods ma ọ bụ mee mgbanwe ndị dị mkpa.
@@ -11859,19 +11859,19 @@ Imechi ihe ọmụma ma ọ bụ windo na-enyocha ihe onwunwe adịghị akwụs
 2. Dezie edemede ntọala ihe nkesa iji kọwaa ndepụta nhọrọ map, tickers, na okwuntughe.
 
 3. Ihe odide gọọmentị: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Họrọ mbipụta Minecraft tupu ịhọrọ mods ma ọ bụ ntọala njikọ. Java na Bedrock bụ ụdị sava dị iche iche; Bedrock abụghị a Java loader.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Nchịkọta njikwa ihe nkesa → Minecraft → Import server → Njikwa ihe nkesa (Java → Start.bat, Bedrock → bedrock_server.exe). Họrọ mbipụta Minecraft tupu ịhọrọ mods ma ọ bụ ntọala njikọ. Java na Bedrock bụ ụdị sava dị iche iche; Bedrock abụghị a Java loader.
 
 Ịtọlite Ihe Nlekọta Ọrụ
-1. Mepụta ntinye Minecraft ma họrọ Java ma ọ bụ Bedrock.
-2. N'ihi na Java, họrọ Minecraft version, loader, na dakọtara loader version nyere site selectors.
-3. Nyochaa ụwa, ọnọdụ egwuregwu nwa amaala, njedebe onye ọkpụkpọ, ebe nchekwa, ọdụ ụgbọ mmiri, na mpaghara nchebe enyere.
-4. Chekwaa ma malite site na Synix.
-5. Gụọ nkwekọrịta ọ bụla ma ọ bụ malite ozugbo tupu ị nabata ya.
-6. Chere ka ụwa rụchaa loading, mgbe ahụ jikọọ na kwekọrọ ekwekọ ahịa mbipụta na version.
+1. New server → Java / Bedrock
+2. Server &amp; version → Aha njikwa, Wụnye nchekwa. N'ihi na Java, họrọ Minecraft version, loader, na dakọtara loader version nyere site selectors.
+3. World &amp; network → Map / ụwa, Mkpụrụ ụwa, Ọnọdụ egwuregwu, Ndị Egwuregwu Max, Ọdụ ụgbọ mmiri (Java → Server RAM (GB), Query, RCON)
+4. Nhọrọ — Automation (Nkwado ndabere, Malitegharịa ekwentị) · Discord
+5. Review → Install server. Gụọ nkwekọrịta ọ bụla ma ọ bụ malite ozugbo tupu ị nabata ya.
+6. Malite. Chere ka ụwa rụchaa loading, mgbe ahụ jikọọ na kwekọrọ ekwekọ ahịa mbipụta na version.
 7. Mee nkwado ndabere na mpaghara ọrụ tupu ị gbakwunye mods.
 
 JAVA NA BEDROCK
-Nhọrọ Java gụnyere Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur ebe nrụpụta dị. Jiri version na-ewu selectors; Paper na Purpur na-eji plugins, ebe Fabric / Quilt, Forge, na NeoForge na-eji mods ha kwekọrọ. Synix na-ebudata oge ọsọ ahọpụtara site n'aka onye na-eweta ọrụ ya.
+Java → Server &amp; version → Egwuregwu version + Nchaji. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Nyochaa metadata JAR na dabere, jikwaa mgbakwunye nke ọ bụla, ma ọ bụ nyochaa ngwugwu ihe nkesa zuru ezu. Jiri ụdị egwuregwu ahụ na ụdị loader ahụ. Nnyocha kwekọrọ ekwekọ bụ ndụmọdụ ma egosipụtaghị na koodu ahụ dị nchebe ma ọ bụ na mod ọ bụla ga-arụ ọrụ.
 
 Bedrock na-eji ọrụ Bedrock Dedicated Server ngwugwu ma anaghị eji Java.
 
@@ -11881,14 +11881,14 @@ Họrọ loader chọrọ site gị mods. Dabara na Minecraft version, loader, d
 Fabric / Quilt, Forge, NeoForge, na ngwa mgbakwunye-ihe nkesa ngwugwu abụghị interchangeable. Ịmepụta folda mods ma ọ bụ plugins adịghị arụnye loader ma ọ bụ usoro ihe nkesa achọrọ. Nchọgharị katalọgụ abụghị akpaghị aka modpack ma ọ bụ dabere echichi.
 
 Nhazi
-Nhazi na-achịkwa server.properties na ntọala edition. Java na-enyekwa ọnọdụ Spectator. Technical ụkpụrụ na iwu ịnọgide na-ụdị Minecraft atụ anya.
+Ntọala ihe nkesa → Mbipụta (Java / Bedrock). Java na-enyekwa ọnọdụ Spectator. Technical ụkpụrụ na iwu ịnọgide na-ụdị Minecraft atụ anya.
 
-Site Server Nhọrọ, na-emeghe Minecraft Control Center. Peeji Ntọala ya na-edepụta faịlụ nhazi nhazi nke ihe nkesa ahụ. Dezie faịlụ na-enye ederede edezi; Structured Editor na-enye onye editọ dị ugbu a maara usoro. Ha abụọ na-echekwa mgbanwe mgbe a kwụsịrị ihe nkesa ahụ. Amaara server.properties uru dị ka ọdụ ụgbọ mmiri, onye ọkpụkpọ ịgba, ụwa, mkpụrụ, mode, na iwu-channel ntọala kwa emelite Synix echekwara ntinye. Aha a na-akpọsa / MOTD dị iche na aha ntinye mpaghara. Ntọala mod ndị a na-amaghị ama na-anọgide n'ime faịlụ nke ha.
+Kwụsị ya → Ntọala &amp; faịlụ → Dezie faịlụ ahọpụtara / Nchịkọta nchịkọta akụkọ. Dezie server.properties na mod / ngwa mgbakwunye nhazi faịlụ. Uru eji Synix na-synchronized mgbe server.properties na-echekwa. Aha a na-akpọsa / MOTD dị iche na aha mpaghara nke ntinye a. Refresh na-ebugharị mgbanwe nhazi mpụga mgbe ọ kwụsịrị.
 
 Synix na-agụghachi ntọala ndị a tupu edezi ntinye ma ọ bụ malite ya, na mgbe a na-eji Refresh mgbe akwụsị. Ọ bụrụ na nhazi mpụga adịghị irè ma ọ bụ na-emegiderịta ya na ntinye ọzọ, dozie nsogbu a kpọrọ aha kama ịmalite ihe nkesa ugboro ugboro. Onye editọ na-ajụ ịdegharị faịlụ gbanwere kemgbe emeghe ya; meghee ya ọzọ iji bulite ọdịnaya ọhụrụ.
 
 ỊGbanwe Oge A Na - eji Eme Ihe
-Debe nkwado ndabere zuru ezu nke ihe nkesa tupu ị gbanwee nsụgharị ma ọ bụ ndị na-ebu ibu. Họrọ oge ọhụrụ na Ntọala, chekwaa ntinye a nyochara, wee họrọ Tinye Runtime na Minecraft Control Center. Synix na-akwadebe oge ịgba ọsọ gọọmentị iche, na-echekwa server.properties na nchekwa ụwa, ma na-edekọ faịlụ agba ọsọ gbanwere. Ọ naghị arụ ọrụ na-akpaghị aka. Malite na-egbochi mgbe ndekọ runtime na họrọ profaịlụ ekwekọghị.
+Debe nkwado ndabere zuru ezu nke ihe nkesa tupu ị gbanwee nsụgharị ma ọ bụ ndị na-ebu ibu. Ntọala ihe nkesa → Server &amp; version → Save changes → Nkọwapụta → Install / update. Synix na-akwadebe oge ịgba ọsọ gọọmentị iche, na-echekwa server.properties na nchekwa ụwa, ma na-edekọ faịlụ agba ọsọ gbanwere. Ọ naghị arụ ọrụ na-akpaghị aka. Malite na-egbochi mgbe ndekọ runtime na họrọ profaịlụ ekwekọghị.
 
 Ntughari faịlụ adịghị ewepụ mgbanwe ụwa emere mgbe ihe nkesa malitere. Echela na ụwa meghere na ọhụrụ Minecraft ma ọ bụ dị iche iche mods nwere ike n'enweghị ike ibugote site okenye runtime; weghachite nkwado zuru ezu kwekọrọ na ya kama.
 
@@ -12106,10 +12106,10 @@ Lelee ikike nke profaịlụ na ọnọdụ ugbu a. A na-egbochi ụfọdụ nh�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ihe nkesa raara onwe ya nye na-emepụta GameUserSettings.ini. Synix na-echekwa faịlụ ahụ mepụtara ma jikwaa ntọala sava nyere site na nhọrọ mmalite.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Achọrọ a dakọtara Metamod:Source na SourceMod wuru maka a nkesa version. Compiled .smx plugins na-aga na fortressforever/addons/sourcemod/plugins; Nsụgharị, gamedata na ndọtị ndị so ya na-echekwa nchekwa ha edepụtara.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ule Njikọ na Ọnụ ọgụgụ Ndị Ọkpụkpọ</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Wụnye ma ọ bụ melite a Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Wụnye ma ọ bụ melite a Server MODPACK
 1. Mee nkwado ndabere nke ihe nkesa zuru ezu ma kwụsị ihe nkesa ahụ. Jiri Synix na ikike Windows nkịtị.
-2. Ntọala ma tinye kpọmkwem Minecraft version nke ngwugwu, loader, na loader ewu mbụ.
-3. Mods &amp; plugins → Import / update ngwugwu  ·  JAR / ZIP / MRPACK
+2. Ntọala ma tinye kpọmkwem Minecraft version nke ngwugwu, loader, na loader ewu mbụ. Ntọala ihe nkesa → Server &amp; version → Save changes → Nkọwapụta → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. A na-ahapụ moddị ihe nkesa nhọrọ ọ gwụla ma ahọpụtara Gụnye Mods ihe nkesa nhọrọ. A naghị ebubata ihe ntinye Modrinth maka ndị ahịa naanị na ndị ahịa overrides.
 5. Nyochaa nsonaazụ nyocha, nyochaa metadata, ọdịnaya a na-agbada, na faịlụ ọ bụla a ga-agbakwunye, dochie, ma ọ bụ wepụ. Naanị kwado ya ma ọ bụrụ na isi iyi na mgbanwe ndị ahụ kwesịrị ekwesị.
 6. Malitere aka mgbe arụnyere, gụọ njikwa ahụ, ma nwalee njikọ onye ahịa kwekọrọ.
@@ -12572,14 +12572,14 @@ Kwụsị ihe nkesa ahụ tupu i weghachite ya. Nke a na-atụgharị ihe niile 
 Maka onye na-eweta njikwa ID, Wepụ Nhọrọ wepu ID ahụ site na nhazi nke Synix kwadoro; ọ bụghị nkwakọba ihe dị n'ógbè. Synix ndekọ mgbanwe ọ na-arụ, ọ bụghị kwa ntuziaka edezi. Debe nkwado ndabere zuru ezu nke ihe nkesa: iwepụ mod nwere ike ime ka ụwa ghara ibudata ma ọ bụ wepu ọdịnaya nke mod.
 
 A efu tebụl pụtara na ọ dịghị akwado add-ons dabara na họrọ wụnye ebe na search. Hapụ Nchọta ma chọpụta profaịlụ, nchekwa, na usoro tupu ị chee na achọpụtara faịlụ niile dị na diski.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Mepee Add Server → Game Support Catalog iji chọpụta ihe Synix maara banyere egwuregwu tupu ịmepụta ntinye. Nkọwa ahụ na-eji nkọwa ndị dị na ngwa ị wụnye.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Mepee Add Server → Game Support Catalog iji chọpụta ihe Synix maara banyere egwuregwu tupu ịmepụta ntinye. Nkọwa ahụ na-eji nkọwa ndị dị na ngwa ị wụnye.
 
 1. Chọọ aha egwuregwu ahụ.
 2. Jiri nhazi, onye ọkpụkpọ-data, crossplay, ndakọrịta, ma ọ bụ nyocha nzacha iji belata ndepụta.
 3. Họrọ egwuregwu ahụ ma mepee nkọwa ya, ma ọ bụ pịa okpukpu abụọ n'ahịrị ya.
 4. Gụọ nkwado ntọala, ihe nkesa-usoro, chọrọ, na nkwenye ozi.
 
-Wepụ ihe nzacha ahụ ma ọ bụrụ na egwuregwu ahụ adịghị anya. Nhọrọ Minecraft nke Java na Bedrock bụ akụkụ nke ọrụ nhazi ya kama ịbụ usoro mod abụọ gbanwere.
+Ihe Ntụziaka Ndị Dị Mkpa    •    Java / Bedrock → Nchịkọta njikwa ihe nkesa → Minecraft
 
 Jiri Nlezianya Na-agụ Ihe Ndị I Nwere Ike Ime
 A profaịlụ nwere ike na-enye jikwaa nhazi, guided ntọlite, mmalite ntọala, ma ọ bụ nanị / isi nkwado. A depụtara executable ma ọ bụ Steam AppID na-akọwa otú echichi na-arụ ọrụ; ọ naghị akwado mbipụta egwuregwu ọ bụla.
@@ -13011,17 +13011,17 @@ Debe nkwado ndabere mbụ ruo mgbe ị nwalere ihe nkesa ahụ weghachiri na nji
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ihe ndị a na-eme</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Compatible compiled mods na-aga na Mods / UserCode. Kwado nsụgharị Eco nke API ma chekwaa ihe ndị dị mkpa.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>A na-arụ ọrụ ihe nkesa ugbu a</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Ibubata Ihe nkesa dị adị na-edekọ nrụnye akwadoro nke dịlarị na diski. Ọ bụghị reinstall na dị iche na mbubata a zuru ezu Synix nyefe ngwugwu.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Ibubata Ihe nkesa dị adị na-edekọ nrụnye akwadoro nke dịlarị na diski. Ọ bụghị reinstall na dị iche na mbubata a zuru ezu Synix nyefe ngwugwu.
 
 Tupu I Bịa n'Ebe Ọzọ
 Mee nkwado ndabere iche, gụnyere nchekwa ọ bụla na-abụghị nchekwa nrụnye. Kwụsị ihe nkesa ahụ ma gbanyụọ onye njikwa ọzọ ma ọ bụ onye nhazi oge nke nwere ike ịmalite ya mgbe Synix na-achịkwa ya.
 
 Debanye aha Ntinye
-1. Họrọ Tinye ihe nkesa → Bubata ihe nkesa dị adị.
+1. Minecraft → Import server    •    Ndị ọzọ — Họrọ Tinye ihe nkesa → Bubata ihe nkesa dị adị.
 2. Họrọ nchekwa nrụnye ihe nkesa n'ezie, ọ bụghị ụzọ mkpirisi, faịlụ ZIP, ma ọ bụ nchekwa onye ahịa egwuregwu.
 3. Ka Synix nyochaa ya, wee kwado egwuregwu ahụ achọpụtala, mbipụta, arụ ọrụ, na ntọala.
 4. Nye ntinye aha pụrụ iche ma jupụta uru ọ bụla na-efu.
-5. Mechaa mbubata, mepee Nhazi, ma nyochaa ụzọ ya na ọdụ ụgbọ mmiri ya.
+5. Minecraft → Ntọala ihe nkesa → World &amp; network (Ọdụ ụgbọ mmiri)    •    Ndị ọzọ — Mechaa mbubata, mepee Nhazi, ma nyochaa ụzọ ya na ọdụ ụgbọ mmiri ya.
 6. Na-agba ọsọ Njikere, mgbe ahụ na-eme otu njikwa mmalite. Lelee na ụwa a chọrọ na nhazi ahụ dị n'elu.
 
 Ihe Ndị Na-agbanwe
@@ -13732,7 +13732,7 @@ Nhọrọ Satisfactory nke API dị na Control Center ya ma dị iche na idezi f
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Jiri iwu CurseForge oru ID na egwuregwu si -mods arụmụka. Ihe ngwugwu WindowsServer a kwadebere na njirimara onye na-eweta ya ga-abụ otu; idetuo a .uplugin nchekwa naanị adịghị ahazi a na-eweta-jikwaa mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Na-aga n'ihu naanị mgbe ị nyochachara usoro nhazi chọrọ.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>NWEERE</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Họrọ Nhazi maka ihe nkesa dị adị, ma ọ bụ jiri windo nhazi mgbe ị na-eke otu. Naanị gbanwee ubi ndị metụtara egwuregwu gị.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Ntọala ihe nkesa    •    Ndị ọzọ — Họrọ Nhazi maka ihe nkesa dị adị, ma ọ bụ jiri windo nhazi mgbe ị na-eke otu. Naanị gbanwee ubi ndị metụtara egwuregwu gị.
 
 ỤMỤ NDỊ NA-ABỤ ỤMỤ NDỊ NA-ABỤ ỤMỤ
 Ọnọdụ onye mbido na-emesi ntọala ndị a na-ahụkarị na iwu ntọlite a tụrụ aro. Ọnọdụ dị elu na-ekpughe njikwa teknụzụ ndị ọzọ, gụnyere nkwado RCON na nhọrọ mmalite raw. Ịgbanwe ọnọdụ adịghị ehichapụ echekwara ụkpụrụ. Nkwupụta Discord dị na ọnọdụ abụọ ahụ.

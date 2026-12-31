@@ -11636,13 +11636,13 @@ Beidh ARK a íoslódáil an mod ó {2} nuair a thosóidh tú an fhostóir. Ní d
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Íosluchtuithe agus Dul Chun Cinn</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Tá rcon.password ag Java; Ní bheidh aon cheann scríbe Java RCON suiteáilte sa Bedrock. Ní leagann tacaíocht chomhchuibhiúcháin UTF-8 an bainistiú carachtair de gach gcliant RCON síos. Déan fíorú ar an bhfostóir agus ar an gcliaint go díreach le chéile.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Coinnigh gach pacáiste ábhair agus filelist.xml le chéile agus comhlánaigh pacáistí i gconfigúireacht an tseirbhís. Na sonraí atá foilsithe ar na treoracha treorach atá ag brath ar an leagan; tástáil a dhéanamh ar na bealaí reatha.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Úsáid an treoir seo chun do chéad sheirbhís a chruthú. Ritheann Synix é ar an ríomhaire seo, mar sin lig an ríomhaire ar fad agus daoine ag imirt. Ní gá duit ordú seoltóireachta a scríobh do shuiteáil tacaithe gnáth.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Úsáid an treoir seo chun do chéad sheirbhís a chruthú. Ritheann Synix é ar an ríomhaire seo, mar sin lig an ríomhaire ar fad agus daoine ag imirt. Ní gá duit ordú seoltóireachta a scríobh do shuiteáil tacaithe gnáth.
 
-1. Oscail Synix agus lig don scrúdú ag brath ar SteamCMD críochnú.
-2. Roghnaigh Add Server, ansin cruthú seirbhíseach nua. Más rud é go bhfuil na comhaid seirbhíseora ann cheana féin, roghnaigh an t-Seirbhís atá ann a Iompú in ionad.
-3. Ar Ghinearálta, cuir ainm uathúil an fhostóir agus roghnaigh an cluiche. Roghnaigh an t-eisiúint, an leagan cluiche, nó loader má tá na roghanna sin le feiceáil.
+1. Synix → Painéal na bhFreastalaitheComment → Minecraft    •    Eile — Oscail Synix agus lig don scrúdú ag brath ar SteamCMD críochnú.
+2. Minecraft → New server / Import server    •    Eile — Roghnaigh Add Server, ansin cruthú seirbhíseach nua. Más rud é go bhfuil na comhaid seirbhíseora ann cheana féin, roghnaigh an t-Seirbhís atá ann a Iompú in ionad.
+3. Minecraft → Server &amp; version (Ainm an fhreastalaí, Suiteáil fillteán)    •    Eile — Ar Ghinearálta, cuir ainm uathúil an fhostóir agus roghnaigh an cluiche. Roghnaigh an t-eisiúint, an leagan cluiche, nó loader má tá na roghanna sin le feiceáil.
 4. Coinnigh na luachanna molta mura dteastaíonn rud éigin eile uait. Athbhreithniú ar na leathanaigh socrúcháin atá cumhdaithe agus réiteach an teachtaireacht réamhshocraithe riachtanacha ar an bonn.
-5. Roghnaigh Save Server. Cuirfidh sé seo iontráil ar an bpáirc treoracha; ní chiallaíonn sé go bhfuil an cluiche críochnaithe suiteáil.
+5. Minecraft → Review → Install server    •    Eile — Roghnaigh Save Server. Cuirfidh sé seo iontráil ar an bpáirc treoracha; ní chiallaíonn sé go bhfuil an cluiche críochnaithe suiteáil.
 6. Roghnaigh an iontráil sin agus roghnaigh Tosaigh. Lig don íoslódáil agus do ullmhúchán tosaigh a chríochnú, ag leanúint aon iarratais a thaispeánann Synix.
 7. Críochnaigh aon shuiteáil atá faoi úinéireacht an chluiche, mar shampla comhaontú, clárú isteach ar chuntas, nó seisiún a chruthú ina bhainisteoir seirbhíseach sa chluiche.
 8. Déan teagmháil ón ríomhaire seo nó ó ghléas eile ar do líonra baile. Nuair a oibríonn sé sin, cruthaigh saoilíneacht sula gcuireann tú mod nó sula ndéanann tú athruithe móra.
@@ -11859,19 +11859,19 @@ Ní stopann an cluiche a dhúnadh sonraí nó fuinneog monatóireachta acmhainn�
 2. Leasuigh an script socrúcháin seirbhíseach chun liostaí roghnaithe mapa, tickers agus pasfhocail a shainiú.
 
 3. Taispeántas oifigiúil: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Roghnaigh an leagan Minecraft sula roghnaíonn tú mods nó socruithe nasc. Is cineálacha seirbhíseach ar leith iad Java agus Bedrock; Ní lodaitheoir Bedrock é Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Painéal na bhFreastalaitheComment → Minecraft → Import server → Fillteán Freastalaí (Java → Start.bat, Bedrock → bedrock_server.exe). Roghnaigh an leagan Minecraft sula roghnaíonn tú mods nó socruithe nasc. Is cineálacha seirbhíseach ar leith iad Java agus Bedrock; Ní lodaitheoir Bedrock é Java.
 
 Socraigh an Freastalaí
-1. Cruthaigh iontráil Minecraft agus roghnaigh Java nó Bedrock.
-2. Maidir le Java, roghnaigh an leagan Minecraft, loader, agus an leagan loader comhoiriúnach a thairgeann na roghnútóirí.
-3. Athbhreithniú ar an domhan, modh cluiche náisiúil, teorainn imreoir, cuimhne, portanna, agus na réimsí slándála a chumasú.
-4. Cuardaigh agus tosú trí Synix.
-5. Léigh aon chomhaontú nó tosú ar dtús roimh a ghlacadh leis.
-6. Feicfidh tú go dtí go mbeidh an domhan críochnaithe a uaslódáil, ansin aontaigh leis an eisiúint agus an leagan custaiméir ag teacht le chéile.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ainm an fhreastalaí, Suiteáil fillteán. Maidir le Java, roghnaigh an leagan Minecraft, loader, agus an leagan loader comhoiriúnach a thairgeann na roghnútóirí.
+3. World &amp; network → Léarscáil / domhan, Síol an Domhain, Mód Cluiche, Imreoirí Uasta, Portanna (Java → Freastalaí RAM (GB), Query, RCON)
+4. Roghnach — Automation (Cúltacaí, Atosaigh) · Discord
+5. Review → Install server. Léigh aon chomhaontú nó tosú ar dtús roimh a ghlacadh leis.
+6. Tosaigh. Feicfidh tú go dtí go mbeidh an domhan críochnaithe a uaslódáil, ansin aontaigh leis an eisiúint agus an leagan custaiméir ag teacht le chéile.
 7. Coinnigh ar ais an saol oibre sula gcuireann tú mods.
 
 JAVA AGUS BEDROCK
-Cuimsíonn roghanna Java Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, agus Purpur nuair a bhíonn tógálacha ar fáil. Bain úsáid as an leagan agus roghnaithe a thógáil; Úsáideann Paper agus Purpur plugan, agus úsáideann Fabric / Quilt, Forge, agus NeoForge a modhanna comhfhreagracha. Glacann Synix an t-am rith roghnaithe as a sholáthraí oifigiúil.
+Java → Server &amp; version → Leagan an chluiche + Luchtóir. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Breiseáin. Déan tástáil ar metadata agus ag brathanna JAR, bainistiú breiseáin aonair, nó athbhreithniú ar phacáiste seirbhíseach iomlán. Úsáid an pacáiste a leagan cluiche cruinn agus loader tógáil. Advisory only are compatible checks and do not prove that code is safe or that every mod will work.
 
 Úsáideann Bedrock an pacáiste Freastalaí Tiomnaithe oifigiúil Bedrock agus ní úsáideann sé Java.
 
@@ -11881,14 +11881,14 @@ Roghnaigh an loader a éilíonn do mods. Coinnigh an leagan Minecraft, loader, b
 Ní féidir pacáistí Fabric / Quilt, Forge, NeoForge, agus plugin-server a mhalartú. Ní chuirfidh an lodaitheoir nó an creat seirbhíseach is gá i bhfeidhm nuair a dhéantar cóta mod nó breiseáin a chruthú. Níl Catalog Browse suiteáil modpack nó brath uathoibríoch.
 
 CUMRAÍOCHT
-Configure manages server.properties and edition-specific settings. Cuireann Java an modh Spéictóir ar fáil freisin. Coinníonn luachanna teicniúla agus ordúanna an fhoirm atá ag súil le Minecraft.
+Socrú Freastalaí → Eagrán (Java / Bedrock). Cuireann Java an modh Spéictóir ar fáil freisin. Coinníonn luachanna teicniúla agus ordúanna an fhoirm atá ag súil le Minecraft.
 
-Ó Roghanna Freastalaí, oscail Ionad Rialaithe Minecraft. Liostaíonn a leathanach Socruithe comhaid chumraíochta in-eagarthóireachta an fhreastalaí. Cuireann Edit File eagarthóireacht téacs ar fáil; Soláthraíonn Eagarthóir Struchtúrtha an t-eagarthóir atá ann cheana féin a bhfuil eolas aige ar fhormáid. Sábhálann an dá athruithe nuair a stoptar an freastalaí. Luachanna server.properties ar a dtugtar mar chalafoirt, teorainn imreoir, domhan, síol, modh, agus socruithe cainéal ordú nuashonrú freisin iontráil sábháilte Synix. Tá an t-ainm fógraithe/MOTD ar leith ón ainm iontrála áitiúil. Fanann socruithe mod anaithnid ina gcomhaid féin.
+Stop → Socruithe &amp; comhaid → Cuir an comhad roghnaithe in eagar / Eagarthóir Struchtúrtha. Rannú server.properties agus mod/plugin comhréireachta comhaid. Tá luachanna a úsáidtear ag Synix synchrónaithe nuair a stóráiltear server.properties. Tá ainm fógraithe / MOTD ar leithligh ó ainm áitiúil an iontrála seo. Freasaíonn Refresh athchóirithe comhsheasmhachta seachtracha nuair a stopadh.
 
 Léann Synix na socruithe seo arís sula ndéanann sé an iontráil a eisiúint nó a thosú, agus nuair a úsáidtear Refresh le linn stopadh. Más rud é go bhfuil eagarthóireacht seachtrach neamhbhailí nó má bhíonn sé i gcoinne iontráil eile, déan an fhadhb ainmnithe a cheartú in ionad an fhostóir a thosú arís agus arís eile. Déanfaidh eagarthóir é a dhiúltú cóip a athrú ó cuireadh ar oscailt; athoscailt sé chun an ábhar nua a uaslódáil.
 
 ATHRUITHE AN RANNÁIN FREASTAIR
-Coinnigh réamhbhreathnú iomlán an fhostóra sula n-athraíonn tú le leagan nó lodaitheoirí. Roghnaigh an t-am rith nua i Seastachán, cuardaigh an iontráil athbhreithnithe, agus ansin roghnaigh A chur i bhfeidhm an t-am rith i Minecraft Ionad Rialaithe. Déanann Synix an t-am rith oifigiúil a ullmhú ar leithligh, coimeádann server.properties agus cóipí domhanda, agus cuireann sé na comhaid rith ama athsholáctha i seilbh. Ní thosóidh sé an fhostóir go huathoibríoch. Tá tús blocaithe fhad 's rud é go bhfuil rith-am clúdaithe agus an próifíl roghnaithe gan comhaontú.
+Coinnigh réamhbhreathnú iomlán an fhostóra sula n-athraíonn tú le leagan nó lodaitheoirí. Socrú Freastalaí → Server &amp; version → Save changes → Forbhreathnú → Install / update. Déanann Synix an t-am rith oifigiúil a ullmhú ar leithligh, coimeádann server.properties agus cóipí domhanda, agus cuireann sé na comhaid rith ama athsholáctha i seilbh. Ní thosóidh sé an fhostóir go huathoibríoch. Tá tús blocaithe fhad 's rud é go bhfuil rith-am clúdaithe agus an próifíl roghnaithe gan comhaontú.
 
 Ní dhéantar athruithe ar domhan a dhéanamh tar éis an fhostóir a thosú a scriosadh ag aisghabháil comhaid. Ná creidim riamh gur féidir domhan a oscailt le Minecraft níos nua nó modhanna éagsúla a uaslódáil go sábháilte ag sean-am rith; athsholáthar an comhoibriú iomlán tacaíochta in ionad.
 
@@ -12106,10 +12106,10 @@ Má leanann an fhadhb, taifead an gníomh, earráid cruinn, agus sliocht logála
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Cruthaíonn an seirbhíseach tiomanta GameUserSettings.ini. Coinníonn Synix an comhad a ghiniúint agus bainistíonn sé na socruithe seirbhíseach a sholáthraítear trí roghanna seoladh.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Éilíonn suiteáil comhoiriúnach Metamod:Source agus SourceMod don leagan seirbhíseach seo. Tá plugins .smx a chuimsítear ag dul isteach i fortressforever/addons/sourcemod/plugins; Coinníonn na haistriúcháin, na sonraí geama agus na leaganacha a ghabhann leo a n-ordáin doiciméadaithe.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tástálacha Ceangail agus Cuntais Imreora</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Suiteáil nó a nuashonrú MODPACK freastalaí
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Suiteáil nó a nuashonrú MODPACK freastalaí
 1. Déan bacpéad iomlán an fhostóir agus stopadh an fhostóir. Úsáid Synix le ceadanna àbhaisteach Windows.
-2. Cuir ar bun agus cuir i bhfeidhm leagan cruinn Minecraft an phacáiste, loader, agus loader build ar dtús.
-3. Modhanna agus breiseáin → Iompórtáil / pacáiste nuashonraithe  ·  JAR / ZIP / MRPACK
+2. Cuir ar bun agus cuir i bhfeidhm leagan cruinn Minecraft an phacáiste, loader, agus loader build ar dtús. Socrú Freastalaí → Server &amp; version → Save changes → Forbhreathnú → Install / update
+3. Lárionad Rialaithe Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Déanfar modhanna seirbhíseach roghnacha a sheachaint mura roghnaítear modhanna seirbhíseach roghnach a áireamh. Ní dhéanfar iontráil a dhéanamh ar iontrálacha Modrinth ach do chliaint agus overrides do chliaint.
 5. Déan athbhreithniú ar an toradh scánaithe, seiceáil metadata, ábhar a shásaíodh, agus gach comhad atá le cur leis, a athsholáthar, nó a bhaint. Ní dhéanfar é a dhearbhú ach amháin má tá an foinse agus na hathruithe iomchuí.
 6. Tosaíonn sé le lámhaigh tar éis an suiteáil, léigh an console, agus tástáil nasc cliant comhoiriúnach.
@@ -12572,14 +12572,14 @@ Stop an fhostóir sula Roll Back Import. Is é seo an t-ionmhairí roghnaithe ar
 I gcás ID arna bhainistiú ag soláthraí, scaoileann Remove Selected an ID sin as comhsheasmhacht tacaithe Synix; nach bhfuil sé pacáiste áitiúil rollback. Tá Synix ag taifeadadh athruithe a dhéanann sé, ní gach eisiúint manual. Coinnigh cúltaca lán-chláraithe neamhspleácha: is féidir le mod a bhaint a dhéanamh go bhfuil an domhan gan íoslódáil nó ábhar atá faoi úinéireacht mod a bhaint.
 
 Ciallaíonn tábla folamh nach gcomhlíonann aon breiseán tacaithe an limistéar suiteála agus cuardach roghnaithe. Cliceáil Cuardaigh agus seiceáil an próifíl, an foldair, agus an creat sula gceapann tú go ndearnadh cuardach ar na comhaid ar fad ar diosc.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Oscail Add Server → Catalog Support Game chun a fháil amach cad atá ar eolas ag Synix faoi chluiche sula gcruthóidh tú iontráil. Úsáidtear na sainmhínithe a chuimsítear leis an iarratas atá suiteáilte sa chatalóg.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Oscail Add Server → Catalog Support Game chun a fháil amach cad atá ar eolas ag Synix faoi chluiche sula gcruthóidh tú iontráil. Úsáidtear na sainmhínithe a chuimsítear leis an iarratas atá suiteáilte sa chatalóg.
 
 1. Cuardaigh ainm an chluiche.
 2. Bain úsáid as na scagairí comhsheasmhachta, sonraí imreoirí, crossplay, comhoiriúnacht, nó dearbhú chun an liosta a ghearrú.
 3. Roghnaigh an cluiche agus osclaíonn tú a mhionsonraí, nó cliceáil dhá uair ar a rian.
 4. Léigh an suiteáil tacaithe, clár seirbhíseach, riachtanas réamhshocraithe agus faisnéis fhíorúcháin.
 
-Déan na scagairí a ghlanadh má bhíonn an cluiche gan choinne. Is cuid den sruth oibre suiteála í roghanna Minecraft's Java agus Bedrock seachas dhá chóras mod in ionad.
+Glan Scagairí    •    Java / Bedrock → Painéal na bhFreastalaitheComment → Minecraft
 
 Léigh cumais go cúramach
 Is féidir le próifíl cumarsáid bainistithe a thairiscint, suiteáil treoirleachta, socrúcháin seoladh, nó tacaíocht teoranta / bunúsach. Tá feidhmchlár feidhmíochta nó Steam AppID liostaithe a thuairiscíonn conas a oibríonn an suiteáil; ní dheimhníonn sé gach scaoileadh cluiche.
@@ -13011,17 +13011,17 @@ Coinnigh an cúltaca bunaidh go dtí go bhfuil tú tástáil ar an bhfreastalaí
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Cásanna</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods compile comhoiriúnach dul i Mods/UserCode. Coinnigh le leagan Eco de API agus coinnigh na sócmhainní comhcheangailte riachtanacha.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Tá oibríocht freastalaí ar siúl faoi láthairName</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Taispeánann an tSeirbhís atá ann cheana féin suiteáil tacaithe atá ar an diosc. Níl sé ina athshuiteáil agus tá sé difriúil ó phacáiste aistriú iomlán Synix a allmhairí.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Taispeánann an tSeirbhís atá ann cheana féin suiteáil tacaithe atá ar an diosc. Níl sé ina athshuiteáil agus tá sé difriúil ó phacáiste aistriú iomlán Synix a allmhairí.
 
 SULAR NÍOR IOMPORTÁIL TÚ
 Déan bacpáil ar leithligh, lena n-áirítear aon shábháil lasmuigh den bhordán suiteála. Stop an fhostóir agus diúltaigh bainisteoir eile nó sceidiléir a d'fhéadfadh é a thosú fhad 's Synix ag bainistiú é.
 
 Cláraigh an tsuiteáil
-1. Roghnaigh Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Eile — Roghnaigh Add Server → Import Existing Server.
 2. Roghnaigh an foldair suiteála seirbhíseach fíor, ní shortcut, comhad ZIP, nó foldair cliant cluiche.
 3. Lig Synix a scrúdú é, ansin deimhnigh an cluiche aimsiú, eagrán, executable, agus socruithe.
 4. Tabhair ainm uathúil don iontráil agus comhlánaigh na luachanna a chailltear.
-5. Críochnaigh an t-allmhairí, osclaigh Configure, agus athbhreithniú a dhéanamh ar a bhealach agus ar na calafoirt.
+5. Minecraft → Socrú Freastalaí → World &amp; network (Portanna)    •    Eile — Críochnaigh an t-allmhairí, osclaigh Configure, agus athbhreithniú a dhéanamh ar a bhealach agus ar na calafoirt.
 6. Rannpháirtíocht a chur i bhfeidhm, ansin tús amháin rialaithe a dhéanamh. Déan seiceáil go raibh an domhan agus an comhsheasmhacht atá beartaithe lastaithe.
 
 Cad iad na hathruithe tábhachtacha
@@ -13732,7 +13732,7 @@ Baineann roghanna beo API Satisfactory ina Lárionad Rialaithe agus tá siad ar 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Úsáid ID tionscadal CurseForge ordáilte le argóint -mods an chluiche. Ní mór do phacáiste WindowsServer cócaithe agus d'aithne soláthraí a chomhoiriúnú; ní chláraíonn cóipeáil foldair .uplugin amháin mod a bhainistíonn soláthraí.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Lean ar aghaidh ach amháin tar éis duit athbhreithniú a dhéanamh ar na céimeanna socraithe riachtanacha.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>RÉIDH</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Roghnaigh Configure for an server atá ann cheana féin, nó bain úsáid as an fhuinneog socrú agus ceann a chruthú. Ní dhéanfaidh tú ach na réimsí a bhaineann le do chluiche a athrú.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Socrú Freastalaí    •    Eile — Roghnaigh Configure for an server atá ann cheana féin, nó bain úsáid as an fhuinneog socrú agus ceann a chruthú. Ní dhéanfaidh tú ach na réimsí a bhaineann le do chluiche a athrú.
 
 MÓDANNA TOSAÍOCHTA AGUS ARDHÉANAMH
 Cuireann an modh tosaithe béim ar shuíomhanna coitianta agus ar an ordú seoladh molta. Léiríonn an modh ard rialúanna teicniúla breise, lena n-áirítear RCON tacaithe agus roghanna seoladh amh. Ní scriosann modhanna a shásamh luachanna a shábháil. Tá fógraí Discord ar fáil i ngach modh.

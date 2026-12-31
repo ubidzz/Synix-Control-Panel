@@ -1816,13 +1816,13 @@ Mode pengembangan: penulisan konfigurasi premade otomatis dimatikan, tetapi perb
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Muat Turun dan Progres</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java memiliki rcon.password; Bedrock tidak memiliki built-in Java RCON endpoint. Dukungan konfigurasi UTF-8 tidak menetapkan pengendalian karakter dari setiap RCON klien. Verifikasi server dan klien yang tepat bersama-sama.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Simpan setiap paket konten dan filelist.xml bersama-sama dan aktifkan paket dalam konfigurasi server. Panduan yang diterbitkan menandai rincian tergantung versi; verifikasi jalur saat ini.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Gunakan panduan ini untuk membuat server pertama Anda. Synix menjalankannya di PC ini, jadi tinggalkan PC di saat orang-orang bermain. Anda tidak perlu menulis perintah peluncuran untuk konfigurasi yang didukung normal.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Gunakan panduan ini untuk membuat server pertama Anda. Synix menjalankannya di PC ini, jadi tinggalkan PC di saat orang-orang bermain. Anda tidak perlu menulis perintah peluncuran untuk konfigurasi yang didukung normal.
 
-1. Buka Synix dan biarkan periksa dependensi SteamCMD selesai.
-2. Pilih Tambah Server, lalu buat server baru. Jika berkas server sudah ada, pilih Impor Server yang Ada.
-3. Pada Umum, masukkan nama server unik dan pilih permainan. Pilih edisi, versi permainan, atau loader jika pilihan tersebut muncul.
+1. Synix → Dasbor server → Minecraft    •    Lain — Buka Synix dan biarkan periksa dependensi SteamCMD selesai.
+2. Minecraft → New server / Import server    •    Lain — Pilih Tambah Server, lalu buat server baru. Jika berkas server sudah ada, pilih Impor Server yang Ada.
+3. Minecraft → Server &amp; version (Nama server, Folder instalasi)    •    Lain — Pada Umum, masukkan nama server unik dan pilih permainan. Pilih edisi, versi permainan, atau loader jika pilihan tersebut muncul.
 4. Simpan nilai yang diusulkan kecuali Anda membutuhkan sesuatu yang berbeda. Tinjau halaman konfigurasi yang diaktifkan dan selesaikan pesan pengaturan yang dibutuhkan tepatnya di bawah.
-5. Pilih Simpan Server. Ini menambahkan entri ke dashboard; ini tidak berarti permainan telah selesai menginstal.
+5. Minecraft → Review → Install server    •    Lain — Pilih Simpan Server. Ini menambahkan entri ke dashboard; ini tidak berarti permainan telah selesai menginstal.
 6. Pilih entri itu dan pilih Mulai. Izinkan download dan persiapan pertama-mulai untuk selesai, mengikuti prompt apapun Synix menunjukkan.
 7. Selesaikan pengaturan apapun yang dimiliki oleh permainan, seperti perjanjian, masuk akun, atau membuat sesi di manajer server dalam permainan.
 8. Bergabung dari PC ini atau perangkat lain di jaringan rumah Anda. Setelah itu bekerja, buat backup sebelum menambahkan mod atau membuat perubahan besar.
@@ -2039,19 +2039,19 @@ Menutup jendela rincian atau jendela monitor sumber daya tidak menghentikan perm
 2. Sunting skrip pengaturan server untuk mendefinisikan daftar pemilihan peta, ticker, dan sandi.
 
 3. Dokumen resmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dasbor server → Minecraft → Import server → Folder Server (Java → Start.bat, Bedrock → bedrock_server.exe). Pilih edisi Minecraft sebelum memilih mod atau pengaturan sambungan. Java dan Bedrock adalah jenis server yang terpisah; Bedrock bukanlah loader Java.
 
 atur server
-1. Buat entri Minecraft dan pilih Java atau Bedrock.
-2. Untuk Java, pilih versi Minecraft, loader, dan versi loader kompatibel yang ditawarkan oleh pemilih.
-3. Tinjau dunia, mode permainan asli, batas pemain, memori, port, dan medan keamanan yang diaktifkan.
-4. Simpan dan Mulai melalui Synix.
-5. Baca semua perjanjian atau prompt awal sebelum menerimanya.
-6. Tunggu sampai dunia selesai dimuat, lalu bergabung dengan edisi dan versi klien yang sesuai.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nama server, Folder instalasi. Untuk Java, pilih versi Minecraft, loader, dan versi loader kompatibel yang ditawarkan oleh pemilih.
+3. World &amp; network → Peta / dunia, Seed dunia, Mode game, Maks. pemain, Port (Java → RAM server (GB), Query, RCON)
+4. Opsional — Automation (Cadangan, mulai ulang) · Discord
+5. Review → Install server. Baca semua perjanjian atau prompt awal sebelum menerimanya.
+6. Mulai. Tunggu sampai dunia selesai dimuat, lalu bergabung dengan edisi dan versi klien yang sesuai.
 7. Back up dunia kerja sebelum menambahkan mod.
 
 JAVA DAN BEDROCK
-Pilihan Java termasuk Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, dan Purpur di mana build tersedia. Gunakan pemilih versi dan build; Paper dan Purpur menggunakan plugin, sementara Fabric / Quilt, Forge, dan NeoForge menggunakan mod yang sesuai. Synix mengunduh runtime yang dipilih dari penyedia resminya.
+Java → Server &amp; version → Versi game + Pemuat mod. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugin. Periksa metadata JAR dan ketergantungan, mengelola add-on individu, atau meninjau paket server lengkap. Gunakan versi permainan yang tepat dan loader build. Pemeriksaan kompatibilitas adalah saran dan tidak membuktikan bahwa kode aman atau bahwa setiap mod akan bekerja.
 
 Bedrock menggunakan paket Bedrock Dedicated Server resmi dan tidak menggunakan Java.
 
@@ -2061,14 +2061,14 @@ Pilih loader yang dibutuhkan oleh mod Anda. Sesuai dengan versi Minecraft, loade
 Fabric / Quilt, Forge, NeoForge, dan paket plugin-server tidak dapat ditukar. Membuat folder mods atau plugin tidak menginstal loader atau server framework yang diperlukan. Jelajahi katalog bukan modpack atau instalasi dependensi otomatis.
 
 KONFIGURASI
-Konfigurasi mengelola server.properties dan pengaturan khusus edisi. Java juga menawarkan mode Spectator. Nilai teknis dan perintah menjaga bentuk Minecraft diharapkan.
+Penyiapan server → Edisi (Java / Bedrock). Java juga menawarkan mode Spectator. Nilai teknis dan perintah menjaga bentuk Minecraft diharapkan.
 
-Dari Server Options, buka Pusat kontrol Minecraft. Halaman Pengaturannya memuat berkas konfigurasi server yang dapat disunting. Edit File menyediakan penyuntingan teks; Structured Editor menyediakan penyunting format-aware yang ada. Keduanya menyimpan perubahan sementara server dihentikan. Nilai server.properties yang diketahui seperti port, batas pemain, dunia, biji, mode, dan pengaturan command-channel juga memperbarui entri yang disimpan Synix. Nama yang diiklankan / MOTD terpisah dari nama entri lokal. Pengaturan mod yang tidak diketahui tetap berada di berkasnya sendiri.
+Hentikan → Pengaturan dan file → Edit file terpilih / Editor terstruktur. Edit server.properties dan berkas konfigurasi mod/plugin. Nilai yang digunakan oleh Synix disensorkan ketika server.properties disimpan. Nama yang diiklankan / MOTD terpisah dari nama lokal entri ini. Segarkan memuat ulang penyuntingan konfigurasi eksternal saat dihentikan.
 
 Synix membaca ulang pengaturan ini sebelum mengedit entri atau memulainya, dan ketika Segarkan digunakan saat dihentikan. Jika penyuntingan eksternal tidak sah atau berkonflik dengan entri lain, perbaiki masalah yang disebutkan daripada berulang-ulang memulai server. Sebuah penyunting menolak untuk menulis ulang berkas yang telah berubah sejak dibuka; buka lagi untuk memuat isi baru.
 
 MEMBUAT PEMBUATAN SERVER RUNTIME
-Jaga backup server penuh sebelum mengganti versi atau loaders. Pilih runtime baru di Setup, simpan entri yang ditinjau, lalu pilih Terapkan Runtime di Pusat kontrol Minecraft. Synix mempersiapkan runtime resmi secara terpisah, mempertahankan server.properties dan folder dunia, dan merekam file runtime yang digantikan. Ini tidak secara otomatis memulai server. Mulai terblokir saat runtime yang direkam dan profil yang dipilih tidak sepakat.
+Jaga backup server penuh sebelum mengganti versi atau loaders. Penyiapan server → Server &amp; version → Save changes → Ringkasan → Install / update. Synix mempersiapkan runtime resmi secara terpisah, mempertahankan server.properties dan folder dunia, dan merekam file runtime yang digantikan. Ini tidak secara otomatis memulai server. Mulai terblokir saat runtime yang direkam dan profil yang dipilih tidak sepakat.
 
 Berkas rollback tidak membatalkan perubahan dunia yang dibuat setelah server dimulai. Jangan pernah mengasumsikan bahwa dunia yang dibuka dengan Minecraft yang lebih baru atau mod yang berbeda dapat dengan aman dimuat oleh runtime yang lebih tua; kembalikan backup penuh yang sesuai sebagai gantinya.
 
@@ -2286,10 +2286,10 @@ Jika masalah tetap ada, rekam aksi, kesalahan yang tepat, dan catatan log yang d
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server khusus menciptakan GameUserSettings.ini. Synix mempertahankan file yang dihasilkan dan mengelola pengaturan server yang disediakan melalui pilihan peluncuran.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Memerlukan kompatibel Metamod:Source dan SourceMod build untuk versi server ini. Plugin.smx yang dikompilasi masuk ke fortressforever/addons/sourcemod/plugins; terjemahan yang disertakan, gamedata dan ekstensi mempertahankan folder dokumentasi mereka.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tes Sambungan dan Penghitungan Pemain</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTAL atau UPDATE SERVER MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTAL atau UPDATE SERVER MODPACK
 1. Buat backup server penuh dan hentikan server. Gunakan Synix dengan izin normal Windows.
-2. Tetapkan dan terapkan paket versi Minecraft yang tepat, loader, dan loader build pertama.
-3. Mod dan plugin → Impor / perbarui paket  ·  JAR / ZIP / MRPACK
+2. Tetapkan dan terapkan paket versi Minecraft yang tepat, loader, dan loader build pertama. Penyiapan server → Server &amp; version → Save changes → Ringkasan → Install / update
+3. Pusat kontrol Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mod server opsional dilewatkan kecuali Termasuk mod server opsional telah dipilih. Klien-hanya Modrinth masukan dan override klien tidak diimpor.
 5. Tinjau hasil scan, periksa metadata, konten yang dilewatkan, dan setiap berkas yang akan ditambahkan, diganti, atau dihapus. Konfirmasi hanya jika sumber dan perubahannya sesuai.
 6. Mulai secara manual setelah pemasangan, baca konsol, dan uji sambungan klien yang cocok.
@@ -2752,14 +2752,14 @@ Hentikan server sebelum Urungkan impor. Ini membalikkan seluruh impor yang dipil
 Untuk ID yang dikelola oleh penyedia, Hapus pilihan menghapus ID tersebut dari konfigurasi yang didukung Synix; ini bukan rollback paket lokal. Synix mencatat perubahan yang dilakukan, bukan setiap penyuntingan manual. Jaga backup server penuh independen: menghapus mod dapat membuat dunia unloadable atau menghapus konten mod-owned.
 
 Tabel kosong berarti tidak ada tambahan yang didukung yang cocok dengan area pemasangan dan pencarian yang dipilih. Hapus Pencarian dan periksa profil, folder, dan framework sebelum mengasumsikan semua berkas di disk telah dicari.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Buka Tambah server → Katalog dukungan game untuk memeriksa apa yang Synix tahu tentang permainan sebelum membuat entri. Katalog menggunakan definisi yang disertakan dengan aplikasi yang terpasang.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Buka Tambah server → Katalog dukungan game untuk memeriksa apa yang Synix tahu tentang permainan sebelum membuat entri. Katalog menggunakan definisi yang disertakan dengan aplikasi yang terpasang.
 
 1. Cari nama permainan.
 2. Gunakan konfigurasi, data pemain, crossplay, kompatibilitas, atau filter verifikasi untuk menyempitkan daftar.
 3. Pilih permainan dan buka rinciannya, atau klik dua kali barisnya.
 4. Baca konfigurasi yang didukung, server-program, prasyarat, dan informasi verifikasi.
 
-Kosongkan filter jika permainan tidak ada secara tidak terduga. Minecraft&apos;s Java dan pilihan Bedrock adalah bagian dari aliran kerja pemasangannya daripada dua sistem mod yang dapat ditukar.
+Kosongkan Filter    •    Java / Bedrock → Dasbor server → Minecraft
 
 Baca kemampuan dengan hati-hati
 Sebuah profil dapat menawarkan konfigurasi yang dikelola, pemasangan yang dipandu, pengaturan peluncuran, atau dukungan terbatas / dasar. Sebuah executable yang terdaftar atau ID aplikasi Steam menggambarkan bagaimana instalasi bekerja; itu tidak mensertifikasi setiap rilis permainan.
@@ -3191,17 +3191,17 @@ Simpan salinan cadangan asli sampai Anda telah menguji server yang dipulihkan da
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Skenario</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mod yang kompatibel masuk ke Mods/UserCode. Sesuai dengan Eco versi API dan mempertahankan aset yang disertakan.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Sebuah operasi server saat ini sedang berjalan</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Impor Server yang Ada mendaftarkan pemasangan yang didukung yang sudah ada di disk. Ini bukan reinstall dan berbeda dari mengimpor paket transfer Synix yang lengkap.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Impor Server yang Ada mendaftarkan pemasangan yang didukung yang sudah ada di disk. Ini bukan reinstall dan berbeda dari mengimpor paket transfer Synix yang lengkap.
 
 Sebelum Anda IMPORT
 Buat salinan terpisah, termasuk semua simpanan di luar folder pemasangan. Hentikan server dan matikan manajer atau scheduler lain yang bisa memulainya sementara Synix mengelolanya.
 
 Pendaftaran Instalasi
-1. Pilih Tambah Server → Impor Server yang Ada.
+1. Minecraft → Import server    •    Lain — Pilih Tambah Server → Impor Server yang Ada.
 2. Pilih folder pemasangan server yang sebenarnya, bukan jalan pintas, berkas ZIP, atau folder game-client.
 3. Biarkan Synix memeriksanya, lalu konfirmasikan game yang dideteksi, edisi, executable, dan pengaturan.
 4. Berikan masukan nama unik dan isi nilai yang hilang.
-5. Selesaikan impor, buka Konfigurasi, dan periksa jalur dan portnya.
+5. Minecraft → Penyiapan server → World &amp; network (Port)    •    Lain — Selesaikan impor, buka Konfigurasi, dan periksa jalur dan portnya.
 6. Jalankan Readiness, lalu lakukan satu start terkontrol. Periksa apakah dunia dan konfigurasi yang diinginkan telah dimuat.
 
 Apa perubahan penting
@@ -3912,7 +3912,7 @@ Satisfactory&apos;s live API pilihan berada di Control Center dan terpisah dari 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Gunakan ID proyek CurseForge dengan argumen permainan -mods. Cooked WindowsServer paket dan identitas penyedia harus cocok; menyalin folder.uplugin sendiri tidak mendaftarkan mod yang dikelola penyedia.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Teruskan hanya setelah Anda telah meninjau langkah konfigurasi yang diperlukan.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>SIAP</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Pilih Konfigurasi untuk server yang sudah ada, atau gunakan jendela pengaturan saat membuat server. Ubah hanya medan yang berlaku untuk permainan Anda.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Penyiapan server    •    Lain — Pilih Konfigurasi untuk server yang sudah ada, atau gunakan jendela pengaturan saat membuat server. Ubah hanya medan yang berlaku untuk permainan Anda.
 
 MODUS PENGANTAR DAN ALAMI
 Mode pemula menekankan pengaturan umum dan perintah peluncuran yang direkomendasikan. Mode canggih mengungkapkan kontrol teknis tambahan, termasuk dukungan RCON dan pilihan peluncuran mentah. Mengganti mode tidak menghapus nilai yang disimpan. Discord notifikasi tersedia dalam kedua mode.

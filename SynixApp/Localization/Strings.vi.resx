@@ -1816,13 +1816,13 @@ Chế độ phát triển: tự động viết cấu hình premade bị tắt, n
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Tải về và tiến trình</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java có rcon.password; Bedrock không có kết thúc Java RCON. Hỗ trợ cấu hình UTF-8 không thiết lập việc xử lý ký tự của mỗi khách hàng RCON. Kiểm tra chính xác máy chủ và máy khách cùng một lúc.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Giữ mỗi gói nội dung và filelist.xml cùng nhau và cho phép gói trong cấu hình máy chủ. The published guide flags version-dependent details; verify current paths.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Dùng hướng dẫn này để tạo máy chủ đầu tiên của bạn. Synix chạy nó trên máy tính này, nên để máy tính mở khi mọi người đang chơi. Bạn không cần phải viết một lệnh khởi động cho một cài đặt được hỗ trợ bình thường.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Dùng hướng dẫn này để tạo máy chủ đầu tiên của bạn. Synix chạy nó trên máy tính này, nên để máy tính mở khi mọi người đang chơi. Bạn không cần phải viết một lệnh khởi động cho một cài đặt được hỗ trợ bình thường.
 
-1. Mở Synix và để kiểm tra phụ thuộc SteamCMD kết thúc.
-2. Chọn Thêm máy chủ, sau đó tạo một máy phục vụ mới. Nếu tập tin máy phục vụ đã tồn tại, chọn Nhập máy phục vụ hiện có thay thế.
-3. Trên Chung, nhập một tên máy chủ độc nhất và chọn trò chơi. Chọn phiên bản, phiên bản trò chơi, hoặc trình tải nếu các lựa chọn đó xuất hiện.
+1. Synix → Bảng quản lý máy chủ → Minecraft    •    Khác — Mở Synix và để kiểm tra phụ thuộc SteamCMD kết thúc.
+2. Minecraft → New server / Import server    •    Khác — Chọn Thêm máy chủ, sau đó tạo một máy phục vụ mới. Nếu tập tin máy phục vụ đã tồn tại, chọn Nhập máy phục vụ hiện có thay thế.
+3. Minecraft → Server &amp; version (Tên máy chủ, Thư mục cài đặt)    •    Khác — Trên Chung, nhập một tên máy chủ độc nhất và chọn trò chơi. Chọn phiên bản, phiên bản trò chơi, hoặc trình tải nếu các lựa chọn đó xuất hiện.
 4. Giữ các giá trị đề xuất trừ khi bạn cần điều gì đó khác. Xem lại các trang cài đặt đã bật và giải quyết thông điệp thiết lập cần thiết chính xác ở dưới.
-5. Chọn Lưu máy chủ. Điều này thêm một mục vào bảng điều khiển; nó không có nghĩa là trò chơi đã hoàn thành cài đặt.
+5. Minecraft → Review → Install server    •    Khác — Chọn Lưu máy chủ. Điều này thêm một mục vào bảng điều khiển; nó không có nghĩa là trò chơi đã hoàn thành cài đặt.
 6. Chọn mục đó và chọn Start. Cho phép tải xuống và chuẩn bị khởi động đầu tiên để hoàn thành, theo bất kỳ lời nhắc nào Synix cho thấy.
 7. Hoàn tất bất kỳ cài đặt nào thuộc về trò chơi, chẳng hạn như một thỏa thuận, đăng nhập tài khoản, hoặc tạo một phiên chạy trong trình quản lý máy chủ trong trò chơi.
 8. Đăng nhập từ máy tính này hoặc thiết bị khác trên mạng nhà của bạn. Một khi nó hoạt động, hãy tạo một bản sao lưu trước khi thêm mods hoặc thực hiện các thay đổi lớn.
@@ -2039,19 +2039,19 @@ Sử dụng bộ giám sát tài nguyên để kiểm tra máy chủ CPU và l�
 2. Sửa văn lệnh thiết lập máy chủ để xác định danh sách chọn bản đồ, ticker và mật khẩu.
 
 3. Tài liệu chính thức: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Chọn phiên bản Minecraft trước khi chọn mods hoặc thiết lập kết nối. Java và Bedrock là các kiểu máy chủ riêng biệt; Bedrock không phải là một loader Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Bảng quản lý máy chủ → Minecraft → Import server → Thư mục máy chủ (Java → Start.bat, Bedrock → bedrock_server.exe). Chọn phiên bản Minecraft trước khi chọn mods hoặc thiết lập kết nối. Java và Bedrock là các kiểu máy chủ riêng biệt; Bedrock không phải là một loader Java.
 
 Cấu hình máy phục vụ
-1. Tạo một mục Minecraft và chọn Java hoặc Bedrock.
-2. Đối với Java, chọn phiên bản Minecraft, loader, và phiên bản loader tương thích được cung cấp bởi các lựa chọn.
-3. Kiểm tra thế giới, chế độ chơi bản địa, giới hạn người chơi, bộ nhớ, cổng, và các trường an toàn được kích hoạt.
-4. Cứu và bắt đầu từ Synix.
-5. Đọc bất kỳ thỏa thuận nào hoặc yêu cầu khởi động đầu tiên trước khi chấp nhận nó.
-6. Chờ cho đến khi thế giới kết thúc tải, sau đó tham gia với phiên bản và phiên bản khách tương ứng.
+1. New server → Java / Bedrock
+2. Server &amp; version → Tên máy chủ, Thư mục cài đặt. Đối với Java, chọn phiên bản Minecraft, loader, và phiên bản loader tương thích được cung cấp bởi các lựa chọn.
+3. World &amp; network → Bản đồ / thế giới, Hạt giống thế giới, Chế độ chơi, Người chơi tối đa, Cổng (Java → RAM máy chủ (GB), Query, RCON)
+4. Không bắt buộc — Automation (Bản sao lưu, khởi động lại) · Discord
+5. Review → Install server. Đọc bất kỳ thỏa thuận nào hoặc yêu cầu khởi động đầu tiên trước khi chấp nhận nó.
+6. Khởi động. Chờ cho đến khi thế giới kết thúc tải, sau đó tham gia với phiên bản và phiên bản khách tương ứng.
 7. Bảo vệ thế giới hoạt động trước khi thêm mod.
 
 Java và Bedrock
-Các lựa chọn Java bao gồm Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, và Purpur khi các build có sẵn. Dùng phiên bản và build selectors; Paper và Purpur sử dụng plugin, trong khi Fabric / Quilt, Forge, và NeoForge sử dụng mod tương ứng của họ. Synix tải về runtime được chọn từ nhà cung cấp chính thức.
+Java → Server &amp; version → Phiên bản trò chơi + Trình nạp. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Bổ sung. Kiểm tra siêu dữ liệu JAR và phụ thuộc, quản lý các bổ sung cá nhân, hoặc xem xét một gói máy chủ hoàn chỉnh. Dùng phiên bản chính xác của game và loader build. Các kiểm tra tương thích là tư vấn và không chứng minh rằng mã là an toàn hoặc rằng mọi mod sẽ hoạt động.
 
 Bedrock sử dụng gói Bedrock Dedicated Server chính thức và không sử dụng Java.
 
@@ -2061,14 +2061,14 @@ Chọn trình tải cần thiết cho mod của bạn. Cùng với phiên bản 
 Fabric / Quilt, Forge, NeoForge, và các gói plugin-server không thể thay thế được. Tạo thư mục mods hoặc plugin không cài đặt trình tải hoặc khung máy chủ cần thiết. Duyệt danh mục không phải là cài đặt modpack hoặc phụ thuộc tự động.
 
 Cấu hình
-Cấu hình quản lý server.properties và các cài đặt phiên bản cụ thể. Java cũng cung cấp chế độ Spectator. Các giá trị kỹ thuật và lệnh giữ dạng Minecraft mong đợi.
+Thiết lập máy chủ → Ấn bản (Java / Bedrock). Java cũng cung cấp chế độ Spectator. Các giá trị kỹ thuật và lệnh giữ dạng Minecraft mong đợi.
 
-Từ tùy chọn máy chủ, mở Trung tâm quản lý Minecraft. Trang Cài đặt của nó liệt kê các tập tin cấu hình có thể chỉnh sửa của máy chủ. Edit File cung cấp sửa chữa văn bản; Structured Editor cung cấp trình biên tập nhận thức định dạng hiện có. Cả hai đều lưu các thay đổi trong khi máy chủ bị dừng. Các giá trị đã biết của server.properties như cổng, giới hạn người chơi, thế giới, hạt giống, chế độ, và cài đặt kênh lệnh cũng cập nhật vào mục lưu của Synix. Tên/MOTD được quảng cáo tách biệt với tên đăng ký địa phương. Cấu hình mod không rõ vẫn ở trong tập tin riêng của nó.
+Dừng → Cài đặt và tệp → Sửa tệp đã chọn / Trình sửa có cấu trúc. Sửa đổi server.properties và các tập tin cấu hình mod/plugin. Giá trị được sử dụng bởi Synix được đồng bộ khi server.properties được lưu. Advertised name / MOTD là riêng biệt với tên địa phương của mục này. Cập nhật tải lại các thay đổi cấu hình bên ngoài khi dừng.
 
 Synix đọc lại các cài đặt này trước khi sửa đổi mục nhập hoặc bắt đầu nó, và khi Làm mới được sử dụng khi dừng. Nếu sửa đổi bên ngoài không hợp lệ hoặc xung đột với mục nhập khác, sửa lỗi thay vì khởi động máy chủ lại. Một trình biên tập từ chối ghi đè một tập tin đã thay đổi kể từ khi nó được mở; mở lại nó để tải nội dung mới.
 
 SỬA CHỮA THỜI GIAN CỦA MẠNG CÔNG NGHỆ
-Giữ một bản sao toàn bộ máy chủ trước khi thay đổi phiên bản hoặc trình tải. Chọn thời gian chạy mới trong Cài đặt, lưu mục đã xem xét, sau đó chọn Apply Runtime trong Trung tâm quản lý Minecraft. Synix chuẩn bị thời gian chạy chính thức riêng biệt, bảo tồn server.properties và thư mục thế giới, và ghi lại các tập tin thời gian chạy thay thế. Nó không tự động khởi động máy chủ. Bắt đầu bị chặn khi thời gian chạy ghi lại và hồ sơ đã chọn không đồng ý.
+Giữ một bản sao toàn bộ máy chủ trước khi thay đổi phiên bản hoặc trình tải. Thiết lập máy chủ → Server &amp; version → Save changes → Tổng quan → Install / update. Synix chuẩn bị thời gian chạy chính thức riêng biệt, bảo tồn server.properties và thư mục thế giới, và ghi lại các tập tin thời gian chạy thay thế. Nó không tự động khởi động máy chủ. Bắt đầu bị chặn khi thời gian chạy ghi lại và hồ sơ đã chọn không đồng ý.
 
 Một file rollback không hủy bỏ các thay đổi thế giới được thực hiện sau khi máy chủ khởi động. Không bao giờ giả định một thế giới mở với Minecraft mới hơn hoặc mod khác nhau có thể được tải an toàn bởi một runtime cũ hơn; khôi phục bản sao lưu đầy đủ tương ứng thay vì.
 
@@ -2286,10 +2286,10 @@ Nếu vấn đề vẫn còn, ghi lại hành động, lỗi chính xác, và m�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Máy chủ dành riêng tạo ra GameUserSettings.ini. Synix bảo tồn tập tin được tạo ra và quản lý các cài đặt máy chủ được cung cấp thông qua các tùy chọn khởi động.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Cần một build tương thích Metamod:Source và SourceMod cho phiên bản máy chủ này. Các plugin.smx được biên dịch vào fortressforever/addons/sourcemod/plugins; các bản dịch, gamedata và các phần mở rộng đi kèm giữ lại thư mục tài liệu của chúng.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Kiểm tra kết nối và đếm người chơi</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Cài đặt hoặc cập nhật một server modpack
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Cài đặt hoặc cập nhật một server modpack
 1. Làm một bản sao toàn bộ máy chủ và dừng máy chủ. Dùng Synix với quyền hạn bình thường Windows.
-2. Đặt và áp dụng chính xác phiên bản Minecraft của gói, loader, và loader build trước.
-3. Mod và plugin → Nhập / cập nhật gói  ·  JAR / ZIP / MRPACK
+2. Đặt và áp dụng chính xác phiên bản Minecraft của gói, loader, và loader build trước. Thiết lập máy chủ → Server &amp; version → Save changes → Tổng quan → Install / update
+3. Trung tâm quản lý Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Các mod máy chủ tùy chọn sẽ bị bỏ qua trừ khi chọn Gồm các mod máy chủ tùy chọn. Các mục nhập chỉ khách hàng Modrinth và thay thế khách hàng không được nhập.
 5. Kiểm tra kết quả quét, kiểm tra siêu dữ liệu, nội dung bỏ qua, và mỗi tập tin cần thêm, thay thế, hoặc gỡ bỏ. Chỉ xác nhận nếu nguồn và thay đổi phù hợp.
 6. Bắt đầu thủ công sau khi cài đặt, đọc console, và thử một kết nối khách tương ứng.
@@ -2752,14 +2752,14 @@ Dừng máy phục vụ trước khi quay lại nhập khẩu. Điều này đ�
 Đối với một ID được quản lý bởi nhà cung cấp, Xóa mục đã chọn loại bỏ ID đó từ cấu hình hỗ trợ của Synix; nó không phải là một gói local rollback. Synix ghi lại các thay đổi nó thực hiện, không phải tất cả các bản chỉnh sửa thủ công. Giữ các bản sao lưu độc lập toàn bộ máy chủ: xóa một mod có thể làm cho một thế giới không tải hoặc xóa nội dung mod.
 
 Bảng rỗng có nghĩa là không có phần bổ sung được hỗ trợ phù hợp với khu vực cài đặt và tìm kiếm đã chọn. Xoá Tìm kiếm và kiểm tra hồ sơ, thư mục và khung trước khi giả định tất cả các tập tin trên đĩa đã được tìm kiếm.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Mở Thêm máy chủ → Danh mục hỗ trợ trò chơi để kiểm tra những gì Synix biết về một trò chơi trước khi tạo một mục nhập. Thư mục sử dụng định nghĩa bao gồm trong ứng dụng đã cài đặt.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Mở Thêm máy chủ → Danh mục hỗ trợ trò chơi để kiểm tra những gì Synix biết về một trò chơi trước khi tạo một mục nhập. Thư mục sử dụng định nghĩa bao gồm trong ứng dụng đã cài đặt.
 
 1. Tìm tên trò chơi.
 2. Dùng cấu hình, dữ liệu người chơi, crossplay, tương thích, hoặc bộ lọc xác thực để thu hẹp danh sách.
 3. Chọn trò chơi và mở chi tiết của nó, hoặc nhấn đôi vào hàng của nó.
 4. Đọc thông tin cài đặt, chương trình máy chủ, yêu cầu trước, và xác thực được hỗ trợ.
 
-Xoá các bộ lọc nếu trò chơi vắng mặt bất ngờ. Các lựa chọn Java và Bedrock của Minecraft là một phần của quy trình cài đặt hơn là hai hệ thống mod có thể thay thế.
+Xoá bộ lọc    •    Java / Bedrock → Bảng quản lý máy chủ → Minecraft
 
 Đọc kỹ các khả năng
 Một hồ sơ có thể cung cấp cấu hình quản lý, cài đặt hướng dẫn, cài đặt khởi động, hoặc hỗ trợ hạn chế / cơ bản. Một file thực thi được liệt kê hoặc ID ứng dụng Steam mô tả cách cài đặt hoạt động; nó không chứng nhận tất cả các bản phát hành game.
@@ -3191,17 +3191,17 @@ Giữ bản sao lưu gốc cho đến khi bạn thử máy phục hồi và kế
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Kịch bản</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Các mod tương thích được biên dịch vào Mods/UserCode. Cùng phiên bản Eco với phiên bản API và bảo tồn các tài sản cần thiết.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Một thao tác máy phục vụ đang diễn ra</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Nhập máy chủ hiện có đăng ký một cài đặt được hỗ trợ đã có trên đĩa. Nó không phải là một cài đặt lại và khác với việc nhập một gói chuyển đổi Synix hoàn chỉnh.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Nhập máy chủ hiện có đăng ký một cài đặt được hỗ trợ đã có trên đĩa. Nó không phải là một cài đặt lại và khác với việc nhập một gói chuyển đổi Synix hoàn chỉnh.
 
 Trước khi nhập khẩu
 Làm một bản sao lưu riêng biệt, bao gồm bất kỳ lưu nào bên ngoài thư mục cài đặt. Dừng máy chủ và vô hiệu hóa một quản lý hoặc trình sắp xếp khác có thể khởi động nó trong khi Synix đang quản lý nó.
 
 Đăng ký cài đặt
-1. Chọn Thêm máy chủ → Nhập máy chủ hiện có.
+1. Minecraft → Import server    •    Khác — Chọn Thêm máy chủ → Nhập máy chủ hiện có.
 2. Chọn thư mục cài đặt thực của máy chủ, không phải đường tắt, tập tin ZIP, hay thư mục game-client.
 3. Để Synix kiểm tra nó, sau đó xác nhận trò chơi, phiên bản, chương trình thực hiện và cài đặt.
 4. Cho mục nhập một tên độc nhất và hoàn tất bất kỳ giá trị thiếu nào.
-5. Kết thúc việc nhập, mở Cấu hình, và xem lại đường dẫn và cổng.
+5. Minecraft → Thiết lập máy chủ → World &amp; network (Cổng)    •    Khác — Kết thúc việc nhập, mở Cấu hình, và xem lại đường dẫn và cổng.
 6. Chạy Sẵn sàng, sau đó thực hiện một khởi động kiểm soát. Kiểm tra xem thế giới và cấu hình đã được tải.
 
 Những thay đổi quan trọng
@@ -3912,7 +3912,7 @@ Các tùy chọn API của Satisfactory thuộc về Control Center và tách bi
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Dùng các ID dự án CurseForge theo thứ tự với đối số -mods của trò chơi. Cooked WindowsServer packages and provider identity must match; copying a.uplugin folder alone does not register a provider-managed mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Chỉ nên tiếp tục sau khi đã xem lại các bước cấu hình cần thiết.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>SẴN SÀNG</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Chọn Cấu hình cho máy phục vụ hiện có, hoặc dùng cửa sổ cài đặt khi tạo một máy phục vụ. Chỉ thay đổi các trường có liên quan đến trò chơi của bạn.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Thiết lập máy chủ    •    Khác — Chọn Cấu hình cho máy phục vụ hiện có, hoặc dùng cửa sổ cài đặt khi tạo một máy phục vụ. Chỉ thay đổi các trường có liên quan đến trò chơi của bạn.
 
 Chế độ mới bắt đầu và cao cấp
 Chế độ Beginner nhấn mạnh các cài đặt chung và lệnh khởi động được khuyến nghị. Chế độ cao cấp tiết lộ các điều khiển kỹ thuật bổ sung, bao gồm hỗ trợ RCON và các tùy chọn khởi động thô. Thay đổi chế độ không xóa giá trị đã lưu. Discord thông báo có sẵn trong cả hai chế độ.

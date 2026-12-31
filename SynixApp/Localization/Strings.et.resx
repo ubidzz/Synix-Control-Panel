@@ -11980,14 +11980,14 @@ ARK laadib selle modi {2}- st alla, kui serveri käivitad. Synix ei kopeeri ega 
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve">
     <value>Hoidke iga sisupakett ja filelist.xml koos ja lubage paketid serveri konfiguratsioonis. Avaldatud juhend tähistab versioonist sõltuvaid üksikasju; kontrollib praeguseid asukohti.</value>
   </data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve">
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve">
     <value>Kasutage seda juhendit oma esimese serveri loomiseks. Synix jooksutab seda selles arvutis, nii et jätke arvuti sisse, kui inimesed mängivad. Sa ei pea kirjutama käivitamiskäsku tavalise toetatud seadistuse jaoks.
 
-1. Ava Synix ja lase SteamCMD sõltuvuse kontrollimisel lõpetada.
-2. Vali Lisa server, seejärel loo uus server. Kui serverifailid on juba olemas, vali selle asemel olemasoleva serveri import.
-3. Üldjuhul sisesta unikaalne serveri nimi ja vali mäng. Vali väljaanne, mängu versioon või laadur, kui need valikud ilmuvad.
+1. Synix → Serverite juhtpaneel → Minecraft    •    Muu — Ava Synix ja lase SteamCMD sõltuvuse kontrollimisel lõpetada.
+2. Minecraft → New server / Import server    •    Muu — Vali Lisa server, seejärel loo uus server. Kui serverifailid on juba olemas, vali selle asemel olemasoleva serveri import.
+3. Minecraft → Server &amp; version (Serveri nimi, Paigalduskaust)    •    Muu — Üldjuhul sisesta unikaalne serveri nimi ja vali mäng. Vali väljaanne, mängu versioon või laadur, kui need valikud ilmuvad.
 4. Hoidke soovitatud väärtusi, kui te ei vaja midagi muud. Vaadake lubatud seadistuslehekülgi ja lahendage allosas täpne nõutav seadistusteade.
-5. Vali Salvesta server. See lisab kirje armatuurlauale. See ei tähenda, et mäng on paigalduse lõpetanud.
+5. Minecraft → Review → Install server    •    Muu — Vali Salvesta server. See lisab kirje armatuurlauale. See ei tähenda, et mäng on paigalduse lõpetanud.
 6. Vali see kirje ja vali Käivita. Lase allalaadimisel ja esimese käivitamise ettevalmistusel lõpetada, järgides kõiki Synix kuvatud käske.
 7. Lõpetage kõik mängule kuuluvad seadistused, näiteks leping, konto sisselogimine või seansi loomine oma mängu serverihalduris.
 8. Liitu selle arvutiga või mõne muu koduvõrgu seadmega. Kui see töötab, loo enne Mode lisamist või suuremate muudatuste tegemist varukoopia.
@@ -12293,20 +12293,20 @@ Ressursimonitori abil saab kontrollida serveri CPU ja mälu ajalugu. Need näidu
 
 3. Ametlik dokumentatsioon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
-    <value>Vali Minecraft väljaanne enne valides Mods või ühenduse seaded. Java ja Bedrock on eraldi serveritüübid; Bedrock ei ole Java laadur.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+    <value>Serverite juhtpaneel → Minecraft → Import server → Serverikataloog (Java → Start.bat, Bedrock → bedrock_server.exe). Vali Minecraft väljaanne enne valides Mods või ühenduse seaded. Java ja Bedrock on eraldi serveritüübid; Bedrock ei ole Java laadur.
 
 SEADISTA SERVER
-1. Loo Minecraft kirje ja vali Java või Bedrock.
-2. Java jaoks vali vali valige valijate pakutav Minecraft versioon, laadur ja ühilduv laaduri versioon.
-3. Vaadake maailma, kohalikku mängurežiimi, mängijapiirangut, mälu, porte ja lubatud turvavälju.
-4. Salvesta ja käivita Synix kaudu.
-5. Enne selle aktsepteerimist lugege mis tahes lepingut või esimese stardi viivist.
-6. Oodake, kuni maailm laadimise lõpetab, seejärel liituge sobiva kliendiversiooni ja - versiooniga.
+1. New server → Java / Bedrock
+2. Server &amp; version → Serveri nimi, Paigalduskaust. Java jaoks vali vali valige valijate pakutav Minecraft versioon, laadur ja ühilduv laaduri versioon.
+3. World &amp; network → Kaart / maailm, Maailma seeme, Mängurežiim, Mängijate ülempiir, Pordid (Java → Serveri mälu (GB), Query, RCON)
+4. Valikuline — Automation (Varukoopiad, Taaskäivita) · Discord
+5. Review → Install server. Enne selle aktsepteerimist lugege mis tahes lepingut või esimese stardi viivist.
+6. Käivita. Oodake, kuni maailm laadimise lõpetab, seejärel liituge sobiva kliendiversiooni ja - versiooniga.
 7. Tagastage töömaailm enne modide lisamist.
 
 JAVA JA BEDROCK
-Java valikute hulka kuuluvad Vanilla, Fabric / Quilt, Forge, NeoForge, Paper ja Purpur, kus ehitamine on saadaval. Kasutage versiooni ja ehitage valijaid; Paper ja Purpur kasutavad pluginaid, samas kui Fabric / Quilt, Forge ja NeoForge kasutavad oma sobivaid mooduseid. Synix laadib valitud käituskeskkonna alla oma ametlikust pakkujast.
+Java → Server &amp; version → Mängu versioon + Laadur. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Lisandmoodulid. Kontrollige JAR metaandmeid ja sõltuvusi, haldage üksikuid lisandeid või vaadake üle täielik serveripakett. Kasutage paki täpset mänguversiooni ja laaduri ehitamist. Ühilduvuskontroll on nõuandev ega tõesta, et kood on ohutu või et iga mod töötab.
 
 Bedrock kasutab ametlikku Bedrock Dedicated Server paketti ja ei kasuta Java.
 
@@ -12316,14 +12316,14 @@ Vali laadur, mida sinu modid nõuavad. Sobib Minecraft versioon, laadur, sõltuv
 Fabric / Quilt, Forge, NeoForge ja plugin-server paketid ei ole vahetatavad. Mods või pluginate kausta loomine ei paigalda vajalikku laadurit või serveri raamistikku. Sirvimiskataloog ei ole automaatne modpack ega sõltuvusinstallatsioon.
 
 KONFIGURATSIOON
-Seadistamine haldab server.properties ja väljaandespetsiifilisi seadistusi. Java pakub ka Spectator režiimi. Tehnilised väärtused ja käsud hoiavad vormi, mida Minecraft ootab.
+Serveri seadistamine → Väljaanne (Java / Bedrock). Java pakub ka Spectator režiimi. Tehnilised väärtused ja käsud hoiavad vormi, mida Minecraft ootab.
 
-Serverivalikutest avage Minecraft juhtimiskeskus. Leheküljel Seadistused loetletakse serveri redigeeritavad konfiguratsioonifailid. Redigeerimine Fail võimaldab teksti redigeerimist; Struktureeritud redaktor pakub olemasolevat vorminguteadlikku redaktorit. Mõlemad salvestavad muudatused, kui server on peatatud. Tuntud server.properties väärtused, nagu pordid, mängija limiit, maailm, seeme, režiim ja käsukanali sätted värskendavad ka Synix salvestatud kirjet. Reklaamitud nimi/MOTD on kohalikust kandenimest eraldi. Tundmatud mod seaded jäävad oma failidesse.
+Peata → Seaded ja failid → Muuda valitud faili / Struktureeritud redaktor. Muuda server.properties ja mod/ plugin konfiguratsiooni faile. Synix poolt kasutatavad väärtused sünkroonitakse server.properties salvestamisel. Reklaamitud nimi / MOTD on selle kirje kohalikust nimest eraldi. Värskendamine laadib peatatuna välised seadistuste muudatused uuesti.
 
 Synix loeb need seadistused uuesti enne kirje redigeerimist või käivitamist ning kui Refreshi kasutatakse peatamise ajal. Kui väline redigeerimine on vigane või vastuolus mõne muu kirjega, parandage serveri korduva käivitamise asemel nimega probleem. Redaktor keeldub üle kirjutamast faili, mida on muudetud pärast selle avamist. Uue sisu laadimiseks avatakse see uuesti.
 
 SERVERI KÄITUSKESKKONNA MUUTMINE
-Hoidke serveri varukoopia enne versioonide või laadurite muutmist. Valige uus käituskeskkond seadistuses, salvestage läbivaadatud kirje ja seejärel valige Rakenda käituskeskkonda Minecraft juhtimiskeskuses. Synix valmistab ametliku käivitusaja eraldi ette, säilitab server.properties ja maailmakaustad ning salvestab asendatud käituskeskkonnafailid. See ei käivita serverit automaatselt. Start on blokeeritud, samas kui salvestatud käituskeskkond ja valitud profiil ei ole sellega nõus.
+Hoidke serveri varukoopia enne versioonide või laadurite muutmist. Serveri seadistamine → Server &amp; version → Save changes → Ülevaade → Install / update. Synix valmistab ametliku käivitusaja eraldi ette, säilitab server.properties ja maailmakaustad ning salvestab asendatud käituskeskkonnafailid. See ei käivita serverit automaatselt. Start on blokeeritud, samas kui salvestatud käituskeskkond ja valitud profiil ei ole sellega nõus.
 
 Failide tagasilükkamine ei tühista pärast serveri käivitamist tehtud maailma muudatusi. Ärge kunagi eeldage, et uuema Minecraft-ga avatud maailma või erinevaid modeid saab turvaliselt laadida vanema tööajaga; taastage selle asemel sobiv täielik varukoopia.
 
@@ -12662,11 +12662,11 @@ Kui probleem püsib, registreerige tegevus, täpne viga ja lühike redigeeritud 
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Ühenduse testid ja mängijate arv</value>
   </data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve">
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve">
     <value>SERVERI MODIPAKETI PAIGALDAMINE VÕI UUENDAMINE
 1. Tee kogu serverist varukoopia ja peata server. Kasuta Synixit tavaliste Windowsi õigustega.
-2. Esmalt määra ja rakenda paketi täpne Minecrafti versioon, laadur ning laaduri järk.
-3. Modifikatsioonid ja pistikprogrammid → Impordi või uuenda paketti  ·  JAR / ZIP / MRPACK
+2. Esmalt määra ja rakenda paketi täpne Minecrafti versioon, laadur ning laaduri järk. Serveri seadistamine → Server &amp; version → Save changes → Ülevaade → Install / update
+3. Minecraft juhtimiskeskus → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Valikulised serverimodifikatsioonid jäetakse vahele, kui pole valitud Kaasa valikulised serverimodifikatsioonid. Ainult kliendile mõeldud Modrinthi kirjeid ja kliendifailide asendusi ei impordita.
 5. Vaata üle skannimistulemus, metaandmete kontrollid, vahele jäetud sisu ning kõik lisatavad, asendatavad ja eemaldatavad failid. Kinnita ainult siis, kui allikas ja muudatused on sobivad.
 6. Pärast paigaldamist käivita server käsitsi, loe konsooli ja proovi ühendust sobiva kliendiga.
@@ -13206,7 +13206,7 @@ Teenusepakkuja hallatava ID korral eemaldab Eemalda valitud selle ID Synixi toet
 
 Tühi tabel tähendab, et toetatud lisandmoodulid ei sobi valitud installimisala ja otsinguga. Puhastage otsing ja kontrollige profiili, kausta ja raamistikku enne, kui eeldate, et kõik kettal olevad failid on otsitud.</value>
   </data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve">
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve">
     <value>Open Add Server → Game Support Kataloog, et kontrollida, mida Synix teab mängust enne kirje loomist. Kataloog kasutab teie installitud rakendusega kaasnevaid definitsioone.
 
 1. Otsi mängu nime.
@@ -13214,7 +13214,7 @@ Tühi tabel tähendab, et toetatud lisandmoodulid ei sobi valitud installimisala
 3. Vali mäng ja ava selle üksikasjad või tee topeltklõps selle reale.
 4. Loe toetatud seadistusi, serveriprogrammi, eeltingimusi ja kontrolliinfot.
 
-Puhastage filtrid, kui mäng ootamatult puudub. Minecraft Java ja Bedrock valikud on osa selle seadistamise töövoost, mitte kaks vahetatavat mod-süsteemi.
+Puhasta filtrid    •    Java / Bedrock → Serverite juhtpaneel → Minecraft
 
 LOE VÕIMALUSTE KIRJELDUST HOOLIKALT
 Profiil võib pakkuda hallatavat konfiguratsiooni, juhitavat seadistamist, käivitusseadeid või piiratud / põhituge. Loetletud käivitatav fail või Steam AppID kirjeldab, kuidas installimine toimib; see ei kinnita iga mängu väljalaset.
@@ -13871,18 +13871,18 @@ Säilita algne varukoopia, kuni oled taastatud serverit ja kliendi ühendust kat
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve">
     <value>Serverioperatsioon on hetkel töös</value>
   </data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve">
+  <data name="Content.1227ED94316199015741" xml:space="preserve">
     <value>Olemasoleva serveri import registreerib toetatud installi, mis on juba kettal. See ei ole uuesti installimine ja erineb täieliku Synix ülekandepaketi importimisest.
 
 ENNE IMPORTIMIST
 Tehke eraldi varukoopia, kaasa arvatud kõik salvestamised väljaspool paigalduskataloogi. Peatage server ja keelake teine haldur või planeerija, mis võiks selle käivitada, kui Synix seda haldab.
 
 REGISTREERI PAIGALDUS
-1. Vali Lisa server → Import Olemasolev server.
+1. Minecraft → Import server    •    Muu — Vali Lisa server → Import Olemasolev server.
 2. Vali tegelik serveri paigalduskataloog, mitte kiirklahv, ZIP fail või mängu klientkataloog.
 3. Las Synix kontrollib seda, seejärel kinnitab tuvastatud mängu, väljaande, käivitatava faili ja seadistused.
 4. Anna kirjele unikaalne nimi ja täida kõik puuduvad väärtused.
-5. Lõpeta import, ava Seadistamine ning vaata üle selle asukohad ja pordid.
+5. Minecraft → Serveri seadistamine → World &amp; network (Pordid)    •    Muu — Lõpeta import, ava Seadistamine ning vaata üle selle asukohad ja pordid.
 6. Käivita valmisolek, seejärel soorita üks kontrollitud käivitamine. Kontrolli, kas soovitud maailm ja seadistused on laetud.
 
 MIDA IMPORT MUUDAB
@@ -14990,8 +14990,8 @@ Satisfactory live API valikud kuuluvad oma juhtimiskeskusesse ja on eraldiseisva
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve">
     <value>VALMIS</value>
   </data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve">
-    <value>Olemasoleva serveri puhul vali Seadista või kasuta uue serveri loomisel seadistusakent. Muuda ainult oma mängule asjakohaseid välju.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve">
+    <value>Minecraft → Serveri seadistamine    •    Muu — Olemasoleva serveri puhul vali Seadista või kasuta uue serveri loomisel seadistusakent. Muuda ainult oma mängule asjakohaseid välju.
 
 ALGAJA- JA TÄPSEM REŽIIM
 Algajarežiim tõstab esile levinud seaded ja soovitatava käivituskäsu. Täpsem režiim näitab täiendavaid tehnilisi valikuid, sealhulgas toetatud RCON-i ja käivituskäsu otsemuutmist. Režiimi vahetamine ei kustuta salvestatud väärtusi. Discordi teavitused on saadaval mõlemas režiimis.

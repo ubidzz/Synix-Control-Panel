@@ -11636,13 +11636,13 @@ ARK omboguejýta ko mod {2}-gui reñepyrũ vove pe servidor. Synix ndojokopi té
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Descarga ha avance</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java oguereko rcon.password; Bedrock ndoguerekói terminal Java RCON. UTF-8 configuración pytyvõ ndojekuaái mba'éichapa oñemba'apo jehaipyre opaite cliente RCON-pe. Ehecha pe servidor ha cliente oñondive.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Eñangareko opaite mba'e aty ha filelist.xml-pe ha emombarete umi aty aty tembipuruha ñemohendahápe. Ko'ã kuatiarogue oñemoambuejeýkuri: omoañete tape ohóva.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Eipuru ko kuatia'atã emoheñói hag̃ua ne servidor tenondegua. Synix omboguata ko'ã PC-pe, upévare eheja pe PC ipyahúva umi hénte ohai jave. Nderehaiva'erã peteĩ mandamiento de lanzamiento peteĩ configuración jepiveguáicha ojepysóva.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Eipuru ko kuatia'atã emoheñói hag̃ua ne servidor tenondegua. Synix omboguata ko'ã PC-pe, upévare eheja pe PC ipyahúva umi hénte ohai jave. Nderehaiva'erã peteĩ mandamiento de lanzamiento peteĩ configuración jepiveguáicha ojepysóva.
 
-1. Emoheñói Synix ha emopu'ã check dependency SteamCMD.
-2. Eiporavo Eipuru servidor, ha upéi emopu'ã peteĩ servidor pyahu. Oiméramo umi archivo servidor oĩma, eiporavo Importación de servidor existente.
-3. General-pe, emoĩ peteĩ servidor réra ha eiporavo pe juego. Eiporavo edición, versión del juego, térã cargador ojehechaukárõ ko'ã opción.
+1. Synix → Puruhára Kuatiaha → Minecraft    •    Mba'e ambuéva — Emoheñói Synix ha emopu'ã check dependency SteamCMD.
+2. Minecraft → New server / Import server    •    Mba'e ambuéva — Eiporavo Eipuru servidor, ha upéi emopu'ã peteĩ servidor pyahu. Oiméramo umi archivo servidor oĩma, eiporavo Importación de servidor existente.
+3. Minecraft → Server &amp; version (Server réra, Ñemoĩmbyre ñemohenda)    •    Mba'e ambuéva — General-pe, emoĩ peteĩ servidor réra ha eiporavo pe juego. Eiporavo edición, versión del juego, térã cargador ojehechaukárõ ko'ã opción.
 4. Eñemoĩ umi mba'e he'i va'ekue, ndaha'éiramo reikotevẽva ambue mba'e. Ehecha kuatiarogue oñemoambuéva ha ejuhu marandu oñemoĩva'erãha.
-5. Eiporavo Save Server. Ko'ã mba'e ombojoapy peteĩ kuatiarogue ta'angambyrýpe; ndaha'éi he'iséva pe ñembosarái oñemohu'ãmaha.
+5. Minecraft → Review → Install server    •    Mba'e ambuéva — Eiporavo Save Server. Ko'ã mba'e ombojoapy peteĩ kuatiarogue ta'angambyrýpe; ndaha'éi he'iséva pe ñembosarái oñemohu'ãmaha.
 6. Eiporavo upe kuatiarogue ha eiporavo Ñepyrũ. Ehejákena oñemboguejy ha ñepyrũha ñembosako'i oñemohu'ã hag̃ua, oimeraẽ mba'e he'íva Synix ohechaukáva.
 7. Emohu'ã oimeraẽ configuración oguerekóva juego, por ejemplo, peteĩ acuerdo, cuenta-pe jeike, térã omoheñói sesión servidor-pe.
 8. Eñembojoajúkena ko'ã computadora térã ambue dispositivo nde retãme. Ojapóramo upéva, ejapo peteĩ copia de seguridad ehechávo emoĩ umi modificación térã emohenda heta mba'e.
@@ -11859,19 +11859,19 @@ Ojepe'a hag̃ua peteĩ ventana detalle térã monitoreo recurso-pegua ndopytái 
 2. Emoambue script configuración servidor-pe ojehecha hag̃ua lista de selección mapa, ticker ha contraseña.
 
 3. Documentación oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Eiporavo edición Minecraft eiporavo mboyve mods térã configuración de conexión. Java ha Bedrock ha'e umi tipo de servidor ojoavýva; Bedrock ndaha'éi peteĩ cargador Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Puruhára Kuatiaha → Minecraft → Import server → Mbohovaipyre servidor rehegua (Java → Start.bat, Bedrock → bedrock_server.exe). Eiporavo edición Minecraft eiporavo mboyve mods térã configuración de conexión. Java ha Bedrock ha'e umi tipo de servidor ojoavýva; Bedrock ndaha'éi peteĩ cargador Java.
 
 Emoĩ pe SERVIDOR
-1. Emoheñói kuatiarogue Minecraft ha eiporavo Java térã Bedrock.
-2. Java-pe g̃uarã, eiporavo Minecraft versión, cargador, ha cargador compatible versión oikuave'ẽva umi selector.
-3. Ehecha mundo, modo de juego nativo, límite jugador, memoria, puertos, ha campo de seguridad oikéva.
-4. Eike ha eipuru Synix rupive.
-5. Elee oimeraẽ ñe'ẽme'ẽ térã eñepyrũ pya'e eaprovecha mboyve.
-6. Eha'ãrõ mundo omohu'ãvo, upéi ejuhu pe edición ha versión client ojokupytýva.
+1. New server → Java / Bedrock
+2. Server &amp; version → Server réra, Ñemoĩmbyre ñemohenda. Java-pe g̃uarã, eiporavo Minecraft versión, cargador, ha cargador compatible versión oikuave'ẽva umi selector.
+3. World &amp; network → Mapa / mundo, Umi semilla mundiál, Jehaipyre rehegua, Umi jugador Max rehegua, Tavakuairetã (Java → Server RAM (GB), Query, RCON)
+4. Opcional — Automation (Backup-kuéra, Oñepyrûjey) · Discord
+5. Review → Install server. Elee oimeraẽ ñe'ẽme'ẽ térã eñepyrũ pya'e eaprovecha mboyve.
+6. Oñepyrũ. Eha'ãrõ mundo omohu'ãvo, upéi ejuhu pe edición ha versión client ojokupytýva.
 7. Eipytyvõ umi mba'apoharakuéra rembiapokue añete mboyve.
 
 JAVA ha BEDROCK
-Java jeporavo apytépe oĩ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ha Purpur oĩhápe construcción. Eipuru pe versión ha emopu'ã selector; Paper ha Purpur oipurúva plug-in, Fabric / Quilt, Forge, ha NeoForge oipurúva umi mod ojoajúva. Synix omboguejy pe tiempo de ejecución ojeporavóva omotenondéva oficial-gui.
+Java → Server &amp; version → Ñembosarái + Cargador. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins rehegua. Ehecha metadatos ha dependencias JAR-pe, emanehe'ẽ añeteguáva térã ehecha peteĩ paquete servidor tuicháva. Eipuru pe juego versión añeteguáva ha cargador ñemohenda. Jejesareko compatibilidad ha'e asesoría ha ndohechaukái código oĩha seguro térã opa mod omba'apotaha.
 
 Bedrock oiporu pa'ũ oficial Bedrock Server Dedicated ha ndoipurúi Java.
 
@@ -11881,14 +11881,14 @@ Eiporavo pe cargador oikotevêva umi mod-pe. Oñembojoajúva Minecraft versión,
 Fabric / Quilt, Forge, NeoForge, ha plug-server pakete ndaha'éi ñamboykéva. Oñemoheñói hag̃ua peteĩ mod térã plug-in pukarã ndojapóiva umi cargador térã servidor framework oñeikotevẽva. Browse Catalog ndaha'éi modpack automático térã instalación de dependencia.
 
 Ñemohenda
-Configure oisãmbyhýva server.properties ha apopyrã-pe guarã. Java oikuave'ẽ avei modo espectador. Umi valor técnico ha mandamiénto opyta forma Minecraft oha'arõva.
+Server ñemohenda → Ñemoambue (Java / Bedrock). Java oikuave'ẽ avei modo espectador. Umi valor técnico ha mandamiénto opyta forma Minecraft oha'arõva.
 
-Opciones de servidor-gui, embotuicha Centro de Control Minecraft. Kuatiarogue Ñemoĩmbyre ohechauka umi kuatiarogue configurable servidor-pegua. Ñemoambue Arquivos-pe oñemoambue téxto; Edicionador estructurado ome'ẽ redaccionador oĩvape formato-kuéra rehe. Mokõivéva ohapejoko ñemoambue servidor opyta aja. Umi valor server.properties ojekuaáva, taha'e puerto, límite jugador, mundo, semente, modo ha configuración de canal de comando avei omyatyrõ Synix-pe. Ko'ã kuatiarogue oñemoambuejeýkuri: Umi configuración mod ojekuaáva opyta umi archivo-pe.
+Eñemboyke → Ñemoĩmbyre ha kuatiarogue → Emoambue kuatiarogue ojeporavóva / Editor oñemohendava. Emoambue server.properties ha mod/plugin ñemohenda kuatiakuéra. Umi valor ojeporúva Synix-pe oñehesa'ỹijo server.properties oñeñongatu jave. Téra oñemoherakuãva / MOTD oñemboja'o ko kuatiarogue rérape. Refresh omyatyrõ jey umi configuración externa oñemoambuehague opyta aja.
 
 Synix omoñe'ẽ jeýma ko'ã jehepyme'ẽ oñemoambue mboyve térã oñepyrũ mboyve, ha ojepuru jave Refresh opyta aja. Peteĩ modificación externa ndaha'éiva válido térã ojoajúva ambue entrada ndive, emyatyrõ pe problema ojeheróva, anive hag̃ua repetidamente arranque el servidor. Peteĩ editor ndohói ohaíva'ỹre peteĩ kuatiarogue oñemoambueva'ekue ojepe'a rire; embotuichajey hag̃ua umi contenido pyahu.
 
 OÑE'ẼVÉVA SERVÍRRO RUNTIME
-Emoĩ peteĩ copia de seguridad completa servidor-pe embosako'i mboyve versión térã cargador. Eiporavo pe aravo pyahu ojepysóva jehepyme'ẽ, eñongatu jehaipyre ojehecharamóva, upéi eiporavo Eipuru aravo ojepysóva Minecraft Control Center-pe. Synix ombosako'i tiempo de ejecución oficial-pe ha'eño, ojesalva server.properties ha carpeta mundial-kuéra, ha ohai umi archivo de tiempo de ejecución oñemoambue va'ekue. Ndaha'éi automaticamente omyatyrõva'erã pe servidor. Oñemoñepyrũ oñembotuicha jave peteĩ aravo oñemohendáva ha perfil ojeporavóva ndojokupytýi.
+Emoĩ peteĩ copia de seguridad completa servidor-pe embosako'i mboyve versión térã cargador. Server ñemohenda → Server &amp; version → Save changes → Ñemohenda → Install / update. Synix ombosako'i tiempo de ejecución oficial-pe ha'eño, ojesalva server.properties ha carpeta mundial-kuéra, ha ohai umi archivo de tiempo de ejecución oñemoambue va'ekue. Ndaha'éi automaticamente omyatyrõva'erã pe servidor. Oñemoñepyrũ oñembotuicha jave peteĩ aravo oñemohendáva ha perfil ojeporavóva ndojokupytýi.
 
 Peteĩ kuatiarogue jehupytyrã ndohejavéima umi mba'e ñembyatypyre ojejapova'ekue servidor oñepyrû rire. Ani reimo'ã peteĩ mundo oñembosako'íva Minecraft pyahuvéva ndive térã ambue modificación ikatuha oñemyatyrõ hekopete peteĩ runtime ymaguare; Ehupyty pe ñepytyvõ oñekumpliva.
 
@@ -12106,10 +12106,10 @@ Oiméramo ko provléma ndojokói gueteri, ehai mbaʼépa ojejapo vaʼekue, mbaʼ
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server dedicado omoheñói GameUserSettings.ini. Synix omomba'eguasu upe kuatiarogue oñemoambuéva ha ojesarekokuaa umi servidor jehepyme'ẽ oñeme'ẽva opciones de lanzamiento rupive.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Oikotevẽ peteĩ Metamod:Source ha SourceMod ñemopu'ã ojoajúva ko servidor-pe guarã. Umi plug-in .smx oñemohendava'ekue oike fortressforever/addons/sourcemod/plugins-pe; Traducción, gamedata ha extensión omoirũva'erã umi carpeta documentado.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Prueba de conexión ha cuenta de jugador-kuéra</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALAJE OÑEANALISA MODPACK SERVER rehegua
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALAJE OÑEANALISA MODPACK SERVER rehegua
 1. Ejapo peteĩ copia de seguridad servidor-pe ha emboty pe servidor. Eipuru Synix oguerekóva jeikove Windows.
-2. Eiporavo ha emohenda kuatiañe'ẽ Minecraft versión, cargador, ha cargador ñemohenda tenondegua.
-3. Mods &amp; plugins → Pakete importación / actualización  ·  JAR / ZIP / MRPACK
+2. Eiporavo ha emohenda kuatiañe'ẽ Minecraft versión, cargador, ha cargador ñemohenda tenondegua. Server ñemohenda → Server &amp; version → Save changes → Ñemohenda → Install / update
+3. Centro de Control Minecraft rehegua → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mods servidor opcional ojeheja'o ojeporavo'ỹre Inclure mods servidor opcional. Umi entrada Modrinth cliente-pe añónte ha overrides cliente-pe ndojeimportái.
 5. Ehecha pe resultado de escaneo, metadatos jeheka, contenido omomýiva'ekue, ha entero archivo oñemoĩva'erã, oñemyatyrõva'erã térã oñemboguejyva'erã. Ehechaukákena añónte fuente ha umi ñemoambue oĩ porãramo.
 6. Emoñepyrũ manualmente instalación rire, emoñe'ẽ consola-pe, ha ehecha peteĩ conexión cliente ojokupytýva.
@@ -12572,14 +12572,14 @@ Emoĩ hag̃ua pe servidor oñemomba'eguasu mboyve. Ko'ã mba'e ombotove opaite i
 Peteĩ identificación omotenondéva proveedor-pe g̃uarã, Remove Selected oipe'a upe identificación Synix configuración oipytyvõva guive; ndaha'éi peteî paquete local rembiaporã. Synix oha'ãnga ñemoambue ojapóva, ndaha'éi opaichagua edición manual. Ejapo copia de seguridad independiente servidor-pe: remoĩramo peteĩ mod ikatu ojapo peteĩ mundo noñemoĩvéimava'erã térã remoĩmo'ã contenido mod-pe g̃uarã.
 
 Peteĩ tabla vaíva he'ise ndaipóriha add-on oñepytyvõva ojoajúva área de instalación ha búsqueda ojeporavóva ndive. Eipysaka ha ehecha perfil, carpeta ha framework eimo'ã mboyve ojehekaha opa umi kuatiarogue disco-pe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Embohecháke mba'épa oikuaa Synix peteĩ ñembosarái rehegua ojapo mboyve peteĩ kuatiarogue. Pe catálogo oipuru umi definición oĩva ne aplicación instalada ndive.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Embohecháke mba'épa oikuaa Synix peteĩ ñembosarái rehegua ojapo mboyve peteĩ kuatiarogue. Pe catálogo oipuru umi definición oĩva ne aplicación instalada ndive.
 
 1. Echa'ã jocuae jeco pegua.
 2. Eipuru umi filtro de configuración, jugador-datos, crosssplay, compatibilidad térã verificación omomombyry hag̃ua lista.
 3. Eiporavo pe ñembosarái ha embo'e umi mba'e, térã eikutu mokõi jey ipire.
 4. Emoñe'ẽ kuatiarogue pytyvõva, programa-servidor, requisito ha información de verificación.
 
-Emoĩ umi filtro oiméramo pe juego ndojapói. Minecraft oiporavo va'ekue Java ha Bedrock-pe ha'e hína peteĩ tembiapo ñemoheñói rehegua, ndaha'éi mokõi sistema mod intercambiable.
+Filtro hesakãva    •    Java / Bedrock → Puruhára Kuatiaha → Minecraft
 
 Elee porã umi mbaʼe ikatúva
 Peteĩ perfil ikatu oikuave'ẽ configuración gestionada, configuración guiada, configuración de lanzamiento, térã soporte limitado/básico. Peteĩ lista ejecutable térã Steam AppID omombe'u mba'éichapa omba'apo instalación; ndaha'éi omoañeteva'ekue opaichagua ñembosarái.
@@ -13011,17 +13011,17 @@ Emoĩ pe copia de seguridad original reheve rehecha peve pe servidor oñemyatyr�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Umi escenario</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Modos compilados compatibles oho Mods/UserCode-pe. Oñembojoja Eco versión API rehe ha toñemomba'eguasu umi mba'e oñekotevẽva.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ko'ág̃a oĩ hína peteĩ mba'apo servidor-pe</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Importación Servidor oîva oregistra instalación oñepytyvõva oîva disco-pe. Ndaha'éi reinstalación ha ojoavýva importación paquete transfer Synix completo-gui.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Importación Servidor oîva oregistra instalación oñepytyvõva oîva disco-pe. Ndaha'éi reinstalación ha ojoavýva importación paquete transfer Synix completo-gui.
 
 OÑE'Ê mboyve
 Ejapo peteĩ copia de seguridad separada, oikehápe umi mba'e oñeñongatuva'ekue carpeta instalación ryepýpe. Emoha'ã pe servidor ha embotove ambue administrador térã programador ikatúva omoñepyrũ Synix oisãmbyhy aja.
 
 Oregistra la instalación
-1. Eiporavo Eipuru servidor → Eipuru servidor oĩvape.
+1. Minecraft → Import server    •    Mba'e ambuéva — Eiporavo Eipuru servidor → Eipuru servidor oĩvape.
 2. Eiporavo carpeta instalación servidor añetéva, ndaha'éi tape rapykuere, archivo ZIP, térã carpeta cliente juego.
 3. Eheja Synix omaña hese, upéi emoañete juego ojejuhúva, edición, ejecutable ha configuración.
 4. Emoĩ kuatiarogue héra tee ha emyenyhẽ umi valor okañyva'ekue.
-5. Emohu'ã importación, embohe'a Configuración, ha ehechajey tape ha puerto.
+5. Minecraft → Server ñemohenda → World &amp; network (Tavakuairetã)    •    Mba'e ambuéva — Emohu'ã importación, embohe'a Configuración, ha ehechajey tape ha puerto.
 6. Eipuru Ready, upéi eipuru peteĩ arranque controlado. Ehecha mundo ha configuración oñeha'ãva oñemboguapypa.
 
 Mba'e mba'épa ombopyahu
@@ -13732,7 +13732,7 @@ Satisfactory jeiporavopyre API oikovéva oĩ Centro de Control-pe ha oñemboja'o
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Eipuru umi ID proyecto CurseForge ojeruréva -mods argumento juego-pe. Pakete WindowsServer oñemongu'éva ha mba'éichapa oñemohendava'erã; copia peteĩ carpeta .uplugin-pe añónte noñemoherakuãmo'ãi mod administrado proveedor-pe.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Emokyreʼỹta reñepyrũ rire umi mbaʼe reikotevẽva remohenda hag̃ua.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Ojejapo vaʼerã</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Eiporavo Configuración peteĩ servidor oĩvape g̃uarã, térã eipuru pe ventana de configuración ojapo jave peteĩ. Emoambue umi campo ojeporúva ne ñembosaráipe.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server ñemohenda    •    Mba'e ambuéva — Eiporavo Configuración peteĩ servidor oĩvape g̃uarã, térã eipuru pe ventana de configuración ojapo jave peteĩ. Emoambue umi campo ojeporúva ne ñembosaráipe.
 
 MODES Iñepyrûva ha Iñakãrapu'ãva
 Modo principiante-pe oñemomba'eguasu configuración común ha comando de lanzamiento ojejeruréva. Modo avanzado oikuaauka control técnico adicional, oikehápe RCON oipytyvõva ha opciones de lanzamiento cruda. Ñemoambue modo-pe ndojapói umi valor oñeñongatuva'ekue. Umi notificación Discord oĩ mokõive modo-pe.

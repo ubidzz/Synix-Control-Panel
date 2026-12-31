@@ -11636,13 +11636,13 @@ ARK lo download e mod aki for di {2} ora bo start e server. Synix no ta kopiá n
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Descargas Y Progreso</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java tin rcon.password; Bedrock no tin un punto final Java RCON integrá. UTF-8 supsidio di konfigurashon no ta establesé e manipulashon di karakter di kada kliente RCON. Verifiká e server i e kliente eksaktamente huntu.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Tene tur pakete di kontenido i filelist.xml huntu i aktivá paketenan den e konfigurashon di e server. E guia publiká ta indiká detayenan ku ta dependé di e version; verifiká e ruta aktual.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Usa e guia aki pa crea bo prome server. Synix ta kore riba e PC aki, p'esei laga e PC habri ora hende ta hunga. No ta nesesario pa skirbi un komando di lansamentu pa un konfigurashon normal.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Usa e guia aki pa crea bo prome server. Synix ta kore riba e PC aki, p'esei laga e PC habri ora hende ta hunga. No ta nesesario pa skirbi un komando di lansamentu pa un konfigurashon normal.
 
-1. habri Synix i laga e kontrol di dependensia SteamCMD terminá.
-2. Klek riba "Add Server" i despues krea un servisio nobo. Si e datonan di e server ya ta eksistí, skohe Import Existing Server.
-3. Riba General, drenta un nòmber di server úniko i skohe e wega. Eligi e edicion, e version di wega, of e cargador si e opcionnan aki ta aparece.
+1. Synix → Dashboard di Servidor → Minecraft    •    otro — habri Synix i laga e kontrol di dependensia SteamCMD terminá.
+2. Minecraft → New server / Import server    •    otro — Klek riba "Add Server" i despues krea un servisio nobo. Si e datonan di e server ya ta eksistí, skohe Import Existing Server.
+3. Minecraft → Server &amp; version (Nòmber di e servisio, Instalacion di carpeta)    •    otro — Riba General, drenta un nòmber di server úniko i skohe e wega. Eligi e edicion, e version di wega, of e cargador si e opcionnan aki ta aparece.
 4. Keda ku e balornan sugerí, a ménos ku bo mester di algu diferente. Revisá e paginanan di konfigurashon aktivo i resolvé e mensahe eksakto di konfigurashon nesesario na final.
-5. Klek riba Salba Servisio. Esaki ta añadi un entrada na e dashboard; e no ta nifiká ku e wega a kaba di instalá.
+5. Minecraft → Review → Install server    •    otro — Klek riba Salba Servisio. Esaki ta añadi un entrada na e dashboard; e no ta nifiká ku e wega a kaba di instalá.
 6. Selektá e entrada ei i skohe 'Start'. Laga e download i preparashon pa e promé start terminá, siguiendo kualke instrukshon ku Synix ta mustra.
 7. Kompleta kualke konfigurashon di e wega, manera un akuerdo, login di kuenta, òf krea un seshon den su administrador di server den wega.
 8. Konektá for di e PC aki òf un otro aparato riba bo red di kas. Ora esaki funshoná, krea un backup promé ku añadí modifikashonnan òf hasi kambio grandi.
@@ -11859,19 +11859,19 @@ Serka un detaye òf un bentana di monitor di rekurso no ta stòp e wega. Usa e a
 2. Edita e script di setting di server pa defini lista di seleccion di mapa, ticker y password.
 
 3. Documentacion Oficial: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard di Servidor → Minecraft → Import server → Folder di Servisio (Java → Start.bat, Bedrock → bedrock_server.exe). Eskohe e edishon Minecraft promé ku skohe modnan òf konfiguracionnan di konekshon. Java i Bedrock ta diferente tipo di server; Bedrock no ta un karga Java.
 
 SET UP E SERVER
-1. Krea un entrada Minecraft i skohe Java òf Bedrock.
-2. Pa Java, skohe e vershon di Minecraft, e kargadó i e vershon di kargadó kompatibel ku e selektornan ta ofresé.
-3. Revisá e mundu, modo di wega nativo, límite di hungadó, memoria, port i kamponan di seguridat aktivá.
-4. Kòrda i kuminsá via Synix.
-5. Lesa un akuerdo òf un instrukshon di kuminsamentu promé ku bo asept'é.
-6. Keda warda te ora ku e mundu kaba di karga, i despues join ku e edishon i vershon di e kliente ku ta korespondé.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nòmber di e servisio, Instalacion di carpeta. Pa Java, skohe e vershon di Minecraft, e kargadó i e vershon di kargadó kompatibel ku e selektornan ta ofresé.
+3. World &amp; network → Mapa / Mundo, Semente Mundial, Modo di wega, hungadónan maximo, Portonan (Java → Servidor RAM (GB), Query, RCON)
+4. Facultativo — Automation (Backup, Hasi un restart) · Discord
+5. Review → Install server. Lesa un akuerdo òf un instrukshon di kuminsamentu promé ku bo asept'é.
+6. Kuminsamentu. Keda warda te ora ku e mundu kaba di karga, i despues join ku e edishon i vershon di e kliente ku ta korespondé.
 7. Hasi un back-up di e mundu di trabou promé ku añadí modnan.
 
 JAVA I BEDROCK
-E opcionnan di Java ta inclui Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, y Purpur unda cu builds ta disponibel. Usa e selektornan di version i konstrukshon; Paper i Purpur ta usa plugins, miéntras Fabric / Quilt, Forge, i NeoForge ta usa nan modonan ku ta korespondé. Synix ta download e runtime selektá for di su proveedor ofisial.
+Java → Server &amp; version → Vershon di wega + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Pluginnan. Inspeccioná metadatenan di JAR i dependensianan, manehá agregadonan individual òf revisá un pakete kompleto di server. Usa e vershon eksakto di e pakete i e konstrukshon di e karga. Verifikashonnan di kompatibilidat ta asesorativo i no ta prueba ku e kodigo ta sigur òf ku kada mod lo funshoná.
 
 Bedrock ta usa e pakete ofisial di Bedrock Dedicated Server i no ta uza Java.
 
@@ -11881,14 +11881,14 @@ Skohe e karga ku bo modonan ta rekerí. Kòrda ku e vershon di Minecraft, kargad
 E paketenan Fabric / Quilt, Forge, NeoForge, i plugin-server no ta interkambiabel. Krea un carpeta di modnan of plugins no ta instala e loader of framework di server rekeri. Browse Catalog no ta un instalashon automátiko di modpack òf dependensia.
 
 Konfigurashon
-Configure ta maneha server.properties i edishon spesífiko di e settings. Java tambe ta ofresé modalidat Spectator. E balornan tékniko i e mandamentunan ta keda den e forma ku Minecraft ta spera.
+Konfigurashon di e server → Edishon (Java / Bedrock). Java tambe ta ofresé modalidat Spectator. E balornan tékniko i e mandamentunan ta keda den e forma ku Minecraft ta spera.
 
-For di Server Options, habri Minecraft Control Center. E página di 'Settings' ta enserá e file di konfigurashon editabel di e server. Edit File ta ofresé edishon di teksto; Structured Editor ta ofresé e editor eksistente ku ta konsiente di e formato. Ambos ta warda cambionan mientras e server ta para. E balornan konosí di server.properties manera portonan, limitashon di hungadó, mundu, simiente, modalidat i regla di kanal di komando tambe ta aktualisá e entrada salbá di Synix. E nòmber/MOTD anunsiá ta separá for di e nòmber lokal. E settingnan di mod no konosí ta keda den nan propio file.
+Stop → Configuracion i archivo → Edita e archivo selektá / Editor strukturá. Edita server.properties i e mod/plugin konfigurashon di file. E balornan ku Synix ta usa ta sinkronizá ora server.properties ta salbá. E nòmber anunsiá / MOTD ta separá for di e nòmber lokal di e entrada aki. Refresh ta rekargá edishonnan di konfigurashon eksternamente mientras e ta pará.
 
 Synix ta lesa e settings aki atrobe promé ku edita e entrada òf kuminsá ku e, i ora Refresh ta wòrdu uzá mientras e ta para. Si un edicion externo ta inválido of ta den konflikto ku otro entrada, koregí e problema menshoná en bes di kuminsá e servisio repetidamente. Un editor ta nenga di sobrescribi un archivo ku a kambia for di ora ku e tabata habrí; habri'é atrobe pa karga e kontenido nobo.
 
 Kambia e tempu di funshonamentu di e server
-Tene un backup kompleto di e server promé ku bo kambia version òf loader. Seleccioná e runtime nobo den Setup, salba e entrada revisá, despues selektá Apply Runtime in Minecraft Control Center. Synix ta prepará e runtime ofisial separadamente, ta preservá server.properties i foldernan mundial, i ta registrá e file di runtime remplasá. E no ta kuminsá e server outomátikamente. E start ta bloká ora un runtime registrá i e perfil selektá no ta di akuerdo.
+Tene un backup kompleto di e server promé ku bo kambia version òf loader. Konfigurashon di e server → Server &amp; version → Save changes → Un bista general → Install / update. Synix ta prepará e runtime ofisial separadamente, ta preservá server.properties i foldernan mundial, i ta registrá e file di runtime remplasá. E no ta kuminsá e server outomátikamente. E start ta bloká ora un runtime registrá i e perfil selektá no ta di akuerdo.
 
 Un rollback di un file no ta deshaci cambionan cu a wordo haci despues cu e server a cuminsa. No asumí ku un mundu habri ku Minecraft nobo òf diferente modnan por wòrdu kargá di forma sigur dor di un runtime mas bieu; rekuperá e backup kompleto di e parti.
 
@@ -12106,10 +12106,10 @@ Si e problema ta persistí, registrá e akshon, e eror eksakto, i un kòrtiku re
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>E server dediká ta krea GameUserSettings.ini. Synix ta preserva e file generá i ta manehá e settings di e server ku ta ser duná via e opshonnan di lansamentu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ta rekeri un Metamod:Source i SourceMod kompatibel pa e vershon di e server aki. Plugin .smx kompilá ta bai den fortressforever/addons/sourcemod/plugins; e tradukshonnan, datonan di wega i ekstenshonnan ku ta akompañá ta keda den nan karchi dokumentá.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Test di konekshon i kuenta di hungadó</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Instala òf Atualisá un ModPack di Servisio
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Instala òf Atualisá un ModPack di Servisio
 1. Hasi un backup kompleto di e server i para e server. Usa Synix ku pèrmitnan normal di Windows.
-2. Establece y aplica e version exacto di e pakete Minecraft, loader y loader build prome.
-3. Mods &amp; Plugins → Pakete di Importacion/Actualizacion  ·  JAR / ZIP / MRPACK
+2. Establece y aplica e version exacto di e pakete Minecraft, loader y loader build prome. Konfigurashon di e server → Server &amp; version → Save changes → Un bista general → Install / update
+3. Centro di Kontrol di Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Modonan opshonal di servisio ta skòp si no skohe Include optional server mods. No ta importá entrada Modrinth i overrides di kliente so.
 5. Revisá e resultado di e scan, kontrol di metadatenan, kontenido saltá, i tur file ku mester wòrdu añadí, remplasá òf eliminá. Konfirmá solamente si e fuente i e kambionan ta apropiá.
 6. Kuminsá manualmente despues di e instalashon, lesa e konsol i tèst un konekshon di kliente ku ta korespondé.
@@ -12572,14 +12572,14 @@ Pará e server promé ku Roll Back Import. Esaki ta invertí e importashon selek
 Pa un ID ku ta ser manehá dor di e proveedor, Remove Selected ta kita e ID ei for di e konfigurashon suportá di Synix; e no ta un pakete lokal di retiro. Synix ta registrá e kambionan ku e ta ehekutá, no tur edicion manual. Keda independiente full-server backups: kita un mod por hasi un mundu unloadable òf kita mod-propiedad di kontenido.
 
 Un tabla bashí ta nifiká ku no tin adishonnan suportá ku ta korespondé ku e área di instalashon i buskeda selektá. Klek riba Buska i check e profil, e carpeta i e framework promé ku bo asumi ku a buska tur e file riba disk.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>habri Add Server → Game Support Catalog pa wak kico Synix sa di un wega prome cu crea un entrada. E katalogo ta usa e definishonnan ku ta bin huntu ku bo aplikashon instalá.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>habri Add Server → Game Support Catalog pa wak kico Synix sa di un wega prome cu crea un entrada. E katalogo ta usa e definishonnan ku ta bin huntu ku bo aplikashon instalá.
 
 1. Buska e nòmber di e wega.
 2. Usa e filtronan di konfigurashon, dato di hungadó, crossplay, kompatibilidat òf verifikashon pa limitá e lista.
 3. Selektá e wega i habri su detayenan, òf klik dobbel riba su fila.
 4. Lesa e instrukshonnan di instalashon, programa di servisio, rekisito i informashon di verifikashon.
 
-Limpia e filtronan si e wega ta inespera. E opshonnan Java i Bedrock di Minecraft ta parti di su workflow di setup en bes di dos sistema mod interkambiabel.
+Filtronan Limpi    •    Java / Bedrock → Dashboard di Servidor → Minecraft
 
 LEA KAPASITADENAN ku kuidou
 Un profil por ofresé konfigurashon manehá, setup guia, setting di lansamentu, òf sosten limitá/basiko. Un lista di e aplicacionnan cu por wordo ehecuta of Steam AppID ta describi con e instalacion ta funciona; e no ta certifica tur wega cu ta wordo lansa.
@@ -13011,17 +13011,17 @@ Kòrda e kopia original te ora bo a tèst e servisio restaurá i un konekshon di
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarionan</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Modnan kompilá kompatibel ta bai den Mods/UserCode. Kòrda ku e vershon API di Eco i konservá e aktivonan di akompañamentu nesesario.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Aktualmente un operashon di server ta den progreso</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server ta registrá un instalashon suportá ku ya ta riba disk. E no ta un reinstalacion i ta diferente for di importá un pakete kompletu di transferensia Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server ta registrá un instalashon suportá ku ya ta riba disk. E no ta un reinstalacion i ta diferente for di importá un pakete kompletu di transferensia Synix.
 
 ANTES DI BOS IMPORTA
 Hasi un back-up separá, inkluyendo kualke salvamentu for di e folder di instalashon. Stop e server i deshabilitá un otro manager òf scheduler ku por start e ora Synix ta manehá e.
 
 Registrá e Instalashon
-1. Skohe Ademas di Servidor → Importa Servidor Eksistente.
+1. Minecraft → Import server    •    otro — Skohe Ademas di Servidor → Importa Servidor Eksistente.
 2. Selektá e folder aktual di instalashon di e server, no un shortcut, archivo ZIP, òf e folder di e kliente di wega.
 3. Laga Synix inspekt'é, despues konfirmá e wega detektá, edishon, ehekutábel, i regla.
 4. Duna e entrada un nòmber úniko i kompletá kualke balor ku falta.
-5. Terminá e importashon, habri Configure i revisá su kaminda i portanan.
+5. Minecraft → Konfigurashon di e server → World &amp; network (Portonan)    •    otro — Terminá e importashon, habri Configure i revisá su kaminda i portanan.
 6. Hasi preparashon i despues hasi un lansamentu kontrolá. Verifiká ku e mundu i konfigurashon intenshoná a wòrdu kargá.
 
 KIKO TA Kambia
@@ -13732,7 +13732,7 @@ Satisfactory su opshonnan di API ta pertenesé na su Control Center i ta separá
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Usa e ID di proyekto CurseForge ordená ku e argumento -mods di wega. E paketenan di WindowsServer ku a wòrdu prepará i e identidat di e dunadó di servisio mester ta meskos; Kopiá un .uplugin folder so no ta registrá un mod ku e proveedor ta manehá.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Sigui solamente despues ku bo a repasá e pasonan di preparashon nesesario.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Listo</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Klek riba Configure for an existing server, òf usa e bentana di setup ora bo ta krea un. Kambia solamente e kamponan ku ta apliká na bo wega.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Konfigurashon di e server    •    otro — Klek riba Configure for an existing server, òf usa e bentana di setup ora bo ta krea un. Kambia solamente e kamponan ku ta apliká na bo wega.
 
 Modalidatnan pa BEGINADOR I AVANSA
 Modo pa principiante ta enfatiza e configuracionnan comun y e mando di lansamento recomenda. E modalidat avansá ta revelá kontrolnan tékniko adishonal, inkluyendo RCON i opshonnan di lansamentu. Kambio di modalidat no ta kita balornan salbá. Notifikashonnan Discord ta disponibel den tur dos modalidat.

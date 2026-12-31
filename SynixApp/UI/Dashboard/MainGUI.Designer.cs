@@ -609,7 +609,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Dashboard
 			btnMinecraft.Name = "btnMinecraft";
 			btnMinecraft.Size = new Size(132, 38);
 			btnMinecraft.TabIndex = 1;
-			btnMinecraft.Text = "Minecraft";
+			btnMinecraft.Text = MinecraftAddOnText.Get("DashboardButton");
 			btnMinecraft.Click += btnMinecraft_Click;
 			// 
 			// searchPanel

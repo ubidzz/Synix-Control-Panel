@@ -11636,13 +11636,13 @@ Bydd ARK yn lawrlwytho'r mod hwn o {2} pan fyddwch yn dechrau'r gweinydd. Nid yw
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Lawrlwythiadau a Chyflymder</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Mae gan Java rcon.password; Mae gan Bedrock ddim pwynt terfynol Java RCON wedi'i hadeiladu. Nid yw'r cefnogaeth i ffurflenni UTF-8 yn sefydlu ymddygiad cymeriadau pob cleient RCON. Gwiriwch y gweinydd a'r cleient yn union gyda'i gilydd.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Cadwch bob pecyn cynnwys a filelist.xml gyda'i gilydd ac yn galluogi pecynnau yn ffurflen y gweinydd. Mae'r ffocws arweiniol a gyhoeddwyd yn cynnwys manylion yn dibynnu ar y fersiwn; gwirio llwybrau presennol.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Defnyddiwch y canllaw hwn i greu eich gweinydd cyntaf. Mae Synix yn ei redeg ar y cyfrifiadur hwn, felly gadewch i'r cyfrifiadur fod ar waith tra bod pobl yn chwarae. Nid oes angen i chi ysgrifennu gorchymyn lansio ar gyfer trefn cymorth arferol.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Defnyddiwch y canllaw hwn i greu eich gweinydd cyntaf. Mae Synix yn ei redeg ar y cyfrifiadur hwn, felly gadewch i'r cyfrifiadur fod ar waith tra bod pobl yn chwarae. Nid oes angen i chi ysgrifennu gorchymyn lansio ar gyfer trefn cymorth arferol.
 
-1. Agorwch Synix a gadewch i'r arholiad dibynnu SteamCMD orffen.
-2. Dewiswch Add Server, yna creu gweinydd newydd. Os yw'r ffeiliau gweinydd eisoes yn bodoli, dewiswch Importi gweinydd presennol yn hytrach.
-3. Ar y Cyffredinol, cyflwynwch enw gweinydd unigryw a dewiswch y gêm. Dewiswch yr ediwn, fersiwn gêm, neu lladwr os yw'r opsiynau hynny'n ymddangos.
+1. Synix → Panel Gweinydd → Minecraft    •    Arall — Agorwch Synix a gadewch i'r arholiad dibynnu SteamCMD orffen.
+2. Minecraft → New server / Import server    •    Arall — Dewiswch Add Server, yna creu gweinydd newydd. Os yw'r ffeiliau gweinydd eisoes yn bodoli, dewiswch Importi gweinydd presennol yn hytrach.
+3. Minecraft → Server &amp; version (Enw Gweinydd, Gosod plygell)    •    Arall — Ar y Cyffredinol, cyflwynwch enw gweinydd unigryw a dewiswch y gêm. Dewiswch yr ediwn, fersiwn gêm, neu lladwr os yw'r opsiynau hynny'n ymddangos.
 4. Cadwch y gwerthoedd a awgrymir oni bai bod angen rhywbeth gwahanol. Edrychwch ar y tudalennau trefnu sydd wedi'u galluogi a ddatryswch y neges gosod angenrheidiol yn y gwaelod.
-5. Dewiswch Save Server. Mae hyn yn ychwanegu eitem i'r tabwrdd darn; nid yw'n golygu bod y gêm wedi gorffen gosod.
+5. Minecraft → Review → Install server    •    Arall — Dewiswch Save Server. Mae hyn yn ychwanegu eitem i'r tabwrdd darn; nid yw'n golygu bod y gêm wedi gorffen gosod.
 6. Dewiswch y canllaw a dewiswch Dechrau. Gadewch i'r lawrlwytho a'r cynllunio cychwyn cyntaf orffen, gan ddilyn unrhyw arweiniadau Synix yn dangos.
 7. Gorffen unrhyw osod sydd gan y gêm, megis cytundeb, cofrestru cyfrif, neu greu sesiwn yn y rheolwr gweinydd yn y gêm.
 8. Cysylltu o'r cyfrifiadur hwn neu ddyfais arall ar eich rhwydwaith cartref. Unwaith y bydd hynny'n gweithio, creu copi wrth gefn cyn ychwanegu modiadau neu wneud newidiadau mawr.
@@ -11859,19 +11859,19 @@ Nid yw cau ffenestr manylion neu monitro adnoddau yn atal y gêm. Defnyddiwch we
 2. Edrychwch ar y sgripti lleoliadau gweinyddwr i ddiffinio rhestr dewis map, tickers, a cyfrinachau.
 
 3. Documentiaeth swyddogol: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Panel Gweinydd → Minecraft → Import server → Plygell Gweinydd (Java → Start.bat, Bedrock → bedrock_server.exe). Dewiswch yr etholiad Minecraft cyn dewis modiadau neu leoliadau cysylltiad. Mae Java a Bedrock yn fathau gweinydd ar wahân; Nid Bedrock yw llwytho Java.
 
 Ffurfweddu' r Gweinydd
-1. Creu mynediad Minecraft a dewis Java neu Bedrock.
-2. Ar gyfer Java, dewiswch y fersiwn Minecraft, llwythowr, a'r fersiwn llwythowr cyfatebol sydd yn cael ei gynnig gan y dewiswyr.
-3. Edrychwch ar y byd, modd gêm naturiol, terfyn chwaraewr, cof, porthnau, a meysydd diogelwch yn cael eu galluogi.
-4. Cadw a dechrau trwy Synix.
-5. Darllenwch unrhyw gytundeb neu ddechrau cyn ei dderbyn.
-6. Arhoswch hyd i'r byd orffen llwytho, yna ymuno â'r edisiwn a'r fersiwn cleient cyfatebol.
+1. New server → Java / Bedrock
+2. Server &amp; version → Enw Gweinydd, Gosod plygell. Ar gyfer Java, dewiswch y fersiwn Minecraft, llwythowr, a'r fersiwn llwythowr cyfatebol sydd yn cael ei gynnig gan y dewiswyr.
+3. World &amp; network → Map / byd, Seed byd, Modd Gêm, Uchafswm Chwaraewyr, Porth (Java → Gweinydd RAM (GB), Query, RCON)
+4. Dewisol — Automation (Copïau wrth Gefn, Ail- gychwyn) · Discord
+5. Review → Install server. Darllenwch unrhyw gytundeb neu ddechrau cyn ei dderbyn.
+6. Cychwyn. Arhoswch hyd i'r byd orffen llwytho, yna ymuno â'r edisiwn a'r fersiwn cleient cyfatebol.
 7. Cefnogi'r byd gwaith cyn ychwanegu modiadau.
 
 Java a Bedrock
-Mae dewis Java yn cynnwys Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, a Purpur lle mae adeiladu ar gael. Defnyddiwch y fersiwn a adeiladu dewiswyr; Mae Paper a Purpur yn defnyddio plugins, tra bod Fabric / Quilt, Forge, a NeoForge yn defnyddio eu modws cyfateb. Mae Synix yn lawrlwytho'r amser rhedeg a ddewiswyd gan ei ddarparwr swyddogol.
+Java → Server &amp; version → Fersiwn y gêm + Llwythwr. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ategion. Archwilio metadata a'r dibynnuedd JAR, rheoli add-on unigol, neu adolygu pecyn gweinydd llawn. Defnyddiwch fersiwn gêm cywir y pecyn a adeiladu llwytho. Mae gwerthiadau cymhwysedd yn gynghorol ac nid yw'n dangos bod cod yn ddiogel neu y bydd pob mod yn gweithio.
 
 Mae Bedrock yn defnyddio'r pecyn Gweinydd Dedicated Bedrock swyddogol ac nid yw'n defnyddio Java.
 
@@ -11881,14 +11881,14 @@ Dewiswch y llwytho sydd ei hangen ar gyfer eich mods. Mae'n cyd-fynd â'r fersiw
 Nid yw pecynnau Fabric / Quilt, Forge, NeoForge, a'r gweinydd plugin yn cael eu trafod. Nid yw creu ffolder mods neu plugins yn gosod y fframwaith llwytho neu gweinydd sydd ei hangen. Nid yw Browse Catalog yn gosod modpack neu ddibyniaeth awtomatig.
 
 Ffurfweddiad
-Configure yn rheoli server.properties a gosodiadau penodol i'r etholiad. Mae Java hefyd yn cynnig modd Spectator. Mae gwerthoedd a gorchmynion technegol yn cadw'r ffurf y mae Minecraft yn disgwyl.
+Gosod Gweinydd → Cyfieithiad (Java / Bedrock). Mae Java hefyd yn cynnig modd Spectator. Mae gwerthoedd a gorchmynion technegol yn cadw'r ffurf y mae Minecraft yn disgwyl.
 
-O'r Dewisiadau Gweinydd, agorwch y Ganolfan Reoli Minecraft. Mae ei dudalen Gosodiadau yn rhestru ffeiliau cyfluniad y gweinydd y gellir eu golygu. Golygu Ffeil Mae'r Golygydd Strwythuredig yn darparu'r golygydd sy'n ymwybodol o fformat sydd eisoes ar gael. Cadw newidiadau tra' n atal y gweinydd. Gwerthoedd server.properties a wyddom fel porthladdoedd, terfyn chwaraewr, byd, hadau, modd, a gosodiadau sianel gorchymyn hefyd yn diweddaru cofnod Synix wedi'i gadw. Mae'r enw/MOTD a hysbysir yn wahanol i'r enw cofnod lleol. Mae gosodiadau mod anhysbys yn aros yn eu ffeiliau eu hunain.
+Atal → Gosodiadau &amp; Ffeiliau → Golygu'r ffeil a ddewiswyd / Golygydd strwythuredig. Edythau ffeiliau ffurfweddu server.properties a mod/plugin. Mae'r gwerthoedd a ddefnyddir gan Synix yn cael eu synchroniiddio pan fydd server.properties yn cael ei gadw. Mae enw hysbysebu / MOTD yn ar wahân o enw lleol y canllaw hwn. Mae Refresh yn ail-rwytho newidiadau trefn allanol tra'n cael eu stopio.
 
 Mae Synix yn ail- ddarllen y gosodiadau hyn cyn golygu y canllaw neu ei ddechrau, ac pan ddefnyddir Refresh wrth ei atal. Os yw golygu allanol yn wag neu'n gwrthdaro â chyfnod arall, cywiro'r broblem a enwir yn hytrach na dechrau'r gweinydd yn aml. Mae redegwr yn gwrthod ysgrifennu dros ffeiliau wedi'u newid ers ei agor; agor yn ôl i ladd y cynnwys newydd.
 
 Newid amser rhedeg y gweinydd
-Cadwch copi wrth gefn llawn y gweinydd cyn newid fersiynau neu laddwyr. Dewiswch yr amser rhedeg newydd yn Sefydlu, arbed y gofnod adolygu, yna dewiswch Cymhwyso amser rhedeg yn Ganolfan Rheoli Minecraft. Mae Synix yn paratoi'r amser rhedeg swyddogol ar wahân, yn cadw server.properties a ffoliau byd, ac yn cofnodi'r ffeiliau amser rhedeg a ddisodliwyd. Nid yw'n dechrau'r gweinydd yn awtomatig. Mae cychwyn yn cael ei rwystro tra bod amser rhedeg cofnodedig a'r proffil a ddewiswyd yn anghytuno.
+Cadwch copi wrth gefn llawn y gweinydd cyn newid fersiynau neu laddwyr. Gosod Gweinydd → Server &amp; version → Save changes → Crynodeb → Install / update. Mae Synix yn paratoi'r amser rhedeg swyddogol ar wahân, yn cadw server.properties a ffoliau byd, ac yn cofnodi'r ffeiliau amser rhedeg a ddisodliwyd. Nid yw'n dechrau'r gweinydd yn awtomatig. Mae cychwyn yn cael ei rwystro tra bod amser rhedeg cofnodedig a'r proffil a ddewiswyd yn anghytuno.
 
 Nid yw ailgylchu ffeil yn atgyweirio newidiadau byd wedi'u gwneud ar ôl i'r gweinydd ddechrau. Peidiwch byth â chymryd yn ôl bod byd wedi'i agor gyda Minecraft newydd neu modiadau gwahanol yn gallu cael ei ladd yn ddiogel gan runtime hen; adnewyddu'r cyfatebol cyfateb llawn yn lle hynny.
 
@@ -12106,10 +12106,10 @@ Os mae'r broblem yn parhau, cofrestrwch y weithred, y gwall cywir, a thystiolaet
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Mae'r gweinydd ymroddedig yn creu GameUserSettings.ini. Mae Synix yn cadw'r ffeil a gynhyrchwyd ac yn rheoli lleoliadau'r gweinyddwr a ddarperir trwy opsiynau lansio.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Mae'n gofyn am adeiladu Metamod:Source a SourceMod cyfateb i'r fersiwn gweinydd hwn. Mae plugins .smx wedi'u compile yn mynd i mewn i fortressforever/addons/sourcemod/plugins; Mae'r cyfieithiadau, y data gamedata a'r estyniadau sy'n ei ddogfen yn cadw eu dosbarthiadau dogfenol.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Arbrofion Cysylltiad a Cyfrifo Chwaraewyr</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Gosod neu ddiweddaru modpack gweinydd
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Gosod neu ddiweddaru modpack gweinydd
 1. Gwnewch bac-up llawn gweinydd ac atal y gweinydd. Defnyddiwch Synix gyda chyfarwyddedau Windows arferol.
-2. gosod a chymhwyso fersiwn cywir Minecraft y pecyn, llwytho, a llwytho adeiladu cyntaf.
-3. Modiwlau ac Ategion → Mewnforio / diweddaru pecyn  ·  JAR / ZIP / MRPACK
+2. gosod a chymhwyso fersiwn cywir Minecraft y pecyn, llwytho, a llwytho adeiladu cyntaf. Gosod Gweinydd → Server &amp; version → Save changes → Crynodeb → Install / update
+3. Canolfan Reoli Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mae modiadau gweinydd dewisol yn cael eu hysgrifennu oni bai'r opsiwn Modiau gweinydd dewisol yn cael ei ddewis. Ni ddylfir y cofnodion a'r gwrthwynebydd Modrinth ar gyfer cleient yn unig.
 5. Edrychwch ar ganlyniad y sgrinio, archwiliadau metadata, cynnwys a gafodd ei golli, a phob ffeil i'w ychwanegu, ei ddisodli, neu'i dynnu. Gwnewch yn siŵr mai'r ffynhonnell a'r newidiadau sy'n briodol yw hyn.
 6. Dechrau llaw ar ôl gosod, darllen y console, a profi cysylltiad cleient cyfatebol.
@@ -12572,14 +12572,14 @@ Stop y gweinydd cyn Roll Back Import. Mae hyn yn atgyweirio'r import a ddewiswyd
 Ar gyfer ID sy'n cael ei reoli gan y darparwr, mae Remove Selected yn tynnu'r ID hwnnw o ffiguriad Synix a gymorthir; nid yw'n ailgylchu pecyn lleol. Mae Synix yn cofnodi newidiadau mae'n eu gwneud, nid pob golygu llaw. Cadwch backups llawn gweinydd annibynnol: gall dynnu modi yn gwneud y byd yn ddi-lwytho neu dynnu cynnwys eiddo'r mod.
 
 Mae tabl wag yn golygu nad oes add-on a gymerir yn cyd-fynd â'r ardal gosod a chwilio a ddewiswyd. Cadwch Archwilio a gwirio'r proffil, y folder, a'r fframwaith cyn cymryd bod yr holl ffeiliau ar y disc wedi cael eu chwilio.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Agor Add Server → Catalog Cymorth Gêm i wirio beth mae Synix yn ei wybod am gêm cyn creu mynediad. Mae'r catalog yn defnyddio'r diffiniadau a gynhwysir gyda'ch cais wedi'i osod.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Agor Add Server → Catalog Cymorth Gêm i wirio beth mae Synix yn ei wybod am gêm cyn creu mynediad. Mae'r catalog yn defnyddio'r diffiniadau a gynhwysir gyda'ch cais wedi'i osod.
 
 1. Darganfod enw'r gêm.
 2. Defnyddiwch y ffiltri ffurfweddu, chwaraewr-data, crosssplay, cydnawsedd, neu brofiadau i gyfyngu'r rhestr.
 3. Dewiswch y gêm ac agor ei manylion, neu cliciwch ddwywaith ar ei rownd.
 4. Darllenwch y gosodiad a gefnogir, rhaglen y gweinydd, gofynion blaenorol, a gwybodaeth gwirio.
 
-Mae'r ffiltri'n cael eu dileu os yw'r gêm ar wahân yn annisgwyl. Mae dewis Minecraft's Java a Bedrock yn rhan o'i law gwaith gosod yn hytrach na dau system mod cyfnewidol.
+Clirio Hidlenni    •    Java / Bedrock → Panel Gweinydd → Minecraft
 
 Darllenwch y galluoedd yn ofalus
 Gall proffil gynnig ffurfweddu rheoli, gosod arweiniol, lleoliadau lansio, neu gymorth cyfyngedig / sylfaenol. Cyflwr gweithredu rhithwir neu Steam Mae AppID yn disgrifio sut mae'r gosod yn gweithio; nid yw'n cadarnhau pob rhyddhad gêm.
@@ -13011,17 +13011,17 @@ Cadw' r copi wrth gefn gwreiddiol nes i chi brofi' r gweinydd adferedig a' r cys
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Sgrînlun</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mae'r modiau wedi'u compile'n gydnaws yn mynd i mewn i Mods/UserCode. Cofiwch fersiwn Eco o API a chadw asedau cyflymu angenrheidiol.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Mae gweithrediad gweinydd yn digwydd ar hyn o bryd</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Mae'r gweinydd presennol yn cofrestru gosod a gymeradwywyd sydd eisoes ar y ddisg. Nid yw'n ail-osod ac mae'n wahanol i fewnforio pecyn trosglwyddo llawn Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Mae'r gweinydd presennol yn cofrestru gosod a gymeradwywyd sydd eisoes ar y ddisg. Nid yw'n ail-osod ac mae'n wahanol i fewnforio pecyn trosglwyddo llawn Synix.
 
 Cyn Mewnforio
 Gwnewch copi wrth gefn ar wahân, gan gynnwys unrhyw arbediau y tu allan i'r ffolder gosod. Osgoi'r gweinydd ac atal rheolwr arall neu raglenwr a allai ei gychwyn tra Synix yn ei reoli.
 
 Cofrestru'r Gosod
-1. Dewiswch Add Server → Import Server presennol.
+1. Minecraft → Import server    •    Arall — Dewiswch Add Server → Import Server presennol.
 2. Dewiswch y ffolder gosod gweinydd gwirioneddol, nid llwybr byr, ffeil ZIP, neu ffolder cleient gêm.
 3. Gadewch i Synix archwilio, yna cadarnhau'r gêm a gafodd ei ddarganfod, cyhoeddiad, gweithredu, a lleoliadau.
 4. Rhowch enw unigryw i'r eitem a chyflenwch unrhyw werthiau sydd ar goll.
-5. Terfynwch yr import, agor Configure, ac adolygu ei llwybrau a'i portiau.
+5. Minecraft → Gosod Gweinydd → World &amp; network (Porth)    •    Arall — Terfynwch yr import, agor Configure, ac adolygu ei llwybrau a'i portiau.
 6. Rwytho Ryddwch, yna gwneud un dechrau rheoledig. Gweler bod y byd a'r ffurflenni cynigedig wedi'u llwytho.
 
 Beth yw newidiadau mewnforio
@@ -13732,7 +13732,7 @@ Mae dewisiadau byw API Satisfactory yn perthyn i'w Ganolfan Reoli ac maent yn wa
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Defnyddiwch ID prosiectau CurseForge wedi'u gorchymyn gyda argwment -mods y gêm. Mae'n rhaid i pecynnau WindowsServer wedi'u coginio a hunaniaeth y darparwr fod yn un; copïo ffolder .uplugin yn unig nid yw'n cofrestru mod rheolaeth y darparwr.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Parhewch ar ôl i chi adolygu' r camau gosod angenrheidiol.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>GWASANAETH</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Dewiswch Configure for an existing server, neu ddefnyddio'r ffenestr gosod wrth greu un. newid dim ond y meysydd sy'n berthnasol i'ch gêm.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Gosod Gweinydd    •    Arall — Dewiswch Configure for an existing server, neu ddefnyddio'r ffenestr gosod wrth greu un. newid dim ond y meysydd sy'n berthnasol i'ch gêm.
 
 Moddau Cychwynnol ac Uwch
 Mae modd dechreuwr yn pwysleisio lleoliadau cyffredin a'r gorchymyn lansio argymhellir. Mae'r modd uwch yn datgelu rheoliadau technegol ychwanegol, gan gynnwys RCON a chymorth a opsiynau lansio amh. Nid yw newid modiadau yn dileu gwerthoedd wedi'u cadw. Mae hysbysebion Discord ar gael yn y ddau reodi.

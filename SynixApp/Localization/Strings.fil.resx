@@ -11636,13 +11636,13 @@ I-download ng ARK ang mod na ito mula sa {2} kapag sinimulan mo ang server. Ang 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Mga Pag-download at Pag-unlad</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Ang Java ay may rcon.password; ang Bedrock ay walang built-in na Java RCON endpoint. Ang suporta sa pag-configure ng UTF-8 ay hindi nagtatatag ng paghawak ng character ng bawat kliyente ng RCON. Patunayan ang eksaktong server at kliyente nang magkasama.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Panatilihing magkasama ang bawat pakete ng nilalaman at filelist.xml at paganahin ang mga pakete sa configuration ng server. Ang nai-publish na gabay ay nagtatampok ng mga detalye na depende sa bersyon; suriin ang kasalukuyang mga landas.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Gamitin ang gabay na ito upang lumikha ng iyong unang server. Sinusubaybayan ito ng Synix sa PC na ito, kaya iwanan ang PC habang naglalaro ang mga tao. Hindi mo kailangang magsulat ng isang launch command para sa isang normal na suportadong setup.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Gamitin ang gabay na ito upang lumikha ng iyong unang server. Sinusubaybayan ito ng Synix sa PC na ito, kaya iwanan ang PC habang naglalaro ang mga tao. Hindi mo kailangang magsulat ng isang launch command para sa isang normal na suportadong setup.
 
-1. Buksan ang Synix at hayaan ang SteamCMD dependency check matapos.
-2. Piliin Magdagdag ng Server, pagkatapos ay lumikha ng isang bagong server. Kung ang mga file ng server ay umiiral na, piliin ang Import Existing Server sa halip.
-3. Sa Pangkalahatang, ipasok ang isang natatanging pangalan ng server at piliin ang laro. Piliin ang edisyon, bersyon ng laro, o loader kung lumilitaw ang mga pagpipiliang iyon.
+1. Synix → Dashboard ng Server → Minecraft    •    iba pa — Buksan ang Synix at hayaan ang SteamCMD dependency check matapos.
+2. Minecraft → New server / Import server    •    iba pa — Piliin Magdagdag ng Server, pagkatapos ay lumikha ng isang bagong server. Kung ang mga file ng server ay umiiral na, piliin ang Import Existing Server sa halip.
+3. Minecraft → Server &amp; version (Pangalan ng server, Folder ng pag-install)    •    iba pa — Sa Pangkalahatang, ipasok ang isang natatanging pangalan ng server at piliin ang laro. Piliin ang edisyon, bersyon ng laro, o loader kung lumilitaw ang mga pagpipiliang iyon.
 4. Panatilihin ang iminungkahing mga halaga maliban kung kailangan mo ng ibang bagay. Suriin ang mga pinagana na mga pahina ng pag-setup at malutas ang eksaktong mensahe ng kinakailangang setting sa ibaba.
-5. Piliin ang I-save Server. Nagdaragdag ito ng isang entry sa dashboard; hindi ito nangangahulugang natapos na ang pag-install ng laro.
+5. Minecraft → Review → Install server    •    iba pa — Piliin ang I-save Server. Nagdaragdag ito ng isang entry sa dashboard; hindi ito nangangahulugang natapos na ang pag-install ng laro.
 6. Piliin ang entry na iyon at piliin ang Start. Hayaan ang pag-download at unang pagsisimula paghahanda upang tapusin, sumusunod sa anumang mga prompt Synix ipakita.
 7. Kumpletuhin ang anumang pag-setup na pagmamay-ari ng laro, tulad ng isang kasunduan, pag-sign-in ng account, o paglikha ng isang sesyon sa in-game server manager nito.
 8. Sumali mula sa PC na ito o sa ibang aparato sa iyong home network. Kapag gumana na iyon, gumawa ng backup bago magdagdag ng mga mod o gumawa ng malalaking pagbabago.
@@ -11859,19 +11859,19 @@ Ang pagsasara ng isang window ng detalye o monitor ng mapagkukunan ay hindi tumi
 2. I-edit ang script ng mga setting ng server upang tukuyin ang mga listahan ng pagpili ng mapa, mga ticker, at mga password.
 
 3. Opisyal na Dokumentasyon: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard ng Server → Minecraft → Import server → Folder ng Server (Java → Start.bat, Bedrock → bedrock_server.exe). Piliin ang edisyon ng Minecraft bago piliin ang mga mods o mga setting ng koneksyon. Ang Java at Bedrock ay hiwalay na mga uri ng server; ang Bedrock ay hindi isang loader ng Java.
 
 I-set up ang server
-1. Lumikha ng isang entry ng Minecraft at piliin ang Java o Bedrock.
-2. Para sa Java, piliin ang bersyon ng Minecraft, loader, at katugma na bersyon ng loader na inaalok ng mga pumili.
-3. Suriin ang mundo, native game mode, player limit, memorya, mga port, at pinagana ang mga patlang sa seguridad.
-4. Mag-save at Magsimula sa pamamagitan ng Synix.
-5. Basahin ang anumang kasunduan o unang pagsisimula bago tanggapin ito.
-6. Maghintay para sa mundo upang tapusin ang pag-load, pagkatapos ay sumali sa tumutugma na edisyon ng kliyente at bersyon.
+1. New server → Java / Bedrock
+2. Server &amp; version → Pangalan ng server, Folder ng pag-install. Para sa Java, piliin ang bersyon ng Minecraft, loader, at katugma na bersyon ng loader na inaalok ng mga pumili.
+3. World &amp; network → Mapa / mundo, Mga binhi sa daigdig, Mode ng laro, Max Mga Manlalaro, Mga daungan (Java → RAM ng server (GB), Query, RCON)
+4. Opsyonal — Automation (Mga Backup, I-restart) · Discord
+5. Review → Install server. Basahin ang anumang kasunduan o unang pagsisimula bago tanggapin ito.
+6. Simulan. Maghintay para sa mundo upang tapusin ang pag-load, pagkatapos ay sumali sa tumutugma na edisyon ng kliyente at bersyon.
 7. I-back up ang working world bago magdagdag ng mga mods.
 
 Java at BEDROCK
-Ang mga pagpipilian sa Java ay kinabibilangan ng Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, at Purpur kung saan magagamit ang mga build. Gumamit ng mga selector ng bersyon at pagbuo; Paper at Purpur gumagamit ng mga plugin, habang ang Fabric / Quilt, Forge, at NeoForge ay gumagamit ng kanilang mga katumbas na mods. I-download ng Synix ang napiling runtime mula sa opisyal na provider nito.
+Java → Server &amp; version → Bersyon ng laro + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Mga Plugin. Suriin ang JAR metadata at mga pagkakapantay-pantay, pamahalaan ang mga indibidwal na add-on, o suriin ang isang kumpletong pakete ng server. Gamitin ang eksaktong bersyon ng laro ng pack at pagbuo ng loader. Ang mga pagsuri sa pagkakapantay-pantay ay nagbibigay-payo at hindi nagpapatunay na ang code ay ligtas o na ang bawat mod ay gagana.
 
 Gumagamit ang Bedrock ng opisyal na pakete ng Bedrock Dedicated Server at hindi gumagamit ng Java.
 
@@ -11881,14 +11881,14 @@ Piliin ang loader na kinakailangan ng iyong mga mod. I-match ang bersyon ng Mine
 Ang mga pakete ng Fabric / Quilt, Forge, NeoForge, at plugin-server ay hindi mapagpalitan. Ang paglikha ng isang mod o plugin folder ay hindi nag-install ng kinakailangang loader o server framework. Browse Catalog ay hindi awtomatikong modpack o dependency pag-install.
 
 CONFIGURATION
-Configure pinamamahalaan server.properties at edition-specific na mga setting. Nag-aalok din ang Java ng mode ng Spectator. Ang mga teknikal na halaga at mga utos ay nagpapanatili ng anyo na inaasahan ng Minecraft.
+Pag-setup ng server → Edisyon (Java / Bedrock). Nag-aalok din ang Java ng mode ng Spectator. Ang mga teknikal na halaga at mga utos ay nagpapanatili ng anyo na inaasahan ng Minecraft.
 
-Mula sa Server Options, buksan ang Minecraft Control Center. Ang pahina ng Mga Setting nito ay naglilista ng mga nai-edit na mga file ng configuration ng server. Edit File ay nagbibigay ng pag-edit ng teksto; Structured Editor ay nagbibigay ng umiiral na format-aware editor. Parehong mag-save ng mga pagbabago habang ang server ay tumigil. Ang mga kilalang server.properties na halaga tulad ng mga port, player limit, mundo, binhi, mode, at mga setting ng command-channel ay nag-update din ng naka-save na entry ng Synix. Ang ipinahayag na pangalan/MOTD ay hiwalay sa lokal na pangalan ng entry. Ang hindi kilalang mga setting ng mod ay nananatiling nasa kanilang sariling mga file.
+Ihinto → Mga setting at mga file → I-edit ang napiling file / Binubuo na editor. I-edit server.properties at mod / plugin configuration file. Ang mga halaga na ginagamit ng Synix ay naka-synchronize kapag nai-save ang server.properties. Ang ipinahayag na pangalan / MOTD ay hiwalay sa lokal na pangalan ng entry na ito. I-refresh muli ang panlabas na mga pag-edit ng pag-config habang tumigil.
 
 Binabasa muli ng Synix ang mga setting na ito bago i-edit ang entry o simulan ito, at kapag ginagamit ang Refresh habang tumigil. Kung ang isang panlabas na pag-edit ay hindi wastong o salungat sa isa pang entry, ayusin ang pinangalanan na problema sa halip na paulit-ulit na simulan ang server. Ang isang editor ay tumangging i-overwrite ang isang file na binago mula nang buksan ito; muling buksan ito upang mag-load ng mga bagong nilalaman.
 
 Pagbabago ng server runtime
-Panatilihin ang isang kumpletong backup ng server bago baguhin ang mga bersyon o mga loader. Piliin ang bagong runtime sa Setup, i-save ang na-review na entry, pagkatapos ay piliin ang Mag-apply Runtime sa Minecraft Control Center. Naghahanda ang Synix ng opisyal na runtime nang hiwalay, pinapanatili ang mga server.properties at mga folder ng mundo, at nag-record ng pinalitan na mga file ng runtime. Hindi ito awtomatikong nagsisimula ng server. Ang pagsisimula ay naka-block habang ang naka-record na runtime at ang napiling profile ay hindi magkasundo.
+Panatilihin ang isang kumpletong backup ng server bago baguhin ang mga bersyon o mga loader. Pag-setup ng server → Server &amp; version → Save changes → Pangkalahatang-ideya → Install / update. Naghahanda ang Synix ng opisyal na runtime nang hiwalay, pinapanatili ang mga server.properties at mga folder ng mundo, at nag-record ng pinalitan na mga file ng runtime. Hindi ito awtomatikong nagsisimula ng server. Ang pagsisimula ay naka-block habang ang naka-record na runtime at ang napiling profile ay hindi magkasundo.
 
 Ang isang rollback ng file ay hindi magbabago ng mga pagbabago sa mundo na ginawa pagkatapos magsimula ang server. Huwag kailanman isipin na ang isang mundo na binuksan sa mas bagong Minecraft o iba't ibang mga mods ay ligtas na mai-load sa pamamagitan ng isang mas lumang runtime; ibalik ang tumutugma na buong backup sa halip.
 
@@ -12106,10 +12106,10 @@ Kung nagpapatuloy ang problema, i-record ang pagkilos, eksaktong pagkakamali, at
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ang dedikadong server ay lumilikha ng GameUserSettings.ini. Iniingatan ng Synix ang nilikha na file at pinamamahalaan ang mga setting ng server na ibinigay sa pamamagitan ng mga pagpipilian sa paglulunsad.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kinakailangan ang isang katugma na Metamod:Source at SourceMod build para sa bersyon ng server na ito. Ang mga naka-compile na .smx plugins ay pumupunta sa fortressforever/addons/sourcemod/plugins; ang kasamang mga pagsasalin, gamedata at extension ay nag-iingat ng kanilang dokumentadong mga folder.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Mga pagsubok sa koneksyon at bilang ng mga manlalaro</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Mag-install o mag-update ng isang MODPACK ng Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Mag-install o mag-update ng isang MODPACK ng Server
 1. Gumawa ng isang buong backup ng server at pigilan ang server. Gumamit ng Synix na may normal na mga pahintulot ng Windows.
-2. I-set at ilapat ang eksaktong bersyon ng Minecraft ng pack, loader, at loader build muna.
-3. Mods &amp; mga plugin → I-import / Baguhin ang Pack  ·  JAR / ZIP / MRPACK
+2. I-set at ilapat ang eksaktong bersyon ng Minecraft ng pack, loader, at loader build muna. Pag-setup ng server → Server &amp; version → Save changes → Pangkalahatang-ideya → Install / update
+3. Sentro ng Kontrol ng Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ang mga opsyunal na mod ng server ay iniiwasan maliban kung ang Isama ang mga opsyunal na mod ng server ay napiling. Ang mga entry ng Modrinth ng kliyente lamang at mga overrides ng kliyente ay hindi nai-import.
 5. Suriin ang resulta ng pag-scan, pag-check ng metadata, pag-skip ng nilalaman, at bawat file na idinagdag, pinalitan, o tinanggal. Kumpirmahin lamang kung ang pinagmulan at pagbabago ay angkop.
 6. Magsimula nang manu-manong pagkatapos ng pag-install, basahin ang console, at subukan ang isang tumutugma na koneksyon ng client.
@@ -12572,14 +12572,14 @@ Itigil ang server bago i-Roll Back Import. Ito ay nagbabago ng buong napiling pa
 Para sa isang ID na pinamamahalaan ng provider, ang Remove Selected ay nag-aalis ng ID na iyon mula sa suportadong configuration ng Synix; hindi ito isang lokal na rollback ng package. Sinusulat ng Synix ang mga pagbabago na ginagawa nito, hindi ang bawat manual na pag-edit. Panatilihin ang mga independiyenteng backup ng buong server: ang pag-alis ng isang mod ay maaaring gumawa ng isang mundo na hindi mai-load o alisin ang nilalaman na pag-aari ng mod.
 
 Ang isang walang laman na talahanayan ay nangangahulugang walang sinusuportahang mga add-on na tumutugma sa napiling lugar ng pag-install at paghahanap. I-clear ang Paghahanap at suriin ang profile, folder, at framework bago isipin na ang lahat ng mga file sa disk ay hinanap.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Buksan ang Magdagdag ng Server → Catalog ng Suporta sa Laro upang suriin kung ano ang alam ng Synix tungkol sa isang laro bago lumikha ng isang entry. Ginagamit ng katalogong ito ang mga kahulugan na kasama sa iyong naka-install na application.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Buksan ang Magdagdag ng Server → Catalog ng Suporta sa Laro upang suriin kung ano ang alam ng Synix tungkol sa isang laro bago lumikha ng isang entry. Ginagamit ng katalogong ito ang mga kahulugan na kasama sa iyong naka-install na application.
 
 1. Hanapin ang pangalan ng laro.
 2. Gamitin ang mga configuration, player-data, crossplay, compatibility, o pag-verify filter upang i-narrow ang listahan.
 3. Piliin ang laro at buksan ang mga detalye nito, o pindutin ang hilera nito.
 4. Basahin ang suportadong setup, server-program, prerequisite, at impormasyon sa pag-verify.
 
-I-clear ang mga filter kung ang laro ay hindi inaasahan. Ang mga pagpipilian ng Java at Bedrock ng Minecraft ay bahagi ng pag-setup ng daloy ng trabaho sa halip na dalawang mapagpalitan na sistema ng mod.
+Maliwanag na mga Filter    •    Java / Bedrock → Dashboard ng Server → Minecraft
 
 Basahin NG Maingat ang mga Abilidad
 Ang isang profile ay maaaring mag-alok ng pinamamahalaang configuration, pinamumunuan na pag-setup, mga setting ng paglulunsad, o limitadong / pangunahing suporta. Ang isang nakalista na executable o Steam AppID ay naglalarawan kung paano gumagana ang pag-install; hindi ito nagpapatunay sa bawat paglabas ng laro.
@@ -13011,17 +13011,17 @@ Panatilihin ang orihinal na backup hangga't hindi mo nasubok ang naibalik na ser
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Mga Senaryo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Ang mga katugma na naka-compile na mod ay nasa Mods/UserCode. Makipag-ugnay sa bersyon ng API ng Eco at panatilihin ang kinakailangang mga kasangkapan.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ang isang operasyon ng server ay kasalukuyang isinasagawa</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>I-import Ang Umiiral na Server ay nagrehistro ng isang suportadong pag-install na nasa disk na. Ito ay hindi isang muling pag-install at naiiba mula sa pag-import ng isang kumpletong pakete ng paglipat ng Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>I-import Ang Umiiral na Server ay nagrehistro ng isang suportadong pag-install na nasa disk na. Ito ay hindi isang muling pag-install at naiiba mula sa pag-import ng isang kumpletong pakete ng paglipat ng Synix.
 
 SA BAYANG mag-import ka
 Gumawa ng isang hiwalay na backup, kasama ang anumang nai-save sa labas ng folder ng pag-install. Itigil ang server at i-disable ang ibang manager o scheduler na maaaring magsimula nito habang pinamamahalaan ito ng Synix.
 
 I-REGISTRATE ang Installation
-1. Piliin Magdagdag ng Server → Mag-import ng Umiiral na Server.
+1. Minecraft → Import server    •    iba pa — Piliin Magdagdag ng Server → Mag-import ng Umiiral na Server.
 2. Piliin ang aktwal na folder ng pag-install ng server, hindi isang shortcut, ZIP file, o game-client folder.
 3. Hayaan ang Synix na suriin ito, pagkatapos ay kumpirmahin ang natuklasan na laro, edisyon, executable, at setting.
 4. Bigyan ang entry ng isang natatanging pangalan at kumpletuhin ang anumang nawawalang mga halaga.
-5. Tapusin ang import, buksan ang Configure, at suriin ang mga landas at port nito.
+5. Minecraft → Pag-setup ng server → World &amp; network (Mga daungan)    •    iba pa — Tapusin ang import, buksan ang Configure, at suriin ang mga landas at port nito.
 6. Magpatakbo ng Paghanda, pagkatapos ay magsagawa ng isang kinokontrol na pagsisimula. Suriin na ang inilaan na mundo at configuration ay naka-load.
 
 ANO ang BAGANG BAGAN
@@ -13732,7 +13732,7 @@ Ang mga pagpipilian ng live API ng Satisfactory ay kabilang sa Control Center ni
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Gamitin ang iniutos na mga ID ng proyekto ng CurseForge sa argumentong -mods ng laro. Ang mga Cooked WindowsServer package at provider identity ay dapat magkatugma; ang pagkopya ng isang .uplugin folder lamang ay hindi nagreregistro ng isang provider-managed mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Magpatuloy lamang pagkatapos mong suriin ang kinakailangang mga hakbang sa pag-setup.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>HANDA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Piliin ang I-configure para sa isang umiiral na server, o gamitin ang window ng setup habang lumilikha ng isa. Baguhin lamang ang mga patlang na nauugnay sa iyong laro.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Pag-setup ng server    •    iba pa — Piliin ang I-configure para sa isang umiiral na server, o gamitin ang window ng setup habang lumilikha ng isa. Baguhin lamang ang mga patlang na nauugnay sa iyong laro.
 
 Mga Modyo ng Nagsisimula at Advanced
 Ang mode ng nagsisimula ay nagpapatunay sa karaniwang mga setting at ang inirerekomenda na utos sa paglulunsad. Ang advanced mode ay nagpapakita ng karagdagang teknikal na mga kontrol, kabilang ang suportadong RCON at raw launch options. Ang pag-switch ng mga mode ay hindi nag-aalis ng naka-save na mga halaga. Discord mga abiso ay magagamit sa alinman sa mga mode.

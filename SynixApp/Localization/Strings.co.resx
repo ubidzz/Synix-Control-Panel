@@ -11636,13 +11636,13 @@ ARK scaricherà stu mod da {2} quandu si avvia u servitore. Synix nun copia o ri
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Scaricamenti e prugressu</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java hà rcon.password; Bedrock nun havi nudda funzioni incorporata Java RCON Puntu finali U supportu di cunfigurazioni UTF-8 nun stabilisci a gestione di caratteri di ogni cliente RCON. Verificate u servituri esattu e u cliente inseme.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Mantene ogni pacchettu di cuntenutu è filelist.xml inseme è abilita i pacchetti in a cunfigurazione di u servitore. A guida pubblicata marca i dettagli dipendenti da a versione; Verifica i percorsi attuali.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Usate sta guida pi criari u vostru primu servituri. Synix lu fa corre in stu PC, quinni lascia lu PC accittatu mentri li genti ghjucanu. Non avete bisognu di scriviri un cumannu di lanciu pi una cunfigurazzioni normali.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Usate sta guida pi criari u vostru primu servituri. Synix lu fa corre in stu PC, quinni lascia lu PC accittatu mentri li genti ghjucanu. Non avete bisognu di scriviri un cumannu di lanciu pi una cunfigurazzioni normali.
 
-1. Apri Synix e lasci finiri lu cuntrollu di dipendenza di SteamCMD.
-2. Sceglite Aggiungi servituri, poi criate un servituri novu. Se i fugliali di u servituri esistinu gia', sceglite Importa servituri esistenti.
-3. In Generali, scrivite un nomu di servituri univoco e sceglite u ghjocu. Sceglite l'edizzioni, a virsioni di lu jocu o u caricaturi si chisti scelti pàrtinu.
+1. Synix → Servituri → Minecraft    •    Àutri — Apri Synix e lasci finiri lu cuntrollu di dipendenza di SteamCMD.
+2. Minecraft → New server / Import server    •    Àutri — Sceglite Aggiungi servituri, poi criate un servituri novu. Se i fugliali di u servituri esistinu gia', sceglite Importa servituri esistenti.
+3. Minecraft → Server &amp; version (Nome dû servituri, Installa a cartella)    •    Àutri — In Generali, scrivite un nomu di servituri univoco e sceglite u ghjocu. Sceglite l'edizzioni, a virsioni di lu jocu o u caricaturi si chisti scelti pàrtinu.
 4. Manteni i valuri suggeriti a menu ca ti servi qualchì cosa diversa. Rivisioni di li pàggini di cunfigurazioni abilitati e risolvi lu messaggiu esattu di l'impostazioni richiesti in fondu.
-5. Sceglite Salva servituri. Chistu agghiunci na voce ô dashboard; chistu nun signìfica ca lu jocu hà finitu l'installazione.
+5. Minecraft → Review → Install server    •    Àutri — Sceglite Salva servituri. Chistu agghiunci na voce ô dashboard; chistu nun signìfica ca lu jocu hà finitu l'installazione.
 6. Selezziuna a voce e scegli Iniziali. Lasciate ca u scaricament'è a preparazzioni di l'iniziu finiscinu, seguitendu tutti li pruposte di Synix.
 7. Completa tutti l'azzioni di cunfigurazioni di u ghjocu, comu l'accordu, l'accessu ô contu o a creazioni di una sessioni ntô gestori di lu servituri di u ghjocu.
 8. Unisciti da stu PC o da n'autru dispusitivu dâ vostra rete domestica. Una vota chi cci riesci, criate una copia di sicurizza prima di agghiunciri mod o fà canciamenti impurtanti.
@@ -11859,19 +11859,19 @@ La chiusura di na finestra di dettagliu o di monitoru risursi nun ferma lu jocu.
 2. Modifica lu script di l'impostazioni dû servituri pi difinìri li liste di selezzioni dâ mappa, i tickers e li password.
 
 3. Documentazione Ufficiali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Servituri → Minecraft → Import server → Cartella dû servituri (Java → Start.bat, Bedrock → bedrock_server.exe). Sceglite l'edizzioni Minecraft prima di scègghiri i mod o l'impostazioni di cunnessione. Java e Bedrock sò tipi di servitori separati; Bedrock ùn hè micca un caricatore Java.
 
 Configurazione del server
-1. Crea un novu cartulare Minecraft Entrata e selezzioni Java o Bedrock.
-2. Per Java, sceglite a versione Minecraft, u caricatore è a versione di caricatore compatibile offerta da i selettori.
-3. Rivisioni dû munnu, modu di jocu nativu, limiti di lu jucaturi, memoria, porti e campi di sicurità abilitati.
-4. Salvate è avviate cù Synix.
-5. Leggi ogni accordu o prumpt prima di accettallu.
-6. Aspitta ca lu munnu finisci di caricassi, poi unisciti cu l'edizzioni e a versione di clienta ca currispunni.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nome dû servituri, Installa a cartella. Per Java, sceglite a versione Minecraft, u caricatore è a versione di caricatore compatibile offerta da i selettori.
+3. World &amp; network → Mappa / munnu, World seed, Modalità di jocu, Màssimu di jucaturi, Porti (Java → Servituri RAM (GB), Query, RCON)
+4. Facoltativu — Automation (Backuppi, Riavvia) · Discord
+5. Review → Install server. Leggi ogni accordu o prumpt prima di accettallu.
+6. Iniziu. Aspitta ca lu munnu finisci di caricassi, poi unisciti cu l'edizzioni e a versione di clienta ca currispunni.
 7. Faci na copia di sicurizza dû munnu di travagghiu prima di agghiunciri mods.
 
 Java e Bedrock
-Java e scelte includenu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, e Purpur unni ci sunnu compilazioni dispunibili. Usate a versione è i selettori di custruzzioni; Paper e Purpur use plugins, while Fabric / Quilt, Forge, e NeoForge usate i so mods currispondenti. Synix scaricà u runtime sceltu da u so fornituri ufficiale.
+Java → Server &amp; version → Versioni di lu jocu + Caricaturi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Ispezionate i metadati JAR è e dipendenze, gestite i supplementi individuali o rivede un pacchettu di servitore cumpletu. Usari la virsioni esatta di lu jocu e la custruzzioni dû caricaturi. Li cuntrolli di cumpatibbilità sunnu di cunsigghiu e nun pruvanu ca u codice è sicuru o ca ogni mod funzionerà.
 
 Bedrock usa l'ufficiali Bedrock Pacchettu di servituri dedicatu è ùn usa micca Java.
 
@@ -11881,14 +11881,14 @@ Sceglite u caricaturi richiestu di i vostri mods. Coincidenza di a versione Mine
 I pacchetti Fabric / Quilt, Forge, NeoForge e plugin-server nun sunnu scambiabili. Criannu na cartella di moduli o plugin nun s'installa lu caricaturi o lu framework di sirvizziu richiestu. Browse Catalog ùn hè micca un modpack automaticu o n'installazione di dipendenza.
 
 Cunfigurazioni
-Configure gestisci server.properties e l'impostazioni specifichi di l'edizzioni. Java offre dinù a modalità spettatore. I valuri tecnichi e i cumandamenti mantèninu a forma Minecraft aspetta.
+Configurazione di u servitore → Edizzioni (Java / Bedrock). Java offre dinù a modalità spettatore. I valuri tecnichi e i cumandamenti mantèninu a forma Minecraft aspetta.
 
-Da l'opzioni di u servitore, aprite u Centru di cuntrollu Minecraft. A so pàggina di impostazioni elenca i fugliali di cunfigurazione editabbili di u servitore. Edit File fornisce l'edizione di testu; L'edituri strutturatu furnisci l'edituri esistenti cunnuscenti di u furmatu. Salva tutti dui i canciamenti mentri u servituri è arrestatu. I valuri server.properties canusciuti comu ports, player limit, world, seed, mode, e command-channel settings aggiornanu puru l'entrata salvata di Synix. U nomu/MOTD pubblicizatu è separatu di u nomu di l'entrata lucali. L'impostazioni di mod sconosciuti restanu in i so propri file.
+Arrestari → Impostazioni → Editta u figghiu selezionatu / Editore strutturatu. Modifica i fugliali di cunfigurazioni server.properties e mod/plugin. I valuri usati di Synix sunnu sincronizzati quannu server.properties hè salvatu. U nomu pubblicizatu / MOTD è separatu di u nomu lucali di sta entrata. Aghjurnamentu ricarica i canciamenti esterni di cunfigurazioni mentri hè arrestatu.
 
 Synix rileggi sti impostazzioni prima di canciari l'ingressu o d'iniziallu, e quannu Refresh hè usatu mentri si ferma. Si na modifica esterna è nun valida o in cunflittu cu n'autra, curreggisci lu prublema anzicchì ripigghiari l'iniziu dû servituri. Un editori rifiuta di suprascriviri un figghiu canciatu da quannu fu apertu; riaprila pi caricari u novu cuntinutu.
 
 Cambiamenti di u servituri
-Mantene un backup cumpletu di u servitore prima di canciari e versioni o i caricatori. Sceglite u novu runtime in Setup, salvà l'entrata rivista, poi selezziunate Applica Runtime in Minecraft Control Center. Synix prepara u runtime ufficiali separatamente, preserva server.properties e i cartulari di u mondu, è registra i fugliali runtime rimpiazzati. Non avvia automaticamente u servituri. L'iniziu è bloccatu quannu un runtime registratu e u profilu scigghiutu nun cuncurdanu.
+Mantene un backup cumpletu di u servitore prima di canciari e versioni o i caricatori. Configurazione di u servitore → Server &amp; version → Save changes → Riassuntu → Install / update. Synix prepara u runtime ufficiali separatamente, preserva server.properties e i cartulari di u mondu, è registra i fugliali runtime rimpiazzati. Non avvia automaticamente u servituri. L'iniziu è bloccatu quannu un runtime registratu e u profilu scigghiutu nun cuncurdanu.
 
 Un rollback di nu file nun annulla li canciamenti dû munnu fatti dopu l'iniziu dû servituri. Mai suppone un mondu apertu cù Minecraft più novu o mods diversi pò esse caricatu in sicurezza da un runtime più vechju; ripristina invece u backup cumpletu currispondenti.
 
@@ -12106,10 +12106,10 @@ Si lu prubblema persisti, rigistra l'azzioni, l'errori esattu e un breve estratt
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>U servitore dedicatu crea GameUserSettings.ini. Synix cunserva u fugliale generatu e gestisci l'impostazioni di u servitore furniti attraversu l'opzioni di lanciu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Richiede un Metamod:Source e SourceMod cumpatibbili pi sta virsioni di servituri. Compilatu.smx plugins vanu in fortressforever/addons/sourcemod/plugins; li traduzzioni, i dati di giru e l'estensioni accumpagnanti mantèninu i so cartulari documentati.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Pruvi di cunnessione e cunti di ghjucatori</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLARE O AGGIORNAMENTI UN SERVER MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALLARE O AGGIORNAMENTI UN SERVER MODPACK
 1. Fate una copia di sicurizza di tuttu u servituri e arrestate lu servituri. Uso Synix cu normali Windows permessi.
-2. Stabilisci e applica prima a versione esatta Minecraft, u caricatore è a custruzzioni di u caricatore di u pacchettu.
-3. Mods e plugin → Importa / aggiorna u pacchettu  ·  JAR / ZIP / MRPACK
+2. Stabilisci e applica prima a versione esatta Minecraft, u caricatore è a custruzzioni di u caricatore di u pacchettu. Configurazione di u servitore → Server &amp; version → Save changes → Riassuntu → Install / update
+3. Minecraft Centru di cuntrollu → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Li mod di servituri opzziunali sunnu saltati a menu ca Includi mod di servituri opzziunali sia selezionatu. Li vuci Modrinth di sulu cliente e li sovrascrizzioni di cliente nun sunnu importati.
 5. Rivisiona lu risultatu dâ scansioni, li cuntrolli di metadati, u cuntinutu saltatu e tutti li file da agghiunciri, rimpiazzari o rimuviri. Cunfirmà sulu si la sorgenti e li canciamenti sunnu appropriati.
 6. Avvia manualmente dopu l'installazione, leggi a cunsola è prova una cunnessione clienta currispondenti.
@@ -12572,14 +12572,14 @@ Arristari lu servituri prima di annullà l'importazione. Chistu annulla tutta l'
 Per un ID gestitu da u fornituri, Remove Selected rimuove quell'ID da a cunfigurazione supportata di Synix; ùn hè micca un rollback di pacchettu lucali. Synix riggistra li canciamenti ca face, nun ogni edizzioni manuali. Manteni backups indipendenti di u servituri sanu: rimuviri un mod pò fà ca un munnu sia scaricabbili o rimuveri u cuntenutu di prupietà di u mod.
 
 Na tavula vacanti signìfica ca nun ci sunnu agghiunti supportati ca currispunninu a l'aria d'installazione e di ricerca sciglita. Cancellà a ricerca e cuntrolla u profilu, a cartella e u framework prima di suppurtari ca tutti i fugliali in discu sò stati cercati.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Aprite Add Server → Game Support Catalog per verificà ciò chi Synix sà di un ghjocu prima di creà una entrata. U catàlugu usa li difinizzioni inclusi ntâ vostra applicazione installata.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Aprite Add Server → Game Support Catalog per verificà ciò chi Synix sà di un ghjocu prima di creà una entrata. U catàlugu usa li difinizzioni inclusi ntâ vostra applicazione installata.
 
 1. Cerca u nomu di lu jocu.
 2. Usa i filtri di cunfigurazioni, dati di lu jucaturi, crossplay, compatibilità o verifica pi ristrinniri a lista.
 3. Sileziuna lu jocu e apri li so dittagghi, o fac'un doppiu cliccu nnâ riga.
 4. Leggi l'infurmazzioni di cunfigurazioni, prugramma-sirvituri, prerequisiti e verifica.
 
-Nettu li filtri si lu jocu è assente inaspettatamenti. Minecraft's Java e Bedrock i scelte sò parti di u so flussu di travagliu di cunfigurazione piuttostu ca dui sistemi mod scambiabili.
+Nettu filtri    •    Java / Bedrock → Servituri → Minecraft
 
 LEGGI CU ATTENZIONE I CAPACITÀ
 Un profilu pò offriri cunfigurazioni gestita, installazione guidata, impostazioni di lanciu o supportu limitatu/basicu. Un eseguibile elencatu o Steam AppID descrive cumu funziona l'installazione; ùn certifichi micca ogni rilasciu di jocu.
@@ -13011,17 +13011,17 @@ Manteni a copia di sicurità origenali finu à chi provate u servituri ripristin
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarii</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods compilati cumpatibili vanu in Mods/UserCode. Coincidenza Eco di a versione API è preservazione di i beni di accompagnamentu richiesti.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Un'operazioni dû servituri è attualmente in corso</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>L'opzioni Importa un servituri esistenti riggistra n'installazione suppurtata ca si trova gia' supra lu discu. Ùn hè micca una reinstallazione è hè diversa da l'importazione di un pacchettu di trasferimentu Synix cumpletu.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>L'opzioni Importa un servituri esistenti riggistra n'installazione suppurtata ca si trova gia' supra lu discu. Ùn hè micca una reinstallazione è hè diversa da l'importazione di un pacchettu di trasferimentu Synix cumpletu.
 
 PRIMA DI IMPORTÀ
 Fate una copia di sicurità separata, includennu tutti i salvataggi fora di a cartella d'installazione. Arrestari u servituri e disattivà un altru gestore o pianificaturi ca po' avviallu mentri Synix lu gestisci.
 
 Riggistra l'installazione
-1. Sceglite Aggiungi Servitore → Importa Servitore Esistente.
+1. Minecraft → Import server    •    Àutri — Sceglite Aggiungi Servitore → Importa Servitore Esistente.
 2. Sceglite la cartilla d'installazione dû servituri vera, nun una scurciatoggia, un fugliale ZIP o na cartilla di cliente di jocu.
 3. Lasciate chì Synix l'ispezzi, poi cunfirmà u ghjocu rilevatu, l'edizione, l'eseguìbbili, e l'impostazioni.
 4. Dati a l'ingressu un nomu univoco e riempite tutti i valuri mancanti.
-5. Finisci l'importazzioni, apri Configurazione e rivedi i so percorsi e porti.
+5. Minecraft → Configurazione di u servitore → World &amp; network (Porti)    •    Àutri — Finisci l'importazzioni, apri Configurazione e rivedi i so percorsi e porti.
 6. Eseguite Readiness, poi fate un avviu cuntrullatu. Verifica ca lu munnu e la cunfigurazzioni eranu caricati.
 
 Quali canciamenti importati
@@ -13732,7 +13732,7 @@ L'opzioni live Satisfactory di API appartenenu à u so centru di cuntrollu è s�
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Usa l'ID di pruggettu CurseForge ordinati cu l'argumentu -mods di u ghjocu. I pacchetti WindowsServer cucinati è l'identità di u fornitore deve currisponde; a copia di una cartella.uplugin da sola ùn registra micca un mod gestitu da u fornitore.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Cuntinua sulu dopu à a rivisioni di i passi di cunfigurazione richiesti.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>PRIMA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Sceglite Cunfigurari pi un servituri esistenti, o usate a finestra di cunfigurazioni mentri ne criate unu. Cancia sulu li campi ca s'applicanu ô vostru jocu.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configurazione di u servitore    •    Àutri — Sceglite Cunfigurari pi un servituri esistenti, o usate a finestra di cunfigurazioni mentri ne criate unu. Cancia sulu li campi ca s'applicanu ô vostru jocu.
 
 MODI PRINCIPIANTI E AVANZATI
 A modalità principianti enfatizza l'impostazioni cumuni e u cumandu di lanciu raccomandatu. A modalità avanzata rivela controlli tecnichi addiziunali, cumpresu RCON supportatu è opzioni di lanciu crude. Passari di na modalità à n'autra nun cancia li valuri sarbati. I notifiche Discord sò dispunibili in ogni modu.

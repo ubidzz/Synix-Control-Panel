@@ -11636,13 +11636,13 @@ ARK zai sauke wannan mod daga {2} lokacin da ka kaddamar da uwar garke. Synix ba
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Zazzagewa da Ci gaba</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java yana da rcon.password; Bedrock ba shi da gina-in Java RCON karshen batu. Taimako don daidaitawar UTF-8 baya tabbatar da sarrafa haruffa na kowane abokin ciniki na RCON. Ka tabbatar da ainihin uwar garken da abokin ciniki tare.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Kiyaye kowane kunshin abun ciki da filelist.xml tare kuma kunna kunshe-kunshe a cikin saitunan uwar garke. Bayanan jagorar da aka buga suna dogara ne akan sigar; tabbatar da hanyoyi na yanzu.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Yi amfani da wannan jagorar don ƙirƙirar uwar garkenka na farko. Synix yana gudanar da shi a kan wannan PC, don haka bar PC kunna yayin da mutane suna wasa. Ba ka bukatar ka rubuta umarnin kaddamarwa don daidaitaccen saitin da aka goyi bayan.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Yi amfani da wannan jagorar don ƙirƙirar uwar garkenka na farko. Synix yana gudanar da shi a kan wannan PC, don haka bar PC kunna yayin da mutane suna wasa. Ba ka bukatar ka rubuta umarnin kaddamarwa don daidaitaccen saitin da aka goyi bayan.
 
-1. Bude Synix kuma bari SteamCMD dogara duba gama.
-2. Zabi Ƙara Server, sa'an nan kuma ƙirƙirar sabon uwar garke. Idan fayilolin uwar garke sun riga sun wanzu, zaɓi Import Existing Server maimakon.
-3. A kan Janar, shigar da sunan uwar garke na musamman kuma zaɓi wasan. Zaɓi bugu, sigar wasan, ko mai lodawa idan waɗannan zaɓuɓɓukan sun bayyana.
+1. Synix → Kwamitin Gudanar da Sabis → Minecraft    •    Sauran — Bude Synix kuma bari SteamCMD dogara duba gama.
+2. Minecraft → New server / Import server    •    Sauran — Zabi Ƙara Server, sa'an nan kuma ƙirƙirar sabon uwar garke. Idan fayilolin uwar garke sun riga sun wanzu, zaɓi Import Existing Server maimakon.
+3. Minecraft → Server &amp; version (Sunan uwar garke, Shigar da babban fayil)    •    Sauran — A kan Janar, shigar da sunan uwar garke na musamman kuma zaɓi wasan. Zaɓi bugu, sigar wasan, ko mai lodawa idan waɗannan zaɓuɓɓukan sun bayyana.
 4. Ka riƙe ƙa'idodin da aka ba ka, sai dai idan kana bukatar wani abu dabam. Ka duba shafukan saitin da aka kunna kuma ka warware ainihin saƙon saitin da ake buƙata a ƙasa.
-5. Zaɓi Ajiye Server. Wannan yana ƙara wani shigarwa zuwa dashboard; ba ya nufin wasan ya gama shigarwa.
+5. Minecraft → Review → Install server    •    Sauran — Zaɓi Ajiye Server. Wannan yana ƙara wani shigarwa zuwa dashboard; ba ya nufin wasan ya gama shigarwa.
 6. Zaɓi wannan shigarwa kuma zaɓi Fara. Bari saukewa da kuma fara shirye-shirye don gama, bi duk wani umarni Synix ya nuna.
 7. Cika duk wani saitin da wasan ya mallaka, kamar yarjejeniya, shiga cikin asusu, ko ƙirƙirar zaman a cikin mai sarrafa uwar garken wasan.
 8. Ka shiga daga wannan kwamfutar ko wata na'ura a cikin cibiyar sadarwarka. Da zarar wannan ya yi aiki, ka ƙirƙiri madadin kafin ka ƙara mods ko yin manyan canje-canje.
@@ -11859,19 +11859,19 @@ Rufe wani daki-daki ko kayan aiki duba taga ba ya dakatar da wasan. Ka yi amfani
 2. Shirya rubutun saitunan uwar garke don ayyana jerin zaɓin taswira, alamomi, da kalmomin shiga.
 
 3. Takaddun hukuma: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Zabi Minecraft edition kafin zabar mods ko dangane saituna. Java da Bedrock nau'ikan sabobin daban ne; Bedrock ba mai ɗaukar kaya na Java bane.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Kwamitin Gudanar da Sabis → Minecraft → Import server → Fayil ɗin uwar garke (Java → Start.bat, Bedrock → bedrock_server.exe). Zabi Minecraft edition kafin zabar mods ko dangane saituna. Java da Bedrock nau'ikan sabobin daban ne; Bedrock ba mai ɗaukar kaya na Java bane.
 
 Sanya Sabis ɗin
-1. Ƙirƙiri shigarwar Minecraft kuma zaɓi Java ko Bedrock.
-2. Don Java, zaɓi sigar Minecraft, loader, da kuma sigar loader mai jituwa da masu zaɓar ke bayarwa.
-3. Ka bincika duniya, yanayin wasan asali, iyakar mai kunnawa, ƙwaƙwalwar ajiya, tashar jiragen ruwa, da wuraren tsaro da aka kunna.
-4. Ajiye kuma Fara ta Synix.
-5. Ka karanta duk wata yarjejeniya ko kuma ka fara aiki kafin ka amince da ita.
-6. Jira duniya ta gama loda, sa'an nan ka shiga tare da daidaitaccen edition abokin ciniki da kuma version.
+1. New server → Java / Bedrock
+2. Server &amp; version → Sunan uwar garke, Shigar da babban fayil. Don Java, zaɓi sigar Minecraft, loader, da kuma sigar loader mai jituwa da masu zaɓar ke bayarwa.
+3. World &amp; network → Taswirar Duniya, Ƙaƙƙarfan iri na duniya, Yanayin wasa, 'Yan wasa na Max, Tashoshin jiragen ruwa (Java → Sabis RAM (GB), Query, RCON)
+4. Zaɓin zaɓi — Automation (Ajiyayyen ajiya, Sake farawa) · Discord
+5. Review → Install server. Ka karanta duk wata yarjejeniya ko kuma ka fara aiki kafin ka amince da ita.
+6. Farawa. Jira duniya ta gama loda, sa'an nan ka shiga tare da daidaitaccen edition abokin ciniki da kuma version.
 7. Ka ba da bayanan aiki kafin ka ƙara mods.
 
 Java da kuma BEDROCK
-Zaɓuɓɓukan Java sun haɗa da Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, da Purpur inda ake samun gini. Yi amfani da version da kuma gina selectors; Paper da Purpur suna amfani da plugins, yayin da Fabric / Quilt, Forge, da NeoForge suna amfani da mods masu dacewa. Synix yana sauke lokacin gudu da aka zaɓa daga mai ba da sabis na hukuma.
+Java → Server &amp; version → Fassarar wasa + Mai ɗaukar kaya. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ƙungiyoyi. Bincike JAR metadata da kuma dependencies, gudanar da mutum add-ons, ko duba cikakken uwar garke fakitin. Ka yi amfani da ainihin sigar wasan da kuma kayan aikin loader. Binciken jituwa yana ba da shawara kuma ba ya tabbatar da cewa lambar tana da aminci ko kuma cewa kowane mod zai yi aiki.
 
 Bedrock yana amfani da aikin hukuma na Bedrock Dedicated Server kuma baya amfani da Java.
 
@@ -11881,14 +11881,14 @@ Zabi loader da aka bukata ta hanyar your mods. Daidaita da Minecraft version, lo
 Fabric / Quilt, Forge, NeoForge, da kuma plugin-uwar garken fakitin ba su musanya. Samar da fayil na mods ko plugins ba ya shigar da loader ko tsarin uwar garke da ake bukata. Browse Catalog ba atomatik modpack ko dogara shigarwa.
 
 Ƙaddamarwa
-Saita sarrafa server.properties da kuma edition takamaiman saituna. Java kuma yana ba da yanayin kallo. Ƙimar fasaha da umarni sun kasance kamar yadda Minecraft ke tsammani.
+Saitin uwar garke → Fitowa (Java / Bedrock). Java kuma yana ba da yanayin kallo. Ƙimar fasaha da umarni sun kasance kamar yadda Minecraft ke tsammani.
 
-Daga Zaɓuɓɓukan uwar garke, buɗe Cibiyar Kula da Minecraft. Shafin Saituna ya lissafa fayilolin saitin da za a iya gyara na uwar garke. Shirya Fayil yana samar da gyara rubutu; Structured Editor yana samar da edita na yanzu wanda ya san tsarin. Dukansu suna adana canje-canje yayin da aka dakatar da uwar garken. Sanannun ƙimar server.properties kamar tashar jiragen ruwa, iyakar mai kunnawa, duniya, iri, yanayin, da saitunan tashar umarni suma suna sabunta shigarwar da aka adana ta Synix. Sunan da aka tallata/MOTD ya rabu da sunan shigarwa na gida. Abubuwan da ba a san su ba suna cikin fayilolin kansu.
+Ka daina → Saituna &amp; fayiloli → Shirya fayil ɗin da aka zaɓa / Edita mai tsari. Shirya server.properties da kuma mod / plugin sanyi fayiloli. Ƙimar da aka yi amfani da ita ta Synix ana aiki tare lokacin da aka adana server.properties. Sunan da aka tallata / MOTD ya bambanta da sunan gida na wannan shigarwa. Sabuntawa ya sake loda gyare-gyare na waje yayin da aka dakatar.
 
 Synix sake karanta wadannan saituna kafin gyara shigarwa ko fara shi, da kuma lokacin da Refresh aka yi amfani yayin dakatar. Idan gyara na waje ba shi da inganci ko kuma ya saba da wani shigarwa, gyara matsalar da aka ambata maimakon sake kunna uwar garke. Edita ya ki rubuta wani fayil da aka canza tun lokacin da aka bude shi; sake bude shi don loda sabon abun ciki.
 
 Canza Lokacin Gudun Sabobin
-Ka riƙe cikakken madadin uwar garke kafin ka canza sigogi ko masu lodawa. Zaɓi sabon lokacin gudu a Saitawa, adana shigarwar da aka sake dubawa, sannan zaɓi Aiwatar da Runtime a Minecraft Control Center. Synix yana shirya lokacin gudu na hukuma daban, yana adana server.properties da manyan fayilolin duniya, kuma yana yin rikodin fayilolin lokacin gudu da aka maye gurbin. Ba ya fara aiki ta atomatik. An toshe farawa yayin da aka rubuta lokacin gudu da kuma bayanan da aka zaɓa ba su yarda ba.
+Ka riƙe cikakken madadin uwar garke kafin ka canza sigogi ko masu lodawa. Saitin uwar garke → Server &amp; version → Save changes → Bayani na gaba → Install / update. Synix yana shirya lokacin gudu na hukuma daban, yana adana server.properties da manyan fayilolin duniya, kuma yana yin rikodin fayilolin lokacin gudu da aka maye gurbin. Ba ya fara aiki ta atomatik. An toshe farawa yayin da aka rubuta lokacin gudu da kuma bayanan da aka zaɓa ba su yarda ba.
 
 Sake dawo da fayil ba ya kawar da canje-canjen duniya da aka yi bayan an fara uwar garken. Kada ka yi zaton wani duniya bude da sabuwar Minecraft ko daban-daban mods za a iya amince loaded da wani tsohon runtime; dawo da cikakken goyon bayan da ya dace maimakon.
 
@@ -12106,10 +12106,10 @@ Idan matsalar ta ci gaba, ka rubuta abin da aka yi, kuskuren da aka yi, da kuma 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sabobin sadaukarwa suna ƙirƙirar GameUserSettings.ini. Synix yana adana fayil ɗin da aka ƙirƙira kuma yana sarrafa saitunan uwar garken da aka bayar ta hanyar zaɓuɓɓukan ƙaddamarwa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Yana bukatar a dace Metamod:Source da SourceMod gina ga wannan uwar garke version. A tattara .smx plugins tafi a fortressforever/addons/sourcemod/plugins; fassarar da ke tare da su, bayanan wasan kwaikwayo da kuma kari suna riƙe da manyan fayilolin da aka rubuta.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Gwaje-gwajen Hadin Kai da Ƙididdigar 'Yan Wasa</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Shigar ko sabunta wani Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Shigar ko sabunta wani Server MODPACK
 1. Ka yi cikakken sabobin ajiya kuma dakatar da uwar garke. Yi amfani da Synix tare da izinin Windows na al'ada.
-2. Saita da kuma amfani da daidai pack ta Minecraft version, loader, da loader gina farko.
-3. Mods &amp; plugins → Import / sabuntawa shirya  ·  JAR / ZIP / MRPACK
+2. Saita da kuma amfani da daidai pack ta Minecraft version, loader, da loader gina farko. Saitin uwar garke → Server &amp; version → Save changes → Bayani na gaba → Install / update
+3. Cibiyar Kulawa ta Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Za a tsallake mods na uwar garke na zaɓi sai dai idan an zaɓi Haɗa Mods na uwar garke na zaɓi. Ba a shigo da shigarwar Modrinth na abokin ciniki kawai ba kuma ba za a shigo da abubuwan da suka shafi abokin ciniki ba.
 5. Duba sakamakon binciken, duba metadata, abun ciki da aka tsallake, da kuma kowane fayil da za a ƙara, maye gurbin, ko cire. Tabbatar kawai idan tushen da kuma canje-canjen sun dace.
 6. Fara da hannu bayan shigarwa, karanta na'ura mai kwakwalwa, da kuma gwada matching abokin ciniki dangane.
@@ -12572,14 +12572,14 @@ Ka dakatar da uwar garken kafin ka sake shigowa. Wannan yana kawar da dukan shig
 Don ID da mai bada sabis ke sarrafawa, Remove Selected yana cire wannan ID daga tsarin Synix da aka goyan baya; shi ba wani gida kunshin rollback. Synix yana rikodin canje-canjen da yake yi, ba kowane gyare-gyare na hannu ba. Ka riƙe madadin cikakken uwar garken mai zaman kansa: cire wani mod zai iya sa ba za a iya sauke duniya ko kuma cire abubuwan da aka mallaka.
 
 A blank tebur yana nufin babu goyon add-ons dace da zaɓaɓɓen shigarwa yankin da kuma search. Tsabtace Bincike kuma bincika bayanan martaba, babban fayil, da tsarin kafin ɗauka cewa an bincika duk fayiloli akan faifai.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Buɗe Add Server → Game Support Catalog don bincika abin da Synix ya sani game da wasa kafin ƙirƙirar shigarwa. Littafin yana amfani da ma'anar da aka haɗa da aikace-aikacen da ka shigar.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Buɗe Add Server → Game Support Catalog don bincika abin da Synix ya sani game da wasa kafin ƙirƙirar shigarwa. Littafin yana amfani da ma'anar da aka haɗa da aikace-aikacen da ka shigar.
 
 1. Ka bincika sunan wasan.
 2. Yi amfani da sanyi, player-bayanan, crossplay, karfinsu, ko tabbatarwa filters ka runtse jerin.
 3. Zaɓi wasan kuma ka buɗe bayanansa, ko kuma ka danna sau biyu a jere.
 4. Karanta saitin da ake tallafawa, shirin uwar garke, abin da ake bukata, da kuma bayanan tabbatarwa.
 
-Ka tsabtace matattarar idan wasan ya ɓace ba zato ba tsammani. Zaɓuɓɓukan Minecraft na Java da Bedrock suna cikin tsarin aiki na saitawa maimakon tsarin mod guda biyu.
+Fitarwa Mai Kyau    •    Java / Bedrock → Kwamitin Gudanar da Sabis → Minecraft
 
 Ka Karanta Ƙwarewarka da Hankali
 Wani bayanin martaba na iya bayar da sarrafawa sanyi, shiryarwa saitin, kaddamarwa saituna, ko iyakance / asali goyon baya. A listed executable ko Steam AppID bayyana yadda shigarwa aiki; ba ya tabbatar da kowane saki na wasan.
@@ -13011,17 +13011,17 @@ Ka riƙe ainihin madadin har sai ka gwada sabuntawar uwar garke da kuma haɗin a
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Yanayin da ake ciki</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mai jituwa da tara mods tafi a cikin Mods / UserCode. Yi daidai da sigar Eco ta API kuma kiyaye abubuwan haɗin da ake buƙata.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>A halin yanzu ana gudanar da wani aiki na uwar garken</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server yana yin rajistar shigarwar da aka goyi bayan da ta riga ta kasance a faifai. Ba a sake shigar da shi ba kuma ya bambanta da shigo da cikakken kunshin canja wurin Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server yana yin rajistar shigarwar da aka goyi bayan da ta riga ta kasance a faifai. Ba a sake shigar da shi ba kuma ya bambanta da shigo da cikakken kunshin canja wurin Synix.
 
 Kafin Ka Shigo
 Yi madadin daban, ciki har da duk wani ceto a waje da shigarwa babban fayil. Dakatar da uwar garken kuma kashe wani mai gudanarwa ko mai tsara jadawalin wanda zai iya fara shi yayin da Synix ke sarrafa shi.
 
 Rubuta Shigarwa
-1. Zaɓi Ƙara Server → Shigo da Sabon da ke akwai.
+1. Minecraft → Import server    •    Sauran — Zaɓi Ƙara Server → Shigo da Sabon da ke akwai.
 2. Zaɓi babban fayil ɗin shigarwar uwar garke na ainihi, ba gajeriyar hanya ba, fayil ɗin ZIP, ko babban fayil ɗin abokin ciniki na wasa.
 3. Bari Synix duba shi, sa'an nan kuma tabbatar da gano wasan, edition, executable, da kuma saituna.
 4. Ka ba da shigarwa na musamman sunan da kuma cika duk wani rasa dabi'u.
-5. Ƙarshen shigowa, bude Saita, da kuma duba hanyoyin da tashoshin jiragen ruwa.
+5. Minecraft → Saitin uwar garke → World &amp; network (Tashoshin jiragen ruwa)    •    Sauran — Ƙarshen shigowa, bude Saita, da kuma duba hanyoyin da tashoshin jiragen ruwa.
 6. Ka gudanar da shirye-shirye, sa'an nan kuma ka gudanar da farawa guda ɗaya. Tabbatar da cewa duniya da kuma saitin da aka yi niyya sun cika.
 
 Abin da Ya Canja Rayuwarsa
@@ -13732,7 +13732,7 @@ Zaɓuɓɓukan Satisfactory na API suna cikin Cibiyar Kulawa kuma sun rabu da shi
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Yi amfani da umarni CurseForge aikin IDs tare da wasan ta -mods hujja. Dole ne fakitin WindowsServer da aka dafa su dace da asalin mai ba da sabis; Kwafin babban fayil .uplugin kadai baya yin rajistar mod ɗin da mai ba da sabis ke sarrafawa.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ci gaba kawai bayan ka duba da ake bukata saitin matakai.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>A shirye</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Zaɓi Saita don uwar garken da ke akwai, ko amfani da taga saiti yayin ƙirƙirar ɗaya. Ka canja filayen da suka shafi wasanka kawai.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Saitin uwar garke    •    Sauran — Zaɓi Saita don uwar garken da ke akwai, ko amfani da taga saiti yayin ƙirƙirar ɗaya. Ka canja filayen da suka shafi wasanka kawai.
 
 Hanyar Farawa da Ci Gaba
 Yanayin farawa yana jaddada saitunan yau da kullun da umarnin ƙaddamarwa. Yanayin ci gaba ya nuna ƙarin kulawar fasaha, gami da tallafawa RCON da zaɓuɓɓukan ƙaddamarwa. Canja yanayin ba ya share adana dabi'u. Ana samun sanarwar Discord a cikin duka yanayin.

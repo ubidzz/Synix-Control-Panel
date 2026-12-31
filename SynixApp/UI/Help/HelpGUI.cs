@@ -206,7 +206,7 @@ namespace Synix_Control_Panel.SynixApp.UI.Help
 					2. For Minecraft, open Minecraft on the dashboard and choose New server or Import server. For other games, use Add Server to create or import a server.
 					3. In Minecraft, choose your server software, then use Server & version to name your server and choose a folder. For other games, use General to pick the game and enter a name.
 					4. Keep the suggested values unless you need something different. Review the enabled setup pages and resolve the exact required-setting message at the bottom.
-					5. Review the settings and choose Install server in the Minecraft panel or Save Server for other games. Wait for setup to finish.
+					5. Review your settings. For Minecraft, choose Install server and wait for setup to finish. For other games, choose Save Server. Saving adds a dashboard entry but does not mean the game has finished installing.
 					6. Select that entry and choose Start. Allow the download and first-start preparation to finish, following any prompts Synix shows.
 					7. Complete any setup owned by the game, such as an agreement, account sign-in, or creating a session in its in-game server manager.
 					8. Join from this PC or another device on your home network. Once that works, create a backup before adding mods or making major changes.

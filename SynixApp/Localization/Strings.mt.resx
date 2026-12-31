@@ -11636,13 +11636,13 @@ ARK se tniżżel dan mod minn {2} meta tibda s-server. Synix ma jikkopjax jew ti
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Tniżżil u Progress</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java għandu rcon.password; Bedrock m'għandu l-ebda punt finali Java RCON imwaħħal. L-appoġġ għall-konfigurazzjoni ta' UTF-8 ma jistabbilixxix il-maniġġar tal-karattri ta' kull klijent ta' RCON. Iċċekkja s-server eżatt u l-klijent flimkien.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Żomm kull pakkett ta ' kontenut u filelist.xml flimkien u abilitta pakketti fil-konfigurazzjoni tas-server. Id-dettalji tal-pajpijiet tal-gwida ppubblikati li jiddependu fuq il-verżjoni; jivverifika l-passaġġi kurrenti.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Uża din il- gwida biex toħloq l- ewwel server tiegħek. Synix jaħdem fuq dan il-PC, allura ħalli l-PC fuq waqt li n-nies qed jilagħbu. M' għandekx bżonn tikteb kmand tat-tnedija għal installazzjoni normali appoġġata.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Uża din il- gwida biex toħloq l- ewwel server tiegħek. Synix jaħdem fuq dan il-PC, allura ħalli l-PC fuq waqt li n-nies qed jilagħbu. M' għandekx bżonn tikteb kmand tat-tnedija għal installazzjoni normali appoġġata.
 
-1. Iftaħ Synix u ħalli l-verifika tad-dipendenza SteamCMD tispiċċa.
-2. Agħżel Add Server, imbagħad toħloq server ġdid. Jekk il- fajls tas- server diġà jeżistu, agħżel Import Server eżistenti minflok.
-3. Fil-Ġeneral, iddaħħal isem server uniku u tagħżel il-logħba. Agħżel l- edizzjoni, il- verżjoni tal- logħba, jew il- loader jekk dawk l- għażliet jidhru.
+1. Synix → Dashboard tas-server → Minecraft    •    Oħrajn — Iftaħ Synix u ħalli l-verifika tad-dipendenza SteamCMD tispiċċa.
+2. Minecraft → New server / Import server    •    Oħrajn — Agħżel Add Server, imbagħad toħloq server ġdid. Jekk il- fajls tas- server diġà jeżistu, agħżel Import Server eżistenti minflok.
+3. Minecraft → Server &amp; version (Isem tas-server, Installa l- folda)    •    Oħrajn — Fil-Ġeneral, iddaħħal isem server uniku u tagħżel il-logħba. Agħżel l- edizzjoni, il- verżjoni tal- logħba, jew il- loader jekk dawk l- għażliet jidhru.
 4. Żomm il-valuri proposti sakemm ma jkollokx bżonn xi ħaġa differenti. Ara l- paġni ta ' installazzjoni attivata u ssib il- messaġġ eżatt tal- impostazzjoni meħtieġa fl- isfel.
-5. Agħżel Save Server. Dan iżid dħul għad-dashboard; ma jfissirx li l-logħba spiċċat tinstalla.
+5. Minecraft → Review → Install server    •    Oħrajn — Agħżel Save Server. Dan iżid dħul għad-dashboard; ma jfissirx li l-logħba spiċċat tinstalla.
 6. Agħżel dik l- entrata u agħżel Start. Ħalli t-tniżżil u l-ewwel tħejjija tal-bidu jitlesta, wara kwalunkwe istruzzjoni li Synix turi.
 7. Tlesti kwalunkwe implimentazzjoni li hija proprjetà tal-logħba, bħal ftehim, log in għall-kont, jew joħloq sessjoni fil-maniġer tas-server fil-logħba tagħha.
 8. Ikollok minn dan il- PC jew apparat ieħor fuq in- netwerk domestiku tiegħek. Ladarba dan jaħdem, agħmel backup qabel ma żżid mods jew tagħmel bidliet kbar.
@@ -11859,19 +11859,19 @@ Il-għeluq tad-dettalji jew tal-fenestra ta' monitoraġġ tar-riżorsi ma jwaqqa
 2. Edita l- iskript tas- settings tas- server biex tiddefinixxi listi ta ' għażla tal- mappa, tikers, u password.
 
 3. Dokumentazzjoni uffiċjali: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard tas-server → Minecraft → Import server → Folder tas- server (Java → Start.bat, Bedrock → bedrock_server.exe). Agħżel l-edizzjoni Minecraft qabel ma tagħżel mods jew settings tal-konnessjoni. Java u Bedrock huma tipi ta' server separati; Bedrock mhuwiex karruzzatur Java.
 
 Ippostja s-server
-1. Agħmel entrata Minecraft u agħżel Java jew Bedrock.
-2. Għal Java, agħżel il-verżjoni Minecraft, il-loader, u l-verżjoni tal-loader kompatibbli offruti mill-għażla.
-3. Ara d-dinja, il-mod tal-logħba nativa, il-limitu tal-plejer, il-memorja, il-portijiet, u l-oqsma ta 'sigurtà attivati.
-4. Żomm u tibda minn Synix.
-5. Aqra kwalunkwe ftehim jew tibda l- ewwel qabel ma jaċċettaha.
-6. Stenna li d-dinja tlesti t-tagħbija, imbagħad ingħaqad mal-edizzjoni u l-verżjoni tal-klient li jmur.
+1. New server → Java / Bedrock
+2. Server &amp; version → Isem tas-server, Installa l- folda. Għal Java, agħżel il-verżjoni Minecraft, il-loader, u l-verżjoni tal-loader kompatibbli offruti mill-għażla.
+3. World &amp; network → Mappa / dinja, Żerriegħa tad-dinja, Mod tal-logħba, Il-Pajlers Max, Il-portijiet (Java → Server RAM (GB), Query, RCON)
+4. Optattiv — Automation (Backups, Ibda mill- ġdid) · Discord
+5. Review → Install server. Aqra kwalunkwe ftehim jew tibda l- ewwel qabel ma jaċċettaha.
+6. Ibda. Stenna li d-dinja tlesti t-tagħbija, imbagħad ingħaqad mal-edizzjoni u l-verżjoni tal-klient li jmur.
 7. Żomm lura d-dinja tax-xogħol qabel ma żżid mods.
 
 Java U BEDROCK
-Java għażliet jinkludu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, u Purpur fejn il-bini huma disponibbli. Uża l-verżjoni u tibni seleturi; Paper u Purpur jużaw plugins, filwaqt li Fabric / Quilt, Forge, u NeoForge jużaw il-modi tagħhom li jaqblu. Synix tniżżel il-ħin tat-tħaddim magħżul mill-fornitur uffiċjali tiegħu.
+Java → Server &amp; version → Verżjoni tal-logħba + Il-karriera. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Iċċekkja metadata u dipendenzi JAR, jimmaniġġjaw add-ons individwali, jew jirrevedi pakkett tas-server sħiħ. Uża l-verżjoni eżatta tal-logħba tal-pakkett u build loader. Il-verifiki tal-kompatibbiltà huma pariri u ma jurux li l-kodiċi huwa sikur jew li kull mod se jaħdem.
 
 Bedrock juża l-pakkett uffiċjali ta' Bedrock Servers Dedikati u ma jużax Java.
 
@@ -11881,14 +11881,14 @@ Agħżel il- loader meħtieġ mill- mod tiegħek. Jqabbel mal-verżjoni Minecraf
 Il-pakketti Fabric / Quilt, Forge, NeoForge, u plugin-server mhumiex skambjabbli. Il-ħolqien ta' folder ta' mods jew plugins ma jinstallax il-qafas tal-loader jew is-server meħtieġ. Browse Catalog mhuwiex installazzjoni awtomatika ta ' modpack jew dipendenza.
 
 KONFIGURAzzjoni
-Konfigure jimmaniġġja server.properties u settings speċifiċi għall-edizzjoni. Java joffri wkoll il-modalità Spectator. Il-valuri tekniċi u l-kummenti jżommu l-forma li Minecraft jistenna.
+Setting tal- server → Edizzjoni (Java / Bedrock). Java joffri wkoll il-modalità Spectator. Il-valuri tekniċi u l-kummenti jżommu l-forma li Minecraft jistenna.
 
-Mill-Opzjonijiet tas-Server, miftuħ iċ-Ċentru ta 'Kontroll Minecraft. Il-paġna Settings tagħha tirreġistra l-fajls ta 'konfigurazzjoni li jistgħu jiġu editati tas-server. Edit File jipprovdi editing tat-test; L-Editur Strutturat jipprovdi l-editur eżistenti konxju tal-format. It-tnejn jaħżnu bidliet waqt li s-server huwa imwaqqaf. Il-valuri magħrufa ta 'server.properties bħall-ports, il-limitu tal-plejer, id-dinja, iż-żerriegħa, il-modalità, u s-settings tal-kanal tal-kmand jaġġornam ukoll l-entrata msejsa ta' Synix. L-isem irreklamat/MOTD huwa separat mill-isem tal-entrata lokali. Is-settings mod mhux magħrufa jibqgħu fil-fajls tagħhom stess.
+Niftakar → Settings &amp; fajls → Edita l- fajl magħżul / Editur strutturat. Edit server.properties u mod/plugin fajls ta 'konfigurazzjoni. Il-valuri użati minn Synix jiġu sinkronizzati meta server.properties jiġi msejsa. L-isem irreklamat / MOTD huwa separat mill-isem lokali ta' din l-entrata. Refresh jerġgħu jkarru l-editjonijiet ta 'konfigurazzjoni esterna waqt li twaqqaf.
 
 Synix jaqra mill-ġdid dawn is-settings qabel ma teditja l-entrata jew tibdaha, u meta Refresh jintuża waqt li twaqqaf. Jekk editjar estern huwa invalidu jew jikkonflixxi ma ' entrata oħra, jikkoreġi l- problema imsejħa minflok tibda ripetutament is-server. L-editur jirrifjuta li jikteb fuq fajl mibdul minn meta ġie miftuħ; jerġa' jinfetaħha biex tpoġġi l-kontenut il-ġdid.
 
 BID- Tbiddil tas-SERVER
-Żomm backup sħiħ tas-server qabel ma tibdel verżjonijiet jew loaders. Agħżel il-ħin tat-tħaddim il-ġdid fis-Settup, isalva l-entrata riveduta, imbagħad agħżel Apply Runtime f'Minecraft Control Center. Synix tipprepara l-ħin ta 'wirja uffiċjali separatament, tippreserva server.properties u folders tad-dinja, u tirreġistra l-fajls tal-ħin ta' wirja sostitwiti. Ma jibdax awtomatikament is-server. Il-bidu huwa blokkjat waqt li l-ħin ta' tmexxija rreġistrat u l-profil magħżul ma jaqbilx.
+Żomm backup sħiħ tas-server qabel ma tibdel verżjonijiet jew loaders. Setting tal- server → Server &amp; version → Save changes → Ħarsa ġenerali → Install / update. Synix tipprepara l-ħin ta 'wirja uffiċjali separatament, tippreserva server.properties u folders tad-dinja, u tirreġistra l-fajls tal-ħin ta' wirja sostitwiti. Ma jibdax awtomatikament is-server. Il-bidu huwa blokkjat waqt li l-ħin ta' tmexxija rreġistrat u l-profil magħżul ma jaqbilx.
 
 Rollback tal-fajl ma jirrevedix bidliet tad-dinja li saru wara li l-server jitniedi. Qatt supponi li dinja miftuħa b'Minecraft aktar ġdid jew modi differenti jistgħu jiġu mgħobbija b'mod sikur minn runtime anzjan; tirkupra l-appoġġ sħiħ li jaqbel minflok.
 
@@ -12106,10 +12106,10 @@ Jekk il- problema tibqa', irreġistra l- azzjoni, l- żball eżatt, u stqarrija 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Is-server dedikat joħloq GameUserSettings.ini. Synix jippreserva dak il-fajl iġġenerat u jimmaniġġja s-settings tas-server ipprovduti permezz tal-għażliet tat-tnedija.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Teħtieġ build kompatibbli ta' Metamod:Source u SourceMod għal din il-verżjoni tas-server. Il-plugins .smx kompiljati jmorru fi fortressforever/addons/sourcemod/plugins; it-traduzzjonijiet, id-dejta tal-logħob u l-estensjonijiet li jakkumpanjaw iżommu l-folders dokumentati tagħhom.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>It-testijiet tal-konnessjoni u l-għadd tal-plejers</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL jew Aġġorna MODPACK Server
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALL jew Aġġorna MODPACK Server
 1. Agħmel backup tas-server sħiħ u twaqqaf is-server. Uża Synix b'permessi normali ta' Windows.
-2. Agħżel u tapplika l- verżjoni eżatta ta ' Minecraft tal- pakkett, ħaddis, u build ħaddis l- ewwel.
-3. Mods &amp; plugins → Pakkett ta ' importazzjoni / aġġornament  ·  JAR / ZIP / MRPACK
+2. Agħżel u tapplika l- verżjoni eżatta ta ' Minecraft tal- pakkett, ħaddis, u build ħaddis l- ewwel. Setting tal- server → Server &amp; version → Save changes → Ħarsa ġenerali → Install / update
+3. Ċentru ta' Kontroll Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mods tal-server fakultattivi huma maqbuda sakemm ma jintgħażelx Mods tal-server fakultattiv Inkludi. L-entrati ta' Modrinth għall-klijent biss u l-overrides tal-klijent mhumiex importati.
 5. Irrevedi r- riżultat tal- skanning, il- verifiki tal- metadata, il- kontenut misaltat, u kull fajl li għandu jiżdied, jinbidel jew jitneħħa. Ikkonferma biss jekk is-sors u t-tibdiliet huma xierqa.
 6. Ibda manwalment wara l- installazzjoni, taqra l- console, u ttestja konnessjoni tal- klijent li taqbel.
@@ -12572,14 +12572,14 @@ Ikklikkja fuq is-server qabel Roll Back Import. Dan jirreversi l-importazzjoni k
 Għal ID immaniġġjat mill-fornitur, Remove Selected jneħħi dak l-ID mill-konfigurazzjoni appoġġjata ta' Synix; dan mhux rollback lokali tal-pakkett. Synix jirreġistra l-bidliet li twettaq, mhux kull editjar manwali. Żomm backups indipendenti tas-server sħiħ: it-tneħħija ta' mod tista' tagħmel dinja li ma tkunx tista' titniżżel jew tneħħi kontenut proprju tal-mod.
 
 Tabella vojta tfisser li l-ebda add-on appoġġjat ma jaqbel mal-qasam ta ' installazzjoni u tfittxija magħżula. Iċċekkja l- Profil, il- folda, u l- qafas qabel ma jassumi li l- fajls kollha fuq id- disk ġew imsejħin.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Iftaħ Add Server → Game Support Catalog biex tiċċekkja x'għandu jaf Synix dwar logħba qabel ma toħloq entrata. Il-katalogu juża d-definizzjonijiet inklużi mal-applikazzjoni installata tiegħek.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Iftaħ Add Server → Game Support Catalog biex tiċċekkja x'għandu jaf Synix dwar logħba qabel ma toħloq entrata. Il-katalogu juża d-definizzjonijiet inklużi mal-applikazzjoni installata tiegħek.
 
 1. Ifittex għall-isem tal-logħba.
 2. Uża l-filtri tal-konfigurazzjoni, il-dejta tal-plejer, il-krossplay, il-kompatibbiltà, jew il-verifika biex tnaqqas il-lista.
 3. Agħżel il- logħba u tiftaħ id-dettalji tagħha, jew ikklikkja darbtejn fuq ir- riga tagħha.
 4. Aqra l- installazzjoni appoġġjati, il- programm tas- server, ir- rekwiżit, u l- informazzjoni tal- verifika.
 
-Neħħi l- filtri jekk il- logħba tkun inattendutament assenti. L-għażliet Minecraft ta' Java u Bedrock huma parti mill-fluss ta' ħidma tat-twaqqif tiegħu minflok żewġ sistemi ta' mod interkambjabbli.
+Filtri ċari    •    Java / Bedrock → Dashboard tas-server → Minecraft
 
 Aqra l- Abilità B'attenzjoni
 Profil jista' joffri konfigurazzjoni mmaniġġjata, impostazzjoni mgħammra, settings tat-tnedija, jew appoġġ limitat/ bażiku. AppID eżegwitabbli elenkati jew Steam jiddeskrivi kif taħdem l-installazzjoni; ma tiċċertifikax kull rilaxx tal-logħba.
@@ -13011,17 +13011,17 @@ Tneħħix ZIP fuq server li qed jaħdem. Jekk il-logħba żżomm salvi barra l-f
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarji</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods kompiljati kompatibbli jmorru Mods/UserCode. Ikkorrispondu mal-verżjoni Eco ta' API u jżommu l-assi akkumpanjati meħtieġa.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Operazzjoni tas-server bħalissa għaddejja</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Server eżistenti jirreġistra installazzjoni appoġġjata li diġà tinsab fuq id-disk. Dan mhuwiex installazzjoni mill-ġdid u huwa differenti mill-importazzjoni ta 'pakkett sħiħ ta' trasferiment Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Server eżistenti jirreġistra installazzjoni appoġġjata li diġà tinsab fuq id-disk. Dan mhuwiex installazzjoni mill-ġdid u huwa differenti mill-importazzjoni ta 'pakkett sħiħ ta' trasferiment Synix.
 
 Qabel ma Inti Importar
 Agħmel backup separat, inkluż kull salvament barra l- folder ta ' installazzjoni. Ħalli s-server u disabilit maniġer ieħor jew scheduler li jistgħu jibdewha waqt li Synix qed jimmaniġġjaha.
 
 Irreġistra l- installazzjoni
-1. Agħżel Żid Server → Import Server eżistenti.
+1. Minecraft → Import server    •    Oħrajn — Agħżel Żid Server → Import Server eżistenti.
 2. Agħżel il- folder tal- installazzjoni tas- server attwali, mhux qasir, fajl ZIP, jew folda tal- klijent tal- logħba.
 3. Ħalli Synix jeżaminaha, imbagħad ikkonferma l-logħba detettata, edizzjoni, eżegwitabbli, u settings.
 4. Agħti l-isem uniku tal-entrata u komplimenta kwalunkwe valur nieqes.
-5. Tlesta l- importazzjoni, tiftaħ Konfigura, u tirrevedi l- passi u l- portijiet tagħha.
+5. Minecraft → Setting tal- server → World &amp; network (Il-portijiet)    •    Oħrajn — Tlesta l- importazzjoni, tiftaħ Konfigura, u tirrevedi l- passi u l- portijiet tagħha.
 6. Ikklikkja Readyness, imbagħad tagħmel bidu wieħed ikkontrollat. Iċċekkja li d-dinja u l-konfigurazzjoni maħsuba kienu mgħobbija.
 
 X'INFORMA Tbiddel
@@ -13732,7 +13732,7 @@ L-għażliet live Satisfactory ta 'API jappartjenu fiċ-Ċentru ta' Kontroll tie
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Uża l-ID tal-proġett CurseForge ordnat bl-argument -mods tal-logħba. Pakketti tal-WindowsServer ikkunsinjati u l-identità tal-fornitur għandhom jaqblu; il-kopja ta ' folder .uplugin waħdu ma tirreġistrax mod immaniġġjat mill-fornitur.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ikompli biss wara li tirrevedi l- passi ta ' installazzjoni meħtieġa.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>QEDDIN</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Agħżel Konfigura għal server eżistenti, jew uża l- ikkina tat-twaqqif waqt li toħloq wieħed. Ibdel biss il-oqsma li japplikaw għall-logħba tiegħek.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Setting tal- server    •    Oħrajn — Agħżel Konfigura għal server eżistenti, jew uża l- ikkina tat-twaqqif waqt li toħloq wieħed. Ibdel biss il-oqsma li japplikaw għall-logħba tiegħek.
 
 L- MODI BINJATRI u Avvanzati
 Il-mod tal-bidu jenfasizza s-settings komuni u l-kmand rakkomandat tat-tnedija. Il-mod avvanzat juri kkontrolli tekniċi addizzjonali, inklużi RCON appoġġjat u opzjonijiet ta' tniedi mhux ipproċessati. Il-modi tal-bdil ma jneħħux il-valuri salvati. In-notifiki Discord huma disponibbli fi ż-żewġ modi.

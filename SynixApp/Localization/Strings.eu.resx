@@ -11636,13 +11636,13 @@ ARK-k mod hau deskargatuko du {2}-tik zerbitzaria martxan jartzen duzunean. Syni
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Deskargak eta aurrerapena</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Javak rcon.password du; Bedrock-k ez du eraikitako Java RCON bukaerako puntua. UTF-8 konfigurazio-laguntzak ez du zehaztzen RCON bezero bakoitzaren pertsonaien kudeaketa. Egiaztatu zerbitzari eta bezero zehatza batera.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Gorde eduki pakete bakoitza eta filelist.xml elkarrekin eta paketeak aktibatu zerbitzariaren konfigurazioan. Argitaratutako gidaliburua, bertsioaren araberako datuak; egiaztatu ibilbideak.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Erabili gida hau zure lehen zerbitzaria sortzeko. Synix ordenagailu honetan dabil, beraz utzi ordenagailua piztuta jendeak jolasten duen bitartean. Ez duzu jaurtiketa agindu bat idazteko beharrik.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Erabili gida hau zure lehen zerbitzaria sortzeko. Synix ordenagailu honetan dabil, beraz utzi ordenagailua piztuta jendeak jolasten duen bitartean. Ez duzu jaurtiketa agindu bat idazteko beharrik.
 
-1. Ireki Synix eta utzi SteamCMD mendekotasunaren azterketa amaitzen.
-2. Aukeratu Zerbitzaria gehitu, eta gero zerbitzari berria sortu. Zerbitzariaren fitxategiak dagoeneko badaude, aukeratu Existentea Inportatzea.
-3. Jeneralean, sartu zerbitzari-izena eta hautatu jokoa. Aukeratu edizioa, jokoaren bertsioa edo kargatzailea, aukera horiek agertzen badira.
+1. Synix → Zerbitzariaren kontrol-panela → Minecraft    •    Bestelakoa — Ireki Synix eta utzi SteamCMD mendekotasunaren azterketa amaitzen.
+2. Minecraft → New server / Import server    •    Bestelakoa — Aukeratu Zerbitzaria gehitu, eta gero zerbitzari berria sortu. Zerbitzariaren fitxategiak dagoeneko badaude, aukeratu Existentea Inportatzea.
+3. Minecraft → Server &amp; version (Zerbitzariaren izena, Instalatu karpeta)    •    Bestelakoa — Jeneralean, sartu zerbitzari-izena eta hautatu jokoa. Aukeratu edizioa, jokoaren bertsioa edo kargatzailea, aukera horiek agertzen badira.
 4. Gorde proposatutako balioak, beste zerbait behar ez baduzu. Aztertu jarduera-orriak eta konpondu beheko beharrezko konfigurazioaren mezu zehatza.
-5. Aukeratu Save Server. Honekin, tresna-paneleko sarrera bat gehitzen da. Horrek ez du esan nahi jokoak instalazioa amaitu duenik.
+5. Minecraft → Review → Install server    •    Bestelakoa — Aukeratu Save Server. Honekin, tresna-paneleko sarrera bat gehitzen da. Horrek ez du esan nahi jokoak instalazioa amaitu duenik.
 6. Aukeratu sarrera hori eta hasi. Utzi deskargatzea eta hasierako prestakuntza bukatzen, Synix-k erakusten dituen edozein argibide jarraituz.
 7. Jokoaren jabetzako edozein konfigurazioa osatu, adibidez, hitzarmena, kontuan izena ematea edo saioa sortzea jokoan dagoen zerbitzari kudeatzailean.
 8. Bat egin ordenagailu honetatik edo zure etxeko sarean dagoen beste gailu batetik. Hori ondo irteten denean, egin kopia bat modak gehitu edo aldaketak egin aurretik.
@@ -11859,19 +11859,19 @@ Xehetasun edo baliabideen monitorizatzeko leihoa itxiz ez da jokoa gelditzen. Er
 2. Editatu zerbitzariaren ezarpenen gidoia mapa aukeraketa zerrendak, markatzaileak eta pasahitzak zehazteko.
 
 3. Dokumentazio ofiziala: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Zerbitzariaren kontrol-panela → Minecraft → Import server → Zerbitzariaren karpeta (Java → Start.bat, Bedrock → bedrock_server.exe). Aukeratu Minecraft edizioa modak edo konexioaren ezarpenak aukeratu aurretik. Java eta Bedrock zerbitzari mota bereziak dira. Bedrock ez da Java kargatzailea.
 
 Konfiguratu zerbitzaria
-1. Sortu Minecraft sarrera eta aukeratu Java edo Bedrock.
-2. Javaerako, aukeratu Minecraft bertsioa, kargatzailea eta hautagileek eskaintzen duten kargatzailearen bertsio bateragarria.
-3. Aztertu mundua, joko modua, jokalariaren muga, memoria, portuak eta segurtasun-eremuak.
-4. Gorde eta hasi Synix bidez.
-5. Irakurri edozein hitzarmen edo hasiera azkarra onartu aurretik.
-6. Itxaron munduak kargatzea bukatu arte, eta ondoren bat egin bezeroaren edizioarekin eta bertsioarekin.
+1. New server → Java / Bedrock
+2. Server &amp; version → Zerbitzariaren izena, Instalatu karpeta. Javaerako, aukeratu Minecraft bertsioa, kargatzailea eta hautagileek eskaintzen duten kargatzailearen bertsio bateragarria.
+3. World &amp; network → Mapa / mundua, Munduko hazia, Joko modua, Gehienezko jokalariak, Ataka (Java → RAM zerbitzaria (GB), Query, RCON)
+4. Aukerakoa — Automation (Babeskopiak, Berrabiarazi) · Discord
+5. Review → Install server. Irakurri edozein hitzarmen edo hasiera azkarra onartu aurretik.
+6. Hasiera. Itxaron munduak kargatzea bukatu arte, eta ondoren bat egin bezeroaren edizioarekin eta bertsioarekin.
 7. Atzera egin lan mundura, modak gehitu aurretik.
 
 JAVA ETA BEDROCK
-Java aukerak Vanilla, Fabric / Quilt, Forge, NeoForge, Paper eta Purpur dira eraikitzeko eskuragarriak diren lekuetan. Erabili bertsioa eta eraiki hautaketa; Paper eta Purpur pluginak erabiltzen dituzte, eta Fabric / Quilt, Forge eta NeoForge euren modua erabiltzen dute. Synixk bere zerbitzari ofizialetatik deskargatzen du aukeratutako martxa-denbora.
+Java → Server &amp; version → Jokoaren bertsioa + Kargatzailea. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Pluginak. JARren metadatuak eta mendekotasunak aztertu, osagarriak kudeatu edo zerbitzari-pakete osoa berrikusi. Erabili jokoaren bertsio zehatza eta kargagailua. Konpatibilitatearen egiaztapenak aholkularitza dira eta ez dute frogatzen kodea segurua denik edo mod guztiak funtzionatuko duela.
 
 Bedrock ofiziala erabiltzen du Bedrock Zerbitzari dedikatu paketea eta ez du erabiltzen Java.
 
@@ -11881,14 +11881,14 @@ Aukeratu zure modek behar duten kargatzailea. Minecraft bertsioa, kargatzailea, 
 Fabric / Quilt, Forge, NeoForge eta plugin-zerbitzarien paketeak ez dira trukagarriak. Mod edo plugin karpeta bat sortzeak ez du beharrezkoa den kargatzailea edo zerbitzari-markoa instalatzen. Browse Catalog ez da modpack automatikoa edo mendekotasun-instalazioa.
 
 KONFIGURAZIOA
-Konfiguratzeak server.properties eta edizio-espezifikoen konfigurazioak kudeatzen ditu. Javaek ere ikusle modua eskaintzen du. Balio teknikoak eta aginduek Minecraft-k espero duen moduan jarraitzen dute.
+Zerbitzariaren konfigurazioa → Edizioa (Java / Bedrock). Javaek ere ikusle modua eskaintzen du. Balio teknikoak eta aginduek Minecraft-k espero duen moduan jarraitzen dute.
 
-Zerbitzariaren aukerak atalean, ireki Minecraft Kontrol Zentroa. Bere Ezarpenak orrian zerbitzariaren konfigurazio fitxategi editagarriak zerrendatzen dira. Editatu fitxategiak testua editatzeko aukera ematen du; Estruktura editoreak dagoeneko formatu-ezagutzen duen editorea eskaintzen du. Biek gordetzen dituzte aldaketak zerbitzaria gelditzen den bitartean. server.properties balio ezagunek, hala nola ataka, jokalari muga, mundua, hazia, modua eta komando kanala ezarpenak, Synix-ren gordetako sarrera eguneratzen dute. Izenaren jatorria eta etimologia ez dago batere argi. ↑ Lur entziklopedietatik hartua Mod ezarpen ezezagunak beren fitxategietan geratuko dira.
+Gelditu → Ezarpenak eta fitxategiak → Editatu hautatutako fitxategia / Editore egituratua. Editatu server.properties eta mod/plugin konfigurazio fitxategiak. Synixek erabiltzen dituen balioak sinkronizatzen dira server.properties gorde denean. Izen iragarkia / MOTD banatuta dago sarrera honen tokiko izenarekin. Berritzeak konfigurazio kanpoko edizioak kargatzen ditu gelditzen den bitartean.
 
 Synix-ek berriro irakurtzen ditu ezarpenak editatu edo hasi baino lehen, eta Refresh erabiltzen denean gelditu bitartean. Kanpoko edizio bat ez bada baliozkoa edo beste sarrera batekin gatazka badago, konpondu izeneko arazoa zerbitzaria behin eta berriz martxan jarri beharrean. Editore batek ukatzen du fitxategia ireki zenetik aldatu dena gainetik idaztea; Ireki berriro, eduki berriak kargatzeko.
 
 ZERBITZAILEAREN EGITEKO ORDUA ALDATZEA
-Gorde zerbitzariaren kopia osoa bertsioak edo kargatzaileak aldatu aurretik. Aukeratu martxan jarritako ordua, gorde errepasatutako sarrera, eta gero hautatu Minecraft Kontrolgunean martxan jar ezazu ordua. Synix-k bereizita prestatzen du martxan dagoen ordua, server.properties eta munduko karpetak gordetzen ditu, eta ordezkatu diren martxan dauden fitxategiak erregistratzen ditu. Ez du zerbitzaria automatikoki martxan jartzen. Hasiera blokeatuta dago grabatutako martxa-denboraren eta hautatu den profilaren artean.
+Gorde zerbitzariaren kopia osoa bertsioak edo kargatzaileak aldatu aurretik. Zerbitzariaren konfigurazioa → Server &amp; version → Save changes → Orokorra → Install / update. Synix-k bereizita prestatzen du martxan dagoen ordua, server.properties eta munduko karpetak gordetzen ditu, eta ordezkatu diren martxan dauden fitxategiak erregistratzen ditu. Ez du zerbitzaria automatikoki martxan jartzen. Hasiera blokeatuta dago grabatutako martxa-denboraren eta hautatu den profilaren artean.
 
 Artxiboen atzera egiteak ez ditu desegiten zerbitzaria martxan jarri ostean egindako aldaketak. Ez pentsatu inoiz mundu bat irekitzen denik Minecraft berriagoarekin edo modu desberdinekin kargatu daitekeela. Berreskuratu erreserbak ordez.
 
@@ -12106,10 +12106,10 @@ Arazoak irauten badu, erregistratu ekintza, errore zehatza eta egunkari-zati lab
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Zerbitzariak GameUserSettings.ini sortzen du. Synix-k sortutako fitxategia gordetzen du eta martxan jartzeko aukeren bidez hornitutako zerbitzariaren ezarpenak kudeatzen ditu.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Metamod:Source eta SourceMod eraikuntza bateragarriak behar dira zerbitzari bertsio honetarako. Kompilatutako .smx plug-in guztiak fortressforever/addons/source mod/plug-inetan sartzen dira. Eusko Jaurlaritzaren laguntzarekin egindako azpitituluak</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Konexio probak eta jokalari kopurua</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALATU EDO EGUNERATU ZERBITZAILE MODPACK BAT
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALATU EDO EGUNERATU ZERBITZAILE MODPACK BAT
 1. Egin zerbitzari osoa eta itxi zerbitzaria. Erabili Synix Windows baimena normalekin.
-2. Paketearen Minecraft bertsio zehatza, kargatzailea eta kargatzailearen eraikuntza jarri eta aplikatu lehenengo.
-3. Mods eta pluginak → Inportatu / eguneratu paketea  ·  JAR / ZIP / MRPACK
+2. Paketearen Minecraft bertsio zehatza, kargatzailea eta kargatzailearen eraikuntza jarri eta aplikatu lehenengo. Zerbitzariaren konfigurazioa → Server &amp; version → Save changes → Orokorra → Install / update
+3. Minecraft Kontrol-zentroa → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Aukerako zerbitzari modak saihesten dira, ez bada aukerako zerbitzari modak sartzea aukeratzen da. Modrinth sarrerak eta bezeroaren gainbegiradak ez dira inportatzen.
 5. Aztertu eskaneatze emaitza, metadatuen egiaztapena, saltatutako edukiak eta gehitu, ordezkatu edo kendu beharreko fitxategi guztiak. Konfirmatu iturria eta aldaketak egokiak badira.
 6. Eskuz abiatu instalazioaren ondoren, irakurri kontsola eta probatu konektatutako bezero bat.
@@ -12572,14 +12572,14 @@ Geldiarazi zerbitzaria. Honekin, aukeratu den inportazio osoa alderantzizkatzen 
 Zerbitzariak kudeatzen duen ID baten kasuan, Remove Selected-k ID hori kentzen du Synixren konfigurazioan; Ez da bertako pakete bat. Synix erregistroak egiten dituen aldaketak dira, ez eskuzko edizio guztiak. Zaindu zerbitzari osoko segurtasun kopiak: mod bat kentzeak mundua deskargaezina egin dezake edo modaren jabetzako edukiak kendu.
 
 Taula huts batek esan nahi du ez dagoela laguntzen diren gehigarririk instalazio-eremu eta bilaketa aukeratuekin bat datorren. Bilatu ezazue eta begiratu profila, karpeta eta markoa diskoan dauden fitxategi guztiak bilatu zirela onartu aurretik.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Ireki Add Server → Game Support Catalog zer dakien Synix-k joko bati buruz sarrera bat sortu aurretik. Katalogoak zure aplikazio instalaturiko definizioak erabiltzen ditu.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Ireki Add Server → Game Support Catalog zer dakien Synix-k joko bati buruz sarrera bat sortu aurretik. Katalogoak zure aplikazio instalaturiko definizioak erabiltzen ditu.
 
 1. Bilatu jokoaren izena.
 2. Erabili konfigurazioa, jokalari-datuak, gurutzatzea, bateragarritasuna edo egiaztapen filtroak zerrenda murrizteko.
 3. Jokoa aukeratu eta bere xehetasunak ireki, edo sakatu lerroa.
 4. Irakurri euskarritako konfigurazioa, zerbitzari-programa, baldintza aurrekariak eta egiaztapen-informazioa.
 
-Garbitu iragazkiak partida ezusteko batean kanpoan badago. Minecraft-en Java eta Bedrock aukerak konfigurazio-lan-fluxuaren parte dira, eta ez bi mod sistema trukagarri.
+Garbitu iragazkiak    •    Java / Bedrock → Zerbitzariaren kontrol-panela → Minecraft
 
 IRAKURRI KONPETENTZIAK ZUZENEAN
 Profil batek konfigurazio kudeatua, konfigurazio gidatua, abiatzeko ezarpenak edo euskarri mugatua eska dezake. Zerrendatutako exekutable edo Steam AppID batek deskribatzen du instalazioaren funtzionamendua. Ez du jokoen argitalpen guztiak egiaztatzen.
@@ -13011,17 +13011,17 @@ Mantendu jatorrizko babeskopia lehenetsitako zerbitzaria eta bezeroaren konexioa
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Eszenatokiak</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mod konpatibleak Mods/UserCode erabiltzen dira. Ecoaren API bertsiorako egokitu eta beharrezko lagungarriak gorde.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Zerbitzari-eragiketa bat burutzen ari da</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server-ek diskoan dagoeneko dagoen instalazio bat erregistratzen du. Ez da berriz instalatzea eta desberdina da Synix transferentzia-pakete osoa inportatzearekin.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server-ek diskoan dagoeneko dagoen instalazio bat erregistratzen du. Ez da berriz instalatzea eta desberdina da Synix transferentzia-pakete osoa inportatzearekin.
 
 Inportatu aurretik
 Erreserba berezia egin, instalazio karpetatik kanpo gordetzen diren guztiak barne. Geldiarazi zerbitzaria eta desaktibatu beste kudeatzaile bat edo programatzailea Synix kudeatzen ari den bitartean.
 
 ERREGISTRATU INSTALAZIOA
-1. Aukeratu gehitu zerbitzari → Inportatu dagoeneko zerbitzaria.
+1. Minecraft → Import server    •    Bestelakoa — Aukeratu gehitu zerbitzari → Inportatu dagoeneko zerbitzaria.
 2. Aukeratu zerbitzariaren instalazio karpeta, ez lasterbide bat, ZIP fitxategia edo joko-kliente karpeta.
 3. Utzi Synix-i aztertzen, eta gero baieztatu aurkitutako jokoa, edizioa, exekutagarria eta ezarpenak.
 4. Eman izen berezia sarrerari eta osatu falta diren balioak.
-5. Amaitu inportazioa, ireki Konfigurazioa eta berrikusi bere ibilbideak eta portuak.
+5. Minecraft → Zerbitzariaren konfigurazioa → World &amp; network (Ataka)    •    Bestelakoa — Amaitu inportazioa, ireki Konfigurazioa eta berrikusi bere ibilbideak eta portuak.
 6. Prestakuntza martxan jarri, eta gero abiatu kontrolpean. Ziurtatu mundu eta konfigurazioa kargatuta daudela.
 
 ZER ALDAKETA INPORTANTEAK
@@ -13732,7 +13732,7 @@ Satisfactory-ren live API aukerak bere Kontrol Zentroan daude eta bere diskoko k
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Erabili CurseForge proiektuaren identifikazio aginduak jokoaren -mods argudioarekin. WindowsServer-eko paketeak prestatuak eta zerbitzariaren identitatea bat egin behar dira. .uplugin karpeta bat soilik kopiatzeak ez du erregistratzen zerbitzariek kudeatutako modua.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Jarraitu beharrezko konfigurazio-urratsak berrikusi ondoren soilik.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Gertu</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Aukeratu dagoeneko dagoen zerbitzari baterako konfiguratzea, edo erabili konfigurazio-leihoa bat sortzerakoan. Zure jokoari dagozkion eremuak bakarrik aldatu.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Zerbitzariaren konfigurazioa    •    Bestelakoa — Aukeratu dagoeneko dagoen zerbitzari baterako konfiguratzea, edo erabili konfigurazio-leihoa bat sortzerakoan. Zure jokoari dagozkion eremuak bakarrik aldatu.
 
 Hasierako eta aurreratutako moduak
 Hasiberri modukoak ezarpen komunak azpimarratzen ditu eta gomendatutako jaurtiketa agindua. Modu aurreratuak kontrol tekniko gehigarriak agerian uzten ditu, besteak beste, RCON laguntzailea eta abiatzeko aukera gordinak. Moduak aldatzeak ez ditu ezabatu gordetako balioak. Discord jakinarazpenak bi moduetan daude eskuragarri.

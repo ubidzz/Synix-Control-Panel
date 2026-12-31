@@ -11636,13 +11636,13 @@ ARK bu mody {2}-dan serwerini başlatanyňyzda ýüklär. Synix ýüklenen paket
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Çykyşlar we ilerlemeler</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java-da rcon.password bar; Bedrock-da Java RCON soňy ýok. UTF-8 konfigüratyýa goldawy her bir RCON myhman. Serwer bilen miwesini bilelikde barlaň.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Her bir məzmun paketini we filelist.xml-ni bile saklaň we server konfigüratsiýasyndaky paketleri açyň. Öwrenilen görkezmäniň sanyna bagly jikme-jikleri; Häzirki ýollary barlaň.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Ilkinji serwerini ýaratmak üçin bu görkezmä ulan. Synix ony şu kompýuterde ulanýar, şol sebäpli adamlar oýnaýança kompýuteri açyň. Adatça goldalan gurluşyk üçin başlatma buýrugyny ýazmagyň gerek däl.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Ilkinji serwerini ýaratmak üçin bu görkezmä ulan. Synix ony şu kompýuterde ulanýar, şol sebäpli adamlar oýnaýança kompýuteri açyň. Adatça goldalan gurluşyk üçin başlatma buýrugyny ýazmagyň gerek däl.
 
-1. Synix-i açyň we SteamCMD baglanyşygy barlamagyny tamamlaň.
-2. Serwer goşmagy saýla, soňra täze server ýarat. Eger server faýllary eýýäm bar bolsa, onuň deregine Import Existing Server saýlaň.
-3. "General"de bir serwer adyny girip, oýuny saýlaň. Eger bu saýlamalar görkezilse, çykyşy, oýun görnüşini ýa-da yükleýjigini saýlaň.
+1. Synix → Server Çykyş Tablasy → Minecraft    •    Başgalar — Synix-i açyň we SteamCMD baglanyşygy barlamagyny tamamlaň.
+2. Minecraft → New server / Import server    •    Başgalar — Serwer goşmagy saýla, soňra täze server ýarat. Eger server faýllary eýýäm bar bolsa, onuň deregine Import Existing Server saýlaň.
+3. Minecraft → Server &amp; version (Serveriň ady, Müzgürni goý)    •    Başgalar — "General"de bir serwer adyny girip, oýuny saýlaň. Eger bu saýlamalar görkezilse, çykyşy, oýun görnüşini ýa-da yükleýjigini saýlaň.
 4. Eger başga bir zat gerek bolmasa, öňküsi ýaly gymmatly zatlary saklaň. Saýlama sahypalaryny barlaň we aşakdaky talap edilen saýlama habaryny çözüň.
-5. Saýlan Serveri saýla. Bu äpişge girdeji goşýar; bu oýun goýulmagy tamamlandygyny aňlatmaýar.
+5. Minecraft → Review → Install server    •    Başgalar — Saýlan Serveri saýla. Bu äpişge girdeji goşýar; bu oýun goýulmagy tamamlandygyny aňlatmaýar.
 6. Bu girişi saýla we Başlap saýla. Synix görkezýän ähli görkezmelere eýersek, aşak çekilmegi we ilkinji başlanmagyň taýýarlanmagy tamamlanar.
 7. Oýun eýesi bolan her hili düzgüni tamamla, meselem, äht baglaşmak, hesaba girmek ýa-da oýun içindäki server menejerinde sessiýa döretmek.
 8. Bu kompýuterden ýa-da öýde ulanýan başga bir guraldan ulan. Bu işe yaranda, modlary goşmazdan ýa-da uly özgerişleri etmezden öň bir nusga ýasap görüň.
@@ -11859,19 +11859,19 @@ Serweriniň CPU we ýatlama taryhyny barlamak üçin resurs moniterini ulan. Bu 
 2. Serwer düzedişleri skriptini üýtgetip, harita saýlama listesi, şertnamalary we şertnamany belle.
 
 3. Resmi dokumentatsiya: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Çykyş Tablasy → Minecraft → Import server → Server kagyzy (Java → Start.bat, Bedrock → bedrock_server.exe). Mods ýa-da ulanma düzgüni saýlamazdan öň Minecraft sanyny saýlaň. Java we Bedrock aýratyn server türleridir; Bedrock Java yükleýji däl.
 
 Serveri goý
-1. Minecraft girişi döredip, Java ýa-da Bedrock saýlaň.
-2. Java üçin saýlaýjylar tarapyndan berilýän Minecraft görnüşini, yükleýjigini we ýükleýjigini saýlaň.
-3. Dünýäni, ýerli oýun görnüşini, oýunçynyň çäkini, ýadymy, portlary we howpsuzlyk meýdanlaryny barlaň.
-4. Synix arkaly gaýd edip başla.
-5. Ähli razylaşyklary ýa-da ilkibaşdan başlanmagy kabul etmezden öň okamaly.
-6. Dünýäniň yüklenmegi tamamlanmagyny garaşyň, soňra dostluk edýasy we versiýasy bilen birleş.
+1. New server → Java / Bedrock
+2. Server &amp; version → Serveriň ady, Müzgürni goý. Java üçin saýlaýjylar tarapyndan berilýän Minecraft görnüşini, yükleýjigini we ýükleýjigini saýlaň.
+3. World &amp; network → Harita / dünýä, Dünýä tohumy, Ýaryş rejimi, Maks oýunçylary, Portlar (Java → Serwer RAM (GB), Query, RCON)
+4. Özgürlik — Automation (Backups, Täzeden başla) · Discord
+5. Review → Install server. Ähli razylaşyklary ýa-da ilkibaşdan başlanmagy kabul etmezden öň okamaly.
+6. Başla. Dünýäniň yüklenmegi tamamlanmagyny garaşyň, soňra dostluk edýasy we versiýasy bilen birleş.
 7. Modlar goşmazdan öň iş düýşüne arkaýyn seret.
 
 JAVA WE BEDROCK
-Java saýlamalary Vanilla, Fabric / Quilt, Forge, NeoForge, Paper we Purpur. Versiýany ulan we saýlap-seçenleri ýasap; Paper we Purpur plaginleri ulanyp, Fabric / Quilt, Forge we NeoForge öz modlaryny ulanýarlar. Synix saýlanan işleji wagtyny öz resmi guramasyndan indirýär.
+Java → Server &amp; version → Oyn görnüşi + Ýüklemeç. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. JAR metamaglumatlaryny we baglylyklaryny barlaň, aýratyn goşmaçalary dolandyryň ýa-da doly serwer toplumyny gözden geçiriň. Toplumyň takyk oýun wersiýasyny we ýükleýji wersiýasyny ulanyň. Gabat geliş barlaglary maslahat häsiýetlidir; olar koduň howpsuzdygyny ýa-da ähli modlaryň işlejekdigini subut etmeýär.
 
 Bedrock resmi Bedrock Dedicated Server paketi ulanýar we Java ulanmaýar.
 
@@ -11881,14 +11881,14 @@ Modlaryňyz üçin talap edilen yükleýji saýlaň. Minecraft versiýasy, yükl
 Fabric / Quilt, Forge, NeoForge we plagin-server paketleri özara üýtgedilmeýär. Mods ýa-da plaginler möhüri döredilende, talap edilen yükleýji ýa-da server çerçivesini goýulmaýar. Browse Catalog avtomatik modpack ýa-da baglylyk quraşmasy däl.
 
 ÇYKLAR
-Konfigure server.properties hem-de neşir üçin belli guramalary dolandyrýar. Java Spectator mody hem berýär. Minecraft-yň garaşýan görnüşi ýaly, texniki qiymetler we görkezmeler.
+Serveri gurnalmak → Garawul diňi (Java / Bedrock). Java Spectator mody hem berýär. Minecraft-yň garaşýan görnüşi ýaly, texniki qiymetler we görkezmeler.
 
-Serwer saýlamalaryndan Minecraft Kontrol merkezini aç. Onuň Saýlamalar sahypasynda serwerde terjime edilýän konfigüratsion faýllar bar. Edit Faýly tekst düzedişini berýär; Structured Editor häzirki format bilen tanalýan redaktory berýär. Serwer ýykylýança, ikisi-de üýtgeşikleri gaýd edýär. server.properties-da portlar, oýnajylaryň limitleri, dünýä, tohum, mod we buýruk kanallary hem-de Synix-yň salynýan girişi üýtgedilýär. Reklama edilen at/MOTD ýerli giriş adyndan aýry. Mälim däl modlar öz faýllarynda galýar.
+Dur . → Saýlamalar &amp; faýllar → Saýlanan faýly üýtget / Struktyralan redaktor. server.properties we mod/plugin konfigurasyýa faýlyny üýtget. Synix-da ulanylýan qiymetler server.properties-da saklananda synkronlaşdyrylýar. Reklama edilen at / MOTD bu girişiň ýerli adyndan aýry. Täzeleş ýykylýança daşary gurnalma düzedişlerini gaýd edýär.
 
 Synix entryni üýtgetmezden ýa-da başlatmazdan öň, bu düzgüni ýene-de okamagy dowam edýär. Eger daşky düzediş nähak bolsa ýa-da başga girdeji bilen bagly bolsa, serwerini gaýta-gaýta başlamaň deregine, atlanan soragy düzet. Editör açylandan bäri üýtgedilen faýly ýazmagy inkär edýär; täze maglumatlary doldurmak üçin ony ýene açyň.
 
 SERVERIŇ GÜZGYLARyny üýtgetmek
-Versiýalary ýa-da yükleýjileri üýtgetmezden öň, doly server nusgasyny gaýd et. Saýlaň Täze işletim wagty Saýlaň, seredilen girişi saklaň, soňra Minecraft Kontrol merkezinde işletim wagtyny ulan saýlaň. Synix resmi ylgaş wagtyny aýry- aýry taýýarlaýar, server.properties we dünýä kazdaryny saklaýar we ýasalan ylgaş wagt faýlyny ýazýar. Ol serverni avtomatik açmaýar. Başlanyş ýüklenýän wagt we saýlanan profylyň razylaşmaýan wagty saklanýar.
+Versiýalary ýa-da yükleýjileri üýtgetmezden öň, doly server nusgasyny gaýd et. Serveri gurnalmak → Server &amp; version → Save changes → Öwrenme → Install / update. Synix resmi ylgaş wagtyny aýry- aýry taýýarlaýar, server.properties we dünýä kazdaryny saklaýar we ýasalan ylgaş wagt faýlyny ýazýar. Ol serverni avtomatik açmaýar. Başlanyş ýüklenýän wagt we saýlanan profylyň razylaşmaýan wagty saklanýar.
 
 Faýllary öňki ýagdaýyna gaýtarmak serwer işe başlandan soň dünýädäki üýtgeşmeleri yzyna almaýar. Täze Minecraft ýa-da başga modlar bilen açylan dünýäni köne ýerine ýetiriş gurşawynda howpsuz açyp bolar diýip pikir etmäň; onuň ýerine degişli doly ätiýaçlyk nusgany dikeldiň.
 
@@ -12106,10 +12106,10 @@ Eger kynçylyk dowam etse, ýene-de başga özgerişler etmezden öň, hereketin
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Adat server GameUserSettings.ini döredýär. Synix ýaradylýan faýly saklaýar we başlatma mümkinçiligi arkaly berilýän server guramalaryny dolandyrýar.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Bu server versiýasy üçin Metamod:Source we SourceMod gurluşygyny talap edýär. .smx plaginleri fortressforever/addons/sourcemod/plugins-de bar terjimeleri, gamedatalary we uzaltmalaryny goldaýan dokumentleşdirilen galterleri saklaýarlar.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Baglanyş testleri we oýunçylaryň sany</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>SERVER MODPACK-i goýuň ýa-da täzeden ulanyň
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>SERVER MODPACK-i goýuň ýa-da täzeden ulanyň
 1. Täze serişdary gaýd et we serişdary sakla. Normal Windows ygtyýarlary bilen Synix ulan.
-2. Ilki bilen Minecraft serişdesini, yükleýjigini we yükleýjigini goýup ulan.
-3. Mods &amp; Plugins → Import / täzelenme paketi  ·  JAR / ZIP / MRPACK
+2. Ilki bilen Minecraft serişdesini, yükleýjigini we yükleýjigini goýup ulan. Serveri gurnalmak → Server &amp; version → Save changes → Öwrenme → Install / update
+3. Minecraft Kontrol merkezi → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Serwer modlary saýlamak üçin saýlanan serwer modlary saýlamaýança goýulýar. Modrinth entrikalary we diňe myhman üçin geçirilýän serişdeleri import edilmeýär.
 5. Skaning netijesini, metadatalary barlamagy, goýberilen maglumaty we goşuljak, üýtgediljek ýa-da çykaryljak ähli faýllary barlaň. Çykyş we üýtgeşikler ýerlikli bolsa, ony diňe bir tassyklaň.
 6. Oýlanandan soň el bilen başlaň, konsoluny okap çykyň we bir-birine meňzeş müşiir baglanyşygyny synlaň.
@@ -12572,14 +12572,14 @@ Importy yzyna gaýtarmazdan öň serweri duruzyň. Bu birnäçe goşmaçany öz 
 Provider-içirilen ID üçin Remove Selected şol ID-ni Synix-yň goldalýan konfigüratýasyndan çykarýar; bu ýerli paketiň yzyna dolandyrylmagy däl. Synix özgermelerini ýazýar, her bir manyly düzediş däl. Öňki serişdesiniň täzeden özbaşdak nusgasyny sakla: mod-i çykaryp, düýşüni dolduryp bolmaýar ýa-da mod-iň eýesi bolan maglumaty çykaryp biler.
 
 Bülge tablosy saýlanan goýulýan ýer we gözleg bilen deňeşdirilmeýän goşmaça äpişgerleri aňladýar. Diskdäki ähli faýllar gözlenendir öýden öň, Profil, äpişge we çarçuwa barlaň.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Synix entrika ýaratmazdan öň, bir oýun barada näme bilýändigini barlamak üçin Serwer goşmak → Oýun goldaw katalogyny aç. Katalogda siziň goýlan barlagyňyz bilen baglanyşykly tertiplilikler ulanylýar.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Synix entrika ýaratmazdan öň, bir oýun barada näme bilýändigini barlamak üçin Serwer goşmak → Oýun goldaw katalogyny aç. Katalogda siziň goýlan barlagyňyz bilen baglanyşykly tertiplilikler ulanylýar.
 
 1. Oýunun adyny gözläň.
 2. Siňirişi daraltmak üçin konfigüratsiýa, oýnaýjy-mälimleri, geçirimlilik, deňeşdirme ýa-da tassyklama filtrlerini ulanyň.
 3. Oýyny saýlaň we onuň jikme-jiklerini açyň ýa-da onuň satyryna iki gezek basyň.
 4. Garawul serişdesini, server programyny, öňki şertleri we tassyklama maglumatlaryny okamaly.
 
-Eger oýun garaşylmadyk wagtda ýok bolsa, filtrleri arassalaň. Minecraft-yň Java we Bedrock saýlamalary iki üýtgeşik mod sistemasy däl-de, gurluşyk iş akşamynyň bir bölegi.
+Açyk filtrler    •    Java / Bedrock → Server Çykyş Tablasy → Minecraft
 
 Mümkinliklerini ünsli okamaly
 Profil häkimiýetli konfigürasiýa, görkezme berilýän gurluşyk, başlatma düzgüni ýa-da çäkli / esasy goldaw berip biler. Çykylýan ýa-da Steam AppID-iň görkezilen listasy, montajyň işleýşini suratlandyrýar; bu her bir oýun çykalgasyny tassyklamaýar.
@@ -13011,17 +13011,17 @@ Orijinal gaýtargy nusgasyny gaýd edilen serwer we klient baglanyşygyny synama
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ssenariyler</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Goşulýan kompil modlar Mods/UserCode-de bar. Eco-yň API versiýasy bilen deňeşdirilip, gerekli ýola düşen aktivleri saklaň.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Häzir serwer işlemi dowam edýär</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Mundan öňki Serveri import diskde bolýan goldalýan quraşdırmalary ýazýar. Bu ýene-de goýulýan däl we Synix transfer paketini import etmekden tapawutlanýar.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Mundan öňki Serveri import diskde bolýan goldalýan quraşdırmalary ýazýar. Bu ýene-de goýulýan däl we Synix transfer paketini import etmekden tapawutlanýar.
 
 SIZ MUKADDARLARYŇ ÖZÜ
 Aýry gaýd et, şol sanda montaj kagyzyndan daşary gaýd et. Serveri sakla we Synix ony işleýänçä, ony başlap biljek başga bir menajer ýa-da programçyny ýitirme.
 
 ENSTALASIÝANY REGISTER ediň
-1. Serveri goş → Mümkin Serveri import saýla.
+1. Minecraft → Import server    •    Başgalar — Serveri goş → Mümkin Serveri import saýla.
 2. Serwerniñ gurulyş möhüri däl-de, gysga ýol, ZIP faýly ýa-da oýun-klient möhüri saýlaň.
 3. Synix ony barlasyn, soňra tapylýan oýun, neşir, ýerine ýetirilýän we goýmalary tassykla.
 4. Girişlere özge bir at ber we ýitirilýän degerleri doldur.
-5. Import etmegi tamamlaň, Konfigure açyň we onuň ýollaryny we portlaryny barlaň.
+5. Minecraft → Serveri gurnalmak → World &amp; network (Portlar)    •    Başgalar — Import etmegi tamamlaň, Konfigure açyň we onuň ýollaryny we portlaryny barlaň.
 6. "Hazyrlyk" başlat, soňra bir serhoş başlan. Maksadyň düýşüni we konfigurasiýasyny barlamagyny barlaň.
 
 NÄHILI özgerişikler
@@ -13732,7 +13732,7 @@ Satisfactory-iň API saýlamalary öz Kontrol Merkezi bilen baglanyşykly we dis
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>CurseForge layihesi kimliklerini oýunyň -mods argumenti bilen ulan. Döwşükli WindowsServer paketleri we ugurçysynyň kimligi bir-biri bilen deň bolmaly; .uplugin möhüriň tek nusgasyny ýazyp, Provider-iñ dolandyrylan mody ýazmaýar.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ýaryş ädimlerini gözden geçirip bolanyňyzdan soň dowam ediň.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>DARLY</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Häzirki serwer üçin Saýlagy saýlaň ýa-da bir serwer ýaratmak üçin goýma äpişgesini ulan. Oýunyňyza degişli meýdanlary üýtget.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Serveri gurnalmak    •    Başgalar — Häzirki serwer üçin Saýlagy saýlaň ýa-da bir serwer ýaratmak üçin goýma äpişgesini ulan. Oýunyňyza degişli meýdanlary üýtget.
 
 Başlanýan we üstün usullar
 Başlanýan modunda Common Settings hem-de maslahatlanan başlatma buýrugy nygtap geçilýär. Gelişmiş modda RCON hem-de çüýreniş mümkinçiligi ýaly goşmaça texniki seretmeler görkezilýär. Mody üýtgetmek salnan gymmatlary silmeýär. Discord habarlamalary her iki usulda hem bar.

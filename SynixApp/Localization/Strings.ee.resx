@@ -11636,13 +11636,13 @@ ARK awɔ mod sia ƒe kɔpi tso {2} dzi ne èdze server la gɔme. Synix medzra ag
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Alɔ̃ɖegbalẽviwo kple ŋgɔyiyiwo</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Rcon.password le Java me; Bedrock meɖo Java RCON ƒe nuwuwuƒe aɖeke o. UTF-8 ɖoɖowɔɖi ƒe kpeɖeŋutɔa mefia be RCON asitsala ɖe sia ɖe ƒe nɔnɔmewo wɔa dɔ o. Dze agbagba nàkpɔ nu si tututu server kple asitsala la nye la ɖa.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Lé nuŋɔŋlɔdzesi ɖe sia ɖe kple filelist.xml siaa ɖe asi eye nàna nuŋɔŋlɔdzesiwo nanɔ nuŋɔŋlɔdzesi ƒe ɖoɖowɔɖia me. Nuxlɔ̃ame siwo woɖe ɖe go le mɔfiafia ƒe dzesiwo dzi la ƒe kpukpuiwo; Lé ŋku ɖe mɔ siwo dzi míeyina fifia ŋu.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Zã mɔfiame sia nàtsɔ atu wò asitsala gbãtɔ. Synix wɔa edzi le kɔmpiuta sia dzi, eya ta dzudzɔ kɔmpiuta la zazã ne amewo le fefe wɔm. Mehiã be nàŋlɔ dɔdeasi aɖe be nàtsɔ adze egɔme o.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Zã mɔfiame sia nàtsɔ atu wò asitsala gbãtɔ. Synix wɔa edzi le kɔmpiuta sia dzi, eya ta dzudzɔ kɔmpiuta la zazã ne amewo le fefe wɔm. Mehiã be nàŋlɔ dɔdeasi aɖe be nàtsɔ adze egɔme o.
 
-1. Ʋu Synix eye nàna SteamCMD ƒe tetekpɔ si ku ɖe eŋu la nawu enu.
-2. Tia Add Server, eye nàtu asitsala yeye. Ne dɔwɔlawo ƒe nyatakakadzraɖoƒea li xoxo la, ke tia Dɔwɔla Si Li La ƒe Ŋgɔdonya.
-3. Le Habɔbɔa dzi la, ŋlɔ server ŋkɔ tɔxɛ aɖe ɖe eme eye nàtia fefe la. Tia agbalẽa, game ƒe tata, alo afi si woafɔ ɖe eme ne nɔnɔme siawo dze le afi ma.
+1. Synix → Asitsala Ƒe Dɔdzraɖonu → Minecraft    •    Nu bubuwo — Ʋu Synix eye nàna SteamCMD ƒe tetekpɔ si ku ɖe eŋu la nawu enu.
+2. Minecraft → New server / Import server    •    Nu bubuwo — Tia Add Server, eye nàtu asitsala yeye. Ne dɔwɔlawo ƒe nyatakakadzraɖoƒea li xoxo la, ke tia Dɔwɔla Si Li La ƒe Ŋgɔdonya.
+3. Minecraft → Server &amp; version (Asitsala ƒe ŋkɔ, Ɖoe aɖaka ɖo)    •    Nu bubuwo — Le Habɔbɔa dzi la, ŋlɔ server ŋkɔ tɔxɛ aɖe ɖe eme eye nàtia fefe la. Tia agbalẽa, game ƒe tata, alo afi si woafɔ ɖe eme ne nɔnɔme siawo dze le afi ma.
 4. Mègaɖe asi le dzidzenuwo ŋu o, negbe ɖe nèhiã nane bubu hafi. Kpɔ ɖoɖowɔgbalẽvi siwo ŋu wowɔ ɖo la ƒe axawo me kpɔ eye nàkpɔ nyatakaka si tututu wòhiã be nàɖo la le ete.
-5. Tia Save Server. Esia kpena ɖe aɖaka aɖe ŋu le asitelefon dzi; esia mefia be game la wu ɖoɖowɔwɔ nu o.
+5. Minecraft → Review → Install server    •    Nu bubuwo — Tia Save Server. Esia kpena ɖe aɖaka aɖe ŋu le asitelefon dzi; esia mefia be game la wu ɖoɖowɔwɔ nu o.
 6. Tia ŋkɔ ma eye nàtia Start. Ðe mɔ nàɖe asi le download kple dzadzraɖo gbãtɔ ŋu be wòawu enu, ne èwɔ ɖe mɔfiame siwo katã Synix na wò la dzi.
 7. Wɔ ɖoɖowɔɖi ɖe sia ɖe si game la ɖuna, abe nuwɔwɔ aduadu, nyatakakadzraɖoɖonya alo session wɔwɔ le eƒe game-server dzikpɔla me ene.
 8. Wɔ ɖeka tso kɔmpiuta sia alo mɔ̃ bubu aɖe si le wò aƒe me la dzi. Ne esia va wɔ dɔ la, wɔe hafi nàtsɔ nuŋɔŋlɔawo akpe ɖe wo ŋu alo awɔ tɔtrɔ gãwo.
@@ -11859,19 +11859,19 @@ Ne ètsyɔ nyatakakawo alo nuŋɔŋlɔdzesiwo dzi kpɔlawo ƒe aɖabaƒoƒo la, 
 2. Wɔ asitelefonŋusẽfianu ƒe ɖoɖowɔɖi ŋɔŋlɔa dzi be nàɖe anyigbatatawo, dzesiwo kple nyagbɔgblɔwo me.
 
 3. Dɔwɔgbalẽvi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Tia Minecraft ƒe tata hafi nàtia mod alo nu siwo nèɖo be wòade ha kplii la. Java kple Bedrock nye server ƒomevi vovovoawo; Bedrock menye Java agbaɖodzinu o.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Asitsala Ƒe Dɔdzraɖonu → Minecraft → Import server → Asitsala Ƒe Akpaɖodzinu (Java → Start.bat, Bedrock → bedrock_server.exe). Tia Minecraft ƒe tata hafi nàtia mod alo nu siwo nèɖo be wòade ha kplii la. Java kple Bedrock nye server ƒomevi vovovoawo; Bedrock menye Java agbaɖodzinu o.
 
 Ɖoe Ɖe Amewo Ɖoe Ɖe Amewo
-1. Wɔ Minecraft ƒe nuŋlɔɖia eye nàtia Java alo Bedrock.
-2. Le Java gome la, tia Minecraft ƒe version, loader, kple loader ƒe version si sɔ si ame siwo tia la tsɔna.
-3. Kpɔ xexe si me wowɔa fefe le, afi si wowɔa fefe le, afi si womekpɔa dzidzɔ le o, ŋkuɖodzia, ʋudzeƒewo, kple dedienɔnɔ ƒe mɔ̃ siwo dzi woate ŋu ato.
-4. Ɖoe Ɖe Amewo Ɖoe Ɖe Amewo Synix Dzi
-5. Xlẽ nu tso ɖoɖo aɖe si nèwɔ la ŋu alo nàdze egɔme kaba hafi nàlɔ̃ xɔe.
-6. Kpɔ mɔ be xexea nawu enu atsɔe, eye nàva wɔ ɖeka kple nufiala ƒe tata si sɔ kple esi.
+1. New server → Java / Bedrock
+2. Server &amp; version → Asitsala ƒe ŋkɔ, Ɖoe aɖaka ɖo. Le Java gome la, tia Minecraft ƒe version, loader, kple loader ƒe version si sɔ si ame siwo tia la tsɔna.
+3. World &amp; network → Anyigba ƒe anyigbatata, Xexeame ƒe nukuwo, Fefefefefe, Max Sɔhɛwo, Ʋudzeƒewo (Java → Server RAM (GB), Query, RCON)
+4. Nu Siwo Wòhiã — Automation (Akɔntaɖodzinuwo, Gbugbɔe) · Discord
+5. Review → Install server. Xlẽ nu tso ɖoɖo aɖe si nèwɔ la ŋu alo nàdze egɔme kaba hafi nàlɔ̃ xɔe.
+6. Dze egɔme. Kpɔ mɔ be xexea nawu enu atsɔe, eye nàva wɔ ɖeka kple nufiala ƒe tata si sɔ kple esi.
 7. Na dɔwɔɖui ƒe nɔnɔmewo nanɔ te ɖe edzi hafi nàte ŋu atsɔ nu yeyewo akpe ɖe eŋu.
 
 JAVA Kple BEDROCK
-Java ƒe tiatiawo dometɔ aɖewoe nye Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, kple Purpur afisi wowɔna ɖo. Zã nuŋɔŋlɔa eye nàtu nuŋɔŋlɔlawo; Paper kple Purpur zãa pluginwo, eye Fabric / Quilt, Forge, kple NeoForge zãa woƒe mod siwo sɔ. Synix ƒoa ɣeyiɣi si wòtia la ɖi tso eƒe asitsala la gbɔ.
+Java → Server &amp; version → Fefe ƒe tata + Nuƒola. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Tɔɖodzinuwo. Lé ŋku ɖe JAR metadatawo kple nu siwo le wo ŋu la ŋu, léa asi ɖe kpeɖodzinuwo ŋu, alo léa ŋku ɖe kɔmpiuta dzi dɔwɔlawo ƒe nuŋɔŋlɔgbalẽ bliboa ŋu. Zã game ƒe nuŋɔŋlɔ si tututu wowɔ la kple loader-nuŋɔŋlɔa. Dzɔdzɔmeŋutinunyalawo ƒe aɖaŋuɖoɖowoe nye be woalé ŋku ɖe nu siwo wowɔna ŋu, eye womekpɔa kpeɖodzi aɖeke be mɔ̃a le dedie alo be mod ɖesiaɖe awɔ dɔ o.
 
 Bedrock zãa agbalẽ si nye Bedrock Dedicated Server ƒe ɖoɖo si dze le dukɔa me eye medzɔa Java o.
 
@@ -11881,14 +11881,14 @@ Tia nu si nèdi be yeatsɔ atsɔe. Wɔ ɖeka kple Minecraft-gɔmeɖeɖea, loader
 Fabric / Quilt, Forge, NeoForge, kple plugin-server ƒe ɖoɖowo menyo o. Ne èwɔ mod alo plugin gadzraɖoƒe la, màte ŋu aɖo loader alo asitsala ƒe ɖoɖowɔɖi si nèdi o. Browse Catalog menye modpack alo dependence installation automatike o.
 
 NU SI WÒWƆ
-Ðoɖo kpɔa server.properties kple tatawo ƒe ɖoɖowo dzi. Java hã wɔa dɔ le Spectator mode me. Mɔ̃ɖaŋununya ƒe dzidzenuwo kple mɔfiamewo anɔ abe ale si Minecraft le mɔ kpɔm na ene.
+Asitsala ƒe ɖoɖowɔwɔ → Agbalẽ si wota (Java / Bedrock). Java hã wɔa dɔ le Spectator mode me. Mɔ̃ɖaŋununya ƒe dzidzenuwo kple mɔfiamewo anɔ abe ale si Minecraft le mɔ kpɔm na ene.
 
-Le Server Options dzi la, ʋu Minecraft Dziɖuƒegã. Eƒe axa si nye Ðoɖowo yɔa server la ƒe ɖoɖowɔɖodɔ siwo woate ŋu atrɔ asi le wo ŋu. Ɖoe Ɖe Amewo Ɖoe Ɖe Amewo Editing File naa nuŋlɔɖi dzrana; Structured Editor naa nuŋɔŋlɔla si nya nu tso nuŋɔŋlɔdzesi ŋu. Woɖua tɔtrɔawo ɖe asi esime wolé server la ɖe asi. Wonya server.properties ƒe dzidzenu siwo nye ʋɔtruwo, ɖola ƒe seɖoƒe, xexea, nuku, mɔ, kple seɖegbe-mɔ̃a ƒe ɖoɖoawo hã ɖe Synix ƒe nuŋlɔɖi si woɖe la dzi. Ŋkɔ si woɖe ɖe gbeƒãe/MOTD la ma ɖe vovo tso ŋkɔ si woɖe ɖe eme le nutoa me gbɔ o. Mod siwo womenya o ƒe ɖoɖowo nɔa wo ŋutɔ ƒe nuŋlɔɖiwo me.
+Miɖe asi le eŋu. → Ðoɖowo kple nuŋlɔɖiwo → Trɔ asi le nuŋlɔɖi si nètia ŋu / Nuŋɔŋlɔla si ŋu ɖoɖo le. Trɔ server.properties kple mod/plugin ɖoɖowɔɖodogbalẽviwo. Akɔsɔ siwo wozãna le Synix wozɔna ɖe edzi ne server.properties Wotsɔe ɖe agbe. Ŋkɔ si woɖe ɖe gbeƒãe / MOTD la le vovo tso ŋkɔ si woɖe ɖe nyatakaka sia me la gbɔ. Ne èɖe asi le nuŋɔŋlɔawo ŋu la, àte ŋu atrɔ asi le wo ŋu.
 
 Synix xlẽa ɖoɖowɔɖi siawo ake hafi wòdzra nuŋlɔɖia ɖo alo dze egɔme, eye ne wozãa Agbenyuinɔnɔ esime wolé wo ɖe asi. Ne nuŋɔŋlɔ aɖe mele eme o alo mewɔ ɖeka kple nuŋɔŋlɔ bubu o la, àɖɔ kuxi si woyɔ la ɖo tsɔ wu be nàɖo server la gɔme enuenu. Nyatiŋɔŋlɔla gbe be yeagbugbɔ nuŋlɔɖi si trɔ tso esime woʋu la ŋlɔ o; nàgbugbɔe aʋu be wòaxe nu yeyewo.
 
 NU SIWO WÒTSƆ NA SERVERWO
-Wɔ asitelefon ƒe kɔpiŋɔŋlɔgbalẽ bliboa hafi nàtrɔ asi le version alo loaderwo ŋu. Tia ɣeyiɣi yeye si nàzã le Setup me, lé ŋku ɖe nuŋlɔɖi si nèxlẽ la ŋu, eye nàtia Apply Runtime le Minecraft Control Center me. Synix dzraa ɣeyiɣi si dzi woazã dɔa ɖo la ɖo ɖe vovo, léa server.properties kple xexea ƒe gadzraɖoƒewo me ɖe asi, eye wòŋlɔa ɣeyiɣi si dzi woazã dɔa ɖo teƒea ƒe nuŋlɔɖiwo. Mekpɔa mɔ na asitsala la be wòaʋu enumake o. Woxe mɔ na gɔmedzedze esime woŋlɔ ɣeyiɣi si dzi woazã dɔa ɖo kple nuŋububu si wotia la mewɔ ɖeka o.
+Wɔ asitelefon ƒe kɔpiŋɔŋlɔgbalẽ bliboa hafi nàtrɔ asi le version alo loaderwo ŋu. Asitsala ƒe ɖoɖowɔwɔ → Server &amp; version → Save changes → Ŋkuɖodzia → Install / update. Synix dzraa ɣeyiɣi si dzi woazã dɔa ɖo la ɖo ɖe vovo, léa server.properties kple xexea ƒe gadzraɖoƒewo me ɖe asi, eye wòŋlɔa ɣeyiɣi si dzi woazã dɔa ɖo teƒea ƒe nuŋlɔɖiwo. Mekpɔa mɔ na asitsala la be wòaʋu enumake o. Woxe mɔ na gɔmedzedze esime woŋlɔ ɣeyiɣi si dzi woazã dɔa ɖo kple nuŋububu si wotia la mewɔ ɖeka o.
 
 Ne woɖe asi le nyatakakadzraɖoƒea ŋu la, meɖea tɔtrɔ siwo wowɔna le xexea me o. Mègaxɔe se gbeɖe be xexe si wotu kple Minecraft yeyea alo mod bubuwo ate ŋu anɔ agbe dedie le ɣeyiɣi xoxo aɖe me o; Ke boŋ nàkpɔ kpeɖeŋutɔ siwo katã sɔ la.
 
@@ -12106,10 +12106,10 @@ Ne kuxi la gakpɔtɔ le edzi yim la, ŋlɔ afɔɖeɖe si nèwɔ, vodada si nèw�
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Asitsala si tsɔ ɖe adzɔgbe la wɔa GameUserSettings.ini. Synix léa nyatakaka si wodzra ɖo la ɖe asi eye wòdrɔ̃a nyatakakadzraɖoɖoawo to ɖoɖowɔwɔ ƒe tiatiawo dzi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ehiã be Metamod:Source kple SourceMod ƒe asitɔtrɔ si sɔ na asitsala sia ƒe asitɔtrɔ. .smx plugin siwo woƒo nu tsoe la wɔa dɔ le fortressforever/addons/source mod/plugins me; Biblia gɔmeɖeɖe siwo kpe ɖe wo ŋu, gamedatawo kple nuŋɔŋlɔdzesi siwo kpe ɖe wo ŋu la léa woƒe agbalẽwo ɖe asi.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Asitelefon Sɔsrɔ̃ Kple Ʋɔnudrɔ̃lawo Ƒe Xexlẽ</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>ATSƆ AÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐE
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>ATSƆ AÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐEÐE
 1. Wòle be nàwɔ akpa gãtɔ si le sesĩe eye nàɖe sesĩe. Woazã Synix kple normal Windows permissions.
-2. Dzra ɖo eye nàtsɔ nubabla la ƒe Minecraft version, loader, kple loader build gbãtɔa ade dɔwɔwɔ me.
-3. Mods &amp; Plugins → Ŋgɔdonya / Ŋgɔdonya Takpekpe  ·  JAR / ZIP / MRPACK
+2. Dzra ɖo eye nàtsɔ nubabla la ƒe Minecraft version, loader, kple loader build gbãtɔa ade dɔwɔwɔ me. Asitsala ƒe ɖoɖowɔwɔ → Server &amp; version → Save changes → Ŋkuɖodzia → Install / update
+3. Minecraft Dziɖuƒe → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ŋutitotoŋkekenyui server mods adze ƒã ne menye Include optional server mods ye woɖo. Modrinth enɔme siwo nye klienti-tɔxɛwo kple klienti ƒe nuɖusiwo megblẽa wo ɖi o.
 5. Xɔsenu ƒe nuwuwu, metadata ƒe kɔpiwɔwɔ, nu siwo doa goe, kple ɖesiaɖe si woatsɔ aɖo, agblẽ, alo agblẽ nu le la kpɔ. Ŋutitotoŋkekenyui.
 6. Woaɖe mɔ manɔmee le esi woɖoe ɖo megbe, xlẽ konsole la, eye nàte ŋu asrɔ̃ nu tso nu si dzea agbagba be yeawɔ la ŋu.
@@ -12572,14 +12572,14 @@ Ne èdi be yeakpɔ nu siwo le Internet dzi la, àte ŋu akpɔ nyatakakadzraɖoƒ
 Ne èdi be yeakpɔ ame aɖe ƒe ID si le mɔ̃ɖaŋunu dzikpɔlawo gbɔ la, Trɔ Kpɔla la ɖea dzesi ma ɖa le Synix ƒe ɖoɖowɔɖi si dzi woxɔa asi ɖo me; menye afi aɖe si wotrɔ asi le nu siwo wowɔna la ŋu o. Synix ŋlɔa tɔtrɔ siwo wowɔna, ke menye nuŋɔŋlɔgbalẽ ɖe sia ɖe o. Wɔ mɔɖemɔ̃a ƒe nuŋɔŋlɔdzesi siwo le nuƒola bliboa si la dzi: Ne èɖe mod aɖe ɖa la, ate ŋu ana womate ŋu atsɔe ade xexeame o alo woaɖe mod ƒe nuŋɔŋlɔdzesiwo ɖa.
 
 Ne aɖabaƒoƒo aɖeke mele eme o la, efia be numekugbalẽvi aɖeke meli si sɔ kple ɖoɖowɔƒe si nètia kple nu siwo nèdi be nàkpɔ o. Ʋu Ʋuʋua ɖa eye nàdzro nu siwo le nuŋɔŋlɔgbalẽa me, nuŋɔŋlɔgbalẽa, kple nuŋɔŋlɔgbalẽa me la me hafi nàxɔe se be woɖe nyatakaka siwo katã le nuŋɔŋlɔgbalẽa dzi kpɔ.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Ʋu Add Server → Game Support Catalog be nàkpɔ nu si Synix nya tso game aɖe ŋu hafi nàŋlɔe. Wotsɔa gɔmesese siwo le wò dɔwɔnu si nèɖo la zãna le nuŋɔŋlɔgbalẽa me.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Ʋu Add Server → Game Support Catalog be nàkpɔ nu si Synix nya tso game aɖe ŋu hafi nàŋlɔe. Wotsɔa gɔmesese siwo le wò dɔwɔnu si nèɖo la zãna le nuŋɔŋlɔgbalẽa me.
 
 1. Di game ƒe ŋkɔ.
 2. Zã ɖoɖowɔɖi, ɖela-nyatakaka, asitelefon, ɖekawɔwɔ, alo kpeɖodzia ƒe amadedewo nàɖe asi le nuŋlɔɖia ŋu.
 3. Tia fefe la eye nàʋu eƒe numeɖeɖewo, alo nàtiae zi eve.
 4. Xlẽ ɖoɖowɔɖia, asitsala ƒe ɖoɖowɔɖia, nudidi gbãtɔ, kple nyatakaka siwo ku ɖe eŋu.
 
-Ne womekpɔa gamea o la, miɖe asi le afi si míedzra ɖo la ŋu. Minecraft ƒe tiatia siwo nye Java kple Bedrock nye ɖoɖowɔɖi ƒe dɔwɔnawo ƒe akpa aɖe ke menye mod sistim eve siwo woate ŋu atrɔ asi le wo nɔewo ŋu o.
+Filtr siwo me kɔ    •    Java / Bedrock → Asitsala Ƒe Dɔdzraɖonu → Minecraft
 
 Xlẽ ŊUTINYAWO KPƆ
 Ŋutinya aɖe ate ŋu ana ɖoɖowɔɖi si woate ŋu awɔ, mɔfiafia ƒe ɖoɖowɔɖi, ɖoɖowɔɖi siwo woawɔ be woadze egɔme, alo kpekpeɖeŋu ʋɛ aɖewo koe woate ŋu ana. Aʋawɔnu aɖe si woate ŋu atsɔ awɔ dɔ alo Steam AppID si woyɔ la gblɔ ale si ɖoɖowɔɖia wɔa dɔe; meɖea asi le game ɖe sia ɖe si woɖe ɖe go ŋu o.
@@ -13011,17 +13011,17 @@ Lé backup gbãtɔa me ɖe asi va se ɖe esime nèdzro server si nèɖo la kple 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Nɔnɔmetatawo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods/UserCode ƒe akpa si dzi wotrɔ asi le la dze le Mods/UserCode me. Miwɔ ɖeka kple Eco ƒe API version la eye mialé mia tɔ siwo hiã la ɖe asi.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Subɔsubɔdɔ aɖe le edzi yim fifia</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Ne èdi be yeagbugbɔ aɖaba aƒu nu si nèɖo la dzi la, àte ŋu akpɔe ɖa. Menye gbugbɔɖoɖoae wònye o eye wòto vovo tso Synix tsɔtsrɔ̃gbalẽvi blibo aɖe tsɔtsɔ vɛ ŋu.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Ne èdi be yeagbugbɔ aɖaba aƒu nu si nèɖo la dzi la, àte ŋu akpɔe ɖa. Menye gbugbɔɖoɖoae wònye o eye wòto vovo tso Synix tsɔtsrɔ̃gbalẽvi blibo aɖe tsɔtsɔ vɛ ŋu.
 
 Hafi Nàtsɔ Nu Siwo Wònye La Akɔ
 Tsɔ kpe ɖe esia ŋu la, àte ŋu adzra nu siwo katã le ɖoɖowɔɖi ƒe gadzraɖoƒe la ɖo. Tsri asitsala la eye nàtsri asitsala alo ɖoɖowɔɖola bubu si ate ŋu adze egɔme esime Synix le edzi yim.
 
 ŊLƆ NU SI WÒTƆ
-1. Tia Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Nu bubuwo — Tia Add Server → Import Existing Server.
 2. Tia server ƒe ɖoɖowɔɖodɔ ŋutɔŋutɔ, ke menye mɔ kpui aɖe, ZIP nyatakakadzraɖoƒe, alo game-client aɖaka o.
 3. Na Synix nadzro eme, eye nàɖo game si ŋu woke ɖo la, edition, executable, kple ɖoɖowo dzi.
 4. De ŋkɔ tɔxɛ aɖe ɖe nuŋlɔɖia me eye nàŋlɔ ga siwo katã mesɔ o la ɖe eme.
-5. Wɔ ɖoɖo ɖe nuwo ŋu, eye nàgbugbɔ ŋku ɖe woƒe mɔwo kple ʋɔtruwo ŋu.
+5. Minecraft → Asitsala ƒe ɖoɖowɔwɔ → World &amp; network (Ʋudzeƒewo)    •    Nu bubuwo — Wɔ ɖoɖo ɖe nuwo ŋu, eye nàgbugbɔ ŋku ɖe woƒe mɔwo kple ʋɔtruwo ŋu.
 6. Wɔ Dzadzraɖoɖonu, eye nàdze dɔ gɔme zi ɖeka. Kpɔe ɖa be xexe si nèdi be yeaɖo kple ɖoɖo si nèdi be yeɖo la le eme vavã.
 
 NU SIWO DZƆ AƑE
@@ -13732,7 +13732,7 @@ Satisfactory's live API options pertain to its Control Center and are separate f
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Zã CurseForge ƒe dɔwɔɖui ŋuti dzesi siwo wode se na wò la kple fefe si nye -mods ƒe nyawo. Ele be WindowsServer ƒe nu siwo wodzra ɖo la nawɔ ɖeka kple dɔnɔa ƒe ŋkɔ; Ne èɖe .uplugin gadzraɖoƒe ɖeka ko la, màte ŋu adze mɔ̃ bubu si dɔnɔa kpɔa dzii o.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ne ètrɔ asi le ɖoɖowɔɖia ƒe afɔɖeɖe siwo hiã ŋu vɔ ko hafi nàyi edzi.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>DZƆ</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Tia Ðoɖo na asitsala si li xoxo la, alo zã ɖoɖowɔɖodzia ne èle ɖeka wɔm. Ŋutilã siwo ku ɖe wò fefe ŋu koe nàtrɔ.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Asitsala ƒe ɖoɖowɔwɔ    •    Nu bubuwo — Tia Ðoɖo na asitsala si li xoxo la, alo zã ɖoɖowɔɖodzia ne èle ɖeka wɔm. Ŋutilã siwo ku ɖe wò fefe ŋu koe nàtrɔ.
 
 NU SIWO DZI WOTE AƑEÐO ENYE NU SIWO WÒTE AƑE
 Nufialawo ƒe ɖoɖowɔɖi si dzi wodea ŋugble le la nɔa te ɖe ɖoɖowɔɖi siwo wowɔna zi geɖe kple aʋawɔnu si dzi wodea ŋugble le ŋu. Nuteƒewɔwɔ ƒe mɔ̃a ɖe mɔ̃ɖaŋununya bubuwo fia, siwo dometɔ aɖewoe nye RCON si kpe ɖe wo ŋu kple mɔ siwo dzi woate ŋu ato adzɔe. Ne ètrɔ asi le nɔnɔmewo ŋu la, màte ŋu aɖe ga si nèdzra ɖo ɖa o. Discord ŋɔŋlɔdzesiwo le mɔ eveawo siaa nu.

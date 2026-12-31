@@ -11631,13 +11631,13 @@ ARK will download this mod from {2} when you start the server. Synix does not co
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads and Progress</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java has rcon.password; Bedrock has no built-in Java RCON endpoint. UTF-8 configuration support does not establish the character handling of every RCON client. Verify the exact server and client together.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Keep each content package and filelist.xml together and enable packages in the server&apos;s configuration. The published guide flags version-dependent details; verify current paths.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Use this guide to create your first server. Synix runs it on this PC, so leave the PC on while people are playing. You do not need to write a launch command for a normal supported setup.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Use this guide to create your first server. Synix runs it on this PC, so leave the PC on while people are playing. You do not need to write a launch command for a normal supported setup.
 
-1. Open Synix and let the SteamCMD dependency check finish.
-2. Choose Add Server, then create a new server. If the server files already exist, choose Import Existing Server instead.
-3. On General, enter a unique server name and select the game. Choose the edition, game version, or loader if those choices appear.
+1. Open Synix. Games that use SteamCMD need the SteamCMD check to finish. Minecraft can be set up independently.
+2. For Minecraft, open Minecraft on the dashboard and choose New server or Import server. For other games, use Add Server to create or import a server.
+3. In Minecraft, choose your server software, then use Server &amp; version to name your server and choose a folder. For other games, use General to pick the game and enter a name.
 4. Keep the suggested values unless you need something different. Review the enabled setup pages and resolve the exact required-setting message at the bottom.
-5. Choose Save Server. This adds an entry to the dashboard; it does not mean the game has finished installing.
+5. Review your settings. For Minecraft, choose Install server and wait for setup to finish. For other games, choose Save Server. Saving adds a dashboard entry but does not mean the game has finished installing.
 6. Select that entry and choose Start. Allow the download and first-start preparation to finish, following any prompts Synix shows.
 7. Complete any setup owned by the game, such as an agreement, account sign-in, or creating a session in its in-game server manager.
 8. Join from this PC or another device on your home network. Once that works, create a backup before adding mods or making major changes.
@@ -11854,19 +11854,19 @@ Closing a details or resource-monitor window does not stop the game. Use the das
 2. Edit the server settings script to define map selection lists, tickers, and passwords.
 
 3. Official Documentation: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Choose the Minecraft edition before choosing mods or connection settings. Java and Bedrock are separate server types; Bedrock is not a Java loader.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Click Minecraft beside Add Server on the dashboard. Minecraft Control Center lists your Minecraft servers. To add an existing server, choose Import server and select the folder containing Start.bat for Java or bedrock_server.exe for Bedrock.
 
 SET UP THE SERVER
-1. Create a Minecraft entry and select Java or Bedrock.
-2. For Java, choose the Minecraft version, loader, and compatible loader version offered by the selectors.
-3. Review the world, native game mode, player limit, memory, ports, and enabled security fields.
-4. Save and Start through Synix.
-5. Read any agreement or first-start prompt before accepting it.
-6. Wait for the world to finish loading, then join with the matching client edition and version.
+1. Choose New server. The software picker opens automatically for your first server.
+2. Pick Bedrock or a Java server type. In Server &amp; version, enter a name and use the default folder or browse to an empty one. For Java, check the Minecraft version and compatible server build.
+3. In World &amp; network, review the world, seed, game mode, player limit and ports. Java also offers a memory limit, query and RCON.
+4. Optionally use Automation for backups, updates and restarts. Set up notifications in Discord.
+5. Choose Review. Check the settings, then click Install server. Progress appears in this window. Minecraft downloads run independently of SteamCMD.
+6. After installation, choose Start and review any prompts. Wait for the world to finish loading before joining with the matching client.
 7. Back up the working world before adding mods.
 
 JAVA AND BEDROCK
-Java choices include Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, and Purpur. Choose Game Version under Server identity. Under Minecraft Runtime, choose the loader and a compatible build. For NeoForge, open Game Version to see which releases offer stable builds. Install the server before adding mods in Minecraft Control Center. Paper and Purpur use plugins.
+Java choices include Vanilla, Fabric, Quilt, Forge, NeoForge, Paper, Purpur and Folia. On Server &amp; version, select the Minecraft version and the matching loader or server build. The NeoForge version list shows stable and beta availability. Install the server before adding mods in Minecraft Control Center. Paper, Purpur and Folia use plugins. Check that each plugin supports your chosen server software.
 
 Bedrock uses the official Bedrock Dedicated Server package and does not use Java.
 
@@ -11876,14 +11876,14 @@ Choose the loader required by your mods. Match the Minecraft version, loader, de
 Choose server mods built for your loader and Minecraft release. Some Fabric mods can run on Quilt. Check the author&apos;s instructions, especially for older versions. Synix inspects the metadata before installation.
 
 CONFIGURATION
-Configure manages server.properties and edition-specific settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
+Server setup manages the edition and server settings. Java also offers Spectator mode. Technical values and commands keep the form Minecraft expects.
 
-From Server Options, open Minecraft Control Center. Its Settings page lists the server&apos;s editable configuration files. Edit File provides text editing; Structured Editor provides the existing format-aware editor. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix&apos;s saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
+Open Settings &amp; files in Minecraft Control Center. Choose Edit selected file for text editing or Structured editor to edit individual settings. Both save changes while the server is stopped. Known server.properties values such as ports, player limit, world, seed, mode, and command-channel settings also update Synix&apos;s saved entry. The advertised name/MOTD is separate from the local entry name. Unknown mod settings stay in their own files.
 
 Synix re-reads these settings before editing the entry or starting it, and when Refresh is used while stopped. If an external edit is invalid or conflicts with another entry, correct the named problem instead of repeatedly starting the server. An editor refuses to overwrite a file changed since it was opened; reopen it to load the new contents.
 
 CHANGING THE SERVER RUNTIME
-Keep a full server backup before changing versions or loaders. Choose the new runtime in Setup, save the reviewed entry, then select Apply Runtime in Minecraft Control Center. Synix prepares the official runtime separately, preserves server.properties and world folders, and records the replaced runtime files. It does not automatically start the server. Start is blocked while a recorded runtime and the selected profile disagree.
+Keep a full server backup before changing versions or loaders. Choose the new runtime in Server setup, save the reviewed entry, then select Install / update on Overview. Synix prepares the official runtime separately, preserves server.properties and world folders, and records the replaced runtime files. It does not automatically start the server. Start is blocked while a recorded runtime and the selected profile disagree.
 
 A file rollback does not undo world changes made after the server starts. Never assume a world opened with newer Minecraft or different mods can safely be loaded by an older runtime; recover the matching full backup instead.
 
@@ -12101,10 +12101,10 @@ If the problem persists, record the action, exact error, and a short redacted lo
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>The dedicated server creates GameUserSettings.ini. Synix preserves that generated file and manages the server settings supplied through launch options.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Requires a compatible Metamod:Source and SourceMod build for this server version. Compiled .smx plugins go in fortressforever/addons/sourcemod/plugins; accompanying translations, gamedata and extensions retain their documented folders.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Connection Tests and Player Counts</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL OR UPDATE A SERVER MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALL OR UPDATE A SERVER MODPACK
 1. Make a full-server backup and stop the server. Use Synix with normal Windows permissions.
-2. Match Game Version under Server identity and the loader settings under Minecraft Runtime to the pack. If you change versions, back up your worlds, save and choose Apply selected runtime in Minecraft Control Center.
-3. In Minecraft Control Center → Mods &amp; Plugins, choose Install mods / pack or drop files onto the list. Select one or more JARs, one ZIP of mods, a complete server ZIP, or a Modrinth .mrpack.
+2. Open Server setup → Server &amp; version. Match the Minecraft release, server software and build to the pack. If you change versions, back up your worlds, save and choose Install / update on Overview.
+3. In Minecraft Control Center, click Add content. Choose a category, then click Choose files or drop files onto the list. Select one or more JARs, one ZIP of mods, a complete server ZIP, or a Modrinth .mrpack.
 4. Optional server mods are skipped unless Include optional server mods is selected. Client-only Modrinth entries and client overrides are not imported.
 5. Review the scan result, metadata checks, skipped content, and every file to be added, replaced, or removed. Confirm only if the source and changes are appropriate.
 6. Start manually after installation, read the console, and test a matching client connection.
@@ -12567,14 +12567,14 @@ Stop the server before Roll Back Import. This reverses the entire selected impor
 For a provider-managed ID, Remove Selected removes that ID from Synix&apos;s supported configuration; it is not a local package rollback. Synix records changes it performs, not every manual edit. Keep independent full-server backups: removing a mod can make a world unloadable or remove mod-owned content.
 
 An empty table means no supported add-ons match the selected install area and search. Clear Search and check the profile, folder, and framework before assuming all files on disk were searched.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Open Add Server → Game Support Catalog to check what Synix knows about a game before creating an entry. The catalog uses the definitions included with your installed application.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Open Add Server → Game Support Catalog to check what Synix knows about a game before creating an entry. The catalog uses the definitions included with your installed application.
 
 1. Search for the game name.
 2. Use the configuration, player-data, crossplay, compatibility, or verification filters to narrow the list.
 3. Select the game and open its details, or double-click its row.
 4. Read the supported setup, server-program, prerequisite, and verification information.
 
-Clear the filters if the game is unexpectedly absent. Minecraft&apos;s Java and Bedrock choices are part of its setup workflow rather than two interchangeable mod systems.
+Clear the filters if the game is unexpectedly absent. To install Minecraft Java or Bedrock, open Minecraft beside Add Server on the dashboard.
 
 READ CAPABILITIES CAREFULLY
 A profile can offer managed configuration, guided setup, launch settings, or limited/basic support. A listed executable or Steam AppID describes how installation works; it does not certify every game release.
@@ -13006,17 +13006,17 @@ Keep the original backup until you have tested the restored server and a client 
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarios</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Compatible compiled mods go in Mods/UserCode. Match Eco&apos;s API version and preserve required accompanying assets.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>A server operation is currently in progress</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server registers a supported installation that is already on disk. It is not a reinstall and is different from importing a complete Synix transfer package.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server registers a supported installation that is already on disk. It is not a reinstall and is different from importing a complete Synix transfer package.
 
 BEFORE YOU IMPORT
 Make a separate backup, including any saves outside the installation folder. Stop the server and disable another manager or scheduler that could start it while Synix is managing it.
 
 REGISTER THE INSTALLATION
-1. Choose Add Server → Import Existing Server.
+1. For Minecraft, choose Minecraft → Import server on the dashboard. For other games, choose Add Server → Import Existing Server.
 2. Select the actual server installation folder, not a shortcut, ZIP file, or game-client folder.
 3. Let Synix inspect it, then confirm the detected game, edition, executable, and settings.
 4. Give the entry a unique name and complete any missing values.
-5. Finish the import, open Configure, and review its paths and ports.
+5. Finish the import and check the paths and ports in Minecraft → Server setup or in Configure for other games.
 6. Run Readiness, then perform one controlled start. Check that the intended world and configuration were loaded.
 
 WHAT IMPORT CHANGES
@@ -13727,7 +13727,7 @@ Satisfactory&apos;s live API options belong in its Control Center and are separa
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Use ordered CurseForge project IDs with the game&apos;s -mods argument. Cooked WindowsServer packages and provider identity must match; copying a .uplugin folder alone does not register a provider-managed mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continue only after you have reviewed the required setup steps.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>READY</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Choose Configure for an existing server, or use the setup window while creating one. Change only the fields that apply to your game.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>For an existing Minecraft server, open Minecraft on the dashboard, select the server and click Server setup. For other games, select the server and click Configure.
 
 BEGINNER AND ADVANCED MODES
 Beginner mode emphasizes common settings and the recommended launch command. Advanced mode reveals additional technical controls, including supported RCON and raw launch options. Switching modes does not erase saved values. Discord notifications are available in either mode.

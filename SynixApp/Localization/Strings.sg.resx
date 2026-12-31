@@ -11636,13 +11636,13 @@ ARK ayeke téléchargé mod so na ndo ti {2} tongana mo to nda ti serveur ni. Sy
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Aye so a téléchargé ni nga na guengo na li ni</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ayeke na rcon.password; Bedrock a leke ni na yâ ni pëpe Java RCON nda ti tënë ni. Mungo maboko na configuration ti UTF-8 afa pëpe lege ti sarango kua na agere-mbeti ti client oko oko ti RCON. Gi ti hinga mbilimbili ndo so serveur ni ayeke dä nga na ndo ti client ni.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Ngbâ ti sara kua na aye so ayeke na yâ ni nga na filelist.xml oko oko nga zia lege na aye so ayeke na yâ ni na yâ ti configuration ti serveur ni. Na yâ ti mbeti so a sigigi na ni, a fa anzene nzene tënë na ndo ti ambeni versê. gi ti bâ wala lege ni ayeke nzoni.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Sara kua na mbeti so ti leke kozo serveur ti mo. Synix ayeke sara kua na ni na ndo ti ordinateur so, tongaso zia ordinateur ni angbâ na ngoi so azo ayeke sara ngia. Mo yeke na bezoin pëpe ti sû mbeni commandement ti sungo ni ndali ti so a yeke sara kua na ni lakue.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Sara kua na mbeti so ti leke kozo serveur ti mo. Synix ayeke sara kua na ni na ndo ti ordinateur so, tongaso zia ordinateur ni angbâ na ngoi so azo ayeke sara ngia. Mo yeke na bezoin pëpe ti sû mbeni commandement ti sungo ni ndali ti so a yeke sara kua na ni lakue.
 
-1. Leke Synix na zia SteamCMD ahunzi ti bâ wala zo ni ayeke zo wa.
-2. Soro Add Server, na pekoni sara mbeni fini serveur. Tongana a yeke wara ni awe na ndo ti serveur ni, soro ti yôro ni na ndo ti serveur so ayeke dä.
-3. Na ndo General, yôro mbeni iri ti serveur so ayeke nde, na soro ngia ni. Soro édition ni, versê ti jeu ni wala loader ni tongana a fa ni.
+1. Synix → Tableau ti kua ti serveur → Minecraft    •    Ambeni — Leke Synix na zia SteamCMD ahunzi ti bâ wala zo ni ayeke zo wa.
+2. Minecraft → New server / Import server    •    Ambeni — Soro Add Server, na pekoni sara mbeni fini serveur. Tongana a yeke wara ni awe na ndo ti serveur ni, soro ti yôro ni na ndo ti serveur so ayeke dä.
+3. Minecraft → Server &amp; version (Iri ti serveur, Fango mbeti na ndo ni)    •    Ambeni — Na ndo General, yôro mbeni iri ti serveur so ayeke nde, na soro ngia ni. Soro édition ni, versê ti jeu ni wala loader ni tongana a fa ni.
 4. Mû peko ti aye so a fa, gi tongana mo yeke na bezoin ti mbeni ye nde. Bâ yâ ti aye so a zia na yâ ti acouche ni nga bâ tënë so ayeke na gbe ni.
-5. Soro ndo so a iri ni Save Server. A yeke zia mbeni tënë na ndo ti tableau ti kua ni. A ye pëpe ti tene so a hunzi ti zia game ni na sese awe.
+5. Minecraft → Review → Install server    •    Ambeni — Soro ndo so a iri ni Save Server. A yeke zia mbeni tënë na ndo ti tableau ti kua ni. A ye pëpe ti tene so a hunzi ti zia game ni na sese awe.
 6. Soro ndo ni so na soro Komanse. Zia lege na téléchargement ti hunzi, na sarango ye alingbi na awango kue so Synix afa.
 7. Leke aye kue so ayeke na yâ ti jeu ni, na tapande ti sara mbeni accord, ti lï na yâ ti compte ti mo wala ti sara mbeni session na yâ ti serveur ti lo.
 8. Lï na yâ ti ordinateur so wala mbeni ye nde so ayeke na yâ ti réseau ti mo. Tongana ye ni so atambela awe, leke mbeni copie ni kozoni ti zia na yâ ni ambeni fini kode wala ti gbian ambeni kota ye.
@@ -11859,19 +11859,19 @@ Ti kanga mbeni fenêtre so afa anzene nzene tënë wala ti bâ aye so ayeke na y
 2. Gbu li na ndo ti script so a zia ni na ndo ti serveur ti fa molongo ti aye so a lingbi ti soro na yâ ti carte ni, tickers nga na atënë ti lutingo na ni.
 
 3. Nduru mbeti ni: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Tableau ti kua ti serveur → Minecraft → Import server → Dossier ti serveur ni (Java → Start.bat, Bedrock → bedrock_server.exe). Soro mbeti ti Minecraft kozoni si mo soro a-mode wala aye so andu kangbingo ndo. Java na Bedrock ayeke mara ti serveur nde nde; Bedrock ayeke pëpe mbeni loader ti Java.
 
 Leke SERVER ni
-1. Sara mbeni ye so iri ni ayeke Minecraft na soro Java wala Bedrock.
-2. Ti Java, soro version ti Minecraft, loader, nga na version ti loader so alingbi na ni so azo ti soro ni amû.
-3. Bâ aye so ayeke na yâ ti dunia, kode ti sarango ngia ni, wungo ti azo so a lingbi ala sara ni, gbungo li, ada ti lutingo na ni nga na ndo ti tënë ti batango zo.
-4. Bata na to nda ni na lege ti Synix.
-5. Kozo ti tene mo yeda na mbeni ye, diko kozo tënë so ayeke na yâ ni.
-6. Ku ti tene dunia ni ahunzi ti lï na yâ ni, na pekoni bungbi oko na a-édition nga na a-version ti client ni so ague oko.
+1. New server → Java / Bedrock
+2. Server &amp; version → Iri ti serveur, Fango mbeti na ndo ni. Ti Java, soro version ti Minecraft, loader, nga na version ti loader so alingbi na ni so azo ti soro ni amû.
+3. World &amp; network → Carte / dunia, Sese ti sese kue, Lege ti sarango ngia ni, Azo ti pikango ye ahon ndo ni, Ada ti batango ye (Java → Serveur RAM (GB), Query, RCON)
+4. A lingbi ti soro ni pëpe — Automation (A-backup, Ti kiri ti komanse) · Discord
+5. Review → Install server. Kozo ti tene mo yeda na mbeni ye, diko kozo tënë so ayeke na yâ ni.
+6. Ti to nda ni. Ku ti tene dunia ni ahunzi ti lï na yâ ni, na pekoni bungbi oko na a-édition nga na a-version ti client ni so ague oko.
 7. Sara backup ti aye so ayeke sara kua na ndo ti sese kozo ti tene mo zia na yâ ni afini kode.
 
 JAVA NA BEDROCK
-Java aye ti soro Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, nga na Purpur so a lingbi ti leke ni. Sara kua na aversê nga na aye so a soro ti leke ni; Paper na Purpur asala kusala na a-plugin, na ngoi so Fabric / Quilt, Forge, na NeoForge asala kusala na a-mode ti ala so ague oko. Synix ayeke téléchargé ye so lo soro ti sara ni na lege ti zo so amû ni.
+Java → Server &amp; version → Aversê ti ngia ni + Zo ti yô ni. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → A-plugin. Bâ metadata ti JAR nga na aye so ayeke na gbe ni, bâ lege ti ambeni ye so a zia na ndo ni wala bâ yâ ti pakete ti serveur ni kue. Sara kua na aversê ti angia ni nga na aye so a zia na yâ ni. A yeke gi ti bâ wala kode ni ayeke nzoni wala a yeke sara kua na aye kue so a leke.
 
 Bedrock asala kusala na official Bedrock Dedicated Server package na lo sala kusala na Java pepe.
 
@@ -11881,14 +11881,14 @@ Soro ye so mo yeke na bezoin ni ti sara kua na ni. Sara match na version ti Mine
 Fabric / Quilt, Forge, NeoForge nga na a-package ti a-plugin-server alingbi pëpe ti changé tere na popo ti ala. Lekengo mbeni molongo ti a-mode wala a-plugin ayeke zia pëpe na ndo ni ye so a hunda ti yôro ni wala aye ti yâ ti serveur ni. Browse Catalog ayeke pëpe mbeni modpack wala installation ti aye so andu ni.
 
 GIGI TI MBENI ZO
-Configure ayeke bâ lege ti server.properties nga na aye so a zia na yâ ni. Java ayeke nga na kode ti sarango ye ti azo so ayeke bâ ni. Aye ti kode ni nga na akomandema ni ayeke tongana ti so Minecraft aku.
+Lekengo serveur ni → Fango mbeti (Java / Bedrock). Java ayeke nga na kode ti sarango ye ti azo so ayeke bâ ni. Aye ti kode ni nga na akomandema ni ayeke tongana ti so Minecraft aku.
 
-Na yâ ti Options ti serveur, zi Minecraft Control Center. Na ndo ti lembeti so a iri ni Settings, mo yeke wara aye so mo lingbi ti changé na yâ ni. Edit File amû lege ti sungo mbeti; Éditeur so a leke ni nzoni amû na zo kode ti lekengo ye so ayeke dä. Ala use kue ayeke bata achangement ni na ngoi so a kanga kua ti serveur ni. Aye so a hinga ni na server.properties tongana ports, player limit, world, seed, mode, nga na command-channel settings ayeke kiri nga na peko ti aye so a bata na Synix. A yeke kangbi iri so a fa ni na lege ti mbeti wala MOTD na iri ti ndo ni. Aye so mo hinga ni pëpe ayeke ngbâ na yâ ti a-fichier ti mo.
+Kpe ni → Aye so a zia na yâ ni &amp;amp; amp; → Edit na ndo ti fiche so a soro ni / Wafango mbeti so a leke ni nzoni. Gbian server.properties nga na mod/plugin configuration files. Aye so Synix asara kua na ni ayeke gue oko tongana a bata server.properties. Iri so a fa ni na gigi / MOTD ayeke nde na iri ti ndo ni. Refresh ayeke kiri ti zia na sese aye so a changé na yâ ni na ngoi so a kanga lege na ni.
 
 Synix ayeke kiri ti diko aye ni so kozo ti tene lo sara achangement wala lo to nda ni, nga na ngoi so a yeke sara kua na Refresh na ngoi so a kanga lege na ni. Tongana mbeni changement ti gigi ayeke na lege ni pëpe wala ague nde na mbeni ye so a sû, leke kpale ni ahon ti kiri ti to nda ti serveur ni fani mingi. Mbeni zo ti lekengo mbeti ake ti kiri na ndo ti mbeni fiche so a changé ni na peko ti so a zi ni; zi ni ti zia afini ye na yâ ni.
 
 GIGI TI MBENI ZO
-Sara backup ti aye kue so ayeke na ndo ti serveur ni kozo si mo changé aversê ni wala a-loader ni. Soro fini ngoi ti kpengo na kua ni na yâ Setup, bata tënë so a kiri a bâ ni, na pekoni soro Apply Runtime in Minecraft Control Center. Synix ayeke leke andokua so ayeke sara kua na ndokua ni nde, lo yeke bata andokua ti server.properties nga na andokua so ayeke sara kua na ndokua ni nde, nga lo yeke sû andokua so a zia na place ni. A yeke sara pëpe si serveur ni akomanse ti sara kua. A kanga lege na tongo nda ni na ngoi so mbeni ngoi ti kpengo na kua so a sû na mbeti nga na profil so a soro ague nde nde.
+Sara backup ti aye kue so ayeke na ndo ti serveur ni kozo si mo changé aversê ni wala a-loader ni. Lekengo serveur ni → Server &amp; version → Save changes → Nduru tënë ni → Install / update. Synix ayeke leke andokua so ayeke sara kua na ndokua ni nde, lo yeke bata andokua ti server.properties nga na andokua so ayeke sara kua na ndokua ni nde, nga lo yeke sû andokua so a zia na place ni. A yeke sara pëpe si serveur ni akomanse ti sara kua. A kanga lege na tongo nda ni na ngoi so mbeni ngoi ti kpengo na kua so a sû na mbeti nga na profil so a soro ague nde nde.
 
 Ti kiri na mbeni ye na peko ayeke zi pëpe aye so a gbian na yâ ti dunia ni na peko ti so serveur ni ato nda ni. A lingbi lâ oko pëpe ti tene so mbeni dunia so a zi ni na afini Minecraft wala akode nde nde alingbi ti lï nzoni na lege ti mbeni ngbele ngoi ti kpengo ni; kiri na peko ti aye kue so a zia na place ni.
 
@@ -12106,10 +12106,10 @@ Tongana kpale ni angbâ ti gue, sû na mbeti ye so a sara, mbilimbili faute ni, 
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Serveur so a zia ni na sese ayeke sara GameUserSettings.ini. Synix ayeke bata ni nga lo yeke bâ lege ti aye so a zia na ndö ti serveur ni.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>A hunda ti wara Metamod:Source nga na SourceMod so alingbi na version ti serveur so. A-plugin ti .smx so a bungbi ni ague na yâ ti fortressforever/addons/sourcemod/plugins; Atënë so a kiri na pekoni, adocument ti angia ni nga na aye ti yongo ni ayeke ngbâ lakue na yâ ti agbakuru ti ala.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>A tara kangbingo ni nga a diko wungo ti azo so ayeke sara ni</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Yôro wala gbian mbeni MODPACK ti serveur
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Yôro wala gbian mbeni MODPACK ti serveur
 1. Sara backup ti serveur ni kue na kanga lege na lo. Sara kua na Synix na andia ti Windows.
-2. Leke na sara kua na aversê Minecraft, loader nga na loader so a leke ni kozo.
-3. Mods &amp; plugins → Pakete ti yôro na ndo ni / ti kiri na ni  ·  JAR / ZIP / MRPACK
+2. Leke na sara kua na aversê Minecraft, loader nga na loader so a leke ni kozo. Lekengo serveur ni → Server &amp; version → Save changes → Nduru tënë ni → Install / update
+3. Minecraft Ndokua ti fango lege → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. A yeke zia pëpe na ndo ti a-option so a zia na ndo ti serveur, gi tongana a soro tënë Include optional server mods. A yeke yôro pëpe a-entry ti Modrinth so ayeke gi ti client nga na a-override ti client.
 5. Bâ aye so a wara na yâ ti scanner, a-métadonnées, aye so a zia ni pëpe nga na ambeti kue so a lingbi a zia na ndo ni wala a zi ni. Fa ni gi tongana ndo so a wara tënë ni dä nga na achangement so a sara alingbi na ni.
 6. To nda ni na maboko na peko ti so a zia ni na yâ ti ordinateur ni awe, diko ye so ayeke na ndo ti ordinateur ni nga tara ti bâ wala mbeni client ni ague oko.
@@ -12572,14 +12572,14 @@ Kanga serveur ni kozo ti kiri na ni na peko. Ye so ayeke kiri na peko ti aye kue
 Tongana a yeke mbeni ID so zo ti lekengo ni ayeke mû maboko na zo ti lekengo ni, tongana a zia Remove Selected, a yeke zi ID ni so na yâ ti configuration so Synix ayeda na ni; a yeke pëpe ti kiri na mbeni ye na place ni. Synix ayeke sû achangement kue so lo sara, me a yeke pëpe achangement kue so lo sara na maboko. Zia adiskur ti mo kue na ndo ti serveur ni: Tongana mo zi mbeni mod awe, a lingbi ti kanga lege na mo ti kiri ti sara kua na ni wala mo lingbi ti zi aye so ayeke na yâ ni.
 
 Mbeni tableau so ayeke senge aye ti tene so adocteur ni ayeke dä ape na ndo so a soro ti zia adocteur ni dä nga ti gi ni. Zi tënë Gingo ye na yâ ni, na bâ ni nzoni kozoni si mo tene so a gi yâ ti ambeti kue so ayeke na ndo ti disque ni.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Zi Add Server → Game Support Catalog ti bâ ye so Synix ahinga na ndo ti mbeni ngia kozoni si mo sû mbeni tënë na yâ ni. Catalogue ni asala kusala na a-definition so ayeke na yâ ti application so mo zia ni.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Zi Add Server → Game Support Catalog ti bâ ye so Synix ahinga na ndo ti mbeni ngia kozoni si mo sû mbeni tënë na yâ ni. Catalogue ni asala kusala na a-definition so ayeke na yâ ti application so mo zia ni.
 
 1. Gi iri ti ngia ni.
 2. Sara kua na aye tongana configuration, player-data, crossplay, compatibility, wala a-filtre ti vérification ti sara si molongo ni aga kete.
 3. Soro ngia ni na zi yâ ni, wala klike fani use na ndo ti molongo ni.
 4. Diko ye so a fa na ndo ti kode ti lekengo ni, programme ti serveur ni, aye so a hunda kozoni si a leke ni nga na aye so a lingbi a sara ti bâ wala a yeke tâ tënë.
 
-Zia aye so ayeke na yâ ni tongana a si na mbeni ngoi so mo ku tere ti mo na ni pëpe. Minecraft ti Java na Bedrock ayeke mbeni mbage ti kua ti lekengo ni ahon ti tene a duti aye use so a lingbi ti changé ni.
+Fâ yâ ti aye so ayeke na yâ ni    •    Java / Bedrock → Tableau ti kua ti serveur → Minecraft
 
 Diko ATËNË NI NA NGANGU
 Mbeni profil alingbi ti mû maboko na zo ti bâ lege ti aye so a leke ni nzoni, ti zia aye ni na place ti ala, ti zia aye ni na place ti ala wala ti mû maboko na zo gi kete. Mbeni kode ti sarango na kua so a fa ni wala Steam AppID afa tongana nyen la installation ni ayeke sara kua; a yeke fa pëpe tënë ti mabe na ndo ti angia kue so a sigigi na ni.
@@ -13011,17 +13011,17 @@ Bata kozo copie ni juska mo tara ti kiri na ni na ndo ti serveur ni nga na ndo t
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Aye so alingbi ti si</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>A yeke wara a-mode so ague oko na ndo so a zia ni na yâ ti a-mode/Code ti zo. Zia si a gue oko na versê ti API ti Eco nga bata aye so a hunda ti mû maboko na ni.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>A yeke sara kua na serveur ni fadeso</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server ayeke zia na mbeti mbeni installation so ayeke na ndo ti disque awe. A yeke pëpe ti kiri ti zia ni na ndo ti ordinateur, na a yeke nde na ti yôro mbeni ye kue so a zia na ndo ti ordinateur ti Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server ayeke zia na mbeti mbeni installation so ayeke na ndo ti disque awe. A yeke pëpe ti kiri ti zia ni na ndo ti ordinateur, na a yeke nde na ti yôro mbeni ye kue so a zia na ndo ti ordinateur ti Synix.
 
 KOZO TI MO
 Sara mbeni backup nde, so andu aye kue so mo bata na gigi ti folder ti installation ni. Kanga serveur ni nga kanga lege na mbeni zo ti lekengo ye wala zo ti lekengo ye so alingbi ti to nda ni na ngoi so Synix ayeke sara kua na ni.
 
 DISCLAIMER TI INSTALATION ni
-1. Soro Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Ambeni — Soro Add Server → Import Existing Server.
 2. Soro tâ folder ti installation ti serveur ni, pëpe mbeni nduru lege, ZIP file wala folder ti client ti jeu.
 3. Zia Synix abâ ni, na pekoni lo bâ wala a wara ngia ni, mbeti ni, mbeti so a lingbi ti sara kua na ni nga na aye so a zia na yâ ni.
 4. Mû na tënë ni mbeni iri so ayeke nde na ti ambage ni kue, na zia aye so amanke dä.
-5. Ti hunzi ti lï na yâ ni, zi Configure, na kiri mo bâ lege ni nga na ada ti lutingo na ni.
+5. Minecraft → Lekengo serveur ni → World &amp; network (Ada ti batango ye)    •    Ambeni — Ti hunzi ti lï na yâ ni, zi Configure, na kiri mo bâ lege ni nga na ada ti lutingo na ni.
 6. Sara kua na kode ti lekengo aye ni, na pekoni to nda ti kua ni. Tara ti bâ wala aye so mo ye ti sara na yâ ti dunia nga na aye so mo ye ti leke ni ayeke dä.
 
 ANZONI YE SO AYEKE NA YÂ TI BIBLE
@@ -13732,7 +13732,7 @@ SatisfactoryLo yeke na fini API A yeke na yâ ti Centre de contrôle ti ordinate
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Sara kua na adessin ti projet CurseForge so a mû yanga na ni, nga na kode ti sarango na ngia ni so a iri ni -mods. A-package ti WindowsServer so a leke ni nzoni nga na iri ti zo so amû ni alingbi tere; gingo ti sala copie ti mbeni dossier .uplugin oko ayeke fa pëpe so a yeke mbeni mod so zo ti lekengo ni aleke ni.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ngbâ ti sara ni gi na peko ti so mo bâ aye so a hunda ti leke ni.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>A leke ni awe</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Soro Configure for an existing server, wala sara kua na fenêtre ti lekengo ni na ngoi so mo yeke leke mbeni. Gbian gi aye so andu ngia ti mo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Lekengo serveur ni    •    Ambeni — Soro Configure for an existing server, wala sara kua na fenêtre ti lekengo ni na ngoi so mo yeke leke mbeni. Gbian gi aye so andu ngia ti mo.
 
 GIGI TI MBENI TËNË
 Lege ti tongo nda ni agboto lê na ndo aye so azo mingi ayeke leke nga na commandement so a hunda na zo ti to nda ni. Na yâ ti kode so, a yeke wara ambeni ye nde ti sarango na kua, na tapande RCON nga na aye so a lingbi ti sara ti zia na sese mbeni ye so a leke ni pëpe. Ti changé lege ti sarango ye ayeke zi pëpe aye so a bata ni. A lingbi ti tokua Discord na lege ni kue.

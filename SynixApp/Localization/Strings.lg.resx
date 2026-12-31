@@ -11636,13 +11636,13 @@ ARK ejja kuggya mod eno okuva ku {2} bw'onootandika okuweereza. Synix teyakoppol
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Okuwanula n'Enkulaakulana</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java erina rcon.password; Bedrock talina ntandikwa ya Java RCON. UTF-8 configuration support tekitegeeza nti buli kasitoma wa RCON alina engeri gye yeeyisaamu. Funa obukakafu ku muddubuzi n'omugenyi awamu.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Weeyongere okukuuma buli packet y'omutu n'eya filelist.xml wamu n'okuyamba packet mu nteekateeka ya server. Ebimu ku bintu ebikwataganyizibwa n'ebitabo ebikubibwa omukulembeze byesigamiziddwa ku kyawandiikibwa; okukakasa amakubo ag'omu maaso.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Kozesa ekitabo kino okuteekawo olupapula olusoose. Synix ekola ku kompyuta eno, bw'otyo leka kompyuta ng'abantu bazannya. Teweetaaga kulemba kiragiro kya kutandika okuteeka mu nkola ey'enjawulo.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Kozesa ekitabo kino okuteekawo olupapula olusoose. Synix ekola ku kompyuta eno, bw'otyo leka kompyuta ng'abantu bazannya. Teweetaaga kulemba kiragiro kya kutandika okuteeka mu nkola ey'enjawulo.
 
-1. Ggula Synix era olekere SteamCMD okwekebera okukomekkerezebwa.
-2. Londa Add Server, oluvannyuma olina okuteekawo server empya. Bwe kiba nti fayiro z'omuddugavu zikyaliwo, mu kifo ky'ekyo sooka olonde Import Existing Server.
-3. Ku General, jjuza erinnya ly'omuddugavu ery'enjawulo n'olonda omuzannyo. Bw'oba ng'osobola okusalawo ku nsonga eyo, fuba okulonda ekitundu ky'olupapula olwo, emizannyo gy'ozannyirako, oba ekirala kyonna.
+1. Synix → Dasibooli y'Abawagizi → Minecraft    •    Ebirala — Ggula Synix era olekere SteamCMD okwekebera okukomekkerezebwa.
+2. Minecraft → New server / Import server    •    Ebirala — Londa Add Server, oluvannyuma olina okuteekawo server empya. Bwe kiba nti fayiro z'omuddugavu zikyaliwo, mu kifo ky'ekyo sooka olonde Import Existing Server.
+3. Minecraft → Server &amp; version (Erinnya lya server, Ssaawo olupapula)    •    Ebirala — Ku General, jjuza erinnya ly'omuddugavu ery'enjawulo n'olonda omuzannyo. Bw'oba ng'osobola okusalawo ku nsonga eyo, fuba okulonda ekitundu ky'olupapula olwo, emizannyo gy'ozannyirako, oba ekirala kyonna.
 4. Weeyongere okugoberera emitindo egyo okuggyako ng'olina ekintu ekirala ky'oyagala. Weekenneenye empapula z'okuteeka ezikkiriziddwa era ozuule obubaka obwetaagibwa obw'okuteeka wansi.
-5. Salawo Save Server. Kino kyongerayo ekiwandiiko ku dashboard; tekitegeeza nti omuzannyo gukomekkerezebwa.
+5. Minecraft → Review → Install server    •    Ebirala — Salawo Save Server. Kino kyongerayo ekiwandiiko ku dashboard; tekitegeeza nti omuzannyo gukomekkerezebwa.
 6. Londa ekiwandiiko ekyo n'olonda Start. Leka okulonda n'okuteekateeka okusooka okutandika okukomekkerezebwe, ng'ogoberera ebiragiro byonna Synix by'alaga.
 7. Okumaliriza enteekateeka yonna ey'omuzannyo, gamba ng'endagaano, okuyingira mu akaawunti, oba okuteekawo akadde mu mulabirizi w'omupiira gw'omuzannyo.
 8. Weegatta ku kompyuta eno oba ku kyuma ekirala ekiri ku mukutu gwo. Ekyo bwe kinaagenda mu maaso, fuba okusooka okukikozesa ng'otandise okukyusa oba okukola enkyukakyuka ezikulu.
@@ -11859,19 +11859,19 @@ Okusiba akasanduuko k'ebintu oba akawungeezi k'eby'obugagga tekimalako muzannyo.
 2. Yiga enkola y'okuteekawo obuweereza okusobola okunnyonnyola olukalala lw'okulonda olupapula, ebiwandiiko, n'ama passwords.
 
 3. Ekiwandiiko ky'Obuyinza: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Funa eddiyo ya Minecraft nga tonnaba kusala mods oba entekateeka z'okugatta. Java ne Bedrock ze zimu ku ngeri z'abaweereza; Bedrock si loader ya Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dasibooli y'Abawagizi → Minecraft → Import server → Olupapula lw'Abawagizi (Java → Start.bat, Bedrock → bedrock_server.exe). Funa eddiyo ya Minecraft nga tonnaba kusala mods oba entekateeka z'okugatta. Java ne Bedrock ze zimu ku ngeri z'abaweereza; Bedrock si loader ya Java.
 
 LOWOOZA OMUKONDA
-1. Ssaawo ekiwandiiko Minecraft n'olonda Java oba Bedrock.
-2. Ku Java, welonda enkola ya Minecraft, loader, ne enkola ya loader ekwatagana ey'abalabirizi.
-3. Laba ensi, engeri y'okuzannyamu, ekkomo ly'omuzannyi, obukakafu, ebifo eby'okukuuma, n'ebitundu eby'ebyokwerinda ebikkirizibwa.
-4. Save and Start through Synix.
-5. Soma endagaano yonna oba otandike okugitandika nga tonnakkiriza.
-6. Linda ensi okumaliriza okusitula, oluvannyuma weegatta n'ekitabo ky'omugenzi ekikwatagana n'eky'okuvvuunula.
+1. New server → Java / Bedrock
+2. Server &amp; version → Erinnya lya server, Ssaawo olupapula. Ku Java, welonda enkola ya Minecraft, loader, ne enkola ya loader ekwatagana ey'abalabirizi.
+3. World &amp; network → Map / ensi, Ensigo z'ensi, Enkola y'okuzannya, Abakinnyi ba Max, Ebibuga (Java → Server RAM (GB), Query, RCON)
+4. Enkola ey'okwesalirawo — Automation (Ebintu eby'Okuddaabiriza, Yongera okutandika) · Discord
+5. Review → Install server. Soma endagaano yonna oba otandike okugitandika nga tonnakkiriza.
+6. Tandika. Linda ensi okumaliriza okusitula, oluvannyuma weegatta n'ekitabo ky'omugenzi ekikwatagana n'eky'okuvvuunula.
 7. Weeyongere okukola emirimu gy'omu nsi nga tonnaba kuddamu.
 
 Java NA BEDROCK
-Java by'osalawo birimu Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, ne Purpur nga wabaawo ebikozesebwa. Kozesa enkyusa n'okuteekawo eby'okulonda; Paper ne Purpur bakozesa plugins, ate Fabric / Quilt, Forge, ne NeoForge bakozesa mods zaabwe. Synix afulumya ekiseera eky'okutambuliramu ekiragiddwa okuva ku muweereza we ow'obuyinza.
+Java → Server &amp; version → Emizannyo + Omulimu gw'okutereka. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Kwekebera metadata ya JAR n'obwesigamye, okulabirira add-on ez'enjawulo, oba okwetegereza ekibinja ky'abaweereza ekituukiridde. Kozesa emizingo gy'omuzannyo era n'okuteekawo omutwalo. Okukebera okukwata ku kukwatagana kuba kubuulirira era tekulaga nti koodi ya bukuumi oba nti buli mod ejja kukola.
 
 Bedrock ekozesa enkola ya Bedrock Dedicated Server n'etakozesa Java.
 
@@ -11881,14 +11881,14 @@ Salawo loader eyagambibwa abagenyi bo. Gisaana ne Minecraft eddiini, loader, eby
 Fabric / Quilt, Forge, NeoForge, n'ebipakiti bya plugin-server tebikyusibwa. Okutonda folda ya mods oba plugins tekuteeka loader oba entegeka y'omuddugaza gye yeetaaga. Browse Catalog si modpack oba installation y'obwesigika.
 
 EKY'OKULONDA
-Configure efuga server.properties n'obutonde obukwata ku nkyusa. Java era esobola okukuyamba mu ngeri ya Spectator. Ebisaanyizo n'ebiragiro bya tekinologiya bibeera nga Minecraft bw'etusuubira.
+Okuteekawo omuddugaza → Enkyusa (Java / Bedrock). Java era esobola okukuyamba mu ngeri ya Spectator. Ebisaanyizo n'ebiragiro bya tekinologiya bibeera nga Minecraft bw'etusuubira.
 
-Mu Server Options, ggula Minecraft Control Center. Olupapula lw'Ebikyusibwa lulaga fayiro z'okuteeka ezikozesebwa ku muddu. Edit File efulumya editing y'ebigambo; Structured Editor ebawa omutegeka w'ebitundu ebiriwo. Bombi bikwata ku nkyukakyuka ng'omuweereza akyekeddwa. Ebitundu bya server.properties ebimanyiddwa nga port, player limit, world, seed, mode, and command-channel settings nabyo bikyusizza entandikwa ya Synix eyafulumizibwa. Erinnya/MOTD erisangibwa mu bulangirizi liyawukana ku linnya ly'okuyingira ery'omu kitundu. Ebitonde by'ebifaananyi ebitaali bimanyiddwa bibeera mu fayiro zaabwe.
+Muleke. → Ebisaanyizo &amp; fayiro → Yiga fayiro eyalondeddwa / Omuwandiisi w'ebitabo. Yiga server.properties n'ebiwandiiko bya mod/plugin. Ebisaanyizo ebikozesebwa Synix bikwatagana nga server.properties ekoleddwa. Erinnya eryamanyiddwa / MOTD lyawukana ku linnya ly'ekifulumiramu kino. Okuzza obuggya kutereeza enkyukakyuka ez'okuteekawo okw'ebweru nga zikomeddwa.
 
 Synix addamu okusoma enkola eno nga tannaba kukyusa oba okutandika, era ne bwe kigenda okukozesebwa nga kiyimiriddwa. Bwe kiba nti eddiyo ey'ebweru si ya bwenkanya oba ng'ekontana n'ekiwandiiko ekirala, mugonjoole ekizibu kino mu kifo ky'okutandika okuweereza enfunda n'enfunda. Omukulembeze agaana okuwandiika ku fayiro eyakyusiddwa okuva lwe yaggulwa; yaddamu okugiggula okussaamu ebintu ebipya.
 
 EKY'OKUKUBIRA OBULAMU BWA Sserva
-Weeyongere okuteekawo olupapula lw'obuwagizi nga tonnakyusa byavvuunula oba ebikozesebwa. Londa ekiseera ekiggya eky'okutambuliramu mu Setup, bumba ekiwandiiko ekikyusiddwa, oluvannyuma welonda Apply Runtime mu Minecraft Control Center. Synix etegeka runtime ey'obuyinza okwawukana, ekuuma server.properties n'amafooda ag'ensi yonna, era n'okuwandiika fayiro z'ekiseera eky'okutambuliramu ezaazimbiddwa. Tekyatandika kuweereza. Okutandika kukuziyizibwa ng'ekiseera eky'okutambuza ekiragiddwa n'akabonero akakoleddwa tekkiriziganya.
+Weeyongere okuteekawo olupapula lw'obuwagizi nga tonnakyusa byavvuunula oba ebikozesebwa. Okuteekawo omuddugaza → Server &amp; version → Save changes → Okunoonyereza → Install / update. Synix etegeka runtime ey'obuyinza okwawukana, ekuuma server.properties n'amafooda ag'ensi yonna, era n'okuwandiika fayiro z'ekiseera eky'okutambuliramu ezaazimbiddwa. Tekyatandika kuweereza. Okutandika kukuziyizibwa ng'ekiseera eky'okutambuza ekiragiddwa n'akabonero akakoleddwa tekkiriziganya.
 
 Okuggyawo fayiro tekuggyawo nkyukakyuka z'ensi ezikolebwa oluvannyuma lw'okuteeka ku nkola. Tokitwala nti ensi eyaggulwa ne Minecraft empya oba enkola ez'enjawulo zisobola okutwalibwa mu ngeri ey'obutebenkevu nga zikozesebwa mu biseera eby'edda; Mu kifo ky'ekyo, baddemu ebyuma byonna ebituukirawo.
 
@@ -12106,10 +12106,10 @@ Bwe kiba nti ekizibu ekyo tekinnaggwaawo, fuba okuwandiika ekikolwa ekyo, ensobi
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Sserva ey'enjawulo ekola GameUserSettings.ini. Synix ekwata fayiro eno era n'ekwata enkola z'okuweereza eziweereddwa okuyitira mu by'okulonda.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Kyetaagisa entegeka ya Metamod:Source ne SourceMod ezituukagana ku kivvulu kino. Plugins .smx ezikoleddwa zigenda mu fortressforever/addons/sourcemod/plugins; Enkyusa, gamedata n'ebiwandiiko ebikwatagana nabyo bibeera mu buwandiike bwabyo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ebigezo by'Okugatta n'Okutunuulira Abazannyi</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>OKUSIMBULA oba Okussaawo Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>OKUSIMBULA oba Okussaawo Server MODPACK
 1. Fuba okuddaabiriza olupapula lwonna n'okuyimiriza olupapula. Kozesa Synix ng'olina ebisaanyizo bya Windows.
-2. Ssaawo n'otandika okukozesa enkyusa ya Minecraft, loader, ne loader.
-3. Mods &amp; Plugins → Empeereza y'Okuggya / Okuggya  ·  JAR / ZIP / MRPACK
+2. Ssaawo n'otandika okukozesa enkyusa ya Minecraft, loader, ne loader. Okuteekawo omuddugaza → Server &amp; version → Save changes → Okunoonyereza → Install / update
+3. Minecraft Ekifo eky'Okufuga → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Mods z'omuddugavu ez'okwesalirawo ziggibwawo okuggyako ng'okuteekawo mods z'omuddugavu ez'okwesalirawo kulondeddwa. Modrinth entuuyo z'omugenyi zokka n'ebiwandiiko by'omugenzi ebikwataganyizibwa nabyo tebifulumizibwa.
 5. Weekenneenye ebivudde mu kunoonyereza, okukebera metadata, omutindo gw'omutwe ogutabaamu, n'ebiwandiiko byonna ebigenda okwongerwako, okuddaabirizibwa, oba okuggibwawo. Bikkirize kyokka singa ensibuko n'enkyukakyuka bikyali bituufu.
 6. Tandika okukikozesa oluvannyuma lw'okuteekawo, soma ekiteeso, era gezaako okukebera akakwate ak'omugenyi.
@@ -12572,14 +12572,14 @@ Yimiriza omuddugavu nga tonnaddayo kutunda. Kino kireetawo okukyuka kwonna okw'e
 Bwe kituuka ku ID eyakulemberwa abawadde, Remove Selected evaamu ID eyo okuva mu mpisa z'oku Synix ezikozesebwa; si ky'okuzza obuggya ekivvulu ky'omu kitundu. Synix erimu enkyukakyuka ezikoleddwa, so si buli nkyusa ey'omukutu. Weeyongere okukuuma eby'okuziyiza ebikozesebwa ku muddwaaliro: okuggyawo mod kiyinza okuleetera ensi yonna okuggibwawo oba okuggyawo ebikozesebwa mu mod.
 
 Tebifulumiziddwa kitegeeza nti tebikwatagana n'ekitundu ky'okuteeka n'okunoonya. Fuba okunoonyereza n'okunoonyereza ku fayiro, olupapula, n'ekitundu nga tonnaba kulowooza nti fayiro zonna eziri ku disk zaanoonyerezebwa.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Ggula Add Server → Game Support Catalog okukebera Synix ky'emanyi ku muzannyo nga tonnatandikawo. Katalogi ekozesa ennyinnyonnyola eziri mu nkola yo eyateekebwawo.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Ggula Add Server → Game Support Catalog okukebera Synix ky'emanyi ku muzannyo nga tonnatandikawo. Katalogi ekozesa ennyinnyonnyola eziri mu nkola yo eyateekebwawo.
 
 1. Funa erinnya ly'omuzannyo.
 2. Kozesa enkola y'okuteekawo, omuzannyi-data, crosssplay, okugobereragana, oba okutegeeza okuvvuunuka olukalala.
 3. Londawo omuzannyo oguli mu katabo ako, oba kkiriza ku lugero olwo.
 4. Soma enkola ey'okuteekawo, programu ya server, ebisaanyizo, n'obukakafu.
 
-Funa obubonero bw'omuzannyo bw'oba nga tolisuubirwa. Minecraftbye bye Java era Bedrock Enkola y'okuteeka mu nkola enkola y'okukolera mu kifo ky'okuteeka mu nkola enkola y'okuteeka mu nkola enkola y'okuteeka mu nkola.
+Enkola ey'Okuvvuunuka    •    Java / Bedrock → Dasibooli y'Abawagizi → Minecraft
 
 Soma Obusobozi Bwo n'Obwegendereza
 Polofayili esobola okuwa enkola ey'okuteeka mu nkola, okuteekebwawo okukubirizibwa, okutandika okuteeka mu nkola, oba obuyambi obutonotono/obwesigika. Ekiwandiiko ekiragiddwa ekiragibwa oba Steam AppID kinnyonnyola engeri enteekateeka gye yeeyisaamu; tekakasa buli kifulumiziddwa mu mizannyo.
@@ -13011,17 +13011,17 @@ Weeyongere okukuuma ensibuko y'ekika kino okutuusa lw'onookebera olupapula oludd
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ebimu ku byo</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mods ezikwatagana zigenda mu Mods/UserCode. Genda ku Eco's version of API era weekuumire ebintu ebyetaagisa ebikwatagana nabyo.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Omulimu gw'okuweereza guli mu maaso</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server ekwata enteekateeka ey'okuteeka ku diski. Si y'okuzzaawo era ya njawulo ku kuyingiza Synix enkola ey'okufulumya.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server ekwata enteekateeka ey'okuteeka ku diski. Si y'okuzzaawo era ya njawulo ku kuyingiza Synix enkola ey'okufulumya.
 
 NGA TONAYINGIRIZE
 Fuba okuddaabiriza ekitundu ekimu, nga mw'otwalidde n'ebiwandiiko byonna ebikuŋŋaanyizibwa ebisangibwa ebweru w'olupapula lw'okuteekawo. Ssaamu server n'okulema omulabirizi omulala oba omutegeka w'enteekateeka eyandisobodde okugitandika nga Synix agikolera.
 
 LOWOOZA OKUTEEKA
-1. Funa Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Ebirala — Funa Add Server → Import Existing Server.
 2. Londa olupapula lw'okuteekawo omuddugavu, so si shortcut, fayiro ya ZIP, oba olupapula lw'omugenyi w'omuzannyo.
 3. Leka Synix okukebera, oluvannyuma okakasize omuzannyo ogwategekeddwa, edition, executable, ne settings.
 4. Waayo ekiwandiiko erinnya ery'enjawulo era omenye ebisaanyizo byonna ebibulako.
-5. Kumalirizza okuggya, ggula Configure, era otunuulire amakubo gaayo n'ebibuga.
+5. Minecraft → Okuteekawo omuddugaza → World &amp; network (Ebibuga)    •    Ebirala — Kumalirizza okuggya, ggula Configure, era otunuulire amakubo gaayo n'ebibuga.
 6. Yanguza Obwetegefu, oluvannyuma otandike okutandika okukangavvulwa. Gezaako okukakasa nti ensi n'entegeka byetaagibwa byali biterekeddwa.
 
 EBIKYAMBA EBIKYAMBA
@@ -13732,7 +13732,7 @@ Satisfactory's live API options belong to its Control Center and are separate fr
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Kozesa ID za polojekiti CurseForge ezategekeddwa ng'okozesa ensonga ya -mods ey'omuzannyo. Ebipakiti bya WindowsServer ebyakolebwa n'obumanyirivu bw'omuwaabi birina okukwatagana; okuvvuunula .uplugin folda yokka tekitegeeza nti mod ekoleddwa abawadde.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Genda mu maaso oluvannyuma lw'okwetegereza amakubo ag'okuteeka.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>BEERA Mwetegefu</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Genda ku Configure for an existing server, oba kozesa ekifaananyi ky'okuteekawo ng'okozesa ekifaananyi ekyo. Fuba okukyusa ebifo byokka ebikola ku mizannyo gyo.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Okuteekawo omuddugaza    •    Ebirala — Genda ku Configure for an existing server, oba kozesa ekifaananyi ky'okuteekawo ng'okozesa ekifaananyi ekyo. Fuba okukyusa ebifo byokka ebikola ku mizannyo gyo.
 
 EBIGAMBO EBIBANZA N'EBIKULU
 Enkola ey'okutangula essa essira ku nteekateeka ez'enjawulo n'ekiragiro ekiragibwa eky'okulonda. Enkola ey'okukulaakulana eraga obuyinza obw'enjawulo, nga mw'otwalidde RCON era n'engeri ez'okulonda. Okukyusa enkola tekuggyawo muwendo oguyimiriddwa. Okutegeeza Discord kusobola okukolebwa mu ngeri zombi.

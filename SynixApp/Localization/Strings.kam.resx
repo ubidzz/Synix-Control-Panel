@@ -11636,13 +11636,13 @@ ARK nĩyĩkalaa yĩimantha mod ĩsu ya {2} ĩla ũkambĩĩa kũseũvya server. S
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Kũkumw'a na Kũtetheka</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java yĩ na rcon.password; Bedrock ndĩ na kĩsese kya mũthya kya Java RCON. Wĩa wa kũvanga syĩndũ sya UTF-8 ndwĩthĩawa ũyonany'a ũndũ kĩla kasũmba ka RCON kaĩle kũtũmĩwa. Ĩka ũkunĩkĩli ĩũlũ wa kĩla kĩandĩkĩtwe nĩ seva na kasũmba ĩmwe.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Ĩkalaa ũyũmbany'a kĩla kĩkavũ kya ũvoo na filelist.xml, na ũyũmbany'a nthĩnĩ wa mũvangĩle wa seva. Maelesyo ala maumĩthĩtw'e ĩũlũ wa kĩla kyati kya mũtalatala; Ĩka ũkunĩkĩli ĩũlũ wa nzĩa ila syĩ vo.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Tũmĩa ĩvuku yĩĩ kũseũvya seva yaku ya mbee. Synix nĩyo ĩtũmĩaa kombiũta ĩno, na kwoou ĩeka kombiũta ĩsu ĩendeee kũthaũka. Ti lasima ũandĩke mwĩao wa kumya simũ nĩ kana ũtũmĩe simũ ĩsu.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Tũmĩa ĩvuku yĩĩ kũseũvya seva yaku ya mbee. Synix nĩyo ĩtũmĩaa kombiũta ĩno, na kwoou ĩeka kombiũta ĩsu ĩendeee kũthaũka. Ti lasima ũandĩke mwĩao wa kumya simũ nĩ kana ũtũmĩe simũ ĩsu.
 
-1. Tata ũvingũe Synix na ũyĩka ũkunĩkĩli ĩũlũ wa ũndũ SteamCMD ĩtũmĩawa.
-2. Nyuva Add Server, na ũyĩka server ĩngĩ. Ethĩwa ve faili sya seva syĩ vo, no ũnyuve Import Existing Server.
-3. Kĩlungunĩ kya General, ingĩa ĩsyĩtwa ya seva yĩ kĩvathũkany'o na ũyĩka ũtwi wa kũthaũka. Ethĩwa nĩvatonyeka, no ũnyuve ĩvuku yĩla ũkwenda kũthaũka, ĩla ũkwenda kũthaũka, kana ĩla ũkwenda kũthaũka.
+1. Synix → Mbulosua ya Kũsisya Syĩndũ → Minecraft    •    Kĩndũ kĩngĩ — Tata ũvingũe Synix na ũyĩka ũkunĩkĩli ĩũlũ wa ũndũ SteamCMD ĩtũmĩawa.
+2. Minecraft → New server / Import server    •    Kĩndũ kĩngĩ — Nyuva Add Server, na ũyĩka server ĩngĩ. Ethĩwa ve faili sya seva syĩ vo, no ũnyuve Import Existing Server.
+3. Minecraft → Server &amp; version (Syĩtwa ya seva, Wĩa wa kũseũvya)    •    Kĩndũ kĩngĩ — Kĩlungunĩ kya General, ingĩa ĩsyĩtwa ya seva yĩ kĩvathũkany'o na ũyĩka ũtwi wa kũthaũka. Ethĩwa nĩvatonyeka, no ũnyuve ĩvuku yĩla ũkwenda kũthaũka, ĩla ũkwenda kũthaũka, kana ĩla ũkwenda kũthaũka.
 4. Endeea kũatĩĩa myolooto ĩla wanenganie ethĩwa ndwĩ na vata wa kĩndũ kĩngĩ. Sisya ĩthangũ yĩla yĩ na kyongo, na ũimantha ũvoo ũla waĩle kũandĩkwa vau ĩtheo.
-5. Nyuva Save Server. Ũndũ ũsu nũtumĩte vethĩwe na ũvoo mũkuvĩ nthĩnĩ wa ĩsandũkũ ya kũsisya; Ĩndĩ ũu ti kwasya kana ĩthaũ nĩyaminie kũseũvw'a.
+5. Minecraft → Review → Install server    •    Kĩndũ kĩngĩ — Nyuva Save Server. Ũndũ ũsu nũtumĩte vethĩwe na ũvoo mũkuvĩ nthĩnĩ wa ĩsandũkũ ya kũsisya; Ĩndĩ ũu ti kwasya kana ĩthaũ nĩyaminie kũseũvw'a.
 6. Sisya namba ĩsu na ũyĩka Start. Ĩka mĩvango nĩ kana wĩthĩe no ũendeee na wĩa wa kumya ũvoo na ũitw'ĩkĩthw'a wa mbee, o tondũ Synix yĩwetete.
 7. Ĩanĩsya mũvango o na wĩva ũla ũseũvĩtw'e nĩ ĩla ĩthaũ, ta kwĩtĩkĩlana, kũlika nthĩnĩ wa akaunti, kana kũmbany'a mũvĩla nthĩnĩ wa mũsyaĩĩsya wayo wa mathaũ.
 8. Tũmĩa kombiũta ĩno kana kĩndũ kĩngĩ kĩ nthĩnĩ wa nyũmba yaku. Wamina kwĩka ũu, ĩka ũvano wa kũkũna simũ ũtambĩte kũmwongela mod kana kwĩka moalyũku manene.
@@ -11859,19 +11859,19 @@ Kũvingũa ndĩlĩsyanĩ ya kũsisya syĩndũ ila syĩ kw'o kana kũvingũa ndĩ
 2. Sisya mũandĩko wa kũvangĩthya maũndũ nĩ kana ũmanye maũndũ ala me nthĩnĩ wa kaati, tũmaũndũ twa kũkũnĩa simũ, na ndeto sya ũsiĩlo.
 
 3. Maũndũ ma kwĩkwatw'a: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Ũtanamba kũnyuva nzĩa sya kũvĩndũa maũndũ, no ũnyuve Mbivilia ĩla ĩalyũlĩtwe Minecraft. Java na Bedrock nĩ mĩthemba yĩ kĩvathũkany'o ya seva; Bedrock ti loader ya Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Mbulosua ya Kũsisya Syĩndũ → Minecraft → Import server → Ĩkaseti ya Server (Java → Start.bat, Bedrock → bedrock_server.exe). Ũtanamba kũnyuva nzĩa sya kũvĩndũa maũndũ, no ũnyuve Mbivilia ĩla ĩalyũlĩtwe Minecraft. Java na Bedrock nĩ mĩthemba yĩ kĩvathũkany'o ya seva; Bedrock ti loader ya Java.
 
 ĨTHYĨWA NA MŨTŨMBI
-1. Ũmba namba ya Minecraft na ũimantha namba ya Java kana Bedrock.
-2. Nĩ kana ũkwate Java, no ũnyuve Mbivilia ĩla yĩtawa Minecraft, loader, na loader ĩla ĩtũmĩawa nĩ ala matũmĩaa nzĩa isu.
-3. Sisya nthĩ, nzĩa ya kũthaũka, mũvaka wa mũthaũki, kĩlilikano, ivwaũ, na ivĩla sya kwĩsũvĩa.
-4. Sisya na ũyambĩĩa kwĩsĩla Synix.
-5. Ndũkese kwĩtĩkĩla kana nĩwĩtĩkĩlane na mũndũ ũngĩ, soma valũa w'onthe ũla ũkwĩtĩkĩlana naw'o.
-6. Ĩkĩĩa nginya ĩla nthĩ ĩkatw'ĩka nĩyaminie kũkua, na ĩndĩ ũitũmĩa kombiũta ĩla yosanĩte na kĩla ũkwenda.
+1. New server → Java / Bedrock
+2. Server &amp; version → Syĩtwa ya seva, Wĩa wa kũseũvya. Nĩ kana ũkwate Java, no ũnyuve Mbivilia ĩla yĩtawa Minecraft, loader, na loader ĩla ĩtũmĩawa nĩ ala matũmĩaa nzĩa isu.
+3. World &amp; network → Kaati / nthĩ, Mbeke sya nthĩ, Kĩsese kya kũthaũka, Ala Maĩ Kĩvĩla kya Max, Isio sya ũkanga (Java → Server RAM (GB), Query, RCON)
+4. Ti lasima wĩke ũu — Automation (Syĩndũ sya kwĩsũvĩa, Ambĩĩsya ĩngĩ) · Discord
+5. Review → Install server. Ndũkese kwĩtĩkĩla kana nĩwĩtĩkĩlane na mũndũ ũngĩ, soma valũa w'onthe ũla ũkwĩtĩkĩlana naw'o.
+6. Ambĩĩsya. Ĩkĩĩa nginya ĩla nthĩ ĩkatw'ĩka nĩyaminie kũkua, na ĩndĩ ũitũmĩa kombiũta ĩla yosanĩte na kĩla ũkwenda.
 7. Ĩka ũkunĩkĩli ĩũlũ wa maũndũ ala ũtonya kwĩka ũtanamba kwongela mosũngĩo.
 
 Java NA BEDROCK
-Mĩio ĩla ĩtũmĩawa nĩ Java nĩ Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur. Tũmĩa ũvano ũsu na ũyũmbany'a syĩndũ ila itonya kũũtũmĩa; Paper na Purpur matũmĩaa ma-plugin, namo Fabric / Quilt, Forge, na NeoForge matũmĩaa ma-mode moo. Synix nĩyumasya ndatĩka ĩla ĩnyuvĩtwe kuma kwa mũnengani wayo wa simũ.
+Java → Server &amp; version → Wĩa wa kũthaũka + Kĩndũ kya kũkua syĩndũ. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Mavuku ma kwongeleela. Sisya metadata ya JAR na syĩndũ ila syĩtĩkĩlĩtw'e nayo, ũsũvĩe syĩndũ imwe sya kwĩyĩandĩkĩthya, kana ũsũvĩe kombiũta yonthe. Tũmĩa nzĩa ĩla yaĩlĩte vyũ ya kũthaũka na ũitũmĩa nzĩa ĩla yaĩle. Kũsiw'a kana nĩkwosanĩte na mĩao nĩkũtumaa andũ methĩwa na woni mũseo ĩũlũ wa ũndũ ũsu.
 
 Bedrock ĩtũmĩaa mũio wa mwanya wa Bedrock Dedicated Server na ndĩtũmĩaa Java.
 
@@ -11881,14 +11881,14 @@ Nyuva loader ĩla ũkwenda. Ĩkwatĩanĩe na Mbivilia ya Minecraft, loader, maũ
 Mbulosua ya Fabric / Quilt, Forge, NeoForge, na Plugin-server ti sya kũalyũka. Kũmbany'a folda ya mods kana plugins kũitumaa vethĩwa vata wa loader kana server framework. Kĩlungu kya Browse Catalog kĩyĩsa kũtũmĩwa ta modpack kana kũũngamĩa maũndũ.
 
 KŨLĨKANY'A
-Wĩa wa Configure nĩ kũtongoesya maũndũ ma server.properties na ala makonetye Mbivilia. O na ĩngĩ, Java yĩthĩawa na nzĩa ya kwĩloela. Maũndũ ma tekinolongyia na maũndũ ala matongoew'e nĩmo maĩlĩte kwĩthĩwa mailyĩ o tondũ Minecraft wendaa.
+Wĩa wa kũseũvya → Ĩkaseti (Java / Bedrock). O na ĩngĩ, Java yĩthĩawa na nzĩa ya kwĩloela. Maũndũ ma tekinolongyia na maũndũ ala matongoew'e nĩmo maĩlĩte kwĩthĩwa mailyĩ o tondũ Minecraft wendaa.
 
-Sisya vala vaandĩkĩtwe "Server Options", na ũvingũĩa Minecraft Control Center. Ĩkaseti ya Mbango yĩthĩawa na mavalũa ma mavisa ala matonya kũalyũlwa. Edit File nĩtetheeasya kũalyũla ũvoo; Mũandĩki wa Mbivilia (Structured Editor) nĩw'o ũtũmĩaa mũandĩki ũla wĩ vo. Syĩndũ isu syelĩ syĩkawa syĩ sya vata ĩla seva ĩũngamĩte. O na ĩngĩ, syĩndũ ila syĩthĩawa na vata wa server.properties ta ivuko, mũvaka wa mũsomi, nthĩ, mbeũ, nzĩa, na mũvango wa kũũngamĩa mĩao nĩsyĩkalaa iivw'ĩkĩthw'a new'o ũvoo ũla wĩ nthĩnĩ wa Synix. Ĩsyĩtwa yĩla yĩandĩkĩtwe/MOTD nĩyavathũkanĩtw'e na ĩsyĩtwa yĩla yĩandĩkĩtwe vau. Syĩndũ ila syĩkawa nĩ andũ ala matamesĩ nĩsyĩkawa mavukunĩ moo.
+Ĩtĩkĩla → Syĩndũ sya kũkũnĩa simũ → Ĩalyũlane na faili ĩla ĩnyuvĩtwe / Ĩkaseti ya kũalyũla. Ĩka ũkunĩkĩli nthĩnĩ wa server.properties na mod/plugin configuration files. Values ila itũmĩawa nĩ Synix nĩsyumĩthĩtw'e ĩla server.properties yasũvĩwa. Ĩsyĩtwa yĩla yĩandĩkĩtwe / MOTD nĩyavathũkanĩtw'e na ĩsyĩtwa ya kĩsio kĩla yĩandĩkĩtwe. Ĩkaseti ya Refresh nĩyĩkalaa yĩ na syĩndũ ingĩ sya kũvĩndũa ĩla ĩũngamĩte.
 
 Synix nĩsomaa ĩngĩ maũndũ asu atanamba kũalyũla kana kwambĩĩa ũvoo, na ĩla ũendeee kũtũmĩwa ĩla ũũngamĩte. Ethĩwa mũandĩko mũna wa kũalyũla ndwaĩ wa w'o kana nĩwavithũkanaa na ũvoo ũngĩ, ĩka ũkunĩkĩli vandũ va kwambĩĩa tene na tene. Mũandĩki nũleaa kũandĩka ĩngĩ ũvoo ũla wavĩndũiwe kuma wambĩĩw'a; Ĩvingũe ĩngĩ nĩ kana ũsisye ũvoo ũla wĩ vo.
 
 ŨNDŨ MŨTHENYA WA KWĨTHYĨWA NA KŨVINDA
-Ĩkalaa ũyĩka ũkunĩkĩli ĩũlũ wa kĩla kĩendeee ĩla ũendeee kũvĩndũa Mbivilia kana ĩla ũendeee kũvĩndũa syĩndũ ila syendekaa. Nyuva ĩvinda yĩngĩ ya kũthaũka (runtime) nthĩnĩ wa Setup, weka ndeto ĩla ĩneeneetwe, na ĩndĩ ũnyuva Apply Runtime nthĩnĩ wa Minecraft Control Center. Synix yũmbanaa ĩvinda ya kũthaũka kwa nzĩa yĩ kĩvathũkany'o, nĩyĩkalaa na mavalũa ma server.properties na ma World Folders, na nĩyĩkalaa yĩandĩkĩthĩtw'e ala mavĩndũiwe. Ndĩthĩawa yĩyambĩĩsya seva. Kĩthito kya kwambĩĩa nĩkyasiĩĩwe ĩla ĩvinda ya kũthaũka ĩandĩkĩtwe na yĩla yĩnyuvĩtwe yĩvathũkanĩte.
+Ĩkalaa ũyĩka ũkunĩkĩli ĩũlũ wa kĩla kĩendeee ĩla ũendeee kũvĩndũa Mbivilia kana ĩla ũendeee kũvĩndũa syĩndũ ila syendekaa. Wĩa wa kũseũvya → Server &amp; version → Save changes → Maũndũ ma w'o → Install / update. Synix yũmbanaa ĩvinda ya kũthaũka kwa nzĩa yĩ kĩvathũkany'o, nĩyĩkalaa na mavalũa ma server.properties na ma World Folders, na nĩyĩkalaa yĩandĩkĩthĩtw'e ala mavĩndũiwe. Ndĩthĩawa yĩyambĩĩsya seva. Kĩthito kya kwambĩĩa nĩkyasiĩĩwe ĩla ĩvinda ya kũthaũka ĩandĩkĩtwe na yĩla yĩnyuvĩtwe yĩvathũkanĩte.
 
 Kũsyokea maũndũ ala mavĩndũiwe ĩla seva yambĩĩw'e kũitethya. Ndũkasũanĩe kana nthĩ ĩla yambĩĩw'e na Minecraft nzaũ kana modũ syĩ kĩvathũkany'o nitonya kũtũmĩwa nesa nĩ ĩvinda ya tene ya kũthaũka; Vandũ va ũu, no ũsyokee kũũngamĩa ala angĩ.
 
@@ -12106,10 +12106,10 @@ Ethĩwa thĩna ũsu nũendeee, ĩandĩka ũndũ weekie, ĩvĩtyo yĩla weekie, n
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Syĩndũ ila syatũmĩawa kũseũvya simũ isu nĩ GameUserSettings.ini. Synix nĩyĩkalaa yĩsũvĩĩte ĩsandũkũ yĩu na ĩiũngamĩa mĩvango ya seva ĩla yĩ vo kwĩsĩla nzĩa sya kwambĩĩa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Nĩvethĩawa vata wa kũtumbĩthw'a kwa metamod:Source na SourceMod. Mĩthemba ya .smx ĩla ĩseũvĩtw'e ĩtw'ĩka fortressforever/addons/sourcemod/plugins; Mavuku ala matũmĩawa kũalyũla Mbivilia, mavukunĩ ma kũthaũka, na mavukunĩ ma kwongeleela ala matũmĩawa kũalyũla Mbivilia nĩmaumasya mavisa moo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Maũndũ ma Kũtũmĩa Ũtonyi wa Kũtũmĩa Indaneti</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>ŨNDŨ WA KWĨTHYĨWA KYA VATA NA KŨVINDA MODPACK ya Seva
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>ŨNDŨ WA KWĨTHYĨWA KYA VATA NA KŨVINDA MODPACK ya Seva
 1. Ĩka ũkunĩkĩli ĩũlũ wa kĩla kĩendeee na ũimĩsiĩĩa. Tũmĩa Synix wĩ na mĩvaka ya Windows.
-2. Ambĩĩsya na ũitũmĩa ũvoo ũla wosanĩte nesa vyũ na Mbivilia ya Minecraft, loader, na loader.
-3. Mods &amp; Plugins → Ĩsese ya Import / Update  ·  JAR / ZIP / MRPACK
+2. Ambĩĩsya na ũitũmĩa ũvoo ũla wosanĩte nesa vyũ na Mbivilia ya Minecraft, loader, na loader. Wĩa wa kũseũvya → Server &amp; version → Save changes → Maũndũ ma w'o → Install / update
+3. Nzĩa ya Kũtongoesya Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. O na ĩngĩ, ti lasima tũvathũkany'e nzĩa ila syĩtĩkĩlĩtw'e sya kũseũvya syĩndũ ila syĩtĩkĩlĩtw'e. Mavuku ma Modrinth ala matũmĩawa nĩ mũthũkũmi e weka na mavukunĩ ala matũmĩawa nĩ mũthũkũmi ti ma kũthoow'a.
 5. Sisya nesa kĩla kyesie kumĩthw'a, ũkunĩkĩli wa metadata, ũvoo ũla ũtaumĩthĩtw'e, na visa syonthe ila syaĩle kwongeleelwa, kũtũngĩwa, kana kũvetwa. Ĩka ũkunĩkĩli ethĩwa ve vata wa kũvĩndũa vala syumĩte na ethĩwa ve vata wa kwĩka ũu.
 6. Yambĩĩa na kw'oko ĩtina wa kũmwĩkĩa, soma kombiũta ĩsu, na ũyĩka ũkunĩkĩli ĩũlũ wa ũndũ ũendeee.
@@ -12572,14 +12572,14 @@ Sisya mũvĩla ũsu ũtanamba kũtwawa. Ũndũ ũsu ũtumĩte kũtũmĩwa syĩnd
 Kwa ID ĩla ĩtongoew'e nĩ mũnengani, Remove Selected ĩvetanga ID ĩsu nthĩnĩ wa ũvangĩthya wa Synix ũla ũtũmĩawa; ti ũndũ wa kũvĩndũa mĩvothi ĩla yĩkĩtwe moalyũku. Synix records changes itethasya, ĩndĩ ti o kũalyũla kwa kw'oko. Ĩka ũsũvĩo ũte wa kwĩkwatw'a wa kĩla kĩndũ: Kũvetanga mod no kũtume nthĩ yĩthĩwa ĩte laisi kwĩyumya kana kũvetanga ũvoo ũla wĩ nthĩnĩ wa mod.
 
 Tulakiti ĩte na kĩndũ yonanasya kana vai namba ingĩ sya kwongela ila syĩtĩkĩlĩtw'e ila syĩtĩkĩlanaa na kĩsio kĩla kyanyuviwe kya kũseũvya na kũmantha. Ĩka ũkunĩkĩli na ũisisya kĩla kĩandĩkĩtwe nthĩnĩ wa ũvoo ũsu, vala vaandĩkĩtwe, na vala vaandĩkĩtwe.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Tata ũvingũe Add Server → Game Support Catalog nĩ kana ũmanye maũndũ ala Synix wĩsĩ ĩũlũ wa ĩthaũ ũtanamba kũmba ũvoo. Katalogu ĩsu yĩ na maelesyo ala me nthĩnĩ wa ĩla vulongulamu wĩkĩĩte.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Tata ũvingũe Add Server → Game Support Catalog nĩ kana ũmanye maũndũ ala Synix wĩsĩ ĩũlũ wa ĩthaũ ũtanamba kũmba ũvoo. Katalogu ĩsu yĩ na maelesyo ala me nthĩnĩ wa ĩla vulongulamu wĩkĩĩte.
 
 1. Mantha ĩsyĩtwa ya ĩthaũ.
 2. Tũmĩa syĩndũ ila itũmĩawa kũĩkĩĩthya kana nĩ sya w'o kana ti sya w'o.
 3. Sisya mũvĩla ũsu na ũivingũa maũndũ ala me vo.
 4. Sisya ũvoo ũla ũandĩkĩtwe ĩũlũ wa kũseũvw'a kwa syĩndũ ila syendekaa, na ũndũ itonya kũtũmĩwa nĩ kombiũta.
 
-Ĩka ũkunĩkĩli nĩ kana wĩthĩe mũvĩla ndwĩsa kũthela. Minecraft's Java na Bedrock nĩ kĩlungu kĩmwe kya wĩa ũla ũendeee wa kũseũvya syĩndũ vandũ va kũtũmĩwa kwa nzĩa syĩ kĩvathũkany'o.
+Syĩndũ sya Kũvathũkany'a    •    Java / Bedrock → Mbulosua ya Kũsisya Syĩndũ → Minecraft
 
 Soma ŨNDŨ ŨNDŨ ŨTETHETYE
 Mbesa no ĩnengane ũtũmane ũtongoew'e, ũtũmane ũtongoew'e, ũtũmane ũtũmane, kana ũtũmane wĩ na mĩvaka mĩnini. Kĩsese kĩtawa Steam AppID nĩkyonanĩtye ũndũ mũvango ũsu ũendeee. ti lasima tũsembany'e kĩla kasandũkũ ka kũthaũka.
@@ -13011,17 +13011,17 @@ Ndũkamanthe simũ ya ZIP ĩla ĩendeee kũtũmĩwa. Ethĩwa mũvĩla ũsu nũen
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Syĩndũ ila syakwatĩkanaa</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Mavuku ala maseũvaw'a nĩmekĩawa Mods/UserCode. Kwatĩanĩa na Mbivilia ya Eco ya API na ũisũvĩa syĩndũ ila syaĩlĩte.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Ĩvindanĩ yĩĩ tũĩ ve wĩa ũendeee</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server yĩthĩawa yĩandĩkĩthw'e nĩ mũndũ ũendeee na wĩa ũsu. Ti kũtũngĩĩa na ti kũlikya kĩndũ kĩte vala kĩandĩkĩtwe Synix Mbesa ya kũthamĩĩa.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server yĩthĩawa yĩandĩkĩthw'e nĩ mũndũ ũendeee na wĩa ũsu. Ti kũtũngĩĩa na ti kũlikya kĩndũ kĩte vala kĩandĩkĩtwe Synix Mbesa ya kũthamĩĩa.
 
 Ũtanamba Kũtwaa Syĩndũ
 Ĩka ũvano wa kwĩsũvĩa wĩ kĩvathũkany'o, vamwe na ũvano ũla ũtonya kũtũmĩwa kũsiĩĩa syĩndũ ila syĩ nza wa folder ya kwĩsisya. Sisya mũvĩla ũsu na ũivĩndũa mũvangĩthya ũngĩ kana mũvangĩthya wa maũndũ ala ũtonya kwĩka nĩ kana wambĩĩe ĩla Synix ĩendeee kũũngamĩa.
 
 ĨTHYĨWA NA MŨTHENYA WA KŨLĨKANY'A
-1. Vĩndũa option Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Kĩndũ kĩngĩ — Vĩndũa option Add Server → Import Existing Server.
 2. Nyuva vala ve vulongulamu ya kũseũvya kombiũta, ĩndĩ ti vala ve vulongulamu, vala ve vulongulamu ya ZIP, kana vala ve vulongulamu ya kũthaũka.
 3. Eka Synix ĩmũtate, na ĩndĩ ũyĩka ũkunĩkĩli ĩũlũ wa mũvĩla ũla wonanĩtw'e, ĩkaseti yĩla yaumĩthĩtw'e, ũndũ ũtonya kũtethw'a, na maũndũ ala ũtũmĩaa.
 4. Nengane ĩsyĩtwa yĩ kĩvathũkany'o na ũimĩandĩkĩa mĩsoa ĩla ĩte vo.
-5. Tata ũmine kũtumbĩthw'a, ũvingũe Configure, na ũisyoka ũsisye nzĩa ila syatũmĩawa kũalyũla ũvoo ũsu.
+5. Minecraft → Wĩa wa kũseũvya → World &amp; network (Isio sya ũkanga)    •    Kĩndũ kĩngĩ — Tata ũmine kũtumbĩthw'a, ũvingũe Configure, na ũisyoka ũsisye nzĩa ila syatũmĩawa kũalyũla ũvoo ũsu.
 6. Tata ũendeee na wĩa ũsu, na ĩndĩ ũyambĩĩa kũũngamĩa. Ĩsisye kana nthĩ ĩla ĩvangĩtwe na ũndũ yĩvangĩtwe nĩyavangĩtwe nesa.
 
 ũalyũku wĩva?
@@ -13732,7 +13732,7 @@ Mĩio ya Satisfactory ĩla ĩtũmĩawa nĩ API yĩthĩawa yĩ nthĩnĩ wa Contro
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Ũtao wa kũtũmĩa CurseForge Ĩsomo ya kwĩka ũkunĩkĩli wa vitio yĩ na kyongo -mods Kũneena ũla w'o. Pakiti sya WindowsServer ila syaseũvaw'a na ila syatũmĩawa nĩ mũnengani syaĩle kũvw'ĩka; Ĩla mũndũ watũmĩa .uplugin e weka ndesa kwĩyĩandĩkĩthya ta mũnengani wa mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Endeea na maũndũ asu ĩtina wa kũsoma maũndũ ala waĩle kwĩka.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>ĨYONĨKYE</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Sisya Kĩsese kya Configure for an existing server, kana ũtũmĩe ĩsandũkũ ya kũvangĩĩa ĩla ũendeee kũmbany'a. Ekaa kũvĩndũa mĩvaka ĩla ĩkonetye mũvĩla waku.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Wĩa wa kũseũvya    •    Kĩndũ kĩngĩ — Sisya Kĩsese kya Configure for an existing server, kana ũtũmĩe ĩsandũkũ ya kũvangĩĩa ĩla ũendeee kũmbany'a. Ekaa kũvĩndũa mĩvaka ĩla ĩkonetye mũvĩla waku.
 
 MAVINDA MA KĨNDŨ NA MAVINDA MA KĨNDŨ
 Wĩa wa kwambĩĩa ũeleetw'e mũno ĩũlũ wa maũndũ ala ũtũmĩaa kũvangĩĩa maũndũ na ũndũ ũtonya kũtũmĩa mwĩao ũsu. Wĩa wa Advanced mode nĩwonanĩtye maũndũ angĩ makonetye maũndũ ma tekinolongyia, ta RCON na nzĩa ingĩ sya kwambĩĩsya. Kũvĩndũa maũndũ kũitonya kũvetanga maũndũ ala maandĩkĩtwe. Syĩndũ isu ilĩ syĩ kĩvathũkany'o ila syatũmĩawa kũĩkĩĩthya kana ũvoo ũla wĩ nthĩnĩ wa Discord nĩwĩanĩawa.

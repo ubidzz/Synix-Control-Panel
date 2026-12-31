@@ -11636,13 +11636,13 @@ Akabungwe ka ARK kakalanda iyi mod pa {2} ilyo mukatendeka ukubomfya server. Syn
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Ukupikula no Kuwamyako</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java alikwata rcon.password; Bedrock takwaba icibindo ca Java RCON. UTF-8 configuration support tailondolola ifyo cila kashita wa RCON alebomba. Tontonkanyeni pa cibusa wa kwa Lesa no mubomfi wakwe.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Twalilileni ukubika fyonse ifyaba mu ciputusha ne fyaba muli filelist.xml pamo no kutendeka ukubomfya ifiputusha mu nshila ya pa server. Ifyebo ifilanda pali ifi fishibilo fyaba mu kabuku ka butungulushi; ukubebeta inshila sha kubomfya.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Mulebomfya ili funde pa kupanga server yenu iya kubalilapo. Ba Synix balabomfya iyi kompyuta, e ico lekeni kompyuta ilebomba ilyo abantu balesefya. Tacilingile ukulembapo ifunde lya kutendeka pa kuti mulebomfya programu.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Mulebomfya ili funde pa kupanga server yenu iya kubalilapo. Ba Synix balabomfya iyi kompyuta, e ico lekeni kompyuta ilebomba ilyo abantu balesefya. Tacilingile ukulembapo ifunde lya kutendeka pa kuti mulebomfya programu.
 
-1. Isuleni Synix kabili lekeni SteamCMD ilembo lya kushininkisha ukuti yalicindama.
-2. Saleni Add Server, e lyo mupange server iipya. Nga ca kuti amafayili ya server yaliko kale, saleni Import Existing Server.
-3. Pali General, lembeni ishina lya server ilyaba fye bwino no kusalapo ukwangala. Nga ca kuti pali aya amepusho, saleni Baibolo iyo mwingatemwa ukubomfya, impapulo isho mwingatemwa ukubomfya, nelyo impapulo isho mwingatemwa ukukopolola.
+1. Synix → Server Dashboard → Minecraft    •    Bambi — Isuleni Synix kabili lekeni SteamCMD ilembo lya kushininkisha ukuti yalicindama.
+2. Minecraft → New server / Import server    •    Bambi — Saleni Add Server, e lyo mupange server iipya. Nga ca kuti amafayili ya server yaliko kale, saleni Import Existing Server.
+3. Minecraft → Server &amp; version (Ishina lya server, Ukubika akabokoshi)    •    Bambi — Pali General, lembeni ishina lya server ilyaba fye bwino no kusalapo ukwangala. Nga ca kuti pali aya amepusho, saleni Baibolo iyo mwingatemwa ukubomfya, impapulo isho mwingatemwa ukubomfya, nelyo impapulo isho mwingatemwa ukukopolola.
 4. Mufwile ukulakonka ifyo mulefwaya ukucita, kano fye nga ca kuti mulekabila ifintu fimbi. Moneni ifyebo fyaba pa mabula ya kutendeka ayo mwingabomfya no kupwisha ubwafya bwaba mu kutendeka ukutendeka.
-5. Saleni Save Server. Ici cilenga icikope ukubwelela ku dashboard; tacilolele mu kuti iyi programu yalipwisha ukubikako.
+5. Minecraft → Review → Install server    •    Bambi — Saleni Save Server. Ici cilenga icikope ukubwelela ku dashboard; tacilolele mu kuti iyi programu yalipwisha ukubikako.
 6. Saleni ici ciputusha no kusala Start. Lekeni ukupakisha no kupekanya ukutendeka ukupwa, ukulingana na fyonse ifyo Synix yalandapo.
 7. Mufwile ukupwisha ukuteyanya konse uko mwingabomfya, pamo nga ukupangana, ukulembesha akaunti, nelyo ukupanga iciputulwa mu-game server manager.
 8. Mufwile ukubomfya kompyuta nelyo foni imbi iyaba pa Intaneti. Nga ca kuti ifi fyabomba, mulingile ukulabomfya ifyebo fimo ilyo mushilabikapo ifyo mwingabomfya nelyo nga mwayalula ifintu ifingi.
@@ -11859,19 +11859,19 @@ Nga ca kuti umuntu afula ifyebo nelyo ifyebo, te kuti acimfye ukuteya. Mulebomfy
 2. Mufwile ukwalula ifyebo mu ciputulwa ca server pa kuti mulondolole amaluba, ama-tickers, na ma-password.
 
 3. Ifyebo fya pa lupili: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Saleni Minecraft ilyo mushilasala ifyo mwingabomfya nelyo ifyo mwingabomfya pa kulanshanya na bantu. Java na Bedrock ni misango ya server iyalekanalekana; Bedrock te Java loader.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Server Dashboard → Minecraft → Import server → Akabokoshi ka Server (Java → Start.bat, Bedrock → bedrock_server.exe). Saleni Minecraft ilyo mushilasala ifyo mwingabomfya nelyo ifyo mwingabomfya pa kulanshanya na bantu. Java na Bedrock ni misango ya server iyalekanalekana; Bedrock te Java loader.
 
 SET UP THE SERVER
-1. Pangeni inshila ya Minecraft no kusalapo Java nelyo Bedrock.
-2. Pa Java, saleni Baibolo ya Minecraft, loader, ne Baibolo ya loader iyapalana iyo abasalapo bapeela.
-3. Moneni icalo, inshila ya kubikamo ifyangalo, imipaka ya babikamo ifyangalo, icibukisho, ifipampulo, e lyo na mabala ya kucingililwa ayabapo.
-4. Sungeni no kutendeka ukupitila muli Synix.
-5. Ilyo mushilaisumina, mufwile ukulabelenga fyonse ifyo mwapanganapo nelyo ukutendeka fye ukucita fimo.
-6. Mulelolela icalo ukupwisha ukutwala, e lyo mulelonganika na kasuba ne ciputusha.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ishina lya server, Ukubika akabokoshi. Pa Java, saleni Baibolo ya Minecraft, loader, ne Baibolo ya loader iyapalana iyo abasalapo bapeela.
+3. World &amp; network → Mapa / icalo, Imbuto sha mu calo, Imikalile ya kwangala, Abayali ba Max, Amabwalo (Java → Server RAM (GB), Query, RCON)
+4. Ifya Kucita — Automation (AmaBackups, Ukubwelelapo) · Discord
+5. Review → Install server. Ilyo mushilaisumina, mufwile ukulabelenga fyonse ifyo mwapanganapo nelyo ukutendeka fye ukucita fimo.
+6. Ukutendeka. Mulelolela icalo ukupwisha ukutwala, e lyo mulelonganika na kasuba ne ciputusha.
 7. Mufwile ukutendeka ukubombesha ilyo mushilabomfya amaprogramu.
 
 Java NA BEDROCK
-Pali Java pali Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur apo ifilundwa fyabapo. Bomfyeni ifyebo na fimbi pa fyo mwingabomfya; Paper na Purpur balebomfya plugins, ilyo Fabric / Quilt, Forge, na NeoForge balebomfya ifyo bapanga. Ba Synix balalanda pa nshita ya kubomfya iyo basalapo ukufuma ku kabasa wabo.
+Java → Server &amp; version → Ulupungu lwa pa muulu + Umushipi. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ama plugini. Moneni metadata ya JAR ne fintu ifyo baipangila, moneni ifya kubikamo ifyebo, nelyo moneni iciputusha ca server icapwililika. Mulebomfya ifyangalo fya pa kompyuta ne fipangwa fya pa kompyuta. Ukufwailisha pa kuti umuntu atwalilile ukuwamya icikope, kwalicindama kabili takushininkishe ukuti icikope cili fye bwino nelyo ukuti fyonse ifyo bacita kuti fyabomba.
 
 Ba Bedrock balabomfya iciputusha ca Bedrock Dedicated Server kabili tababomfya ba Java.
 
@@ -11881,14 +11881,14 @@ Saleni inshila ya kukopolwelamo ifyebo ifyo mulefwaya. Fyenka filya ilembo lya M
 Fabric / Quilt, Forge, NeoForge, na plug-server packages te kuti bashinkanyepo. Nga ca kuti umuntu apanga ifikope nelyo amafolda ya plugins te kuti afike pa ciputulwa ca loader nelyo ca server. Ifyebo fya mu Baibolo te fya pa kompyuta nelyo ifya pa kompyuta.
 
 IFYO BAIBOLO ILANDA
-Configure manages server.properties and edition-specific settings. Java na kabili yalikwata inshila ya kutamba. Ifishinka na mafunde ya pa kompyuta fyaba fye ifyo Minecraft aleenekela.
+Ukupangwa kwa Server → Ulupungu (Java / Bedrock). Java na kabili yalikwata inshila ya kutamba. Ifishinka na mafunde ya pa kompyuta fyaba fye ifyo Minecraft aleenekela.
 
-Ukufuma mu Ciputulwa ca Server, open Minecraft Control Center. Pe bula lya Settings paliba ifyebo fya pa kompyuta ifyo bengalanshanyapo. Ukulemba Ifyebo kulalenga ukulemba ifyebo; Abalemba ifyebo balabomfya ifyebo ifyabapo pa kutungilila ifyebo. Fyonse fibili filapususha ifyo filepilibulwa ilyo server yaleka ukubomba. Ifishinka fya server.properties ifyaishibikwa pamo nga ifikuulwa, icipimo ca mutambi, icalo, umusambo, imikalile, ne fiputulwa fya ma-command-channel na fyo fikalondolola ifyo Synix yalemba. Ishina/MOTD ilyaishibikwa lyalipusana ne shina lya pa cifulo. Ifikope ifyo bashishibepo pa mod fyaba fye mu mafayili yabo.
+Muleke → Ifyakupatikisha &amp; ifyebo → Penda ifyebo ifyo basalapo / Ulupungu lwa kwa Kalinda. Mulebomfya amafayili ya server.properties ne mod/plugin. Ifishinka ifyo ba Synix babomfya filalundululwa nga ca kuti ba server.properties bafisunga. Ishina ililondololwa / MOTD lyalipusanako ne shina lya cifulo ilyali muli cino cipande. Ukubwelelapo ifyebo pa mpindi ya kubombomana.
 
 Synix alabelenga ifi fiputulwa ilyo ashilabelenga nelyo ukutendeka ukulemba, kabili nga ca kuti balepwisha ukubomfya Refresh. Nga ca kuti ifya kupempula fyali fye bwino nelyo nga fyalipusana ne fipe fimbi, mufwile ukwalula ubwafya ubo mwasanga pa nshita ya kutendeka ukubomfya server imiku iingi. Umupulushi akaana ukulemba ifyebo pa fipe fyacintilwe ukutula apo fyasuminishiwe; kuti mwatendeka ukuisula na kabili pa kuti mukwate ifyaba muli ici citabo.
 
 UKUYALULA ILYASHI LYA KWA SERVER
-Mufwile ukulasunga ifyebo fya pa kompyuta ilyo mushilabalula amavidio nelyo ifya kutungisha ifyebo. Saleni inshita ya kutendeka iya nomba line mu Setup, ipuseni impapulo iyo mwalebelenga, lyena saleni Apply Runtime mu Minecraft Control Center. Synix eipekanya inshita ya kutendeka iya pa lwesu, e lyo ne fitabo fya kutendekelapo ifyaba muli server.properties na mu ma world folders. Tacitendeka fye ukubomfya server. Ukutendeka kwalikakwa ilyo inshita ya kubomba iyalembelwe ne cipande ico basalapo tafyapusana.
+Mufwile ukulasunga ifyebo fya pa kompyuta ilyo mushilabalula amavidio nelyo ifya kutungisha ifyebo. Ukupangwa kwa Server → Server &amp; version → Save changes → Ulupungu lwa kwa Kalinda → Install / update. Synix eipekanya inshita ya kutendeka iya pa lwesu, e lyo ne fitabo fya kutendekelapo ifyaba muli server.properties na mu ma world folders. Tacitendeka fye ukubomfya server. Ukutendeka kwalikakwa ilyo inshita ya kubomba iyalembelwe ne cipande ico basalapo tafyapusana.
 
 Ukubwelelako ifyebo takupwishapo ukwaluka kwa calo ukucitilwe panuma ya kutendeka kwa server. Tamufwile ukutontonkanya ukuti icalo ico bafungulwile na Minecraft iipya nelyo ifyo bapangile kuti fyasendwa bwino nga ca kuti inshita ya kubomba iyaliko kale; Mufwile ukubweseshapo ifibombelo fyonse ifya kubomfya.
 
@@ -12106,10 +12106,10 @@ Nga ca kuti ubu ubwafya bwalitwalilila, mufwile ukulemba ifyo mwacitile, ifyo mw
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Icipempu ca pa kompyuta icitungulula GameUserSettings.ini. Ba Synix balacingilila ifyebo ifyo balemba no kutendeka ukubomfya ifipempu fya kutendeka.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Ilakabila ukupangwa kwa Metamod:Source ne SourceMod ukwapalana kuli iyi server. .smx plugins baipangila mu fortressforever/addons/sourcemod/plugins; Amafilimu, ifyebo fya pa kompyuta e lyo ne fipepala fya kubomfya ifyo bapilibula fyaba mu fitabo fyabo.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Ifyangalo Fya Kulonganinamo ne Fyangalo</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>IFYO MWINGASHILA INTANTE NA FYO MWINGASHILA
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>IFYO MWINGASHILA INTANTE NA FYO MWINGASHILA
 1. Kopololeni ifyebo fya pa server yonse no kufimfya server. Mulebomfya Synix nga mulefwaya ukubomfya ama- permissions ya Windows.
-2. Mufwile ukutendeka ukubika no kulabomfya ifyaba mu ciputulwa ca Minecraft, e lyo ne fyaba mu ciputulwa ca loader.
-3. Mods &amp; plugins → Iciputusha ca Import / Update  ·  JAR / ZIP / MRPACK
+2. Mufwile ukutendeka ukubika no kulabomfya ifyaba mu ciputulwa ca Minecraft, e lyo ne fyaba mu ciputulwa ca loader. Ukupangwa kwa Server → Server &amp; version → Save changes → Ulupungu lwa kwa Kalinda → Install / update
+3. Minecraft Control Center → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Tacilingile ukubomfya ba-mods ba server nga ca kuti tabalefwaya ukubomfya ba-mods ba-Include. Ifyebo fya Modrinth ifilanda fye pali kasitomala e lyo ne fipepala fya kushitikapo ifya kasitomala te kuti fyashitwe.
 5. Moneni ifyafuminemo mu kutamba, ifyo bashasunga metadata, ifyebo ifyo bashalembapo, na mafayilo yonse ayo mulefwaya ukubikako, ukwalula, nelyo ukufumyapo. Mufwile fye ukushininkisha nga ca kuti e lyo no kwaluka kwalicindama.
 6. Mufwile ukutendeka ukubelenga ilyo mwapwisha ukubikako kompyuta, e lyo mulebelenga no kushininkisha ukuti paliba icilonganino ico mwingabomfya.
@@ -12572,14 +12572,14 @@ Mufwile ukuleka ukwingila pa server ilyo tamulabomba. Ici cilenga ukuti impendwa
 Nga ca kuti pali ID iyo ababomfi batungulula, Remove Selected ilafumyapo iyi ID mu ciputulwa ca Synix ico basuminisha; tacili ciputulwa ca pa calo. Synix ilalemba ifyo yapanga, te fyonse ifyo yalemba. Mufwile ukulabomfya ama-backup ya pa server yonse: nga mwafumyapo mod kuti mwaleka ukutamba ifyebo nelyo kuti mwafumyapo ifyebo fyaba muli mod.
 
 Tabula ililipo lipilibula ukuti takwaba ifyebo ifilundwako ifilingana ne ncende iyo basalapo pa kutendeka ukubikamo na pa kufwaya. Tontonkanyeni pa fyo bafwaya pa diski no kutendeka ukufwaya ifyebo fyonse ifyo bakwete.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Isuleni Add Server → Game Support Catalog pa kuti mwishibe ifyo Synix aishiba pa cisabo ilyo mushilapanga icisabo. Muli ici citabo mwaba ifyebo ifyo mwingabomfya ilyo mwabikako programu.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Isuleni Add Server → Game Support Catalog pa kuti mwishibe ifyo Synix aishiba pa cisabo ilyo mushilapanga icisabo. Muli ici citabo mwaba ifyebo ifyo mwingabomfya ilyo mwabikako programu.
 
 1. Fwayeni ishina lya citabo.
 2. Mulebomfya ifipima ifya kulangilila, ifya kubomfya ifyebo, ifya kubomfya ifyebo, ifya kulangilila ukuti ifintu fyalicindama, nelyo ifya kwishiba bwino ifyebo pa kuti mulemona ifyebo.
 3. Saleni icikope no kushitulako ifyebo, nelyo dikisheni pa mutande.
 4. Belengeni ifyebo pa kutendeka ukubomfya, programu ya server, ifyo balingile ukukonka, e lyo ne fyebo fya kushininkisha.
 
-Fumyeni ifipima nga ca kuti mutebeto taulipo. Minecraft's Java and Bedrock's Ifyo basalapo ukucita fyaba mu mulimo wa kukuula ukucila ukubomfya ifintu fibili ifyalekanalekana.
+Amafilimu Ayayanguka    •    Java / Bedrock → Server Dashboard → Minecraft
 
 Mulebelenga Bwino Amano Yenu
 Umuntu kuti atemwa ukubomfya ifyebo fimo ifingamwafwa ukutwalilila ukubika amano ku fintu fimo, nelyo ukubomfya ifyebo fimo ifingamwafwa ukutwalilila ukubika amano ku fintu fimbi. Inshila ya kubomfya iyaba pa citabo nelyo Steam AppID ilondolola ifyo ukubomfya kwabomba; tailanda pa kusabankanya kwa fyangalo fyonse.
@@ -13011,17 +13011,17 @@ Mufwile ukulasunga ifyebo fya kubalilapo ilyo mwabwekeshapo ukubika pa cilimba n
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ifyacitike</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Ba Mods ababomfiwa bwino balabomfya Mods/UserCode. Ukupalana na Eco's version of API no kusunga ifyuma ifyalipo.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Pali ino nshita paliba ukulongana kwa pa server</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server ilembesha ifilonganino ifyo basuminisha ifyaba pa disk. Tacili cipya cipya kabili calipusanako no kutuma iciputusha ca kusenda ifya Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server ilembesha ifilonganino ifyo basuminisha ifyaba pa disk. Tacili cipya cipya kabili calipusanako no kutuma iciputusha ca kusenda ifya Synix.
 
 Ilyo Tamulafuma mu Calo ca Bulaya
 Kopololenipo ifya kubomfya, ukubikako fye ne fya kubomfya pa kufumyapo ifya kubomfya. Mufwile ukuleka ukubomfya server e lyo mufwile ukuleka ukubomfya manager nelyo scheduler ilyo ba Synix baleibomfya.
 
 MULASAMBISHA UKUSHIKA
-1. Saleni Add Server → Import Existing Server.
+1. Minecraft → Import server    •    Bambi — Saleni Add Server → Import Existing Server.
 2. Saleni akabokoshi ka kusefeshapo aka server, te akabokoshi ka shortcut, akabokoshi ka ZIP, nelyo akabokoshi ka game-client.
 3. Lekeni ba Synix balemushininkisha, lyena mulingile ukushininkisha ukuti balicimfishe iyi game, edition, executable, and settings.
 4. Mufwile ukupeela icipande ishina lya ciko kabili mufwile ukusanshamo ifishinka fyonse ifyalipo.
-5. Pwisha ukutwala, buula Configure, no kubelenga inshila ne fikuulwa.
+5. Minecraft → Ukupangwa kwa Server → World &amp; network (Amabwalo)    •    Bambi — Pwisha ukutwala, buula Configure, no kubelenga inshila ne fikuulwa.
 6. Beni abaiteyanya, e lyo muletendeka fye panono. Moneni nga ca kuti icalo na maconfigure ifyo balefwaya fyalifikilishiwa.
 
 IFI FYACINDA
@@ -13732,7 +13732,7 @@ Satisfactory's live API ifisolobelo fyaba mu Central Control Center kabili tafya
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Bomfyeni ID ya CurseForge pa kuti mulekonka ifyo balemba pa -mods. Ifikope fya WindowsServer ifyapangwa no kwishibikwa kwa kabanga bafwile ukupalana; ukukopolola fye .uplugin folder te kuti kulenge umuntu ukulembesha mod iyo abapeele.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Mufwile ukutwalilila fye ilyo mwapituluka mu fyo mwingacita pa kutendeka ukubomfya programu.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>BAALYALA</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Saleni Configure for an existing server, nelyo mulebomfya icipande ca setup ilyo mulefwaya ukupanga icipande. Mufwile ukwalula fye imipunda iyo mwingabomfya pa kusefya.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Ukupangwa kwa Server    •    Bambi — Saleni Configure for an existing server, nelyo mulebomfya icipande ca setup ilyo mulefwaya ukupanga icipande. Mufwile ukwalula fye imipunda iyo mwingabomfya pa kusefya.
 
 ILYASHI LYA BUTONTONTO E lyo ne LYA BUKUMA
 Umulimo wa kutendeka ulenga abantu baishiba ifya kubomfya pa kutendeka ukubomba imilimo e lyo ne fyo balingile ukucita pa kutendeka ukubomba imilimo. Mu nshila ya ku ntanshi mwaliba na fimbi ifya kubomfya, ukubikako fye ne RCON e lyo ne nshila sha kutendekelako. Nga ca kuti umuntu atendeka ukwingila mu mode, te kuti afumyepo ifyebo ifyo asunga. Ifyebo pa Discord filasangwa mu nshila shonse shibili.

@@ -11636,13 +11636,13 @@ ARK kupakua mod hii kutoka {2} wakati wewe kuanza server. Synix haikopi au kusaj
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Kupakua na Maendeleo</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java ina rcon.password; Bedrock haina kujengwa katika Java RCON mwisho. Msaada wa usanidi wa UTF-8 hauonyeshi utunzaji wa wahusika wa kila mteja wa RCON. Thibitisha seva halisi na mteja pamoja.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Weka kila pakiti ya maudhui na filelist.xml pamoja na kuwezesha pakiti katika usanidi wa seva. Maelezo yaliyochapishwa ya mwongozo wa bendera kulingana na toleo; kuthibitisha njia za sasa.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Tumia mwongozo huu kuunda server yako ya kwanza. Synix inaendesha kwenye PC hii, hivyo acha PC juu wakati watu ni kucheza. Si lazima kuandika amri ya uzinduzi kwa ajili ya usanidi wa kawaida mkono.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Tumia mwongozo huu kuunda server yako ya kwanza. Synix inaendesha kwenye PC hii, hivyo acha PC juu wakati watu ni kucheza. Si lazima kuandika amri ya uzinduzi kwa ajili ya usanidi wa kawaida mkono.
 
-1. Kufungua Synix na acha kuangalia kutegemea SteamCMD kumaliza.
-2. Chagua Ongeza Server, kisha uunda seva mpya. Ikiwa faili za seva tayari zipo, chagua kuagiza Server iliyopo badala yake.
-3. Katika General, kuingia jina server kipekee na kuchagua mchezo. Chagua toleo, toleo la mchezo, au kipakiaji ikiwa chaguzi hizo zipo.
+1. Synix → Dashibodi Server → Minecraft    •    Nyingine — Kufungua Synix na acha kuangalia kutegemea SteamCMD kumaliza.
+2. Minecraft → New server / Import server    •    Nyingine — Chagua Ongeza Server, kisha uunda seva mpya. Ikiwa faili za seva tayari zipo, chagua kuagiza Server iliyopo badala yake.
+3. Minecraft → Server &amp; version (Jina la seva, Weka folda)    •    Nyingine — Katika General, kuingia jina server kipekee na kuchagua mchezo. Chagua toleo, toleo la mchezo, au kipakiaji ikiwa chaguzi hizo zipo.
 4. Weka viwango vilivyopendekezwa isipokuwa unahitaji kitu kingine. Angalia kurasa za usanidi ulioamilishwa na kutatua ujumbe sahihi wa mipangilio inayohitajika chini.
-5. Chagua Save Server. Hii inaongeza kuingia kwenye dashibodi; haimaanishi mchezo umemaliza kufunga.
+5. Minecraft → Review → Install server    •    Nyingine — Chagua Save Server. Hii inaongeza kuingia kwenye dashibodi; haimaanishi mchezo umemaliza kufunga.
 6. Chagua chapisho hilo na uchague Kuanza. Ruhusu kupakua na kuanza maandalizi ya kwanza kumaliza, kufuata maelekezo yoyote Synix inaonyesha.
 7. Kukamilisha mipangilio yoyote inayomilikiwa na mchezo, kama vile makubaliano, kuingia akaunti, au kuunda kikao katika meneja wa seva yake ya ndani ya mchezo.
 8. Unganisha kutoka kwa kompyuta hii au kifaa kingine kwenye mtandao wako wa nyumbani. Baada ya kufanya hivyo, fanya nakala rudufu kabla ya kuongeza mods au kufanya mabadiliko makubwa.
@@ -11859,19 +11859,19 @@ Kufunga maelezo au rasilimali-mwangalizi dirisha haina kuacha mchezo. Tumia hatu
 2. Hariri script ya mipangilio ya seva kuamua orodha za uteuzi wa ramani, tickers, na nywila.
 
 3. Hati rasmi: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Chagua toleo Minecraft kabla ya kuchagua mods au mipangilio ya uhusiano. Java na Bedrock ni aina tofauti za seva; Bedrock si mzigo wa Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashibodi Server → Minecraft → Import server → Folda ya Seva (Java → Start.bat, Bedrock → bedrock_server.exe). Chagua toleo Minecraft kabla ya kuchagua mods au mipangilio ya uhusiano. Java na Bedrock ni aina tofauti za seva; Bedrock si mzigo wa Java.
 
 SET THE SERVER
-1. Unda kuingia Minecraft na kuchagua Java au Bedrock.
-2. Kwa Java, chagua toleo la Minecraft, loader, na toleo la loader sambamba inayotolewa na wachaguzi.
-3. Angalia ulimwengu, asili ya mchezo mode, mchezaji kikomo, kumbukumbu, bandari, na maeneo ya usalama kuwezeshwa.
-4. Hifadhi na Kuanza kupitia Synix.
-5. Soma makubaliano yoyote au uanze mara moja kabla ya kukubali.
-6. Kusubiri kwa ajili ya dunia kukamilisha kupakia, kisha kujiunga na matching toleo mteja na toleo.
+1. New server → Java / Bedrock
+2. Server &amp; version → Jina la seva, Weka folda. Kwa Java, chagua toleo la Minecraft, loader, na toleo la loader sambamba inayotolewa na wachaguzi.
+3. World &amp; network → Ramani / ulimwengu, Mbegu za ulimwengu, Njia ya mchezo, Wachezaji Max, Bandari (Java → Server RAM (GB), Query, RCON)
+4. Chaguo — Automation (Backups, Kuanza upya) · Discord
+5. Review → Install server. Soma makubaliano yoyote au uanze mara moja kabla ya kukubali.
+6. Kuanza. Kusubiri kwa ajili ya dunia kukamilisha kupakia, kisha kujiunga na matching toleo mteja na toleo.
 7. Kufuatilia ulimwengu wa kazi kabla ya kuongeza mods.
 
 Java NA BEDROCK
-Java uchaguzi ni Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, na Purpur ambapo builds zinapatikana. Tumia toleo na kujenga selectors; Paper na Purpur hutumia programu-jalizi, wakati Fabric / Quilt, Forge, na NeoForge hutumia mods zao zinazofanana. Synix hupakua runtime iliyochaguliwa kutoka kwa mtoa huduma wake rasmi.
+Java → Server &amp; version → Game toleo + Loader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Angalia metadata na dependencies JAR, kusimamia add-ons binafsi, au kuchunguza pakiti kamili server. Tumia pakiti halisi mchezo toleo na loader kujenga. Uchunguzi wa utangamano ni ushauri na hauonyeshi kwamba nambari ni salama au kwamba kila mod itafanya kazi.
 
 Bedrock inatumia rasmi Bedrock Server Dedicated mfuko na haina kutumia Java.
 
@@ -11881,14 +11881,14 @@ Chagua loader required na mods yako. Kupatanisha toleo Minecraft, loader, depend
 Fabric / Quilt, Forge, NeoForge, na programu-jalizi-server pakiti si kubadilishana. Kuunda folda ya mods au programu-jalizi haipaswi kusanikisha loader au mfumo wa seva unaohitajika. Browse Catalog si moja kwa moja modpack au dependence usakinishaji.
 
 JAMBO LA KUFANYA
-Configure inasimamia server.properties na mipangilio maalum ya toleo. Java pia inatoa mode Spectator. Thamani za kiufundi na amri kuweka fomu Minecraft inatarajia.
+Configuration Server → Toleo (Java / Bedrock). Java pia inatoa mode Spectator. Thamani za kiufundi na amri kuweka fomu Minecraft inatarajia.
 
-Kutoka Chaguzi Server, kufungua Minecraft Control Center. Ukurasa wake Mipangilio unaorodhesha faili editable Configuration ya server. Hariri faili hutoa uhariri wa maandishi; Structured Mhariri hutoa muhariri zilizopo format-kujua. Wote kuhifadhi mabadiliko wakati server ni kusimamishwa. Kujulikana server.properties maadili kama vile bandari, mchezaji kikomo, dunia, mbegu, mode, na amri-channel mipangilio pia update kuingia kuhifadhiwa ya Synix. Jina lililotangazwa/MOTD ni tofauti na jina la kuingia la ndani. Mipangilio ya mod haijulikani kukaa katika faili zao wenyewe.
+Acha → Mipangilio &amp; faili → Hariri faili iliyochaguliwa / Mhariri wa umbo. Hariri server.properties na mod / Plugin config files. Thamani zinazotumiwa na Synix zinahaririwa wakati server.properties imehifadhiwa. Jina la matangazo / MOTD ni tofauti na jina la ndani ya kuingia hii. Sasisha upya uhariri wa mpangilio wa nje wakati umesimama.
 
 Synix kusoma upya mipangilio hii kabla ya kuhariri kuingia au kuanza, na wakati Refresh ni kutumika wakati kusimamishwa. Ikiwa uhariri wa nje sio halali au unakutana na chapisho lingine, kurekebisha shida iliyotajwa badala ya kuanza seva mara kwa mara. Mhariri anakataa kuandika faili iliyobadilishwa tangu kufunguliwa; kufungua upya ili kupakia maudhui mapya.
 
 KUBADILISHA WAKATI WA SERVER
-Weka salama kamili ya seva kabla ya kubadilisha matoleo au loaders. Chagua wakati mpya wa kukimbia katika Kuanzisha, hifadhi kuingia kuchunguzwa, kisha chagua Tumia wakati wa kukimbia katika Minecraft Kituo cha Kudhibiti. Synix huandaa runtime rasmi tofauti, huhifadhi server.properties na folda za ulimwengu, na kurekodi faili za runtime zilizobadilishwa. Si moja kwa moja kuanza server. Kuanza ni kuzuia wakati kurekodi runtime na profile kuchaguliwa kutofautiana.
+Weka salama kamili ya seva kabla ya kubadilisha matoleo au loaders. Configuration Server → Server &amp; version → Save changes → Maoni ya jumla → Install / update. Synix huandaa runtime rasmi tofauti, huhifadhi server.properties na folda za ulimwengu, na kurekodi faili za runtime zilizobadilishwa. Si moja kwa moja kuanza server. Kuanza ni kuzuia wakati kurekodi runtime na profile kuchaguliwa kutofautiana.
 
 Rollout ya faili si kufuta mabadiliko ya dunia kufanywa baada ya seva kuanza. Kamwe kudhani dunia kufunguliwa na Minecraft mpya au mods tofauti inaweza salama kupakiwa na runtime zamani; kupata back-up kamili kufanana badala yake.
 
@@ -12106,10 +12106,10 @@ Ikiwa tatizo linaendelea, andika hatua, kosa sahihi, na kifupi kilichopangwa kab
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Server kujitolea huunda GameUserSettings.ini. Synix huhifadhi faili iliyozalishwa na hutumia mipangilio ya seva iliyotolewa kupitia chaguzi za uzinduzi.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Inahitaji Metamod:Source na SourceMod build sambamba kwa toleo hili server. Compiled .smx Plugins kwenda katika fortressforever/addons/sourcemod/plugins; Tafsiri zinazoambatana, gamedata na upanuzi huhifadhi folda zao zilizoandikwa.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Majaribio ya Kuunganisha na Idadi ya Wachezaji</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALL au updated Server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALL au updated Server MODPACK
 1. Fanya backup kamili ya seva na kusimamisha server. Tumia Synix na ruhusa za kawaida Windows.
-2. Weka na kutumia pakiti sahihi Minecraft toleo, loader, na loader kujenga kwanza.
-3. Mods &amp; Plugins → Pakiti ya kuagiza / sasisha  ·  JAR / ZIP / MRPACK
+2. Weka na kutumia pakiti sahihi Minecraft toleo, loader, na loader kujenga kwanza. Configuration Server → Server &amp; version → Save changes → Maoni ya jumla → Install / update
+3. Minecraft Kituo cha Udhibiti → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Optional server mods ni skipped isipokuwa ni pamoja optional server mods ni kuchaguliwa. Msaada wa Modrinth kwa wateja tu na overrides za wateja haziingiwi.
 5. Angalia matokeo ya skanning, kuangalia metadata, yaliyomo skip, na kila faili kuongezwa, kubadilishwa, au kuondolewa. Thibitisha tu ikiwa chanzo na mabadiliko ni sahihi.
 6. Kuanza kwa mikono baada ya kufunga, kusoma konzoli, na mtihani sambamba uhusiano mteja.
@@ -12572,14 +12572,14 @@ Acha seva kabla ya Roll Back Import. Hii inabadilisha uagizaji wote uliochaguliw
 Kwa ID inayodhibitiwa na mtoa huduma, Ondoa iliyochaguliwa huondoa ID hiyo kutoka kwa usanidi wa Synix unaoungwa mkono; si rollback ndani ya mfuko. Synix rekodi mabadiliko ni kufanya, si kila hariri mwongozo. Kudumisha chelezo huru kamili ya seva: kuondoa mod inaweza kufanya ulimwengu unloadable au kuondoa maudhui yaliyomilikiwa na mod.
 
 Jedwali tupu ina maana hakuna add-ons mkono mechi ya eneo la kufunga na utafutaji kuchaguliwa. Fungua Utafutaji na uangalie wasifu, folda, na mfumo kabla ya kudhani faili zote kwenye diski zilitafutwa.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Fungua Ongeza Server → Msaada wa Mchezo Catalog ili kuangalia nini Synix anajua kuhusu mchezo kabla ya kuunda kuingia. Orodha hiyo inatumia maelezo yaliyoorodheshwa kwenye programu yako iliyowekwa.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Fungua Ongeza Server → Msaada wa Mchezo Catalog ili kuangalia nini Synix anajua kuhusu mchezo kabla ya kuunda kuingia. Orodha hiyo inatumia maelezo yaliyoorodheshwa kwenye programu yako iliyowekwa.
 
 1. Tafuta jina la mchezo.
 2. Tumia usanidi, mchezaji-data, crossplay, utangamano, au uthibitisho filters kupunguza orodha.
 3. Chagua mchezo na ufungue maelezo yake, au bonyeza mara mbili kwenye safu yake.
 4. Soma usanidi mkono, programu server, mahitaji ya awali, na uthibitisho habari.
 
-Futa vichungi ikiwa mchezo haupo bila kutarajiwa. Minecraft Java na uchaguzi Bedrock ni sehemu ya mtiririko wake wa kazi ya usanidi badala ya mifumo miwili ya kubadilishana mod.
+Vichujio Vinavyoonekana    •    Java / Bedrock → Dashibodi Server → Minecraft
 
 Soma UFAHISI WAKE kwa Uangalifu
 Profaili inaweza kutoa utaratibu wa kudhibitiwa, usanidi ulioongozwa, mipangilio ya kuzindua, au msaada mdogo / msingi. Utekelezaji ulioorodheshwa au Steam AppID huelezea jinsi usakinishaji unavyofanya kazi; haina kuthibitisha kila mchezo kutolewa.
@@ -13011,17 +13011,17 @@ Weka nakala rudufu ya awali mpaka umejaribu seva iliyorudishwa na uhusiano wa mt
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenarios</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Sambamba compiled mods kwenda katika Mods / UserCode. Kufanana na toleo Eco ya API na kuhifadhi mali zinazohitajika.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Operesheni ya seva sasa iko katika mchakato</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Kuagiza Server zilizopo inarekodi usakinishaji unaoungwa mkono ambao tayari uko kwenye diski. Si reinstall na ni tofauti na kuagiza kamili Synix pakiti ya uhamisho.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Kuagiza Server zilizopo inarekodi usakinishaji unaoungwa mkono ambao tayari uko kwenye diski. Si reinstall na ni tofauti na kuagiza kamili Synix pakiti ya uhamisho.
 
 Kabla ya Kuingiza
 Fanya chelezo tofauti, ikiwa ni pamoja na kuhifadhi yoyote nje ya folda ya usakinishaji. Kuzuia seva na kulemaza meneja mwingine au scheduler ambayo inaweza kuanza wakati Synix ni kusimamia.
 
 KUREGESHA UTAJIRI
-1. Chagua Ongeza Server → Chukua Server iliyopo.
+1. Minecraft → Import server    •    Nyingine — Chagua Ongeza Server → Chukua Server iliyopo.
 2. Chagua folda halisi ya usakinishaji wa seva, sio njia fupi, faili ya ZIP, au folda ya mteja wa mchezo.
 3. Hebu Synix kuchunguza, kisha kuthibitisha mchezo kugunduliwa, toleo, kutekelezwa, na mipangilio.
 4. Toa jina la kipekee na kujaza thamani yoyote inayokosekana.
-5. Kumaliza kuagiza, kufungua Configure, na kuchunguza njia zake na bandari.
+5. Minecraft → Configuration Server → World &amp; network (Bandari)    •    Nyingine — Kumaliza kuagiza, kufungua Configure, na kuchunguza njia zake na bandari.
 6. Kuendesha Tayari, kisha kufanya kuanza moja kudhibitiwa. Angalia kama ulimwengu na usanidi uliotarajiwa ulikuwa umepakiwa.
 
 MATOKEO YA MUHIMU
@@ -13732,7 +13732,7 @@ Satisfactory ya kuishi API chaguzi ni mali yake Control Center na ni tofauti na 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Tumia amri CurseForge ID ya mradi na mchezo -mods hoja. Kupika WindowsServer vifurushi na utambulisho wa mtoa lazima kufanana; kunakili folda .uplugin peke yake haina kujiandikisha mtoaji kudhibitiwa mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Endelea tu baada ya kuchunguza hatua zinazohitajika za usanidi.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Tayari</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Chagua Configure kwa seva iliyopo, au tumia dirisha la usanidi wakati wa kuunda moja. Badilisha tu maeneo ambayo yanahusiana na mchezo wako.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configuration Server    •    Nyingine — Chagua Configure kwa seva iliyopo, au tumia dirisha la usanidi wakati wa kuunda moja. Badilisha tu maeneo ambayo yanahusiana na mchezo wako.
 
 Njia za Kuanza na Zilizoendelea
 Njia Beginner inasisitiza mipangilio ya kawaida na kupendekeza utaratibu wa uzinduzi. Hali ya juu inaonyesha udhibiti wa ziada wa kiufundi, ikiwa ni pamoja na RCON inayoungwa mkono na chaguzi za uzinduzi hasi. Kubadili modes si kufuta thamani zilizohifadhiwa. Ujumbe wa Discord unapatikana katika njia zote mbili.

@@ -11636,13 +11636,13 @@ Ka tango a ARK i tenei mod mai i {2} ka timata koe i te tūmau. Kaore a Synix e 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Tikiake me te Whakatairanga</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Kei a Java te rcon.password; Ko te Bedrock kahore i hanga-i roto Java RCON mutunga. Kaore te tautoko whirihoranga UTF-8 e whakaatu i te whakahaere tohu o nga kaihoko RCON katoa. Tirohia te tūmau tika me te kiritaki tahi.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Kia mau te kohinga ihirangi katoa me te filelist.xml ki a koe me te whakahohe i nga kohinga i roto i te whirihoranga o te tūmau. ngā taipitopito o nga tohu aratohu kua whakaputaina e whakawhirinaki ana ki te putanga; whakamātautau i ngā ara o nāianei.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Whakamahia tēnei aratohu ki te hanga i tō tūmau tuatahi. Ka whakahaerehia e Synix i runga i tenei PC, na waiho te PC i runga i te hunga e tākaro ana. E kore e hiahia ana koe ki te tuhi i te whakahau whakarewa mo te whakatakotoranga tautoko noa.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Whakamahia tēnei aratohu ki te hanga i tō tūmau tuatahi. Ka whakahaerehia e Synix i runga i tenei PC, na waiho te PC i runga i te hunga e tākaro ana. E kore e hiahia ana koe ki te tuhi i te whakahau whakarewa mo te whakatakotoranga tautoko noa.
 
-1. Whakatūwhera Synix me te tuku i te SteamCMD whakawhirinaki tirohia mutu.
-2. Tīpakohia Tāpiri Tūmau, ka hanga i te tūmau hou. Mēnā kei te wātea kē ngā kōnae tūmau, tīpakohia te Kawemai Tūmau Tūturu hei utu.
-3. I runga i General, tomo he ingoa tūmau ahurei me te tīpako i te kēmu. Whiriwhiria te putanga, te putanga kēmu, te kaituku mēnā ka puta ēnei kōwhiringa.
+1. Synix → Te Papapātuhi Tūmau → Minecraft    •    Ētahi atu — Whakatūwhera Synix me te tuku i te SteamCMD whakawhirinaki tirohia mutu.
+2. Minecraft → New server / Import server    •    Ētahi atu — Tīpakohia Tāpiri Tūmau, ka hanga i te tūmau hou. Mēnā kei te wātea kē ngā kōnae tūmau, tīpakohia te Kawemai Tūmau Tūturu hei utu.
+3. Minecraft → Server &amp; version (Ingoa tūmau, Whakauruhia te kōpaki)    •    Ētahi atu — I runga i General, tomo he ingoa tūmau ahurei me te tīpako i te kēmu. Whiriwhiria te putanga, te putanga kēmu, te kaituku mēnā ka puta ēnei kōwhiringa.
 4. Kia mau ki ngā uara e tūtohutia ana, mēnā kāore koe e hiahia ki tētahi atu mea. Tirohia ngā whārangi whakatūnga āhei, me te whakatau i te karere whakatūnga tika e hiahiatia ana i te raro.
-5. Tīpakohia Whakaorangia Tūmau. Ka tāpiri tēnei i tētahi īmēra ki te papapātuhi; ehara i te mea kua oti te tāutanga o te kēmu.
+5. Minecraft → Review → Install server    •    Ētahi atu — Tīpakohia Whakaorangia Tūmau. Ka tāpiri tēnei i tētahi īmēra ki te papapātuhi; ehara i te mea kua oti te tāutanga o te kēmu.
 6. Tīpakohia taua tomokanga, ka tīpako Tīmata. Whakaaetia te tikiake me te tīmatanga tuatahi o te whakarite kia oti, whai i nga tohutohu katoa e whakaatuhia ana e Synix.
 7. Whakamahia tetahi whakatakotoranga e ana i te keemu, penei i te kirimana, te takiuru i te kaute, te hanga huihuinga ranei i roto i tana kaiwhakahaere tūmau i roto i te keemu.
 8. Whakauruhia mai i tēnei rorohiko, i tētahi atu pūrere rānei o tō whatunga kāinga. I te wa e mahi ana, hangahia he tārua i mua i te tāpiri i ngā whakahoutanga, i te whakarerekētanga nui rānei.
@@ -11859,19 +11859,19 @@ Kaore te kati i tetahi matapihi taipitopito, matapihi aroturuki rauemi ranei e m
 2. Whakatika i te tuhinga tautuhinga tūmau ki te tautuhi rārangi tīpako mahere, tickers, me kupuhipa.
 
 3. Tuhinga o mua: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Whiriwhiria te putanga Minecraft i mua i te whiriwhiri i nga mods, i nga tautuhinga hononga ranei. Ko te Java me te Bedrock he momo tūmau motuhake; Ko te Bedrock ehara i te kawenga Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Te Papapātuhi Tūmau → Minecraft → Import server → Kōpaki tūmau (Java → Start.bat, Bedrock → bedrock_server.exe). Whiriwhiria te putanga Minecraft i mua i te whiriwhiri i nga mods, i nga tautuhinga hononga ranei. Ko te Java me te Bedrock he momo tūmau motuhake; Ko te Bedrock ehara i te kawenga Java.
 
 Whakaritehia te Kaiwhakahaere
-1. Waihangahia he tomokanga Minecraft me te tīpako Java ranei Bedrock.
-2. Mo te Java, tīpakohia te putanga Minecraft, loader, me te putanga loader hototahi e tukuna ana e nga kaitono.
-3. Tirohia te ao, te aratau taakaro taketake, te rohe kaitakaro, te mahara, nga tauranga, me nga mara haumaru kua whakahohehia.
-4. Whakaorangia me te Tīmata i roto i Synix.
-5. Pānuihia tētahi whakaaetanga, te tīmata tuatahi rānei i mua i tō whakaae ki a ia.
-6. Kia tatari te ao kia oti te uta, ka uru ki te putanga me te putanga kiritaki e hototahi ana.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ingoa tūmau, Whakauruhia te kōpaki. Mo te Java, tīpakohia te putanga Minecraft, loader, me te putanga loader hototahi e tukuna ana e nga kaitono.
+3. World &amp; network → Ngā mahere / ao, Ngā purapura o te ao, Aratau kēmu, Ngā kaitākaro Max, Ngā tauranga (Java → Tūmau RAM (GB), Query, RCON)
+4. He kōwhiringa — Automation (Ngā pūrua, Whakatū anō) · Discord
+5. Review → Install server. Pānuihia tētahi whakaaetanga, te tīmata tuatahi rānei i mua i tō whakaae ki a ia.
+6. Tīmata. Kia tatari te ao kia oti te uta, ka uru ki te putanga me te putanga kiritaki e hototahi ana.
 7. Whakahoki i te ao mahi i mua i te tāpiri i mods.
 
 Java me te BEDROCK
-Kei roto i nga kōwhiringa Java ko te Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, me Purpur e waatea ana nga hanga. Whakamahia te putanga me te hanga tīpako; Ko Paper me Purpur e whakamahi ana i nga taapiri, ko Fabric / Quilt, Forge, me NeoForge e whakamahi ana i a raatau mods e hototahi ana. Ka tango a Synix i te wa whakahaere kua tohua mai i tana kaiwhakarato mana.
+Java → Server &amp; version → Te putanga kēmu + Kawenga. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Ngā tāpiri. Tirohia nga raraunga metadata me nga whakawhirinaki o te JAR, whakahaere i nga taapiri takitahi, arotake ranei i te kohinga tūmau katoa. Whakamahia te putanga kēmu tika o te kohinga me te hanga kawenga. He tohutohu ngā whakamātautau hototahi, ā, kāore e whakaatu ana he haumaru te waehere, he pai rānei te mahi o ngā mod katoa.
 
 Kei te whakamahi a Bedrock i te kohinga tūmau whakatapua a Bedrock me te kore e whakamahi i a Java.
 
@@ -11881,14 +11881,14 @@ Whiriwhiria te kaikawe e hiahiatia ana e o mods. Whakataurite ki te putanga Mine
 Ko te Fabric / Quilt, Forge, NeoForge, me nga kohinga tūmau taapiri kaore e taea te whakawhiti. Kaore te hanga i tetahi kōpaki mods, plugins ranei e whakauru i te kaikawe kawenga me te anga tūmau e hiahiatia ana. Ko te Pūkete Kātuaka ehara i te modpack aunoa, i te tāuta whakawhirinaki ranei.
 
 Te whakatakotoranga
-Whakahaerehia te whirihora server.properties me nga tautuhinga motuhake o te putanga. Ka whakaratohia hoki e Java te aratau Spectator. Ko nga uara hangarau me nga whakahau ka mau tonu ki te ahua e tumanakohia ana e Minecraft.
+Te whakatakotoranga tūmau → Te putanga (Java / Bedrock). Ka whakaratohia hoki e Java te aratau Spectator. Ko nga uara hangarau me nga whakahau ka mau tonu ki te ahua e tumanakohia ana e Minecraft.
 
-Mai i ngā Kōwhiringa Tūmau, whakatuwherahia te Minecraft Control Center. Ko tōna whārangi Whakaritea e whakarārangitia ana ngā kōnae whirihoranga ka taea te whakatika i te tūmau. Whakahaerehia te Kōnae e whakarato ana i te whakatika kuputuhi; Ka whakaratohia e Structured Editor te kaiwhakatikatika hōputu-whakaaro o mua. E rua te whakaora i ngā huringa i te wā e tū ana te tūmau. Ko nga uara server.properties e mohiotia ana penei i nga tauranga, te rohe kaitakaro, te ao, te purapura, te aratau, me nga tautuhinga o te awa whakahau ka whakahoutia ano hoki te whakauru kua tiakina a Synix. Ka wehe te ingoa kua tūtohutia/MOTD i te ingoa whakauru ā rohe. E noho ana ngā tautuhinga o te mod kāore e mōhiotia i roto i ō rātou ake kōnae.
+Whakamutua → Nga tautuhinga me nga konae → Whakatika i te kōnae kua tohua / Kaituhi hanganga. Whakatika server.properties me ngā kōnae whirihoranga mod/plugin. Ko nga uara e whakamahia ana e Synix ka whakakotahihia ina tiakina a server.properties. Ko te ingoa whakatairanga / MOTD he wehe i te ingoa rohe o tenei whakauru. Whakahoutia te whakahou i nga whakatika whirihoranga o waho i te wa e mutu ana.
 
 Ka pānuihia anō e Synix ēnei tautuhinga i mua i te whakatika i te tomokanga, i te tīmatanga rānei, me te wā e whakamahia ana a Refresh i te wā e mutu ana. Mena he koreutu te whakatika o waho, he tautohetohe ranei ki tetahi atu tuhinga, whakatikahia te raru i tapaina hei utu mo te whakaoho i te tūmau. Ka whakakahore te kaituhi ki te tuhi i tētahi kōnae kua hurihia mai i tōna whakatuwheratanga; Whakatūwhera anō ki te tāuta i ngā ihirangi hou.
 
 KA WHAKAMAHI I TE WHAKAMAHI WHAKAMAHI
-Me pupuri i tētahi pūrua tūmau tonu i mua i te huri i ngā putanga, i ngā kawenga rānei. Tīpakohia te wā rere hou i roto i Te whakaturia, whakaora i te tomokanga arotakehia, ka tīpako Whakamahia Runtime i roto i Minecraft Control Center. Kei te whakarite a Synix i te wa whakahaere mana motuhake, kei te pupuri i a server.properties me nga kōpaki o te ao, me te tuhi i nga konae wa whakahaere kua whakakapi. E kore e tīmata aunoa te tūmau. Ka aukatihia te tiimata i te wa e kore ai e whakaae te wa rere kua tuhia me te pūkete kua tohua.
+Me pupuri i tētahi pūrua tūmau tonu i mua i te huri i ngā putanga, i ngā kawenga rānei. Te whakatakotoranga tūmau → Server &amp; version → Save changes → He tirohanga whānui → Install / update. Kei te whakarite a Synix i te wa whakahaere mana motuhake, kei te pupuri i a server.properties me nga kōpaki o te ao, me te tuhi i nga konae wa whakahaere kua whakakapi. E kore e tīmata aunoa te tūmau. Ka aukatihia te tiimata i te wa e kore ai e whakaae te wa rere kua tuhia me te pūkete kua tohua.
 
 Kāore te whakahē i tētahi kōnae e whakakore i ngā huringa o te ao i mahia i muri i te tīmata o te tūmau. Kaua rawa e whakaaro he ao ka whakatuwherahia me te Minecraft hou, he rereke ranei nga waahanga ka taea te utaina ma te wa whakahaere tawhito; whakahoki mai i te pūrua katoa e ōrite ana hei utu.
 
@@ -12106,10 +12106,10 @@ Mena kei te haere tonu te raru, tuhi i te mahi, i te hapa tika, me tetahi waahan
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Ka hangaia e te tūmau motuhake a GameUserSettings.ini. Ko te Synix e tiaki ana i taua konae i hangaia, me te whakahaere i nga tautuhinga tūmau e whakaratohia ana ma nga waahanga whakarewa.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>E hiahiatia ana he hanganga hototahi a Metamod:Source me SourceMod mo tenei putanga tūmau. E haere ana ngā tāpiri .smx i whakahaeretia ki roto i te fortressforever/addons/sourcemod/plugins; kei te pupuri i ngā kōpaki tuhinga o ngā whakamāoritanga, ngā raraunga kēmu me ngā whakawhānui e haere tahi ana.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Nga Whakamātautau Hononga me nga Kaute Kaiwhakahaere</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>WHAKAMAHI, WHAKAMAHI rānei i tētahi MODPACK Tūmau
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>WHAKAMAHI, WHAKAMAHI rānei i tētahi MODPACK Tūmau
 1. Hangaia he pūrua tūmau tonu, ka mutu te tūmau. Whakamahia te Synix me nga whakaaetanga Windows noa.
-2. Whakaritehia me te tono i te putanga Minecraft tika o te kohinga, loader, me te hanga loader tuatahi.
-3. Mods &amp; tāpiri → Te kohinga kawemai / whakahou  ·  JAR / ZIP / MRPACK
+2. Whakaritehia me te tono i te putanga Minecraft tika o te kohinga, loader, me te hanga loader tuatahi. Te whakatakotoranga tūmau → Server &amp; version → Save changes → He tirohanga whānui → Install / update
+3. Minecraft Pūnaha Whakahaere → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Ka mahue nga mods tūmau kōwhiringa, ki te kore e tīpakohia te whakauru i nga mods tūmau kōwhiringa. Kaore e kawemaihia nga tohu Modrinth mo te kiritaki anake me nga whakawhitinga kiritaki.
 5. Tirohia te hua o te tātari, te tirotiro i nga metadata, te ihirangi kua mahue, me nga konae katoa hei taapiri, hei whakakapi, hei tango ranei. Me whakapumautia anake mēnā he tika te pūtake me ngā huringa.
 6. Tīmata ā-ringa i muri i te tāutanga, pānuihia te papapātuhi, me te whakamātautau i te hononga kiritaki ōrite.
@@ -12572,14 +12572,14 @@ Whakamutua te tūmau i mua i te whakaheke. Mā tēnei e whakahē te kawemai kato
 Mo te ID e whakahaerehia ana e te kaiwhakarato, ka tango a Remove Selected i taua ID mai i te whirihoranga tautoko a Synix; Ehara tēnei i te whakakorenga o te kohinga ā-rohe. Kei te tuhi a Synix i nga huringa e mahia ana, ehara i nga whakatika ā-ringa katoa. Kia mau ki ngā tārua tūmau tonu motuhake: ka taea e te tango i tētahi mod te whakakore i tētahi ao, te tango rānei i ngā ihirangi o te mod.
 
 Ko te tepu tōtika te tikanga e kore add-ons tautokona ōrite ki te wāhi tāuta tīpakohia, me te rapu. Tuhia te Rapu me te tirotiro i te pūkete, te kōpaki, me te anga i mua i te whakaaro kua rapuhia nga konae katoa i runga i te kōpae.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Whakatūwhera Tāpiri Tūmau → Tautoko Game Catalog ki te tirotiro i te aha e mohio ana Synix e pā ana ki te kēmu i mua i te hanga i te tomo. Ka whakamahia e te kāri ngā tautuhinga kei roto i tō taupānga tāuta.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Whakatūwhera Tāpiri Tūmau → Tautoko Game Catalog ki te tirotiro i te aha e mohio ana Synix e pā ana ki te kēmu i mua i te hanga i te tomo. Ka whakamahia e te kāri ngā tautuhinga kei roto i tō taupānga tāuta.
 
 1. Rapua te ingoa o te kēmu.
 2. Whakamahia te whirihoranga, kaitākaro- raraunga, crosssplay, hototahi, tohu tohu ranei ki te whakaiti i te rārangi.
 3. Tīpakohia te kēmu, ka whakatuwhera i ōna taipitopito, ka pāwhiri rua rānei i tōna rarangi.
 4. Pānuitia te tautuhinga tautoko, pūmanawa tūmau, whakaritenga, me te mōhiohio whakamātautau.
 
-Whakakorea ngā pūkaha mēnā kāore te kēmu i te tūmanako. Ko te kōwhiringa Minecraft o Java me Bedrock he wāhanga o tona aronga mahi whakatakotoranga, kaua e rua ngā pūnaha mod whakawhiti.
+Nga Pūtea Maama    •    Java / Bedrock → Te Papapātuhi Tūmau → Minecraft
 
 Pānuitia āta whakaaroa ngā kaha
 Ka taea e te pūkete te tuku i te whirihoranga whakahaere, te whakatakotoranga arataki, nga tautuhinga whakarewatanga, te tautoko iti / taketake ranei. Ka whakaahuatia e tētahi tāuta whakakoi, te Steam AppID rānei te āhua o te mahi o te tāuta; kāore i te whakamana i ngā putanga kēmu katoa.
@@ -13011,17 +13011,17 @@ Kia mau ki te tārua taketake tae noa ki te whakamātautau i te tūmau whakahoki
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Ngā pikitia</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Ka haere nga mods kohikohi hototahi i roto i nga Mods / UserCode. Whakataurite ki te putanga Eco o API me te pupuri i nga rawa e whai ake nei.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Kei te haere tonu tētahi mahi tūmau</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Ka rēhitatia e te Tūmau Tūturu he tāuta tautoko kei runga i te kōpae. Ehara i te tāuta anō, he rerekē ki te kawemai i tētahi kohinga whakawhiti Synix katoa.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Ka rēhitatia e te Tūmau Tūturu he tāuta tautoko kei runga i te kōpae. Ehara i te tāuta anō, he rerekē ki te kawemai i tētahi kohinga whakawhiti Synix katoa.
 
 I mua i to kawemai
 Hangaia he tārua motuhake, tae atu ki nga whakaora katoa i waho o te kōpaki tāutanga. Whakamutua te tūmau me te whakakore i tētahi atu kaiwhakahaere, ka taea te tīmata rānei i a Synix e whakahaere ana.
 
 Rēhitahia te tāuta
-1. Tīpakohia Tāpiri Tūmau → Kawemai Tūmau Tūturu.
+1. Minecraft → Import server    •    Ētahi atu — Tīpakohia Tāpiri Tūmau → Kawemai Tūmau Tūturu.
 2. Tīpakohia te kōpaki tāutanga tūmau tūturu, e kore he huarahi poto, kōnae ZIP, kōpaki kēmu-kiritaki ranei.
 3. Kia tirohia e Synix, ka whakamanahia te keemu i kitea, te putanga, te whakahaere, me nga tautuhinga.
 4. Tukuna he ingoa ahurei ki te tomokanga me te whakakii i nga uara katoa e ngaro ana.
-5. Whakamutua te kawemai, whakatuwhera Configure, me te arotake i ona ara me ngā tauranga.
+5. Minecraft → Te whakatakotoranga tūmau → World &amp; network (Ngā tauranga)    •    Ētahi atu — Whakamutua te kawemai, whakatuwhera Configure, me te arotake i ona ara me ngā tauranga.
 6. Whakahaerehia te Whakarite, ka whakahaerehia tētahi tīmatanga whakahaere. Tirohia mēnā kua utaina te ao me te whirihoranga e hiahiatia ana.
 
 He aha te whakarereketanga nui
@@ -13732,7 +13732,7 @@ Ko nga waahanga Satisfactory o API e noho ana i roto i tana Pokapū Whakahaere, 
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Whakamahia nga ID kaupapa CurseForge i whakaritea me te tautohe -mods o te keemu. Ko nga kohinga WindowsServer kua tunu me te tuakiri o te kaiwhakarato me ōrite; te kape i te kōpaki .uplugin anake e kore e rēhita i te kaiwhakarato-whakahaere mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Haere tonu noa i muri i te arotake i nga taahiraa whirihora e hiahiatia ana.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Kua rite</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Pāwhiritia te whirihoranga mō tētahi tūmau o mua, whakamahi rānei i te matapihi tāuta i te wa e hanga ana i tētahi. Hurihia anake nga mara e pa ana ki to taakaro.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Te whakatakotoranga tūmau    •    Ētahi atu — Pāwhiritia te whirihoranga mō tētahi tūmau o mua, whakamahi rānei i te matapihi tāuta i te wa e hanga ana i tētahi. Hurihia anake nga mara e pa ana ki to taakaro.
 
 KAUPAPA ME TE WHAKAMAHI i mua
 Ko te aratau tīmatanga e akiaki ana i nga tautuhinga noa me te whakahau whakarewa e taunakitia ana. Ko te aratau matatau e whakaatu ana i nga mana hangarau taapiri, tae atu ki te RCON tautoko me nga waahanga whakarewa raw. Kāore te huri i ngā aratau e whakakore ana i ngā uara kua tiakina. E wātea ana nga whakamohio Discord i roto i ngā aratau e rua.

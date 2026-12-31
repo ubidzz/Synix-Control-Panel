@@ -11980,14 +11980,14 @@ ARK bo prenesel ta mod iz {2}, ko zaženete strežnik. Synix ne kopira ali regis
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve">
     <value>Obdržite vsak paket vsebin in filelist.xml skupaj in omogočite pakete v nastavitvah strežnika. Objavljeni vodnik zastave različice-odvisne podrobnosti; preverite trenutne poti.</value>
   </data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve">
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve">
     <value>Uporabite ta priročnik, da ustvarite svoj prvi strežnik. Synix teče na tem računalniku, zato pustite računalnik prižgan, medtem ko se ljudje igrajo. Ni vam treba pisati zagonskega ukaza za normalno podprto nastavitev.
 
-1. Odprite Synix in pustite, da SteamCMD odvisnost preverjanje konča.
-2. Izberite Dodaj strežnik in nato ustvarite nov strežnik. Če datoteke strežnika že obstajajo, namesto tega izberite Uvoz obstoječega strežnika.
-3. Na splošno vnesite edinstveno ime strežnika in izberite igro. Izberite izdajo, različico igre ali nakladalnik, če se te možnosti pojavijo.
+1. Synix → Nadzorna plošča strežnikov → Minecraft    •    Drugo — Odprite Synix in pustite, da SteamCMD odvisnost preverjanje konča.
+2. Minecraft → New server / Import server    •    Drugo — Izberite Dodaj strežnik in nato ustvarite nov strežnik. Če datoteke strežnika že obstajajo, namesto tega izberite Uvoz obstoječega strežnika.
+3. Minecraft → Server &amp; version (Ime strežnika, Namestitvena mapa)    •    Drugo — Na splošno vnesite edinstveno ime strežnika in izberite igro. Izberite izdajo, različico igre ali nakladalnik, če se te možnosti pojavijo.
 4. Obdržite predlagane vrednote, razen če potrebujete kaj drugega. Pregled omogočene nastavitvene strani in rešitev točnega zahtevanega sporočila na dnu.
-5. Izberite Shrani strežnik. To doda vnos na armaturno ploščo; to ne pomeni, da je igra končana namestitev.
+5. Minecraft → Review → Install server    •    Drugo — Izberite Shrani strežnik. To doda vnos na armaturno ploščo; to ne pomeni, da je igra končana namestitev.
 6. Izberite ta vnos in izberite Start. Dovoli, da se priprava za prenos in prvi zagon končata, po vsakem pozivu k oddaji Synix.
 7. Izpolnite vse nastavitve, ki so v lasti igre, kot je dogovor, vpis računa ali ustvarjanje seje v svojem upravljalniku strežnika v igri.
 8. Pridružite se temu računalniku ali drugi napravi na domačem omrežju. Ko to deluje, ustvarite varnostno kopijo pred dodajanjem mods ali narediti velike spremembe.
@@ -12293,20 +12293,20 @@ Zapiranje podrobnosti ali okna za nadzor virov ne ustavi igre. Uporabite armatur
 
 3. Uradna dokumentacija: https://battlebit.wiki.gg/wiki/Dedicated_Server</value>
   </data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve">
-    <value>Izberite Minecraft izdajo pred izbiro mods ali nastavitve povezave. Java in Bedrock sta ločeni vrsti strežnikov; Bedrock ni naložitelj Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve">
+    <value>Nadzorna plošča strežnikov → Minecraft → Import server → Mapa strežnika (Java → Start.bat, Bedrock → bedrock_server.exe). Izberite Minecraft izdajo pred izbiro mods ali nastavitve povezave. Java in Bedrock sta ločeni vrsti strežnikov; Bedrock ni naložitelj Java.
 
 NASTAVI STREŽNIK
-1. Ustvarite vnos Minecraft in izberite Java ali Bedrock.
-2. Za Java izberite različico Minecraft, nalagalnik in kompatibilno različico nakladalnika, ki jo ponujajo selektorji.
-3. Pregled sveta, nacional način igre, omejitev igralca, spomin, vrata, in omogočena varnostna polja.
-4. Shrani in začni z Synix.
-5. Preberite kakršen koli dogovor ali prvi začetek, preden ga sprejmete.
-6. Počakajte, da svet konča nalaganje, nato pa se pridružite z ujemajočo odjemalčevo izdajo in različico.
+1. New server → Java / Bedrock
+2. Server &amp; version → Ime strežnika, Namestitvena mapa. Za Java izberite različico Minecraft, nalagalnik in kompatibilno različico nakladalnika, ki jo ponujajo selektorji.
+3. World &amp; network → Zemljevid / svet, Seme sveta, Način igre, Največ igralcev, Vrata (Java → RAM strežnika (GB), Query, RCON)
+4. Izbirno — Automation (Varnostne kopije, Znova zaženi) · Discord
+5. Review → Install server. Preberite kakršen koli dogovor ali prvi začetek, preden ga sprejmete.
+6. Zaženi. Počakajte, da svet konča nalaganje, nato pa se pridružite z ujemajočo odjemalčevo izdajo in različico.
 7. Okrepiti delavski svet pred dodajanjem modov.
 
 JAVA IN STENA
-Za Java so glede na razpoložljive gradnje na voljo Vanilla, Fabric / Quilt, Forge, NeoForge, Paper in Purpur. Uporabite izbirnika različice in gradnje; Paper in Purpur uporabljata vtičnike, Fabric / Quilt, Forge in NeoForge pa ustrezne mode. Synix prenese izbrano izvajalno okolje od njegovega uradnega ponudnika.
+Java → Server &amp; version → Različica igre + Nalagalnik. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Vtičniki. Preglejte metapodatke in odvisnosti JAR, upravljajte posamezne dodatke ali pa si oglejte celoten paket strežnikov. Uporabite natančno različico igre paketa in nalagalnik graditi. Pregledi združljivosti so svetovalni in ne dokazujejo, da je koda varna ali da bo vsak modul deloval.
 
 Bedrock uporablja uradni paket Bedrock Dedicated Server in ne uporablja Java.
 
@@ -12316,14 +12316,14 @@ Izberite nakladalnik, ki ga zahtevajo vaši modi. Ujemanje Minecraft različico,
 Fabric / Quilt, Forge, NeoForge, in plugin-server paketi niso zamenljivi. Ustvarjanje mape modov ali vstavkov ne namesti zahtevanega ogrodja nakladalnika ali strežnika. Brskanje Katalog ni avtomatski modpack ali odvisnost namestitev.
 
 NASTAVITEV
-Nastavite upravlja server.properties in za izdajo specifične nastavitve. Java ponuja tudi Spectator način. Tehnične vrednosti in ukazi obdržijo obrazec Minecraft pričakuje.
+Nastavitev strežnika → Izdaja (Java / Bedrock). Java ponuja tudi Spectator način. Tehnične vrednosti in ukazi obdržijo obrazec Minecraft pričakuje.
 
-Iz možnosti strežnika, odprite Minecraft nadzorni center. Stran z nastavitvami navaja nastavitvene datoteke, ki jih lahko ureja strežnik. Uredi datoteko omogoča urejanje besedila; Strukturiran urejevalnik zagotavlja obstoječi urejevalnik formata- aware. Oboje shrani spremembe, medtem ko je strežnik ustavljen. Znane server.properties vrednosti, kot so vrata, meja igralca, svet, seme, način, in ukaz-kanal nastavitve tudi posodobitev Synix je shranjen vnos. Oglaševano name/MOTD je ločeno od krajevnega imena. Neznane mod nastavitve ostanejo v lastnih datotekah.
+Ustavi → Nastavitve in datoteke → Uredi izbrano datoteko / Strukturiran urejevalnik. Uredite nastavitvene datoteke server.properties in mod/plugin. Vrednosti, ki jih uporablja Synix, se sinhronizirajo, ko je server.properties shranjen. Oglaševano ime / MOTD je ločeno od krajevnega imena tega vnosa. Osveži ponovno naloži zunanje nastavitve urejanje med zaustavitvijo.
 
 Synix ponovno prebere te nastavitve pred urejanjem vnosa ali zaganjanjem, in ko se med ustavljanjem uporablja zdravilo Osveži. Če je zunanja ureditev neveljavna ali pa je v nasprotju z drugim vnosom, popravite imenovano težavo namesto večkratnega zagona strežnika. Urejevalnik zavrne nadomestitev spremenjene datoteke, odkar je bila odprta; ponovno jo odpre za nalaganje nove vsebine.
 
 SPREMINJANJE ČASA DELOVANJA STREŽNIKA
-Pred spreminjanjem različic ali nakladalnikov imejte polno varnostno kopijo strežnika. Izberite nov čas delovanja v Setup, shranite pregledan vnos, nato pa izberite Uveljavi čas delovanja v nadzornem centru Minecraft. Synix pripravi uradni čas delovanja ločeno, ohranja server.properties in svetovne mape, ter beleži nadomeščene datoteke časa delovanja. Strežnika ne zažene samodejno. Začetek je blokiran, medtem ko se zabeleženi čas delovanja in izbrani profil ne strinjata.
+Pred spreminjanjem različic ali nakladalnikov imejte polno varnostno kopijo strežnika. Nastavitev strežnika → Server &amp; version → Save changes → Pregled → Install / update. Synix pripravi uradni čas delovanja ločeno, ohranja server.properties in svetovne mape, ter beleži nadomeščene datoteke časa delovanja. Strežnika ne zažene samodejno. Začetek je blokiran, medtem ko se zabeleženi čas delovanja in izbrani profil ne strinjata.
 
 Povratna datoteka ne razveljavi svetovnih sprememb, ki so bile narejene po začetku strežnika. Nikoli ne domnevajte, da je svet odprt z novejši Minecraft ali različne mode lahko varno naloži starejši čas delovanja; izterjati ujemanje polno varnostno kopijo namesto.
 
@@ -12662,11 +12662,11 @@ Preverite zmogljivosti profila in trenutno stanje. Nekatere možnosti so onemogo
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve">
     <value>Testi povezave in število igralcev</value>
   </data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve">
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve">
     <value>NAMESTITE ALI POSODOBITE MODPACK STREŽNIKA
 1. Naredite polno varnostno kopijo in ustavite strežnik. Uporabite Synix z običajnimi dovoljenji Windows.
-2. Nastavite in uporabite natančno Minecraft različico, nalagalnik, in nakladalnik graditi prvi.
-3. Modi in vtičniki → Uvozi / posodobi paket  ·  JAR / ZIP / MRPACK
+2. Nastavite in uporabite natančno Minecraft različico, nalagalnik, in nakladalnik graditi prvi. Nastavitev strežnika → Server &amp; version → Save changes → Pregled → Install / update
+3. Nadzorno središče Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Neobvezni strežniški moduli se izpustijo, razen če niso izbrani neobvezni strežnikski moduli. Samo odjemalec Modrinth vnosi in odjemalci razveljavitve niso uvoženi.
 5. Pregled rezultatov skeniranja, metapodatkov, preskoči vsebino in vsako datoteko, ki jo je treba dodati, zamenjati ali odstraniti. Potrdite le, če so vir in spremembe ustrezni.
 6. Zaženite ročno po namestitvi, preberite konzolo in preizkusite povezavo z odjemalcem.
@@ -13206,7 +13206,7 @@ Za ponudnika upravlja ID, Odstrani Izbrano odstrani, da ID iz Synix je podprta k
 
 Prazna tabela pomeni, da ni podprtih dodatkov, ki se ujemajo z izbranim območjem namestitve in iskanjem. Počisti iskanje in preveri profil, mapo in okvir pred predpostavko, da so bile vse datoteke na disku preiskane.</value>
   </data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve">
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve">
     <value>Odpri Dodaj strežnik → Katalog za podporo igram, da preverite, kaj Synix ve o igri, preden ustvarite vnos. Katalog uporablja definicije, vključene v vaš nameščen program.
 
 1. Poišči ime igre.
@@ -13214,7 +13214,7 @@ Prazna tabela pomeni, da ni podprtih dodatkov, ki se ujemajo z izbranim območje
 3. Izberite igro in odprite njene podrobnosti ali pa dvakrat kliknite njeno vrstico.
 4. Preberite podprto nastavitev, strežniški program, predpogoj, in preverjanje informacij.
 
-Počistite filtre, če igre nepričakovano ni. Opcije Minecraft Java in Bedrock so del njegovega poteka dela namesto dveh zamenljivih modnih sistemov.
+Počisti filtre    •    Java / Bedrock → Nadzorna plošča strežnikov → Minecraft
 
 POZORNO PREBERITE ZMOŽNOSTI
 Profil lahko ponudi upravljane nastavitve, vodene nastavitve, nastavitve zagona, ali limited/basic podporo. Naveden izvedljivi ali Steam AppID opisuje, kako deluje namestitev; ne potrjuje vsake izdaje igre.
@@ -13871,18 +13871,18 @@ Obdržite originalno varnostno kopijo, dokler ne preizkusite restavriranega stre
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve">
     <value>Strežnik trenutno deluje</value>
   </data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve">
+  <data name="Content.1227ED94316199015741" xml:space="preserve">
     <value>Uvoz obstoječih strežnikov registrira podprto namestitev, ki je že na disku. To ni ponovna namestitev in se razlikuje od uvoza celotnega paketa za prenos Synix.
 
 PREDEN UVOZITE
 Naredite ločeno varnostno kopijo, vključno z vsemi shrani zunaj namestitvene mape. Zaustavite strežnik in onemogočite drugega upravitelja ali razporejevalnika, ki bi ga lahko zagnali, medtem ko Synix upravlja.
 
 REGISTRIRAJTE OBJEKT
-1. Izberite Dodaj strežnik → Uvozi obstoječi strežnik.
+1. Minecraft → Import server    •    Drugo — Izberite Dodaj strežnik → Uvozi obstoječi strežnik.
 2. Izberite dejansko mapo za namestitev strežnika, ne bližnjice, datoteko ZIP ali mapo z igralnimi strankami.
 3. Naj ga Synix pregleda, nato potrdi zaznano igro, izdajo, izvedljivost in nastavitve.
 4. Daj vnosu edinstveno ime in dopolni vse manjkajoče vrednosti.
-5. Končajte uvoz, odprite Configure in si oglejte njegove poti in vrata.
+5. Minecraft → Nastavitev strežnika → World &amp; network (Vrata)    •    Drugo — Končajte uvoz, odprite Configure in si oglejte njegove poti in vrata.
 6. Zaženite Ready, nato pa opravite en nadzorovan začetek. Preverite, ali so bili načrtovani svet in konfiguracija naloženi.
 
 KATERE SPREMEMBE PRI UVOZU
@@ -14990,8 +14990,8 @@ Satisfactory v živo API možnosti spadajo v njegov Nadzorni center in so ločen
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve">
     <value>PRIPRAVLJENO</value>
   </data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve">
-    <value>Izberite Nastavi za obstoječi strežnik ali pa med ustvarjanjem uporabite nastavitveno okno. Spremenite samo polja, ki veljajo za vašo igro.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve">
+    <value>Minecraft → Nastavitev strežnika    •    Drugo — Izberite Nastavi za obstoječi strežnik ali pa med ustvarjanjem uporabite nastavitveno okno. Spremenite samo polja, ki veljajo za vašo igro.
 
 ZAČETNI IN NAPREDNI NAČINI
 Začetni način poudarja skupne nastavitve in priporočeni ukaz za zagon. Napredni način razkriva dodatne tehnične kontrole, vključno s podprtim RCON in surovimi možnostmi za zagon. Načini preklopa ne izbrišejo shranjenih vrednosti. Obvestila Discord so na voljo v vsakem načinu.

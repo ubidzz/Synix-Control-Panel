@@ -1816,13 +1816,13 @@ Ontwikkelmodus: automatische premade configuratie schrijft is uitgeschakeld, maa
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Downloads en voortgang</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java heeft rcon.password; Bedrock heeft geen ingebouwde Java RCON eindpunt. UTF-8-configuratieondersteuning stelt niet de tekenverwerking van elke RCON-client vast. Controleer de exacte server en client samen.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Houd elk inhoudspakket en filelist.xml bij elkaar en schakel pakketten in in de configuratie van de server. De gepubliceerde gids markeert versie-afhankelijke details; controleer de huidige paden.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Gebruik deze handleiding om je eerste server te maken. Synix draait het op deze PC, dus laat de PC aan terwijl mensen spelen. U hoeft geen startcommando te schrijven voor een normale ondersteunde installatie.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Gebruik deze handleiding om je eerste server te maken. Synix draait het op deze PC, dus laat de PC aan terwijl mensen spelen. U hoeft geen startcommando te schrijven voor een normale ondersteunde installatie.
 
-1. Open Synix en laat de SteamCMD afhankelijkheidscontrole voltooien.
-2. Kies Server toevoegen en maak een nieuwe server aan. Als de serverbestanden al bestaan, kiest u Bestaande server importeren.
-3. Voer bij Algemeen een unieke servernaam in en selecteer de game. Kies de editie, gameversie of loader als deze keuzes worden weergegeven.
+1. Synix → Serverdashboard → Minecraft    •    Overige — Open Synix en laat de SteamCMD afhankelijkheidscontrole voltooien.
+2. Minecraft → New server / Import server    •    Overige — Kies Server toevoegen en maak een nieuwe server aan. Als de serverbestanden al bestaan, kiest u Bestaande server importeren.
+3. Minecraft → Server &amp; version (Servernaam, Installatiemap)    •    Overige — Voer bij Algemeen een unieke servernaam in en selecteer de game. Kies de editie, gameversie of loader als deze keuzes worden weergegeven.
 4. Houd de voorgestelde waarden, tenzij u iets anders nodig hebt. Bekijk de ingeschakelde configuratiepagina&apos;s en los het exacte vereiste instellingsbericht onderaan op.
-5. Kies Server opslaan. Dit voegt een vermelding toe aan het dashboard; het betekent niet dat de game is geïnstalleerd.
+5. Minecraft → Review → Install server    •    Overige — Kies Server opslaan. Dit voegt een vermelding toe aan het dashboard; het betekent niet dat de game is geïnstalleerd.
 6. Selecteer die vermelding en kies Start. Wacht totdat de download en de voorbereiding voor de eerste start zijn voltooid en volg de aanwijzingen die in Synix worden weergegeven.
 7. Voltooi alle instellingen die eigendom zijn van de game, zoals een overeenkomst, accountaanmelding of het maken van een sessie in de serverbeheerder in de game.
 8. Doe mee vanaf deze pc of een ander apparaat in uw thuisnetwerk. Als dat eenmaal werkt, maak dan een back-up voordat je mods toevoegt of grote wijzigingen aanbrengt.
@@ -2039,19 +2039,19 @@ Het sluiten van een details of resource-monitor venster stopt het spel niet. Geb
 2. Bewerk het script voor serverinstellingen om kaartselectielijsten, tickers en wachtwoorden te definiëren.
 
 3. Officiële documentatie: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Serverdashboard → Minecraft → Import server → Servermap (Java → Start.bat, Bedrock → bedrock_server.exe). Kies de editie Minecraft voordat u mods of verbindingsinstellingen kiest. Java en Bedrock zijn afzonderlijke servertypen; Bedrock is geen Java-lader.
 
 De server instellen
-1. Maak een vermelding Minecraft en selecteer Java of Bedrock.
-2. Kies voor Java de Minecraft-versie, lader en compatibele laderversie die door de selectoren worden aangeboden.
-3. Bekijk de wereld, native game mode, spelerslimiet, geheugen, poorten en ingeschakelde beveiliging velden.
-4. Opslaan en starten via Synix.
-5. Lees de overeenkomst of de eerste startprompt voordat u deze accepteert.
-6. Wacht tot de wereld is geladen en sluit je vervolgens aan met de bijbehorende clienteditie en -versie.
+1. New server → Java / Bedrock
+2. Server &amp; version → Servernaam, Installatiemap. Kies voor Java de Minecraft-versie, lader en compatibele laderversie die door de selectoren worden aangeboden.
+3. World &amp; network → Kaart / wereld, Wereldseed, Spelmodus, Max. spelers, Poorten (Java → Server-RAM (GB), Query, RCON)
+4. Optioneel — Automation (Back-ups, herstarten) · Discord
+5. Review → Install server. Lees de overeenkomst of de eerste startprompt voordat u deze accepteert.
+6. Starten. Wacht tot de wereld is geladen en sluit je vervolgens aan met de bijbehorende clienteditie en -versie.
 7. Maak een back-up van de werkende wereld voordat je mods toevoegt.
 
 Java en Bedrock
-Java keuzes omvatten Vanilla, Fabric / Quilt, Forge, NeoForge, Paper, en Purpur waar builds beschikbaar zijn. Gebruik de versie en build selectors; Paper en Purpur gebruiken plugins, terwijl Fabric / Quilt, Forge en NeoForge hun overeenkomende mods gebruiken. Synix downloadt de geselecteerde runtime van de officiële provider.
+Java → Server &amp; version → Spelversie + Modlader. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Inspecteer JAR-metagegevens en -afhankelijkheden, beheer afzonderlijke add-ons of bekijk een compleet serverpakket. Gebruik de exacte gameversie en loaderbuild van het pakket. Compatibiliteitscontroles zijn advies en bewijzen niet dat code veilig is of dat elke mod zal werken.
 
 Bedrock gebruikt het officiële Bedrock Dedicated Server pakket en gebruikt niet Java.
 
@@ -2061,14 +2061,14 @@ Kies de lader die je nodig hebt voor je mods. Overeenkomen met de Minecraft-vers
 Fabric / Quilt, Forge, NeoForge en plugin-server pakketten zijn niet uitwisselbaar. Het aanmaken van een mods of plugins map installeert niet de vereiste lader of server framework. Catalogus openen is geen automatische modpack of afhankelijkheid installatie.
 
 CONFIGURATIE
-Configureren beheert server.properties en editiespecifieke instellingen. Java biedt ook Spectator mode. Technische waarden en opdrachten houden de vorm Minecraft verwacht.
+Server instellen → Editie (Java / Bedrock). Java biedt ook Spectator mode. Technische waarden en opdrachten houden de vorm Minecraft verwacht.
 
-Open Serveropties. Minecraft Controlecentrum. De pagina Instellingen bevat een lijst met de bewerkbare configuratiebestanden van de server. Bestand bewerken biedt tekstbewerking; Structured Editor biedt de bestaande format-aware editor. Beide slaan wijzigingen op terwijl de server is gestopt. Bekende server.properties-waarden zoals poorten, spelerslimiet, wereld, zaad, modus en command-channel-instellingen werken ook de opgeslagen vermelding van Synix bij. De geadverteerde naam/MOTD staat los van de lokale naam van de inzending. Onbekende mod instellingen blijven in hun eigen bestanden.
+Stoppen → Instellingen en bestanden → Geselecteerd bestand bewerken / Gestructureerde editor. Bewerk server.properties en mod / plugin configuratiebestanden. Waarden die door Synix worden gebruikt, worden gesynchroniseerd wanneer server.properties wordt opgeslagen. Geadverteerde naam / MOTD is gescheiden van de lokale naam van deze vermelding. Vernieuwen herlaadt externe configuratie bewerkingen terwijl gestopt.
 
 Synix leest deze instellingen opnieuw voordat de vermelding wordt bewerkt of wordt gestart en wanneer Vernieuwen wordt gebruikt terwijl deze is gestopt. Als een externe bewerking ongeldig is of conflicteert met een andere vermelding, corrigeert u het genoemde probleem in plaats van de server herhaaldelijk te starten. Een editor weigert een bestand te overschrijven dat is gewijzigd sinds het is geopend; open het opnieuw om de nieuwe inhoud te laden.
 
 DE SERVER RUNTIME VERANDEREN
-Houd een volledige serverback-up bij voordat u versies of laders wijzigt. Kies de nieuwe runtime in Setup, sla de herziene vermelding op en selecteer Runtime toepassen in Minecraft Controlecentrum. Synix bereidt de officiële runtime afzonderlijk voor, behoudt server.properties en wereldmappen en registreert de vervangen runtime-bestanden. De server wordt niet automatisch gestart. Start wordt geblokkeerd zolang een opgenomen runtime en het geselecteerde profiel niet overeenkomen.
+Houd een volledige serverback-up bij voordat u versies of laders wijzigt. Server instellen → Server &amp; version → Save changes → Overzicht → Install / update. Synix bereidt de officiële runtime afzonderlijk voor, behoudt server.properties en wereldmappen en registreert de vervangen runtime-bestanden. De server wordt niet automatisch gestart. Start wordt geblokkeerd zolang een opgenomen runtime en het geselecteerde profiel niet overeenkomen.
 
 Een bestand rollback maakt geen wereld veranderingen ongedaan die gemaakt zijn nadat de server is gestart. Ga er nooit vanuit dat een wereld geopend met nieuwere Minecraft of verschillende mods veilig geladen kan worden door een oudere runtime; herstel in plaats daarvan de bijbehorende volledige back-up.
 
@@ -2286,10 +2286,10 @@ Als het probleem zich blijft voordoen, noteert u de actie, de exacte fout en een
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>De dedicated server maakt GameUserSettings.ini aan. Synix behoudt dat gegenereerde bestand en beheert de serverinstellingen die worden geleverd via opstartopties.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Vereist een compatibele Metamod:Source en SourceMod build voor deze serverversie. Gecompileerde.smx plugins gaan in fortressforever/addons/sourcemod/plugins; begeleidende vertalingen, gamedata en extensies behouden hun gedocumenteerde mappen.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Verbindingstests en aantal spelers</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>Installeren of updaten van een server MODPACK
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>Installeren of updaten van een server MODPACK
 1. Maak een back-up van de volledige server en stop de server. Gebruik Synix met normale Windows machtigingen.
-2. Stel eerst de exacte Minecraft-versie, lader en laderbuild van het pakket in en pas deze toe.
-3. Mods en plug-ins → Pakket importeren / bijwerken  ·  JAR / ZIP / MRPACK
+2. Stel eerst de exacte Minecraft-versie, lader en laderbuild van het pakket in en pas deze toe. Server instellen → Server &amp; version → Save changes → Overzicht → Install / update
+3. Minecraft-beheercentrum → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. Optionele servermods worden overgeslagen tenzij Inclusief optionele server mods is geselecteerd. Alleen client Modrinth-vermeldingen en clientoverschrijvingen worden niet geïmporteerd.
 5. Bekijk het scanresultaat, metadatacontroles, overgeslagen inhoud en elk bestand dat moet worden toegevoegd, vervangen of verwijderd. Bevestig alleen als de bron en wijzigingen geschikt zijn.
 6. Start handmatig na de installatie, lees de console en test een overeenkomende clientverbinding.
@@ -2752,14 +2752,14 @@ Stop de server voordat u Import terugdraait. Hiermee wordt de volledige geselect
 Voor een door de provider beheerde id verwijdert Selectie verwijderen die id uit de ondersteunde configuratie van Synix. Dit is geen rollback van een lokaal pakket. Synix registreert wijzigingen die het uitvoert, niet elke handmatige bewerking. Bewaar onafhankelijke back-ups van de volledige server: het verwijderen van een mod kan een wereld onlaadbaar maken of content verwijderen die eigendom is van de mod.
 
 Een lege tabel betekent dat er geen ondersteunde add-ons overeenkomen met het geselecteerde installatiegebied en zoeken. Schakel Zoeken uit en controleer het profiel, de map en het framework voordat u ervan uitgaat dat alle bestanden op de schijf zijn doorzocht.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Open Server toevoegen → Catalogus spelondersteuning om te controleren wat Synix weet over een spel voordat je een vermelding maakt. De catalogus gebruikt de definities die bij uw geïnstalleerde toepassing zijn geleverd.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Open Server toevoegen → Catalogus spelondersteuning om te controleren wat Synix weet over een spel voordat je een vermelding maakt. De catalogus gebruikt de definities die bij uw geïnstalleerde toepassing zijn geleverd.
 
 1. Zoek naar de naam van de game.
 2. Gebruik de filters voor configuratie, spelersgegevens, crossplay, compatibiliteit of verificatie om de lijst te verfijnen.
 3. Selecteer de game en open de details of dubbelklik op de rij.
 4. Lees de ondersteunde installatie-, serverprogramma-, vereiste- en verificatie-informatie.
 
-Verwijder de filters als de game onverwacht afwezig is. Minecraft&apos;s Java en Bedrock keuzes zijn onderdeel van de setup workflow in plaats van twee verwisselbare mod systemen.
+Filters verwijderen    •    Java / Bedrock → Serverdashboard → Minecraft
 
 LEES DE MOGELIJKHEDEN AANDACHTIG
 Een profiel kan beheerde configuratie, begeleide installatie, startinstellingen of beperkte/basisondersteuning bieden. Een vermeld uitvoerbaar bestand of Steam-app-ID beschrijft hoe de installatie werkt; het certificeert niet elke gamerelease.
@@ -3191,17 +3191,17 @@ Bewaar de oorspronkelijke back-up totdat u de herstelde server en een clientverb
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenario&apos;s</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>Compatibele gecompileerde mods gaan in Mods/UserCode. Kom overeen met de API-versie van Eco en behoud de vereiste bijbehorende middelen.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Een serverbewerking is momenteel aan de gang</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Bestaande server importeren registreert een ondersteunde installatie die al op de schijf staat. Dit is geen herinstallatie en verschilt van het importeren van een volledig Synix-overdrachtspakket.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Bestaande server importeren registreert een ondersteunde installatie die al op de schijf staat. Dit is geen herinstallatie en verschilt van het importeren van een volledig Synix-overdrachtspakket.
 
 VOORDAT U IMPORTEERT
 Maak een aparte back-up, inclusief alle opgeslagen bestanden buiten de installatiemap. Stop de server en schakel een andere manager of scheduler uit die de server kan starten terwijl Synix de server beheert.
 
 REGISTREER DE INSTALLATIE
-1. Kies Server toevoegen → Bestaande server importeren.
+1. Minecraft → Import server    •    Overige — Kies Server toevoegen → Bestaande server importeren.
 2. Selecteer de werkelijke serverinstallatiemap, niet een snelkoppeling, het bestand ZIP of de map game-client.
 3. Laat Synix het inspecteren en bevestig vervolgens de gedetecteerde game, editie, uitvoerbare bestand en instellingen.
 4. Geef de vermelding een unieke naam en vul eventuele ontbrekende waarden in.
-5. Voltooi de import, open Configureren en controleer de paden en poorten.
+5. Minecraft → Server instellen → World &amp; network (Poorten)    •    Overige — Voltooi de import, open Configureren en controleer de paden en poorten.
 6. Voer Readiness uit en voer vervolgens één gecontroleerde start uit. Controleer of de beoogde wereld en configuratie geladen zijn.
 
 WAT BELANGRIJKE WIJZIGINGEN
@@ -3912,7 +3912,7 @@ De live API-opties van Satisfactory horen thuis in het Control Center en zijn ge
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Gebruik geordende CurseForge project-ID&apos;s met het -mods-argument van de game. Cooked WindowsServer pakketten en provider-identiteit moeten overeenkomen; het kopiëren van een.uplugin-map alleen registreert geen provider-managed mod.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Ga alleen verder nadat u de vereiste installatiestappen hebt bekeken.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>GEREED</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Kies Configureer voor een bestaande server of gebruik het configuratievenster terwijl u een server maakt. Wijzig alleen de velden die van toepassing zijn op uw spel.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Server instellen    •    Overige — Kies Configureer voor een bestaande server of gebruik het configuratievenster terwijl u een server maakt. Wijzig alleen de velden die van toepassing zijn op uw spel.
 
 Beginner en geavanceerde modi
 Beginner mode benadrukt gemeenschappelijke instellingen en de aanbevolen lancering commando. Geavanceerde modus onthult extra technische besturingselementen, waaronder ondersteunde RCON en ruwe startopties. Het wisselen van modi wist de opgeslagen waarden niet. Discord meldingen zijn beschikbaar in beide modus.

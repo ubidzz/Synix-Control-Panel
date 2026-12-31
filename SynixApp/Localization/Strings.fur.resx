@@ -11636,13 +11636,13 @@ ARK al scjamparà chest mod di {2} cuant che tu iniziis il servidôr. Synix nol 
   <data name="Content.030CAD445A59DD2F29E2" xml:space="preserve"><value>SteamCMD Scjaldis e Progress</value></data>
   <data name="Content.03C3E5851F1A6D5D93B8" xml:space="preserve"><value>Java al à la password rcon.password; Bedrock nol à un endpoint Java RCON integrât. Il supuart a la configurazion di UTF-8 nol stabilìs il tratament dai caratars di ogni client RCON. Verifiche il server precîs e il client insiemi.</value></data>
   <data name="Content.04306C6DCC8E032536F2" xml:space="preserve"><value>Cjale ducj i pacets di content e filelist.xml insiemi e abilitâ i pacets te configurazion dal servidôr. i detai des bandieris di riferiment publicadis, dipendents de version; verificâ i percors corrents.</value></data>
-  <data name="Content.046758F1CA21BD9F666A" xml:space="preserve"><value>Usâ cheste guide par creâ il to prin server. Synix lu fâs su chest PC, duncje lassi il PC in vore cuant che la int e je daûr a zuiâ. No bisugne scrivi un comant di lanç par une impostazion normâl supuartade.
+  <data name="Content.DDB3B4E4761FC4169C60" xml:space="preserve"><value>Usâ cheste guide par creâ il to prin server. Synix lu fâs su chest PC, duncje lassi il PC in vore cuant che la int e je daûr a zuiâ. No bisugne scrivi un comant di lanç par une impostazion normâl supuartade.
 
-1. Apri Synix e lassâ finî la verifica di dipendence SteamCMD.
-2. Selezionâ Agjontâ Server, e duncje creâ un gnûf server. Se i file dal servidôr a esistin za, sielzi Importâ il Server esistent invezit.
-3. Sul gjenerâl, inserî un non di servidôr unic e selezionâ il zuiadôr. Selezionâ la edizion, la version dal zuiadôr o il caricjadôr se chestis opzions a son visadis.
+1. Synix → Dashboard dal servidôr → Minecraft    •    Altris — Apri Synix e lassâ finî la verifica di dipendence SteamCMD.
+2. Minecraft → New server / Import server    •    Altris — Selezionâ Agjontâ Server, e duncje creâ un gnûf server. Se i file dal servidôr a esistin za, sielzi Importâ il Server esistent invezit.
+3. Minecraft → Server &amp; version (Nome dal servidôr, Instâ la cartele)    •    Altris — Sul gjenerâl, inserî un non di servidôr unic e selezionâ il zuiadôr. Selezionâ la edizion, la version dal zuiadôr o il caricjadôr se chestis opzions a son visadis.
 4. Cjale i valôrs sugjerîts a meno che no tu âs bisugne di alc di diferent. Rivisite lis pagjinis di configurazion abilitadis e risolvi il messaç precîs des impostazions richiestis in bas.
-5. Selezionâ Save Server. Chest al zonte une iscrizion ae schede di control; nol vûl dî che il zuiadôr al à finît di instalâ.
+5. Minecraft → Review → Install server    •    Altris — Selezionâ Save Server. Chest al zonte une iscrizion ae schede di control; nol vûl dî che il zuiadôr al à finît di instalâ.
 6. Selezionâ chê iscrizion e sielzi Start. Fâ finî il download e la preparazion dal prin scomençâ, seguint dutis lis indicazions che Synix al mostre.
 7. Completâ cualsisei configurazion di proprietât dal zuiadôr, come un acuardi, regjistrâ il cont o creâ une session intal server manager dal zuiadôr.
 8. Si contigni di chest PC o di un altri dispositîf su la tô reti domenie. Une volte che al funzione, creâ un backup prime di zontâ modifiche o fâ cambiaments impuartants.
@@ -11859,19 +11859,19 @@ Chiardâ un detai o une finestre di monitorament des risorsis nol ferme il zuiâ
 2. Modifiche il script des impostazions dal servidôr par definî lis lislis di selezion de mape, i tickers e lis password.
 
 3. Documentazion uficiâl: https://battlebit.wiki.gg/wiki/Dedicated_Server</value></data>
-  <data name="Content.B8C1F9B35D23BE40F5BF" xml:space="preserve"><value>Si sceglie la edizion Minecraft prime di sielzi i mods o lis impostazions di connession. Java e Bedrock a son tipis di servidôr separâts; Bedrock nol è un caricjadôr Java.
+  <data name="Content.48AFBE9926312374988D" xml:space="preserve"><value>Dashboard dal servidôr → Minecraft → Import server → Carte dai servidôrs (Java → Start.bat, Bedrock → bedrock_server.exe). Si sceglie la edizion Minecraft prime di sielzi i mods o lis impostazions di connession. Java e Bedrock a son tipis di servidôr separâts; Bedrock nol è un caricjadôr Java.
 
 Cjale il servidôr
-1. Creâ une iscrizion Minecraft e selezionâ Java o Bedrock.
-2. Par Java, sielzi la version Minecraft, il caricjadôr e la version compatibil dal caricjadôr offerte dai selezionadôrs.
-3. Revizin il mont, la mode dal zuiadôr nativ, il limit dal zuiadôr, la memorie, lis ports e i cjamps di sigurece abilitâts.
-4. Salvâ e scomençâ par Synix.
-5. Cjale ducj i acuarts o scomençâ prime di acetâlu.
-6. Aspit fin che il mont al finìs di caricâ, e po jentre cun la edizion client e la version.
+1. New server → Java / Bedrock
+2. Server &amp; version → Nome dal servidôr, Instâ la cartele. Par Java, sielzi la version Minecraft, il caricjadôr e la version compatibil dal caricjadôr offerte dai selezionadôrs.
+3. World &amp; network → Mapa / mont, Seme mondiâl, Mode di zuiâ, I zuiadôrs max, Portis (Java → Server RAM (GB), Query, RCON)
+4. Opzionâl — Automation (Pagjinis di backup, Ripartî) · Discord
+5. Review → Install server. Cjale ducj i acuarts o scomençâ prime di acetâlu.
+6. Començâ. Aspit fin che il mont al finìs di caricâ, e po jentre cun la edizion client e la version.
 7. Ritornâ il mont dal lavôr prin di zontâ modifiche.
 
 Java e BEDROCK
-Lis opzions Java a includin Vanille, Fabric / Quilt, Forge, NeoForge, Paper e Purpur dulà che a son disponibilis lis costruzions. doprâ la version e costruî selezionadôrs; Paper e Purpur a doprin plugins, intant che Fabric / Quilt, Forge e NeoForge a doprin i lôr modis coretîfs. Synix al scjampe il timp di funzionament selezionât dal so furnidôr uficiâl.
+Java → Server &amp; version → Version dal zuiadôr + Cargador. Vanilla · Fabric / Quilt / Forge / NeoForge (stable / beta) → mods · Paper / Purpur / Folia → Plugins. Insegnâ i metadâts e lis dipendencis di JAR, gjestî add-ons individuâi o rivuardâ un server complet. doprâ la version esatte dal zuiadôr e la costruzion dal caricador. Lis verificazions di compatibilitât a son consultivis e no dimostrin che il codiç al sedi sigûr o che ogni mod al funzionarà.
 
 Bedrock al dopre il pachet Bedrock dedicât e nol dopre Java.
 
@@ -11881,14 +11881,14 @@ sielzi il caricjadôr che a coventin i mods. Cumpare la version Minecraft, il ca
 I pacjis Fabric / Quilt, Forge, NeoForge e plugin-server no son intercambiabii. La creazion di une carte mod o plugins no instala il caricador o il framework dal servidôr necessari. Browse Catalog nol è une instalazion automatiche di modpack o di dipendence.
 
 CONFIGURAZION
-La configurazion e gestìs server.properties e lis impostazions specificis pe edizion. Java al à ancje la modalitât Spectator. I valôrs tecnics e i comandaments a mantin la forme che Minecraft al vûl.
+Configurazion dal servidôr → Edizion (Java / Bedrock). Java al à ancje la modalitât Spectator. I valôrs tecnics e i comandaments a mantin la forme che Minecraft al vûl.
 
-Di Opzions dal servidôr, vierç il Centri di control Minecraft. La sô pagjine "Settings" e mostre i file di configurazion editabii dal servidôr. Edit File al furnìs edizion di test; L'editor struturât al furnìs l'editor cognossût dal format esistent. Ducj a salvin cambiaments fin che il servidôr al è fermât. I valôrs cognossûts di server.properties come lis puartis, il limit dal zuiadôr, il mont, la semence, la modalitât e lis impostazions dal canal di comandament a fasin ancje l'atribuzion salvade di Synix. Il non publicât/MOTD al è separât dal non locâl di iscrizion. Lis impostazions mod no cognossudis a restin tes lôr archivis.
+Fermi di fâlu → Impostazions e file → Modifiche il file selezionât / Editôr struturât. Editâ i file di configurazion server.properties e mod/plugin. I valôrs doprâts di Synix a son sincronizâts cuant che server.properties al è salvât. Il non publicitât / MOTD al è separât dal non locâl di cheste iscrizion. Refresh al ricjarìs lis modificazions di configurazion esternis fintremai che al è fermât.
 
 Synix al rivuarde chestis impostazions prime di editâ la iscrizion o di scomençâle, e cuant che si dopre Refresh fintremai fermât. Se une edizion esterne e je invalide o e conflit cun une altre iscrizion, coret il probleme nomenât invezit di scomençâ il servidôr ripetut. Un editor al refudà di ribaltâ un file cambiât dopo che al è stât vierzût; tornâ a vierzi par caricâ i nûfs contenûts.
 
 Cambiâ il orari dal servidôr
-Cjale un backup plen dal servidôr prime di cambiâ lis versions o i caricadôrs. Selezionâ il gnûf timp di funzionament in Setup, salvâ la iscrizion revisionade e selezionâ Apliche il timp di funzionament tal Centri di control Minecraft. Synix al prepara il timp di funzionament uficiâl in mût separât, al preserve server.properties e lis cartelis mondiâls, e al regjistre i file di timp di funzionament sostituîts. Nol scomence automaticamentri il servidôr. La partence e je blocade cuant che un timp di funzion regjistrât e il profîl selezionât a no son in acuardi.
+Cjale un backup plen dal servidôr prime di cambiâ lis versions o i caricadôrs. Configurazion dal servidôr → Server &amp; version → Save changes → Incuintri → Install / update. Synix al prepara il timp di funzionament uficiâl in mût separât, al preserve server.properties e lis cartelis mondiâls, e al regjistre i file di timp di funzionament sostituîts. Nol scomence automaticamentri il servidôr. La partence e je blocade cuant che un timp di funzion regjistrât e il profîl selezionât a no son in acuardi.
 
 Un file rollback nol revoche i cambiaments dal mont che a son stâts fat dopo che il servidôr al è partît. Mai pensâ che un mont apert cun Minecraft plui gnûf o modis diviers a puedin jessi cariâts in mût sigûr di un timp di funzionament plui vecjo; tornâ a recuperâ il rispiet complet.
 
@@ -12106,10 +12106,10 @@ Se il probleme al persiste, regjistrâ la azion, l'erôr precîs e un curt estra
   <data name="Content.303AC5DB1B95E82EE374" xml:space="preserve"><value>Il servidôr dedicât al cree GameUserSettings.ini. Synix al preserve chel file gjenerât e al gjestìs lis impostazions dal servidôr furnidis midiant des opzions di lansament.</value></data>
   <data name="Content.3053092A1E757704A6E6" xml:space="preserve"><value>Al domande une costruzion compatibil di Metamod:Source e SourceMod par cheste version dal servidôr. I plugins .smx compilâts a van in fortressforever/addons/sourcemod/plugins; lis traduzions, i dâts di gjame e lis estensionis che a van daûr a conservin lis lôr cartelis documentadis.</value></data>
   <data name="Content.310D5A14B82492EE6B85" xml:space="preserve"><value>Tests di conet e numar dai zuiadôrs</value></data>
-  <data name="Content.038F77202928E0B63633" xml:space="preserve"><value>INSTALLARE O AGGIORNâ un MODPACK dal servidôr
+  <data name="Content.38A246BC7B2DAB8B213C" xml:space="preserve"><value>INSTALLARE O AGGIORNâ un MODPACK dal servidôr
 1. Fâ un backup plen di server e fermâ il servidôr. Usâ Synix cun lis autorizazions Windows normâls.
-2. Seti e apliche la version precise Minecraft dal pacç, il caricador e la costruzion di caricador prime.
-3. Mods &amp; plugins → Pagjinis che a son leadis a:  ·  JAR / ZIP / MRPACK
+2. Seti e apliche la version precise Minecraft dal pacç, il caricador e la costruzion di caricador prime. Configurazion dal servidôr → Server &amp; version → Save changes → Incuintri → Install / update
+3. Centri di control Minecraft → Add content → Choose files… (JAR / ZIP / Modrinth .mrpack)
 4. I modis opzionâi dal servidôr a son saltâts fûr se no je selezionade includî i modis opzionâi dal servidôr. Lis iscrizions Modrinth e i overrides dal client dome no son importâts.
 5. Rivisite il risultât de scansion, i controls dai metadâts, il contenut saltât, e ogni file a jessi zontât, sostituît o eliminât. Confirmi dome se la font e lis modificazions a son adeguadis.
 6. Començâ manuâl dopo la instalazion, legnî la console e testâ une conession client corint.
@@ -12572,14 +12572,14 @@ Fermi il servidôr prime di tornâ a importâ. Chest al invertìs dute la import
 Par un ID gestît dal furnidôr, Remove Selected al elimine chel ID de configurazion supuartade di Synix; nol è un ricors locâl. Synix al regjistre i cambiaments che al fâs, no dutis lis edizions manuali. Mantenî backup indipendent plen-server: rimuastâ un mod al pues fâ un mont no caricadibil o rimuastâ il content di proprietât dal mod.
 
 Une tabele vuarte e vûl dî che nissun add-on supuartât al corispuint ae aree di instalazion e ricercje selezionade. Cjale ricercje e controlâ il profîl, la cartele e il cuadri prime di pensâ che ducj i file sul disc a son stâts ricercâts.</value></data>
-  <data name="Content.3FFA3E0258F2F0369B0C" xml:space="preserve"><value>Apri Add Server → Game Support Catalog par controlâ ce che Synix al sa di un zuiadôr prin di creâ une iscrizion. Il catalogo al dopre lis definizions includudis cu la aplicazion instalade.
+  <data name="Content.4992F746B05B19EA9E07" xml:space="preserve"><value>Apri Add Server → Game Support Catalog par controlâ ce che Synix al sa di un zuiadôr prin di creâ une iscrizion. Il catalogo al dopre lis definizions includudis cu la aplicazion instalade.
 
 1. Cercje il non dal zuiadôr.
 2. Usâ i filtris di configurazion, player-data, crossplay, compatibilitât o verifiche par restrinçâ la liste.
 3. Selezionâ la partide e vierzi i siei detai, o clicâ dôs voltis su la sô file.
 4. Cjale la configurazion supuartade, il program dal servidôr, i precets e lis informazions di verifiche.
 
-Pulissi i filtris se il zuiadôr al è une mancjance inaspettade. Minecrafte je la sô Java e Bedrock lis opzions a fasin part dal flum di lavôr de impostazion e no doi modis intercambiabii.
+Filtris trasparents    •    Java / Bedrock → Dashboard dal servidôr → Minecraft
 
 Cjale lis capacitâts cun atenzion
 Un profîl al pues dâ une configurazion gjestionade, une impostazion guidade, impostazions di lançament o un supuart limitât/basic. Une aplicabilitât esecutive o un AppID Steam che al descrîf il funzionament de instalazion; nol certifiche ogni version dal zuiadôr.
@@ -13011,17 +13011,17 @@ Ti conservi il backup origjinâl fin che no tu âs testât il servidôr restaur�
   <data name="Content.72FA5509B2F9133A3A52" xml:space="preserve"><value>Scenariis</value></data>
   <data name="Content.730545B3639C062E1741" xml:space="preserve"><value>I modis compilâts compatibii a van in Mods/UserCode. Cjapâ la version Eco di API e conservâ i asets di accompagnament necessari.</value></data>
   <data name="Content.7417BB0A663AE981F77C" xml:space="preserve"><value>Une operazion dal servidôr e je in cors</value></data>
-  <data name="Content.74448A2C2CBD821D56C4" xml:space="preserve"><value>Import Existing Server al regjistre une instalazion supuartade che e je za sul disc. Nol è une reinstallazion e al è diviers di importâ un pacjet di trasferiment complet Synix.
+  <data name="Content.1227ED94316199015741" xml:space="preserve"><value>Import Existing Server al regjistre une instalazion supuartade che e je za sul disc. Nol è une reinstallazion e al è diviers di importâ un pacjet di trasferiment complet Synix.
 
 Prin di importâ
 Fâ un backup separât, includint ducj i salvaments fûr de cartelle di instalazion. Fermi il servidôr e disabilit un altri manager o programadôr che al podarès scomençâ cuant che Synix lu sta gestint.
 
 Regjistrâ la instalazion
-1. Selezionâ Zontâ Server → Importâ Server esistent.
+1. Minecraft → Import server    •    Altris — Selezionâ Zontâ Server → Importâ Server esistent.
 2. Selezionâ la cartelle di instalazion dal servidôr, no une scorciere, file ZIP o carteline client di zuiadôr.
 3. DÃ® che Synix lu inspeti, e po confermi il zuiad rilevât, la edizion, l'ecuelabil e lis impostazions.
 4. Dâ il non uniche a la iscrizion e completâ i valôrs mancants.
-5. Finî la importazion, vierzi la Configurazion e rivistignî i siei percors e lis ports.
+5. Minecraft → Configurazion dal servidôr → World &amp; network (Portis)    •    Altris — Finî la importazion, vierzi la Configurazion e rivistignî i siei percors e lis ports.
 6. Esegue Preparazion, e dopo eseguî un inizi controlât. Verifiche che il mont di destinazion e la configurazion a son stâts caricâts.
 
 Ce che al cambie la impuartance
@@ -13732,7 +13732,7 @@ Lis opzions Satisfactory vivis API a fasin part dal so Centri di Control e a son
   <data name="Content.C21CA4A9BEBAA889949B" xml:space="preserve"><value>Usâ i ID dal progjet CurseForge ordenâts cul argoment -mods dal zuiadôr. I pacjis WindowsServer preparâts e l'identitât dal furnidôr a àn di corispondî; copiâ une cartelle .uplugin dome no regjistrà un mod gestît dal furnidôr.</value></data>
   <data name="Content.C2BD3BDCD4926716C67B" xml:space="preserve"><value>Continua dome dopo che tu âs rivisât i passâts di configurazion necessari.</value></data>
   <data name="Content.C2E3AC47F4A325469C1A" xml:space="preserve"><value>Pronte</value></data>
-  <data name="Content.C3732C45553C69AA02C1" xml:space="preserve"><value>Selezionâ Configure par un servidôr esistent, o dopre la finestre di configurazion cuant che tu lu creis. Cambiâ dome i cjamps che a rivuardin la tô partide.
+  <data name="Content.E8E678F45F9751F66591" xml:space="preserve"><value>Minecraft → Configurazion dal servidôr    •    Altris — Selezionâ Configure par un servidôr esistent, o dopre la finestre di configurazion cuant che tu lu creis. Cambiâ dome i cjamps che a rivuardin la tô partide.
 
 MODIS di scomençâ e avanzâts
 La modalitât di principiant e met in evidence lis impostazions comuns e il comant di lançament raccomandât. La modalitât avanzade e mostre altris controls tecnics, includût il RCON supuartât e lis opzions di lançâ in bruto. Cambiâ lis modalitâts nol sbriche i valôrs salvadis. Lis notificazions Discord a son disponibilis in dutis lis modalitâts.
